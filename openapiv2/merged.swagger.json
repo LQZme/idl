@@ -6517,6 +6517,351 @@
 				]
 			}
 		},
+		"/v1/temperature_measurement_tools/check/{check_id}/user/{user_id}": {
+			"delete": {
+				"operationId": "TemperatureMeasurementToolsService_DeleteAll",
+				"parameters": [
+					{
+						"description": "检查id",
+						"in": "path",
+						"name": "check_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"description": "用户id",
+						"in": "path",
+						"name": "user_id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除全部",
+				"tags": [
+					"TemperatureMeasurementToolsService"
+				]
+			},
+			"get": {
+				"operationId": "TemperatureMeasurementToolsService_List",
+				"parameters": [
+					{
+						"description": "检查id",
+						"in": "path",
+						"name": "check_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"description": "用户id",
+						"in": "path",
+						"name": "user_id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/temperature_measurement_toolsListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取列表",
+				"tags": [
+					"TemperatureMeasurementToolsService"
+				]
+			},
+			"post": {
+				"operationId": "TemperatureMeasurementToolsService_Create",
+				"parameters": [
+					{
+						"description": "检查id",
+						"in": "path",
+						"name": "check_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"description": "用户id",
+						"in": "path",
+						"name": "user_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"id": {
+									"format": "int64",
+									"type": "string"
+								},
+								"position": {
+									"title": "体位",
+									"type": "string"
+								},
+								"position_name": {
+									"title": "体位名称",
+									"type": "string"
+								},
+								"region_name": {
+									"title": "区域名称",
+									"type": "string"
+								},
+								"region_point_length": {
+									"title": "区域长度，用于方形工具",
+									"type": "string"
+								},
+								"region_point_radius": {
+									"title": "区域半径，用于圆形工具",
+									"type": "string"
+								},
+								"region_point_x": {
+									"title": "区域点x坐标",
+									"type": "string"
+								},
+								"region_point_y": {
+									"title": "区域点y坐标",
+									"type": "string"
+								},
+								"region_type": {
+									"format": "int64",
+									"title": "区域类型 1 点 2 方形 3 圆形",
+									"type": "string"
+								},
+								"status": {
+									"format": "int64",
+									"title": "是否隐藏 1是 2否",
+									"type": "string"
+								},
+								"temp_avg": {
+									"title": "平均温度",
+									"type": "string"
+								},
+								"temp_max": {
+									"title": "最高温度",
+									"type": "string"
+								},
+								"temp_min": {
+									"title": "最低温度",
+									"type": "string"
+								},
+								"update_time": {
+									"title": "更新时间",
+									"type": "string"
+								},
+								"user_name": {
+									"title": "用户名",
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/temperature_measurement_toolsTemperatureMeasurementToolsItem"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"TemperatureMeasurementToolsService"
+				]
+			}
+		},
+		"/v1/temperature_measurement_tools/check/{check_id}/user/{user_id}/item/{id}": {
+			"delete": {
+				"operationId": "TemperatureMeasurementToolsService_Delete",
+				"parameters": [
+					{
+						"description": "检查id",
+						"in": "path",
+						"name": "check_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"description": "用户id",
+						"in": "path",
+						"name": "user_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除",
+				"tags": [
+					"TemperatureMeasurementToolsService"
+				]
+			},
+			"put": {
+				"operationId": "TemperatureMeasurementToolsService_Update",
+				"parameters": [
+					{
+						"description": "检查id",
+						"in": "path",
+						"name": "check_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"description": "用户id",
+						"in": "path",
+						"name": "user_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"position": {
+									"title": "体位",
+									"type": "string"
+								},
+								"position_name": {
+									"title": "体位名称",
+									"type": "string"
+								},
+								"region_name": {
+									"title": "区域名称",
+									"type": "string"
+								},
+								"region_point_length": {
+									"title": "区域长度，用于方形工具",
+									"type": "string"
+								},
+								"region_point_radius": {
+									"title": "区域半径，用于圆形工具",
+									"type": "string"
+								},
+								"region_point_x": {
+									"title": "区域点x坐标",
+									"type": "string"
+								},
+								"region_point_y": {
+									"title": "区域点y坐标",
+									"type": "string"
+								},
+								"region_type": {
+									"format": "int64",
+									"title": "区域类型 1 点 2 方形 3 圆形",
+									"type": "string"
+								},
+								"status": {
+									"format": "int64",
+									"title": "是否隐藏 1是 2否",
+									"type": "string"
+								},
+								"temp_avg": {
+									"title": "平均温度",
+									"type": "string"
+								},
+								"temp_max": {
+									"title": "最高温度",
+									"type": "string"
+								},
+								"temp_min": {
+									"title": "最低温度",
+									"type": "string"
+								},
+								"update_time": {
+									"title": "更新时间",
+									"type": "string"
+								},
+								"user_name": {
+									"title": "用户名",
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/temperature_measurement_toolsTemperatureMeasurementToolsItem"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
+				"tags": [
+					"TemperatureMeasurementToolsService"
+				]
+			}
+		},
 		"/v1/therapeutic_method": {
 			"get": {
 				"operationId": "TherapeuticMethodService_List",
@@ -20738,6 +21083,93 @@
 				}
 			},
 			"title": "证候字典表",
+			"type": "object"
+		},
+		"temperature_measurement_toolsListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/temperature_measurement_toolsTemperatureMeasurementToolsItem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"temperature_measurement_toolsTemperatureMeasurementToolsItem": {
+			"properties": {
+				"check_id": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"position": {
+					"title": "体位",
+					"type": "string"
+				},
+				"position_name": {
+					"title": "体位名称",
+					"type": "string"
+				},
+				"region_name": {
+					"title": "区域名称",
+					"type": "string"
+				},
+				"region_point_length": {
+					"title": "区域长度，用于方形工具",
+					"type": "string"
+				},
+				"region_point_radius": {
+					"title": "区域半径，用于圆形工具",
+					"type": "string"
+				},
+				"region_point_x": {
+					"title": "区域点x坐标",
+					"type": "string"
+				},
+				"region_point_y": {
+					"title": "区域点y坐标",
+					"type": "string"
+				},
+				"region_type": {
+					"format": "int64",
+					"title": "区域类型 1 点 2 方形 3 圆形",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "是否隐藏 1是 2否",
+					"type": "string"
+				},
+				"temp_avg": {
+					"title": "平均温度",
+					"type": "string"
+				},
+				"temp_max": {
+					"title": "最高温度",
+					"type": "string"
+				},
+				"temp_min": {
+					"title": "最低温度",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"user_id": {
+					"title": "用户id",
+					"type": "string"
+				},
+				"user_name": {
+					"title": "用户名",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"therapeutic_methodListResponse": {
