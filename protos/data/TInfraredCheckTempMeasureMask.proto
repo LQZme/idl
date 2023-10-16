@@ -1,44 +1,44 @@
 syntax = "proto3";
 
-package apollo.temperature_measurement_tools;
+package data.medical;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/temperature_measurement_tools";
-option java_package = "apollo.temperature_measurement_tools";
-option java_outer_classname = "TemperatureMeasurementToolsClass";
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
+option java_package = "data.medical";
+option java_outer_classname = "TInfraredCheckTempMeasureMaskClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 
-service TemperatureMeasurementToolsService {
+service InfraredCheckTempMeasureMaskService {
   // 获取列表
   rpc List(ListRequest) returns(ListResponse) {
     option (google.api.http) = {
-      get: "/v1/temperature_measurement_tools/check/{check_id}/user/{user_id}"
+      get: "/v1/data/infrared_check_temp_measure_mask/check/{check_id}/user/{user_id}"
     };
   };
   // 创建
   rpc Create(TemperatureMeasurementToolsItem) returns(TemperatureMeasurementToolsItem) {
     option (google.api.http) = {
-      post: "/v1/temperature_measurement_tools/check/{check_id}/user/{user_id}"
+      post: "/v1/data/infrared_check_temp_measure_mask/check/{check_id}/user/{user_id}"
       body: "*"
     };
   };
   // 更新
   rpc Update(TemperatureMeasurementToolsItem) returns(TemperatureMeasurementToolsItem) {
     option (google.api.http) = {
-      put: "/v1/temperature_measurement_tools/check/{check_id}/user/{user_id}/item/{id}"
+      put: "/v1/data/infrared_check_temp_measure_mask/check/{check_id}/user/{user_id}/item/{id}"
       body: "*"
     };
   };
   // 删除
   rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      delete: "/v1/temperature_measurement_tools/check/{check_id}/user/{user_id}/item/{id}"
+      delete: "/v1/data/infrared_check_temp_measure_mask/check/{check_id}/user/{user_id}/item/{id}"
     };
   };
   // 删除全部
   rpc DeleteAll(DeleteAllRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      delete: "/v1/temperature_measurement_tools/check/{check_id}/user/{user_id}"
+      delete: "/v1/data/infrared_check_temp_measure_mask/check/{check_id}/user/{user_id}"
     };
   };
 }
