@@ -1395,6 +1395,8 @@ func (m *ExternalTreat) validate(all bool) error {
 
 	// no validation rules for DialecticalClassification
 
+	// no validation rules for DialecticalClassificationCode
+
 	// no validation rules for MainAcupoint
 
 	// no validation rules for MatchingAcupoint

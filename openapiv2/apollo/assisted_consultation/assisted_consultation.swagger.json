@@ -317,6 +317,10 @@
           "type": "string",
           "title": "辩证分型"
         },
+        "dialectical_classification_code": {
+          "type": "string",
+          "title": "辩证分型编码"
+        },
         "main_acupoint": {
           "type": "string",
           "title": "主穴"

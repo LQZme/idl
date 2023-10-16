@@ -8865,6 +8865,10 @@
 					"title": "辩证分型",
 					"type": "string"
 				},
+				"dialectical_classification_code": {
+					"title": "辩证分型编码",
+					"type": "string"
+				},
 				"disease": {
 					"title": "病名",
 					"type": "string"
