@@ -136,6 +136,7 @@ message ExternalTreat {
   string disease_code = 23; // 病症编码
   string disease = 13; // 病名
   string dialectical_classification = 14; // 辩证分型
+  string dialectical_classification_code = 24; // 辩证分型编码
   string main_acupoint = 15; // 主穴
   string matching_acupoint = 16; // 配穴
   string physique = 17; // 体质
