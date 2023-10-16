@@ -502,7 +502,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatment_planCreatePlanAllocationRequest"
+              "$ref": "#/definitions/apolloexternal_treatment_planCreatePlanAllocationRequest"
             }
           },
           "default": {
@@ -518,7 +518,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/external_treatment_planCreatePlanAllocationRequest"
+              "$ref": "#/definitions/zeusexternal_treatment_planCreatePlanAllocationRequest"
             }
           }
         ],
@@ -610,7 +610,7 @@
     }
   },
   "definitions": {
-    "external_treatment_planCreatePlanAllocationRequest": {
+    "apolloexternal_treatment_planCreatePlanAllocationRequest": {
       "type": "object",
       "properties": {
         "items": {
@@ -968,6 +968,19 @@
         }
       }
     },
+    "external_treatment_planMechanismInfo": {
+      "type": "object",
+      "properties": {
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        }
+      }
+    },
     "external_treatment_planMoxibustionStep": {
       "type": "object",
       "properties": {
@@ -1129,6 +1142,25 @@
           "items": {
             "type": "object",
             "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    },
+    "zeusexternal_treatment_planCreatePlanAllocationRequest": {
+      "type": "object",
+      "properties": {
+        "mechanisms": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planMechanismInfo"
+          }
+        },
+        "plan_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "int64"
           }
         }
       }

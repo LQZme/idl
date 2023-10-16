@@ -2627,6 +2627,976 @@ public final class ExternalTreatmentPlanOuterClass {
 
   }
 
+  public interface CreatePlanAllocationRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.external_treatment_plan.CreatePlanAllocationRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo> 
+        getMechanismsList();
+    /**
+     * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo getMechanisms(int index);
+    /**
+     * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    int getMechanismsCount();
+    /**
+     * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfoOrBuilder> 
+        getMechanismsOrBuilderList();
+    /**
+     * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfoOrBuilder getMechanismsOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated int64 plan_ids = 2;</code>
+     * @return A list containing the planIds.
+     */
+    java.util.List<java.lang.Long> getPlanIdsList();
+    /**
+     * <code>repeated int64 plan_ids = 2;</code>
+     * @return The count of planIds.
+     */
+    int getPlanIdsCount();
+    /**
+     * <code>repeated int64 plan_ids = 2;</code>
+     * @param index The index of the element to return.
+     * @return The planIds at the given index.
+     */
+    long getPlanIds(int index);
+  }
+  /**
+   * Protobuf type {@code zeus.external_treatment_plan.CreatePlanAllocationRequest}
+   */
+  public static final class CreatePlanAllocationRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.external_treatment_plan.CreatePlanAllocationRequest)
+      CreatePlanAllocationRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CreatePlanAllocationRequest.newBuilder() to construct.
+    private CreatePlanAllocationRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CreatePlanAllocationRequest() {
+      mechanisms_ = java.util.Collections.emptyList();
+      planIds_ = emptyLongList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CreatePlanAllocationRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_CreatePlanAllocationRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_CreatePlanAllocationRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.class, zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.Builder.class);
+    }
+
+    public static final int MECHANISMS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo> mechanisms_;
+    /**
+     * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo> getMechanismsList() {
+      return mechanisms_;
+    }
+    /**
+     * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfoOrBuilder> 
+        getMechanismsOrBuilderList() {
+      return mechanisms_;
+    }
+    /**
+     * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    @java.lang.Override
+    public int getMechanismsCount() {
+      return mechanisms_.size();
+    }
+    /**
+     * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo getMechanisms(int index) {
+      return mechanisms_.get(index);
+    }
+    /**
+     * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfoOrBuilder getMechanismsOrBuilder(
+        int index) {
+      return mechanisms_.get(index);
+    }
+
+    public static final int PLAN_IDS_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.LongList planIds_;
+    /**
+     * <code>repeated int64 plan_ids = 2;</code>
+     * @return A list containing the planIds.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Long>
+        getPlanIdsList() {
+      return planIds_;
+    }
+    /**
+     * <code>repeated int64 plan_ids = 2;</code>
+     * @return The count of planIds.
+     */
+    public int getPlanIdsCount() {
+      return planIds_.size();
+    }
+    /**
+     * <code>repeated int64 plan_ids = 2;</code>
+     * @param index The index of the element to return.
+     * @return The planIds at the given index.
+     */
+    public long getPlanIds(int index) {
+      return planIds_.getLong(index);
+    }
+    private int planIdsMemoizedSerializedSize = -1;
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      getSerializedSize();
+      for (int i = 0; i < mechanisms_.size(); i++) {
+        output.writeMessage(1, mechanisms_.get(i));
+      }
+      if (getPlanIdsList().size() > 0) {
+        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(planIdsMemoizedSerializedSize);
+      }
+      for (int i = 0; i < planIds_.size(); i++) {
+        output.writeInt64NoTag(planIds_.getLong(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < mechanisms_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, mechanisms_.get(i));
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < planIds_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeInt64SizeNoTag(planIds_.getLong(i));
+        }
+        size += dataSize;
+        if (!getPlanIdsList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        planIdsMemoizedSerializedSize = dataSize;
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest)) {
+        return super.equals(obj);
+      }
+      zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest other = (zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest) obj;
+
+      if (!getMechanismsList()
+          .equals(other.getMechanismsList())) return false;
+      if (!getPlanIdsList()
+          .equals(other.getPlanIdsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getMechanismsCount() > 0) {
+        hash = (37 * hash) + MECHANISMS_FIELD_NUMBER;
+        hash = (53 * hash) + getMechanismsList().hashCode();
+      }
+      if (getPlanIdsCount() > 0) {
+        hash = (37 * hash) + PLAN_IDS_FIELD_NUMBER;
+        hash = (53 * hash) + getPlanIdsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code zeus.external_treatment_plan.CreatePlanAllocationRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.external_treatment_plan.CreatePlanAllocationRequest)
+        zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_CreatePlanAllocationRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_CreatePlanAllocationRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.class, zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.Builder.class);
+      }
+
+      // Construct using zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (mechanismsBuilder_ == null) {
+          mechanisms_ = java.util.Collections.emptyList();
+        } else {
+          mechanisms_ = null;
+          mechanismsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        planIds_ = emptyLongList();
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.internal_static_zeus_external_treatment_plan_CreatePlanAllocationRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest getDefaultInstanceForType() {
+        return zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest build() {
+        zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest buildPartial() {
+        zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest result = new zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest result) {
+        if (mechanismsBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            mechanisms_ = java.util.Collections.unmodifiableList(mechanisms_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.mechanisms_ = mechanisms_;
+        } else {
+          result.mechanisms_ = mechanismsBuilder_.build();
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+          planIds_.makeImmutable();
+          bitField0_ = (bitField0_ & ~0x00000002);
+        }
+        result.planIds_ = planIds_;
+      }
+
+      private void buildPartial0(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest) {
+          return mergeFrom((zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest other) {
+        if (other == zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.getDefaultInstance()) return this;
+        if (mechanismsBuilder_ == null) {
+          if (!other.mechanisms_.isEmpty()) {
+            if (mechanisms_.isEmpty()) {
+              mechanisms_ = other.mechanisms_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureMechanismsIsMutable();
+              mechanisms_.addAll(other.mechanisms_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.mechanisms_.isEmpty()) {
+            if (mechanismsBuilder_.isEmpty()) {
+              mechanismsBuilder_.dispose();
+              mechanismsBuilder_ = null;
+              mechanisms_ = other.mechanisms_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              mechanismsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getMechanismsFieldBuilder() : null;
+            } else {
+              mechanismsBuilder_.addAllMessages(other.mechanisms_);
+            }
+          }
+        }
+        if (!other.planIds_.isEmpty()) {
+          if (planIds_.isEmpty()) {
+            planIds_ = other.planIds_;
+            bitField0_ = (bitField0_ & ~0x00000002);
+          } else {
+            ensurePlanIdsIsMutable();
+            planIds_.addAll(other.planIds_);
+          }
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo m =
+                    input.readMessage(
+                        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.parser(),
+                        extensionRegistry);
+                if (mechanismsBuilder_ == null) {
+                  ensureMechanismsIsMutable();
+                  mechanisms_.add(m);
+                } else {
+                  mechanismsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              case 16: {
+                long v = input.readInt64();
+                ensurePlanIdsIsMutable();
+                planIds_.addLong(v);
+                break;
+              } // case 16
+              case 18: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensurePlanIdsIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  planIds_.addLong(input.readInt64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo> mechanisms_ =
+        java.util.Collections.emptyList();
+      private void ensureMechanismsIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          mechanisms_ = new java.util.ArrayList<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo>(mechanisms_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfoOrBuilder> mechanismsBuilder_;
+
+      /**
+       * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo> getMechanismsList() {
+        if (mechanismsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(mechanisms_);
+        } else {
+          return mechanismsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public int getMechanismsCount() {
+        if (mechanismsBuilder_ == null) {
+          return mechanisms_.size();
+        } else {
+          return mechanismsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo getMechanisms(int index) {
+        if (mechanismsBuilder_ == null) {
+          return mechanisms_.get(index);
+        } else {
+          return mechanismsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public Builder setMechanisms(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo value) {
+        if (mechanismsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMechanismsIsMutable();
+          mechanisms_.set(index, value);
+          onChanged();
+        } else {
+          mechanismsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public Builder setMechanisms(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder builderForValue) {
+        if (mechanismsBuilder_ == null) {
+          ensureMechanismsIsMutable();
+          mechanisms_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          mechanismsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public Builder addMechanisms(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo value) {
+        if (mechanismsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMechanismsIsMutable();
+          mechanisms_.add(value);
+          onChanged();
+        } else {
+          mechanismsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public Builder addMechanisms(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo value) {
+        if (mechanismsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMechanismsIsMutable();
+          mechanisms_.add(index, value);
+          onChanged();
+        } else {
+          mechanismsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public Builder addMechanisms(
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder builderForValue) {
+        if (mechanismsBuilder_ == null) {
+          ensureMechanismsIsMutable();
+          mechanisms_.add(builderForValue.build());
+          onChanged();
+        } else {
+          mechanismsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public Builder addMechanisms(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder builderForValue) {
+        if (mechanismsBuilder_ == null) {
+          ensureMechanismsIsMutable();
+          mechanisms_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          mechanismsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public Builder addAllMechanisms(
+          java.lang.Iterable<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo> values) {
+        if (mechanismsBuilder_ == null) {
+          ensureMechanismsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, mechanisms_);
+          onChanged();
+        } else {
+          mechanismsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public Builder clearMechanisms() {
+        if (mechanismsBuilder_ == null) {
+          mechanisms_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          mechanismsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public Builder removeMechanisms(int index) {
+        if (mechanismsBuilder_ == null) {
+          ensureMechanismsIsMutable();
+          mechanisms_.remove(index);
+          onChanged();
+        } else {
+          mechanismsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder getMechanismsBuilder(
+          int index) {
+        return getMechanismsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfoOrBuilder getMechanismsOrBuilder(
+          int index) {
+        if (mechanismsBuilder_ == null) {
+          return mechanisms_.get(index);  } else {
+          return mechanismsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfoOrBuilder> 
+           getMechanismsOrBuilderList() {
+        if (mechanismsBuilder_ != null) {
+          return mechanismsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(mechanisms_);
+        }
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder addMechanismsBuilder() {
+        return getMechanismsFieldBuilder().addBuilder(
+            apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder addMechanismsBuilder(
+          int index) {
+        return getMechanismsFieldBuilder().addBuilder(
+            index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.MechanismInfo mechanisms = 1;</code>
+       */
+      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder> 
+           getMechanismsBuilderList() {
+        return getMechanismsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfoOrBuilder> 
+          getMechanismsFieldBuilder() {
+        if (mechanismsBuilder_ == null) {
+          mechanismsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfo.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MechanismInfoOrBuilder>(
+                  mechanisms_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          mechanisms_ = null;
+        }
+        return mechanismsBuilder_;
+      }
+
+      private com.google.protobuf.Internal.LongList planIds_ = emptyLongList();
+      private void ensurePlanIdsIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          planIds_ = mutableCopy(planIds_);
+          bitField0_ |= 0x00000002;
+        }
+      }
+      /**
+       * <code>repeated int64 plan_ids = 2;</code>
+       * @return A list containing the planIds.
+       */
+      public java.util.List<java.lang.Long>
+          getPlanIdsList() {
+        return ((bitField0_ & 0x00000002) != 0) ?
+                 java.util.Collections.unmodifiableList(planIds_) : planIds_;
+      }
+      /**
+       * <code>repeated int64 plan_ids = 2;</code>
+       * @return The count of planIds.
+       */
+      public int getPlanIdsCount() {
+        return planIds_.size();
+      }
+      /**
+       * <code>repeated int64 plan_ids = 2;</code>
+       * @param index The index of the element to return.
+       * @return The planIds at the given index.
+       */
+      public long getPlanIds(int index) {
+        return planIds_.getLong(index);
+      }
+      /**
+       * <code>repeated int64 plan_ids = 2;</code>
+       * @param index The index to set the value at.
+       * @param value The planIds to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlanIds(
+          int index, long value) {
+
+        ensurePlanIdsIsMutable();
+        planIds_.setLong(index, value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int64 plan_ids = 2;</code>
+       * @param value The planIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addPlanIds(long value) {
+
+        ensurePlanIdsIsMutable();
+        planIds_.addLong(value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int64 plan_ids = 2;</code>
+       * @param values The planIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllPlanIds(
+          java.lang.Iterable<? extends java.lang.Long> values) {
+        ensurePlanIdsIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, planIds_);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int64 plan_ids = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlanIds() {
+        planIds_ = emptyLongList();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.external_treatment_plan.CreatePlanAllocationRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.external_treatment_plan.CreatePlanAllocationRequest)
+    private static final zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest();
+    }
+
+    public static zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CreatePlanAllocationRequest>
+        PARSER = new com.google.protobuf.AbstractParser<CreatePlanAllocationRequest>() {
+      @java.lang.Override
+      public CreatePlanAllocationRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CreatePlanAllocationRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CreatePlanAllocationRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_zeus_external_treatment_plan_ListPlanAllocationRequest_descriptor;
   private static final 
@@ -2642,6 +3612,11 @@ public final class ExternalTreatmentPlanOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_zeus_external_treatment_plan_UploadImageResp_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_external_treatment_plan_CreatePlanAllocationRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_external_treatment_plan_CreatePlanAllocationRequest_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -2662,67 +3637,70 @@ public final class ExternalTreatmentPlanOuterClass {
       "\030\005 \001(\003\022\017\n\007creator\030\006 \001(\t\022\016\n\006status\030\007 \001(\003\022" +
       "\026\n\016mechanism_code\030\t \001(\t\"5\n\020UploadImagePa" +
       "ram\022\023\n\013object_name\030\001 \001(\t\022\014\n\004body\030\002 \001(\014\"\036" +
-      "\n\017UploadImageResp\022\013\n\003url\030\001 \001(\t2\363\t\n\034Exter" +
-      "nalTreatmentPlanService\022\245\001\n\027CreateUpdate" +
-      "MassagePlan\022,.apollo.external_treatment_" +
-      "plan.MassageTreat\032,.apollo.external_trea" +
-      "tment_plan.MassageTreat\".\202\323\344\223\002(\"#/v1/ext" +
-      "ernal_treatment_plan/massage:\001*\022\225\001\n\023Crea" +
-      "teUpdatePotPlan\022(.apollo.external_treatm" +
-      "ent_plan.PotTreat\032(.apollo.external_trea" +
-      "tment_plan.PotTreat\"*\202\323\344\223\002$\"\037/v1/externa" +
-      "l_treatment_plan/pot:\001*\022\265\001\n\033CreateUpdate" +
-      "MoxibustionPlan\0220.apollo.external_treatm" +
-      "ent_plan.MoxibustionTreat\0320.apollo.exter" +
-      "nal_treatment_plan.MoxibustionTreat\"2\202\323\344" +
-      "\223\002,\"\'/v1/external_treatment_plan/moxibus" +
-      "tion:\001*\022\224\001\n\014CreateUpdate\022-.apollo.extern" +
-      "al_treatment_plan.ExternalTreat\032-.apollo" +
-      ".external_treatment_plan.ExternalTreat\"&" +
-      "\202\323\344\223\002 \"\033/v1/external_treatment_plan:\001*\022\243" +
-      "\001\n\tGetByCode\0224.apollo.external_treatment" +
-      "_plan.GetPlanByCodeRequest\032/.apollo.exte" +
-      "rnal_treatment_plan.GetPlanResponse\"/\202\323\344" +
-      "\223\002)\022\'/v1/external_treatment_plan/{plan_c" +
-      "ode}\022\216\001\n\004List\022/.apollo.external_treatmen" +
-      "t_plan.ListPlanRequest\0320.apollo.external" +
-      "_treatment_plan.ListPlanResponse\"#\202\323\344\223\002\035" +
-      "\022\033/v1/external_treatment_plan\022\201\001\n\nDelete" +
-      "Plan\0221.apollo.external_treatment_plan.De" +
-      "letePlanRequest\032\026.google.protobuf.Empty\"" +
-      "(\202\323\344\223\002\"* /v1/external_treatment_plan/{id" +
-      "}\022\210\001\n\014ChangeStatus\0223.apollo.external_tre" +
-      "atment_plan.ChangeStatusRequest\032\026.google" +
-      ".protobuf.Empty\"+\202\323\344\223\002%\032 /v1/external_tr" +
-      "eatment_plan/{id}:\001*2\311\005\n\"ExternalTreatme" +
-      "ntAllocationService\022\265\001\n\006Create\022;.apollo." +
-      "external_treatment_plan.CreatePlanAlloca" +
-      "tionRequest\032;.apollo.external_treatment_" +
-      "plan.CreatePlanAllocationRequest\"1\202\323\344\223\002+" +
-      "\"&/v1/external_treatment_plan_allocation" +
-      ":\001*\022\253\001\n\004List\0227.zeus.external_treatment_p" +
-      "lan.ListPlanAllocationRequest\032:.apollo.e" +
-      "xternal_treatment_plan.ListPlanAllocatio" +
-      "nResponse\".\202\323\344\223\002(\022&/v1/external_treatmen" +
-      "t_plan_allocation\022\223\001\n\014ChangeStatus\0223.apo" +
-      "llo.external_treatment_plan.ChangeStatus" +
-      "Request\032\026.google.protobuf.Empty\"6\202\323\344\223\0020\032" +
-      "+/v1/external_treatment_plan_allocation/" +
-      "{id}:\001*\022\246\001\n\013UploadImage\022..zeus.external_" +
-      "treatment_plan.UploadImageParam\032-.zeus.e" +
-      "xternal_treatment_plan.UploadImageResp\"8" +
-      "\202\323\344\223\0022\"-/v1/external_treatment_plan_allo" +
-      "cation/upload:\001*2\223\002\n ExternalTreatmentEx" +
-      "ecPlanService\022v\n\013AddExecPlan\0225.apollo.ex" +
-      "ternal_treatment_plan.ExternalTreatExecP" +
-      "lan\032\026.google.protobuf.Empty\"\030\202\323\344\223\002\022\"\r/v1" +
-      "/exec_plan:\001*\022w\n\016RemoveExecPlan\0221.apollo" +
-      ".external_treatment_plan.DeletePlanReque" +
-      "st\032\026.google.protobuf.Empty\"\032\202\323\344\223\002\024*\022/v1/" +
-      "exec_plan/{id}B\177\n\034zeus.external_treatmen" +
-      "t_planB\037ExternalTreatmentPlanOuterClassZ" +
-      ">gitlab.yzygs.com/physician/idl/go/zeus/" +
-      "external_treatment_planb\006proto3"
+      "\n\017UploadImageResp\022\013\n\003url\030\001 \001(\t\"r\n\033Create" +
+      "PlanAllocationRequest\022A\n\nmechanisms\030\001 \003(" +
+      "\0132-.apollo.external_treatment_plan.Mecha" +
+      "nismInfo\022\020\n\010plan_ids\030\002 \003(\0032\363\t\n\034ExternalT" +
+      "reatmentPlanService\022\245\001\n\027CreateUpdateMass" +
+      "agePlan\022,.apollo.external_treatment_plan" +
+      ".MassageTreat\032,.apollo.external_treatmen" +
+      "t_plan.MassageTreat\".\202\323\344\223\002(\"#/v1/externa" +
+      "l_treatment_plan/massage:\001*\022\225\001\n\023CreateUp" +
+      "datePotPlan\022(.apollo.external_treatment_" +
+      "plan.PotTreat\032(.apollo.external_treatmen" +
+      "t_plan.PotTreat\"*\202\323\344\223\002$\"\037/v1/external_tr" +
+      "eatment_plan/pot:\001*\022\265\001\n\033CreateUpdateMoxi" +
+      "bustionPlan\0220.apollo.external_treatment_" +
+      "plan.MoxibustionTreat\0320.apollo.external_" +
+      "treatment_plan.MoxibustionTreat\"2\202\323\344\223\002,\"" +
+      "\'/v1/external_treatment_plan/moxibustion" +
+      ":\001*\022\224\001\n\014CreateUpdate\022-.apollo.external_t" +
+      "reatment_plan.ExternalTreat\032-.apollo.ext" +
+      "ernal_treatment_plan.ExternalTreat\"&\202\323\344\223" +
+      "\002 \"\033/v1/external_treatment_plan:\001*\022\243\001\n\tG" +
+      "etByCode\0224.apollo.external_treatment_pla" +
+      "n.GetPlanByCodeRequest\032/.apollo.external" +
+      "_treatment_plan.GetPlanResponse\"/\202\323\344\223\002)\022" +
+      "\'/v1/external_treatment_plan/{plan_code}" +
+      "\022\216\001\n\004List\022/.apollo.external_treatment_pl" +
+      "an.ListPlanRequest\0320.apollo.external_tre" +
+      "atment_plan.ListPlanResponse\"#\202\323\344\223\002\035\022\033/v" +
+      "1/external_treatment_plan\022\201\001\n\nDeletePlan" +
+      "\0221.apollo.external_treatment_plan.Delete" +
+      "PlanRequest\032\026.google.protobuf.Empty\"(\202\323\344" +
+      "\223\002\"* /v1/external_treatment_plan/{id}\022\210\001" +
+      "\n\014ChangeStatus\0223.apollo.external_treatme" +
+      "nt_plan.ChangeStatusRequest\032\026.google.pro" +
+      "tobuf.Empty\"+\202\323\344\223\002%\032 /v1/external_treatm" +
+      "ent_plan/{id}:\001*2\307\005\n\"ExternalTreatmentAl" +
+      "locationService\022\263\001\n\006Create\0229.zeus.extern" +
+      "al_treatment_plan.CreatePlanAllocationRe" +
+      "quest\032;.apollo.external_treatment_plan.C" +
+      "reatePlanAllocationRequest\"1\202\323\344\223\002+\"&/v1/" +
+      "external_treatment_plan_allocation:\001*\022\253\001" +
+      "\n\004List\0227.zeus.external_treatment_plan.Li" +
+      "stPlanAllocationRequest\032:.apollo.externa" +
+      "l_treatment_plan.ListPlanAllocationRespo" +
+      "nse\".\202\323\344\223\002(\022&/v1/external_treatment_plan" +
+      "_allocation\022\223\001\n\014ChangeStatus\0223.apollo.ex" +
+      "ternal_treatment_plan.ChangeStatusReques" +
+      "t\032\026.google.protobuf.Empty\"6\202\323\344\223\0020\032+/v1/e" +
+      "xternal_treatment_plan_allocation/{id}:\001" +
+      "*\022\246\001\n\013UploadImage\022..zeus.external_treatm" +
+      "ent_plan.UploadImageParam\032-.zeus.externa" +
+      "l_treatment_plan.UploadImageResp\"8\202\323\344\223\0022" +
+      "\"-/v1/external_treatment_plan_allocation" +
+      "/upload:\001*2\223\002\n ExternalTreatmentExecPlan" +
+      "Service\022v\n\013AddExecPlan\0225.apollo.external" +
+      "_treatment_plan.ExternalTreatExecPlan\032\026." +
+      "google.protobuf.Empty\"\030\202\323\344\223\002\022\"\r/v1/exec_" +
+      "plan:\001*\022w\n\016RemoveExecPlan\0221.apollo.exter" +
+      "nal_treatment_plan.DeletePlanRequest\032\026.g" +
+      "oogle.protobuf.Empty\"\032\202\323\344\223\002\024*\022/v1/exec_p" +
+      "lan/{id}B\177\n\034zeus.external_treatment_plan" +
+      "B\037ExternalTreatmentPlanOuterClassZ>gitla" +
+      "b.yzygs.com/physician/idl/go/zeus/extern" +
+      "al_treatment_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2749,6 +3727,12 @@ public final class ExternalTreatmentPlanOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_external_treatment_plan_UploadImageResp_descriptor,
         new java.lang.String[] { "Url", });
+    internal_static_zeus_external_treatment_plan_CreatePlanAllocationRequest_descriptor =
+      getDescriptor().getMessageTypes().get(3);
+    internal_static_zeus_external_treatment_plan_CreatePlanAllocationRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_external_treatment_plan_CreatePlanAllocationRequest_descriptor,
+        new java.lang.String[] { "Mechanisms", "PlanIds", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
