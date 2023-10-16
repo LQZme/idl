@@ -129,7 +129,6 @@
         },
         "patientId": {
           "type": "string",
-          "format": "int64",
           "title": "患者id"
         },
         "checkId": {
