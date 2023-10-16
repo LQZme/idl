@@ -1773,15 +1773,15 @@ type ExternalTreatExecPlan struct {
 	unknownFields protoimpl.UnknownFields
 
 	Id                               int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
-	Code                             string `protobuf:"bytes,2,opt,name=code,proto3" json:"code,omitempty"`
-	Name                             string `protobuf:"bytes,3,opt,name=name,proto3" json:"name,omitempty"`
-	ExecInfo                         string `protobuf:"bytes,4,opt,name=exec_info,json=execInfo,proto3" json:"exec_info,omitempty"`
-	TotalDuration                    int64  `protobuf:"varint,5,opt,name=total_duration,json=totalDuration,proto3" json:"total_duration,omitempty"`
-	Disease                          string `protobuf:"bytes,6,opt,name=disease,proto3" json:"disease,omitempty"`
-	Creator                          string `protobuf:"bytes,7,opt,name=creator,proto3" json:"creator,omitempty"`
-	CreateTime                       string `protobuf:"bytes,8,opt,name=create_time,json=createTime,proto3" json:"create_time,omitempty"`
-	Frequency                        string `protobuf:"bytes,9,opt,name=frequency,proto3" json:"frequency,omitempty"`
-	HisCode                          string `protobuf:"bytes,10,opt,name=his_code,json=hisCode,proto3" json:"his_code,omitempty"`
+	Code                             string `protobuf:"bytes,2,opt,name=code,proto3" json:"code,omitempty"`                                                                                                         // 方案编码
+	Name                             string `protobuf:"bytes,3,opt,name=name,proto3" json:"name,omitempty"`                                                                                                         // 方案名称
+	ExecInfo                         string `protobuf:"bytes,4,opt,name=exec_info,json=execInfo,proto3" json:"exec_info,omitempty"`                                                                                 // 执行操作步骤详情
+	TotalDuration                    int64  `protobuf:"varint,5,opt,name=total_duration,json=totalDuration,proto3" json:"total_duration,omitempty"`                                                                 // 总时长
+	Disease                          string `protobuf:"bytes,6,opt,name=disease,proto3" json:"disease,omitempty"`                                                                                                   // 病名
+	Creator                          string `protobuf:"bytes,7,opt,name=creator,proto3" json:"creator,omitempty"`                                                                                                   // 创建人
+	CreateTime                       string `protobuf:"bytes,8,opt,name=create_time,json=createTime,proto3" json:"create_time,omitempty"`                                                                           // 创建时间
+	Frequency                        int64  `protobuf:"varint,9,opt,name=frequency,proto3" json:"frequency,omitempty"`                                                                                              // 总次数
+	HisCode                          string `protobuf:"bytes,10,opt,name=his_code,json=hisCode,proto3" json:"his_code,omitempty"`                                                                                   // his编码
 	ExternalTreatmentMedicalAdviceId int64  `protobuf:"varint,11,opt,name=external_treatment_medical_advice_id,json=externalTreatmentMedicalAdviceId,proto3" json:"external_treatment_medical_advice_id,omitempty"` // 外治医嘱id
 }
 
@@ -1873,11 +1873,11 @@ func (x *ExternalTreatExecPlan) GetCreateTime() string {
 	return ""
 }
 
-func (x *ExternalTreatExecPlan) GetFrequency() string {
+func (x *ExternalTreatExecPlan) GetFrequency() int64 {
 	if x != nil {
 		return x.Frequency
 	}
-	return ""
+	return 0
 }
 
 func (x *ExternalTreatExecPlan) GetHisCode() string {
@@ -2250,7 +2250,7 @@ var file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDesc = 
 	0x74, 0x6f, 0x72, 0x12, 0x1f, 0x0a, 0x0b, 0x63, 0x72, 0x65, 0x61, 0x74, 0x65, 0x5f, 0x74, 0x69,
 	0x6d, 0x65, 0x18, 0x08, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0a, 0x63, 0x72, 0x65, 0x61, 0x74, 0x65,
 	0x54, 0x69, 0x6d, 0x65, 0x12, 0x1c, 0x0a, 0x09, 0x66, 0x72, 0x65, 0x71, 0x75, 0x65, 0x6e, 0x63,
-	0x79, 0x18, 0x09, 0x20, 0x01, 0x28, 0x09, 0x52, 0x09, 0x66, 0x72, 0x65, 0x71, 0x75, 0x65, 0x6e,
+	0x79, 0x18, 0x09, 0x20, 0x01, 0x28, 0x03, 0x52, 0x09, 0x66, 0x72, 0x65, 0x71, 0x75, 0x65, 0x6e,
 	0x63, 0x79, 0x12, 0x19, 0x0a, 0x08, 0x68, 0x69, 0x73, 0x5f, 0x63, 0x6f, 0x64, 0x65, 0x18, 0x0a,
 	0x20, 0x01, 0x28, 0x09, 0x52, 0x07, 0x68, 0x69, 0x73, 0x43, 0x6f, 0x64, 0x65, 0x12, 0x4e, 0x0a,
 	0x24, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d,
