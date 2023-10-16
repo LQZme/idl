@@ -11,16 +11,10 @@ import "apollo/examination_medical_advice/examination_medical_advice.proto";
 
 service ExaminationMedicalAdviceService {
   // 创建/更新
-  rpc CreateUpdate(apollo.examination_medical_advice.CreateUpdateRequest) returns(apollo.examination_medical_advice.CreateUpdateResponse) {
+  rpc CreateUpdate(apollo.examination_medical_advice.CreateRequest) returns(apollo.examination_medical_advice.CreateResponse) {
     option (google.api.http) = {
       post: "/v1/examination_medical_advice"
       body: "*"
-    };
-  };
-  // 删除
-  rpc Delete(apollo.examination_medical_advice.DeleteRequest) returns(google.protobuf.Empty) {
-    option (google.api.http) = {
-      delete: "/v1/examination_medical_advice"
     };
   };
 }
