@@ -18,27 +18,27 @@ public final class ExternalTreatmentAllocationServiceGrpc {
   public static final String SERVICE_NAME = "zeus.external_treatment_plan.ExternalTreatmentAllocationService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest,
+  private static volatile io.grpc.MethodDescriptor<zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest,
       apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest> getCreateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Create",
-      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.class,
+      requestType = zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.class,
       responseType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest,
+  public static io.grpc.MethodDescriptor<zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest,
       apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest> getCreateMethod() {
-    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest> getCreateMethod;
+    io.grpc.MethodDescriptor<zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest> getCreateMethod;
     if ((getCreateMethod = ExternalTreatmentAllocationServiceGrpc.getCreateMethod) == null) {
       synchronized (ExternalTreatmentAllocationServiceGrpc.class) {
         if ((getCreateMethod = ExternalTreatmentAllocationServiceGrpc.getCreateMethod) == null) {
           ExternalTreatmentAllocationServiceGrpc.getCreateMethod = getCreateMethod =
-              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest>newBuilder()
+              io.grpc.MethodDescriptor.<zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Create"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.getDefaultInstance()))
+                  zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest.getDefaultInstance()))
               .setSchemaDescriptor(new ExternalTreatmentAllocationServiceMethodDescriptorSupplier("Create"))
@@ -198,7 +198,7 @@ public final class ExternalTreatmentAllocationServiceGrpc {
      * 创建外治方案配置
      * </pre>
      */
-    public void create(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest request,
+    public void create(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest request,
         io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateMethod(), responseObserver);
     }
@@ -239,7 +239,7 @@ public final class ExternalTreatmentAllocationServiceGrpc {
             getCreateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest,
+                zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest,
                 apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest>(
                   this, METHODID_CREATE)))
           .addMethod(
@@ -289,7 +289,7 @@ public final class ExternalTreatmentAllocationServiceGrpc {
      * 创建外治方案配置
      * </pre>
      */
-    public void create(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest request,
+    public void create(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest request,
         io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request, responseObserver);
@@ -351,7 +351,7 @@ public final class ExternalTreatmentAllocationServiceGrpc {
      * 创建外治方案配置
      * </pre>
      */
-    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest create(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest request) {
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest create(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateMethod(), getCallOptions(), request);
     }
@@ -410,7 +410,7 @@ public final class ExternalTreatmentAllocationServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest> create(
-        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest request) {
+        zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request);
     }
@@ -472,7 +472,7 @@ public final class ExternalTreatmentAllocationServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_CREATE:
-          serviceImpl.create((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest) request,
+          serviceImpl.create((zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest) request,
               (io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest>) responseObserver);
           break;
         case METHODID_LIST:

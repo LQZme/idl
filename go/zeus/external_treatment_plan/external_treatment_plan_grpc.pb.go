@@ -380,7 +380,7 @@ var ExternalTreatmentPlanService_ServiceDesc = grpc.ServiceDesc{
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExternalTreatmentAllocationServiceClient interface {
 	// 创建外治方案配置
-	Create(ctx context.Context, in *external_treatment_plan.CreatePlanAllocationRequest, opts ...grpc.CallOption) (*external_treatment_plan.CreatePlanAllocationRequest, error)
+	Create(ctx context.Context, in *CreatePlanAllocationRequest, opts ...grpc.CallOption) (*external_treatment_plan.CreatePlanAllocationRequest, error)
 	// 获取列表
 	List(ctx context.Context, in *ListPlanAllocationRequest, opts ...grpc.CallOption) (*external_treatment_plan.ListPlanAllocationResponse, error)
 	// 启用、停用
@@ -397,7 +397,7 @@ func NewExternalTreatmentAllocationServiceClient(cc grpc.ClientConnInterface) Ex
 	return &externalTreatmentAllocationServiceClient{cc}
 }
 
-func (c *externalTreatmentAllocationServiceClient) Create(ctx context.Context, in *external_treatment_plan.CreatePlanAllocationRequest, opts ...grpc.CallOption) (*external_treatment_plan.CreatePlanAllocationRequest, error) {
+func (c *externalTreatmentAllocationServiceClient) Create(ctx context.Context, in *CreatePlanAllocationRequest, opts ...grpc.CallOption) (*external_treatment_plan.CreatePlanAllocationRequest, error) {
 	out := new(external_treatment_plan.CreatePlanAllocationRequest)
 	err := c.cc.Invoke(ctx, "/zeus.external_treatment_plan.ExternalTreatmentAllocationService/Create", in, out, opts...)
 	if err != nil {
@@ -438,7 +438,7 @@ func (c *externalTreatmentAllocationServiceClient) UploadImage(ctx context.Conte
 // for forward compatibility
 type ExternalTreatmentAllocationServiceServer interface {
 	// 创建外治方案配置
-	Create(context.Context, *external_treatment_plan.CreatePlanAllocationRequest) (*external_treatment_plan.CreatePlanAllocationRequest, error)
+	Create(context.Context, *CreatePlanAllocationRequest) (*external_treatment_plan.CreatePlanAllocationRequest, error)
 	// 获取列表
 	List(context.Context, *ListPlanAllocationRequest) (*external_treatment_plan.ListPlanAllocationResponse, error)
 	// 启用、停用
@@ -452,7 +452,7 @@ type ExternalTreatmentAllocationServiceServer interface {
 type UnimplementedExternalTreatmentAllocationServiceServer struct {
 }
 
-func (UnimplementedExternalTreatmentAllocationServiceServer) Create(context.Context, *external_treatment_plan.CreatePlanAllocationRequest) (*external_treatment_plan.CreatePlanAllocationRequest, error) {
+func (UnimplementedExternalTreatmentAllocationServiceServer) Create(context.Context, *CreatePlanAllocationRequest) (*external_treatment_plan.CreatePlanAllocationRequest, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
 func (UnimplementedExternalTreatmentAllocationServiceServer) List(context.Context, *ListPlanAllocationRequest) (*external_treatment_plan.ListPlanAllocationResponse, error) {
@@ -479,7 +479,7 @@ func RegisterExternalTreatmentAllocationServiceServer(s grpc.ServiceRegistrar, s
 }
 
 func _ExternalTreatmentAllocationService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(external_treatment_plan.CreatePlanAllocationRequest)
+	in := new(CreatePlanAllocationRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -491,7 +491,7 @@ func _ExternalTreatmentAllocationService_Create_Handler(srv interface{}, ctx con
 		FullMethod: "/zeus.external_treatment_plan.ExternalTreatmentAllocationService/Create",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentAllocationServiceServer).Create(ctx, req.(*external_treatment_plan.CreatePlanAllocationRequest))
+		return srv.(ExternalTreatmentAllocationServiceServer).Create(ctx, req.(*CreatePlanAllocationRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

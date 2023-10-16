@@ -254,3 +254,8 @@ message ExternalTreatExecPlan {
 message GetPlanByCodeRequest {
   string plan_code = 1; // 项目编码
 }
+
+message MechanismInfo {
+  string mechanism_code = 1; // 机构code
+  string mechanism_name = 2; // 机构名称
+}
