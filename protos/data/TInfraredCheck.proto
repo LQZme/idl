@@ -88,7 +88,7 @@ message CheckRecordVo {
   // 诊所code
   string clinicCode = 2;
   //患者id
-  int64 patientId = 3;
+  string patientId = 3;
   // 检查id
   string checkId = 4;
   //就诊单号
