@@ -805,7 +805,7 @@
           "title": "检查记录信息"
         }
       },
-      "title": "查询设备信息"
+      "title": "红外图像上传返回参数"
     },
     "protobufAny": {
       "type": "object",
