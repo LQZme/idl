@@ -238,15 +238,15 @@ message DeletePlanRequest {
 
 message ExternalTreatExecPlan {
   int64 id =1;
-  string code =2;
-  string name =3;
-  string exec_info = 4;
-  int64 total_duration =5;
-  string disease =6;
-  string creator = 7;
-  string create_time = 8;
-  string frequency = 9;
-  string his_code = 10;
+  string code =2; // 方案编码
+  string name =3; // 方案名称
+  string exec_info = 4; // 执行操作步骤详情
+  int64 total_duration =5; // 总时长
+  string disease =6; // 病名
+  string creator = 7; // 创建人
+  string create_time = 8; // 创建时间
+  int64 frequency = 9; // 总次数
+  string his_code = 10; // his编码
   int64 external_treatment_medical_advice_id = 11; // 外治医嘱id
 }
 
