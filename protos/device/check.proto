@@ -173,76 +173,76 @@ message EnvironParamRequest {
     bool asDefault = 5;
 }
 
-// 查询设备信息
+// 红外图像上传返回参数
 message InfraredVoResponse {
     //id  返回为空
-    int64 id = 1;
+    optional int64 id = 1;
     //消息id
-    string msgId = 2;
+    optional string msgId = 2;
     //温度数组文件路径
-    string temperaturesUrl = 3;
+    optional string temperaturesUrl = 3;
     //灰度数组文件路径
-    string grayscaleUrl = 4;
+    optional string grayscaleUrl = 4;
     //灰度生成图像
-    string imageUrl = 5;
+    optional string imageUrl = 5;
     //图像宽度px
-    int64 imageWidth = 6;
+    optional int64 imageWidth = 6;
     //图像高度px
-    int64 imageHeight = 7;
+    optional int64 imageHeight = 7;
     //体位类型
-    string positionType = 8;
+    optional string positionType = 8;
     //体位名称
-    string positionName = 9;
+    optional string positionName = 9;
     //创建时间
-    string createTime = 10;
+    optional string createTime = 10;
     //温度系数
-    int64 temperatureCoefficient = 11;
+    optional int64 temperatureCoefficient = 11;
     //生成唯一id做幂等
-    string uniqueId = 12;
+    optional string uniqueId = 12;
     //采集时间 非必传，如果不传值默认为请求时间
-    string acquisitionTime = 13;
+    optional string acquisitionTime = 13;
     //环境参数数据
     repeated EnvironParamRequest environParams = 14;
     //检查记录信息
-    CheckRecordVo checkRecordVo = 15;
+    optional CheckRecordVo checkRecordVo = 15;
 }
 
 // 检查记录信息
 message CheckRecordVo {
     // id
-    int64 id = 1;
+    optional  int64 id = 1;
     // 诊所code
-    string clinicCode = 2;
+    optional string clinicCode = 2;
     //患者id
-    string patientId = 3;
+    optional  string patientId = 3;
     // 检查id
-    string checkId = 4;
+    optional  string checkId = 4;
     //就诊单号
-    string visitNo = 5;
+    optional string visitNo = 5;
     //用户名
-    string username = 6;
+    optional  string username = 6;
     //电话号
-    string phone = 7;
+    optional string phone = 7;
     //性别 0.未知性别 1.男性 2.女性 9.未说明的性别
-    int64 gender = 8;
+    optional int64 gender = 8;
     //年龄
-    int64 age = 9;
+    optional int64 age = 9;
     //检查类别 1.红外检查 2.舌面检查
-    int64 checkType = 10;
+    optional  int64 checkType = 10;
     //检查项目 1.全身红外检查 2.头面红外检查
-    int64 project = 11;
+    optional int64 project = 11;
     //检查项目名称 1.全身红外检查 2.头面红外检查
-    string projectName = 12;
+    optional  string projectName = 12;
     //检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
-    int64 checkStatus = 13;
+    optional  int64 checkStatus = 13;
     //申请时间
-    string applicationTime = 14;
+    optional string applicationTime = 14;
     //检查时间
-    string checkTime = 15;
+    optional string checkTime = 15;
     //前端实际展示的项目code   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和project属性一致)
-    string aliasCode = 16;
+    optional string aliasCode = 16;
     //前端实际展示的项目名称   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和projectName属性一致)
-    string aliasName = 17;
+    optional string aliasName = 17;
 }
 // 设备检查创建实体
 message CreateCheckRecordInsertDtoRequest {
