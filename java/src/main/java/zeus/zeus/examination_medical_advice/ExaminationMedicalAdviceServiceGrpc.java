@@ -15,66 +15,35 @@ public final class ExaminationMedicalAdviceServiceGrpc {
   public static final String SERVICE_NAME = "zeus.examination_medical_advice.ExaminationMedicalAdviceService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateRequest,
-      apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateResponse> getCreateUpdateMethod;
+  private static volatile io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest,
+      apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse> getCreateUpdateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "CreateUpdate",
-      requestType = apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateRequest.class,
-      responseType = apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateResponse.class,
+      requestType = apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest.class,
+      responseType = apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateRequest,
-      apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateResponse> getCreateUpdateMethod() {
-    io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateRequest, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateResponse> getCreateUpdateMethod;
+  public static io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest,
+      apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse> getCreateUpdateMethod() {
+    io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse> getCreateUpdateMethod;
     if ((getCreateUpdateMethod = ExaminationMedicalAdviceServiceGrpc.getCreateUpdateMethod) == null) {
       synchronized (ExaminationMedicalAdviceServiceGrpc.class) {
         if ((getCreateUpdateMethod = ExaminationMedicalAdviceServiceGrpc.getCreateUpdateMethod) == null) {
           ExaminationMedicalAdviceServiceGrpc.getCreateUpdateMethod = getCreateUpdateMethod =
-              io.grpc.MethodDescriptor.<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateRequest, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateResponse>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest, apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateUpdate"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateRequest.getDefaultInstance()))
+                  apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateResponse.getDefaultInstance()))
+                  apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse.getDefaultInstance()))
               .setSchemaDescriptor(new ExaminationMedicalAdviceServiceMethodDescriptorSupplier("CreateUpdate"))
               .build();
         }
       }
     }
     return getCreateUpdateMethod;
-  }
-
-  private static volatile io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest,
-      com.google.protobuf.Empty> getDeleteMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "Delete",
-      requestType = apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest.class,
-      responseType = com.google.protobuf.Empty.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest,
-      com.google.protobuf.Empty> getDeleteMethod() {
-    io.grpc.MethodDescriptor<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest, com.google.protobuf.Empty> getDeleteMethod;
-    if ((getDeleteMethod = ExaminationMedicalAdviceServiceGrpc.getDeleteMethod) == null) {
-      synchronized (ExaminationMedicalAdviceServiceGrpc.class) {
-        if ((getDeleteMethod = ExaminationMedicalAdviceServiceGrpc.getDeleteMethod) == null) {
-          ExaminationMedicalAdviceServiceGrpc.getDeleteMethod = getDeleteMethod =
-              io.grpc.MethodDescriptor.<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest, com.google.protobuf.Empty>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Delete"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
-              .setSchemaDescriptor(new ExaminationMedicalAdviceServiceMethodDescriptorSupplier("Delete"))
-              .build();
-        }
-      }
-    }
-    return getDeleteMethod;
   }
 
   /**
@@ -130,19 +99,9 @@ public final class ExaminationMedicalAdviceServiceGrpc {
      * 创建/更新
      * </pre>
      */
-    public void createUpdate(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateRequest request,
-        io.grpc.stub.StreamObserver<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateResponse> responseObserver) {
+    public void createUpdate(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest request,
+        io.grpc.stub.StreamObserver<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdateMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
-     * 删除
-     * </pre>
-     */
-    public void delete(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeleteMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -151,16 +110,9 @@ public final class ExaminationMedicalAdviceServiceGrpc {
             getCreateUpdateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateRequest,
-                apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateResponse>(
+                apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest,
+                apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse>(
                   this, METHODID_CREATE_UPDATE)))
-          .addMethod(
-            getDeleteMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest,
-                com.google.protobuf.Empty>(
-                  this, METHODID_DELETE)))
           .build();
     }
   }
@@ -184,21 +136,10 @@ public final class ExaminationMedicalAdviceServiceGrpc {
      * 创建/更新
      * </pre>
      */
-    public void createUpdate(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateRequest request,
-        io.grpc.stub.StreamObserver<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateResponse> responseObserver) {
+    public void createUpdate(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest request,
+        io.grpc.stub.StreamObserver<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateUpdateMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     * <pre>
-     * 删除
-     * </pre>
-     */
-    public void delete(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getDeleteMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -221,19 +162,9 @@ public final class ExaminationMedicalAdviceServiceGrpc {
      * 创建/更新
      * </pre>
      */
-    public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateResponse createUpdate(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateRequest request) {
+    public apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse createUpdate(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateUpdateMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
-     * 删除
-     * </pre>
-     */
-    public com.google.protobuf.Empty delete(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getDeleteMethod(), getCallOptions(), request);
     }
   }
 
@@ -256,26 +187,14 @@ public final class ExaminationMedicalAdviceServiceGrpc {
      * 创建/更新
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateResponse> createUpdate(
-        apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse> createUpdate(
+        apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateUpdateMethod(), getCallOptions()), request);
-    }
-
-    /**
-     * <pre>
-     * 删除
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> delete(
-        apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getDeleteMethod(), getCallOptions()), request);
     }
   }
 
   private static final int METHODID_CREATE_UPDATE = 0;
-  private static final int METHODID_DELETE = 1;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -295,12 +214,8 @@ public final class ExaminationMedicalAdviceServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_CREATE_UPDATE:
-          serviceImpl.createUpdate((apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateUpdateResponse>) responseObserver);
-          break;
-        case METHODID_DELETE:
-          serviceImpl.delete((apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.DeleteRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          serviceImpl.createUpdate((apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CreateResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -364,7 +279,6 @@ public final class ExaminationMedicalAdviceServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new ExaminationMedicalAdviceServiceFileDescriptorSupplier())
               .addMethod(getCreateUpdateMethod())
-              .addMethod(getDeleteMethod())
               .build();
         }
       }

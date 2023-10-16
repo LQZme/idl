@@ -17,7 +17,7 @@
   ],
   "paths": {},
   "definitions": {
-    "examination_medical_adviceCreateUpdateResponse": {
+    "examination_medical_adviceCreateResponse": {
       "type": "object",
       "properties": {
         "items": {

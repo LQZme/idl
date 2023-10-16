@@ -11,7 +11,6 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
-	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -23,10 +22,8 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExaminationMedicalAdviceServiceClient interface {
-	// 创建/更新检查项目
-	CreateUpdate(ctx context.Context, in *CreateUpdateRequest, opts ...grpc.CallOption) (*CreateUpdateResponse, error)
-	// 删除
-	Delete(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 创建检查项目
+	Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*CreateResponse, error)
 	// 获取
 	Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*GetResponse, error)
 }
@@ -39,18 +36,9 @@ func NewExaminationMedicalAdviceServiceClient(cc grpc.ClientConnInterface) Exami
 	return &examinationMedicalAdviceServiceClient{cc}
 }
 
-func (c *examinationMedicalAdviceServiceClient) CreateUpdate(ctx context.Context, in *CreateUpdateRequest, opts ...grpc.CallOption) (*CreateUpdateResponse, error) {
-	out := new(CreateUpdateResponse)
-	err := c.cc.Invoke(ctx, "/apollo.examination_medical_advice.ExaminationMedicalAdviceService/CreateUpdate", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *examinationMedicalAdviceServiceClient) Delete(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/apollo.examination_medical_advice.ExaminationMedicalAdviceService/Delete", in, out, opts...)
+func (c *examinationMedicalAdviceServiceClient) Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*CreateResponse, error) {
+	out := new(CreateResponse)
+	err := c.cc.Invoke(ctx, "/apollo.examination_medical_advice.ExaminationMedicalAdviceService/Create", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -70,10 +58,8 @@ func (c *examinationMedicalAdviceServiceClient) Get(ctx context.Context, in *Get
 // All implementations must embed UnimplementedExaminationMedicalAdviceServiceServer
 // for forward compatibility
 type ExaminationMedicalAdviceServiceServer interface {
-	// 创建/更新检查项目
-	CreateUpdate(context.Context, *CreateUpdateRequest) (*CreateUpdateResponse, error)
-	// 删除
-	Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error)
+	// 创建检查项目
+	Create(context.Context, *CreateRequest) (*CreateResponse, error)
 	// 获取
 	Get(context.Context, *GetRequest) (*GetResponse, error)
 	mustEmbedUnimplementedExaminationMedicalAdviceServiceServer()
@@ -83,11 +69,8 @@ type ExaminationMedicalAdviceServiceServer interface {
 type UnimplementedExaminationMedicalAdviceServiceServer struct {
 }
 
-func (UnimplementedExaminationMedicalAdviceServiceServer) CreateUpdate(context.Context, *CreateUpdateRequest) (*CreateUpdateResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
-}
-func (UnimplementedExaminationMedicalAdviceServiceServer) Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method Delete not implemented")
+func (UnimplementedExaminationMedicalAdviceServiceServer) Create(context.Context, *CreateRequest) (*CreateResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
 func (UnimplementedExaminationMedicalAdviceServiceServer) Get(context.Context, *GetRequest) (*GetResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
@@ -106,38 +89,20 @@ func RegisterExaminationMedicalAdviceServiceServer(s grpc.ServiceRegistrar, srv 
 	s.RegisterService(&ExaminationMedicalAdviceService_ServiceDesc, srv)
 }
 
-func _ExaminationMedicalAdviceService_CreateUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CreateUpdateRequest)
+func _ExaminationMedicalAdviceService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CreateRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExaminationMedicalAdviceServiceServer).CreateUpdate(ctx, in)
+		return srv.(ExaminationMedicalAdviceServiceServer).Create(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.examination_medical_advice.ExaminationMedicalAdviceService/CreateUpdate",
+		FullMethod: "/apollo.examination_medical_advice.ExaminationMedicalAdviceService/Create",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExaminationMedicalAdviceServiceServer).CreateUpdate(ctx, req.(*CreateUpdateRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _ExaminationMedicalAdviceService_Delete_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(DeleteRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(ExaminationMedicalAdviceServiceServer).Delete(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.examination_medical_advice.ExaminationMedicalAdviceService/Delete",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExaminationMedicalAdviceServiceServer).Delete(ctx, req.(*DeleteRequest))
+		return srv.(ExaminationMedicalAdviceServiceServer).Create(ctx, req.(*CreateRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -168,12 +133,8 @@ var ExaminationMedicalAdviceService_ServiceDesc = grpc.ServiceDesc{
 	HandlerType: (*ExaminationMedicalAdviceServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
-			MethodName: "CreateUpdate",
-			Handler:    _ExaminationMedicalAdviceService_CreateUpdate_Handler,
-		},
-		{
-			MethodName: "Delete",
-			Handler:    _ExaminationMedicalAdviceService_Delete_Handler,
+			MethodName: "Create",
+			Handler:    _ExaminationMedicalAdviceService_Create_Handler,
 		},
 		{
 			MethodName: "Get",
