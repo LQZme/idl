@@ -968,19 +968,6 @@
         }
       }
     },
-    "external_treatment_planMechanismInfo": {
-      "type": "object",
-      "properties": {
-        "mechanism_code": {
-          "type": "string",
-          "title": "机构code"
-        },
-        "mechanism_name": {
-          "type": "string",
-          "title": "机构名称"
-        }
-      }
-    },
     "external_treatment_planMoxibustionStep": {
       "type": "object",
       "properties": {
@@ -1149,13 +1136,6 @@
     "zeusexternal_treatment_planCreatePlanAllocationRequest": {
       "type": "object",
       "properties": {
-        "mechanisms": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planMechanismInfo"
-          }
-        },
         "plan_ids": {
           "type": "array",
           "items": {

@@ -233,8 +233,7 @@ type CreatePlanAllocationRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Mechanisms []*external_treatment_plan.MechanismInfo `protobuf:"bytes,1,rep,name=mechanisms,proto3" json:"mechanisms,omitempty"`
-	PlanIds    []int64                                  `protobuf:"varint,2,rep,packed,name=plan_ids,json=planIds,proto3" json:"plan_ids,omitempty"`
+	PlanIds []int64 `protobuf:"varint,1,rep,packed,name=plan_ids,json=planIds,proto3" json:"plan_ids,omitempty"`
 }
 
 func (x *CreatePlanAllocationRequest) Reset() {
@@ -267,13 +266,6 @@ func (x *CreatePlanAllocationRequest) ProtoReflect() protoreflect.Message {
 // Deprecated: Use CreatePlanAllocationRequest.ProtoReflect.Descriptor instead.
 func (*CreatePlanAllocationRequest) Descriptor() ([]byte, []int) {
 	return file_zeus_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{3}
-}
-
-func (x *CreatePlanAllocationRequest) GetMechanisms() []*external_treatment_plan.MechanismInfo {
-	if x != nil {
-		return x.Mechanisms
-	}
-	return nil
 }
 
 func (x *CreatePlanAllocationRequest) GetPlanIds() []int64 {
@@ -321,15 +313,10 @@ var file_zeus_external_treatment_plan_external_treatment_plan_proto_rawDesc = []
 	0x0a, 0x04, 0x62, 0x6f, 0x64, 0x79, 0x18, 0x02, 0x20, 0x01, 0x28, 0x0c, 0x52, 0x04, 0x62, 0x6f,
 	0x64, 0x79, 0x22, 0x23, 0x0a, 0x0f, 0x55, 0x70, 0x6c, 0x6f, 0x61, 0x64, 0x49, 0x6d, 0x61, 0x67,
 	0x65, 0x52, 0x65, 0x73, 0x70, 0x12, 0x10, 0x0a, 0x03, 0x75, 0x72, 0x6c, 0x18, 0x01, 0x20, 0x01,
-	0x28, 0x09, 0x52, 0x03, 0x75, 0x72, 0x6c, 0x22, 0x87, 0x01, 0x0a, 0x1b, 0x43, 0x72, 0x65, 0x61,
-	0x74, 0x65, 0x50, 0x6c, 0x61, 0x6e, 0x41, 0x6c, 0x6c, 0x6f, 0x63, 0x61, 0x74, 0x69, 0x6f, 0x6e,
-	0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x12, 0x4d, 0x0a, 0x0a, 0x6d, 0x65, 0x63, 0x68, 0x61,
-	0x6e, 0x69, 0x73, 0x6d, 0x73, 0x18, 0x01, 0x20, 0x03, 0x28, 0x0b, 0x32, 0x2d, 0x2e, 0x61, 0x70,
-	0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72,
-	0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x4d, 0x65, 0x63,
-	0x68, 0x61, 0x6e, 0x69, 0x73, 0x6d, 0x49, 0x6e, 0x66, 0x6f, 0x52, 0x0a, 0x6d, 0x65, 0x63, 0x68,
-	0x61, 0x6e, 0x69, 0x73, 0x6d, 0x73, 0x12, 0x19, 0x0a, 0x08, 0x70, 0x6c, 0x61, 0x6e, 0x5f, 0x69,
-	0x64, 0x73, 0x18, 0x02, 0x20, 0x03, 0x28, 0x03, 0x52, 0x07, 0x70, 0x6c, 0x61, 0x6e, 0x49, 0x64,
+	0x28, 0x09, 0x52, 0x03, 0x75, 0x72, 0x6c, 0x22, 0x38, 0x0a, 0x1b, 0x43, 0x72, 0x65, 0x61, 0x74,
+	0x65, 0x50, 0x6c, 0x61, 0x6e, 0x41, 0x6c, 0x6c, 0x6f, 0x63, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x52,
+	0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x12, 0x19, 0x0a, 0x08, 0x70, 0x6c, 0x61, 0x6e, 0x5f, 0x69,
+	0x64, 0x73, 0x18, 0x01, 0x20, 0x03, 0x28, 0x03, 0x52, 0x07, 0x70, 0x6c, 0x61, 0x6e, 0x49, 0x64,
 	0x73, 0x32, 0xf3, 0x09, 0x0a, 0x1c, 0x45, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72,
 	0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x53, 0x65, 0x72, 0x76, 0x69,
 	0x63, 0x65, 0x12, 0xa5, 0x01, 0x0a, 0x17, 0x43, 0x72, 0x65, 0x61, 0x74, 0x65, 0x55, 0x70, 0x64,
@@ -500,57 +487,55 @@ var file_zeus_external_treatment_plan_external_treatment_plan_proto_goTypes = []
 	(*UploadImageParam)(nil),                                    // 1: zeus.external_treatment_plan.UploadImageParam
 	(*UploadImageResp)(nil),                                     // 2: zeus.external_treatment_plan.UploadImageResp
 	(*CreatePlanAllocationRequest)(nil),                         // 3: zeus.external_treatment_plan.CreatePlanAllocationRequest
-	(*external_treatment_plan.MechanismInfo)(nil),               // 4: apollo.external_treatment_plan.MechanismInfo
-	(*external_treatment_plan.MassageTreat)(nil),                // 5: apollo.external_treatment_plan.MassageTreat
-	(*external_treatment_plan.PotTreat)(nil),                    // 6: apollo.external_treatment_plan.PotTreat
-	(*external_treatment_plan.MoxibustionTreat)(nil),            // 7: apollo.external_treatment_plan.MoxibustionTreat
-	(*external_treatment_plan.ExternalTreat)(nil),               // 8: apollo.external_treatment_plan.ExternalTreat
-	(*external_treatment_plan.GetPlanByCodeRequest)(nil),        // 9: apollo.external_treatment_plan.GetPlanByCodeRequest
-	(*external_treatment_plan.ListPlanRequest)(nil),             // 10: apollo.external_treatment_plan.ListPlanRequest
-	(*external_treatment_plan.DeletePlanRequest)(nil),           // 11: apollo.external_treatment_plan.DeletePlanRequest
-	(*external_treatment_plan.ChangeStatusRequest)(nil),         // 12: apollo.external_treatment_plan.ChangeStatusRequest
-	(*external_treatment_plan.ExternalTreatExecPlan)(nil),       // 13: apollo.external_treatment_plan.ExternalTreatExecPlan
-	(*external_treatment_plan.GetPlanResponse)(nil),             // 14: apollo.external_treatment_plan.GetPlanResponse
-	(*external_treatment_plan.ListPlanResponse)(nil),            // 15: apollo.external_treatment_plan.ListPlanResponse
-	(*emptypb.Empty)(nil),                                       // 16: google.protobuf.Empty
-	(*external_treatment_plan.CreatePlanAllocationRequest)(nil), // 17: apollo.external_treatment_plan.CreatePlanAllocationRequest
-	(*external_treatment_plan.ListPlanAllocationResponse)(nil),  // 18: apollo.external_treatment_plan.ListPlanAllocationResponse
+	(*external_treatment_plan.MassageTreat)(nil),                // 4: apollo.external_treatment_plan.MassageTreat
+	(*external_treatment_plan.PotTreat)(nil),                    // 5: apollo.external_treatment_plan.PotTreat
+	(*external_treatment_plan.MoxibustionTreat)(nil),            // 6: apollo.external_treatment_plan.MoxibustionTreat
+	(*external_treatment_plan.ExternalTreat)(nil),               // 7: apollo.external_treatment_plan.ExternalTreat
+	(*external_treatment_plan.GetPlanByCodeRequest)(nil),        // 8: apollo.external_treatment_plan.GetPlanByCodeRequest
+	(*external_treatment_plan.ListPlanRequest)(nil),             // 9: apollo.external_treatment_plan.ListPlanRequest
+	(*external_treatment_plan.DeletePlanRequest)(nil),           // 10: apollo.external_treatment_plan.DeletePlanRequest
+	(*external_treatment_plan.ChangeStatusRequest)(nil),         // 11: apollo.external_treatment_plan.ChangeStatusRequest
+	(*external_treatment_plan.ExternalTreatExecPlan)(nil),       // 12: apollo.external_treatment_plan.ExternalTreatExecPlan
+	(*external_treatment_plan.GetPlanResponse)(nil),             // 13: apollo.external_treatment_plan.GetPlanResponse
+	(*external_treatment_plan.ListPlanResponse)(nil),            // 14: apollo.external_treatment_plan.ListPlanResponse
+	(*emptypb.Empty)(nil),                                       // 15: google.protobuf.Empty
+	(*external_treatment_plan.CreatePlanAllocationRequest)(nil), // 16: apollo.external_treatment_plan.CreatePlanAllocationRequest
+	(*external_treatment_plan.ListPlanAllocationResponse)(nil),  // 17: apollo.external_treatment_plan.ListPlanAllocationResponse
 }
 var file_zeus_external_treatment_plan_external_treatment_plan_proto_depIdxs = []int32{
-	4,  // 0: zeus.external_treatment_plan.CreatePlanAllocationRequest.mechanisms:type_name -> apollo.external_treatment_plan.MechanismInfo
-	5,  // 1: zeus.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdateMassagePlan:input_type -> apollo.external_treatment_plan.MassageTreat
-	6,  // 2: zeus.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdatePotPlan:input_type -> apollo.external_treatment_plan.PotTreat
-	7,  // 3: zeus.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdateMoxibustionPlan:input_type -> apollo.external_treatment_plan.MoxibustionTreat
-	8,  // 4: zeus.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdate:input_type -> apollo.external_treatment_plan.ExternalTreat
-	9,  // 5: zeus.external_treatment_plan.ExternalTreatmentPlanService.GetByCode:input_type -> apollo.external_treatment_plan.GetPlanByCodeRequest
-	10, // 6: zeus.external_treatment_plan.ExternalTreatmentPlanService.List:input_type -> apollo.external_treatment_plan.ListPlanRequest
-	11, // 7: zeus.external_treatment_plan.ExternalTreatmentPlanService.DeletePlan:input_type -> apollo.external_treatment_plan.DeletePlanRequest
-	12, // 8: zeus.external_treatment_plan.ExternalTreatmentPlanService.ChangeStatus:input_type -> apollo.external_treatment_plan.ChangeStatusRequest
-	3,  // 9: zeus.external_treatment_plan.ExternalTreatmentAllocationService.Create:input_type -> zeus.external_treatment_plan.CreatePlanAllocationRequest
-	0,  // 10: zeus.external_treatment_plan.ExternalTreatmentAllocationService.List:input_type -> zeus.external_treatment_plan.ListPlanAllocationRequest
-	12, // 11: zeus.external_treatment_plan.ExternalTreatmentAllocationService.ChangeStatus:input_type -> apollo.external_treatment_plan.ChangeStatusRequest
-	1,  // 12: zeus.external_treatment_plan.ExternalTreatmentAllocationService.UploadImage:input_type -> zeus.external_treatment_plan.UploadImageParam
-	13, // 13: zeus.external_treatment_plan.ExternalTreatmentExecPlanService.AddExecPlan:input_type -> apollo.external_treatment_plan.ExternalTreatExecPlan
-	11, // 14: zeus.external_treatment_plan.ExternalTreatmentExecPlanService.RemoveExecPlan:input_type -> apollo.external_treatment_plan.DeletePlanRequest
-	5,  // 15: zeus.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdateMassagePlan:output_type -> apollo.external_treatment_plan.MassageTreat
-	6,  // 16: zeus.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdatePotPlan:output_type -> apollo.external_treatment_plan.PotTreat
-	7,  // 17: zeus.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdateMoxibustionPlan:output_type -> apollo.external_treatment_plan.MoxibustionTreat
-	8,  // 18: zeus.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdate:output_type -> apollo.external_treatment_plan.ExternalTreat
-	14, // 19: zeus.external_treatment_plan.ExternalTreatmentPlanService.GetByCode:output_type -> apollo.external_treatment_plan.GetPlanResponse
-	15, // 20: zeus.external_treatment_plan.ExternalTreatmentPlanService.List:output_type -> apollo.external_treatment_plan.ListPlanResponse
-	16, // 21: zeus.external_treatment_plan.ExternalTreatmentPlanService.DeletePlan:output_type -> google.protobuf.Empty
-	16, // 22: zeus.external_treatment_plan.ExternalTreatmentPlanService.ChangeStatus:output_type -> google.protobuf.Empty
-	17, // 23: zeus.external_treatment_plan.ExternalTreatmentAllocationService.Create:output_type -> apollo.external_treatment_plan.CreatePlanAllocationRequest
-	18, // 24: zeus.external_treatment_plan.ExternalTreatmentAllocationService.List:output_type -> apollo.external_treatment_plan.ListPlanAllocationResponse
-	16, // 25: zeus.external_treatment_plan.ExternalTreatmentAllocationService.ChangeStatus:output_type -> google.protobuf.Empty
-	2,  // 26: zeus.external_treatment_plan.ExternalTreatmentAllocationService.UploadImage:output_type -> zeus.external_treatment_plan.UploadImageResp
-	16, // 27: zeus.external_treatment_plan.ExternalTreatmentExecPlanService.AddExecPlan:output_type -> google.protobuf.Empty
-	16, // 28: zeus.external_treatment_plan.ExternalTreatmentExecPlanService.RemoveExecPlan:output_type -> google.protobuf.Empty
-	15, // [15:29] is the sub-list for method output_type
-	1,  // [1:15] is the sub-list for method input_type
-	1,  // [1:1] is the sub-list for extension type_name
-	1,  // [1:1] is the sub-list for extension extendee
-	0,  // [0:1] is the sub-list for field type_name
+	4,  // 0: zeus.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdateMassagePlan:input_type -> apollo.external_treatment_plan.MassageTreat
+	5,  // 1: zeus.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdatePotPlan:input_type -> apollo.external_treatment_plan.PotTreat
+	6,  // 2: zeus.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdateMoxibustionPlan:input_type -> apollo.external_treatment_plan.MoxibustionTreat
+	7,  // 3: zeus.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdate:input_type -> apollo.external_treatment_plan.ExternalTreat
+	8,  // 4: zeus.external_treatment_plan.ExternalTreatmentPlanService.GetByCode:input_type -> apollo.external_treatment_plan.GetPlanByCodeRequest
+	9,  // 5: zeus.external_treatment_plan.ExternalTreatmentPlanService.List:input_type -> apollo.external_treatment_plan.ListPlanRequest
+	10, // 6: zeus.external_treatment_plan.ExternalTreatmentPlanService.DeletePlan:input_type -> apollo.external_treatment_plan.DeletePlanRequest
+	11, // 7: zeus.external_treatment_plan.ExternalTreatmentPlanService.ChangeStatus:input_type -> apollo.external_treatment_plan.ChangeStatusRequest
+	3,  // 8: zeus.external_treatment_plan.ExternalTreatmentAllocationService.Create:input_type -> zeus.external_treatment_plan.CreatePlanAllocationRequest
+	0,  // 9: zeus.external_treatment_plan.ExternalTreatmentAllocationService.List:input_type -> zeus.external_treatment_plan.ListPlanAllocationRequest
+	11, // 10: zeus.external_treatment_plan.ExternalTreatmentAllocationService.ChangeStatus:input_type -> apollo.external_treatment_plan.ChangeStatusRequest
+	1,  // 11: zeus.external_treatment_plan.ExternalTreatmentAllocationService.UploadImage:input_type -> zeus.external_treatment_plan.UploadImageParam
+	12, // 12: zeus.external_treatment_plan.ExternalTreatmentExecPlanService.AddExecPlan:input_type -> apollo.external_treatment_plan.ExternalTreatExecPlan
+	10, // 13: zeus.external_treatment_plan.ExternalTreatmentExecPlanService.RemoveExecPlan:input_type -> apollo.external_treatment_plan.DeletePlanRequest
+	4,  // 14: zeus.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdateMassagePlan:output_type -> apollo.external_treatment_plan.MassageTreat
+	5,  // 15: zeus.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdatePotPlan:output_type -> apollo.external_treatment_plan.PotTreat
+	6,  // 16: zeus.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdateMoxibustionPlan:output_type -> apollo.external_treatment_plan.MoxibustionTreat
+	7,  // 17: zeus.external_treatment_plan.ExternalTreatmentPlanService.CreateUpdate:output_type -> apollo.external_treatment_plan.ExternalTreat
+	13, // 18: zeus.external_treatment_plan.ExternalTreatmentPlanService.GetByCode:output_type -> apollo.external_treatment_plan.GetPlanResponse
+	14, // 19: zeus.external_treatment_plan.ExternalTreatmentPlanService.List:output_type -> apollo.external_treatment_plan.ListPlanResponse
+	15, // 20: zeus.external_treatment_plan.ExternalTreatmentPlanService.DeletePlan:output_type -> google.protobuf.Empty
+	15, // 21: zeus.external_treatment_plan.ExternalTreatmentPlanService.ChangeStatus:output_type -> google.protobuf.Empty
+	16, // 22: zeus.external_treatment_plan.ExternalTreatmentAllocationService.Create:output_type -> apollo.external_treatment_plan.CreatePlanAllocationRequest
+	17, // 23: zeus.external_treatment_plan.ExternalTreatmentAllocationService.List:output_type -> apollo.external_treatment_plan.ListPlanAllocationResponse
+	15, // 24: zeus.external_treatment_plan.ExternalTreatmentAllocationService.ChangeStatus:output_type -> google.protobuf.Empty
+	2,  // 25: zeus.external_treatment_plan.ExternalTreatmentAllocationService.UploadImage:output_type -> zeus.external_treatment_plan.UploadImageResp
+	15, // 26: zeus.external_treatment_plan.ExternalTreatmentExecPlanService.AddExecPlan:output_type -> google.protobuf.Empty
+	15, // 27: zeus.external_treatment_plan.ExternalTreatmentExecPlanService.RemoveExecPlan:output_type -> google.protobuf.Empty
+	14, // [14:28] is the sub-list for method output_type
+	0,  // [0:14] is the sub-list for method input_type
+	0,  // [0:0] is the sub-list for extension type_name
+	0,  // [0:0] is the sub-list for extension extendee
+	0,  // [0:0] is the sub-list for field type_name
 }
 
 func init() { file_zeus_external_treatment_plan_external_treatment_plan_proto_init() }
