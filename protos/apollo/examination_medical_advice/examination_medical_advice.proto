@@ -9,20 +9,18 @@ import "google/protobuf/empty.proto";
 
 
 service ExaminationMedicalAdviceService {
-  // 创建/更新检查项目
-  rpc CreateUpdate(CreateUpdateRequest) returns(CreateUpdateResponse) {};
-  // 删除
-  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {};
+  // 创建检查项目
+  rpc Create(CreateRequest) returns(CreateResponse) {};
   // 获取
   rpc Get(GetRequest) returns(GetResponse) {};
 }
 
-message CreateUpdateRequest {
+message CreateRequest {
   int64 medical_record_id = 1; // 病历id
   repeated ExaminationMedicalAdvice items = 2;
 }
 
-message CreateUpdateResponse {
+message CreateResponse {
   repeated ExaminationMedicalAdvice items = 1;
   string update_time = 2; // 更新时间
 }
@@ -51,10 +49,6 @@ message ExaminationMedicalAdvice {
 message GetResponse {
   repeated ExaminationMedicalAdvice items = 1;
   string update_time = 2; // 更新时间
-}
-
-message DeleteRequest {
-  string id = 1;
 }
 
 message GetRequest {
