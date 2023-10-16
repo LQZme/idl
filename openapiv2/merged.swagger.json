@@ -2589,7 +2589,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planCreatePlanAllocationRequest"
+							"$ref": "#/definitions/zeusexternal_treatment_planCreatePlanAllocationRequest"
 						}
 					}
 				],
@@ -2597,7 +2597,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planCreatePlanAllocationRequest"
+							"$ref": "#/definitions/apolloexternal_treatment_planCreatePlanAllocationRequest"
 						}
 					},
 					"default": {
@@ -22115,6 +22115,25 @@
 				}
 			},
 			"title": "阳性结果集合",
+			"type": "object"
+		},
+		"zeusexternal_treatment_planCreatePlanAllocationRequest": {
+			"properties": {
+				"mechanisms": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planMechanismInfo",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"plan_ids": {
+					"items": {
+						"format": "int64",
+						"type": "string"
+					},
+					"type": "array"
+				}
+			},
 			"type": "object"
 		},
 		"zeusmedical_recordCreateMedicalRecordRequest": {
