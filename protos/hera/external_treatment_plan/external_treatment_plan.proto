@@ -90,11 +90,6 @@ service ExternalTreatmentAllocationService {
 }
 
 message CreatePlanAllocationRequest {
-  repeated MechanismInfo mechanisms = 1;
+  repeated apollo.external_treatment_plan.MechanismInfo mechanisms = 1;
   repeated int64 plan_ids = 2;
-}
-
-message MechanismInfo {
-  string mechanism_code = 1; // 机构code
-  string mechanism_name = 2; // 机构名称
 }

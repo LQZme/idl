@@ -68,7 +68,7 @@ service ExternalTreatmentPlanService {
 // 外治方案配置
 service ExternalTreatmentAllocationService {
   // 创建外治方案配置
-  rpc Create(apollo.external_treatment_plan.CreatePlanAllocationRequest) returns(apollo.external_treatment_plan.CreatePlanAllocationRequest) {
+  rpc Create(CreatePlanAllocationRequest) returns(apollo.external_treatment_plan.CreatePlanAllocationRequest) {
     option (google.api.http) = {
       post: "/v1/external_treatment_plan_allocation"
       body: "*"
@@ -133,4 +133,9 @@ message UploadImageParam {
 
 message UploadImageResp {
   string url = 1;
+}
+
+message CreatePlanAllocationRequest {
+  repeated apollo.external_treatment_plan.MechanismInfo mechanisms = 1;
+  repeated int64 plan_ids = 2;
 }
