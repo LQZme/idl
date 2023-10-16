@@ -29107,11 +29107,19 @@ public final class ExternalTreatmentPlanOuterClass {
     long getId();
 
     /**
+     * <pre>
+     * 方案编码
+     * </pre>
+     *
      * <code>string code = 2;</code>
      * @return The code.
      */
     java.lang.String getCode();
     /**
+     * <pre>
+     * 方案编码
+     * </pre>
+     *
      * <code>string code = 2;</code>
      * @return The bytes for code.
      */
@@ -29119,11 +29127,19 @@ public final class ExternalTreatmentPlanOuterClass {
         getCodeBytes();
 
     /**
+     * <pre>
+     * 方案名称
+     * </pre>
+     *
      * <code>string name = 3;</code>
      * @return The name.
      */
     java.lang.String getName();
     /**
+     * <pre>
+     * 方案名称
+     * </pre>
+     *
      * <code>string name = 3;</code>
      * @return The bytes for name.
      */
@@ -29131,11 +29147,19 @@ public final class ExternalTreatmentPlanOuterClass {
         getNameBytes();
 
     /**
+     * <pre>
+     * 执行操作步骤详情
+     * </pre>
+     *
      * <code>string exec_info = 4;</code>
      * @return The execInfo.
      */
     java.lang.String getExecInfo();
     /**
+     * <pre>
+     * 执行操作步骤详情
+     * </pre>
+     *
      * <code>string exec_info = 4;</code>
      * @return The bytes for execInfo.
      */
@@ -29143,17 +29167,29 @@ public final class ExternalTreatmentPlanOuterClass {
         getExecInfoBytes();
 
     /**
+     * <pre>
+     * 总时长
+     * </pre>
+     *
      * <code>int64 total_duration = 5;</code>
      * @return The totalDuration.
      */
     long getTotalDuration();
 
     /**
+     * <pre>
+     * 病名
+     * </pre>
+     *
      * <code>string disease = 6;</code>
      * @return The disease.
      */
     java.lang.String getDisease();
     /**
+     * <pre>
+     * 病名
+     * </pre>
+     *
      * <code>string disease = 6;</code>
      * @return The bytes for disease.
      */
@@ -29161,11 +29197,19 @@ public final class ExternalTreatmentPlanOuterClass {
         getDiseaseBytes();
 
     /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
      * <code>string creator = 7;</code>
      * @return The creator.
      */
     java.lang.String getCreator();
     /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
      * <code>string creator = 7;</code>
      * @return The bytes for creator.
      */
@@ -29173,11 +29217,19 @@ public final class ExternalTreatmentPlanOuterClass {
         getCreatorBytes();
 
     /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
      * <code>string create_time = 8;</code>
      * @return The createTime.
      */
     java.lang.String getCreateTime();
     /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
      * <code>string create_time = 8;</code>
      * @return The bytes for createTime.
      */
@@ -29185,23 +29237,29 @@ public final class ExternalTreatmentPlanOuterClass {
         getCreateTimeBytes();
 
     /**
-     * <code>string frequency = 9;</code>
+     * <pre>
+     * 总次数
+     * </pre>
+     *
+     * <code>int64 frequency = 9;</code>
      * @return The frequency.
      */
-    java.lang.String getFrequency();
-    /**
-     * <code>string frequency = 9;</code>
-     * @return The bytes for frequency.
-     */
-    com.google.protobuf.ByteString
-        getFrequencyBytes();
+    long getFrequency();
 
     /**
+     * <pre>
+     * his编码
+     * </pre>
+     *
      * <code>string his_code = 10;</code>
      * @return The hisCode.
      */
     java.lang.String getHisCode();
     /**
+     * <pre>
+     * his编码
+     * </pre>
+     *
      * <code>string his_code = 10;</code>
      * @return The bytes for hisCode.
      */
@@ -29237,7 +29295,6 @@ public final class ExternalTreatmentPlanOuterClass {
       disease_ = "";
       creator_ = "";
       createTime_ = "";
-      frequency_ = "";
       hisCode_ = "";
     }
 
@@ -29276,6 +29333,10 @@ public final class ExternalTreatmentPlanOuterClass {
     @SuppressWarnings("serial")
     private volatile java.lang.Object code_ = "";
     /**
+     * <pre>
+     * 方案编码
+     * </pre>
+     *
      * <code>string code = 2;</code>
      * @return The code.
      */
@@ -29293,6 +29354,10 @@ public final class ExternalTreatmentPlanOuterClass {
       }
     }
     /**
+     * <pre>
+     * 方案编码
+     * </pre>
+     *
      * <code>string code = 2;</code>
      * @return The bytes for code.
      */
@@ -29315,6 +29380,10 @@ public final class ExternalTreatmentPlanOuterClass {
     @SuppressWarnings("serial")
     private volatile java.lang.Object name_ = "";
     /**
+     * <pre>
+     * 方案名称
+     * </pre>
+     *
      * <code>string name = 3;</code>
      * @return The name.
      */
@@ -29332,6 +29401,10 @@ public final class ExternalTreatmentPlanOuterClass {
       }
     }
     /**
+     * <pre>
+     * 方案名称
+     * </pre>
+     *
      * <code>string name = 3;</code>
      * @return The bytes for name.
      */
@@ -29354,6 +29427,10 @@ public final class ExternalTreatmentPlanOuterClass {
     @SuppressWarnings("serial")
     private volatile java.lang.Object execInfo_ = "";
     /**
+     * <pre>
+     * 执行操作步骤详情
+     * </pre>
+     *
      * <code>string exec_info = 4;</code>
      * @return The execInfo.
      */
@@ -29371,6 +29448,10 @@ public final class ExternalTreatmentPlanOuterClass {
       }
     }
     /**
+     * <pre>
+     * 执行操作步骤详情
+     * </pre>
+     *
      * <code>string exec_info = 4;</code>
      * @return The bytes for execInfo.
      */
@@ -29392,6 +29473,10 @@ public final class ExternalTreatmentPlanOuterClass {
     public static final int TOTAL_DURATION_FIELD_NUMBER = 5;
     private long totalDuration_ = 0L;
     /**
+     * <pre>
+     * 总时长
+     * </pre>
+     *
      * <code>int64 total_duration = 5;</code>
      * @return The totalDuration.
      */
@@ -29404,6 +29489,10 @@ public final class ExternalTreatmentPlanOuterClass {
     @SuppressWarnings("serial")
     private volatile java.lang.Object disease_ = "";
     /**
+     * <pre>
+     * 病名
+     * </pre>
+     *
      * <code>string disease = 6;</code>
      * @return The disease.
      */
@@ -29421,6 +29510,10 @@ public final class ExternalTreatmentPlanOuterClass {
       }
     }
     /**
+     * <pre>
+     * 病名
+     * </pre>
+     *
      * <code>string disease = 6;</code>
      * @return The bytes for disease.
      */
@@ -29443,6 +29536,10 @@ public final class ExternalTreatmentPlanOuterClass {
     @SuppressWarnings("serial")
     private volatile java.lang.Object creator_ = "";
     /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
      * <code>string creator = 7;</code>
      * @return The creator.
      */
@@ -29460,6 +29557,10 @@ public final class ExternalTreatmentPlanOuterClass {
       }
     }
     /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
      * <code>string creator = 7;</code>
      * @return The bytes for creator.
      */
@@ -29482,6 +29583,10 @@ public final class ExternalTreatmentPlanOuterClass {
     @SuppressWarnings("serial")
     private volatile java.lang.Object createTime_ = "";
     /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
      * <code>string create_time = 8;</code>
      * @return The createTime.
      */
@@ -29499,6 +29604,10 @@ public final class ExternalTreatmentPlanOuterClass {
       }
     }
     /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
      * <code>string create_time = 8;</code>
      * @return The bytes for createTime.
      */
@@ -29518,48 +29627,28 @@ public final class ExternalTreatmentPlanOuterClass {
     }
 
     public static final int FREQUENCY_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object frequency_ = "";
+    private long frequency_ = 0L;
     /**
-     * <code>string frequency = 9;</code>
+     * <pre>
+     * 总次数
+     * </pre>
+     *
+     * <code>int64 frequency = 9;</code>
      * @return The frequency.
      */
     @java.lang.Override
-    public java.lang.String getFrequency() {
-      java.lang.Object ref = frequency_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        frequency_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string frequency = 9;</code>
-     * @return The bytes for frequency.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getFrequencyBytes() {
-      java.lang.Object ref = frequency_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        frequency_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getFrequency() {
+      return frequency_;
     }
 
     public static final int HIS_CODE_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private volatile java.lang.Object hisCode_ = "";
     /**
+     * <pre>
+     * his编码
+     * </pre>
+     *
      * <code>string his_code = 10;</code>
      * @return The hisCode.
      */
@@ -29577,6 +29666,10 @@ public final class ExternalTreatmentPlanOuterClass {
       }
     }
     /**
+     * <pre>
+     * his编码
+     * </pre>
+     *
      * <code>string his_code = 10;</code>
      * @return The bytes for hisCode.
      */
@@ -29648,8 +29741,8 @@ public final class ExternalTreatmentPlanOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, createTime_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(frequency_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, frequency_);
+      if (frequency_ != 0L) {
+        output.writeInt64(9, frequency_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hisCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, hisCode_);
@@ -29692,8 +29785,9 @@ public final class ExternalTreatmentPlanOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, createTime_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(frequency_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, frequency_);
+      if (frequency_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(9, frequency_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hisCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, hisCode_);
@@ -29733,8 +29827,8 @@ public final class ExternalTreatmentPlanOuterClass {
           .equals(other.getCreator())) return false;
       if (!getCreateTime()
           .equals(other.getCreateTime())) return false;
-      if (!getFrequency()
-          .equals(other.getFrequency())) return false;
+      if (getFrequency()
+          != other.getFrequency()) return false;
       if (!getHisCode()
           .equals(other.getHisCode())) return false;
       if (getExternalTreatmentMedicalAdviceId()
@@ -29769,7 +29863,8 @@ public final class ExternalTreatmentPlanOuterClass {
       hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getCreateTime().hashCode();
       hash = (37 * hash) + FREQUENCY_FIELD_NUMBER;
-      hash = (53 * hash) + getFrequency().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getFrequency());
       hash = (37 * hash) + HIS_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getHisCode().hashCode();
       hash = (37 * hash) + EXTERNAL_TREATMENT_MEDICAL_ADVICE_ID_FIELD_NUMBER;
@@ -29914,7 +30009,7 @@ public final class ExternalTreatmentPlanOuterClass {
         disease_ = "";
         creator_ = "";
         createTime_ = "";
-        frequency_ = "";
+        frequency_ = 0L;
         hisCode_ = "";
         externalTreatmentMedicalAdviceId_ = 0L;
         return this;
@@ -30065,10 +30160,8 @@ public final class ExternalTreatmentPlanOuterClass {
           bitField0_ |= 0x00000080;
           onChanged();
         }
-        if (!other.getFrequency().isEmpty()) {
-          frequency_ = other.frequency_;
-          bitField0_ |= 0x00000100;
-          onChanged();
+        if (other.getFrequency() != 0L) {
+          setFrequency(other.getFrequency());
         }
         if (!other.getHisCode().isEmpty()) {
           hisCode_ = other.hisCode_;
@@ -30144,11 +30237,11 @@ public final class ExternalTreatmentPlanOuterClass {
                 bitField0_ |= 0x00000080;
                 break;
               } // case 66
-              case 74: {
-                frequency_ = input.readStringRequireUtf8();
+              case 72: {
+                frequency_ = input.readInt64();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 74
+              } // case 72
               case 82: {
                 hisCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000200;
@@ -30210,6 +30303,10 @@ public final class ExternalTreatmentPlanOuterClass {
 
       private java.lang.Object code_ = "";
       /**
+       * <pre>
+       * 方案编码
+       * </pre>
+       *
        * <code>string code = 2;</code>
        * @return The code.
        */
@@ -30226,6 +30323,10 @@ public final class ExternalTreatmentPlanOuterClass {
         }
       }
       /**
+       * <pre>
+       * 方案编码
+       * </pre>
+       *
        * <code>string code = 2;</code>
        * @return The bytes for code.
        */
@@ -30243,6 +30344,10 @@ public final class ExternalTreatmentPlanOuterClass {
         }
       }
       /**
+       * <pre>
+       * 方案编码
+       * </pre>
+       *
        * <code>string code = 2;</code>
        * @param value The code to set.
        * @return This builder for chaining.
@@ -30256,6 +30361,10 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
       /**
+       * <pre>
+       * 方案编码
+       * </pre>
+       *
        * <code>string code = 2;</code>
        * @return This builder for chaining.
        */
@@ -30266,6 +30375,10 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
       /**
+       * <pre>
+       * 方案编码
+       * </pre>
+       *
        * <code>string code = 2;</code>
        * @param value The bytes for code to set.
        * @return This builder for chaining.
@@ -30282,6 +30395,10 @@ public final class ExternalTreatmentPlanOuterClass {
 
       private java.lang.Object name_ = "";
       /**
+       * <pre>
+       * 方案名称
+       * </pre>
+       *
        * <code>string name = 3;</code>
        * @return The name.
        */
@@ -30298,6 +30415,10 @@ public final class ExternalTreatmentPlanOuterClass {
         }
       }
       /**
+       * <pre>
+       * 方案名称
+       * </pre>
+       *
        * <code>string name = 3;</code>
        * @return The bytes for name.
        */
@@ -30315,6 +30436,10 @@ public final class ExternalTreatmentPlanOuterClass {
         }
       }
       /**
+       * <pre>
+       * 方案名称
+       * </pre>
+       *
        * <code>string name = 3;</code>
        * @param value The name to set.
        * @return This builder for chaining.
@@ -30328,6 +30453,10 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
       /**
+       * <pre>
+       * 方案名称
+       * </pre>
+       *
        * <code>string name = 3;</code>
        * @return This builder for chaining.
        */
@@ -30338,6 +30467,10 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
       /**
+       * <pre>
+       * 方案名称
+       * </pre>
+       *
        * <code>string name = 3;</code>
        * @param value The bytes for name to set.
        * @return This builder for chaining.
@@ -30354,6 +30487,10 @@ public final class ExternalTreatmentPlanOuterClass {
 
       private java.lang.Object execInfo_ = "";
       /**
+       * <pre>
+       * 执行操作步骤详情
+       * </pre>
+       *
        * <code>string exec_info = 4;</code>
        * @return The execInfo.
        */
@@ -30370,6 +30507,10 @@ public final class ExternalTreatmentPlanOuterClass {
         }
       }
       /**
+       * <pre>
+       * 执行操作步骤详情
+       * </pre>
+       *
        * <code>string exec_info = 4;</code>
        * @return The bytes for execInfo.
        */
@@ -30387,6 +30528,10 @@ public final class ExternalTreatmentPlanOuterClass {
         }
       }
       /**
+       * <pre>
+       * 执行操作步骤详情
+       * </pre>
+       *
        * <code>string exec_info = 4;</code>
        * @param value The execInfo to set.
        * @return This builder for chaining.
@@ -30400,6 +30545,10 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
       /**
+       * <pre>
+       * 执行操作步骤详情
+       * </pre>
+       *
        * <code>string exec_info = 4;</code>
        * @return This builder for chaining.
        */
@@ -30410,6 +30559,10 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
       /**
+       * <pre>
+       * 执行操作步骤详情
+       * </pre>
+       *
        * <code>string exec_info = 4;</code>
        * @param value The bytes for execInfo to set.
        * @return This builder for chaining.
@@ -30426,6 +30579,10 @@ public final class ExternalTreatmentPlanOuterClass {
 
       private long totalDuration_ ;
       /**
+       * <pre>
+       * 总时长
+       * </pre>
+       *
        * <code>int64 total_duration = 5;</code>
        * @return The totalDuration.
        */
@@ -30434,6 +30591,10 @@ public final class ExternalTreatmentPlanOuterClass {
         return totalDuration_;
       }
       /**
+       * <pre>
+       * 总时长
+       * </pre>
+       *
        * <code>int64 total_duration = 5;</code>
        * @param value The totalDuration to set.
        * @return This builder for chaining.
@@ -30446,6 +30607,10 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
       /**
+       * <pre>
+       * 总时长
+       * </pre>
+       *
        * <code>int64 total_duration = 5;</code>
        * @return This builder for chaining.
        */
@@ -30458,6 +30623,10 @@ public final class ExternalTreatmentPlanOuterClass {
 
       private java.lang.Object disease_ = "";
       /**
+       * <pre>
+       * 病名
+       * </pre>
+       *
        * <code>string disease = 6;</code>
        * @return The disease.
        */
@@ -30474,6 +30643,10 @@ public final class ExternalTreatmentPlanOuterClass {
         }
       }
       /**
+       * <pre>
+       * 病名
+       * </pre>
+       *
        * <code>string disease = 6;</code>
        * @return The bytes for disease.
        */
@@ -30491,6 +30664,10 @@ public final class ExternalTreatmentPlanOuterClass {
         }
       }
       /**
+       * <pre>
+       * 病名
+       * </pre>
+       *
        * <code>string disease = 6;</code>
        * @param value The disease to set.
        * @return This builder for chaining.
@@ -30504,6 +30681,10 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
       /**
+       * <pre>
+       * 病名
+       * </pre>
+       *
        * <code>string disease = 6;</code>
        * @return This builder for chaining.
        */
@@ -30514,6 +30695,10 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
       /**
+       * <pre>
+       * 病名
+       * </pre>
+       *
        * <code>string disease = 6;</code>
        * @param value The bytes for disease to set.
        * @return This builder for chaining.
@@ -30530,6 +30715,10 @@ public final class ExternalTreatmentPlanOuterClass {
 
       private java.lang.Object creator_ = "";
       /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
        * <code>string creator = 7;</code>
        * @return The creator.
        */
@@ -30546,6 +30735,10 @@ public final class ExternalTreatmentPlanOuterClass {
         }
       }
       /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
        * <code>string creator = 7;</code>
        * @return The bytes for creator.
        */
@@ -30563,6 +30756,10 @@ public final class ExternalTreatmentPlanOuterClass {
         }
       }
       /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
        * <code>string creator = 7;</code>
        * @param value The creator to set.
        * @return This builder for chaining.
@@ -30576,6 +30773,10 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
       /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
        * <code>string creator = 7;</code>
        * @return This builder for chaining.
        */
@@ -30586,6 +30787,10 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
       /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
        * <code>string creator = 7;</code>
        * @param value The bytes for creator to set.
        * @return This builder for chaining.
@@ -30602,6 +30807,10 @@ public final class ExternalTreatmentPlanOuterClass {
 
       private java.lang.Object createTime_ = "";
       /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
        * <code>string create_time = 8;</code>
        * @return The createTime.
        */
@@ -30618,6 +30827,10 @@ public final class ExternalTreatmentPlanOuterClass {
         }
       }
       /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
        * <code>string create_time = 8;</code>
        * @return The bytes for createTime.
        */
@@ -30635,6 +30848,10 @@ public final class ExternalTreatmentPlanOuterClass {
         }
       }
       /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
        * <code>string create_time = 8;</code>
        * @param value The createTime to set.
        * @return This builder for chaining.
@@ -30648,6 +30865,10 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
       /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
        * <code>string create_time = 8;</code>
        * @return This builder for chaining.
        */
@@ -30658,6 +30879,10 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
       /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
        * <code>string create_time = 8;</code>
        * @param value The bytes for createTime to set.
        * @return This builder for chaining.
@@ -30672,80 +30897,56 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
 
-      private java.lang.Object frequency_ = "";
+      private long frequency_ ;
       /**
-       * <code>string frequency = 9;</code>
+       * <pre>
+       * 总次数
+       * </pre>
+       *
+       * <code>int64 frequency = 9;</code>
        * @return The frequency.
        */
-      public java.lang.String getFrequency() {
-        java.lang.Object ref = frequency_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          frequency_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getFrequency() {
+        return frequency_;
       }
       /**
-       * <code>string frequency = 9;</code>
-       * @return The bytes for frequency.
-       */
-      public com.google.protobuf.ByteString
-          getFrequencyBytes() {
-        java.lang.Object ref = frequency_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          frequency_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string frequency = 9;</code>
+       * <pre>
+       * 总次数
+       * </pre>
+       *
+       * <code>int64 frequency = 9;</code>
        * @param value The frequency to set.
        * @return This builder for chaining.
        */
-      public Builder setFrequency(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setFrequency(long value) {
+
         frequency_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>string frequency = 9;</code>
+       * <pre>
+       * 总次数
+       * </pre>
+       *
+       * <code>int64 frequency = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearFrequency() {
-        frequency_ = getDefaultInstance().getFrequency();
         bitField0_ = (bitField0_ & ~0x00000100);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string frequency = 9;</code>
-       * @param value The bytes for frequency to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFrequencyBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        frequency_ = value;
-        bitField0_ |= 0x00000100;
+        frequency_ = 0L;
         onChanged();
         return this;
       }
 
       private java.lang.Object hisCode_ = "";
       /**
+       * <pre>
+       * his编码
+       * </pre>
+       *
        * <code>string his_code = 10;</code>
        * @return The hisCode.
        */
@@ -30762,6 +30963,10 @@ public final class ExternalTreatmentPlanOuterClass {
         }
       }
       /**
+       * <pre>
+       * his编码
+       * </pre>
+       *
        * <code>string his_code = 10;</code>
        * @return The bytes for hisCode.
        */
@@ -30779,6 +30984,10 @@ public final class ExternalTreatmentPlanOuterClass {
         }
       }
       /**
+       * <pre>
+       * his编码
+       * </pre>
+       *
        * <code>string his_code = 10;</code>
        * @param value The hisCode to set.
        * @return This builder for chaining.
@@ -30792,6 +31001,10 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
       /**
+       * <pre>
+       * his编码
+       * </pre>
+       *
        * <code>string his_code = 10;</code>
        * @return This builder for chaining.
        */
@@ -30802,6 +31015,10 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
       /**
+       * <pre>
+       * his编码
+       * </pre>
+       *
        * <code>string his_code = 10;</code>
        * @param value The bytes for hisCode to set.
        * @return This builder for chaining.
@@ -31720,7 +31937,7 @@ public final class ExternalTreatmentPlanOuterClass {
       "code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\021\n\texec_info\030\004 " +
       "\001(\t\022\026\n\016total_duration\030\005 \001(\003\022\017\n\007disease\030\006" +
       " \001(\t\022\017\n\007creator\030\007 \001(\t\022\023\n\013create_time\030\010 \001" +
-      "(\t\022\021\n\tfrequency\030\t \001(\t\022\020\n\010his_code\030\n \001(\t\022" +
+      "(\t\022\021\n\tfrequency\030\t \001(\003\022\020\n\010his_code\030\n \001(\t\022" +
       ",\n$external_treatment_medical_advice_id\030" +
       "\013 \001(\003\")\n\024GetPlanByCodeRequest\022\021\n\tplan_co" +
       "de\030\001 \001(\t2\201\010\n\034ExternalTreatmentPlanServic" +

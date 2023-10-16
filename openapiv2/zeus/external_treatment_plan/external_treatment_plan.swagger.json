@@ -728,32 +728,42 @@
           "format": "int64"
         },
         "code": {
-          "type": "string"
+          "type": "string",
+          "title": "方案编码"
         },
         "name": {
-          "type": "string"
+          "type": "string",
+          "title": "方案名称"
         },
         "exec_info": {
-          "type": "string"
+          "type": "string",
+          "title": "执行操作步骤详情"
         },
         "total_duration": {
           "type": "string",
-          "format": "int64"
+          "format": "int64",
+          "title": "总时长"
         },
         "disease": {
-          "type": "string"
+          "type": "string",
+          "title": "病名"
         },
         "creator": {
-          "type": "string"
+          "type": "string",
+          "title": "创建人"
         },
         "create_time": {
-          "type": "string"
+          "type": "string",
+          "title": "创建时间"
         },
         "frequency": {
-          "type": "string"
+          "type": "string",
+          "format": "int64",
+          "title": "总次数"
         },
         "his_code": {
-          "type": "string"
+          "type": "string",
+          "title": "his编码"
         },
         "external_treatment_medical_advice_id": {
           "type": "string",

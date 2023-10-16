@@ -8935,18 +8935,23 @@
 		"external_treatment_planExternalTreatExecPlan": {
 			"properties": {
 				"code": {
+					"title": "方案编码",
 					"type": "string"
 				},
 				"create_time": {
+					"title": "创建时间",
 					"type": "string"
 				},
 				"creator": {
+					"title": "创建人",
 					"type": "string"
 				},
 				"disease": {
+					"title": "病名",
 					"type": "string"
 				},
 				"exec_info": {
+					"title": "执行操作步骤详情",
 					"type": "string"
 				},
 				"external_treatment_medical_advice_id": {
@@ -8955,9 +8960,12 @@
 					"type": "string"
 				},
 				"frequency": {
+					"format": "int64",
+					"title": "总次数",
 					"type": "string"
 				},
 				"his_code": {
+					"title": "his编码",
 					"type": "string"
 				},
 				"id": {
@@ -8965,10 +8973,12 @@
 					"type": "string"
 				},
 				"name": {
+					"title": "方案名称",
 					"type": "string"
 				},
 				"total_duration": {
 					"format": "int64",
+					"title": "总时长",
 					"type": "string"
 				}
 			},
