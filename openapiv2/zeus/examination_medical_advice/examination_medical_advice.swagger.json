@@ -17,36 +17,6 @@
   ],
   "paths": {
     "/v1/examination_medical_advice": {
-      "delete": {
-        "summary": "删除",
-        "operationId": "ExaminationMedicalAdviceService_Delete",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "type": "object",
-              "properties": {}
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "id",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          }
-        ],
-        "tags": [
-          "ExaminationMedicalAdviceService"
-        ]
-      },
       "post": {
         "summary": "创建/更新",
         "operationId": "ExaminationMedicalAdviceService_CreateUpdate",
@@ -54,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/examination_medical_adviceCreateUpdateResponse"
+              "$ref": "#/definitions/examination_medical_adviceCreateResponse"
             }
           },
           "default": {
@@ -70,7 +40,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/examination_medical_adviceCreateUpdateRequest"
+              "$ref": "#/definitions/examination_medical_adviceCreateRequest"
             }
           }
         ],
@@ -81,7 +51,7 @@
     }
   },
   "definitions": {
-    "examination_medical_adviceCreateUpdateRequest": {
+    "examination_medical_adviceCreateRequest": {
       "type": "object",
       "properties": {
         "medical_record_id": {
@@ -98,7 +68,7 @@
         }
       }
     },
-    "examination_medical_adviceCreateUpdateResponse": {
+    "examination_medical_adviceCreateResponse": {
       "type": "object",
       "properties": {
         "items": {

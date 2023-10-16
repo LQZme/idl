@@ -12,7 +12,6 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
-	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -25,9 +24,7 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExaminationMedicalAdviceServiceClient interface {
 	// 创建/更新
-	CreateUpdate(ctx context.Context, in *examination_medical_advice.CreateUpdateRequest, opts ...grpc.CallOption) (*examination_medical_advice.CreateUpdateResponse, error)
-	// 删除
-	Delete(ctx context.Context, in *examination_medical_advice.DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	CreateUpdate(ctx context.Context, in *examination_medical_advice.CreateRequest, opts ...grpc.CallOption) (*examination_medical_advice.CreateResponse, error)
 }
 
 type examinationMedicalAdviceServiceClient struct {
@@ -38,18 +35,9 @@ func NewExaminationMedicalAdviceServiceClient(cc grpc.ClientConnInterface) Exami
 	return &examinationMedicalAdviceServiceClient{cc}
 }
 
-func (c *examinationMedicalAdviceServiceClient) CreateUpdate(ctx context.Context, in *examination_medical_advice.CreateUpdateRequest, opts ...grpc.CallOption) (*examination_medical_advice.CreateUpdateResponse, error) {
-	out := new(examination_medical_advice.CreateUpdateResponse)
+func (c *examinationMedicalAdviceServiceClient) CreateUpdate(ctx context.Context, in *examination_medical_advice.CreateRequest, opts ...grpc.CallOption) (*examination_medical_advice.CreateResponse, error) {
+	out := new(examination_medical_advice.CreateResponse)
 	err := c.cc.Invoke(ctx, "/zeus.examination_medical_advice.ExaminationMedicalAdviceService/CreateUpdate", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *examinationMedicalAdviceServiceClient) Delete(ctx context.Context, in *examination_medical_advice.DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/zeus.examination_medical_advice.ExaminationMedicalAdviceService/Delete", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -61,9 +49,7 @@ func (c *examinationMedicalAdviceServiceClient) Delete(ctx context.Context, in *
 // for forward compatibility
 type ExaminationMedicalAdviceServiceServer interface {
 	// 创建/更新
-	CreateUpdate(context.Context, *examination_medical_advice.CreateUpdateRequest) (*examination_medical_advice.CreateUpdateResponse, error)
-	// 删除
-	Delete(context.Context, *examination_medical_advice.DeleteRequest) (*emptypb.Empty, error)
+	CreateUpdate(context.Context, *examination_medical_advice.CreateRequest) (*examination_medical_advice.CreateResponse, error)
 	mustEmbedUnimplementedExaminationMedicalAdviceServiceServer()
 }
 
@@ -71,11 +57,8 @@ type ExaminationMedicalAdviceServiceServer interface {
 type UnimplementedExaminationMedicalAdviceServiceServer struct {
 }
 
-func (UnimplementedExaminationMedicalAdviceServiceServer) CreateUpdate(context.Context, *examination_medical_advice.CreateUpdateRequest) (*examination_medical_advice.CreateUpdateResponse, error) {
+func (UnimplementedExaminationMedicalAdviceServiceServer) CreateUpdate(context.Context, *examination_medical_advice.CreateRequest) (*examination_medical_advice.CreateResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
-}
-func (UnimplementedExaminationMedicalAdviceServiceServer) Delete(context.Context, *examination_medical_advice.DeleteRequest) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method Delete not implemented")
 }
 func (UnimplementedExaminationMedicalAdviceServiceServer) mustEmbedUnimplementedExaminationMedicalAdviceServiceServer() {
 }
@@ -92,7 +75,7 @@ func RegisterExaminationMedicalAdviceServiceServer(s grpc.ServiceRegistrar, srv 
 }
 
 func _ExaminationMedicalAdviceService_CreateUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(examination_medical_advice.CreateUpdateRequest)
+	in := new(examination_medical_advice.CreateRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -104,25 +87,7 @@ func _ExaminationMedicalAdviceService_CreateUpdate_Handler(srv interface{}, ctx 
 		FullMethod: "/zeus.examination_medical_advice.ExaminationMedicalAdviceService/CreateUpdate",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExaminationMedicalAdviceServiceServer).CreateUpdate(ctx, req.(*examination_medical_advice.CreateUpdateRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _ExaminationMedicalAdviceService_Delete_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(examination_medical_advice.DeleteRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(ExaminationMedicalAdviceServiceServer).Delete(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/zeus.examination_medical_advice.ExaminationMedicalAdviceService/Delete",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExaminationMedicalAdviceServiceServer).Delete(ctx, req.(*examination_medical_advice.DeleteRequest))
+		return srv.(ExaminationMedicalAdviceServiceServer).CreateUpdate(ctx, req.(*examination_medical_advice.CreateRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -137,10 +102,6 @@ var ExaminationMedicalAdviceService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "CreateUpdate",
 			Handler:    _ExaminationMedicalAdviceService_CreateUpdate_Handler,
-		},
-		{
-			MethodName: "Delete",
-			Handler:    _ExaminationMedicalAdviceService_Delete_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

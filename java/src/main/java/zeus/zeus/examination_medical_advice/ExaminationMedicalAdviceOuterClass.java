@@ -28,19 +28,16 @@ public final class ExaminationMedicalAdviceOuterClass {
       "tion_medical_advice\032\033google/protobuf/emp" +
       "ty.proto\032\034google/api/annotations.proto\032B" +
       "apollo/examination_medical_advice/examin" +
-      "ation_medical_advice.proto2\312\002\n\037Examinati" +
-      "onMedicalAdviceService\022\252\001\n\014CreateUpdate\022" +
-      "6.apollo.examination_medical_advice.Crea" +
-      "teUpdateRequest\0327.apollo.examination_med" +
-      "ical_advice.CreateUpdateResponse\")\202\323\344\223\002#" +
-      "\"\036/v1/examination_medical_advice:\001*\022z\n\006D" +
-      "elete\0220.apollo.examination_medical_advic" +
-      "e.DeleteRequest\032\026.google.protobuf.Empty\"" +
-      "&\202\323\344\223\002 *\036/v1/examination_medical_adviceB" +
-      "\210\001\n\037zeus.examination_medical_adviceB\"Exa" +
-      "minationMedicalAdviceOuterClassZAgitlab." +
-      "yzygs.com/physician/idl/go/zeus/examinat" +
-      "ion_medical_adviceb\006proto3"
+      "ation_medical_advice.proto2\302\001\n\037Examinati" +
+      "onMedicalAdviceService\022\236\001\n\014CreateUpdate\022" +
+      "0.apollo.examination_medical_advice.Crea" +
+      "teRequest\0321.apollo.examination_medical_a" +
+      "dvice.CreateResponse\")\202\323\344\223\002#\"\036/v1/examin" +
+      "ation_medical_advice:\001*B\210\001\n\037zeus.examina" +
+      "tion_medical_adviceB\"ExaminationMedicalA" +
+      "dviceOuterClassZAgitlab.yzygs.com/physic" +
+      "ian/idl/go/zeus/examination_medical_advi" +
+      "ceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
