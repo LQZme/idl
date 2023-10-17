@@ -40,7 +40,7 @@ message GetRequest{
 message GetResponse{
   InfraredMedicalReport report = 1;//报告主体
   CheckRecordVo check_record = 2;//检查记录
-  repeated TInfraredCheck check_info = 33;//检查信息
+  repeated InfraredCheckResponse check_info = 3;//检查信息
 }
 
 //报告主体

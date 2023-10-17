@@ -682,22 +682,22 @@ var _ interface {
 	ErrorName() string
 } = CreateTInfraredCheckResponseValidationError{}
 
-// Validate checks the field values on TInfraredCheck with the rules defined in
-// the proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *TInfraredCheck) Validate() error {
+// Validate checks the field values on InfraredCheckResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *InfraredCheckResponse) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on TInfraredCheck with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in TInfraredCheckMultiError,
-// or nil if none found.
-func (m *TInfraredCheck) ValidateAll() error {
+// ValidateAll checks the field values on InfraredCheckResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// InfraredCheckResponseMultiError, or nil if none found.
+func (m *InfraredCheckResponse) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *TInfraredCheck) validate(all bool) error {
+func (m *InfraredCheckResponse) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -706,9 +706,7 @@ func (m *TInfraredCheck) validate(all bool) error {
 
 	// no validation rules for Id
 
-	// no validation rules for PatientId
-
-	// no validation rules for CheckId
+	// no validation rules for MsgId
 
 	// no validation rules for TemperaturesUrl
 
@@ -724,22 +722,62 @@ func (m *TInfraredCheck) validate(all bool) error {
 
 	// no validation rules for PositionName
 
-	// no validation rules for CheckType
+	// no validation rules for CreateTime
+
+	// no validation rules for TemperatureCoefficient
+
+	// no validation rules for UniqueId
+
+	// no validation rules for AcquisitionTime
+
+	for idx, item := range m.GetEnvironParams() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, InfraredCheckResponseValidationError{
+						field:  fmt.Sprintf("EnvironParams[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, InfraredCheckResponseValidationError{
+						field:  fmt.Sprintf("EnvironParams[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return InfraredCheckResponseValidationError{
+					field:  fmt.Sprintf("EnvironParams[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
 
 	if len(errors) > 0 {
-		return TInfraredCheckMultiError(errors)
+		return InfraredCheckResponseMultiError(errors)
 	}
 
 	return nil
 }
 
-// TInfraredCheckMultiError is an error wrapping multiple validation errors
-// returned by TInfraredCheck.ValidateAll() if the designated constraints
-// aren't met.
-type TInfraredCheckMultiError []error
+// InfraredCheckResponseMultiError is an error wrapping multiple validation
+// errors returned by InfraredCheckResponse.ValidateAll() if the designated
+// constraints aren't met.
+type InfraredCheckResponseMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m TInfraredCheckMultiError) Error() string {
+func (m InfraredCheckResponseMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -748,11 +786,11 @@ func (m TInfraredCheckMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m TInfraredCheckMultiError) AllErrors() []error { return m }
+func (m InfraredCheckResponseMultiError) AllErrors() []error { return m }
 
-// TInfraredCheckValidationError is the validation error returned by
-// TInfraredCheck.Validate if the designated constraints aren't met.
-type TInfraredCheckValidationError struct {
+// InfraredCheckResponseValidationError is the validation error returned by
+// InfraredCheckResponse.Validate if the designated constraints aren't met.
+type InfraredCheckResponseValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -760,22 +798,24 @@ type TInfraredCheckValidationError struct {
 }
 
 // Field function returns field value.
-func (e TInfraredCheckValidationError) Field() string { return e.field }
+func (e InfraredCheckResponseValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e TInfraredCheckValidationError) Reason() string { return e.reason }
+func (e InfraredCheckResponseValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e TInfraredCheckValidationError) Cause() error { return e.cause }
+func (e InfraredCheckResponseValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e TInfraredCheckValidationError) Key() bool { return e.key }
+func (e InfraredCheckResponseValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e TInfraredCheckValidationError) ErrorName() string { return "TInfraredCheckValidationError" }
+func (e InfraredCheckResponseValidationError) ErrorName() string {
+	return "InfraredCheckResponseValidationError"
+}
 
 // Error satisfies the builtin error interface
-func (e TInfraredCheckValidationError) Error() string {
+func (e InfraredCheckResponseValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -787,14 +827,14 @@ func (e TInfraredCheckValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sTInfraredCheck.%s: %s%s",
+		"invalid %sInfraredCheckResponse.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = TInfraredCheckValidationError{}
+var _ error = InfraredCheckResponseValidationError{}
 
 var _ interface {
 	Field() string
@@ -802,7 +842,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = TInfraredCheckValidationError{}
+} = InfraredCheckResponseValidationError{}
 
 // Validate checks the field values on ListInfraredCheckResponse with the rules
 // defined in the proto definition for this message. If any rules are
@@ -826,7 +866,7 @@ func (m *ListInfraredCheckResponse) validate(all bool) error {
 
 	var errors []error
 
-	for idx, item := range m.GetItems() {
+	for idx, item := range m.GetInfraredCheckResponses() {
 		_, _ = idx, item
 
 		if all {
@@ -834,7 +874,7 @@ func (m *ListInfraredCheckResponse) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, ListInfraredCheckResponseValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
+						field:  fmt.Sprintf("InfraredCheckResponses[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -842,7 +882,7 @@ func (m *ListInfraredCheckResponse) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, ListInfraredCheckResponseValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
+						field:  fmt.Sprintf("InfraredCheckResponses[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -851,7 +891,7 @@ func (m *ListInfraredCheckResponse) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return ListInfraredCheckResponseValidationError{
-					field:  fmt.Sprintf("Items[%v]", idx),
+					field:  fmt.Sprintf("InfraredCheckResponses[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}

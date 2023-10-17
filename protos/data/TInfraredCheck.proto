@@ -121,38 +121,42 @@ message CheckRecordVo {
 
 message CreateTInfraredCheckResponse {
   //添加结果
-  int32 result = 1;
+  string result = 1;
 }
 
-message TInfraredCheck {
+message InfraredCheckResponse {
   //id  返回为空
   int64 id = 1;
-  // 患者id
-  string patientId = 2;
-  // 检查id
-  string checkId = 3;
+  //消息id
+  string msgId = 2;
   //温度数组文件路径
-  string temperaturesUrl = 4;
+  string temperaturesUrl = 3;
   //灰度数组文件路径
-  string grayscaleUrl = 5;
+  string grayscaleUrl = 4;
   //灰度生成图像
-  string imageUrl = 6;
+  string imageUrl = 5;
   //图像宽度px
-  int64 imageWidth = 7;
+  int64 imageWidth = 6;
   //图像高度px
-  int64 imageHeight = 8 ;
+  int64 imageHeight = 7;
   //体位类型
-  string positionType = 9;
+  string positionType = 8;
   //体位名称
-  string positionName = 10;
-  // 检查类型
-  string checkType = 11;
+  string positionName = 9;
+  //创建时间
+  string createTime = 10;
+  //温度系数
+  int64 temperatureCoefficient = 11;
+  //生成唯一id做幂等
+  string uniqueId = 12;
+  //采集时间 非必传，如果不传值默认为请求时间
+  string acquisitionTime = 13;
+  //环境参数数据
+  repeated EnvironParamRequest environParams = 14;
 }
 
-
 message ListInfraredCheckResponse {
-  //list
-  repeated TInfraredCheck items = 1;
+  repeated InfraredCheckResponse infraredCheckResponses = 1;
 }
 
 message InfraredCheckFinishRequest {
@@ -160,5 +164,5 @@ message InfraredCheckFinishRequest {
 }
 
 message InfraredCheckFinishResponse {
-  int32 result = 1;
+  string result = 1;
 }

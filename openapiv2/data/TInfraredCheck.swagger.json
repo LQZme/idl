@@ -272,8 +272,7 @@
       "type": "object",
       "properties": {
         "result": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "添加结果"
         }
       }
@@ -317,25 +316,11 @@
       "type": "object",
       "properties": {
         "result": {
-          "type": "integer",
-          "format": "int32"
+          "type": "string"
         }
       }
     },
-    "medicalListInfraredCheckResponse": {
-      "type": "object",
-      "properties": {
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/medicalTInfraredCheck"
-          },
-          "title": "list"
-        }
-      }
-    },
-    "medicalTInfraredCheck": {
+    "medicalInfraredCheckResponse": {
       "type": "object",
       "properties": {
         "id": {
@@ -343,13 +328,9 @@
           "format": "int64",
           "title": "id  返回为空"
         },
-        "patientId": {
+        "msgId": {
           "type": "string",
-          "title": "患者id"
-        },
-        "checkId": {
-          "type": "string",
-          "title": "检查id"
+          "title": "消息id"
         },
         "temperaturesUrl": {
           "type": "string",
@@ -381,9 +362,42 @@
           "type": "string",
           "title": "体位名称"
         },
-        "checkType": {
+        "createTime": {
           "type": "string",
-          "title": "检查类型"
+          "title": "创建时间"
+        },
+        "temperatureCoefficient": {
+          "type": "string",
+          "format": "int64",
+          "title": "温度系数"
+        },
+        "uniqueId": {
+          "type": "string",
+          "title": "生成唯一id做幂等"
+        },
+        "acquisitionTime": {
+          "type": "string",
+          "title": "采集时间 非必传，如果不传值默认为请求时间"
+        },
+        "environParams": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalEnvironParamRequest"
+          },
+          "title": "环境参数数据"
+        }
+      }
+    },
+    "medicalListInfraredCheckResponse": {
+      "type": "object",
+      "properties": {
+        "infraredCheckResponses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalInfraredCheckResponse"
+          }
         }
       }
     },
