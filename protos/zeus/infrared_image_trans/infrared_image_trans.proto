@@ -21,7 +21,7 @@ service InfraredImageTransService {
 
 message TransOneRequest{
   string check_id = 1;//检查id
-  data.medical.TInfraredCheck item = 2;//检查条目
+  data.medical.InfraredCheckResponse item = 2;//检查条目
 }
 
 message TransOneResponse{
