@@ -24,14 +24,18 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExternalTreatmentPlanServiceClient interface {
-	// 创建/更新推拿外治方案
+	// 创建/更新古法经络按摩外治方案
 	CreateUpdateMassagePlan(ctx context.Context, in *external_treatment_plan.MassageTreat, opts ...grpc.CallOption) (*external_treatment_plan.MassageTreat, error)
-	// 创建/更新罐外治方案
+	// 创建/更新纳米国瓷能量罐外治方案
 	CreateUpdatePotPlan(ctx context.Context, in *external_treatment_plan.PotTreat, opts ...grpc.CallOption) (*external_treatment_plan.PotTreat, error)
-	// 创建/更新灸外治方案
+	// 创建/更新智能红外光灸外治方案
 	CreateUpdateMoxibustionPlan(ctx context.Context, in *external_treatment_plan.MoxibustionTreat, opts ...grpc.CallOption) (*external_treatment_plan.MoxibustionTreat, error)
 	// 创建/更新自定义/30病30症方案
 	CreateUpdate(ctx context.Context, in *external_treatment_plan.ExternalTreat, opts ...grpc.CallOption) (*external_treatment_plan.ExternalTreat, error)
+	// 创建/更新九象特色体质调理外治方案
+	CreateUpdatePhysicalPlan(ctx context.Context, in *external_treatment_plan.PhysicalTreat, opts ...grpc.CallOption) (*external_treatment_plan.PhysicalTreat, error)
+	// 创建/更新自然拍打法外治方案
+	CreateUpdatePatPlan(ctx context.Context, in *external_treatment_plan.PatTreat, opts ...grpc.CallOption) (*external_treatment_plan.PatTreat, error)
 	// 根据方案编码获取方案详情
 	GetByCode(ctx context.Context, in *external_treatment_plan.GetPlanByCodeRequest, opts ...grpc.CallOption) (*external_treatment_plan.GetPlanResponse, error)
 	// 获取方案列表
@@ -86,6 +90,24 @@ func (c *externalTreatmentPlanServiceClient) CreateUpdate(ctx context.Context, i
 	return out, nil
 }
 
+func (c *externalTreatmentPlanServiceClient) CreateUpdatePhysicalPlan(ctx context.Context, in *external_treatment_plan.PhysicalTreat, opts ...grpc.CallOption) (*external_treatment_plan.PhysicalTreat, error) {
+	out := new(external_treatment_plan.PhysicalTreat)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdatePhysicalPlan", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *externalTreatmentPlanServiceClient) CreateUpdatePatPlan(ctx context.Context, in *external_treatment_plan.PatTreat, opts ...grpc.CallOption) (*external_treatment_plan.PatTreat, error) {
+	out := new(external_treatment_plan.PatTreat)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdatePatPlan", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *externalTreatmentPlanServiceClient) GetByCode(ctx context.Context, in *external_treatment_plan.GetPlanByCodeRequest, opts ...grpc.CallOption) (*external_treatment_plan.GetPlanResponse, error) {
 	out := new(external_treatment_plan.GetPlanResponse)
 	err := c.cc.Invoke(ctx, "/zeus.external_treatment_plan.ExternalTreatmentPlanService/GetByCode", in, out, opts...)
@@ -126,14 +148,18 @@ func (c *externalTreatmentPlanServiceClient) ChangeStatus(ctx context.Context, i
 // All implementations must embed UnimplementedExternalTreatmentPlanServiceServer
 // for forward compatibility
 type ExternalTreatmentPlanServiceServer interface {
-	// 创建/更新推拿外治方案
+	// 创建/更新古法经络按摩外治方案
 	CreateUpdateMassagePlan(context.Context, *external_treatment_plan.MassageTreat) (*external_treatment_plan.MassageTreat, error)
-	// 创建/更新罐外治方案
+	// 创建/更新纳米国瓷能量罐外治方案
 	CreateUpdatePotPlan(context.Context, *external_treatment_plan.PotTreat) (*external_treatment_plan.PotTreat, error)
-	// 创建/更新灸外治方案
+	// 创建/更新智能红外光灸外治方案
 	CreateUpdateMoxibustionPlan(context.Context, *external_treatment_plan.MoxibustionTreat) (*external_treatment_plan.MoxibustionTreat, error)
 	// 创建/更新自定义/30病30症方案
 	CreateUpdate(context.Context, *external_treatment_plan.ExternalTreat) (*external_treatment_plan.ExternalTreat, error)
+	// 创建/更新九象特色体质调理外治方案
+	CreateUpdatePhysicalPlan(context.Context, *external_treatment_plan.PhysicalTreat) (*external_treatment_plan.PhysicalTreat, error)
+	// 创建/更新自然拍打法外治方案
+	CreateUpdatePatPlan(context.Context, *external_treatment_plan.PatTreat) (*external_treatment_plan.PatTreat, error)
 	// 根据方案编码获取方案详情
 	GetByCode(context.Context, *external_treatment_plan.GetPlanByCodeRequest) (*external_treatment_plan.GetPlanResponse, error)
 	// 获取方案列表
@@ -160,6 +186,12 @@ func (UnimplementedExternalTreatmentPlanServiceServer) CreateUpdateMoxibustionPl
 }
 func (UnimplementedExternalTreatmentPlanServiceServer) CreateUpdate(context.Context, *external_treatment_plan.ExternalTreat) (*external_treatment_plan.ExternalTreat, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
+}
+func (UnimplementedExternalTreatmentPlanServiceServer) CreateUpdatePhysicalPlan(context.Context, *external_treatment_plan.PhysicalTreat) (*external_treatment_plan.PhysicalTreat, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdatePhysicalPlan not implemented")
+}
+func (UnimplementedExternalTreatmentPlanServiceServer) CreateUpdatePatPlan(context.Context, *external_treatment_plan.PatTreat) (*external_treatment_plan.PatTreat, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdatePatPlan not implemented")
 }
 func (UnimplementedExternalTreatmentPlanServiceServer) GetByCode(context.Context, *external_treatment_plan.GetPlanByCodeRequest) (*external_treatment_plan.GetPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetByCode not implemented")
@@ -259,6 +291,42 @@ func _ExternalTreatmentPlanService_CreateUpdate_Handler(srv interface{}, ctx con
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExternalTreatmentPlanService_CreateUpdatePhysicalPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(external_treatment_plan.PhysicalTreat)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdatePhysicalPlan(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdatePhysicalPlan",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdatePhysicalPlan(ctx, req.(*external_treatment_plan.PhysicalTreat))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ExternalTreatmentPlanService_CreateUpdatePatPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(external_treatment_plan.PatTreat)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdatePatPlan(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdatePatPlan",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdatePatPlan(ctx, req.(*external_treatment_plan.PatTreat))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _ExternalTreatmentPlanService_GetByCode_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(external_treatment_plan.GetPlanByCodeRequest)
 	if err := dec(in); err != nil {
@@ -353,6 +421,14 @@ var ExternalTreatmentPlanService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "CreateUpdate",
 			Handler:    _ExternalTreatmentPlanService_CreateUpdate_Handler,
+		},
+		{
+			MethodName: "CreateUpdatePhysicalPlan",
+			Handler:    _ExternalTreatmentPlanService_CreateUpdatePhysicalPlan_Handler,
+		},
+		{
+			MethodName: "CreateUpdatePatPlan",
+			Handler:    _ExternalTreatmentPlanService_CreateUpdatePatPlan_Handler,
 		},
 		{
 			MethodName: "GetByCode",

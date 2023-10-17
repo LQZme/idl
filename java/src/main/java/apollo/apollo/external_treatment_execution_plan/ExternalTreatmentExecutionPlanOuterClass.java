@@ -18380,7 +18380,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
 
     /**
      * <pre>
-     * 推拿操作列表
+     * 古法经络按摩操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -18389,7 +18389,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         getMassageStepsList();
     /**
      * <pre>
-     * 推拿操作列表
+     * 古法经络按摩操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -18397,7 +18397,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest getMassageSteps(int index);
     /**
      * <pre>
-     * 推拿操作列表
+     * 古法经络按摩操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -18405,7 +18405,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     int getMassageStepsCount();
     /**
      * <pre>
-     * 推拿操作列表
+     * 古法经络按摩操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -18414,7 +18414,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         getMassageStepsOrBuilderList();
     /**
      * <pre>
-     * 推拿操作列表
+     * 古法经络按摩操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -18424,7 +18424,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
 
     /**
      * <pre>
-     * 罐操作列表
+     * 纳米国瓷能量罐操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -18433,7 +18433,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         getPotStepsList();
     /**
      * <pre>
-     * 罐操作列表
+     * 纳米国瓷能量罐操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -18441,7 +18441,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest getPotSteps(int index);
     /**
      * <pre>
-     * 罐操作列表
+     * 纳米国瓷能量罐操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -18449,7 +18449,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     int getPotStepsCount();
     /**
      * <pre>
-     * 罐操作列表
+     * 纳米国瓷能量罐操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -18458,7 +18458,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         getPotStepsOrBuilderList();
     /**
      * <pre>
-     * 罐操作列表
+     * 纳米国瓷能量罐操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -18468,7 +18468,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
 
     /**
      * <pre>
-     * 灸操作列表
+     * 智能红外光灸操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -18477,7 +18477,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         getMoxibustionStepsList();
     /**
      * <pre>
-     * 灸操作列表
+     * 智能红外光灸操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -18485,7 +18485,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep getMoxibustionSteps(int index);
     /**
      * <pre>
-     * 灸操作列表
+     * 智能红外光灸操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -18493,7 +18493,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     int getMoxibustionStepsCount();
     /**
      * <pre>
-     * 灸操作列表
+     * 智能红外光灸操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -18502,12 +18502,100 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         getMoxibustionStepsOrBuilderList();
     /**
      * <pre>
-     * 灸操作列表
+     * 智能红外光灸操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
      */
     apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStepOrBuilder getMoxibustionStepsOrBuilder(
+        int index);
+
+    /**
+     * <pre>
+     * 九象特色体质调理操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+     */
+    java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep> 
+        getPhysicalStepsList();
+    /**
+     * <pre>
+     * 九象特色体质调理操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+     */
+    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep getPhysicalSteps(int index);
+    /**
+     * <pre>
+     * 九象特色体质调理操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+     */
+    int getPhysicalStepsCount();
+    /**
+     * <pre>
+     * 九象特色体质调理操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+     */
+    java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStepOrBuilder> 
+        getPhysicalStepsOrBuilderList();
+    /**
+     * <pre>
+     * 九象特色体质调理操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+     */
+    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStepOrBuilder getPhysicalStepsOrBuilder(
+        int index);
+
+    /**
+     * <pre>
+     * 自然拍打法操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+     */
+    java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep> 
+        getPatStepsList();
+    /**
+     * <pre>
+     * 自然拍打法操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+     */
+    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep getPatSteps(int index);
+    /**
+     * <pre>
+     * 自然拍打法操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+     */
+    int getPatStepsCount();
+    /**
+     * <pre>
+     * 自然拍打法操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+     */
+    java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStepOrBuilder> 
+        getPatStepsOrBuilderList();
+    /**
+     * <pre>
+     * 自然拍打法操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+     */
+    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStepOrBuilder getPatStepsOrBuilder(
         int index);
   }
   /**
@@ -18551,6 +18639,8 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       massageSteps_ = java.util.Collections.emptyList();
       potSteps_ = java.util.Collections.emptyList();
       moxibustionSteps_ = java.util.Collections.emptyList();
+      physicalSteps_ = java.util.Collections.emptyList();
+      patSteps_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -19868,7 +19958,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageStepRequest> massageSteps_;
     /**
      * <pre>
-     * 推拿操作列表
+     * 古法经络按摩操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -19879,7 +19969,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     }
     /**
      * <pre>
-     * 推拿操作列表
+     * 古法经络按摩操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -19891,7 +19981,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     }
     /**
      * <pre>
-     * 推拿操作列表
+     * 古法经络按摩操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -19902,7 +19992,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     }
     /**
      * <pre>
-     * 推拿操作列表
+     * 古法经络按摩操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -19913,7 +20003,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     }
     /**
      * <pre>
-     * 推拿操作列表
+     * 古法经络按摩操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -19929,7 +20019,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotStepRequest> potSteps_;
     /**
      * <pre>
-     * 罐操作列表
+     * 纳米国瓷能量罐操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -19940,7 +20030,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     }
     /**
      * <pre>
-     * 罐操作列表
+     * 纳米国瓷能量罐操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -19952,7 +20042,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     }
     /**
      * <pre>
-     * 罐操作列表
+     * 纳米国瓷能量罐操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -19963,7 +20053,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     }
     /**
      * <pre>
-     * 罐操作列表
+     * 纳米国瓷能量罐操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -19974,7 +20064,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     }
     /**
      * <pre>
-     * 罐操作列表
+     * 纳米国瓷能量罐操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -19990,7 +20080,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStep> moxibustionSteps_;
     /**
      * <pre>
-     * 灸操作列表
+     * 智能红外光灸操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -20001,7 +20091,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     }
     /**
      * <pre>
-     * 灸操作列表
+     * 智能红外光灸操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -20013,7 +20103,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     }
     /**
      * <pre>
-     * 灸操作列表
+     * 智能红外光灸操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -20024,7 +20114,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     }
     /**
      * <pre>
-     * 灸操作列表
+     * 智能红外光灸操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -20035,7 +20125,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     }
     /**
      * <pre>
-     * 灸操作列表
+     * 智能红外光灸操作列表
      * </pre>
      *
      * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -20044,6 +20134,128 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionStepOrBuilder getMoxibustionStepsOrBuilder(
         int index) {
       return moxibustionSteps_.get(index);
+    }
+
+    public static final int PHYSICAL_STEPS_FIELD_NUMBER = 46;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep> physicalSteps_;
+    /**
+     * <pre>
+     * 九象特色体质调理操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep> getPhysicalStepsList() {
+      return physicalSteps_;
+    }
+    /**
+     * <pre>
+     * 九象特色体质调理操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStepOrBuilder> 
+        getPhysicalStepsOrBuilderList() {
+      return physicalSteps_;
+    }
+    /**
+     * <pre>
+     * 九象特色体质调理操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+     */
+    @java.lang.Override
+    public int getPhysicalStepsCount() {
+      return physicalSteps_.size();
+    }
+    /**
+     * <pre>
+     * 九象特色体质调理操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+     */
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep getPhysicalSteps(int index) {
+      return physicalSteps_.get(index);
+    }
+    /**
+     * <pre>
+     * 九象特色体质调理操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+     */
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStepOrBuilder getPhysicalStepsOrBuilder(
+        int index) {
+      return physicalSteps_.get(index);
+    }
+
+    public static final int PAT_STEPS_FIELD_NUMBER = 47;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep> patSteps_;
+    /**
+     * <pre>
+     * 自然拍打法操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep> getPatStepsList() {
+      return patSteps_;
+    }
+    /**
+     * <pre>
+     * 自然拍打法操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStepOrBuilder> 
+        getPatStepsOrBuilderList() {
+      return patSteps_;
+    }
+    /**
+     * <pre>
+     * 自然拍打法操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+     */
+    @java.lang.Override
+    public int getPatStepsCount() {
+      return patSteps_.size();
+    }
+    /**
+     * <pre>
+     * 自然拍打法操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+     */
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep getPatSteps(int index) {
+      return patSteps_.get(index);
+    }
+    /**
+     * <pre>
+     * 自然拍打法操作列表
+     * </pre>
+     *
+     * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+     */
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStepOrBuilder getPatStepsOrBuilder(
+        int index) {
+      return patSteps_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -20164,6 +20376,12 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       for (int i = 0; i < moxibustionSteps_.size(); i++) {
         output.writeMessage(45, moxibustionSteps_.get(i));
+      }
+      for (int i = 0; i < physicalSteps_.size(); i++) {
+        output.writeMessage(46, physicalSteps_.get(i));
+      }
+      for (int i = 0; i < patSteps_.size(); i++) {
+        output.writeMessage(47, patSteps_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -20290,6 +20508,14 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(45, moxibustionSteps_.get(i));
       }
+      for (int i = 0; i < physicalSteps_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(46, physicalSteps_.get(i));
+      }
+      for (int i = 0; i < patSteps_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(47, patSteps_.get(i));
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -20375,6 +20601,10 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           .equals(other.getPotStepsList())) return false;
       if (!getMoxibustionStepsList()
           .equals(other.getMoxibustionStepsList())) return false;
+      if (!getPhysicalStepsList()
+          .equals(other.getPhysicalStepsList())) return false;
+      if (!getPatStepsList()
+          .equals(other.getPatStepsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -20470,6 +20700,14 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       if (getMoxibustionStepsCount() > 0) {
         hash = (37 * hash) + MOXIBUSTION_STEPS_FIELD_NUMBER;
         hash = (53 * hash) + getMoxibustionStepsList().hashCode();
+      }
+      if (getPhysicalStepsCount() > 0) {
+        hash = (37 * hash) + PHYSICAL_STEPS_FIELD_NUMBER;
+        hash = (53 * hash) + getPhysicalStepsList().hashCode();
+      }
+      if (getPatStepsCount() > 0) {
+        hash = (37 * hash) + PAT_STEPS_FIELD_NUMBER;
+        hash = (53 * hash) + getPatStepsList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -20662,6 +20900,20 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           moxibustionStepsBuilder_.clear();
         }
         bitField1_ = (bitField1_ & ~0x00000004);
+        if (physicalStepsBuilder_ == null) {
+          physicalSteps_ = java.util.Collections.emptyList();
+        } else {
+          physicalSteps_ = null;
+          physicalStepsBuilder_.clear();
+        }
+        bitField1_ = (bitField1_ & ~0x00000008);
+        if (patStepsBuilder_ == null) {
+          patSteps_ = java.util.Collections.emptyList();
+        } else {
+          patSteps_ = null;
+          patStepsBuilder_.clear();
+        }
+        bitField1_ = (bitField1_ & ~0x00000010);
         return this;
       }
 
@@ -20731,6 +20983,24 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           result.moxibustionSteps_ = moxibustionSteps_;
         } else {
           result.moxibustionSteps_ = moxibustionStepsBuilder_.build();
+        }
+        if (physicalStepsBuilder_ == null) {
+          if (((bitField1_ & 0x00000008) != 0)) {
+            physicalSteps_ = java.util.Collections.unmodifiableList(physicalSteps_);
+            bitField1_ = (bitField1_ & ~0x00000008);
+          }
+          result.physicalSteps_ = physicalSteps_;
+        } else {
+          result.physicalSteps_ = physicalStepsBuilder_.build();
+        }
+        if (patStepsBuilder_ == null) {
+          if (((bitField1_ & 0x00000010) != 0)) {
+            patSteps_ = java.util.Collections.unmodifiableList(patSteps_);
+            bitField1_ = (bitField1_ & ~0x00000010);
+          }
+          result.patSteps_ = patSteps_;
+        } else {
+          result.patSteps_ = patStepsBuilder_.build();
         }
       }
 
@@ -21124,6 +21394,58 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
             }
           }
         }
+        if (physicalStepsBuilder_ == null) {
+          if (!other.physicalSteps_.isEmpty()) {
+            if (physicalSteps_.isEmpty()) {
+              physicalSteps_ = other.physicalSteps_;
+              bitField1_ = (bitField1_ & ~0x00000008);
+            } else {
+              ensurePhysicalStepsIsMutable();
+              physicalSteps_.addAll(other.physicalSteps_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.physicalSteps_.isEmpty()) {
+            if (physicalStepsBuilder_.isEmpty()) {
+              physicalStepsBuilder_.dispose();
+              physicalStepsBuilder_ = null;
+              physicalSteps_ = other.physicalSteps_;
+              bitField1_ = (bitField1_ & ~0x00000008);
+              physicalStepsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getPhysicalStepsFieldBuilder() : null;
+            } else {
+              physicalStepsBuilder_.addAllMessages(other.physicalSteps_);
+            }
+          }
+        }
+        if (patStepsBuilder_ == null) {
+          if (!other.patSteps_.isEmpty()) {
+            if (patSteps_.isEmpty()) {
+              patSteps_ = other.patSteps_;
+              bitField1_ = (bitField1_ & ~0x00000010);
+            } else {
+              ensurePatStepsIsMutable();
+              patSteps_.addAll(other.patSteps_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.patSteps_.isEmpty()) {
+            if (patStepsBuilder_.isEmpty()) {
+              patStepsBuilder_.dispose();
+              patStepsBuilder_ = null;
+              patSteps_ = other.patSteps_;
+              bitField1_ = (bitField1_ & ~0x00000010);
+              patStepsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getPatStepsFieldBuilder() : null;
+            } else {
+              patStepsBuilder_.addAllMessages(other.patSteps_);
+            }
+          }
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -21357,6 +21679,32 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
                 }
                 break;
               } // case 362
+              case 370: {
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep m =
+                    input.readMessage(
+                        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep.parser(),
+                        extensionRegistry);
+                if (physicalStepsBuilder_ == null) {
+                  ensurePhysicalStepsIsMutable();
+                  physicalSteps_.add(m);
+                } else {
+                  physicalStepsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 370
+              case 378: {
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep m =
+                    input.readMessage(
+                        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep.parser(),
+                        extensionRegistry);
+                if (patStepsBuilder_ == null) {
+                  ensurePatStepsIsMutable();
+                  patSteps_.add(m);
+                } else {
+                  patStepsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 378
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -24205,7 +24553,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
 
       /**
        * <pre>
-       * 推拿操作列表
+       * 古法经络按摩操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -24219,7 +24567,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 推拿操作列表
+       * 古法经络按摩操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -24233,7 +24581,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 推拿操作列表
+       * 古法经络按摩操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -24247,7 +24595,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 推拿操作列表
+       * 古法经络按摩操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -24268,7 +24616,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 推拿操作列表
+       * 古法经络按摩操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -24286,7 +24634,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 推拿操作列表
+       * 古法经络按摩操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -24306,7 +24654,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 推拿操作列表
+       * 古法经络按摩操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -24327,7 +24675,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 推拿操作列表
+       * 古法经络按摩操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -24345,7 +24693,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 推拿操作列表
+       * 古法经络按摩操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -24363,7 +24711,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 推拿操作列表
+       * 古法经络按摩操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -24382,7 +24730,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 推拿操作列表
+       * 古法经络按摩操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -24399,7 +24747,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 推拿操作列表
+       * 古法经络按摩操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -24416,7 +24764,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 推拿操作列表
+       * 古法经络按摩操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -24427,7 +24775,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 推拿操作列表
+       * 古法经络按摩操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -24441,7 +24789,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 推拿操作列表
+       * 古法经络按摩操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -24456,7 +24804,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 推拿操作列表
+       * 古法经络按摩操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -24467,7 +24815,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 推拿操作列表
+       * 古法经络按摩操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -24479,7 +24827,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 推拿操作列表
+       * 古法经络按摩操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MassageStepRequest massage_steps = 43;</code>
@@ -24517,7 +24865,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
 
       /**
        * <pre>
-       * 罐操作列表
+       * 纳米国瓷能量罐操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -24531,7 +24879,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 罐操作列表
+       * 纳米国瓷能量罐操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -24545,7 +24893,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 罐操作列表
+       * 纳米国瓷能量罐操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -24559,7 +24907,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 罐操作列表
+       * 纳米国瓷能量罐操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -24580,7 +24928,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 罐操作列表
+       * 纳米国瓷能量罐操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -24598,7 +24946,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 罐操作列表
+       * 纳米国瓷能量罐操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -24618,7 +24966,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 罐操作列表
+       * 纳米国瓷能量罐操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -24639,7 +24987,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 罐操作列表
+       * 纳米国瓷能量罐操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -24657,7 +25005,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 罐操作列表
+       * 纳米国瓷能量罐操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -24675,7 +25023,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 罐操作列表
+       * 纳米国瓷能量罐操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -24694,7 +25042,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 罐操作列表
+       * 纳米国瓷能量罐操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -24711,7 +25059,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 罐操作列表
+       * 纳米国瓷能量罐操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -24728,7 +25076,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 罐操作列表
+       * 纳米国瓷能量罐操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -24739,7 +25087,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 罐操作列表
+       * 纳米国瓷能量罐操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -24753,7 +25101,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 罐操作列表
+       * 纳米国瓷能量罐操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -24768,7 +25116,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 罐操作列表
+       * 纳米国瓷能量罐操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -24779,7 +25127,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 罐操作列表
+       * 纳米国瓷能量罐操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -24791,7 +25139,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 罐操作列表
+       * 纳米国瓷能量罐操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.PotStepRequest pot_steps = 44;</code>
@@ -24829,7 +25177,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
 
       /**
        * <pre>
-       * 灸操作列表
+       * 智能红外光灸操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -24843,7 +25191,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 灸操作列表
+       * 智能红外光灸操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -24857,7 +25205,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 灸操作列表
+       * 智能红外光灸操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -24871,7 +25219,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 灸操作列表
+       * 智能红外光灸操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -24892,7 +25240,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 灸操作列表
+       * 智能红外光灸操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -24910,7 +25258,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 灸操作列表
+       * 智能红外光灸操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -24930,7 +25278,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 灸操作列表
+       * 智能红外光灸操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -24951,7 +25299,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 灸操作列表
+       * 智能红外光灸操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -24969,7 +25317,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 灸操作列表
+       * 智能红外光灸操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -24987,7 +25335,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 灸操作列表
+       * 智能红外光灸操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -25006,7 +25354,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 灸操作列表
+       * 智能红外光灸操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -25023,7 +25371,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 灸操作列表
+       * 智能红外光灸操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -25040,7 +25388,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 灸操作列表
+       * 智能红外光灸操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -25051,7 +25399,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 灸操作列表
+       * 智能红外光灸操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -25065,7 +25413,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 灸操作列表
+       * 智能红外光灸操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -25080,7 +25428,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 灸操作列表
+       * 智能红外光灸操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -25091,7 +25439,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 灸操作列表
+       * 智能红外光灸操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -25103,7 +25451,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       }
       /**
        * <pre>
-       * 灸操作列表
+       * 智能红外光灸操作列表
        * </pre>
        *
        * <code>repeated .apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45;</code>
@@ -25125,6 +25473,630 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           moxibustionSteps_ = null;
         }
         return moxibustionStepsBuilder_;
+      }
+
+      private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep> physicalSteps_ =
+        java.util.Collections.emptyList();
+      private void ensurePhysicalStepsIsMutable() {
+        if (!((bitField1_ & 0x00000008) != 0)) {
+          physicalSteps_ = new java.util.ArrayList<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep>(physicalSteps_);
+          bitField1_ |= 0x00000008;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStepOrBuilder> physicalStepsBuilder_;
+
+      /**
+       * <pre>
+       * 九象特色体质调理操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+       */
+      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep> getPhysicalStepsList() {
+        if (physicalStepsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(physicalSteps_);
+        } else {
+          return physicalStepsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 九象特色体质调理操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+       */
+      public int getPhysicalStepsCount() {
+        if (physicalStepsBuilder_ == null) {
+          return physicalSteps_.size();
+        } else {
+          return physicalStepsBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 九象特色体质调理操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep getPhysicalSteps(int index) {
+        if (physicalStepsBuilder_ == null) {
+          return physicalSteps_.get(index);
+        } else {
+          return physicalStepsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 九象特色体质调理操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+       */
+      public Builder setPhysicalSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep value) {
+        if (physicalStepsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePhysicalStepsIsMutable();
+          physicalSteps_.set(index, value);
+          onChanged();
+        } else {
+          physicalStepsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 九象特色体质调理操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+       */
+      public Builder setPhysicalSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep.Builder builderForValue) {
+        if (physicalStepsBuilder_ == null) {
+          ensurePhysicalStepsIsMutable();
+          physicalSteps_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          physicalStepsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 九象特色体质调理操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+       */
+      public Builder addPhysicalSteps(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep value) {
+        if (physicalStepsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePhysicalStepsIsMutable();
+          physicalSteps_.add(value);
+          onChanged();
+        } else {
+          physicalStepsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 九象特色体质调理操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+       */
+      public Builder addPhysicalSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep value) {
+        if (physicalStepsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePhysicalStepsIsMutable();
+          physicalSteps_.add(index, value);
+          onChanged();
+        } else {
+          physicalStepsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 九象特色体质调理操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+       */
+      public Builder addPhysicalSteps(
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep.Builder builderForValue) {
+        if (physicalStepsBuilder_ == null) {
+          ensurePhysicalStepsIsMutable();
+          physicalSteps_.add(builderForValue.build());
+          onChanged();
+        } else {
+          physicalStepsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 九象特色体质调理操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+       */
+      public Builder addPhysicalSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep.Builder builderForValue) {
+        if (physicalStepsBuilder_ == null) {
+          ensurePhysicalStepsIsMutable();
+          physicalSteps_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          physicalStepsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 九象特色体质调理操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+       */
+      public Builder addAllPhysicalSteps(
+          java.lang.Iterable<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep> values) {
+        if (physicalStepsBuilder_ == null) {
+          ensurePhysicalStepsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, physicalSteps_);
+          onChanged();
+        } else {
+          physicalStepsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 九象特色体质调理操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+       */
+      public Builder clearPhysicalSteps() {
+        if (physicalStepsBuilder_ == null) {
+          physicalSteps_ = java.util.Collections.emptyList();
+          bitField1_ = (bitField1_ & ~0x00000008);
+          onChanged();
+        } else {
+          physicalStepsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 九象特色体质调理操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+       */
+      public Builder removePhysicalSteps(int index) {
+        if (physicalStepsBuilder_ == null) {
+          ensurePhysicalStepsIsMutable();
+          physicalSteps_.remove(index);
+          onChanged();
+        } else {
+          physicalStepsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 九象特色体质调理操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep.Builder getPhysicalStepsBuilder(
+          int index) {
+        return getPhysicalStepsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 九象特色体质调理操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStepOrBuilder getPhysicalStepsOrBuilder(
+          int index) {
+        if (physicalStepsBuilder_ == null) {
+          return physicalSteps_.get(index);  } else {
+          return physicalStepsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 九象特色体质调理操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+       */
+      public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStepOrBuilder> 
+           getPhysicalStepsOrBuilderList() {
+        if (physicalStepsBuilder_ != null) {
+          return physicalStepsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(physicalSteps_);
+        }
+      }
+      /**
+       * <pre>
+       * 九象特色体质调理操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep.Builder addPhysicalStepsBuilder() {
+        return getPhysicalStepsFieldBuilder().addBuilder(
+            apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 九象特色体质调理操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep.Builder addPhysicalStepsBuilder(
+          int index) {
+        return getPhysicalStepsFieldBuilder().addBuilder(
+            index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 九象特色体质调理操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PhysicalStep physical_steps = 46;</code>
+       */
+      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep.Builder> 
+           getPhysicalStepsBuilderList() {
+        return getPhysicalStepsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStepOrBuilder> 
+          getPhysicalStepsFieldBuilder() {
+        if (physicalStepsBuilder_ == null) {
+          physicalStepsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStep.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalStepOrBuilder>(
+                  physicalSteps_,
+                  ((bitField1_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          physicalSteps_ = null;
+        }
+        return physicalStepsBuilder_;
+      }
+
+      private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep> patSteps_ =
+        java.util.Collections.emptyList();
+      private void ensurePatStepsIsMutable() {
+        if (!((bitField1_ & 0x00000010) != 0)) {
+          patSteps_ = new java.util.ArrayList<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep>(patSteps_);
+          bitField1_ |= 0x00000010;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStepOrBuilder> patStepsBuilder_;
+
+      /**
+       * <pre>
+       * 自然拍打法操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+       */
+      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep> getPatStepsList() {
+        if (patStepsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(patSteps_);
+        } else {
+          return patStepsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 自然拍打法操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+       */
+      public int getPatStepsCount() {
+        if (patStepsBuilder_ == null) {
+          return patSteps_.size();
+        } else {
+          return patStepsBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 自然拍打法操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep getPatSteps(int index) {
+        if (patStepsBuilder_ == null) {
+          return patSteps_.get(index);
+        } else {
+          return patStepsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 自然拍打法操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+       */
+      public Builder setPatSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep value) {
+        if (patStepsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePatStepsIsMutable();
+          patSteps_.set(index, value);
+          onChanged();
+        } else {
+          patStepsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 自然拍打法操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+       */
+      public Builder setPatSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep.Builder builderForValue) {
+        if (patStepsBuilder_ == null) {
+          ensurePatStepsIsMutable();
+          patSteps_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          patStepsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 自然拍打法操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+       */
+      public Builder addPatSteps(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep value) {
+        if (patStepsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePatStepsIsMutable();
+          patSteps_.add(value);
+          onChanged();
+        } else {
+          patStepsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 自然拍打法操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+       */
+      public Builder addPatSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep value) {
+        if (patStepsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePatStepsIsMutable();
+          patSteps_.add(index, value);
+          onChanged();
+        } else {
+          patStepsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 自然拍打法操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+       */
+      public Builder addPatSteps(
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep.Builder builderForValue) {
+        if (patStepsBuilder_ == null) {
+          ensurePatStepsIsMutable();
+          patSteps_.add(builderForValue.build());
+          onChanged();
+        } else {
+          patStepsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 自然拍打法操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+       */
+      public Builder addPatSteps(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep.Builder builderForValue) {
+        if (patStepsBuilder_ == null) {
+          ensurePatStepsIsMutable();
+          patSteps_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          patStepsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 自然拍打法操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+       */
+      public Builder addAllPatSteps(
+          java.lang.Iterable<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep> values) {
+        if (patStepsBuilder_ == null) {
+          ensurePatStepsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, patSteps_);
+          onChanged();
+        } else {
+          patStepsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 自然拍打法操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+       */
+      public Builder clearPatSteps() {
+        if (patStepsBuilder_ == null) {
+          patSteps_ = java.util.Collections.emptyList();
+          bitField1_ = (bitField1_ & ~0x00000010);
+          onChanged();
+        } else {
+          patStepsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 自然拍打法操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+       */
+      public Builder removePatSteps(int index) {
+        if (patStepsBuilder_ == null) {
+          ensurePatStepsIsMutable();
+          patSteps_.remove(index);
+          onChanged();
+        } else {
+          patStepsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 自然拍打法操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep.Builder getPatStepsBuilder(
+          int index) {
+        return getPatStepsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 自然拍打法操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStepOrBuilder getPatStepsOrBuilder(
+          int index) {
+        if (patStepsBuilder_ == null) {
+          return patSteps_.get(index);  } else {
+          return patStepsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 自然拍打法操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+       */
+      public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStepOrBuilder> 
+           getPatStepsOrBuilderList() {
+        if (patStepsBuilder_ != null) {
+          return patStepsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(patSteps_);
+        }
+      }
+      /**
+       * <pre>
+       * 自然拍打法操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep.Builder addPatStepsBuilder() {
+        return getPatStepsFieldBuilder().addBuilder(
+            apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 自然拍打法操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep.Builder addPatStepsBuilder(
+          int index) {
+        return getPatStepsFieldBuilder().addBuilder(
+            index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 自然拍打法操作列表
+       * </pre>
+       *
+       * <code>repeated .apollo.external_treatment_plan.PatStep pat_steps = 47;</code>
+       */
+      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep.Builder> 
+           getPatStepsBuilderList() {
+        return getPatStepsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStepOrBuilder> 
+          getPatStepsFieldBuilder() {
+        if (patStepsBuilder_ == null) {
+          patStepsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStep.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatStepOrBuilder>(
+                  patSteps_,
+                  ((bitField1_ & 0x00000010) != 0),
+                  getParentForChildren(),
+                  isClean());
+          patSteps_ = null;
+        }
+        return patStepsBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -26033,7 +27005,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "esponse\022_\n\010projects\030\001 \003(\0132M.apollo.exter" +
       "nal_treatment_execution_plan.ExternalTre" +
       "atmentOrderProjectDetail\"\"\n\024GetExecRecor" +
-      "dRequest\022\n\n\002id\030\001 \001(\003\"\234\007\n\025GetExecRecordRe" +
+      "dRequest\022\n\n\002id\030\001 \001(\003\"\236\010\n\025GetExecRecordRe" +
       "sponse\022\n\n\002id\030\001 \001(\003\022\020\n\010order_id\030\n \001(\003\022\021\n\t" +
       "plan_code\030\013 \001(\t\022\021\n\tplan_name\030\002 \001(\t\022\026\n\016tr" +
       "eatment_room\030\003 \001(\t\022\016\n\006doctor\030\004 \001(\t\022\027\n\017ph" +
@@ -26056,37 +27028,40 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "uest\022A\n\tpot_steps\030, \003(\0132..apollo.externa" +
       "l_treatment_plan.PotStepRequest\022J\n\021moxib" +
       "ustion_steps\030- \003(\0132/.apollo.external_tre" +
-      "atment_plan.MoxibustionStep\"8\n\010Acupoint\022" +
-      "\025\n\racupoint_code\030\001 \001(\t\022\025\n\racupoint_name\030" +
-      "\002 \001(\t2\274\007\n%ExternalTreatmentExecutionPlan" +
-      "Service\022\205\001\n\006Create\0227.apollo.external_tre" +
-      "atment_execution_plan.CreateRequest\032@.ap" +
-      "ollo.external_treatment_execution_plan.E" +
-      "xternalTreatmentOrder\"\000\022t\n\003Get\0224.apollo." +
-      "external_treatment_execution_plan.GetReq" +
-      "uest\0325.apollo.external_treatment_executi" +
-      "on_plan.OrderDetail\"\000\022w\n\004List\0225.apollo.e" +
-      "xternal_treatment_execution_plan.ListReq" +
-      "uest\0326.apollo.external_treatment_executi" +
-      "on_plan.ListResponse\"\000\022\225\001\n\016ListExecRecor" +
-      "d\022?.apollo.external_treatment_execution_" +
-      "plan.ListExecRecordRequest\032@.apollo.exte" +
-      "rnal_treatment_execution_plan.ListExecRe" +
-      "cordResponse\"\000\022W\n\004Exec\0225.apollo.external" +
-      "_treatment_execution_plan.ExecRequest\032\026." +
-      "google.protobuf.Empty\"\000\022\225\001\n\016PrintSituati" +
-      "on\022?.apollo.external_treatment_execution" +
-      "_plan.PrintSituationRequest\032@.apollo.ext" +
-      "ernal_treatment_execution_plan.PrintSitu" +
-      "ationResponse\"\000\022\222\001\n\rGetExecRecord\022>.apol" +
-      "lo.external_treatment_execution_plan.Get" +
-      "ExecRecordRequest\032?.apollo.external_trea" +
-      "tment_execution_plan.GetExecRecordRespon" +
-      "se\"\000B\240\001\n(apollo.external_treatment_execu" +
-      "tion_planB(ExternalTreatmentExecutionPla" +
-      "nOuterClassZJgitlab.yzygs.com/physician/" +
-      "idl/go/apollo/external_treatment_executi" +
-      "on_planb\006proto3"
+      "atment_plan.MoxibustionStep\022D\n\016physical_" +
+      "steps\030. \003(\0132,.apollo.external_treatment_" +
+      "plan.PhysicalStep\022:\n\tpat_steps\030/ \003(\0132\'.a" +
+      "pollo.external_treatment_plan.PatStep\"8\n" +
+      "\010Acupoint\022\025\n\racupoint_code\030\001 \001(\t\022\025\n\racup" +
+      "oint_name\030\002 \001(\t2\274\007\n%ExternalTreatmentExe" +
+      "cutionPlanService\022\205\001\n\006Create\0227.apollo.ex" +
+      "ternal_treatment_execution_plan.CreateRe" +
+      "quest\032@.apollo.external_treatment_execut" +
+      "ion_plan.ExternalTreatmentOrder\"\000\022t\n\003Get" +
+      "\0224.apollo.external_treatment_execution_p" +
+      "lan.GetRequest\0325.apollo.external_treatme" +
+      "nt_execution_plan.OrderDetail\"\000\022w\n\004List\022" +
+      "5.apollo.external_treatment_execution_pl" +
+      "an.ListRequest\0326.apollo.external_treatme" +
+      "nt_execution_plan.ListResponse\"\000\022\225\001\n\016Lis" +
+      "tExecRecord\022?.apollo.external_treatment_" +
+      "execution_plan.ListExecRecordRequest\032@.a" +
+      "pollo.external_treatment_execution_plan." +
+      "ListExecRecordResponse\"\000\022W\n\004Exec\0225.apoll" +
+      "o.external_treatment_execution_plan.Exec" +
+      "Request\032\026.google.protobuf.Empty\"\000\022\225\001\n\016Pr" +
+      "intSituation\022?.apollo.external_treatment" +
+      "_execution_plan.PrintSituationRequest\032@." +
+      "apollo.external_treatment_execution_plan" +
+      ".PrintSituationResponse\"\000\022\222\001\n\rGetExecRec" +
+      "ord\022>.apollo.external_treatment_executio" +
+      "n_plan.GetExecRecordRequest\032?.apollo.ext" +
+      "ernal_treatment_execution_plan.GetExecRe" +
+      "cordResponse\"\000B\240\001\n(apollo.external_treat" +
+      "ment_execution_planB(ExternalTreatmentEx" +
+      "ecutionPlanOuterClassZJgitlab.yzygs.com/" +
+      "physician/idl/go/apollo/external_treatme" +
+      "nt_execution_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -26183,7 +27158,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     internal_static_apollo_external_treatment_execution_plan_GetExecRecordResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_execution_plan_GetExecRecordResponse_descriptor,
-        new java.lang.String[] { "Id", "OrderId", "PlanCode", "PlanName", "TreatmentRoom", "Doctor", "Physiotherapist", "Duration", "Status", "CreateTime", "ExecTime", "StartTime", "EndTime", "MechanismCode", "PatientName", "Desc", "DiseaseCode", "Disease", "DialecticalClassification", "MainAcupoint", "MatchingAcupoint", "Physique", "Syndrome", "ClassicOriginal", "Type", "Pictures", "Remark", "TherapeuticMethod", "Acupoints", "Gender", "Age", "Phone", "MassageSteps", "PotSteps", "MoxibustionSteps", });
+        new java.lang.String[] { "Id", "OrderId", "PlanCode", "PlanName", "TreatmentRoom", "Doctor", "Physiotherapist", "Duration", "Status", "CreateTime", "ExecTime", "StartTime", "EndTime", "MechanismCode", "PatientName", "Desc", "DiseaseCode", "Disease", "DialecticalClassification", "MainAcupoint", "MatchingAcupoint", "Physique", "Syndrome", "ClassicOriginal", "Type", "Pictures", "Remark", "TherapeuticMethod", "Acupoints", "Gender", "Age", "Phone", "MassageSteps", "PotSteps", "MoxibustionSteps", "PhysicalSteps", "PatSteps", });
     internal_static_apollo_external_treatment_execution_plan_Acupoint_descriptor =
       getDescriptor().getMessageTypes().get(15);
     internal_static_apollo_external_treatment_execution_plan_Acupoint_fieldAccessorTable = new
