@@ -280,10 +280,6 @@
     "medicalEnvironParamRequest": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
         "type": {
           "type": "string",
           "format": "int64",
@@ -324,14 +320,83 @@
         }
       }
     },
-    "medicalListInfraredCheckResponse": {
+    "medicalInfraredCheckResponse": {
       "type": "object",
       "properties": {
-        "infraredCheckRequest": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "id  返回为空"
+        },
+        "msgId": {
+          "type": "string",
+          "title": "消息id"
+        },
+        "temperaturesUrl": {
+          "type": "string",
+          "title": "温度数组文件路径"
+        },
+        "grayscaleUrl": {
+          "type": "string",
+          "title": "灰度数组文件路径"
+        },
+        "imageUrl": {
+          "type": "string",
+          "title": "灰度生成图像"
+        },
+        "imageWidth": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像宽度px"
+        },
+        "imageHeight": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像高度px"
+        },
+        "positionType": {
+          "type": "string",
+          "title": "体位类型"
+        },
+        "positionName": {
+          "type": "string",
+          "title": "体位名称"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "temperatureCoefficient": {
+          "type": "string",
+          "format": "int64",
+          "title": "温度系数"
+        },
+        "uniqueId": {
+          "type": "string",
+          "title": "生成唯一id做幂等"
+        },
+        "acquisitionTime": {
+          "type": "string",
+          "title": "采集时间 非必传，如果不传值默认为请求时间"
+        },
+        "environParams": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/medicalCreateTInfraredCheckRequest"
+            "$ref": "#/definitions/medicalEnvironParamRequest"
+          },
+          "title": "环境参数数据"
+        }
+      }
+    },
+    "medicalListInfraredCheckResponse": {
+      "type": "object",
+      "properties": {
+        "infraredCheckResponses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalInfraredCheckResponse"
           }
         }
       }
