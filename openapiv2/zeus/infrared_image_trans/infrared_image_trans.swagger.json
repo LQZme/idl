@@ -70,8 +70,8 @@
         "grayArr": {
           "type": "array",
           "items": {
-            "type": "number",
-            "format": "float"
+            "type": "integer",
+            "format": "int32"
           },
           "title": "图像灰度数组数据"
         },
