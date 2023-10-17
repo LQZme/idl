@@ -10,21 +10,21 @@ import "google/api/annotations.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
 
 service GlobalExternalTreatmentPlanService {
-  // 创建/更新推拿外治方案
+  // 创建/更新古法经络按摩外治方案
   rpc CreateUpdateMassagePlan(apollo.external_treatment_plan.MassageTreat) returns(apollo.external_treatment_plan.MassageTreat) {
     option (google.api.http) = {
       post: "/v1/global/external_treatment_plan/massage"
       body: "*"
     };
   };
-  // 创建/更新罐外治方案
+  // 创建/更新纳米国瓷能量罐外治方案
   rpc CreateUpdatePotPlan(apollo.external_treatment_plan.PotTreat) returns(apollo.external_treatment_plan.PotTreat) {
     option (google.api.http) = {
       post: "/v1/global/external_treatment_plan/pot"
       body: "*"
     };
   };
-  // 创建/更新灸外治方案
+  // 创建/更新智能红外光灸外治方案
   rpc CreateUpdateMoxibustionPlan(apollo.external_treatment_plan.MoxibustionTreat) returns(apollo.external_treatment_plan.MoxibustionTreat) {
     option (google.api.http) = {
       post: "/v1/global/external_treatment_plan/moxibustion"
@@ -35,6 +35,20 @@ service GlobalExternalTreatmentPlanService {
   rpc CreateUpdate(apollo.external_treatment_plan.ExternalTreat) returns(apollo.external_treatment_plan.ExternalTreat) {
     option (google.api.http) = {
       post: "/v1/global/external_treatment_plan"
+      body: "*"
+    };
+  };
+  // 创建/更新九象特色体质调理外治方案
+  rpc CreateUpdatePhysicalPlan(apollo.external_treatment_plan.PhysicalTreat) returns(apollo.external_treatment_plan.PhysicalTreat) {
+    option (google.api.http) = {
+      post: "/v1/global/external_treatment_plan/physical"
+      body: "*"
+    };
+  };
+  // 创建/更新自然拍打法外治方案
+  rpc CreateUpdatePatPlan(apollo.external_treatment_plan.PatTreat) returns(apollo.external_treatment_plan.PatTreat) {
+    option (google.api.http) = {
+      post: "/v1/global/external_treatment_plan/pat"
       body: "*"
     };
   };

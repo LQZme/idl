@@ -174,9 +174,11 @@ message GetExecRecordResponse {
   int64 gender = 40; // 1男 2女
   int64 age = 41; // 年龄
   string phone = 42; // 手机号
-  repeated apollo.external_treatment_plan.MassageStepRequest massage_steps = 43; // 推拿操作列表
-  repeated apollo.external_treatment_plan.PotStepRequest pot_steps = 44; // 罐操作列表
-  repeated apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45; // 灸操作列表
+  repeated apollo.external_treatment_plan.MassageStepRequest massage_steps = 43; // 古法经络按摩操作列表
+  repeated apollo.external_treatment_plan.PotStepRequest pot_steps = 44; // 纳米国瓷能量罐操作列表
+  repeated apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45; // 智能红外光灸操作列表
+  repeated apollo.external_treatment_plan.PhysicalStep physical_steps = 46; // 九象特色体质调理操作列表
+  repeated apollo.external_treatment_plan.PatStep pat_steps = 47; // 自然拍打法操作列表
 }
 
 message Acupoint {
