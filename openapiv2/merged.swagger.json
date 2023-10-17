@@ -3751,6 +3751,39 @@
 				]
 			}
 		},
+		"/v1/infrared_image_trans/trans": {
+			"post": {
+				"operationId": "InfraredImageTransService_TransOne",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/infrared_image_transTransOneRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/infrared_image_transTransOneResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "转换检查项的温度、灰度数组",
+				"tags": [
+					"InfraredImageTransService"
+				]
+			}
+		},
 		"/v1/inspection_item": {
 			"get": {
 				"operationId": "InspectionItemService_List",
@@ -10643,6 +10676,40 @@
 					"format": "int64",
 					"title": "脏腑区域温度最小值",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"infrared_image_transTransOneRequest": {
+			"properties": {
+				"check_id": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"item": {
+					"$ref": "#/definitions/medicalTInfraredCheck",
+					"title": "检查条目"
+				}
+			},
+			"type": "object"
+		},
+		"infrared_image_transTransOneResponse": {
+			"properties": {
+				"grayArr": {
+					"items": {
+						"format": "float",
+						"type": "number"
+					},
+					"title": "图像灰度数组数据",
+					"type": "array"
+				},
+				"tempArr": {
+					"items": {
+						"format": "float",
+						"type": "number"
+					},
+					"title": "图像温度数组数据",
+					"type": "array"
 				}
 			},
 			"type": "object"
