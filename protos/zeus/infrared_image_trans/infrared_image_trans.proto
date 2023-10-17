@@ -25,6 +25,6 @@ message TransOneRequest{
 }
 
 message TransOneResponse{
-  repeated float grayArr = 1;//图像灰度数组数据
+  repeated int32 grayArr = 1;//图像灰度数组数据
   repeated float tempArr = 2;//图像温度数组数据
 }

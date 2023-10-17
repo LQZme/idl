@@ -867,16 +867,16 @@ public final class InfraredImageTransOuterClass {
      *图像灰度数组数据
      * </pre>
      *
-     * <code>repeated float grayArr = 1;</code>
+     * <code>repeated int32 grayArr = 1;</code>
      * @return A list containing the grayArr.
      */
-    java.util.List<java.lang.Float> getGrayArrList();
+    java.util.List<java.lang.Integer> getGrayArrList();
     /**
      * <pre>
      *图像灰度数组数据
      * </pre>
      *
-     * <code>repeated float grayArr = 1;</code>
+     * <code>repeated int32 grayArr = 1;</code>
      * @return The count of grayArr.
      */
     int getGrayArrCount();
@@ -885,11 +885,11 @@ public final class InfraredImageTransOuterClass {
      *图像灰度数组数据
      * </pre>
      *
-     * <code>repeated float grayArr = 1;</code>
+     * <code>repeated int32 grayArr = 1;</code>
      * @param index The index of the element to return.
      * @return The grayArr at the given index.
      */
-    float getGrayArr(int index);
+    int getGrayArr(int index);
 
     /**
      * <pre>
@@ -933,7 +933,7 @@ public final class InfraredImageTransOuterClass {
       super(builder);
     }
     private TransOneResponse() {
-      grayArr_ = emptyFloatList();
+      grayArr_ = emptyIntList();
       tempArr_ = emptyFloatList();
     }
 
@@ -959,17 +959,17 @@ public final class InfraredImageTransOuterClass {
 
     public static final int GRAYARR_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.FloatList grayArr_;
+    private com.google.protobuf.Internal.IntList grayArr_;
     /**
      * <pre>
      *图像灰度数组数据
      * </pre>
      *
-     * <code>repeated float grayArr = 1;</code>
+     * <code>repeated int32 grayArr = 1;</code>
      * @return A list containing the grayArr.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Float>
+    public java.util.List<java.lang.Integer>
         getGrayArrList() {
       return grayArr_;
     }
@@ -978,7 +978,7 @@ public final class InfraredImageTransOuterClass {
      *图像灰度数组数据
      * </pre>
      *
-     * <code>repeated float grayArr = 1;</code>
+     * <code>repeated int32 grayArr = 1;</code>
      * @return The count of grayArr.
      */
     public int getGrayArrCount() {
@@ -989,12 +989,12 @@ public final class InfraredImageTransOuterClass {
      *图像灰度数组数据
      * </pre>
      *
-     * <code>repeated float grayArr = 1;</code>
+     * <code>repeated int32 grayArr = 1;</code>
      * @param index The index of the element to return.
      * @return The grayArr at the given index.
      */
-    public float getGrayArr(int index) {
-      return grayArr_.getFloat(index);
+    public int getGrayArr(int index) {
+      return grayArr_.getInt(index);
     }
     private int grayArrMemoizedSerializedSize = -1;
 
@@ -1059,7 +1059,7 @@ public final class InfraredImageTransOuterClass {
         output.writeUInt32NoTag(grayArrMemoizedSerializedSize);
       }
       for (int i = 0; i < grayArr_.size(); i++) {
-        output.writeFloatNoTag(grayArr_.getFloat(i));
+        output.writeInt32NoTag(grayArr_.getInt(i));
       }
       if (getTempArrList().size() > 0) {
         output.writeUInt32NoTag(18);
@@ -1079,7 +1079,10 @@ public final class InfraredImageTransOuterClass {
       size = 0;
       {
         int dataSize = 0;
-        dataSize = 4 * getGrayArrList().size();
+        for (int i = 0; i < grayArr_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeInt32SizeNoTag(grayArr_.getInt(i));
+        }
         size += dataSize;
         if (!getGrayArrList().isEmpty()) {
           size += 1;
@@ -1268,7 +1271,7 @@ public final class InfraredImageTransOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        grayArr_ = emptyFloatList();
+        grayArr_ = emptyIntList();
         tempArr_ = emptyFloatList();
         return this;
       }
@@ -1409,18 +1412,18 @@ public final class InfraredImageTransOuterClass {
               case 0:
                 done = true;
                 break;
-              case 13: {
-                float v = input.readFloat();
+              case 8: {
+                int v = input.readInt32();
                 ensureGrayArrIsMutable();
-                grayArr_.addFloat(v);
+                grayArr_.addInt(v);
                 break;
-              } // case 13
+              } // case 8
               case 10: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureGrayArrIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  grayArr_.addFloat(input.readFloat());
+                  grayArr_.addInt(input.readInt32());
                 }
                 input.popLimit(limit);
                 break;
@@ -1458,7 +1461,7 @@ public final class InfraredImageTransOuterClass {
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.FloatList grayArr_ = emptyFloatList();
+      private com.google.protobuf.Internal.IntList grayArr_ = emptyIntList();
       private void ensureGrayArrIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
           grayArr_ = mutableCopy(grayArr_);
@@ -1470,10 +1473,10 @@ public final class InfraredImageTransOuterClass {
        *图像灰度数组数据
        * </pre>
        *
-       * <code>repeated float grayArr = 1;</code>
+       * <code>repeated int32 grayArr = 1;</code>
        * @return A list containing the grayArr.
        */
-      public java.util.List<java.lang.Float>
+      public java.util.List<java.lang.Integer>
           getGrayArrList() {
         return ((bitField0_ & 0x00000001) != 0) ?
                  java.util.Collections.unmodifiableList(grayArr_) : grayArr_;
@@ -1483,7 +1486,7 @@ public final class InfraredImageTransOuterClass {
        *图像灰度数组数据
        * </pre>
        *
-       * <code>repeated float grayArr = 1;</code>
+       * <code>repeated int32 grayArr = 1;</code>
        * @return The count of grayArr.
        */
       public int getGrayArrCount() {
@@ -1494,28 +1497,28 @@ public final class InfraredImageTransOuterClass {
        *图像灰度数组数据
        * </pre>
        *
-       * <code>repeated float grayArr = 1;</code>
+       * <code>repeated int32 grayArr = 1;</code>
        * @param index The index of the element to return.
        * @return The grayArr at the given index.
        */
-      public float getGrayArr(int index) {
-        return grayArr_.getFloat(index);
+      public int getGrayArr(int index) {
+        return grayArr_.getInt(index);
       }
       /**
        * <pre>
        *图像灰度数组数据
        * </pre>
        *
-       * <code>repeated float grayArr = 1;</code>
+       * <code>repeated int32 grayArr = 1;</code>
        * @param index The index to set the value at.
        * @param value The grayArr to set.
        * @return This builder for chaining.
        */
       public Builder setGrayArr(
-          int index, float value) {
+          int index, int value) {
 
         ensureGrayArrIsMutable();
-        grayArr_.setFloat(index, value);
+        grayArr_.setInt(index, value);
         onChanged();
         return this;
       }
@@ -1524,14 +1527,14 @@ public final class InfraredImageTransOuterClass {
        *图像灰度数组数据
        * </pre>
        *
-       * <code>repeated float grayArr = 1;</code>
+       * <code>repeated int32 grayArr = 1;</code>
        * @param value The grayArr to add.
        * @return This builder for chaining.
        */
-      public Builder addGrayArr(float value) {
+      public Builder addGrayArr(int value) {
 
         ensureGrayArrIsMutable();
-        grayArr_.addFloat(value);
+        grayArr_.addInt(value);
         onChanged();
         return this;
       }
@@ -1540,12 +1543,12 @@ public final class InfraredImageTransOuterClass {
        *图像灰度数组数据
        * </pre>
        *
-       * <code>repeated float grayArr = 1;</code>
+       * <code>repeated int32 grayArr = 1;</code>
        * @param values The grayArr to add.
        * @return This builder for chaining.
        */
       public Builder addAllGrayArr(
-          java.lang.Iterable<? extends java.lang.Float> values) {
+          java.lang.Iterable<? extends java.lang.Integer> values) {
         ensureGrayArrIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, grayArr_);
@@ -1557,11 +1560,11 @@ public final class InfraredImageTransOuterClass {
        *图像灰度数组数据
        * </pre>
        *
-       * <code>repeated float grayArr = 1;</code>
+       * <code>repeated int32 grayArr = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearGrayArr() {
-        grayArr_ = emptyFloatList();
+        grayArr_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -1764,7 +1767,7 @@ public final class InfraredImageTransOuterClass {
       "nfraredCheck.proto\"O\n\017TransOneRequest\022\020\n" +
       "\010check_id\030\001 \001(\t\022*\n\004item\030\002 \001(\0132\034.data.med" +
       "ical.TInfraredCheck\"4\n\020TransOneResponse\022" +
-      "\017\n\007grayArr\030\001 \003(\002\022\017\n\007tempArr\030\002 \003(\0022\254\001\n\031In" +
+      "\017\n\007grayArr\030\001 \003(\005\022\017\n\007tempArr\030\002 \003(\0022\254\001\n\031In" +
       "fraredImageTransService\022\216\001\n\010TransOne\022*.z" +
       "eus.infrared_image_trans.TransOneRequest" +
       "\032+.zeus.infrared_image_trans.TransOneRes" +

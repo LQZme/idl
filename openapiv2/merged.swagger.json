@@ -10697,8 +10697,8 @@
 			"properties": {
 				"grayArr": {
 					"items": {
-						"format": "float",
-						"type": "number"
+						"format": "int32",
+						"type": "integer"
 					},
 					"title": "图像灰度数组数据",
 					"type": "array"
