@@ -59,7 +59,7 @@
           "title": "检查id"
         },
         "item": {
-          "$ref": "#/definitions/medicalTInfraredCheck",
+          "$ref": "#/definitions/medicalInfraredCheckResponse",
           "title": "检查条目"
         }
       }
@@ -85,7 +85,34 @@
         }
       }
     },
-    "medicalTInfraredCheck": {
+    "medicalEnvironParamRequest": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "format": "int64",
+          "title": "参数类型 0：温度，1：湿度"
+        },
+        "typeText": {
+          "type": "string",
+          "title": "参数类型文本 0：温度，1：湿度"
+        },
+        "paramName": {
+          "type": "string",
+          "title": "参数名称"
+        },
+        "paramValue": {
+          "type": "string",
+          "title": "参数值"
+        },
+        "asDefault": {
+          "type": "boolean",
+          "title": "标记是否作为当前环境默认使用的传感器值"
+        }
+      },
+      "title": "环境信息"
+    },
+    "medicalInfraredCheckResponse": {
       "type": "object",
       "properties": {
         "id": {
@@ -93,13 +120,9 @@
           "format": "int64",
           "title": "id  返回为空"
         },
-        "patientId": {
+        "msgId": {
           "type": "string",
-          "title": "患者id"
-        },
-        "checkId": {
-          "type": "string",
-          "title": "检查id"
+          "title": "消息id"
         },
         "temperaturesUrl": {
           "type": "string",
@@ -131,9 +154,30 @@
           "type": "string",
           "title": "体位名称"
         },
-        "checkType": {
+        "createTime": {
           "type": "string",
-          "title": "检查类型"
+          "title": "创建时间"
+        },
+        "temperatureCoefficient": {
+          "type": "string",
+          "format": "int64",
+          "title": "温度系数"
+        },
+        "uniqueId": {
+          "type": "string",
+          "title": "生成唯一id做幂等"
+        },
+        "acquisitionTime": {
+          "type": "string",
+          "title": "采集时间 非必传，如果不传值默认为请求时间"
+        },
+        "environParams": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalEnvironParamRequest"
+          },
+          "title": "环境参数数据"
         }
       }
     },

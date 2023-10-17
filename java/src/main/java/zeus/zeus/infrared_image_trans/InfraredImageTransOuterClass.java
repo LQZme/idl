@@ -43,7 +43,7 @@ public final class InfraredImageTransOuterClass {
      *检查条目
      * </pre>
      *
-     * <code>.data.medical.TInfraredCheck item = 2;</code>
+     * <code>.data.medical.InfraredCheckResponse item = 2;</code>
      * @return Whether the item field is set.
      */
     boolean hasItem();
@@ -52,18 +52,18 @@ public final class InfraredImageTransOuterClass {
      *检查条目
      * </pre>
      *
-     * <code>.data.medical.TInfraredCheck item = 2;</code>
+     * <code>.data.medical.InfraredCheckResponse item = 2;</code>
      * @return The item.
      */
-    data.medical.InfraredCheck.TInfraredCheck getItem();
+    data.medical.InfraredCheck.InfraredCheckResponse getItem();
     /**
      * <pre>
      *检查条目
      * </pre>
      *
-     * <code>.data.medical.TInfraredCheck item = 2;</code>
+     * <code>.data.medical.InfraredCheckResponse item = 2;</code>
      */
-    data.medical.InfraredCheck.TInfraredCheckOrBuilder getItemOrBuilder();
+    data.medical.InfraredCheck.InfraredCheckResponseOrBuilder getItemOrBuilder();
   }
   /**
    * Protobuf type {@code zeus.infrared_image_trans.TransOneRequest}
@@ -149,13 +149,13 @@ public final class InfraredImageTransOuterClass {
     }
 
     public static final int ITEM_FIELD_NUMBER = 2;
-    private data.medical.InfraredCheck.TInfraredCheck item_;
+    private data.medical.InfraredCheck.InfraredCheckResponse item_;
     /**
      * <pre>
      *检查条目
      * </pre>
      *
-     * <code>.data.medical.TInfraredCheck item = 2;</code>
+     * <code>.data.medical.InfraredCheckResponse item = 2;</code>
      * @return Whether the item field is set.
      */
     @java.lang.Override
@@ -167,23 +167,23 @@ public final class InfraredImageTransOuterClass {
      *检查条目
      * </pre>
      *
-     * <code>.data.medical.TInfraredCheck item = 2;</code>
+     * <code>.data.medical.InfraredCheckResponse item = 2;</code>
      * @return The item.
      */
     @java.lang.Override
-    public data.medical.InfraredCheck.TInfraredCheck getItem() {
-      return item_ == null ? data.medical.InfraredCheck.TInfraredCheck.getDefaultInstance() : item_;
+    public data.medical.InfraredCheck.InfraredCheckResponse getItem() {
+      return item_ == null ? data.medical.InfraredCheck.InfraredCheckResponse.getDefaultInstance() : item_;
     }
     /**
      * <pre>
      *检查条目
      * </pre>
      *
-     * <code>.data.medical.TInfraredCheck item = 2;</code>
+     * <code>.data.medical.InfraredCheckResponse item = 2;</code>
      */
     @java.lang.Override
-    public data.medical.InfraredCheck.TInfraredCheckOrBuilder getItemOrBuilder() {
-      return item_ == null ? data.medical.InfraredCheck.TInfraredCheck.getDefaultInstance() : item_;
+    public data.medical.InfraredCheck.InfraredCheckResponseOrBuilder getItemOrBuilder() {
+      return item_ == null ? data.medical.InfraredCheck.InfraredCheckResponse.getDefaultInstance() : item_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -640,15 +640,15 @@ public final class InfraredImageTransOuterClass {
         return this;
       }
 
-      private data.medical.InfraredCheck.TInfraredCheck item_;
+      private data.medical.InfraredCheck.InfraredCheckResponse item_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          data.medical.InfraredCheck.TInfraredCheck, data.medical.InfraredCheck.TInfraredCheck.Builder, data.medical.InfraredCheck.TInfraredCheckOrBuilder> itemBuilder_;
+          data.medical.InfraredCheck.InfraredCheckResponse, data.medical.InfraredCheck.InfraredCheckResponse.Builder, data.medical.InfraredCheck.InfraredCheckResponseOrBuilder> itemBuilder_;
       /**
        * <pre>
        *检查条目
        * </pre>
        *
-       * <code>.data.medical.TInfraredCheck item = 2;</code>
+       * <code>.data.medical.InfraredCheckResponse item = 2;</code>
        * @return Whether the item field is set.
        */
       public boolean hasItem() {
@@ -659,12 +659,12 @@ public final class InfraredImageTransOuterClass {
        *检查条目
        * </pre>
        *
-       * <code>.data.medical.TInfraredCheck item = 2;</code>
+       * <code>.data.medical.InfraredCheckResponse item = 2;</code>
        * @return The item.
        */
-      public data.medical.InfraredCheck.TInfraredCheck getItem() {
+      public data.medical.InfraredCheck.InfraredCheckResponse getItem() {
         if (itemBuilder_ == null) {
-          return item_ == null ? data.medical.InfraredCheck.TInfraredCheck.getDefaultInstance() : item_;
+          return item_ == null ? data.medical.InfraredCheck.InfraredCheckResponse.getDefaultInstance() : item_;
         } else {
           return itemBuilder_.getMessage();
         }
@@ -674,9 +674,9 @@ public final class InfraredImageTransOuterClass {
        *检查条目
        * </pre>
        *
-       * <code>.data.medical.TInfraredCheck item = 2;</code>
+       * <code>.data.medical.InfraredCheckResponse item = 2;</code>
        */
-      public Builder setItem(data.medical.InfraredCheck.TInfraredCheck value) {
+      public Builder setItem(data.medical.InfraredCheck.InfraredCheckResponse value) {
         if (itemBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -694,10 +694,10 @@ public final class InfraredImageTransOuterClass {
        *检查条目
        * </pre>
        *
-       * <code>.data.medical.TInfraredCheck item = 2;</code>
+       * <code>.data.medical.InfraredCheckResponse item = 2;</code>
        */
       public Builder setItem(
-          data.medical.InfraredCheck.TInfraredCheck.Builder builderForValue) {
+          data.medical.InfraredCheck.InfraredCheckResponse.Builder builderForValue) {
         if (itemBuilder_ == null) {
           item_ = builderForValue.build();
         } else {
@@ -712,13 +712,13 @@ public final class InfraredImageTransOuterClass {
        *检查条目
        * </pre>
        *
-       * <code>.data.medical.TInfraredCheck item = 2;</code>
+       * <code>.data.medical.InfraredCheckResponse item = 2;</code>
        */
-      public Builder mergeItem(data.medical.InfraredCheck.TInfraredCheck value) {
+      public Builder mergeItem(data.medical.InfraredCheck.InfraredCheckResponse value) {
         if (itemBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0) &&
             item_ != null &&
-            item_ != data.medical.InfraredCheck.TInfraredCheck.getDefaultInstance()) {
+            item_ != data.medical.InfraredCheck.InfraredCheckResponse.getDefaultInstance()) {
             getItemBuilder().mergeFrom(value);
           } else {
             item_ = value;
@@ -735,7 +735,7 @@ public final class InfraredImageTransOuterClass {
        *检查条目
        * </pre>
        *
-       * <code>.data.medical.TInfraredCheck item = 2;</code>
+       * <code>.data.medical.InfraredCheckResponse item = 2;</code>
        */
       public Builder clearItem() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -752,9 +752,9 @@ public final class InfraredImageTransOuterClass {
        *检查条目
        * </pre>
        *
-       * <code>.data.medical.TInfraredCheck item = 2;</code>
+       * <code>.data.medical.InfraredCheckResponse item = 2;</code>
        */
-      public data.medical.InfraredCheck.TInfraredCheck.Builder getItemBuilder() {
+      public data.medical.InfraredCheck.InfraredCheckResponse.Builder getItemBuilder() {
         bitField0_ |= 0x00000002;
         onChanged();
         return getItemFieldBuilder().getBuilder();
@@ -764,14 +764,14 @@ public final class InfraredImageTransOuterClass {
        *检查条目
        * </pre>
        *
-       * <code>.data.medical.TInfraredCheck item = 2;</code>
+       * <code>.data.medical.InfraredCheckResponse item = 2;</code>
        */
-      public data.medical.InfraredCheck.TInfraredCheckOrBuilder getItemOrBuilder() {
+      public data.medical.InfraredCheck.InfraredCheckResponseOrBuilder getItemOrBuilder() {
         if (itemBuilder_ != null) {
           return itemBuilder_.getMessageOrBuilder();
         } else {
           return item_ == null ?
-              data.medical.InfraredCheck.TInfraredCheck.getDefaultInstance() : item_;
+              data.medical.InfraredCheck.InfraredCheckResponse.getDefaultInstance() : item_;
         }
       }
       /**
@@ -779,14 +779,14 @@ public final class InfraredImageTransOuterClass {
        *检查条目
        * </pre>
        *
-       * <code>.data.medical.TInfraredCheck item = 2;</code>
+       * <code>.data.medical.InfraredCheckResponse item = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          data.medical.InfraredCheck.TInfraredCheck, data.medical.InfraredCheck.TInfraredCheck.Builder, data.medical.InfraredCheck.TInfraredCheckOrBuilder> 
+          data.medical.InfraredCheck.InfraredCheckResponse, data.medical.InfraredCheck.InfraredCheckResponse.Builder, data.medical.InfraredCheck.InfraredCheckResponseOrBuilder> 
           getItemFieldBuilder() {
         if (itemBuilder_ == null) {
           itemBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              data.medical.InfraredCheck.TInfraredCheck, data.medical.InfraredCheck.TInfraredCheck.Builder, data.medical.InfraredCheck.TInfraredCheckOrBuilder>(
+              data.medical.InfraredCheck.InfraredCheckResponse, data.medical.InfraredCheck.InfraredCheckResponse.Builder, data.medical.InfraredCheck.InfraredCheckResponseOrBuilder>(
                   getItem(),
                   getParentForChildren(),
                   isClean());
@@ -1764,18 +1764,18 @@ public final class InfraredImageTransOuterClass {
       "\n4zeus/infrared_image_trans/infrared_ima" +
       "ge_trans.proto\022\031zeus.infrared_image_tran" +
       "s\032\034google/api/annotations.proto\032\031data/TI" +
-      "nfraredCheck.proto\"O\n\017TransOneRequest\022\020\n" +
-      "\010check_id\030\001 \001(\t\022*\n\004item\030\002 \001(\0132\034.data.med" +
-      "ical.TInfraredCheck\"4\n\020TransOneResponse\022" +
-      "\017\n\007grayArr\030\001 \003(\005\022\017\n\007tempArr\030\002 \003(\0022\254\001\n\031In" +
-      "fraredImageTransService\022\216\001\n\010TransOne\022*.z" +
-      "eus.infrared_image_trans.TransOneRequest" +
-      "\032+.zeus.infrared_image_trans.TransOneRes" +
-      "ponse\")\202\323\344\223\002#\"\036/v1/infrared_image_trans/" +
-      "trans:\001*Bv\n\031zeus.infrared_image_transB\034I" +
-      "nfraredImageTransOuterClassZ;gitlab.yzyg" +
-      "s.com/physician/idl/go/zeus/infrared_ima" +
-      "ge_transb\006proto3"
+      "nfraredCheck.proto\"V\n\017TransOneRequest\022\020\n" +
+      "\010check_id\030\001 \001(\t\0221\n\004item\030\002 \001(\0132#.data.med" +
+      "ical.InfraredCheckResponse\"4\n\020TransOneRe" +
+      "sponse\022\017\n\007grayArr\030\001 \003(\005\022\017\n\007tempArr\030\002 \003(\002" +
+      "2\254\001\n\031InfraredImageTransService\022\216\001\n\010Trans" +
+      "One\022*.zeus.infrared_image_trans.TransOne" +
+      "Request\032+.zeus.infrared_image_trans.Tran" +
+      "sOneResponse\")\202\323\344\223\002#\"\036/v1/infrared_image" +
+      "_trans/trans:\001*Bv\n\031zeus.infrared_image_t" +
+      "ransB\034InfraredImageTransOuterClassZ;gitl" +
+      "ab.yzygs.com/physician/idl/go/zeus/infra" +
+      "red_image_transb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
