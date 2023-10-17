@@ -6181,11 +6181,17 @@ public final class InfraredCheck {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
      * <pre>
      * 参数类型 0：温度，1：湿度
      * </pre>
      *
-     * <code>int64 type = 1;</code>
+     * <code>int64 type = 2;</code>
      * @return The type.
      */
     long getType();
@@ -6195,7 +6201,7 @@ public final class InfraredCheck {
      * 参数类型文本 0：温度，1：湿度
      * </pre>
      *
-     * <code>string typeText = 2;</code>
+     * <code>string typeText = 3;</code>
      * @return The typeText.
      */
     java.lang.String getTypeText();
@@ -6204,7 +6210,7 @@ public final class InfraredCheck {
      * 参数类型文本 0：温度，1：湿度
      * </pre>
      *
-     * <code>string typeText = 2;</code>
+     * <code>string typeText = 3;</code>
      * @return The bytes for typeText.
      */
     com.google.protobuf.ByteString
@@ -6215,7 +6221,7 @@ public final class InfraredCheck {
      *参数名称
      * </pre>
      *
-     * <code>string paramName = 3;</code>
+     * <code>string paramName = 4;</code>
      * @return The paramName.
      */
     java.lang.String getParamName();
@@ -6224,7 +6230,7 @@ public final class InfraredCheck {
      *参数名称
      * </pre>
      *
-     * <code>string paramName = 3;</code>
+     * <code>string paramName = 4;</code>
      * @return The bytes for paramName.
      */
     com.google.protobuf.ByteString
@@ -6235,7 +6241,7 @@ public final class InfraredCheck {
      * 参数值
      * </pre>
      *
-     * <code>string paramValue = 4;</code>
+     * <code>string paramValue = 5;</code>
      * @return The paramValue.
      */
     java.lang.String getParamValue();
@@ -6244,7 +6250,7 @@ public final class InfraredCheck {
      * 参数值
      * </pre>
      *
-     * <code>string paramValue = 4;</code>
+     * <code>string paramValue = 5;</code>
      * @return The bytes for paramValue.
      */
     com.google.protobuf.ByteString
@@ -6255,7 +6261,7 @@ public final class InfraredCheck {
      * 标记是否作为当前环境默认使用的传感器值
      * </pre>
      *
-     * <code>bool asDefault = 5;</code>
+     * <code>bool asDefault = 6;</code>
      * @return The asDefault.
      */
     boolean getAsDefault();
@@ -6302,14 +6308,25 @@ public final class InfraredCheck {
               data.medical.InfraredCheck.EnvironParamRequest.class, data.medical.InfraredCheck.EnvironParamRequest.Builder.class);
     }
 
-    public static final int TYPE_FIELD_NUMBER = 1;
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    public static final int TYPE_FIELD_NUMBER = 2;
     private long type_ = 0L;
     /**
      * <pre>
      * 参数类型 0：温度，1：湿度
      * </pre>
      *
-     * <code>int64 type = 1;</code>
+     * <code>int64 type = 2;</code>
      * @return The type.
      */
     @java.lang.Override
@@ -6317,7 +6334,7 @@ public final class InfraredCheck {
       return type_;
     }
 
-    public static final int TYPETEXT_FIELD_NUMBER = 2;
+    public static final int TYPETEXT_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object typeText_ = "";
     /**
@@ -6325,7 +6342,7 @@ public final class InfraredCheck {
      * 参数类型文本 0：温度，1：湿度
      * </pre>
      *
-     * <code>string typeText = 2;</code>
+     * <code>string typeText = 3;</code>
      * @return The typeText.
      */
     @java.lang.Override
@@ -6346,7 +6363,7 @@ public final class InfraredCheck {
      * 参数类型文本 0：温度，1：湿度
      * </pre>
      *
-     * <code>string typeText = 2;</code>
+     * <code>string typeText = 3;</code>
      * @return The bytes for typeText.
      */
     @java.lang.Override
@@ -6364,7 +6381,7 @@ public final class InfraredCheck {
       }
     }
 
-    public static final int PARAMNAME_FIELD_NUMBER = 3;
+    public static final int PARAMNAME_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private volatile java.lang.Object paramName_ = "";
     /**
@@ -6372,7 +6389,7 @@ public final class InfraredCheck {
      *参数名称
      * </pre>
      *
-     * <code>string paramName = 3;</code>
+     * <code>string paramName = 4;</code>
      * @return The paramName.
      */
     @java.lang.Override
@@ -6393,7 +6410,7 @@ public final class InfraredCheck {
      *参数名称
      * </pre>
      *
-     * <code>string paramName = 3;</code>
+     * <code>string paramName = 4;</code>
      * @return The bytes for paramName.
      */
     @java.lang.Override
@@ -6411,7 +6428,7 @@ public final class InfraredCheck {
       }
     }
 
-    public static final int PARAMVALUE_FIELD_NUMBER = 4;
+    public static final int PARAMVALUE_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private volatile java.lang.Object paramValue_ = "";
     /**
@@ -6419,7 +6436,7 @@ public final class InfraredCheck {
      * 参数值
      * </pre>
      *
-     * <code>string paramValue = 4;</code>
+     * <code>string paramValue = 5;</code>
      * @return The paramValue.
      */
     @java.lang.Override
@@ -6440,7 +6457,7 @@ public final class InfraredCheck {
      * 参数值
      * </pre>
      *
-     * <code>string paramValue = 4;</code>
+     * <code>string paramValue = 5;</code>
      * @return The bytes for paramValue.
      */
     @java.lang.Override
@@ -6458,14 +6475,14 @@ public final class InfraredCheck {
       }
     }
 
-    public static final int ASDEFAULT_FIELD_NUMBER = 5;
+    public static final int ASDEFAULT_FIELD_NUMBER = 6;
     private boolean asDefault_ = false;
     /**
      * <pre>
      * 标记是否作为当前环境默认使用的传感器值
      * </pre>
      *
-     * <code>bool asDefault = 5;</code>
+     * <code>bool asDefault = 6;</code>
      * @return The asDefault.
      */
     @java.lang.Override
@@ -6487,20 +6504,23 @@ public final class InfraredCheck {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
+      }
       if (type_ != 0L) {
-        output.writeInt64(1, type_);
+        output.writeInt64(2, type_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(typeText_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, typeText_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, typeText_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(paramName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, paramName_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, paramName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(paramValue_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, paramValue_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, paramValue_);
       }
       if (asDefault_ != false) {
-        output.writeBool(5, asDefault_);
+        output.writeBool(6, asDefault_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -6511,22 +6531,26 @@ public final class InfraredCheck {
       if (size != -1) return size;
 
       size = 0;
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
+      }
       if (type_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, type_);
+          .computeInt64Size(2, type_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(typeText_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, typeText_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, typeText_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(paramName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, paramName_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, paramName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(paramValue_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, paramValue_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, paramValue_);
       }
       if (asDefault_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, asDefault_);
+          .computeBoolSize(6, asDefault_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -6543,6 +6567,8 @@ public final class InfraredCheck {
       }
       data.medical.InfraredCheck.EnvironParamRequest other = (data.medical.InfraredCheck.EnvironParamRequest) obj;
 
+      if (getId()
+          != other.getId()) return false;
       if (getType()
           != other.getType()) return false;
       if (!getTypeText()
@@ -6564,6 +6590,9 @@ public final class InfraredCheck {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getType());
@@ -6711,6 +6740,7 @@ public final class InfraredCheck {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        id_ = 0L;
         type_ = 0L;
         typeText_ = "";
         paramName_ = "";
@@ -6750,18 +6780,21 @@ public final class InfraredCheck {
       private void buildPartial0(data.medical.InfraredCheck.EnvironParamRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.type_ = type_;
+          result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.typeText_ = typeText_;
+          result.type_ = type_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.paramName_ = paramName_;
+          result.typeText_ = typeText_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.paramValue_ = paramValue_;
+          result.paramName_ = paramName_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.paramValue_ = paramValue_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.asDefault_ = asDefault_;
         }
       }
@@ -6810,22 +6843,25 @@ public final class InfraredCheck {
 
       public Builder mergeFrom(data.medical.InfraredCheck.EnvironParamRequest other) {
         if (other == data.medical.InfraredCheck.EnvironParamRequest.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
         if (other.getType() != 0L) {
           setType(other.getType());
         }
         if (!other.getTypeText().isEmpty()) {
           typeText_ = other.typeText_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         if (!other.getParamName().isEmpty()) {
           paramName_ = other.paramName_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         if (!other.getParamValue().isEmpty()) {
           paramValue_ = other.paramValue_;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         if (other.getAsDefault() != false) {
@@ -6858,30 +6894,35 @@ public final class InfraredCheck {
                 done = true;
                 break;
               case 8: {
-                type_ = input.readInt64();
+                id_ = input.readInt64();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 18: {
-                typeText_ = input.readStringRequireUtf8();
+              case 16: {
+                type_ = input.readInt64();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
+              } // case 16
               case 26: {
-                paramName_ = input.readStringRequireUtf8();
+                typeText_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 34: {
-                paramValue_ = input.readStringRequireUtf8();
+                paramName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
-              case 40: {
-                asDefault_ = input.readBool();
+              case 42: {
+                paramValue_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 40
+              } // case 42
+              case 48: {
+                asDefault_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6899,13 +6940,45 @@ public final class InfraredCheck {
       }
       private int bitField0_;
 
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+
       private long type_ ;
       /**
        * <pre>
        * 参数类型 0：温度，1：湿度
        * </pre>
        *
-       * <code>int64 type = 1;</code>
+       * <code>int64 type = 2;</code>
        * @return The type.
        */
       @java.lang.Override
@@ -6917,14 +6990,14 @@ public final class InfraredCheck {
        * 参数类型 0：温度，1：湿度
        * </pre>
        *
-       * <code>int64 type = 1;</code>
+       * <code>int64 type = 2;</code>
        * @param value The type to set.
        * @return This builder for chaining.
        */
       public Builder setType(long value) {
 
         type_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -6933,11 +7006,11 @@ public final class InfraredCheck {
        * 参数类型 0：温度，1：湿度
        * </pre>
        *
-       * <code>int64 type = 1;</code>
+       * <code>int64 type = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         type_ = 0L;
         onChanged();
         return this;
@@ -6949,7 +7022,7 @@ public final class InfraredCheck {
        * 参数类型文本 0：温度，1：湿度
        * </pre>
        *
-       * <code>string typeText = 2;</code>
+       * <code>string typeText = 3;</code>
        * @return The typeText.
        */
       public java.lang.String getTypeText() {
@@ -6969,7 +7042,7 @@ public final class InfraredCheck {
        * 参数类型文本 0：温度，1：湿度
        * </pre>
        *
-       * <code>string typeText = 2;</code>
+       * <code>string typeText = 3;</code>
        * @return The bytes for typeText.
        */
       public com.google.protobuf.ByteString
@@ -6990,7 +7063,7 @@ public final class InfraredCheck {
        * 参数类型文本 0：温度，1：湿度
        * </pre>
        *
-       * <code>string typeText = 2;</code>
+       * <code>string typeText = 3;</code>
        * @param value The typeText to set.
        * @return This builder for chaining.
        */
@@ -6998,7 +7071,7 @@ public final class InfraredCheck {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         typeText_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -7007,12 +7080,12 @@ public final class InfraredCheck {
        * 参数类型文本 0：温度，1：湿度
        * </pre>
        *
-       * <code>string typeText = 2;</code>
+       * <code>string typeText = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearTypeText() {
         typeText_ = getDefaultInstance().getTypeText();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -7021,7 +7094,7 @@ public final class InfraredCheck {
        * 参数类型文本 0：温度，1：湿度
        * </pre>
        *
-       * <code>string typeText = 2;</code>
+       * <code>string typeText = 3;</code>
        * @param value The bytes for typeText to set.
        * @return This builder for chaining.
        */
@@ -7030,7 +7103,7 @@ public final class InfraredCheck {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         typeText_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -7041,7 +7114,7 @@ public final class InfraredCheck {
        *参数名称
        * </pre>
        *
-       * <code>string paramName = 3;</code>
+       * <code>string paramName = 4;</code>
        * @return The paramName.
        */
       public java.lang.String getParamName() {
@@ -7061,7 +7134,7 @@ public final class InfraredCheck {
        *参数名称
        * </pre>
        *
-       * <code>string paramName = 3;</code>
+       * <code>string paramName = 4;</code>
        * @return The bytes for paramName.
        */
       public com.google.protobuf.ByteString
@@ -7082,7 +7155,7 @@ public final class InfraredCheck {
        *参数名称
        * </pre>
        *
-       * <code>string paramName = 3;</code>
+       * <code>string paramName = 4;</code>
        * @param value The paramName to set.
        * @return This builder for chaining.
        */
@@ -7090,7 +7163,7 @@ public final class InfraredCheck {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         paramName_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -7099,12 +7172,12 @@ public final class InfraredCheck {
        *参数名称
        * </pre>
        *
-       * <code>string paramName = 3;</code>
+       * <code>string paramName = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearParamName() {
         paramName_ = getDefaultInstance().getParamName();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -7113,7 +7186,7 @@ public final class InfraredCheck {
        *参数名称
        * </pre>
        *
-       * <code>string paramName = 3;</code>
+       * <code>string paramName = 4;</code>
        * @param value The bytes for paramName to set.
        * @return This builder for chaining.
        */
@@ -7122,7 +7195,7 @@ public final class InfraredCheck {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         paramName_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -7133,7 +7206,7 @@ public final class InfraredCheck {
        * 参数值
        * </pre>
        *
-       * <code>string paramValue = 4;</code>
+       * <code>string paramValue = 5;</code>
        * @return The paramValue.
        */
       public java.lang.String getParamValue() {
@@ -7153,7 +7226,7 @@ public final class InfraredCheck {
        * 参数值
        * </pre>
        *
-       * <code>string paramValue = 4;</code>
+       * <code>string paramValue = 5;</code>
        * @return The bytes for paramValue.
        */
       public com.google.protobuf.ByteString
@@ -7174,7 +7247,7 @@ public final class InfraredCheck {
        * 参数值
        * </pre>
        *
-       * <code>string paramValue = 4;</code>
+       * <code>string paramValue = 5;</code>
        * @param value The paramValue to set.
        * @return This builder for chaining.
        */
@@ -7182,7 +7255,7 @@ public final class InfraredCheck {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         paramValue_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -7191,12 +7264,12 @@ public final class InfraredCheck {
        * 参数值
        * </pre>
        *
-       * <code>string paramValue = 4;</code>
+       * <code>string paramValue = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearParamValue() {
         paramValue_ = getDefaultInstance().getParamValue();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
@@ -7205,7 +7278,7 @@ public final class InfraredCheck {
        * 参数值
        * </pre>
        *
-       * <code>string paramValue = 4;</code>
+       * <code>string paramValue = 5;</code>
        * @param value The bytes for paramValue to set.
        * @return This builder for chaining.
        */
@@ -7214,7 +7287,7 @@ public final class InfraredCheck {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         paramValue_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -7225,7 +7298,7 @@ public final class InfraredCheck {
        * 标记是否作为当前环境默认使用的传感器值
        * </pre>
        *
-       * <code>bool asDefault = 5;</code>
+       * <code>bool asDefault = 6;</code>
        * @return The asDefault.
        */
       @java.lang.Override
@@ -7237,14 +7310,14 @@ public final class InfraredCheck {
        * 标记是否作为当前环境默认使用的传感器值
        * </pre>
        *
-       * <code>bool asDefault = 5;</code>
+       * <code>bool asDefault = 6;</code>
        * @param value The asDefault to set.
        * @return This builder for chaining.
        */
       public Builder setAsDefault(boolean value) {
 
         asDefault_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -7253,11 +7326,11 @@ public final class InfraredCheck {
        * 标记是否作为当前环境默认使用的传感器值
        * </pre>
        *
-       * <code>bool asDefault = 5;</code>
+       * <code>bool asDefault = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearAsDefault() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         asDefault_ = false;
         onChanged();
         return this;
@@ -12868,38 +12941,38 @@ public final class InfraredCheck {
       "ht\030\007 \001(\003\022\024\n\014positionType\030\010 \001(\t\022\024\n\014positi" +
       "onName\030\t \001(\t\022\022\n\ncreateTime\030\n \001(\t\022\036\n\026temp" +
       "eratureCoefficient\030\013 \001(\003\022\020\n\010uniqueId\030\014 \001" +
-      "(\t\022\027\n\017acquisitionTime\030\r \001(\t\"o\n\023EnvironPa" +
-      "ramRequest\022\014\n\004type\030\001 \001(\003\022\020\n\010typeText\030\002 \001" +
-      "(\t\022\021\n\tparamName\030\003 \001(\t\022\022\n\nparamValue\030\004 \001(" +
-      "\t\022\021\n\tasDefault\030\005 \001(\010\"\302\002\n\rCheckRecordVo\022\n" +
-      "\n\002id\030\001 \001(\003\022\022\n\nclinicCode\030\002 \001(\t\022\021\n\tpatien" +
-      "tId\030\003 \001(\t\022\017\n\007checkId\030\004 \001(\t\022\017\n\007visitNo\030\005 " +
-      "\001(\t\022\020\n\010username\030\006 \001(\t\022\r\n\005phone\030\007 \001(\t\022\016\n\006" +
-      "gender\030\010 \001(\003\022\013\n\003age\030\t \001(\003\022\021\n\tcheckType\030\n" +
-      " \001(\003\022\017\n\007project\030\013 \001(\003\022\023\n\013projectName\030\014 \001" +
-      "(\t\022\023\n\013checkStatus\030\r \001(\003\022\027\n\017applicationTi" +
-      "me\030\016 \001(\t\022\021\n\tcheckTime\030\017 \001(\t\022\021\n\taliasCode" +
-      "\030\020 \001(\t\022\021\n\taliasName\030\021 \001(\t\".\n\034CreateTInfr" +
-      "aredCheckResponse\022\016\n\006result\030\001 \001(\t\"d\n\031Lis" +
-      "tInfraredCheckResponse\022G\n\024infraredCheckR" +
-      "equest\030\001 \003(\0132).data.medical.CreateTInfra" +
-      "redCheckRequest\"-\n\032InfraredCheckFinishRe" +
-      "quest\022\017\n\007checkId\030\001 \001(\t\"-\n\033InfraredCheckF" +
-      "inishResponse\022\016\n\006result\030\001 \001(\t2\322\003\n\024Infrar" +
-      "edCheckService\022\212\001\n\021GetTInfraredCheck\022&.d" +
-      "ata.medical.GetTInfraredCheckRequest\032\'.d" +
-      "ata.medical.ListInfraredCheckResponse\"$\202" +
-      "\323\344\223\002\036\022\034/v1/infrared/check/{checkId}\022\214\001\n\024" +
-      "CreateTInfraredCheck\022).data.medical.Crea" +
-      "teTInfraredCheckRequest\032*.data.medical.C" +
-      "reateTInfraredCheckResponse\"\035\202\323\344\223\002\027\"\022/v1" +
-      "/infrared/check:\001*\022\235\001\n\031NotifyInfraredChe" +
-      "ckFinish\022(.data.medical.InfraredCheckFin" +
-      "ishRequest\032).data.medical.InfraredCheckF" +
-      "inishResponse\"+\202\323\344\223\002%\" /v1/infrared/chec" +
-      "k/notify/finish:\001*BE\n\014data.medicalB\rInfr" +
-      "aredCheckZ&gitlab.yzygs.com/physician/id" +
-      "l/go/datab\006proto3"
+      "(\t\022\027\n\017acquisitionTime\030\r \001(\t\"{\n\023EnvironPa" +
+      "ramRequest\022\n\n\002id\030\001 \001(\003\022\014\n\004type\030\002 \001(\003\022\020\n\010" +
+      "typeText\030\003 \001(\t\022\021\n\tparamName\030\004 \001(\t\022\022\n\npar" +
+      "amValue\030\005 \001(\t\022\021\n\tasDefault\030\006 \001(\010\"\302\002\n\rChe" +
+      "ckRecordVo\022\n\n\002id\030\001 \001(\003\022\022\n\nclinicCode\030\002 \001" +
+      "(\t\022\021\n\tpatientId\030\003 \001(\t\022\017\n\007checkId\030\004 \001(\t\022\017" +
+      "\n\007visitNo\030\005 \001(\t\022\020\n\010username\030\006 \001(\t\022\r\n\005pho" +
+      "ne\030\007 \001(\t\022\016\n\006gender\030\010 \001(\003\022\013\n\003age\030\t \001(\003\022\021\n" +
+      "\tcheckType\030\n \001(\003\022\017\n\007project\030\013 \001(\003\022\023\n\013pro" +
+      "jectName\030\014 \001(\t\022\023\n\013checkStatus\030\r \001(\003\022\027\n\017a" +
+      "pplicationTime\030\016 \001(\t\022\021\n\tcheckTime\030\017 \001(\t\022" +
+      "\021\n\taliasCode\030\020 \001(\t\022\021\n\taliasName\030\021 \001(\t\".\n" +
+      "\034CreateTInfraredCheckResponse\022\016\n\006result\030" +
+      "\001 \001(\t\"d\n\031ListInfraredCheckResponse\022G\n\024in" +
+      "fraredCheckRequest\030\001 \003(\0132).data.medical." +
+      "CreateTInfraredCheckRequest\"-\n\032InfraredC" +
+      "heckFinishRequest\022\017\n\007checkId\030\001 \001(\t\"-\n\033In" +
+      "fraredCheckFinishResponse\022\016\n\006result\030\001 \001(" +
+      "\t2\322\003\n\024InfraredCheckService\022\212\001\n\021GetTInfra" +
+      "redCheck\022&.data.medical.GetTInfraredChec" +
+      "kRequest\032\'.data.medical.ListInfraredChec" +
+      "kResponse\"$\202\323\344\223\002\036\022\034/v1/infrared/check/{c" +
+      "heckId}\022\214\001\n\024CreateTInfraredCheck\022).data." +
+      "medical.CreateTInfraredCheckRequest\032*.da" +
+      "ta.medical.CreateTInfraredCheckResponse\"" +
+      "\035\202\323\344\223\002\027\"\022/v1/infrared/check:\001*\022\235\001\n\031Notif" +
+      "yInfraredCheckFinish\022(.data.medical.Infr" +
+      "aredCheckFinishRequest\032).data.medical.In" +
+      "fraredCheckFinishResponse\"+\202\323\344\223\002%\" /v1/i" +
+      "nfrared/check/notify/finish:\001*BE\n\014data.m" +
+      "edicalB\rInfraredCheckZ&gitlab.yzygs.com/" +
+      "physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -12929,7 +13002,7 @@ public final class InfraredCheck {
     internal_static_data_medical_EnvironParamRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_EnvironParamRequest_descriptor,
-        new java.lang.String[] { "Type", "TypeText", "ParamName", "ParamValue", "AsDefault", });
+        new java.lang.String[] { "Id", "Type", "TypeText", "ParamName", "ParamValue", "AsDefault", });
     internal_static_data_medical_CheckRecordVo_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_data_medical_CheckRecordVo_fieldAccessorTable = new
