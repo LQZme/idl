@@ -1281,6 +1281,74 @@ func (m *GetPlanResponse) validate(all bool) error {
 
 	}
 
+	for idx, item := range m.GetPhysicalSteps() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetPlanResponseValidationError{
+						field:  fmt.Sprintf("PhysicalSteps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetPlanResponseValidationError{
+						field:  fmt.Sprintf("PhysicalSteps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetPlanResponseValidationError{
+					field:  fmt.Sprintf("PhysicalSteps[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetPatSteps() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetPlanResponseValidationError{
+						field:  fmt.Sprintf("PatSteps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetPlanResponseValidationError{
+						field:  fmt.Sprintf("PatSteps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetPlanResponseValidationError{
+					field:  fmt.Sprintf("PatSteps[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
 	if len(errors) > 0 {
 		return GetPlanResponseMultiError(errors)
 	}
@@ -2092,6 +2160,235 @@ var _ interface {
 	ErrorName() string
 } = MoxibustionStepValidationError{}
 
+// Validate checks the field values on PhysicalStep with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *PhysicalStep) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PhysicalStep with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in PhysicalStepMultiError, or
+// nil if none found.
+func (m *PhysicalStep) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PhysicalStep) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for ExternalTreatId
+
+	// no validation rules for No
+
+	// no validation rules for Name
+
+	// no validation rules for Content
+
+	if len(errors) > 0 {
+		return PhysicalStepMultiError(errors)
+	}
+
+	return nil
+}
+
+// PhysicalStepMultiError is an error wrapping multiple validation errors
+// returned by PhysicalStep.ValidateAll() if the designated constraints aren't met.
+type PhysicalStepMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PhysicalStepMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PhysicalStepMultiError) AllErrors() []error { return m }
+
+// PhysicalStepValidationError is the validation error returned by
+// PhysicalStep.Validate if the designated constraints aren't met.
+type PhysicalStepValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PhysicalStepValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PhysicalStepValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PhysicalStepValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PhysicalStepValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PhysicalStepValidationError) ErrorName() string { return "PhysicalStepValidationError" }
+
+// Error satisfies the builtin error interface
+func (e PhysicalStepValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPhysicalStep.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PhysicalStepValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PhysicalStepValidationError{}
+
+// Validate checks the field values on PatStep with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *PatStep) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PatStep with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in PatStepMultiError, or nil if none found.
+func (m *PatStep) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PatStep) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for ExternalTreatId
+
+	// no validation rules for No
+
+	// no validation rules for Content
+
+	// no validation rules for KeyAcupoint
+
+	// no validation rules for Position
+
+	// no validation rules for Technique
+
+	// no validation rules for OperationDirection
+
+	// no validation rules for Duration
+
+	// no validation rules for Efficacy
+
+	// no validation rules for Pictures
+
+	if len(errors) > 0 {
+		return PatStepMultiError(errors)
+	}
+
+	return nil
+}
+
+// PatStepMultiError is an error wrapping multiple validation errors returned
+// by PatStep.ValidateAll() if the designated constraints aren't met.
+type PatStepMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PatStepMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PatStepMultiError) AllErrors() []error { return m }
+
+// PatStepValidationError is the validation error returned by PatStep.Validate
+// if the designated constraints aren't met.
+type PatStepValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PatStepValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PatStepValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PatStepValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PatStepValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PatStepValidationError) ErrorName() string { return "PatStepValidationError" }
+
+// Error satisfies the builtin error interface
+func (e PatStepValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPatStep.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PatStepValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PatStepValidationError{}
+
 // Validate checks the field values on MassageTreat with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
@@ -2578,6 +2875,331 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = MoxibustionTreatValidationError{}
+
+// Validate checks the field values on PhysicalTreat with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *PhysicalTreat) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PhysicalTreat with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in PhysicalTreatMultiError, or
+// nil if none found.
+func (m *PhysicalTreat) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PhysicalTreat) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if all {
+		switch v := interface{}(m.GetBasic()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, PhysicalTreatValidationError{
+					field:  "Basic",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, PhysicalTreatValidationError{
+					field:  "Basic",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetBasic()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return PhysicalTreatValidationError{
+				field:  "Basic",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	for idx, item := range m.GetSteps() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, PhysicalTreatValidationError{
+						field:  fmt.Sprintf("Steps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, PhysicalTreatValidationError{
+						field:  fmt.Sprintf("Steps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return PhysicalTreatValidationError{
+					field:  fmt.Sprintf("Steps[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return PhysicalTreatMultiError(errors)
+	}
+
+	return nil
+}
+
+// PhysicalTreatMultiError is an error wrapping multiple validation errors
+// returned by PhysicalTreat.ValidateAll() if the designated constraints
+// aren't met.
+type PhysicalTreatMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PhysicalTreatMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PhysicalTreatMultiError) AllErrors() []error { return m }
+
+// PhysicalTreatValidationError is the validation error returned by
+// PhysicalTreat.Validate if the designated constraints aren't met.
+type PhysicalTreatValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PhysicalTreatValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PhysicalTreatValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PhysicalTreatValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PhysicalTreatValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PhysicalTreatValidationError) ErrorName() string { return "PhysicalTreatValidationError" }
+
+// Error satisfies the builtin error interface
+func (e PhysicalTreatValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPhysicalTreat.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PhysicalTreatValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PhysicalTreatValidationError{}
+
+// Validate checks the field values on PatTreat with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *PatTreat) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PatTreat with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in PatTreatMultiError, or nil
+// if none found.
+func (m *PatTreat) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PatTreat) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if all {
+		switch v := interface{}(m.GetBasic()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, PatTreatValidationError{
+					field:  "Basic",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, PatTreatValidationError{
+					field:  "Basic",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetBasic()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return PatTreatValidationError{
+				field:  "Basic",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	for idx, item := range m.GetSteps() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, PatTreatValidationError{
+						field:  fmt.Sprintf("Steps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, PatTreatValidationError{
+						field:  fmt.Sprintf("Steps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return PatTreatValidationError{
+					field:  fmt.Sprintf("Steps[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return PatTreatMultiError(errors)
+	}
+
+	return nil
+}
+
+// PatTreatMultiError is an error wrapping multiple validation errors returned
+// by PatTreat.ValidateAll() if the designated constraints aren't met.
+type PatTreatMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PatTreatMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PatTreatMultiError) AllErrors() []error { return m }
+
+// PatTreatValidationError is the validation error returned by
+// PatTreat.Validate if the designated constraints aren't met.
+type PatTreatValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PatTreatValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PatTreatValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PatTreatValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PatTreatValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PatTreatValidationError) ErrorName() string { return "PatTreatValidationError" }
+
+// Error satisfies the builtin error interface
+func (e PatTreatValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPatTreat.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PatTreatValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PatTreatValidationError{}
 
 // Validate checks the field values on DeletePlanRequest with the rules defined
 // in the proto definition for this message. If any rules are violated, the

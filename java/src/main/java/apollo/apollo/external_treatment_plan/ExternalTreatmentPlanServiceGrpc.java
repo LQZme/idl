@@ -108,6 +108,68 @@ public final class ExternalTreatmentPlanServiceGrpc {
     return getCreateUpdateMoxibustionPlanMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat,
+      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat> getCreateUpdatePhysicalPlanMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CreateUpdatePhysicalPlan",
+      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat.class,
+      responseType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat,
+      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat> getCreateUpdatePhysicalPlanMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat> getCreateUpdatePhysicalPlanMethod;
+    if ((getCreateUpdatePhysicalPlanMethod = ExternalTreatmentPlanServiceGrpc.getCreateUpdatePhysicalPlanMethod) == null) {
+      synchronized (ExternalTreatmentPlanServiceGrpc.class) {
+        if ((getCreateUpdatePhysicalPlanMethod = ExternalTreatmentPlanServiceGrpc.getCreateUpdatePhysicalPlanMethod) == null) {
+          ExternalTreatmentPlanServiceGrpc.getCreateUpdatePhysicalPlanMethod = getCreateUpdatePhysicalPlanMethod =
+              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateUpdatePhysicalPlan"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat.getDefaultInstance()))
+              .setSchemaDescriptor(new ExternalTreatmentPlanServiceMethodDescriptorSupplier("CreateUpdatePhysicalPlan"))
+              .build();
+        }
+      }
+    }
+    return getCreateUpdatePhysicalPlanMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat,
+      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat> getCreateUpdatePatPlanMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CreateUpdatePatPlan",
+      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat.class,
+      responseType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat,
+      apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat> getCreateUpdatePatPlanMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat> getCreateUpdatePatPlanMethod;
+    if ((getCreateUpdatePatPlanMethod = ExternalTreatmentPlanServiceGrpc.getCreateUpdatePatPlanMethod) == null) {
+      synchronized (ExternalTreatmentPlanServiceGrpc.class) {
+        if ((getCreateUpdatePatPlanMethod = ExternalTreatmentPlanServiceGrpc.getCreateUpdatePatPlanMethod) == null) {
+          ExternalTreatmentPlanServiceGrpc.getCreateUpdatePatPlanMethod = getCreateUpdatePatPlanMethod =
+              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateUpdatePatPlan"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat.getDefaultInstance()))
+              .setSchemaDescriptor(new ExternalTreatmentPlanServiceMethodDescriptorSupplier("CreateUpdatePatPlan"))
+              .build();
+        }
+      }
+    }
+    return getCreateUpdatePatPlanMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat,
       apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat> getCreateUpdateMethod;
 
@@ -344,7 +406,7 @@ public final class ExternalTreatmentPlanServiceGrpc {
 
     /**
      * <pre>
-     * 创建/更新推拿外治方案
+     * 创建/更新古法经络按摩外治方案
      * </pre>
      */
     public void createUpdateMassagePlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageTreat request,
@@ -354,7 +416,7 @@ public final class ExternalTreatmentPlanServiceGrpc {
 
     /**
      * <pre>
-     * 创建/更新罐外治方案
+     * 创建/更新纳米国瓷能量罐外治方案
      * </pre>
      */
     public void createUpdatePotPlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotTreat request,
@@ -364,12 +426,32 @@ public final class ExternalTreatmentPlanServiceGrpc {
 
     /**
      * <pre>
-     * 创建/更新灸外治方案
+     * 创建/更新智能红外光灸外治方案
      * </pre>
      */
     public void createUpdateMoxibustionPlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionTreat request,
         io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionTreat> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdateMoxibustionPlanMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 创建/更新九象特色体质调理外治方案
+     * </pre>
+     */
+    public void createUpdatePhysicalPlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdatePhysicalPlanMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 创建/更新自然拍打法外治方案
+     * </pre>
+     */
+    public void createUpdatePatPlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdatePatPlanMethod(), responseObserver);
     }
 
     /**
@@ -456,6 +538,20 @@ public final class ExternalTreatmentPlanServiceGrpc {
                 apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionTreat>(
                   this, METHODID_CREATE_UPDATE_MOXIBUSTION_PLAN)))
           .addMethod(
+            getCreateUpdatePhysicalPlanMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat,
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat>(
+                  this, METHODID_CREATE_UPDATE_PHYSICAL_PLAN)))
+          .addMethod(
+            getCreateUpdatePatPlanMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat,
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat>(
+                  this, METHODID_CREATE_UPDATE_PAT_PLAN)))
+          .addMethod(
             getCreateUpdateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
@@ -517,7 +613,7 @@ public final class ExternalTreatmentPlanServiceGrpc {
 
     /**
      * <pre>
-     * 创建/更新推拿外治方案
+     * 创建/更新古法经络按摩外治方案
      * </pre>
      */
     public void createUpdateMassagePlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageTreat request,
@@ -528,7 +624,7 @@ public final class ExternalTreatmentPlanServiceGrpc {
 
     /**
      * <pre>
-     * 创建/更新罐外治方案
+     * 创建/更新纳米国瓷能量罐外治方案
      * </pre>
      */
     public void createUpdatePotPlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotTreat request,
@@ -539,13 +635,35 @@ public final class ExternalTreatmentPlanServiceGrpc {
 
     /**
      * <pre>
-     * 创建/更新灸外治方案
+     * 创建/更新智能红外光灸外治方案
      * </pre>
      */
     public void createUpdateMoxibustionPlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionTreat request,
         io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionTreat> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateUpdateMoxibustionPlanMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 创建/更新九象特色体质调理外治方案
+     * </pre>
+     */
+    public void createUpdatePhysicalPlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCreateUpdatePhysicalPlanMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 创建/更新自然拍打法外治方案
+     * </pre>
+     */
+    public void createUpdatePatPlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCreateUpdatePatPlanMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -631,7 +749,7 @@ public final class ExternalTreatmentPlanServiceGrpc {
 
     /**
      * <pre>
-     * 创建/更新推拿外治方案
+     * 创建/更新古法经络按摩外治方案
      * </pre>
      */
     public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageTreat createUpdateMassagePlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageTreat request) {
@@ -641,7 +759,7 @@ public final class ExternalTreatmentPlanServiceGrpc {
 
     /**
      * <pre>
-     * 创建/更新罐外治方案
+     * 创建/更新纳米国瓷能量罐外治方案
      * </pre>
      */
     public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotTreat createUpdatePotPlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotTreat request) {
@@ -651,12 +769,32 @@ public final class ExternalTreatmentPlanServiceGrpc {
 
     /**
      * <pre>
-     * 创建/更新灸外治方案
+     * 创建/更新智能红外光灸外治方案
      * </pre>
      */
     public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionTreat createUpdateMoxibustionPlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionTreat request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateUpdateMoxibustionPlanMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 创建/更新九象特色体质调理外治方案
+     * </pre>
+     */
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat createUpdatePhysicalPlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCreateUpdatePhysicalPlanMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 创建/更新自然拍打法外治方案
+     * </pre>
+     */
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat createUpdatePatPlan(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCreateUpdatePatPlanMethod(), getCallOptions(), request);
     }
 
     /**
@@ -736,7 +874,7 @@ public final class ExternalTreatmentPlanServiceGrpc {
 
     /**
      * <pre>
-     * 创建/更新推拿外治方案
+     * 创建/更新古法经络按摩外治方案
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MassageTreat> createUpdateMassagePlan(
@@ -747,7 +885,7 @@ public final class ExternalTreatmentPlanServiceGrpc {
 
     /**
      * <pre>
-     * 创建/更新罐外治方案
+     * 创建/更新纳米国瓷能量罐外治方案
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PotTreat> createUpdatePotPlan(
@@ -758,13 +896,35 @@ public final class ExternalTreatmentPlanServiceGrpc {
 
     /**
      * <pre>
-     * 创建/更新灸外治方案
+     * 创建/更新智能红外光灸外治方案
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionTreat> createUpdateMoxibustionPlan(
         apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionTreat request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateUpdateMoxibustionPlanMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 创建/更新九象特色体质调理外治方案
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat> createUpdatePhysicalPlan(
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCreateUpdatePhysicalPlanMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 创建/更新自然拍打法外治方案
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat> createUpdatePatPlan(
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCreateUpdatePatPlanMethod(), getCallOptions()), request);
     }
 
     /**
@@ -837,12 +997,14 @@ public final class ExternalTreatmentPlanServiceGrpc {
   private static final int METHODID_CREATE_UPDATE_MASSAGE_PLAN = 0;
   private static final int METHODID_CREATE_UPDATE_POT_PLAN = 1;
   private static final int METHODID_CREATE_UPDATE_MOXIBUSTION_PLAN = 2;
-  private static final int METHODID_CREATE_UPDATE = 3;
-  private static final int METHODID_GET = 4;
-  private static final int METHODID_GET_BY_CODE = 5;
-  private static final int METHODID_LIST = 6;
-  private static final int METHODID_DELETE_PLAN = 7;
-  private static final int METHODID_CHANGE_STATUS = 8;
+  private static final int METHODID_CREATE_UPDATE_PHYSICAL_PLAN = 3;
+  private static final int METHODID_CREATE_UPDATE_PAT_PLAN = 4;
+  private static final int METHODID_CREATE_UPDATE = 5;
+  private static final int METHODID_GET = 6;
+  private static final int METHODID_GET_BY_CODE = 7;
+  private static final int METHODID_LIST = 8;
+  private static final int METHODID_DELETE_PLAN = 9;
+  private static final int METHODID_CHANGE_STATUS = 10;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -872,6 +1034,14 @@ public final class ExternalTreatmentPlanServiceGrpc {
         case METHODID_CREATE_UPDATE_MOXIBUSTION_PLAN:
           serviceImpl.createUpdateMoxibustionPlan((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionTreat) request,
               (io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.MoxibustionTreat>) responseObserver);
+          break;
+        case METHODID_CREATE_UPDATE_PHYSICAL_PLAN:
+          serviceImpl.createUpdatePhysicalPlan((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PhysicalTreat>) responseObserver);
+          break;
+        case METHODID_CREATE_UPDATE_PAT_PLAN:
+          serviceImpl.createUpdatePatPlan((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.PatTreat>) responseObserver);
           break;
         case METHODID_CREATE_UPDATE:
           serviceImpl.createUpdate((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreat) request,
@@ -961,6 +1131,8 @@ public final class ExternalTreatmentPlanServiceGrpc {
               .addMethod(getCreateUpdateMassagePlanMethod())
               .addMethod(getCreateUpdatePotPlanMethod())
               .addMethod(getCreateUpdateMoxibustionPlanMethod())
+              .addMethod(getCreateUpdatePhysicalPlanMethod())
+              .addMethod(getCreateUpdatePatPlanMethod())
               .addMethod(getCreateUpdateMethod())
               .addMethod(getGetMethod())
               .addMethod(getGetByCodeMethod())
