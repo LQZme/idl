@@ -98,16 +98,17 @@ message InfraredCheckRequest {
 
 // 环境信息
 message EnvironParamRequest {
+  int64 id = 1;
   // 参数类型 0：温度，1：湿度
-  int64 type = 1;
+  int64 type = 2;
   // 参数类型文本 0：温度，1：湿度
-  string typeText = 2;
+  string typeText = 3;
   //参数名称
-  string paramName = 3;
+  string paramName = 4;
   // 参数值
-  string paramValue = 4;
+  string paramValue = 5;
   // 标记是否作为当前环境默认使用的传感器值
-  bool asDefault = 5;
+  bool asDefault = 6;
 }
 
 // 检查记录信息
