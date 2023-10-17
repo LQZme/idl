@@ -272,8 +272,7 @@
       "type": "object",
       "properties": {
         "result": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "添加结果"
         }
       }
@@ -317,73 +316,19 @@
       "type": "object",
       "properties": {
         "result": {
-          "type": "integer",
-          "format": "int32"
+          "type": "string"
         }
       }
     },
     "medicalListInfraredCheckResponse": {
       "type": "object",
       "properties": {
-        "items": {
+        "infraredCheckRequest": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/medicalTInfraredCheck"
-          },
-          "title": "list"
-        }
-      }
-    },
-    "medicalTInfraredCheck": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64",
-          "title": "id  返回为空"
-        },
-        "patientId": {
-          "type": "string",
-          "title": "患者id"
-        },
-        "checkId": {
-          "type": "string",
-          "title": "检查id"
-        },
-        "temperaturesUrl": {
-          "type": "string",
-          "title": "温度数组文件路径"
-        },
-        "grayscaleUrl": {
-          "type": "string",
-          "title": "灰度数组文件路径"
-        },
-        "imageUrl": {
-          "type": "string",
-          "title": "灰度生成图像"
-        },
-        "imageWidth": {
-          "type": "string",
-          "format": "int64",
-          "title": "图像宽度px"
-        },
-        "imageHeight": {
-          "type": "string",
-          "format": "int64",
-          "title": "图像高度px"
-        },
-        "positionType": {
-          "type": "string",
-          "title": "体位类型"
-        },
-        "positionName": {
-          "type": "string",
-          "title": "体位名称"
-        },
-        "checkType": {
-          "type": "string",
-          "title": "检查类型"
+            "$ref": "#/definitions/medicalCreateTInfraredCheckRequest"
+          }
         }
       }
     },

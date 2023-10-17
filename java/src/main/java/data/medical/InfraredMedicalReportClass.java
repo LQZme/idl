@@ -629,24 +629,24 @@ public final class InfraredMedicalReportClass {
      *检查信息
      * </pre>
      *
-     * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+     * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
      */
-    java.util.List<data.medical.InfraredCheck.TInfraredCheck> 
+    java.util.List<data.medical.InfraredCheck.CreateTInfraredCheckRequest> 
         getCheckInfoList();
     /**
      * <pre>
      *检查信息
      * </pre>
      *
-     * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+     * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
      */
-    data.medical.InfraredCheck.TInfraredCheck getCheckInfo(int index);
+    data.medical.InfraredCheck.CreateTInfraredCheckRequest getCheckInfo(int index);
     /**
      * <pre>
      *检查信息
      * </pre>
      *
-     * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+     * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
      */
     int getCheckInfoCount();
     /**
@@ -654,18 +654,18 @@ public final class InfraredMedicalReportClass {
      *检查信息
      * </pre>
      *
-     * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+     * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
      */
-    java.util.List<? extends data.medical.InfraredCheck.TInfraredCheckOrBuilder> 
+    java.util.List<? extends data.medical.InfraredCheck.CreateTInfraredCheckRequestOrBuilder> 
         getCheckInfoOrBuilderList();
     /**
      * <pre>
      *检查信息
      * </pre>
      *
-     * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+     * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
      */
-    data.medical.InfraredCheck.TInfraredCheckOrBuilder getCheckInfoOrBuilder(
+    data.medical.InfraredCheck.CreateTInfraredCheckRequestOrBuilder getCheckInfoOrBuilder(
         int index);
   }
   /**
@@ -782,16 +782,16 @@ public final class InfraredMedicalReportClass {
 
     public static final int CHECK_INFO_FIELD_NUMBER = 33;
     @SuppressWarnings("serial")
-    private java.util.List<data.medical.InfraredCheck.TInfraredCheck> checkInfo_;
+    private java.util.List<data.medical.InfraredCheck.CreateTInfraredCheckRequest> checkInfo_;
     /**
      * <pre>
      *检查信息
      * </pre>
      *
-     * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+     * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
      */
     @java.lang.Override
-    public java.util.List<data.medical.InfraredCheck.TInfraredCheck> getCheckInfoList() {
+    public java.util.List<data.medical.InfraredCheck.CreateTInfraredCheckRequest> getCheckInfoList() {
       return checkInfo_;
     }
     /**
@@ -799,10 +799,10 @@ public final class InfraredMedicalReportClass {
      *检查信息
      * </pre>
      *
-     * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+     * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends data.medical.InfraredCheck.TInfraredCheckOrBuilder> 
+    public java.util.List<? extends data.medical.InfraredCheck.CreateTInfraredCheckRequestOrBuilder> 
         getCheckInfoOrBuilderList() {
       return checkInfo_;
     }
@@ -811,7 +811,7 @@ public final class InfraredMedicalReportClass {
      *检查信息
      * </pre>
      *
-     * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+     * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
      */
     @java.lang.Override
     public int getCheckInfoCount() {
@@ -822,10 +822,10 @@ public final class InfraredMedicalReportClass {
      *检查信息
      * </pre>
      *
-     * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+     * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
      */
     @java.lang.Override
-    public data.medical.InfraredCheck.TInfraredCheck getCheckInfo(int index) {
+    public data.medical.InfraredCheck.CreateTInfraredCheckRequest getCheckInfo(int index) {
       return checkInfo_.get(index);
     }
     /**
@@ -833,10 +833,10 @@ public final class InfraredMedicalReportClass {
      *检查信息
      * </pre>
      *
-     * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+     * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
      */
     @java.lang.Override
-    public data.medical.InfraredCheck.TInfraredCheckOrBuilder getCheckInfoOrBuilder(
+    public data.medical.InfraredCheck.CreateTInfraredCheckRequestOrBuilder getCheckInfoOrBuilder(
         int index) {
       return checkInfo_.get(index);
     }
@@ -1258,9 +1258,9 @@ public final class InfraredMedicalReportClass {
                 break;
               } // case 18
               case 266: {
-                data.medical.InfraredCheck.TInfraredCheck m =
+                data.medical.InfraredCheck.CreateTInfraredCheckRequest m =
                     input.readMessage(
-                        data.medical.InfraredCheck.TInfraredCheck.parser(),
+                        data.medical.InfraredCheck.CreateTInfraredCheckRequest.parser(),
                         extensionRegistry);
                 if (checkInfoBuilder_ == null) {
                   ensureCheckInfoIsMutable();
@@ -1597,26 +1597,26 @@ public final class InfraredMedicalReportClass {
         return checkRecordBuilder_;
       }
 
-      private java.util.List<data.medical.InfraredCheck.TInfraredCheck> checkInfo_ =
+      private java.util.List<data.medical.InfraredCheck.CreateTInfraredCheckRequest> checkInfo_ =
         java.util.Collections.emptyList();
       private void ensureCheckInfoIsMutable() {
         if (!((bitField0_ & 0x00000004) != 0)) {
-          checkInfo_ = new java.util.ArrayList<data.medical.InfraredCheck.TInfraredCheck>(checkInfo_);
+          checkInfo_ = new java.util.ArrayList<data.medical.InfraredCheck.CreateTInfraredCheckRequest>(checkInfo_);
           bitField0_ |= 0x00000004;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          data.medical.InfraredCheck.TInfraredCheck, data.medical.InfraredCheck.TInfraredCheck.Builder, data.medical.InfraredCheck.TInfraredCheckOrBuilder> checkInfoBuilder_;
+          data.medical.InfraredCheck.CreateTInfraredCheckRequest, data.medical.InfraredCheck.CreateTInfraredCheckRequest.Builder, data.medical.InfraredCheck.CreateTInfraredCheckRequestOrBuilder> checkInfoBuilder_;
 
       /**
        * <pre>
        *检查信息
        * </pre>
        *
-       * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+       * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
        */
-      public java.util.List<data.medical.InfraredCheck.TInfraredCheck> getCheckInfoList() {
+      public java.util.List<data.medical.InfraredCheck.CreateTInfraredCheckRequest> getCheckInfoList() {
         if (checkInfoBuilder_ == null) {
           return java.util.Collections.unmodifiableList(checkInfo_);
         } else {
@@ -1628,7 +1628,7 @@ public final class InfraredMedicalReportClass {
        *检查信息
        * </pre>
        *
-       * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+       * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
        */
       public int getCheckInfoCount() {
         if (checkInfoBuilder_ == null) {
@@ -1642,9 +1642,9 @@ public final class InfraredMedicalReportClass {
        *检查信息
        * </pre>
        *
-       * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+       * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
        */
-      public data.medical.InfraredCheck.TInfraredCheck getCheckInfo(int index) {
+      public data.medical.InfraredCheck.CreateTInfraredCheckRequest getCheckInfo(int index) {
         if (checkInfoBuilder_ == null) {
           return checkInfo_.get(index);
         } else {
@@ -1656,10 +1656,10 @@ public final class InfraredMedicalReportClass {
        *检查信息
        * </pre>
        *
-       * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+       * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
        */
       public Builder setCheckInfo(
-          int index, data.medical.InfraredCheck.TInfraredCheck value) {
+          int index, data.medical.InfraredCheck.CreateTInfraredCheckRequest value) {
         if (checkInfoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1677,10 +1677,10 @@ public final class InfraredMedicalReportClass {
        *检查信息
        * </pre>
        *
-       * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+       * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
        */
       public Builder setCheckInfo(
-          int index, data.medical.InfraredCheck.TInfraredCheck.Builder builderForValue) {
+          int index, data.medical.InfraredCheck.CreateTInfraredCheckRequest.Builder builderForValue) {
         if (checkInfoBuilder_ == null) {
           ensureCheckInfoIsMutable();
           checkInfo_.set(index, builderForValue.build());
@@ -1695,9 +1695,9 @@ public final class InfraredMedicalReportClass {
        *检查信息
        * </pre>
        *
-       * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+       * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
        */
-      public Builder addCheckInfo(data.medical.InfraredCheck.TInfraredCheck value) {
+      public Builder addCheckInfo(data.medical.InfraredCheck.CreateTInfraredCheckRequest value) {
         if (checkInfoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1715,10 +1715,10 @@ public final class InfraredMedicalReportClass {
        *检查信息
        * </pre>
        *
-       * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+       * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
        */
       public Builder addCheckInfo(
-          int index, data.medical.InfraredCheck.TInfraredCheck value) {
+          int index, data.medical.InfraredCheck.CreateTInfraredCheckRequest value) {
         if (checkInfoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1736,10 +1736,10 @@ public final class InfraredMedicalReportClass {
        *检查信息
        * </pre>
        *
-       * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+       * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
        */
       public Builder addCheckInfo(
-          data.medical.InfraredCheck.TInfraredCheck.Builder builderForValue) {
+          data.medical.InfraredCheck.CreateTInfraredCheckRequest.Builder builderForValue) {
         if (checkInfoBuilder_ == null) {
           ensureCheckInfoIsMutable();
           checkInfo_.add(builderForValue.build());
@@ -1754,10 +1754,10 @@ public final class InfraredMedicalReportClass {
        *检查信息
        * </pre>
        *
-       * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+       * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
        */
       public Builder addCheckInfo(
-          int index, data.medical.InfraredCheck.TInfraredCheck.Builder builderForValue) {
+          int index, data.medical.InfraredCheck.CreateTInfraredCheckRequest.Builder builderForValue) {
         if (checkInfoBuilder_ == null) {
           ensureCheckInfoIsMutable();
           checkInfo_.add(index, builderForValue.build());
@@ -1772,10 +1772,10 @@ public final class InfraredMedicalReportClass {
        *检查信息
        * </pre>
        *
-       * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+       * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
        */
       public Builder addAllCheckInfo(
-          java.lang.Iterable<? extends data.medical.InfraredCheck.TInfraredCheck> values) {
+          java.lang.Iterable<? extends data.medical.InfraredCheck.CreateTInfraredCheckRequest> values) {
         if (checkInfoBuilder_ == null) {
           ensureCheckInfoIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -1791,7 +1791,7 @@ public final class InfraredMedicalReportClass {
        *检查信息
        * </pre>
        *
-       * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+       * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
        */
       public Builder clearCheckInfo() {
         if (checkInfoBuilder_ == null) {
@@ -1808,7 +1808,7 @@ public final class InfraredMedicalReportClass {
        *检查信息
        * </pre>
        *
-       * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+       * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
        */
       public Builder removeCheckInfo(int index) {
         if (checkInfoBuilder_ == null) {
@@ -1825,9 +1825,9 @@ public final class InfraredMedicalReportClass {
        *检查信息
        * </pre>
        *
-       * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+       * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
        */
-      public data.medical.InfraredCheck.TInfraredCheck.Builder getCheckInfoBuilder(
+      public data.medical.InfraredCheck.CreateTInfraredCheckRequest.Builder getCheckInfoBuilder(
           int index) {
         return getCheckInfoFieldBuilder().getBuilder(index);
       }
@@ -1836,9 +1836,9 @@ public final class InfraredMedicalReportClass {
        *检查信息
        * </pre>
        *
-       * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+       * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
        */
-      public data.medical.InfraredCheck.TInfraredCheckOrBuilder getCheckInfoOrBuilder(
+      public data.medical.InfraredCheck.CreateTInfraredCheckRequestOrBuilder getCheckInfoOrBuilder(
           int index) {
         if (checkInfoBuilder_ == null) {
           return checkInfo_.get(index);  } else {
@@ -1850,9 +1850,9 @@ public final class InfraredMedicalReportClass {
        *检查信息
        * </pre>
        *
-       * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+       * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
        */
-      public java.util.List<? extends data.medical.InfraredCheck.TInfraredCheckOrBuilder> 
+      public java.util.List<? extends data.medical.InfraredCheck.CreateTInfraredCheckRequestOrBuilder> 
            getCheckInfoOrBuilderList() {
         if (checkInfoBuilder_ != null) {
           return checkInfoBuilder_.getMessageOrBuilderList();
@@ -1865,41 +1865,41 @@ public final class InfraredMedicalReportClass {
        *检查信息
        * </pre>
        *
-       * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+       * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
        */
-      public data.medical.InfraredCheck.TInfraredCheck.Builder addCheckInfoBuilder() {
+      public data.medical.InfraredCheck.CreateTInfraredCheckRequest.Builder addCheckInfoBuilder() {
         return getCheckInfoFieldBuilder().addBuilder(
-            data.medical.InfraredCheck.TInfraredCheck.getDefaultInstance());
+            data.medical.InfraredCheck.CreateTInfraredCheckRequest.getDefaultInstance());
       }
       /**
        * <pre>
        *检查信息
        * </pre>
        *
-       * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+       * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
        */
-      public data.medical.InfraredCheck.TInfraredCheck.Builder addCheckInfoBuilder(
+      public data.medical.InfraredCheck.CreateTInfraredCheckRequest.Builder addCheckInfoBuilder(
           int index) {
         return getCheckInfoFieldBuilder().addBuilder(
-            index, data.medical.InfraredCheck.TInfraredCheck.getDefaultInstance());
+            index, data.medical.InfraredCheck.CreateTInfraredCheckRequest.getDefaultInstance());
       }
       /**
        * <pre>
        *检查信息
        * </pre>
        *
-       * <code>repeated .data.medical.TInfraredCheck check_info = 33;</code>
+       * <code>repeated .data.medical.CreateTInfraredCheckRequest check_info = 33;</code>
        */
-      public java.util.List<data.medical.InfraredCheck.TInfraredCheck.Builder> 
+      public java.util.List<data.medical.InfraredCheck.CreateTInfraredCheckRequest.Builder> 
            getCheckInfoBuilderList() {
         return getCheckInfoFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          data.medical.InfraredCheck.TInfraredCheck, data.medical.InfraredCheck.TInfraredCheck.Builder, data.medical.InfraredCheck.TInfraredCheckOrBuilder> 
+          data.medical.InfraredCheck.CreateTInfraredCheckRequest, data.medical.InfraredCheck.CreateTInfraredCheckRequest.Builder, data.medical.InfraredCheck.CreateTInfraredCheckRequestOrBuilder> 
           getCheckInfoFieldBuilder() {
         if (checkInfoBuilder_ == null) {
           checkInfoBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              data.medical.InfraredCheck.TInfraredCheck, data.medical.InfraredCheck.TInfraredCheck.Builder, data.medical.InfraredCheck.TInfraredCheckOrBuilder>(
+              data.medical.InfraredCheck.CreateTInfraredCheckRequest, data.medical.InfraredCheck.CreateTInfraredCheckRequest.Builder, data.medical.InfraredCheck.CreateTInfraredCheckRequestOrBuilder>(
                   checkInfo_,
                   ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
@@ -6789,40 +6789,40 @@ public final class InfraredMedicalReportClass {
       "_algorithm/western_algorithm.proto\032>algo" +
       "/infrared_fusion_algorithm/infrared_fusi" +
       "on_algorithm.proto\"\036\n\nGetRequest\022\020\n\010chec" +
-      "k_id\030\001 \001(\t\"\247\001\n\013GetResponse\0223\n\006report\030\001 \001" +
+      "k_id\030\001 \001(\t\"\264\001\n\013GetResponse\0223\n\006report\030\001 \001" +
       "(\0132#.data.medical.InfraredMedicalReport\022" +
       "1\n\014check_record\030\002 \001(\0132\033.data.medical.Che" +
-      "ckRecordVo\0220\n\ncheck_info\030! \003(\0132\034.data.me" +
-      "dical.TInfraredCheck\"\225\005\n\025InfraredMedical" +
-      "Report\022\n\n\002id\030\001 \001(\003\022\021\n\treport_id\030\002 \001(\t\022\020\n" +
-      "\010check_id\030\003 \001(\t\022\023\n\013report_time\030\004 \001(\t\022\021\n\t" +
-      "doctor_id\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001(\t\022\030\n\020" +
-      "last_update_time\030\007 \001(\t\022\036\n\026report_recomme" +
-      "ndations\030\010 \001(\t\022\022\n\npatient_id\030\t \001(\t\022\024\n\014pa" +
-      "tient_name\030\n \001(\t\022\023\n\013patient_age\030\013 \001(\003\022\023\n" +
-      "\013patient_sex\030\014 \001(\003\0224\n\ncheck_list\030\r \001(\0132 " +
-      ".western_algorithm.CheckListItem\022:\n\rposi" +
-      "tive_list\030\016 \001(\0132#.western_algorithm.Posi" +
-      "tiveListItem\0228\n\010hb_temps\030\017 \003(\0132&.infrare" +
-      "d_fusion_algorithm.HbTempsItem\022O\n\022ren_du" +
-      "_temperature\030\020 \003(\01323.infrared_fusion_alg" +
-      "orithm.RenDuTemperatureListItem\022@\n\014sympt" +
-      "on_list\030\021 \003(\0132*.infrared_fusion_algorith" +
-      "m.SymptonListItem\022A\n\014constitution\030\022 \003(\0132" +
-      "+.infrared_fusion_algorithm.Constitution" +
-      "Item2\203\003\n\034InfraredMedicalReportService\022_\n" +
-      "\003Get\022\030.data.medical.GetRequest\032\031.data.me" +
-      "dical.GetResponse\"#\202\323\344\223\002\035\022\033/v1/infrared/" +
-      "medical/report\022z\n\006Create\022#.data.medical." +
-      "InfraredMedicalReport\032#.data.medical.Inf" +
-      "raredMedicalReport\"&\202\323\344\223\002 \"\033/v1/infrared" +
-      "/medical/report:\001*\022\205\001\n\006Update\022#.data.med" +
-      "ical.InfraredMedicalReport\032#.data.medica" +
-      "l.InfraredMedicalReport\"1\202\323\344\223\002+\"&/v1/inf" +
-      "rared/medical/report/{check_id}:\001*BR\n\014da" +
-      "ta.medicalB\032InfraredMedicalReportClassZ&" +
-      "gitlab.yzygs.com/physician/idl/go/datab\006" +
-      "proto3"
+      "ckRecordVo\022=\n\ncheck_info\030! \003(\0132).data.me" +
+      "dical.CreateTInfraredCheckRequest\"\225\005\n\025In" +
+      "fraredMedicalReport\022\n\n\002id\030\001 \001(\003\022\021\n\trepor" +
+      "t_id\030\002 \001(\t\022\020\n\010check_id\030\003 \001(\t\022\023\n\013report_t" +
+      "ime\030\004 \001(\t\022\021\n\tdoctor_id\030\005 \001(\t\022\023\n\013doctor_n" +
+      "ame\030\006 \001(\t\022\030\n\020last_update_time\030\007 \001(\t\022\036\n\026r" +
+      "eport_recommendations\030\010 \001(\t\022\022\n\npatient_i" +
+      "d\030\t \001(\t\022\024\n\014patient_name\030\n \001(\t\022\023\n\013patient" +
+      "_age\030\013 \001(\003\022\023\n\013patient_sex\030\014 \001(\003\0224\n\ncheck" +
+      "_list\030\r \001(\0132 .western_algorithm.CheckLis" +
+      "tItem\022:\n\rpositive_list\030\016 \001(\0132#.western_a" +
+      "lgorithm.PositiveListItem\0228\n\010hb_temps\030\017 " +
+      "\003(\0132&.infrared_fusion_algorithm.HbTempsI" +
+      "tem\022O\n\022ren_du_temperature\030\020 \003(\01323.infrar" +
+      "ed_fusion_algorithm.RenDuTemperatureList" +
+      "Item\022@\n\014sympton_list\030\021 \003(\0132*.infrared_fu" +
+      "sion_algorithm.SymptonListItem\022A\n\014consti" +
+      "tution\030\022 \003(\0132+.infrared_fusion_algorithm" +
+      ".ConstitutionItem2\203\003\n\034InfraredMedicalRep" +
+      "ortService\022_\n\003Get\022\030.data.medical.GetRequ" +
+      "est\032\031.data.medical.GetResponse\"#\202\323\344\223\002\035\022\033" +
+      "/v1/infrared/medical/report\022z\n\006Create\022#." +
+      "data.medical.InfraredMedicalReport\032#.dat" +
+      "a.medical.InfraredMedicalReport\"&\202\323\344\223\002 \"" +
+      "\033/v1/infrared/medical/report:\001*\022\205\001\n\006Upda" +
+      "te\022#.data.medical.InfraredMedicalReport\032" +
+      "#.data.medical.InfraredMedicalReport\"1\202\323" +
+      "\344\223\002+\"&/v1/infrared/medical/report/{check" +
+      "_id}:\001*BR\n\014data.medicalB\032InfraredMedical" +
+      "ReportClassZ&gitlab.yzygs.com/physician/" +
+      "idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
