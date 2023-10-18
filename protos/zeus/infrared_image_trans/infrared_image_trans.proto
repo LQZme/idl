@@ -32,7 +32,7 @@ message TransOneResponse{
   int32 min = 5;//最低温度
   int64 imageWidth = 6;//图像宽度px
   int64 imageHeight = 7;//图像高度px
-  ribbonRGBItem ribbonRGB = 8;//条带rgb
+  repeated ribbonRGBItem ribbonRGB = 8;//条带rgb
   repeated int32 ribbonHuiDu = 9;//条带灰度
 }
 

@@ -10787,8 +10787,12 @@
 					"type": "array"
 				},
 				"ribbonRGB": {
-					"$ref": "#/definitions/infrared_image_transribbonRGBItem",
-					"title": "条带rgb"
+					"items": {
+						"$ref": "#/definitions/infrared_image_transribbonRGBItem",
+						"type": "object"
+					},
+					"title": "条带rgb",
+					"type": "array"
 				},
 				"tempArr": {
 					"items": {

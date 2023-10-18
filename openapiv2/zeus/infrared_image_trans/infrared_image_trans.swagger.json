@@ -108,7 +108,11 @@
           "title": "图像高度px"
         },
         "ribbonRGB": {
-          "$ref": "#/definitions/infrared_image_transribbonRGBItem",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/infrared_image_transribbonRGBItem"
+          },
           "title": "条带rgb"
         },
         "ribbonHuiDu": {

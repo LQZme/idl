@@ -985,27 +985,44 @@ public final class InfraredImageTransOuterClass {
      *条带rgb
      * </pre>
      *
-     * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
-     * @return Whether the ribbonRGB field is set.
+     * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
      */
-    boolean hasRibbonRGB();
+    java.util.List<zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem> 
+        getRibbonRGBList();
     /**
      * <pre>
      *条带rgb
      * </pre>
      *
-     * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
-     * @return The ribbonRGB.
+     * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
      */
-    zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem getRibbonRGB();
+    zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem getRibbonRGB(int index);
     /**
      * <pre>
      *条带rgb
      * </pre>
      *
-     * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+     * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
      */
-    zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder getRibbonRGBOrBuilder();
+    int getRibbonRGBCount();
+    /**
+     * <pre>
+     *条带rgb
+     * </pre>
+     *
+     * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+     */
+    java.util.List<? extends zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder> 
+        getRibbonRGBOrBuilderList();
+    /**
+     * <pre>
+     *条带rgb
+     * </pre>
+     *
+     * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+     */
+    zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder getRibbonRGBOrBuilder(
+        int index);
 
     /**
      * <pre>
@@ -1052,6 +1069,7 @@ public final class InfraredImageTransOuterClass {
       grayArr_ = emptyIntList();
       tempArr_ = emptyFloatList();
       imageData_ = "";
+      ribbonRGB_ = java.util.Collections.emptyList();
       ribbonHuiDu_ = emptyIntList();
     }
 
@@ -1265,41 +1283,64 @@ public final class InfraredImageTransOuterClass {
     }
 
     public static final int RIBBONRGB_FIELD_NUMBER = 8;
-    private zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem ribbonRGB_;
+    @SuppressWarnings("serial")
+    private java.util.List<zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem> ribbonRGB_;
     /**
      * <pre>
      *条带rgb
      * </pre>
      *
-     * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
-     * @return Whether the ribbonRGB field is set.
+     * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
      */
     @java.lang.Override
-    public boolean hasRibbonRGB() {
-      return ribbonRGB_ != null;
+    public java.util.List<zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem> getRibbonRGBList() {
+      return ribbonRGB_;
     }
     /**
      * <pre>
      *条带rgb
      * </pre>
      *
-     * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
-     * @return The ribbonRGB.
+     * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
      */
     @java.lang.Override
-    public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem getRibbonRGB() {
-      return ribbonRGB_ == null ? zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.getDefaultInstance() : ribbonRGB_;
+    public java.util.List<? extends zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder> 
+        getRibbonRGBOrBuilderList() {
+      return ribbonRGB_;
     }
     /**
      * <pre>
      *条带rgb
      * </pre>
      *
-     * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+     * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
      */
     @java.lang.Override
-    public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder getRibbonRGBOrBuilder() {
-      return ribbonRGB_ == null ? zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.getDefaultInstance() : ribbonRGB_;
+    public int getRibbonRGBCount() {
+      return ribbonRGB_.size();
+    }
+    /**
+     * <pre>
+     *条带rgb
+     * </pre>
+     *
+     * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+     */
+    @java.lang.Override
+    public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem getRibbonRGB(int index) {
+      return ribbonRGB_.get(index);
+    }
+    /**
+     * <pre>
+     *条带rgb
+     * </pre>
+     *
+     * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+     */
+    @java.lang.Override
+    public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder getRibbonRGBOrBuilder(
+        int index) {
+      return ribbonRGB_.get(index);
     }
 
     public static final int RIBBONHUIDU_FIELD_NUMBER = 9;
@@ -1387,8 +1428,8 @@ public final class InfraredImageTransOuterClass {
       if (imageHeight_ != 0L) {
         output.writeInt64(7, imageHeight_);
       }
-      if (ribbonRGB_ != null) {
-        output.writeMessage(8, getRibbonRGB());
+      for (int i = 0; i < ribbonRGB_.size(); i++) {
+        output.writeMessage(8, ribbonRGB_.get(i));
       }
       if (getRibbonHuiDuList().size() > 0) {
         output.writeUInt32NoTag(74);
@@ -1450,9 +1491,9 @@ public final class InfraredImageTransOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(7, imageHeight_);
       }
-      if (ribbonRGB_ != null) {
+      for (int i = 0; i < ribbonRGB_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, getRibbonRGB());
+          .computeMessageSize(8, ribbonRGB_.get(i));
       }
       {
         int dataSize = 0;
@@ -1497,11 +1538,8 @@ public final class InfraredImageTransOuterClass {
           != other.getImageWidth()) return false;
       if (getImageHeight()
           != other.getImageHeight()) return false;
-      if (hasRibbonRGB() != other.hasRibbonRGB()) return false;
-      if (hasRibbonRGB()) {
-        if (!getRibbonRGB()
-            .equals(other.getRibbonRGB())) return false;
-      }
+      if (!getRibbonRGBList()
+          .equals(other.getRibbonRGBList())) return false;
       if (!getRibbonHuiDuList()
           .equals(other.getRibbonHuiDuList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -1535,9 +1573,9 @@ public final class InfraredImageTransOuterClass {
       hash = (37 * hash) + IMAGEHEIGHT_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getImageHeight());
-      if (hasRibbonRGB()) {
+      if (getRibbonRGBCount() > 0) {
         hash = (37 * hash) + RIBBONRGB_FIELD_NUMBER;
-        hash = (53 * hash) + getRibbonRGB().hashCode();
+        hash = (53 * hash) + getRibbonRGBList().hashCode();
       }
       if (getRibbonHuiDuCount() > 0) {
         hash = (37 * hash) + RIBBONHUIDU_FIELD_NUMBER;
@@ -1681,11 +1719,13 @@ public final class InfraredImageTransOuterClass {
         min_ = 0;
         imageWidth_ = 0L;
         imageHeight_ = 0L;
-        ribbonRGB_ = null;
-        if (ribbonRGBBuilder_ != null) {
-          ribbonRGBBuilder_.dispose();
-          ribbonRGBBuilder_ = null;
+        if (ribbonRGBBuilder_ == null) {
+          ribbonRGB_ = java.util.Collections.emptyList();
+        } else {
+          ribbonRGB_ = null;
+          ribbonRGBBuilder_.clear();
         }
+        bitField0_ = (bitField0_ & ~0x00000080);
         ribbonHuiDu_ = emptyIntList();
         return this;
       }
@@ -1730,6 +1770,15 @@ public final class InfraredImageTransOuterClass {
           bitField0_ = (bitField0_ & ~0x00000002);
         }
         result.tempArr_ = tempArr_;
+        if (ribbonRGBBuilder_ == null) {
+          if (((bitField0_ & 0x00000080) != 0)) {
+            ribbonRGB_ = java.util.Collections.unmodifiableList(ribbonRGB_);
+            bitField0_ = (bitField0_ & ~0x00000080);
+          }
+          result.ribbonRGB_ = ribbonRGB_;
+        } else {
+          result.ribbonRGB_ = ribbonRGBBuilder_.build();
+        }
         if (((bitField0_ & 0x00000100) != 0)) {
           ribbonHuiDu_.makeImmutable();
           bitField0_ = (bitField0_ & ~0x00000100);
@@ -1753,11 +1802,6 @@ public final class InfraredImageTransOuterClass {
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.imageHeight_ = imageHeight_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.ribbonRGB_ = ribbonRGBBuilder_ == null
-              ? ribbonRGB_
-              : ribbonRGBBuilder_.build();
         }
       }
 
@@ -1842,8 +1886,31 @@ public final class InfraredImageTransOuterClass {
         if (other.getImageHeight() != 0L) {
           setImageHeight(other.getImageHeight());
         }
-        if (other.hasRibbonRGB()) {
-          mergeRibbonRGB(other.getRibbonRGB());
+        if (ribbonRGBBuilder_ == null) {
+          if (!other.ribbonRGB_.isEmpty()) {
+            if (ribbonRGB_.isEmpty()) {
+              ribbonRGB_ = other.ribbonRGB_;
+              bitField0_ = (bitField0_ & ~0x00000080);
+            } else {
+              ensureRibbonRGBIsMutable();
+              ribbonRGB_.addAll(other.ribbonRGB_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.ribbonRGB_.isEmpty()) {
+            if (ribbonRGBBuilder_.isEmpty()) {
+              ribbonRGBBuilder_.dispose();
+              ribbonRGBBuilder_ = null;
+              ribbonRGB_ = other.ribbonRGB_;
+              bitField0_ = (bitField0_ & ~0x00000080);
+              ribbonRGBBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getRibbonRGBFieldBuilder() : null;
+            } else {
+              ribbonRGBBuilder_.addAllMessages(other.ribbonRGB_);
+            }
+          }
         }
         if (!other.ribbonHuiDu_.isEmpty()) {
           if (ribbonHuiDu_.isEmpty()) {
@@ -1939,10 +2006,16 @@ public final class InfraredImageTransOuterClass {
                 break;
               } // case 56
               case 66: {
-                input.readMessage(
-                    getRibbonRGBFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000080;
+                zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem m =
+                    input.readMessage(
+                        zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.parser(),
+                        extensionRegistry);
+                if (ribbonRGBBuilder_ == null) {
+                  ensureRibbonRGBIsMutable();
+                  ribbonRGB_.add(m);
+                } else {
+                  ribbonRGBBuilder_.addMessage(m);
+                }
                 break;
               } // case 66
               case 72: {
@@ -2464,33 +2537,30 @@ public final class InfraredImageTransOuterClass {
         return this;
       }
 
-      private zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem ribbonRGB_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder> ribbonRGBBuilder_;
-      /**
-       * <pre>
-       *条带rgb
-       * </pre>
-       *
-       * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
-       * @return Whether the ribbonRGB field is set.
-       */
-      public boolean hasRibbonRGB() {
-        return ((bitField0_ & 0x00000080) != 0);
+      private java.util.List<zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem> ribbonRGB_ =
+        java.util.Collections.emptyList();
+      private void ensureRibbonRGBIsMutable() {
+        if (!((bitField0_ & 0x00000080) != 0)) {
+          ribbonRGB_ = new java.util.ArrayList<zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem>(ribbonRGB_);
+          bitField0_ |= 0x00000080;
+         }
       }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder> ribbonRGBBuilder_;
+
       /**
        * <pre>
        *条带rgb
        * </pre>
        *
-       * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
-       * @return The ribbonRGB.
+       * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
        */
-      public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem getRibbonRGB() {
+      public java.util.List<zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem> getRibbonRGBList() {
         if (ribbonRGBBuilder_ == null) {
-          return ribbonRGB_ == null ? zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.getDefaultInstance() : ribbonRGB_;
+          return java.util.Collections.unmodifiableList(ribbonRGB_);
         } else {
-          return ribbonRGBBuilder_.getMessage();
+          return ribbonRGBBuilder_.getMessageList();
         }
       }
       /**
@@ -2498,19 +2568,48 @@ public final class InfraredImageTransOuterClass {
        *条带rgb
        * </pre>
        *
-       * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
        */
-      public Builder setRibbonRGB(zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem value) {
+      public int getRibbonRGBCount() {
+        if (ribbonRGBBuilder_ == null) {
+          return ribbonRGB_.size();
+        } else {
+          return ribbonRGBBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *条带rgb
+       * </pre>
+       *
+       * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       */
+      public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem getRibbonRGB(int index) {
+        if (ribbonRGBBuilder_ == null) {
+          return ribbonRGB_.get(index);
+        } else {
+          return ribbonRGBBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *条带rgb
+       * </pre>
+       *
+       * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       */
+      public Builder setRibbonRGB(
+          int index, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem value) {
         if (ribbonRGBBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ribbonRGB_ = value;
+          ensureRibbonRGBIsMutable();
+          ribbonRGB_.set(index, value);
+          onChanged();
         } else {
-          ribbonRGBBuilder_.setMessage(value);
+          ribbonRGBBuilder_.setMessage(index, value);
         }
-        bitField0_ |= 0x00000080;
-        onChanged();
         return this;
       }
       /**
@@ -2518,17 +2617,76 @@ public final class InfraredImageTransOuterClass {
        *条带rgb
        * </pre>
        *
-       * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
        */
       public Builder setRibbonRGB(
+          int index, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder builderForValue) {
+        if (ribbonRGBBuilder_ == null) {
+          ensureRibbonRGBIsMutable();
+          ribbonRGB_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          ribbonRGBBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *条带rgb
+       * </pre>
+       *
+       * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       */
+      public Builder addRibbonRGB(zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem value) {
+        if (ribbonRGBBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRibbonRGBIsMutable();
+          ribbonRGB_.add(value);
+          onChanged();
+        } else {
+          ribbonRGBBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *条带rgb
+       * </pre>
+       *
+       * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       */
+      public Builder addRibbonRGB(
+          int index, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem value) {
+        if (ribbonRGBBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRibbonRGBIsMutable();
+          ribbonRGB_.add(index, value);
+          onChanged();
+        } else {
+          ribbonRGBBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *条带rgb
+       * </pre>
+       *
+       * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       */
+      public Builder addRibbonRGB(
           zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder builderForValue) {
         if (ribbonRGBBuilder_ == null) {
-          ribbonRGB_ = builderForValue.build();
+          ensureRibbonRGBIsMutable();
+          ribbonRGB_.add(builderForValue.build());
+          onChanged();
         } else {
-          ribbonRGBBuilder_.setMessage(builderForValue.build());
+          ribbonRGBBuilder_.addMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000080;
-        onChanged();
         return this;
       }
       /**
@@ -2536,22 +2694,17 @@ public final class InfraredImageTransOuterClass {
        *条带rgb
        * </pre>
        *
-       * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
        */
-      public Builder mergeRibbonRGB(zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem value) {
+      public Builder addRibbonRGB(
+          int index, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder builderForValue) {
         if (ribbonRGBBuilder_ == null) {
-          if (((bitField0_ & 0x00000080) != 0) &&
-            ribbonRGB_ != null &&
-            ribbonRGB_ != zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.getDefaultInstance()) {
-            getRibbonRGBBuilder().mergeFrom(value);
-          } else {
-            ribbonRGB_ = value;
-          }
+          ensureRibbonRGBIsMutable();
+          ribbonRGB_.add(index, builderForValue.build());
+          onChanged();
         } else {
-          ribbonRGBBuilder_.mergeFrom(value);
+          ribbonRGBBuilder_.addMessage(index, builderForValue.build());
         }
-        bitField0_ |= 0x00000080;
-        onChanged();
         return this;
       }
       /**
@@ -2559,16 +2712,35 @@ public final class InfraredImageTransOuterClass {
        *条带rgb
        * </pre>
        *
-       * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       */
+      public Builder addAllRibbonRGB(
+          java.lang.Iterable<? extends zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem> values) {
+        if (ribbonRGBBuilder_ == null) {
+          ensureRibbonRGBIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, ribbonRGB_);
+          onChanged();
+        } else {
+          ribbonRGBBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *条带rgb
+       * </pre>
+       *
+       * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
        */
       public Builder clearRibbonRGB() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        ribbonRGB_ = null;
-        if (ribbonRGBBuilder_ != null) {
-          ribbonRGBBuilder_.dispose();
-          ribbonRGBBuilder_ = null;
+        if (ribbonRGBBuilder_ == null) {
+          ribbonRGB_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000080);
+          onChanged();
+        } else {
+          ribbonRGBBuilder_.clear();
         }
-        onChanged();
         return this;
       }
       /**
@@ -2576,26 +2748,41 @@ public final class InfraredImageTransOuterClass {
        *条带rgb
        * </pre>
        *
-       * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
        */
-      public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder getRibbonRGBBuilder() {
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return getRibbonRGBFieldBuilder().getBuilder();
+      public Builder removeRibbonRGB(int index) {
+        if (ribbonRGBBuilder_ == null) {
+          ensureRibbonRGBIsMutable();
+          ribbonRGB_.remove(index);
+          onChanged();
+        } else {
+          ribbonRGBBuilder_.remove(index);
+        }
+        return this;
       }
       /**
        * <pre>
        *条带rgb
        * </pre>
        *
-       * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
        */
-      public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder getRibbonRGBOrBuilder() {
-        if (ribbonRGBBuilder_ != null) {
-          return ribbonRGBBuilder_.getMessageOrBuilder();
-        } else {
-          return ribbonRGB_ == null ?
-              zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.getDefaultInstance() : ribbonRGB_;
+      public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder getRibbonRGBBuilder(
+          int index) {
+        return getRibbonRGBFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *条带rgb
+       * </pre>
+       *
+       * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       */
+      public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder getRibbonRGBOrBuilder(
+          int index) {
+        if (ribbonRGBBuilder_ == null) {
+          return ribbonRGB_.get(index);  } else {
+          return ribbonRGBBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
@@ -2603,15 +2790,58 @@ public final class InfraredImageTransOuterClass {
        *条带rgb
        * </pre>
        *
-       * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
        */
-      private com.google.protobuf.SingleFieldBuilderV3<
+      public java.util.List<? extends zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder> 
+           getRibbonRGBOrBuilderList() {
+        if (ribbonRGBBuilder_ != null) {
+          return ribbonRGBBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(ribbonRGB_);
+        }
+      }
+      /**
+       * <pre>
+       *条带rgb
+       * </pre>
+       *
+       * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       */
+      public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder addRibbonRGBBuilder() {
+        return getRibbonRGBFieldBuilder().addBuilder(
+            zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *条带rgb
+       * </pre>
+       *
+       * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       */
+      public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder addRibbonRGBBuilder(
+          int index) {
+        return getRibbonRGBFieldBuilder().addBuilder(
+            index, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *条带rgb
+       * </pre>
+       *
+       * <code>repeated .zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       */
+      public java.util.List<zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder> 
+           getRibbonRGBBuilderList() {
+        return getRibbonRGBFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
           zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder> 
           getRibbonRGBFieldBuilder() {
         if (ribbonRGBBuilder_ == null) {
-          ribbonRGBBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+          ribbonRGBBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder>(
-                  getRibbonRGB(),
+                  ribbonRGB_,
+                  ((bitField0_ & 0x00000080) != 0),
                   getParentForChildren(),
                   isClean());
           ribbonRGB_ = null;
@@ -3444,7 +3674,7 @@ public final class InfraredImageTransOuterClass {
       "esponse\022\017\n\007grayArr\030\001 \003(\005\022\017\n\007tempArr\030\002 \003(" +
       "\002\022\021\n\timageData\030\003 \001(\t\022\013\n\003max\030\004 \001(\005\022\013\n\003min" +
       "\030\005 \001(\005\022\022\n\nimageWidth\030\006 \001(\003\022\023\n\013imageHeigh" +
-      "t\030\007 \001(\003\022;\n\tribbonRGB\030\010 \001(\0132(.zeus.infrar" +
+      "t\030\007 \001(\003\022;\n\tribbonRGB\030\010 \003(\0132(.zeus.infrar" +
       "ed_image_trans.ribbonRGBItem\022\023\n\013ribbonHu" +
       "iDu\030\t \003(\005\"0\n\rribbonRGBItem\022\t\n\001R\030\001 \001(\005\022\t\n" +
       "\001G\030\002 \001(\005\022\t\n\001B\030\003 \001(\0052\254\001\n\031InfraredImageTra" +
