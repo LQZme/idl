@@ -729,6 +729,10 @@
         "checkId": {
           "type": "string",
           "title": "检查id"
+        },
+        "temperaturesRaw": {
+          "type": "string",
+          "title": "zip且base64编码之后的温度数组，结构为{\"temp_array\":[[]]}json字符串"
         }
       },
       "title": "红外图像上传参数"
