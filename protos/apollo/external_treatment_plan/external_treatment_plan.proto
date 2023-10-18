@@ -130,7 +130,7 @@ message GetPlanResponse {
   repeated PotStepRequest pot_steps = 3; // 纳米国瓷能量罐操作列表
   repeated MoxibustionStep moxibustion_steps = 4; // 智能红外光灸操作列表
   repeated PhysicalStep physical_steps = 5; // 九象特色体质调理操作列表
-  repeated PatStep pat_steps = 6; // 自然拍打法操作列表
+  repeated PatStepRequest pat_steps = 6; // 自然拍打法操作列表
 }
 
 // 外治方案表
@@ -248,6 +248,19 @@ message PatStep {
   string pictures = 11; // 配图
 }
 
+message PatStepRequest {
+  int64 external_treat_id = 2; // 外治方案id
+  int64 no = 3; // 第几步
+  string content = 4; // 步骤内容
+  string key_acupoint = 5; // 重点穴位
+  string position = 6; // 体位
+  repeated string techniques = 7; // 手法
+  string operation_direction = 8; // 操作方向
+  int64 duration = 9; // 时长（分钟）
+  string efficacy = 10; // 功效
+  string pictures = 11; // 配图
+}
+
 message MassageTreat {
   ExternalTreat basic = 1; // 方案基本信息
   repeated MassageStepRequest steps = 2; // 古法经络按摩操作步骤
@@ -270,7 +283,7 @@ message PhysicalTreat {
 
 message PatTreat {
   ExternalTreat basic = 1; // 方案基本信息
-  repeated PatStep steps = 2; // 自然拍打法操作步骤
+  repeated PatStepRequest steps = 2; // 自然拍打法操作步骤
 }
 
 message DeletePlanRequest {
