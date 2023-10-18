@@ -37,7 +37,7 @@ message TransOneResponse{
 }
 
 message ribbonRGBItem {
-  repeated int32 data = 1 [packed=true];
-  int32 rows = 2;
-  int32 cols = 3;
+  int32 R = 1;
+  int32 G = 2;
+  int32 B = 3;
 }
