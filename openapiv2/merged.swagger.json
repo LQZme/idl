@@ -9524,7 +9524,7 @@
 				},
 				"pat_steps": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_planPatStep",
+						"$ref": "#/definitions/external_treatment_planPatStepRequest",
 						"type": "object"
 					},
 					"title": "自然拍打法操作列表",
@@ -10069,7 +10069,7 @@
 				},
 				"pat_steps": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_planPatStep",
+						"$ref": "#/definitions/external_treatment_planPatStepRequest",
 						"type": "object"
 					},
 					"title": "自然拍打法操作列表",
@@ -10322,6 +10322,57 @@
 			"title": "自然拍打法步骤表",
 			"type": "object"
 		},
+		"external_treatment_planPatStepRequest": {
+			"properties": {
+				"content": {
+					"title": "步骤内容",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int64",
+					"title": "时长（分钟）",
+					"type": "string"
+				},
+				"efficacy": {
+					"title": "功效",
+					"type": "string"
+				},
+				"external_treat_id": {
+					"format": "int64",
+					"title": "外治方案id",
+					"type": "string"
+				},
+				"key_acupoint": {
+					"title": "重点穴位",
+					"type": "string"
+				},
+				"no": {
+					"format": "int64",
+					"title": "第几步",
+					"type": "string"
+				},
+				"operation_direction": {
+					"title": "操作方向",
+					"type": "string"
+				},
+				"pictures": {
+					"title": "配图",
+					"type": "string"
+				},
+				"position": {
+					"title": "体位",
+					"type": "string"
+				},
+				"techniques": {
+					"items": {
+						"type": "string"
+					},
+					"title": "手法",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"external_treatment_planPatTreat": {
 			"properties": {
 				"basic": {
@@ -10330,7 +10381,7 @@
 				},
 				"steps": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_planPatStep",
+						"$ref": "#/definitions/external_treatment_planPatStepRequest",
 						"type": "object"
 					},
 					"title": "自然拍打法操作步骤",
