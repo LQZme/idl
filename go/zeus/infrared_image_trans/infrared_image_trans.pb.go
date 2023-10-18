@@ -82,15 +82,15 @@ type TransOneResponse struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	GrayArr     []int32        `protobuf:"varint,1,rep,packed,name=grayArr,proto3" json:"grayArr,omitempty"`         //图像灰度数组数据
-	TempArr     []float32      `protobuf:"fixed32,2,rep,packed,name=tempArr,proto3" json:"tempArr,omitempty"`        //图像温度数组数据
-	ImageData   string         `protobuf:"bytes,3,opt,name=imageData,proto3" json:"imageData,omitempty"`             //图像灰度转byte数组后base64编码
-	Max         int32          `protobuf:"varint,4,opt,name=max,proto3" json:"max,omitempty"`                        //最高温度
-	Min         int32          `protobuf:"varint,5,opt,name=min,proto3" json:"min,omitempty"`                        //最低温度
-	ImageWidth  int64          `protobuf:"varint,6,opt,name=imageWidth,proto3" json:"imageWidth,omitempty"`          //图像宽度px
-	ImageHeight int64          `protobuf:"varint,7,opt,name=imageHeight,proto3" json:"imageHeight,omitempty"`        //图像高度px
-	RibbonRGB   *RibbonRGBItem `protobuf:"bytes,8,opt,name=ribbonRGB,proto3" json:"ribbonRGB,omitempty"`             //条带rgb
-	RibbonHuiDu []int32        `protobuf:"varint,9,rep,packed,name=ribbonHuiDu,proto3" json:"ribbonHuiDu,omitempty"` //条带灰度
+	GrayArr     []int32          `protobuf:"varint,1,rep,packed,name=grayArr,proto3" json:"grayArr,omitempty"`         //图像灰度数组数据
+	TempArr     []float32        `protobuf:"fixed32,2,rep,packed,name=tempArr,proto3" json:"tempArr,omitempty"`        //图像温度数组数据
+	ImageData   string           `protobuf:"bytes,3,opt,name=imageData,proto3" json:"imageData,omitempty"`             //图像灰度转byte数组后base64编码
+	Max         int32            `protobuf:"varint,4,opt,name=max,proto3" json:"max,omitempty"`                        //最高温度
+	Min         int32            `protobuf:"varint,5,opt,name=min,proto3" json:"min,omitempty"`                        //最低温度
+	ImageWidth  int64            `protobuf:"varint,6,opt,name=imageWidth,proto3" json:"imageWidth,omitempty"`          //图像宽度px
+	ImageHeight int64            `protobuf:"varint,7,opt,name=imageHeight,proto3" json:"imageHeight,omitempty"`        //图像高度px
+	RibbonRGB   []*RibbonRGBItem `protobuf:"bytes,8,rep,name=ribbonRGB,proto3" json:"ribbonRGB,omitempty"`             //条带rgb
+	RibbonHuiDu []int32          `protobuf:"varint,9,rep,packed,name=ribbonHuiDu,proto3" json:"ribbonHuiDu,omitempty"` //条带灰度
 }
 
 func (x *TransOneResponse) Reset() {
@@ -174,7 +174,7 @@ func (x *TransOneResponse) GetImageHeight() int64 {
 	return 0
 }
 
-func (x *TransOneResponse) GetRibbonRGB() *RibbonRGBItem {
+func (x *TransOneResponse) GetRibbonRGB() []*RibbonRGBItem {
 	if x != nil {
 		return x.RibbonRGB
 	}
@@ -282,7 +282,7 @@ var file_zeus_infrared_image_trans_infrared_image_trans_proto_rawDesc = []byte{
 	0x52, 0x0a, 0x69, 0x6d, 0x61, 0x67, 0x65, 0x57, 0x69, 0x64, 0x74, 0x68, 0x12, 0x20, 0x0a, 0x0b,
 	0x69, 0x6d, 0x61, 0x67, 0x65, 0x48, 0x65, 0x69, 0x67, 0x68, 0x74, 0x18, 0x07, 0x20, 0x01, 0x28,
 	0x03, 0x52, 0x0b, 0x69, 0x6d, 0x61, 0x67, 0x65, 0x48, 0x65, 0x69, 0x67, 0x68, 0x74, 0x12, 0x46,
-	0x0a, 0x09, 0x72, 0x69, 0x62, 0x62, 0x6f, 0x6e, 0x52, 0x47, 0x42, 0x18, 0x08, 0x20, 0x01, 0x28,
+	0x0a, 0x09, 0x72, 0x69, 0x62, 0x62, 0x6f, 0x6e, 0x52, 0x47, 0x42, 0x18, 0x08, 0x20, 0x03, 0x28,
 	0x0b, 0x32, 0x28, 0x2e, 0x7a, 0x65, 0x75, 0x73, 0x2e, 0x69, 0x6e, 0x66, 0x72, 0x61, 0x72, 0x65,
 	0x64, 0x5f, 0x69, 0x6d, 0x61, 0x67, 0x65, 0x5f, 0x74, 0x72, 0x61, 0x6e, 0x73, 0x2e, 0x72, 0x69,
 	0x62, 0x62, 0x6f, 0x6e, 0x52, 0x47, 0x42, 0x49, 0x74, 0x65, 0x6d, 0x52, 0x09, 0x72, 0x69, 0x62,
