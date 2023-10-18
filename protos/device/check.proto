@@ -157,6 +157,8 @@ message InfraredDataRequest {
     string sn = 9;
     //检查id
     string checkId = 10;
+    // zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
+    string temperaturesRaw = 11;
 }
 
 // 环境信息

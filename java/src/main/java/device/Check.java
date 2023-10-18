@@ -5558,6 +5558,26 @@ public final class Check {
      */
     com.google.protobuf.ByteString
         getCheckIdBytes();
+
+    /**
+     * <pre>
+     * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
+     * </pre>
+     *
+     * <code>string temperaturesRaw = 11;</code>
+     * @return The temperaturesRaw.
+     */
+    java.lang.String getTemperaturesRaw();
+    /**
+     * <pre>
+     * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
+     * </pre>
+     *
+     * <code>string temperaturesRaw = 11;</code>
+     * @return The bytes for temperaturesRaw.
+     */
+    com.google.protobuf.ByteString
+        getTemperaturesRawBytes();
   }
   /**
    * <pre>
@@ -5583,6 +5603,7 @@ public final class Check {
       environParams_ = java.util.Collections.emptyList();
       sn_ = "";
       checkId_ = "";
+      temperaturesRaw_ = "";
     }
 
     @java.lang.Override
@@ -6024,6 +6045,53 @@ public final class Check {
       }
     }
 
+    public static final int TEMPERATURESRAW_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object temperaturesRaw_ = "";
+    /**
+     * <pre>
+     * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
+     * </pre>
+     *
+     * <code>string temperaturesRaw = 11;</code>
+     * @return The temperaturesRaw.
+     */
+    @java.lang.Override
+    public java.lang.String getTemperaturesRaw() {
+      java.lang.Object ref = temperaturesRaw_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        temperaturesRaw_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
+     * </pre>
+     *
+     * <code>string temperaturesRaw = 11;</code>
+     * @return The bytes for temperaturesRaw.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTemperaturesRawBytes() {
+      java.lang.Object ref = temperaturesRaw_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        temperaturesRaw_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -6072,6 +6140,9 @@ public final class Check {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, checkId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(temperaturesRaw_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, temperaturesRaw_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -6127,6 +6198,9 @@ public final class Check {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, checkId_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(temperaturesRaw_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, temperaturesRaw_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -6171,6 +6245,8 @@ public final class Check {
           .equals(other.getSn())) return false;
       if (!getCheckId()
           .equals(other.getCheckId())) return false;
+      if (!getTemperaturesRaw()
+          .equals(other.getTemperaturesRaw())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -6212,6 +6288,8 @@ public final class Check {
       hash = (53 * hash) + getSn().hashCode();
       hash = (37 * hash) + CHECKID_FIELD_NUMBER;
       hash = (53 * hash) + getCheckId().hashCode();
+      hash = (37 * hash) + TEMPERATURESRAW_FIELD_NUMBER;
+      hash = (53 * hash) + getTemperaturesRaw().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -6363,6 +6441,7 @@ public final class Check {
         bitField0_ = (bitField0_ & ~0x00000080);
         sn_ = "";
         checkId_ = "";
+        temperaturesRaw_ = "";
         return this;
       }
 
@@ -6441,6 +6520,9 @@ public final class Check {
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
           result.checkId_ = checkId_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.temperaturesRaw_ = temperaturesRaw_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -6559,6 +6641,11 @@ public final class Check {
           bitField0_ |= 0x00000200;
           onChanged();
         }
+        if (!other.getTemperaturesRaw().isEmpty()) {
+          temperaturesRaw_ = other.temperaturesRaw_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -6654,6 +6741,11 @@ public final class Check {
                 bitField0_ |= 0x00000200;
                 break;
               } // case 82
+              case 90: {
+                temperaturesRaw_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -7713,6 +7805,98 @@ public final class Check {
         checkByteStringIsUtf8(value);
         checkId_ = value;
         bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object temperaturesRaw_ = "";
+      /**
+       * <pre>
+       * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
+       * </pre>
+       *
+       * <code>string temperaturesRaw = 11;</code>
+       * @return The temperaturesRaw.
+       */
+      public java.lang.String getTemperaturesRaw() {
+        java.lang.Object ref = temperaturesRaw_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          temperaturesRaw_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
+       * </pre>
+       *
+       * <code>string temperaturesRaw = 11;</code>
+       * @return The bytes for temperaturesRaw.
+       */
+      public com.google.protobuf.ByteString
+          getTemperaturesRawBytes() {
+        java.lang.Object ref = temperaturesRaw_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          temperaturesRaw_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
+       * </pre>
+       *
+       * <code>string temperaturesRaw = 11;</code>
+       * @param value The temperaturesRaw to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTemperaturesRaw(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        temperaturesRaw_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
+       * </pre>
+       *
+       * <code>string temperaturesRaw = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTemperaturesRaw() {
+        temperaturesRaw_ = getDefaultInstance().getTemperaturesRaw();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
+       * </pre>
+       *
+       * <code>string temperaturesRaw = 11;</code>
+       * @param value The bytes for temperaturesRaw to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTemperaturesRawBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        temperaturesRaw_ = value;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -25260,104 +25444,105 @@ public final class Check {
       "usB\014\n\n_startTimeB\n\n\010_endTime\"q\n\033CheckInf" +
       "oListVoPageResponse\022\017\n\007current\030\001 \001(\003\022\014\n\004" +
       "size\030\002 \001(\003\022\r\n\005total\030\003 \001(\003\022$\n\005items\030\004 \003(\013" +
-      "2\025.device.CheckRecordVo\"\301\002\n\023InfraredData" +
+      "2\025.device.CheckRecordVo\"\332\002\n\023InfraredData" +
       "Request\022\022\n\005msgId\030\001 \001(\tH\000\210\001\001\022\024\n\014temperatu" +
       "res\030\002 \003(\005\022\036\n\026temperatureCoefficient\030\003 \001(" +
       "\005\022\022\n\nimageWidth\030\004 \001(\005\022\023\n\013imageHeight\030\005 \001" +
       "(\005\022\031\n\014positionType\030\006 \001(\tH\001\210\001\001\022\034\n\017acquisi" +
       "tionTime\030\007 \001(\tH\002\210\001\001\0222\n\renvironParams\030\010 \003" +
       "(\0132\033.device.EnvironParamRequest\022\n\n\002sn\030\t " +
-      "\001(\t\022\017\n\007checkId\030\n \001(\tB\010\n\006_msgIdB\017\n\r_posit" +
-      "ionTypeB\022\n\020_acquisitionTime\"o\n\023EnvironPa" +
-      "ramRequest\022\014\n\004type\030\001 \001(\005\022\020\n\010typeText\030\002 \001" +
-      "(\t\022\021\n\tparamName\030\003 \001(\t\022\022\n\nparamValue\030\004 \001(" +
-      "\t\022\021\n\tasDefault\030\005 \001(\010\"\255\005\n\022InfraredVoRespo" +
-      "nse\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\022\n\005msgId\030\002 \001(\tH\001\210\001\001" +
-      "\022\034\n\017temperaturesUrl\030\003 \001(\tH\002\210\001\001\022\031\n\014graysc" +
-      "aleUrl\030\004 \001(\tH\003\210\001\001\022\025\n\010imageUrl\030\005 \001(\tH\004\210\001\001" +
-      "\022\027\n\nimageWidth\030\006 \001(\003H\005\210\001\001\022\030\n\013imageHeight" +
-      "\030\007 \001(\003H\006\210\001\001\022\031\n\014positionType\030\010 \001(\tH\007\210\001\001\022\031" +
-      "\n\014positionName\030\t \001(\tH\010\210\001\001\022\027\n\ncreateTime\030" +
-      "\n \001(\tH\t\210\001\001\022#\n\026temperatureCoefficient\030\013 \001" +
-      "(\003H\n\210\001\001\022\025\n\010uniqueId\030\014 \001(\tH\013\210\001\001\022\034\n\017acquis" +
-      "itionTime\030\r \001(\tH\014\210\001\001\0222\n\renvironParams\030\016 " +
-      "\003(\0132\033.device.EnvironParamRequest\0221\n\rchec" +
-      "kRecordVo\030\017 \001(\0132\025.device.CheckRecordVoH\r" +
-      "\210\001\001B\005\n\003_idB\010\n\006_msgIdB\022\n\020_temperaturesUrl" +
-      "B\017\n\r_grayscaleUrlB\013\n\t_imageUrlB\r\n\013_image" +
-      "WidthB\016\n\014_imageHeightB\017\n\r_positionTypeB\017" +
-      "\n\r_positionNameB\r\n\013_createTimeB\031\n\027_tempe" +
-      "ratureCoefficientB\013\n\t_uniqueIdB\022\n\020_acqui" +
-      "sitionTimeB\020\n\016_checkRecordVo\"\365\004\n\rCheckRe" +
-      "cordVo\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\027\n\nclinicCode\030\002 " +
-      "\001(\tH\001\210\001\001\022\026\n\tpatientId\030\003 \001(\tH\002\210\001\001\022\024\n\007chec" +
-      "kId\030\004 \001(\tH\003\210\001\001\022\024\n\007visitNo\030\005 \001(\tH\004\210\001\001\022\025\n\010" +
-      "username\030\006 \001(\tH\005\210\001\001\022\022\n\005phone\030\007 \001(\tH\006\210\001\001\022" +
-      "\023\n\006gender\030\010 \001(\003H\007\210\001\001\022\020\n\003age\030\t \001(\003H\010\210\001\001\022\026" +
-      "\n\tcheckType\030\n \001(\003H\t\210\001\001\022\024\n\007project\030\013 \001(\003H" +
-      "\n\210\001\001\022\030\n\013projectName\030\014 \001(\tH\013\210\001\001\022\030\n\013checkS" +
-      "tatus\030\r \001(\003H\014\210\001\001\022\034\n\017applicationTime\030\016 \001(" +
-      "\tH\r\210\001\001\022\026\n\tcheckTime\030\017 \001(\tH\016\210\001\001\022\026\n\taliasC" +
-      "ode\030\020 \001(\tH\017\210\001\001\022\026\n\taliasName\030\021 \001(\tH\020\210\001\001B\005" +
-      "\n\003_idB\r\n\013_clinicCodeB\014\n\n_patientIdB\n\n\010_c" +
-      "heckIdB\n\n\010_visitNoB\013\n\t_usernameB\010\n\006_phon" +
-      "eB\t\n\007_genderB\006\n\004_ageB\014\n\n_checkTypeB\n\n\010_p" +
-      "rojectB\016\n\014_projectNameB\016\n\014_checkStatusB\022" +
-      "\n\020_applicationTimeB\014\n\n_checkTimeB\014\n\n_ali" +
-      "asCodeB\014\n\n_aliasName\"Y\n!CreateCheckRecor" +
-      "dInsertDtoRequest\022\n\n\002sn\030\001 \001(\t\022(\n\013checkRe" +
-      "cord\030\002 \001(\0132\023.device.CheckRecord\"\376\002\n\013Chec" +
-      "kRecord\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\022\n\nclinicCode\030\002" +
-      " \001(\t\022\021\n\tpatientId\030\003 \001(\t\022\024\n\007checkId\030\004 \001(\t" +
-      "H\001\210\001\001\022\024\n\007visitNo\030\005 \001(\tH\002\210\001\001\022\025\n\010username\030" +
-      "\006 \001(\tH\003\210\001\001\022\022\n\005phone\030\007 \001(\tH\004\210\001\001\022\023\n\006gender" +
-      "\030\010 \001(\003H\005\210\001\001\022\020\n\003age\030\t \001(\003H\006\210\001\001\022\026\n\tcheckTy" +
-      "pe\030\n \001(\003H\007\210\001\001\022\024\n\007project\030\013 \001(\003H\010\210\001\001\022\030\n\013c" +
-      "heckStatus\030\014 \001(\003H\t\210\001\001B\005\n\003_idB\n\n\010_checkId" +
-      "B\n\n\010_visitNoB\013\n\t_usernameB\010\n\006_phoneB\t\n\007_" +
-      "genderB\006\n\004_ageB\014\n\n_checkTypeB\n\n\010_project" +
-      "B\016\n\014_checkStatus\"#\n\023CreateCheckResponse\022" +
-      "\014\n\004flag\030\001 \001(\010\"\035\n\017DeviceSnRequest\022\n\n\002sn\030\001" +
-      " \001(\t\"B\n\024CheckAliasVoResponse\022*\n\014checkAli" +
-      "asVo\030\001 \003(\0132\024.device.CheckAliasVo\"z\n\014Chec" +
-      "kAliasVo\022\n\n\002id\030\001 \001(\005\022\022\n\nclinicCode\030\002 \001(\t" +
-      "\022\017\n\007project\030\003 \001(\003\022\023\n\013projectName\030\004 \001(\t\022\021" +
-      "\n\taliasCode\030\005 \001(\t\022\021\n\taliasName\030\006 \001(\t\"<\n\024" +
-      "CheckIdStatusRequest\022\017\n\007checkId\030\001 \001(\t\022\023\n" +
-      "\013checkStatus\030\002 \001(\003\"\202\001\n\020CheckLastRequest\022" +
-      "\026\n\tpatientId\030\001 \001(\tH\000\210\001\001\022\027\n\nclinicCode\030\002 " +
-      "\001(\tH\001\210\001\001\022\024\n\007visitNo\030\003 \001(\tH\002\210\001\001B\014\n\n_patie" +
-      "ntIdB\r\n\013_clinicCodeB\n\n\010_visitNo\"%\n\025Check" +
-      "IdStatusResponse\022\014\n\004flag\030\001 \001(\0102\266\010\n\014Check" +
-      "Service\022u\n\016UploadInfrared\022\033.device.Infra" +
-      "redDataRequest\032\032.device.InfraredVoRespon" +
-      "se\"*\202\323\344\223\002$\"\037/infrared-check/infrared/upl" +
-      "oad:\001*\022\214\001\n\024QueryClinicCheckList\022\".device" +
-      ".ClinicCheckQueryDtoRequest\032#.device.Che" +
-      "ckInfoListVoPageResponse\"+\202\323\344\223\002%\" /infra" +
-      "red-check/clinicCheck/list:\001*\022\214\001\n\024QueryD" +
-      "eviceCheckList\022\".device.DeviceCheckQuery" +
-      "DtoRequest\032#.device.CheckInfoListVoPageR" +
-      "esponse\"+\202\323\344\223\002%\" /infrared-check/deviceC" +
-      "heck/list:\001*\022\200\001\n\027CreateClinicCheckRecord" +
-      "\022\023.device.CheckRecord\032\033.device.CreateChe" +
-      "ckResponse\"3\202\323\344\223\002-\"(/infrared-check/clin" +
-      "icCheck/createRecord:\001*\022\220\001\n\027CreateDevice" +
-      "CheckRecord\022).device.CreateCheckRecordIn" +
-      "sertDtoRequest\032\025.device.CheckRecordVo\"3\202" +
-      "\323\344\223\002-\"(/infrared-check/deviceCheck/creat" +
-      "eRecord:\001*\022\177\n\023GetDeviceCheckAlias\022\027.devi" +
-      "ce.DeviceSnRequest\032\034.device.CheckAliasVo" +
-      "Response\"1\202\323\344\223\002+\022)/infrared-check/device" +
-      "Check/getCheckAlias\022\206\001\n\025UpdateStatusByCh" +
-      "eckId\022\034.device.CheckIdStatusRequest\032\035.de" +
-      "vice.CheckIdStatusResponse\"0\202\323\344\223\002*\"%/inf" +
-      "rared-check/updateStatusByCheckId:\001*\022q\n\014" +
-      "GetLastCheck\022\030.device.CheckLastRequest\032\025" +
-      ".device.CheckRecordVo\"0\202\323\344\223\002*\022(/infrared" +
-      "-check/clinicCheck/getLastCheckB9\n\006devic" +
-      "eB\005CheckZ(gitlab.yzygs.com/physician/idl" +
-      "/go/deviceb\006proto3"
+      "\001(\t\022\017\n\007checkId\030\n \001(\t\022\027\n\017temperaturesRaw\030" +
+      "\013 \001(\tB\010\n\006_msgIdB\017\n\r_positionTypeB\022\n\020_acq" +
+      "uisitionTime\"o\n\023EnvironParamRequest\022\014\n\004t" +
+      "ype\030\001 \001(\005\022\020\n\010typeText\030\002 \001(\t\022\021\n\tparamName" +
+      "\030\003 \001(\t\022\022\n\nparamValue\030\004 \001(\t\022\021\n\tasDefault\030" +
+      "\005 \001(\010\"\255\005\n\022InfraredVoResponse\022\017\n\002id\030\001 \001(\003" +
+      "H\000\210\001\001\022\022\n\005msgId\030\002 \001(\tH\001\210\001\001\022\034\n\017temperature" +
+      "sUrl\030\003 \001(\tH\002\210\001\001\022\031\n\014grayscaleUrl\030\004 \001(\tH\003\210" +
+      "\001\001\022\025\n\010imageUrl\030\005 \001(\tH\004\210\001\001\022\027\n\nimageWidth\030" +
+      "\006 \001(\003H\005\210\001\001\022\030\n\013imageHeight\030\007 \001(\003H\006\210\001\001\022\031\n\014" +
+      "positionType\030\010 \001(\tH\007\210\001\001\022\031\n\014positionName\030" +
+      "\t \001(\tH\010\210\001\001\022\027\n\ncreateTime\030\n \001(\tH\t\210\001\001\022#\n\026t" +
+      "emperatureCoefficient\030\013 \001(\003H\n\210\001\001\022\025\n\010uniq" +
+      "ueId\030\014 \001(\tH\013\210\001\001\022\034\n\017acquisitionTime\030\r \001(\t" +
+      "H\014\210\001\001\0222\n\renvironParams\030\016 \003(\0132\033.device.En" +
+      "vironParamRequest\0221\n\rcheckRecordVo\030\017 \001(\013" +
+      "2\025.device.CheckRecordVoH\r\210\001\001B\005\n\003_idB\010\n\006_" +
+      "msgIdB\022\n\020_temperaturesUrlB\017\n\r_grayscaleU" +
+      "rlB\013\n\t_imageUrlB\r\n\013_imageWidthB\016\n\014_image" +
+      "HeightB\017\n\r_positionTypeB\017\n\r_positionName" +
+      "B\r\n\013_createTimeB\031\n\027_temperatureCoefficie" +
+      "ntB\013\n\t_uniqueIdB\022\n\020_acquisitionTimeB\020\n\016_" +
+      "checkRecordVo\"\365\004\n\rCheckRecordVo\022\017\n\002id\030\001 " +
+      "\001(\003H\000\210\001\001\022\027\n\nclinicCode\030\002 \001(\tH\001\210\001\001\022\026\n\tpat" +
+      "ientId\030\003 \001(\tH\002\210\001\001\022\024\n\007checkId\030\004 \001(\tH\003\210\001\001\022" +
+      "\024\n\007visitNo\030\005 \001(\tH\004\210\001\001\022\025\n\010username\030\006 \001(\tH" +
+      "\005\210\001\001\022\022\n\005phone\030\007 \001(\tH\006\210\001\001\022\023\n\006gender\030\010 \001(\003" +
+      "H\007\210\001\001\022\020\n\003age\030\t \001(\003H\010\210\001\001\022\026\n\tcheckType\030\n \001" +
+      "(\003H\t\210\001\001\022\024\n\007project\030\013 \001(\003H\n\210\001\001\022\030\n\013project" +
+      "Name\030\014 \001(\tH\013\210\001\001\022\030\n\013checkStatus\030\r \001(\003H\014\210\001" +
+      "\001\022\034\n\017applicationTime\030\016 \001(\tH\r\210\001\001\022\026\n\tcheck" +
+      "Time\030\017 \001(\tH\016\210\001\001\022\026\n\taliasCode\030\020 \001(\tH\017\210\001\001\022" +
+      "\026\n\taliasName\030\021 \001(\tH\020\210\001\001B\005\n\003_idB\r\n\013_clini" +
+      "cCodeB\014\n\n_patientIdB\n\n\010_checkIdB\n\n\010_visi" +
+      "tNoB\013\n\t_usernameB\010\n\006_phoneB\t\n\007_genderB\006\n" +
+      "\004_ageB\014\n\n_checkTypeB\n\n\010_projectB\016\n\014_proj" +
+      "ectNameB\016\n\014_checkStatusB\022\n\020_applicationT" +
+      "imeB\014\n\n_checkTimeB\014\n\n_aliasCodeB\014\n\n_alia" +
+      "sName\"Y\n!CreateCheckRecordInsertDtoReque" +
+      "st\022\n\n\002sn\030\001 \001(\t\022(\n\013checkRecord\030\002 \001(\0132\023.de" +
+      "vice.CheckRecord\"\376\002\n\013CheckRecord\022\017\n\002id\030\001" +
+      " \001(\003H\000\210\001\001\022\022\n\nclinicCode\030\002 \001(\t\022\021\n\tpatient" +
+      "Id\030\003 \001(\t\022\024\n\007checkId\030\004 \001(\tH\001\210\001\001\022\024\n\007visitN" +
+      "o\030\005 \001(\tH\002\210\001\001\022\025\n\010username\030\006 \001(\tH\003\210\001\001\022\022\n\005p" +
+      "hone\030\007 \001(\tH\004\210\001\001\022\023\n\006gender\030\010 \001(\003H\005\210\001\001\022\020\n\003" +
+      "age\030\t \001(\003H\006\210\001\001\022\026\n\tcheckType\030\n \001(\003H\007\210\001\001\022\024" +
+      "\n\007project\030\013 \001(\003H\010\210\001\001\022\030\n\013checkStatus\030\014 \001(" +
+      "\003H\t\210\001\001B\005\n\003_idB\n\n\010_checkIdB\n\n\010_visitNoB\013\n" +
+      "\t_usernameB\010\n\006_phoneB\t\n\007_genderB\006\n\004_ageB" +
+      "\014\n\n_checkTypeB\n\n\010_projectB\016\n\014_checkStatu" +
+      "s\"#\n\023CreateCheckResponse\022\014\n\004flag\030\001 \001(\010\"\035" +
+      "\n\017DeviceSnRequest\022\n\n\002sn\030\001 \001(\t\"B\n\024CheckAl" +
+      "iasVoResponse\022*\n\014checkAliasVo\030\001 \003(\0132\024.de" +
+      "vice.CheckAliasVo\"z\n\014CheckAliasVo\022\n\n\002id\030" +
+      "\001 \001(\005\022\022\n\nclinicCode\030\002 \001(\t\022\017\n\007project\030\003 \001" +
+      "(\003\022\023\n\013projectName\030\004 \001(\t\022\021\n\taliasCode\030\005 \001" +
+      "(\t\022\021\n\taliasName\030\006 \001(\t\"<\n\024CheckIdStatusRe" +
+      "quest\022\017\n\007checkId\030\001 \001(\t\022\023\n\013checkStatus\030\002 " +
+      "\001(\003\"\202\001\n\020CheckLastRequest\022\026\n\tpatientId\030\001 " +
+      "\001(\tH\000\210\001\001\022\027\n\nclinicCode\030\002 \001(\tH\001\210\001\001\022\024\n\007vis" +
+      "itNo\030\003 \001(\tH\002\210\001\001B\014\n\n_patientIdB\r\n\013_clinic" +
+      "CodeB\n\n\010_visitNo\"%\n\025CheckIdStatusRespons" +
+      "e\022\014\n\004flag\030\001 \001(\0102\266\010\n\014CheckService\022u\n\016Uplo" +
+      "adInfrared\022\033.device.InfraredDataRequest\032" +
+      "\032.device.InfraredVoResponse\"*\202\323\344\223\002$\"\037/in" +
+      "frared-check/infrared/upload:\001*\022\214\001\n\024Quer" +
+      "yClinicCheckList\022\".device.ClinicCheckQue" +
+      "ryDtoRequest\032#.device.CheckInfoListVoPag" +
+      "eResponse\"+\202\323\344\223\002%\" /infrared-check/clini" +
+      "cCheck/list:\001*\022\214\001\n\024QueryDeviceCheckList\022" +
+      "\".device.DeviceCheckQueryDtoRequest\032#.de" +
+      "vice.CheckInfoListVoPageResponse\"+\202\323\344\223\002%" +
+      "\" /infrared-check/deviceCheck/list:\001*\022\200\001" +
+      "\n\027CreateClinicCheckRecord\022\023.device.Check" +
+      "Record\032\033.device.CreateCheckResponse\"3\202\323\344" +
+      "\223\002-\"(/infrared-check/clinicCheck/createR" +
+      "ecord:\001*\022\220\001\n\027CreateDeviceCheckRecord\022).d" +
+      "evice.CreateCheckRecordInsertDtoRequest\032" +
+      "\025.device.CheckRecordVo\"3\202\323\344\223\002-\"(/infrare" +
+      "d-check/deviceCheck/createRecord:\001*\022\177\n\023G" +
+      "etDeviceCheckAlias\022\027.device.DeviceSnRequ" +
+      "est\032\034.device.CheckAliasVoResponse\"1\202\323\344\223\002" +
+      "+\022)/infrared-check/deviceCheck/getCheckA" +
+      "lias\022\206\001\n\025UpdateStatusByCheckId\022\034.device." +
+      "CheckIdStatusRequest\032\035.device.CheckIdSta" +
+      "tusResponse\"0\202\323\344\223\002*\"%/infrared-check/upd" +
+      "ateStatusByCheckId:\001*\022q\n\014GetLastCheck\022\030." +
+      "device.CheckLastRequest\032\025.device.CheckRe" +
+      "cordVo\"0\202\323\344\223\002*\022(/infrared-check/clinicCh" +
+      "eck/getLastCheckB9\n\006deviceB\005CheckZ(gitla" +
+      "b.yzygs.com/physician/idl/go/deviceb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -25387,7 +25572,7 @@ public final class Check {
     internal_static_device_InfraredDataRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_InfraredDataRequest_descriptor,
-        new java.lang.String[] { "MsgId", "Temperatures", "TemperatureCoefficient", "ImageWidth", "ImageHeight", "PositionType", "AcquisitionTime", "EnvironParams", "Sn", "CheckId", "MsgId", "PositionType", "AcquisitionTime", });
+        new java.lang.String[] { "MsgId", "Temperatures", "TemperatureCoefficient", "ImageWidth", "ImageHeight", "PositionType", "AcquisitionTime", "EnvironParams", "Sn", "CheckId", "TemperaturesRaw", "MsgId", "PositionType", "AcquisitionTime", });
     internal_static_device_EnvironParamRequest_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_device_EnvironParamRequest_fieldAccessorTable = new

@@ -514,6 +514,8 @@ func (m *InfraredDataRequest) validate(all bool) error {
 
 	// no validation rules for CheckId
 
+	// no validation rules for TemperaturesRaw
+
 	if m.MsgId != nil {
 		// no validation rules for MsgId
 	}
