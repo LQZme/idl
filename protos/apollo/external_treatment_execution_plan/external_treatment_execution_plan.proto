@@ -178,7 +178,7 @@ message GetExecRecordResponse {
   repeated apollo.external_treatment_plan.PotStepRequest pot_steps = 44; // 纳米国瓷能量罐操作列表
   repeated apollo.external_treatment_plan.MoxibustionStep moxibustion_steps = 45; // 智能红外光灸操作列表
   repeated apollo.external_treatment_plan.PhysicalStep physical_steps = 46; // 九象特色体质调理操作列表
-  repeated apollo.external_treatment_plan.PatStep pat_steps = 47; // 自然拍打法操作列表
+  repeated apollo.external_treatment_plan.PatStepRequest pat_steps = 47; // 自然拍打法操作列表
 }
 
 message Acupoint {

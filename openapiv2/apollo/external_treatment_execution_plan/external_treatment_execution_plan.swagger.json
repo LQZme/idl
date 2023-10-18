@@ -362,7 +362,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planPatStep"
+            "$ref": "#/definitions/external_treatment_planPatStepRequest"
           },
           "title": "自然拍打法操作列表"
         }
@@ -525,13 +525,9 @@
       },
       "title": "智能红外光灸步骤表"
     },
-    "external_treatment_planPatStep": {
+    "external_treatment_planPatStepRequest": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
         "external_treat_id": {
           "type": "string",
           "format": "int64",
@@ -554,8 +550,11 @@
           "type": "string",
           "title": "体位"
         },
-        "technique": {
-          "type": "string",
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
           "title": "手法"
         },
         "operation_direction": {
@@ -575,8 +574,7 @@
           "type": "string",
           "title": "配图"
         }
-      },
-      "title": "自然拍打法步骤表"
+      }
     },
     "external_treatment_planPhysicalStep": {
       "type": "object",

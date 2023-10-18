@@ -2389,6 +2389,124 @@ var _ interface {
 	ErrorName() string
 } = PatStepValidationError{}
 
+// Validate checks the field values on PatStepRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *PatStepRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PatStepRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in PatStepRequestMultiError,
+// or nil if none found.
+func (m *PatStepRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PatStepRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ExternalTreatId
+
+	// no validation rules for No
+
+	// no validation rules for Content
+
+	// no validation rules for KeyAcupoint
+
+	// no validation rules for Position
+
+	// no validation rules for OperationDirection
+
+	// no validation rules for Duration
+
+	// no validation rules for Efficacy
+
+	// no validation rules for Pictures
+
+	if len(errors) > 0 {
+		return PatStepRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// PatStepRequestMultiError is an error wrapping multiple validation errors
+// returned by PatStepRequest.ValidateAll() if the designated constraints
+// aren't met.
+type PatStepRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PatStepRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PatStepRequestMultiError) AllErrors() []error { return m }
+
+// PatStepRequestValidationError is the validation error returned by
+// PatStepRequest.Validate if the designated constraints aren't met.
+type PatStepRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PatStepRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PatStepRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PatStepRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PatStepRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PatStepRequestValidationError) ErrorName() string { return "PatStepRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e PatStepRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPatStepRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PatStepRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PatStepRequestValidationError{}
+
 // Validate checks the field values on MassageTreat with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
