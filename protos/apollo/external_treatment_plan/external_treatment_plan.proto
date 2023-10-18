@@ -231,6 +231,7 @@ message PhysicalStep {
   int64 no = 3; // 第几步
   string name = 4; // 步骤名称
   string content = 5; // 步骤内容
+  string pictures = 6; // 配图
 }
 
 // 自然拍打法步骤表
