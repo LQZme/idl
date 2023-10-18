@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+package zeus.infrared_image_trans;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/infrared_image_trans";
+option java_package = "zeus.infrared_image_trans";
+option java_outer_classname = "InfraredImageTransOuterClass";
+import "google/api/annotations.proto";
+import "data/TInfraredCheck.proto";
+
+//转换检查项的温度、灰度数组
+service InfraredImageTransService {
+  // 转换检查项的温度、灰度数组
+  rpc TransOne(TransOneRequest) returns(TransOneResponse){
+    option (google.api.http) = {
+      post: "/v1/infrared_image_trans/trans"
+      body: "*"
+    };
+  };
+}
+
+message TransOneRequest{
+  string check_id = 1;//检查id
+  data.medical.InfraredCheckResponse item = 2;//检查条目
+}
+
+message TransOneResponse{
+  repeated int32 grayArr = 1;//图像灰度数组数据
+  repeated float tempArr = 2;//图像温度数组数据
+}

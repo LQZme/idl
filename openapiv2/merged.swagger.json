@@ -3751,6 +3751,39 @@
 				]
 			}
 		},
+		"/v1/infrared_image_trans/trans": {
+			"post": {
+				"operationId": "InfraredImageTransService_TransOne",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/infrared_image_transTransOneRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/infrared_image_transTransOneResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "转换检查项的温度、灰度数组",
+				"tags": [
+					"InfraredImageTransService"
+				]
+			}
+		},
 		"/v1/inspection_item": {
 			"get": {
 				"operationId": "InspectionItemService_List",
@@ -10647,6 +10680,40 @@
 			},
 			"type": "object"
 		},
+		"infrared_image_transTransOneRequest": {
+			"properties": {
+				"check_id": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"item": {
+					"$ref": "#/definitions/medicalInfraredCheckResponse",
+					"title": "检查条目"
+				}
+			},
+			"type": "object"
+		},
+		"infrared_image_transTransOneResponse": {
+			"properties": {
+				"grayArr": {
+					"items": {
+						"format": "int32",
+						"type": "integer"
+					},
+					"title": "图像灰度数组数据",
+					"type": "array"
+				},
+				"tempArr": {
+					"items": {
+						"format": "float",
+						"type": "number"
+					},
+					"title": "图像温度数组数据",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"inspection_itemInspectionItem": {
 			"properties": {
 				"create_time": {
@@ -13776,6 +13843,75 @@
 				"result": {
 					"format": "int32",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"medicalInfraredCheckResponse": {
+			"properties": {
+				"acquisitionTime": {
+					"title": "采集时间 非必传，如果不传值默认为请求时间",
+					"type": "string"
+				},
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"environParams": {
+					"items": {
+						"$ref": "#/definitions/medicalEnvironParamRequest",
+						"type": "object"
+					},
+					"title": "环境参数数据",
+					"type": "array"
+				},
+				"grayscaleUrl": {
+					"title": "灰度数组文件路径",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "id  返回为空",
+					"type": "string"
+				},
+				"imageHeight": {
+					"format": "int64",
+					"title": "图像高度px",
+					"type": "string"
+				},
+				"imageUrl": {
+					"title": "灰度生成图像",
+					"type": "string"
+				},
+				"imageWidth": {
+					"format": "int64",
+					"title": "图像宽度px",
+					"type": "string"
+				},
+				"msgId": {
+					"title": "消息id",
+					"type": "string"
+				},
+				"positionName": {
+					"title": "体位名称",
+					"type": "string"
+				},
+				"positionType": {
+					"title": "体位类型",
+					"type": "string"
+				},
+				"temperatureCoefficient": {
+					"format": "int64",
+					"title": "温度系数",
+					"type": "string"
+				},
+				"temperaturesUrl": {
+					"title": "温度数组文件路径",
+					"type": "string"
+				},
+				"uniqueId": {
+					"title": "生成唯一id做幂等",
+					"type": "string"
 				}
 			},
 			"type": "object"
