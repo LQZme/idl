@@ -919,6 +919,122 @@ public final class InfraredImageTransOuterClass {
      * @return The tempArr at the given index.
      */
     float getTempArr(int index);
+
+    /**
+     * <pre>
+     *图像灰度转byte数组后base64编码
+     * </pre>
+     *
+     * <code>string imageData = 3;</code>
+     * @return The imageData.
+     */
+    java.lang.String getImageData();
+    /**
+     * <pre>
+     *图像灰度转byte数组后base64编码
+     * </pre>
+     *
+     * <code>string imageData = 3;</code>
+     * @return The bytes for imageData.
+     */
+    com.google.protobuf.ByteString
+        getImageDataBytes();
+
+    /**
+     * <pre>
+     *最高温度
+     * </pre>
+     *
+     * <code>int32 max = 4;</code>
+     * @return The max.
+     */
+    int getMax();
+
+    /**
+     * <pre>
+     *最低温度
+     * </pre>
+     *
+     * <code>int32 min = 5;</code>
+     * @return The min.
+     */
+    int getMin();
+
+    /**
+     * <pre>
+     *图像宽度px
+     * </pre>
+     *
+     * <code>int64 imageWidth = 6;</code>
+     * @return The imageWidth.
+     */
+    long getImageWidth();
+
+    /**
+     * <pre>
+     *图像高度px
+     * </pre>
+     *
+     * <code>int64 imageHeight = 7;</code>
+     * @return The imageHeight.
+     */
+    long getImageHeight();
+
+    /**
+     * <pre>
+     *条带rgb
+     * </pre>
+     *
+     * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+     * @return Whether the ribbonRGB field is set.
+     */
+    boolean hasRibbonRGB();
+    /**
+     * <pre>
+     *条带rgb
+     * </pre>
+     *
+     * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+     * @return The ribbonRGB.
+     */
+    zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem getRibbonRGB();
+    /**
+     * <pre>
+     *条带rgb
+     * </pre>
+     *
+     * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+     */
+    zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder getRibbonRGBOrBuilder();
+
+    /**
+     * <pre>
+     *条带灰度
+     * </pre>
+     *
+     * <code>repeated int32 ribbonHuiDu = 9;</code>
+     * @return A list containing the ribbonHuiDu.
+     */
+    java.util.List<java.lang.Integer> getRibbonHuiDuList();
+    /**
+     * <pre>
+     *条带灰度
+     * </pre>
+     *
+     * <code>repeated int32 ribbonHuiDu = 9;</code>
+     * @return The count of ribbonHuiDu.
+     */
+    int getRibbonHuiDuCount();
+    /**
+     * <pre>
+     *条带灰度
+     * </pre>
+     *
+     * <code>repeated int32 ribbonHuiDu = 9;</code>
+     * @param index The index of the element to return.
+     * @return The ribbonHuiDu at the given index.
+     */
+    int getRibbonHuiDu(int index);
   }
   /**
    * Protobuf type {@code zeus.infrared_image_trans.TransOneResponse}
@@ -935,6 +1051,8 @@ public final class InfraredImageTransOuterClass {
     private TransOneResponse() {
       grayArr_ = emptyIntList();
       tempArr_ = emptyFloatList();
+      imageData_ = "";
+      ribbonHuiDu_ = emptyIntList();
     }
 
     @java.lang.Override
@@ -1039,6 +1157,192 @@ public final class InfraredImageTransOuterClass {
     }
     private int tempArrMemoizedSerializedSize = -1;
 
+    public static final int IMAGEDATA_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object imageData_ = "";
+    /**
+     * <pre>
+     *图像灰度转byte数组后base64编码
+     * </pre>
+     *
+     * <code>string imageData = 3;</code>
+     * @return The imageData.
+     */
+    @java.lang.Override
+    public java.lang.String getImageData() {
+      java.lang.Object ref = imageData_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        imageData_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *图像灰度转byte数组后base64编码
+     * </pre>
+     *
+     * <code>string imageData = 3;</code>
+     * @return The bytes for imageData.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getImageDataBytes() {
+      java.lang.Object ref = imageData_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        imageData_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MAX_FIELD_NUMBER = 4;
+    private int max_ = 0;
+    /**
+     * <pre>
+     *最高温度
+     * </pre>
+     *
+     * <code>int32 max = 4;</code>
+     * @return The max.
+     */
+    @java.lang.Override
+    public int getMax() {
+      return max_;
+    }
+
+    public static final int MIN_FIELD_NUMBER = 5;
+    private int min_ = 0;
+    /**
+     * <pre>
+     *最低温度
+     * </pre>
+     *
+     * <code>int32 min = 5;</code>
+     * @return The min.
+     */
+    @java.lang.Override
+    public int getMin() {
+      return min_;
+    }
+
+    public static final int IMAGEWIDTH_FIELD_NUMBER = 6;
+    private long imageWidth_ = 0L;
+    /**
+     * <pre>
+     *图像宽度px
+     * </pre>
+     *
+     * <code>int64 imageWidth = 6;</code>
+     * @return The imageWidth.
+     */
+    @java.lang.Override
+    public long getImageWidth() {
+      return imageWidth_;
+    }
+
+    public static final int IMAGEHEIGHT_FIELD_NUMBER = 7;
+    private long imageHeight_ = 0L;
+    /**
+     * <pre>
+     *图像高度px
+     * </pre>
+     *
+     * <code>int64 imageHeight = 7;</code>
+     * @return The imageHeight.
+     */
+    @java.lang.Override
+    public long getImageHeight() {
+      return imageHeight_;
+    }
+
+    public static final int RIBBONRGB_FIELD_NUMBER = 8;
+    private zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem ribbonRGB_;
+    /**
+     * <pre>
+     *条带rgb
+     * </pre>
+     *
+     * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+     * @return Whether the ribbonRGB field is set.
+     */
+    @java.lang.Override
+    public boolean hasRibbonRGB() {
+      return ribbonRGB_ != null;
+    }
+    /**
+     * <pre>
+     *条带rgb
+     * </pre>
+     *
+     * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+     * @return The ribbonRGB.
+     */
+    @java.lang.Override
+    public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem getRibbonRGB() {
+      return ribbonRGB_ == null ? zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.getDefaultInstance() : ribbonRGB_;
+    }
+    /**
+     * <pre>
+     *条带rgb
+     * </pre>
+     *
+     * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+     */
+    @java.lang.Override
+    public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder getRibbonRGBOrBuilder() {
+      return ribbonRGB_ == null ? zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.getDefaultInstance() : ribbonRGB_;
+    }
+
+    public static final int RIBBONHUIDU_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList ribbonHuiDu_;
+    /**
+     * <pre>
+     *条带灰度
+     * </pre>
+     *
+     * <code>repeated int32 ribbonHuiDu = 9;</code>
+     * @return A list containing the ribbonHuiDu.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getRibbonHuiDuList() {
+      return ribbonHuiDu_;
+    }
+    /**
+     * <pre>
+     *条带灰度
+     * </pre>
+     *
+     * <code>repeated int32 ribbonHuiDu = 9;</code>
+     * @return The count of ribbonHuiDu.
+     */
+    public int getRibbonHuiDuCount() {
+      return ribbonHuiDu_.size();
+    }
+    /**
+     * <pre>
+     *条带灰度
+     * </pre>
+     *
+     * <code>repeated int32 ribbonHuiDu = 9;</code>
+     * @param index The index of the element to return.
+     * @return The ribbonHuiDu at the given index.
+     */
+    public int getRibbonHuiDu(int index) {
+      return ribbonHuiDu_.getInt(index);
+    }
+    private int ribbonHuiDuMemoizedSerializedSize = -1;
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1067,6 +1371,31 @@ public final class InfraredImageTransOuterClass {
       }
       for (int i = 0; i < tempArr_.size(); i++) {
         output.writeFloatNoTag(tempArr_.getFloat(i));
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(imageData_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, imageData_);
+      }
+      if (max_ != 0) {
+        output.writeInt32(4, max_);
+      }
+      if (min_ != 0) {
+        output.writeInt32(5, min_);
+      }
+      if (imageWidth_ != 0L) {
+        output.writeInt64(6, imageWidth_);
+      }
+      if (imageHeight_ != 0L) {
+        output.writeInt64(7, imageHeight_);
+      }
+      if (ribbonRGB_ != null) {
+        output.writeMessage(8, getRibbonRGB());
+      }
+      if (getRibbonHuiDuList().size() > 0) {
+        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(ribbonHuiDuMemoizedSerializedSize);
+      }
+      for (int i = 0; i < ribbonHuiDu_.size(); i++) {
+        output.writeInt32NoTag(ribbonHuiDu_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -1102,6 +1431,43 @@ public final class InfraredImageTransOuterClass {
         }
         tempArrMemoizedSerializedSize = dataSize;
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(imageData_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, imageData_);
+      }
+      if (max_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(4, max_);
+      }
+      if (min_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(5, min_);
+      }
+      if (imageWidth_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(6, imageWidth_);
+      }
+      if (imageHeight_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(7, imageHeight_);
+      }
+      if (ribbonRGB_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(8, getRibbonRGB());
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < ribbonHuiDu_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeInt32SizeNoTag(ribbonHuiDu_.getInt(i));
+        }
+        size += dataSize;
+        if (!getRibbonHuiDuList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        ribbonHuiDuMemoizedSerializedSize = dataSize;
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -1121,6 +1487,23 @@ public final class InfraredImageTransOuterClass {
           .equals(other.getGrayArrList())) return false;
       if (!getTempArrList()
           .equals(other.getTempArrList())) return false;
+      if (!getImageData()
+          .equals(other.getImageData())) return false;
+      if (getMax()
+          != other.getMax()) return false;
+      if (getMin()
+          != other.getMin()) return false;
+      if (getImageWidth()
+          != other.getImageWidth()) return false;
+      if (getImageHeight()
+          != other.getImageHeight()) return false;
+      if (hasRibbonRGB() != other.hasRibbonRGB()) return false;
+      if (hasRibbonRGB()) {
+        if (!getRibbonRGB()
+            .equals(other.getRibbonRGB())) return false;
+      }
+      if (!getRibbonHuiDuList()
+          .equals(other.getRibbonHuiDuList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1139,6 +1522,26 @@ public final class InfraredImageTransOuterClass {
       if (getTempArrCount() > 0) {
         hash = (37 * hash) + TEMPARR_FIELD_NUMBER;
         hash = (53 * hash) + getTempArrList().hashCode();
+      }
+      hash = (37 * hash) + IMAGEDATA_FIELD_NUMBER;
+      hash = (53 * hash) + getImageData().hashCode();
+      hash = (37 * hash) + MAX_FIELD_NUMBER;
+      hash = (53 * hash) + getMax();
+      hash = (37 * hash) + MIN_FIELD_NUMBER;
+      hash = (53 * hash) + getMin();
+      hash = (37 * hash) + IMAGEWIDTH_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getImageWidth());
+      hash = (37 * hash) + IMAGEHEIGHT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getImageHeight());
+      if (hasRibbonRGB()) {
+        hash = (37 * hash) + RIBBONRGB_FIELD_NUMBER;
+        hash = (53 * hash) + getRibbonRGB().hashCode();
+      }
+      if (getRibbonHuiDuCount() > 0) {
+        hash = (37 * hash) + RIBBONHUIDU_FIELD_NUMBER;
+        hash = (53 * hash) + getRibbonHuiDuList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -1273,6 +1676,17 @@ public final class InfraredImageTransOuterClass {
         bitField0_ = 0;
         grayArr_ = emptyIntList();
         tempArr_ = emptyFloatList();
+        imageData_ = "";
+        max_ = 0;
+        min_ = 0;
+        imageWidth_ = 0L;
+        imageHeight_ = 0L;
+        ribbonRGB_ = null;
+        if (ribbonRGBBuilder_ != null) {
+          ribbonRGBBuilder_.dispose();
+          ribbonRGBBuilder_ = null;
+        }
+        ribbonHuiDu_ = emptyIntList();
         return this;
       }
 
@@ -1316,10 +1730,35 @@ public final class InfraredImageTransOuterClass {
           bitField0_ = (bitField0_ & ~0x00000002);
         }
         result.tempArr_ = tempArr_;
+        if (((bitField0_ & 0x00000100) != 0)) {
+          ribbonHuiDu_.makeImmutable();
+          bitField0_ = (bitField0_ & ~0x00000100);
+        }
+        result.ribbonHuiDu_ = ribbonHuiDu_;
       }
 
       private void buildPartial0(zeus.infrared_image_trans.InfraredImageTransOuterClass.TransOneResponse result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.imageData_ = imageData_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.max_ = max_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.min_ = min_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.imageWidth_ = imageWidth_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.imageHeight_ = imageHeight_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.ribbonRGB_ = ribbonRGBBuilder_ == null
+              ? ribbonRGB_
+              : ribbonRGBBuilder_.build();
+        }
       }
 
       @java.lang.Override
@@ -1386,6 +1825,36 @@ public final class InfraredImageTransOuterClass {
           }
           onChanged();
         }
+        if (!other.getImageData().isEmpty()) {
+          imageData_ = other.imageData_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (other.getMax() != 0) {
+          setMax(other.getMax());
+        }
+        if (other.getMin() != 0) {
+          setMin(other.getMin());
+        }
+        if (other.getImageWidth() != 0L) {
+          setImageWidth(other.getImageWidth());
+        }
+        if (other.getImageHeight() != 0L) {
+          setImageHeight(other.getImageHeight());
+        }
+        if (other.hasRibbonRGB()) {
+          mergeRibbonRGB(other.getRibbonRGB());
+        }
+        if (!other.ribbonHuiDu_.isEmpty()) {
+          if (ribbonHuiDu_.isEmpty()) {
+            ribbonHuiDu_ = other.ribbonHuiDu_;
+            bitField0_ = (bitField0_ & ~0x00000100);
+          } else {
+            ensureRibbonHuiDuIsMutable();
+            ribbonHuiDu_.addAll(other.ribbonHuiDu_);
+          }
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1444,6 +1913,54 @@ public final class InfraredImageTransOuterClass {
                 input.popLimit(limit);
                 break;
               } // case 18
+              case 26: {
+                imageData_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 32: {
+                max_ = input.readInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 40: {
+                min_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 48: {
+                imageWidth_ = input.readInt64();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
+              case 56: {
+                imageHeight_ = input.readInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              case 66: {
+                input.readMessage(
+                    getRibbonRGBFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 72: {
+                int v = input.readInt32();
+                ensureRibbonHuiDuIsMutable();
+                ribbonHuiDu_.addInt(v);
+                break;
+              } // case 72
+              case 74: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureRibbonHuiDuIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  ribbonHuiDu_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1678,6 +2195,538 @@ public final class InfraredImageTransOuterClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object imageData_ = "";
+      /**
+       * <pre>
+       *图像灰度转byte数组后base64编码
+       * </pre>
+       *
+       * <code>string imageData = 3;</code>
+       * @return The imageData.
+       */
+      public java.lang.String getImageData() {
+        java.lang.Object ref = imageData_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          imageData_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *图像灰度转byte数组后base64编码
+       * </pre>
+       *
+       * <code>string imageData = 3;</code>
+       * @return The bytes for imageData.
+       */
+      public com.google.protobuf.ByteString
+          getImageDataBytes() {
+        java.lang.Object ref = imageData_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          imageData_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *图像灰度转byte数组后base64编码
+       * </pre>
+       *
+       * <code>string imageData = 3;</code>
+       * @param value The imageData to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImageData(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        imageData_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *图像灰度转byte数组后base64编码
+       * </pre>
+       *
+       * <code>string imageData = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearImageData() {
+        imageData_ = getDefaultInstance().getImageData();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *图像灰度转byte数组后base64编码
+       * </pre>
+       *
+       * <code>string imageData = 3;</code>
+       * @param value The bytes for imageData to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImageDataBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        imageData_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private int max_ ;
+      /**
+       * <pre>
+       *最高温度
+       * </pre>
+       *
+       * <code>int32 max = 4;</code>
+       * @return The max.
+       */
+      @java.lang.Override
+      public int getMax() {
+        return max_;
+      }
+      /**
+       * <pre>
+       *最高温度
+       * </pre>
+       *
+       * <code>int32 max = 4;</code>
+       * @param value The max to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMax(int value) {
+
+        max_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *最高温度
+       * </pre>
+       *
+       * <code>int32 max = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMax() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        max_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int min_ ;
+      /**
+       * <pre>
+       *最低温度
+       * </pre>
+       *
+       * <code>int32 min = 5;</code>
+       * @return The min.
+       */
+      @java.lang.Override
+      public int getMin() {
+        return min_;
+      }
+      /**
+       * <pre>
+       *最低温度
+       * </pre>
+       *
+       * <code>int32 min = 5;</code>
+       * @param value The min to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMin(int value) {
+
+        min_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *最低温度
+       * </pre>
+       *
+       * <code>int32 min = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMin() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        min_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private long imageWidth_ ;
+      /**
+       * <pre>
+       *图像宽度px
+       * </pre>
+       *
+       * <code>int64 imageWidth = 6;</code>
+       * @return The imageWidth.
+       */
+      @java.lang.Override
+      public long getImageWidth() {
+        return imageWidth_;
+      }
+      /**
+       * <pre>
+       *图像宽度px
+       * </pre>
+       *
+       * <code>int64 imageWidth = 6;</code>
+       * @param value The imageWidth to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImageWidth(long value) {
+
+        imageWidth_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *图像宽度px
+       * </pre>
+       *
+       * <code>int64 imageWidth = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearImageWidth() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        imageWidth_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long imageHeight_ ;
+      /**
+       * <pre>
+       *图像高度px
+       * </pre>
+       *
+       * <code>int64 imageHeight = 7;</code>
+       * @return The imageHeight.
+       */
+      @java.lang.Override
+      public long getImageHeight() {
+        return imageHeight_;
+      }
+      /**
+       * <pre>
+       *图像高度px
+       * </pre>
+       *
+       * <code>int64 imageHeight = 7;</code>
+       * @param value The imageHeight to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImageHeight(long value) {
+
+        imageHeight_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *图像高度px
+       * </pre>
+       *
+       * <code>int64 imageHeight = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearImageHeight() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        imageHeight_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem ribbonRGB_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder> ribbonRGBBuilder_;
+      /**
+       * <pre>
+       *条带rgb
+       * </pre>
+       *
+       * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       * @return Whether the ribbonRGB field is set.
+       */
+      public boolean hasRibbonRGB() {
+        return ((bitField0_ & 0x00000080) != 0);
+      }
+      /**
+       * <pre>
+       *条带rgb
+       * </pre>
+       *
+       * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       * @return The ribbonRGB.
+       */
+      public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem getRibbonRGB() {
+        if (ribbonRGBBuilder_ == null) {
+          return ribbonRGB_ == null ? zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.getDefaultInstance() : ribbonRGB_;
+        } else {
+          return ribbonRGBBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       *条带rgb
+       * </pre>
+       *
+       * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       */
+      public Builder setRibbonRGB(zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem value) {
+        if (ribbonRGBBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ribbonRGB_ = value;
+        } else {
+          ribbonRGBBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *条带rgb
+       * </pre>
+       *
+       * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       */
+      public Builder setRibbonRGB(
+          zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder builderForValue) {
+        if (ribbonRGBBuilder_ == null) {
+          ribbonRGB_ = builderForValue.build();
+        } else {
+          ribbonRGBBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *条带rgb
+       * </pre>
+       *
+       * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       */
+      public Builder mergeRibbonRGB(zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem value) {
+        if (ribbonRGBBuilder_ == null) {
+          if (((bitField0_ & 0x00000080) != 0) &&
+            ribbonRGB_ != null &&
+            ribbonRGB_ != zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.getDefaultInstance()) {
+            getRibbonRGBBuilder().mergeFrom(value);
+          } else {
+            ribbonRGB_ = value;
+          }
+        } else {
+          ribbonRGBBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *条带rgb
+       * </pre>
+       *
+       * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       */
+      public Builder clearRibbonRGB() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        ribbonRGB_ = null;
+        if (ribbonRGBBuilder_ != null) {
+          ribbonRGBBuilder_.dispose();
+          ribbonRGBBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *条带rgb
+       * </pre>
+       *
+       * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       */
+      public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder getRibbonRGBBuilder() {
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return getRibbonRGBFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       *条带rgb
+       * </pre>
+       *
+       * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       */
+      public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder getRibbonRGBOrBuilder() {
+        if (ribbonRGBBuilder_ != null) {
+          return ribbonRGBBuilder_.getMessageOrBuilder();
+        } else {
+          return ribbonRGB_ == null ?
+              zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.getDefaultInstance() : ribbonRGB_;
+        }
+      }
+      /**
+       * <pre>
+       *条带rgb
+       * </pre>
+       *
+       * <code>.zeus.infrared_image_trans.ribbonRGBItem ribbonRGB = 8;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder> 
+          getRibbonRGBFieldBuilder() {
+        if (ribbonRGBBuilder_ == null) {
+          ribbonRGBBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder>(
+                  getRibbonRGB(),
+                  getParentForChildren(),
+                  isClean());
+          ribbonRGB_ = null;
+        }
+        return ribbonRGBBuilder_;
+      }
+
+      private com.google.protobuf.Internal.IntList ribbonHuiDu_ = emptyIntList();
+      private void ensureRibbonHuiDuIsMutable() {
+        if (!((bitField0_ & 0x00000100) != 0)) {
+          ribbonHuiDu_ = mutableCopy(ribbonHuiDu_);
+          bitField0_ |= 0x00000100;
+        }
+      }
+      /**
+       * <pre>
+       *条带灰度
+       * </pre>
+       *
+       * <code>repeated int32 ribbonHuiDu = 9;</code>
+       * @return A list containing the ribbonHuiDu.
+       */
+      public java.util.List<java.lang.Integer>
+          getRibbonHuiDuList() {
+        return ((bitField0_ & 0x00000100) != 0) ?
+                 java.util.Collections.unmodifiableList(ribbonHuiDu_) : ribbonHuiDu_;
+      }
+      /**
+       * <pre>
+       *条带灰度
+       * </pre>
+       *
+       * <code>repeated int32 ribbonHuiDu = 9;</code>
+       * @return The count of ribbonHuiDu.
+       */
+      public int getRibbonHuiDuCount() {
+        return ribbonHuiDu_.size();
+      }
+      /**
+       * <pre>
+       *条带灰度
+       * </pre>
+       *
+       * <code>repeated int32 ribbonHuiDu = 9;</code>
+       * @param index The index of the element to return.
+       * @return The ribbonHuiDu at the given index.
+       */
+      public int getRibbonHuiDu(int index) {
+        return ribbonHuiDu_.getInt(index);
+      }
+      /**
+       * <pre>
+       *条带灰度
+       * </pre>
+       *
+       * <code>repeated int32 ribbonHuiDu = 9;</code>
+       * @param index The index to set the value at.
+       * @param value The ribbonHuiDu to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRibbonHuiDu(
+          int index, int value) {
+
+        ensureRibbonHuiDuIsMutable();
+        ribbonHuiDu_.setInt(index, value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *条带灰度
+       * </pre>
+       *
+       * <code>repeated int32 ribbonHuiDu = 9;</code>
+       * @param value The ribbonHuiDu to add.
+       * @return This builder for chaining.
+       */
+      public Builder addRibbonHuiDu(int value) {
+
+        ensureRibbonHuiDuIsMutable();
+        ribbonHuiDu_.addInt(value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *条带灰度
+       * </pre>
+       *
+       * <code>repeated int32 ribbonHuiDu = 9;</code>
+       * @param values The ribbonHuiDu to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllRibbonHuiDu(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureRibbonHuiDuIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, ribbonHuiDu_);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *条带灰度
+       * </pre>
+       *
+       * <code>repeated int32 ribbonHuiDu = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRibbonHuiDu() {
+        ribbonHuiDu_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -1742,6 +2791,746 @@ public final class InfraredImageTransOuterClass {
 
   }
 
+  public interface ribbonRGBItemOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.infrared_image_trans.ribbonRGBItem)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated int32 data = 1 [packed = true];</code>
+     * @return A list containing the data.
+     */
+    java.util.List<java.lang.Integer> getDataList();
+    /**
+     * <code>repeated int32 data = 1 [packed = true];</code>
+     * @return The count of data.
+     */
+    int getDataCount();
+    /**
+     * <code>repeated int32 data = 1 [packed = true];</code>
+     * @param index The index of the element to return.
+     * @return The data at the given index.
+     */
+    int getData(int index);
+
+    /**
+     * <code>int32 rows = 2;</code>
+     * @return The rows.
+     */
+    int getRows();
+
+    /**
+     * <code>int32 cols = 3;</code>
+     * @return The cols.
+     */
+    int getCols();
+  }
+  /**
+   * Protobuf type {@code zeus.infrared_image_trans.ribbonRGBItem}
+   */
+  public static final class ribbonRGBItem extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.infrared_image_trans.ribbonRGBItem)
+      ribbonRGBItemOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ribbonRGBItem.newBuilder() to construct.
+    private ribbonRGBItem(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ribbonRGBItem() {
+      data_ = emptyIntList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ribbonRGBItem();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.infrared_image_trans.InfraredImageTransOuterClass.internal_static_zeus_infrared_image_trans_ribbonRGBItem_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.infrared_image_trans.InfraredImageTransOuterClass.internal_static_zeus_infrared_image_trans_ribbonRGBItem_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.class, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder.class);
+    }
+
+    public static final int DATA_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList data_;
+    /**
+     * <code>repeated int32 data = 1 [packed = true];</code>
+     * @return A list containing the data.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getDataList() {
+      return data_;
+    }
+    /**
+     * <code>repeated int32 data = 1 [packed = true];</code>
+     * @return The count of data.
+     */
+    public int getDataCount() {
+      return data_.size();
+    }
+    /**
+     * <code>repeated int32 data = 1 [packed = true];</code>
+     * @param index The index of the element to return.
+     * @return The data at the given index.
+     */
+    public int getData(int index) {
+      return data_.getInt(index);
+    }
+    private int dataMemoizedSerializedSize = -1;
+
+    public static final int ROWS_FIELD_NUMBER = 2;
+    private int rows_ = 0;
+    /**
+     * <code>int32 rows = 2;</code>
+     * @return The rows.
+     */
+    @java.lang.Override
+    public int getRows() {
+      return rows_;
+    }
+
+    public static final int COLS_FIELD_NUMBER = 3;
+    private int cols_ = 0;
+    /**
+     * <code>int32 cols = 3;</code>
+     * @return The cols.
+     */
+    @java.lang.Override
+    public int getCols() {
+      return cols_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      getSerializedSize();
+      if (getDataList().size() > 0) {
+        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(dataMemoizedSerializedSize);
+      }
+      for (int i = 0; i < data_.size(); i++) {
+        output.writeInt32NoTag(data_.getInt(i));
+      }
+      if (rows_ != 0) {
+        output.writeInt32(2, rows_);
+      }
+      if (cols_ != 0) {
+        output.writeInt32(3, cols_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      {
+        int dataSize = 0;
+        for (int i = 0; i < data_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeInt32SizeNoTag(data_.getInt(i));
+        }
+        size += dataSize;
+        if (!getDataList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        dataMemoizedSerializedSize = dataSize;
+      }
+      if (rows_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, rows_);
+      }
+      if (cols_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(3, cols_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem)) {
+        return super.equals(obj);
+      }
+      zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem other = (zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem) obj;
+
+      if (!getDataList()
+          .equals(other.getDataList())) return false;
+      if (getRows()
+          != other.getRows()) return false;
+      if (getCols()
+          != other.getCols()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getDataCount() > 0) {
+        hash = (37 * hash) + DATA_FIELD_NUMBER;
+        hash = (53 * hash) + getDataList().hashCode();
+      }
+      hash = (37 * hash) + ROWS_FIELD_NUMBER;
+      hash = (53 * hash) + getRows();
+      hash = (37 * hash) + COLS_FIELD_NUMBER;
+      hash = (53 * hash) + getCols();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code zeus.infrared_image_trans.ribbonRGBItem}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.infrared_image_trans.ribbonRGBItem)
+        zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItemOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.infrared_image_trans.InfraredImageTransOuterClass.internal_static_zeus_infrared_image_trans_ribbonRGBItem_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.infrared_image_trans.InfraredImageTransOuterClass.internal_static_zeus_infrared_image_trans_ribbonRGBItem_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.class, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder.class);
+      }
+
+      // Construct using zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        data_ = emptyIntList();
+        rows_ = 0;
+        cols_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.infrared_image_trans.InfraredImageTransOuterClass.internal_static_zeus_infrared_image_trans_ribbonRGBItem_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem getDefaultInstanceForType() {
+        return zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem build() {
+        zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem buildPartial() {
+        zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem result = new zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem result) {
+        if (((bitField0_ & 0x00000001) != 0)) {
+          data_.makeImmutable();
+          bitField0_ = (bitField0_ & ~0x00000001);
+        }
+        result.data_ = data_;
+      }
+
+      private void buildPartial0(zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.rows_ = rows_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.cols_ = cols_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem) {
+          return mergeFrom((zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem other) {
+        if (other == zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.getDefaultInstance()) return this;
+        if (!other.data_.isEmpty()) {
+          if (data_.isEmpty()) {
+            data_ = other.data_;
+            bitField0_ = (bitField0_ & ~0x00000001);
+          } else {
+            ensureDataIsMutable();
+            data_.addAll(other.data_);
+          }
+          onChanged();
+        }
+        if (other.getRows() != 0) {
+          setRows(other.getRows());
+        }
+        if (other.getCols() != 0) {
+          setCols(other.getCols());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                int v = input.readInt32();
+                ensureDataIsMutable();
+                data_.addInt(v);
+                break;
+              } // case 8
+              case 10: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureDataIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  data_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 10
+              case 16: {
+                rows_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 24: {
+                cols_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private com.google.protobuf.Internal.IntList data_ = emptyIntList();
+      private void ensureDataIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          data_ = mutableCopy(data_);
+          bitField0_ |= 0x00000001;
+        }
+      }
+      /**
+       * <code>repeated int32 data = 1 [packed = true];</code>
+       * @return A list containing the data.
+       */
+      public java.util.List<java.lang.Integer>
+          getDataList() {
+        return ((bitField0_ & 0x00000001) != 0) ?
+                 java.util.Collections.unmodifiableList(data_) : data_;
+      }
+      /**
+       * <code>repeated int32 data = 1 [packed = true];</code>
+       * @return The count of data.
+       */
+      public int getDataCount() {
+        return data_.size();
+      }
+      /**
+       * <code>repeated int32 data = 1 [packed = true];</code>
+       * @param index The index of the element to return.
+       * @return The data at the given index.
+       */
+      public int getData(int index) {
+        return data_.getInt(index);
+      }
+      /**
+       * <code>repeated int32 data = 1 [packed = true];</code>
+       * @param index The index to set the value at.
+       * @param value The data to set.
+       * @return This builder for chaining.
+       */
+      public Builder setData(
+          int index, int value) {
+
+        ensureDataIsMutable();
+        data_.setInt(index, value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int32 data = 1 [packed = true];</code>
+       * @param value The data to add.
+       * @return This builder for chaining.
+       */
+      public Builder addData(int value) {
+
+        ensureDataIsMutable();
+        data_.addInt(value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int32 data = 1 [packed = true];</code>
+       * @param values The data to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllData(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureDataIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, data_);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int32 data = 1 [packed = true];</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearData() {
+        data_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+
+      private int rows_ ;
+      /**
+       * <code>int32 rows = 2;</code>
+       * @return The rows.
+       */
+      @java.lang.Override
+      public int getRows() {
+        return rows_;
+      }
+      /**
+       * <code>int32 rows = 2;</code>
+       * @param value The rows to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRows(int value) {
+
+        rows_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 rows = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRows() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        rows_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int cols_ ;
+      /**
+       * <code>int32 cols = 3;</code>
+       * @return The cols.
+       */
+      @java.lang.Override
+      public int getCols() {
+        return cols_;
+      }
+      /**
+       * <code>int32 cols = 3;</code>
+       * @param value The cols to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCols(int value) {
+
+        cols_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 cols = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCols() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        cols_ = 0;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.infrared_image_trans.ribbonRGBItem)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.infrared_image_trans.ribbonRGBItem)
+    private static final zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem();
+    }
+
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ribbonRGBItem>
+        PARSER = new com.google.protobuf.AbstractParser<ribbonRGBItem>() {
+      @java.lang.Override
+      public ribbonRGBItem parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ribbonRGBItem> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ribbonRGBItem> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_zeus_infrared_image_trans_TransOneRequest_descriptor;
   private static final 
@@ -1752,6 +3541,11 @@ public final class InfraredImageTransOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_zeus_infrared_image_trans_TransOneResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_infrared_image_trans_ribbonRGBItem_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_infrared_image_trans_ribbonRGBItem_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -1766,16 +3560,22 @@ public final class InfraredImageTransOuterClass {
       "s\032\034google/api/annotations.proto\032\031data/TI" +
       "nfraredCheck.proto\"V\n\017TransOneRequest\022\020\n" +
       "\010check_id\030\001 \001(\t\0221\n\004item\030\002 \001(\0132#.data.med" +
-      "ical.InfraredCheckResponse\"4\n\020TransOneRe" +
-      "sponse\022\017\n\007grayArr\030\001 \003(\005\022\017\n\007tempArr\030\002 \003(\002" +
-      "2\254\001\n\031InfraredImageTransService\022\216\001\n\010Trans" +
-      "One\022*.zeus.infrared_image_trans.TransOne" +
-      "Request\032+.zeus.infrared_image_trans.Tran" +
-      "sOneResponse\")\202\323\344\223\002#\"\036/v1/infrared_image" +
-      "_trans/trans:\001*Bv\n\031zeus.infrared_image_t" +
-      "ransB\034InfraredImageTransOuterClassZ;gitl" +
-      "ab.yzygs.com/physician/idl/go/zeus/infra" +
-      "red_image_transb\006proto3"
+      "ical.InfraredCheckResponse\"\334\001\n\020TransOneR" +
+      "esponse\022\017\n\007grayArr\030\001 \003(\005\022\017\n\007tempArr\030\002 \003(" +
+      "\002\022\021\n\timageData\030\003 \001(\t\022\013\n\003max\030\004 \001(\005\022\013\n\003min" +
+      "\030\005 \001(\005\022\022\n\nimageWidth\030\006 \001(\003\022\023\n\013imageHeigh" +
+      "t\030\007 \001(\003\022;\n\tribbonRGB\030\010 \001(\0132(.zeus.infrar" +
+      "ed_image_trans.ribbonRGBItem\022\023\n\013ribbonHu" +
+      "iDu\030\t \003(\005\"=\n\rribbonRGBItem\022\020\n\004data\030\001 \003(\005" +
+      "B\002\020\001\022\014\n\004rows\030\002 \001(\005\022\014\n\004cols\030\003 \001(\0052\254\001\n\031Inf" +
+      "raredImageTransService\022\216\001\n\010TransOne\022*.ze" +
+      "us.infrared_image_trans.TransOneRequest\032" +
+      "+.zeus.infrared_image_trans.TransOneResp" +
+      "onse\")\202\323\344\223\002#\"\036/v1/infrared_image_trans/t" +
+      "rans:\001*Bv\n\031zeus.infrared_image_transB\034In" +
+      "fraredImageTransOuterClassZ;gitlab.yzygs" +
+      ".com/physician/idl/go/zeus/infrared_imag" +
+      "e_transb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1794,7 +3594,13 @@ public final class InfraredImageTransOuterClass {
     internal_static_zeus_infrared_image_trans_TransOneResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_infrared_image_trans_TransOneResponse_descriptor,
-        new java.lang.String[] { "GrayArr", "TempArr", });
+        new java.lang.String[] { "GrayArr", "TempArr", "ImageData", "Max", "Min", "ImageWidth", "ImageHeight", "RibbonRGB", "RibbonHuiDu", });
+    internal_static_zeus_infrared_image_trans_ribbonRGBItem_descriptor =
+      getDescriptor().getMessageTypes().get(2);
+    internal_static_zeus_infrared_image_trans_ribbonRGBItem_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_infrared_image_trans_ribbonRGBItem_descriptor,
+        new java.lang.String[] { "Data", "Rows", "Cols", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
