@@ -188,6 +188,45 @@ func (m *TransOneResponse) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for ImageData
+
+	// no validation rules for Max
+
+	// no validation rules for Min
+
+	// no validation rules for ImageWidth
+
+	// no validation rules for ImageHeight
+
+	if all {
+		switch v := interface{}(m.GetRibbonRGB()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, TransOneResponseValidationError{
+					field:  "RibbonRGB",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, TransOneResponseValidationError{
+					field:  "RibbonRGB",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetRibbonRGB()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return TransOneResponseValidationError{
+				field:  "RibbonRGB",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
 	if len(errors) > 0 {
 		return TransOneResponseMultiError(errors)
 	}
@@ -265,3 +304,107 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = TransOneResponseValidationError{}
+
+// Validate checks the field values on RibbonRGBItem with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *RibbonRGBItem) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RibbonRGBItem with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in RibbonRGBItemMultiError, or
+// nil if none found.
+func (m *RibbonRGBItem) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RibbonRGBItem) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Rows
+
+	// no validation rules for Cols
+
+	if len(errors) > 0 {
+		return RibbonRGBItemMultiError(errors)
+	}
+
+	return nil
+}
+
+// RibbonRGBItemMultiError is an error wrapping multiple validation errors
+// returned by RibbonRGBItem.ValidateAll() if the designated constraints
+// aren't met.
+type RibbonRGBItemMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RibbonRGBItemMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RibbonRGBItemMultiError) AllErrors() []error { return m }
+
+// RibbonRGBItemValidationError is the validation error returned by
+// RibbonRGBItem.Validate if the designated constraints aren't met.
+type RibbonRGBItemValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RibbonRGBItemValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RibbonRGBItemValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RibbonRGBItemValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RibbonRGBItemValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RibbonRGBItemValidationError) ErrorName() string { return "RibbonRGBItemValidationError" }
+
+// Error satisfies the builtin error interface
+func (e RibbonRGBItemValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRibbonRGBItem.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RibbonRGBItemValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RibbonRGBItemValidationError{}

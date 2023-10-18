@@ -82,6 +82,62 @@
             "format": "float"
           },
           "title": "图像温度数组数据"
+        },
+        "imageData": {
+          "type": "string",
+          "title": "图像灰度转byte数组后base64编码"
+        },
+        "max": {
+          "type": "integer",
+          "format": "int32",
+          "title": "最高温度"
+        },
+        "min": {
+          "type": "integer",
+          "format": "int32",
+          "title": "最低温度"
+        },
+        "imageWidth": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像宽度px"
+        },
+        "imageHeight": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像高度px"
+        },
+        "ribbonRGB": {
+          "$ref": "#/definitions/infrared_image_transribbonRGBItem",
+          "title": "条带rgb"
+        },
+        "ribbonHuiDu": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "title": "条带灰度"
+        }
+      }
+    },
+    "infrared_image_transribbonRGBItem": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "rows": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "cols": {
+          "type": "integer",
+          "format": "int32"
         }
       }
     },
