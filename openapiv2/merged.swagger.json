@@ -10754,6 +10754,42 @@
 					"title": "图像灰度数组数据",
 					"type": "array"
 				},
+				"imageData": {
+					"title": "图像灰度转byte数组后base64编码",
+					"type": "string"
+				},
+				"imageHeight": {
+					"format": "int64",
+					"title": "图像高度px",
+					"type": "string"
+				},
+				"imageWidth": {
+					"format": "int64",
+					"title": "图像宽度px",
+					"type": "string"
+				},
+				"max": {
+					"format": "int32",
+					"title": "最高温度",
+					"type": "integer"
+				},
+				"min": {
+					"format": "int32",
+					"title": "最低温度",
+					"type": "integer"
+				},
+				"ribbonHuiDu": {
+					"items": {
+						"format": "int32",
+						"type": "integer"
+					},
+					"title": "条带灰度",
+					"type": "array"
+				},
+				"ribbonRGB": {
+					"$ref": "#/definitions/infrared_image_transribbonRGBItem",
+					"title": "条带rgb"
+				},
 				"tempArr": {
 					"items": {
 						"format": "float",
@@ -10761,6 +10797,23 @@
 					},
 					"title": "图像温度数组数据",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"infrared_image_transribbonRGBItem": {
+			"properties": {
+				"B": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"G": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"R": {
+					"format": "int32",
+					"type": "integer"
 				}
 			},
 			"type": "object"
