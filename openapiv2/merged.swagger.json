@@ -10413,6 +10413,10 @@
 					"format": "int64",
 					"title": "第几步",
 					"type": "string"
+				},
+				"pictures": {
+					"title": "配图",
+					"type": "string"
 				}
 			},
 			"title": "九象特色体质调理步骤表",
