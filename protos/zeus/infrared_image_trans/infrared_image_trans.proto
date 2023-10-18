@@ -27,4 +27,17 @@ message TransOneRequest{
 message TransOneResponse{
   repeated int32 grayArr = 1;//图像灰度数组数据
   repeated float tempArr = 2;//图像温度数组数据
+  string imageData = 3;//图像灰度转byte数组后base64编码
+  int32 max = 4;//最高温度
+  int32 min = 5;//最低温度
+  int64 imageWidth = 6;//图像宽度px
+  int64 imageHeight = 7;//图像高度px
+  ribbonRGBItem ribbonRGB = 8;//条带rgb
+  repeated int32 ribbonHuiDu = 9;//条带灰度
+}
+
+message ribbonRGBItem {
+  repeated int32 data = 1 [packed=true];
+  int32 rows = 2;
+  int32 cols = 3;
 }
