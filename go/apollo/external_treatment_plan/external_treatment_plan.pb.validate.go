@@ -2192,6 +2192,8 @@ func (m *PhysicalStep) validate(all bool) error {
 
 	// no validation rules for Content
 
+	// no validation rules for Pictures
+
 	if len(errors) > 0 {
 		return PhysicalStepMultiError(errors)
 	}

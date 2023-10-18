@@ -1087,6 +1087,10 @@
         "content": {
           "type": "string",
           "title": "步骤内容"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
         }
       },
       "title": "九象特色体质调理步骤表"
