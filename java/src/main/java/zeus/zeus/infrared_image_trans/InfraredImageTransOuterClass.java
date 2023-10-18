@@ -2796,33 +2796,22 @@ public final class InfraredImageTransOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated int32 data = 1 [packed = true];</code>
-     * @return A list containing the data.
+     * <code>int32 R = 1;</code>
+     * @return The r.
      */
-    java.util.List<java.lang.Integer> getDataList();
-    /**
-     * <code>repeated int32 data = 1 [packed = true];</code>
-     * @return The count of data.
-     */
-    int getDataCount();
-    /**
-     * <code>repeated int32 data = 1 [packed = true];</code>
-     * @param index The index of the element to return.
-     * @return The data at the given index.
-     */
-    int getData(int index);
+    int getR();
 
     /**
-     * <code>int32 rows = 2;</code>
-     * @return The rows.
+     * <code>int32 G = 2;</code>
+     * @return The g.
      */
-    int getRows();
+    int getG();
 
     /**
-     * <code>int32 cols = 3;</code>
-     * @return The cols.
+     * <code>int32 B = 3;</code>
+     * @return The b.
      */
-    int getCols();
+    int getB();
   }
   /**
    * Protobuf type {@code zeus.infrared_image_trans.ribbonRGBItem}
@@ -2837,7 +2826,6 @@ public final class InfraredImageTransOuterClass {
       super(builder);
     }
     private ribbonRGBItem() {
-      data_ = emptyIntList();
     }
 
     @java.lang.Override
@@ -2860,55 +2848,37 @@ public final class InfraredImageTransOuterClass {
               zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.class, zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.Builder.class);
     }
 
-    public static final int DATA_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList data_;
+    public static final int R_FIELD_NUMBER = 1;
+    private int r_ = 0;
     /**
-     * <code>repeated int32 data = 1 [packed = true];</code>
-     * @return A list containing the data.
+     * <code>int32 R = 1;</code>
+     * @return The r.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getDataList() {
-      return data_;
-    }
-    /**
-     * <code>repeated int32 data = 1 [packed = true];</code>
-     * @return The count of data.
-     */
-    public int getDataCount() {
-      return data_.size();
-    }
-    /**
-     * <code>repeated int32 data = 1 [packed = true];</code>
-     * @param index The index of the element to return.
-     * @return The data at the given index.
-     */
-    public int getData(int index) {
-      return data_.getInt(index);
-    }
-    private int dataMemoizedSerializedSize = -1;
-
-    public static final int ROWS_FIELD_NUMBER = 2;
-    private int rows_ = 0;
-    /**
-     * <code>int32 rows = 2;</code>
-     * @return The rows.
-     */
-    @java.lang.Override
-    public int getRows() {
-      return rows_;
+    public int getR() {
+      return r_;
     }
 
-    public static final int COLS_FIELD_NUMBER = 3;
-    private int cols_ = 0;
+    public static final int G_FIELD_NUMBER = 2;
+    private int g_ = 0;
     /**
-     * <code>int32 cols = 3;</code>
-     * @return The cols.
+     * <code>int32 G = 2;</code>
+     * @return The g.
      */
     @java.lang.Override
-    public int getCols() {
-      return cols_;
+    public int getG() {
+      return g_;
+    }
+
+    public static final int B_FIELD_NUMBER = 3;
+    private int b_ = 0;
+    /**
+     * <code>int32 B = 3;</code>
+     * @return The b.
+     */
+    @java.lang.Override
+    public int getB() {
+      return b_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -2925,19 +2895,14 @@ public final class InfraredImageTransOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      getSerializedSize();
-      if (getDataList().size() > 0) {
-        output.writeUInt32NoTag(10);
-        output.writeUInt32NoTag(dataMemoizedSerializedSize);
+      if (r_ != 0) {
+        output.writeInt32(1, r_);
       }
-      for (int i = 0; i < data_.size(); i++) {
-        output.writeInt32NoTag(data_.getInt(i));
+      if (g_ != 0) {
+        output.writeInt32(2, g_);
       }
-      if (rows_ != 0) {
-        output.writeInt32(2, rows_);
-      }
-      if (cols_ != 0) {
-        output.writeInt32(3, cols_);
+      if (b_ != 0) {
+        output.writeInt32(3, b_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -2948,27 +2913,17 @@ public final class InfraredImageTransOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      {
-        int dataSize = 0;
-        for (int i = 0; i < data_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeInt32SizeNoTag(data_.getInt(i));
-        }
-        size += dataSize;
-        if (!getDataList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        dataMemoizedSerializedSize = dataSize;
-      }
-      if (rows_ != 0) {
+      if (r_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, rows_);
+          .computeInt32Size(1, r_);
       }
-      if (cols_ != 0) {
+      if (g_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, cols_);
+          .computeInt32Size(2, g_);
+      }
+      if (b_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(3, b_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2985,12 +2940,12 @@ public final class InfraredImageTransOuterClass {
       }
       zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem other = (zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem) obj;
 
-      if (!getDataList()
-          .equals(other.getDataList())) return false;
-      if (getRows()
-          != other.getRows()) return false;
-      if (getCols()
-          != other.getCols()) return false;
+      if (getR()
+          != other.getR()) return false;
+      if (getG()
+          != other.getG()) return false;
+      if (getB()
+          != other.getB()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3002,14 +2957,12 @@ public final class InfraredImageTransOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getDataCount() > 0) {
-        hash = (37 * hash) + DATA_FIELD_NUMBER;
-        hash = (53 * hash) + getDataList().hashCode();
-      }
-      hash = (37 * hash) + ROWS_FIELD_NUMBER;
-      hash = (53 * hash) + getRows();
-      hash = (37 * hash) + COLS_FIELD_NUMBER;
-      hash = (53 * hash) + getCols();
+      hash = (37 * hash) + R_FIELD_NUMBER;
+      hash = (53 * hash) + getR();
+      hash = (37 * hash) + G_FIELD_NUMBER;
+      hash = (53 * hash) + getG();
+      hash = (37 * hash) + B_FIELD_NUMBER;
+      hash = (53 * hash) + getB();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3141,9 +3094,9 @@ public final class InfraredImageTransOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        data_ = emptyIntList();
-        rows_ = 0;
-        cols_ = 0;
+        r_ = 0;
+        g_ = 0;
+        b_ = 0;
         return this;
       }
 
@@ -3170,27 +3123,21 @@ public final class InfraredImageTransOuterClass {
       @java.lang.Override
       public zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem buildPartial() {
         zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem result = new zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem(this);
-        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem result) {
-        if (((bitField0_ & 0x00000001) != 0)) {
-          data_.makeImmutable();
-          bitField0_ = (bitField0_ & ~0x00000001);
-        }
-        result.data_ = data_;
-      }
-
       private void buildPartial0(zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.r_ = r_;
+        }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.rows_ = rows_;
+          result.g_ = g_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.cols_ = cols_;
+          result.b_ = b_;
         }
       }
 
@@ -3238,21 +3185,14 @@ public final class InfraredImageTransOuterClass {
 
       public Builder mergeFrom(zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem other) {
         if (other == zeus.infrared_image_trans.InfraredImageTransOuterClass.ribbonRGBItem.getDefaultInstance()) return this;
-        if (!other.data_.isEmpty()) {
-          if (data_.isEmpty()) {
-            data_ = other.data_;
-            bitField0_ = (bitField0_ & ~0x00000001);
-          } else {
-            ensureDataIsMutable();
-            data_.addAll(other.data_);
-          }
-          onChanged();
+        if (other.getR() != 0) {
+          setR(other.getR());
         }
-        if (other.getRows() != 0) {
-          setRows(other.getRows());
+        if (other.getG() != 0) {
+          setG(other.getG());
         }
-        if (other.getCols() != 0) {
-          setCols(other.getCols());
+        if (other.getB() != 0) {
+          setB(other.getB());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -3281,28 +3221,17 @@ public final class InfraredImageTransOuterClass {
                 done = true;
                 break;
               case 8: {
-                int v = input.readInt32();
-                ensureDataIsMutable();
-                data_.addInt(v);
+                r_ = input.readInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 10: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureDataIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  data_.addInt(input.readInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 10
               case 16: {
-                rows_ = input.readInt32();
+                g_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
-                cols_ = input.readInt32();
+                b_ = input.readInt32();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 24
@@ -3323,147 +3252,98 @@ public final class InfraredImageTransOuterClass {
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList data_ = emptyIntList();
-      private void ensureDataIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          data_ = mutableCopy(data_);
-          bitField0_ |= 0x00000001;
-        }
-      }
+      private int r_ ;
       /**
-       * <code>repeated int32 data = 1 [packed = true];</code>
-       * @return A list containing the data.
-       */
-      public java.util.List<java.lang.Integer>
-          getDataList() {
-        return ((bitField0_ & 0x00000001) != 0) ?
-                 java.util.Collections.unmodifiableList(data_) : data_;
-      }
-      /**
-       * <code>repeated int32 data = 1 [packed = true];</code>
-       * @return The count of data.
-       */
-      public int getDataCount() {
-        return data_.size();
-      }
-      /**
-       * <code>repeated int32 data = 1 [packed = true];</code>
-       * @param index The index of the element to return.
-       * @return The data at the given index.
-       */
-      public int getData(int index) {
-        return data_.getInt(index);
-      }
-      /**
-       * <code>repeated int32 data = 1 [packed = true];</code>
-       * @param index The index to set the value at.
-       * @param value The data to set.
-       * @return This builder for chaining.
-       */
-      public Builder setData(
-          int index, int value) {
-
-        ensureDataIsMutable();
-        data_.setInt(index, value);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated int32 data = 1 [packed = true];</code>
-       * @param value The data to add.
-       * @return This builder for chaining.
-       */
-      public Builder addData(int value) {
-
-        ensureDataIsMutable();
-        data_.addInt(value);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated int32 data = 1 [packed = true];</code>
-       * @param values The data to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllData(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureDataIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, data_);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated int32 data = 1 [packed = true];</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearData() {
-        data_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private int rows_ ;
-      /**
-       * <code>int32 rows = 2;</code>
-       * @return The rows.
+       * <code>int32 R = 1;</code>
+       * @return The r.
        */
       @java.lang.Override
-      public int getRows() {
-        return rows_;
+      public int getR() {
+        return r_;
       }
       /**
-       * <code>int32 rows = 2;</code>
-       * @param value The rows to set.
+       * <code>int32 R = 1;</code>
+       * @param value The r to set.
        * @return This builder for chaining.
        */
-      public Builder setRows(int value) {
+      public Builder setR(int value) {
 
-        rows_ = value;
+        r_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 R = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearR() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        r_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int g_ ;
+      /**
+       * <code>int32 G = 2;</code>
+       * @return The g.
+       */
+      @java.lang.Override
+      public int getG() {
+        return g_;
+      }
+      /**
+       * <code>int32 G = 2;</code>
+       * @param value The g to set.
+       * @return This builder for chaining.
+       */
+      public Builder setG(int value) {
+
+        g_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 rows = 2;</code>
+       * <code>int32 G = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRows() {
+      public Builder clearG() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        rows_ = 0;
+        g_ = 0;
         onChanged();
         return this;
       }
 
-      private int cols_ ;
+      private int b_ ;
       /**
-       * <code>int32 cols = 3;</code>
-       * @return The cols.
+       * <code>int32 B = 3;</code>
+       * @return The b.
        */
       @java.lang.Override
-      public int getCols() {
-        return cols_;
+      public int getB() {
+        return b_;
       }
       /**
-       * <code>int32 cols = 3;</code>
-       * @param value The cols to set.
+       * <code>int32 B = 3;</code>
+       * @param value The b to set.
        * @return This builder for chaining.
        */
-      public Builder setCols(int value) {
+      public Builder setB(int value) {
 
-        cols_ = value;
+        b_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 cols = 3;</code>
+       * <code>int32 B = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCols() {
+      public Builder clearB() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        cols_ = 0;
+        b_ = 0;
         onChanged();
         return this;
       }
@@ -3566,16 +3446,16 @@ public final class InfraredImageTransOuterClass {
       "\030\005 \001(\005\022\022\n\nimageWidth\030\006 \001(\003\022\023\n\013imageHeigh" +
       "t\030\007 \001(\003\022;\n\tribbonRGB\030\010 \001(\0132(.zeus.infrar" +
       "ed_image_trans.ribbonRGBItem\022\023\n\013ribbonHu" +
-      "iDu\030\t \003(\005\"=\n\rribbonRGBItem\022\020\n\004data\030\001 \003(\005" +
-      "B\002\020\001\022\014\n\004rows\030\002 \001(\005\022\014\n\004cols\030\003 \001(\0052\254\001\n\031Inf" +
-      "raredImageTransService\022\216\001\n\010TransOne\022*.ze" +
-      "us.infrared_image_trans.TransOneRequest\032" +
-      "+.zeus.infrared_image_trans.TransOneResp" +
-      "onse\")\202\323\344\223\002#\"\036/v1/infrared_image_trans/t" +
-      "rans:\001*Bv\n\031zeus.infrared_image_transB\034In" +
-      "fraredImageTransOuterClassZ;gitlab.yzygs" +
-      ".com/physician/idl/go/zeus/infrared_imag" +
-      "e_transb\006proto3"
+      "iDu\030\t \003(\005\"0\n\rribbonRGBItem\022\t\n\001R\030\001 \001(\005\022\t\n" +
+      "\001G\030\002 \001(\005\022\t\n\001B\030\003 \001(\0052\254\001\n\031InfraredImageTra" +
+      "nsService\022\216\001\n\010TransOne\022*.zeus.infrared_i" +
+      "mage_trans.TransOneRequest\032+.zeus.infrar" +
+      "ed_image_trans.TransOneResponse\")\202\323\344\223\002#\"" +
+      "\036/v1/infrared_image_trans/trans:\001*Bv\n\031ze" +
+      "us.infrared_image_transB\034InfraredImageTr" +
+      "ansOuterClassZ;gitlab.yzygs.com/physicia" +
+      "n/idl/go/zeus/infrared_image_transb\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3600,7 +3480,7 @@ public final class InfraredImageTransOuterClass {
     internal_static_zeus_infrared_image_trans_ribbonRGBItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_infrared_image_trans_ribbonRGBItem_descriptor,
-        new java.lang.String[] { "Data", "Rows", "Cols", });
+        new java.lang.String[] { "R", "G", "B", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

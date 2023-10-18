@@ -327,9 +327,11 @@ func (m *RibbonRGBItem) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Rows
+	// no validation rules for R
 
-	// no validation rules for Cols
+	// no validation rules for G
+
+	// no validation rules for B
 
 	if len(errors) > 0 {
 		return RibbonRGBItemMultiError(errors)

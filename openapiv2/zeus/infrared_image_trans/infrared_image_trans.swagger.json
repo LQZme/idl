@@ -124,18 +124,15 @@
     "infrared_image_transribbonRGBItem": {
       "type": "object",
       "properties": {
-        "data": {
-          "type": "array",
-          "items": {
-            "type": "integer",
-            "format": "int32"
-          }
-        },
-        "rows": {
+        "R": {
           "type": "integer",
           "format": "int32"
         },
-        "cols": {
+        "G": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "B": {
           "type": "integer",
           "format": "int32"
         }
