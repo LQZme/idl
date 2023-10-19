@@ -122,6 +122,16 @@
             "format": "int32"
           },
           "title": "条带灰度"
+        },
+        "startWin": {
+          "type": "integer",
+          "format": "int32",
+          "title": "起始温度"
+        },
+        "widthWin": {
+          "type": "integer",
+          "format": "int32",
+          "title": "默认温宽"
         }
       }
     },

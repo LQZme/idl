@@ -10798,6 +10798,11 @@
 					"title": "条带rgb",
 					"type": "array"
 				},
+				"startWin": {
+					"format": "int32",
+					"title": "起始温度",
+					"type": "integer"
+				},
 				"tempArr": {
 					"items": {
 						"format": "float",
@@ -10805,6 +10810,11 @@
 					},
 					"title": "图像温度数组数据",
 					"type": "array"
+				},
+				"widthWin": {
+					"format": "int32",
+					"title": "默认温宽",
+					"type": "integer"
 				}
 			},
 			"type": "object"
