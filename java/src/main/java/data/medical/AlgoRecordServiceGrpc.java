@@ -142,6 +142,37 @@ public final class AlgoRecordServiceGrpc {
     return getQueryTAlgoRecordInfoMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<data.medical.AlgoRecord.AlgoReceiveFinishRequest,
+      data.medical.AlgoRecord.AlgoReceiveFinishResponse> getSubAlgoReceiveFinishMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "subAlgoReceiveFinish",
+      requestType = data.medical.AlgoRecord.AlgoReceiveFinishRequest.class,
+      responseType = data.medical.AlgoRecord.AlgoReceiveFinishResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.SERVER_STREAMING)
+  public static io.grpc.MethodDescriptor<data.medical.AlgoRecord.AlgoReceiveFinishRequest,
+      data.medical.AlgoRecord.AlgoReceiveFinishResponse> getSubAlgoReceiveFinishMethod() {
+    io.grpc.MethodDescriptor<data.medical.AlgoRecord.AlgoReceiveFinishRequest, data.medical.AlgoRecord.AlgoReceiveFinishResponse> getSubAlgoReceiveFinishMethod;
+    if ((getSubAlgoReceiveFinishMethod = AlgoRecordServiceGrpc.getSubAlgoReceiveFinishMethod) == null) {
+      synchronized (AlgoRecordServiceGrpc.class) {
+        if ((getSubAlgoReceiveFinishMethod = AlgoRecordServiceGrpc.getSubAlgoReceiveFinishMethod) == null) {
+          AlgoRecordServiceGrpc.getSubAlgoReceiveFinishMethod = getSubAlgoReceiveFinishMethod =
+              io.grpc.MethodDescriptor.<data.medical.AlgoRecord.AlgoReceiveFinishRequest, data.medical.AlgoRecord.AlgoReceiveFinishResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.SERVER_STREAMING)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "subAlgoReceiveFinish"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.AlgoRecord.AlgoReceiveFinishRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.AlgoRecord.AlgoReceiveFinishResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new AlgoRecordServiceMethodDescriptorSupplier("subAlgoReceiveFinish"))
+              .build();
+        }
+      }
+    }
+    return getSubAlgoReceiveFinishMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -233,6 +264,16 @@ public final class AlgoRecordServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryTAlgoRecordInfoMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 订阅算法请求完成
+     * </pre>
+     */
+    public void subAlgoReceiveFinish(data.medical.AlgoRecord.AlgoReceiveFinishRequest request,
+        io.grpc.stub.StreamObserver<data.medical.AlgoRecord.AlgoReceiveFinishResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSubAlgoReceiveFinishMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -263,6 +304,13 @@ public final class AlgoRecordServiceGrpc {
                 data.medical.AlgoRecord.QueryTAlgoRecordRequest,
                 data.medical.AlgoRecord.ListAlgoRecordResponse>(
                   this, METHODID_QUERY_TALGO_RECORD_INFO)))
+          .addMethod(
+            getSubAlgoReceiveFinishMethod(),
+            io.grpc.stub.ServerCalls.asyncServerStreamingCall(
+              new MethodHandlers<
+                data.medical.AlgoRecord.AlgoReceiveFinishRequest,
+                data.medical.AlgoRecord.AlgoReceiveFinishResponse>(
+                  this, METHODID_SUB_ALGO_RECEIVE_FINISH)))
           .build();
     }
   }
@@ -327,6 +375,17 @@ public final class AlgoRecordServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getQueryTAlgoRecordInfoMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 订阅算法请求完成
+     * </pre>
+     */
+    public void subAlgoReceiveFinish(data.medical.AlgoRecord.AlgoReceiveFinishRequest request,
+        io.grpc.stub.StreamObserver<data.medical.AlgoRecord.AlgoReceiveFinishResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncServerStreamingCall(
+          getChannel().newCall(getSubAlgoReceiveFinishMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -384,6 +443,17 @@ public final class AlgoRecordServiceGrpc {
     public data.medical.AlgoRecord.ListAlgoRecordResponse queryTAlgoRecordInfo(data.medical.AlgoRecord.QueryTAlgoRecordRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getQueryTAlgoRecordInfoMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 订阅算法请求完成
+     * </pre>
+     */
+    public java.util.Iterator<data.medical.AlgoRecord.AlgoReceiveFinishResponse> subAlgoReceiveFinish(
+        data.medical.AlgoRecord.AlgoReceiveFinishRequest request) {
+      return io.grpc.stub.ClientCalls.blockingServerStreamingCall(
+          getChannel(), getSubAlgoReceiveFinishMethod(), getCallOptions(), request);
     }
   }
 
@@ -453,6 +523,7 @@ public final class AlgoRecordServiceGrpc {
   private static final int METHODID_CREATE_TALGO_RECORD = 1;
   private static final int METHODID_UPDATE_TALGO_RECORD = 2;
   private static final int METHODID_QUERY_TALGO_RECORD_INFO = 3;
+  private static final int METHODID_SUB_ALGO_RECEIVE_FINISH = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -486,6 +557,10 @@ public final class AlgoRecordServiceGrpc {
         case METHODID_QUERY_TALGO_RECORD_INFO:
           serviceImpl.queryTAlgoRecordInfo((data.medical.AlgoRecord.QueryTAlgoRecordRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.AlgoRecord.ListAlgoRecordResponse>) responseObserver);
+          break;
+        case METHODID_SUB_ALGO_RECEIVE_FINISH:
+          serviceImpl.subAlgoReceiveFinish((data.medical.AlgoRecord.AlgoReceiveFinishRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.AlgoRecord.AlgoReceiveFinishResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -552,6 +627,7 @@ public final class AlgoRecordServiceGrpc {
               .addMethod(getCreateTAlgoRecordMethod())
               .addMethod(getUpdateTAlgoRecordMethod())
               .addMethod(getQueryTAlgoRecordInfoMethod())
+              .addMethod(getSubAlgoReceiveFinishMethod())
               .build();
         }
       }
