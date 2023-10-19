@@ -807,6 +807,26 @@
         "checkRecordVo": {
           "$ref": "#/definitions/deviceCheckRecordVo",
           "title": "检查记录信息"
+        },
+        "temMax": {
+          "type": "number",
+          "format": "float",
+          "title": "温度最大值"
+        },
+        "temMin": {
+          "type": "number",
+          "format": "float",
+          "title": "温度最大值"
+        },
+        "grayMax": {
+          "type": "number",
+          "format": "float",
+          "title": "灰度最大值"
+        },
+        "grayMin": {
+          "type": "number",
+          "format": "float",
+          "title": "灰度最大值"
         }
       },
       "title": "红外图像上传返回参数"
