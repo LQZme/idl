@@ -1052,6 +1052,26 @@ public final class InfraredImageTransOuterClass {
      * @return The ribbonHuiDu at the given index.
      */
     int getRibbonHuiDu(int index);
+
+    /**
+     * <pre>
+     *起始温度
+     * </pre>
+     *
+     * <code>int32 startWin = 10;</code>
+     * @return The startWin.
+     */
+    int getStartWin();
+
+    /**
+     * <pre>
+     *默认温宽
+     * </pre>
+     *
+     * <code>int32 widthWin = 11;</code>
+     * @return The widthWin.
+     */
+    int getWidthWin();
   }
   /**
    * Protobuf type {@code zeus.infrared_image_trans.TransOneResponse}
@@ -1384,6 +1404,36 @@ public final class InfraredImageTransOuterClass {
     }
     private int ribbonHuiDuMemoizedSerializedSize = -1;
 
+    public static final int STARTWIN_FIELD_NUMBER = 10;
+    private int startWin_ = 0;
+    /**
+     * <pre>
+     *起始温度
+     * </pre>
+     *
+     * <code>int32 startWin = 10;</code>
+     * @return The startWin.
+     */
+    @java.lang.Override
+    public int getStartWin() {
+      return startWin_;
+    }
+
+    public static final int WIDTHWIN_FIELD_NUMBER = 11;
+    private int widthWin_ = 0;
+    /**
+     * <pre>
+     *默认温宽
+     * </pre>
+     *
+     * <code>int32 widthWin = 11;</code>
+     * @return The widthWin.
+     */
+    @java.lang.Override
+    public int getWidthWin() {
+      return widthWin_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1437,6 +1487,12 @@ public final class InfraredImageTransOuterClass {
       }
       for (int i = 0; i < ribbonHuiDu_.size(); i++) {
         output.writeInt32NoTag(ribbonHuiDu_.getInt(i));
+      }
+      if (startWin_ != 0) {
+        output.writeInt32(10, startWin_);
+      }
+      if (widthWin_ != 0) {
+        output.writeInt32(11, widthWin_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1509,6 +1565,14 @@ public final class InfraredImageTransOuterClass {
         }
         ribbonHuiDuMemoizedSerializedSize = dataSize;
       }
+      if (startWin_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(10, startWin_);
+      }
+      if (widthWin_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(11, widthWin_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -1542,6 +1606,10 @@ public final class InfraredImageTransOuterClass {
           .equals(other.getRibbonRGBList())) return false;
       if (!getRibbonHuiDuList()
           .equals(other.getRibbonHuiDuList())) return false;
+      if (getStartWin()
+          != other.getStartWin()) return false;
+      if (getWidthWin()
+          != other.getWidthWin()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1581,6 +1649,10 @@ public final class InfraredImageTransOuterClass {
         hash = (37 * hash) + RIBBONHUIDU_FIELD_NUMBER;
         hash = (53 * hash) + getRibbonHuiDuList().hashCode();
       }
+      hash = (37 * hash) + STARTWIN_FIELD_NUMBER;
+      hash = (53 * hash) + getStartWin();
+      hash = (37 * hash) + WIDTHWIN_FIELD_NUMBER;
+      hash = (53 * hash) + getWidthWin();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1727,6 +1799,8 @@ public final class InfraredImageTransOuterClass {
         }
         bitField0_ = (bitField0_ & ~0x00000080);
         ribbonHuiDu_ = emptyIntList();
+        startWin_ = 0;
+        widthWin_ = 0;
         return this;
       }
 
@@ -1802,6 +1876,12 @@ public final class InfraredImageTransOuterClass {
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.imageHeight_ = imageHeight_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.startWin_ = startWin_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.widthWin_ = widthWin_;
         }
       }
 
@@ -1922,6 +2002,12 @@ public final class InfraredImageTransOuterClass {
           }
           onChanged();
         }
+        if (other.getStartWin() != 0) {
+          setStartWin(other.getStartWin());
+        }
+        if (other.getWidthWin() != 0) {
+          setWidthWin(other.getWidthWin());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -2034,6 +2120,16 @@ public final class InfraredImageTransOuterClass {
                 input.popLimit(limit);
                 break;
               } // case 74
+              case 80: {
+                startWin_ = input.readInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 80
+              case 88: {
+                widthWin_ = input.readInt32();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2957,6 +3053,94 @@ public final class InfraredImageTransOuterClass {
         onChanged();
         return this;
       }
+
+      private int startWin_ ;
+      /**
+       * <pre>
+       *起始温度
+       * </pre>
+       *
+       * <code>int32 startWin = 10;</code>
+       * @return The startWin.
+       */
+      @java.lang.Override
+      public int getStartWin() {
+        return startWin_;
+      }
+      /**
+       * <pre>
+       *起始温度
+       * </pre>
+       *
+       * <code>int32 startWin = 10;</code>
+       * @param value The startWin to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartWin(int value) {
+
+        startWin_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *起始温度
+       * </pre>
+       *
+       * <code>int32 startWin = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartWin() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        startWin_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int widthWin_ ;
+      /**
+       * <pre>
+       *默认温宽
+       * </pre>
+       *
+       * <code>int32 widthWin = 11;</code>
+       * @return The widthWin.
+       */
+      @java.lang.Override
+      public int getWidthWin() {
+        return widthWin_;
+      }
+      /**
+       * <pre>
+       *默认温宽
+       * </pre>
+       *
+       * <code>int32 widthWin = 11;</code>
+       * @param value The widthWin to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWidthWin(int value) {
+
+        widthWin_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *默认温宽
+       * </pre>
+       *
+       * <code>int32 widthWin = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWidthWin() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        widthWin_ = 0;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -3670,22 +3854,22 @@ public final class InfraredImageTransOuterClass {
       "s\032\034google/api/annotations.proto\032\031data/TI" +
       "nfraredCheck.proto\"V\n\017TransOneRequest\022\020\n" +
       "\010check_id\030\001 \001(\t\0221\n\004item\030\002 \001(\0132#.data.med" +
-      "ical.InfraredCheckResponse\"\334\001\n\020TransOneR" +
+      "ical.InfraredCheckResponse\"\200\002\n\020TransOneR" +
       "esponse\022\017\n\007grayArr\030\001 \003(\005\022\017\n\007tempArr\030\002 \003(" +
       "\002\022\021\n\timageData\030\003 \001(\t\022\013\n\003max\030\004 \001(\005\022\013\n\003min" +
       "\030\005 \001(\005\022\022\n\nimageWidth\030\006 \001(\003\022\023\n\013imageHeigh" +
       "t\030\007 \001(\003\022;\n\tribbonRGB\030\010 \003(\0132(.zeus.infrar" +
       "ed_image_trans.ribbonRGBItem\022\023\n\013ribbonHu" +
-      "iDu\030\t \003(\005\"0\n\rribbonRGBItem\022\t\n\001R\030\001 \001(\005\022\t\n" +
-      "\001G\030\002 \001(\005\022\t\n\001B\030\003 \001(\0052\254\001\n\031InfraredImageTra" +
-      "nsService\022\216\001\n\010TransOne\022*.zeus.infrared_i" +
-      "mage_trans.TransOneRequest\032+.zeus.infrar" +
-      "ed_image_trans.TransOneResponse\")\202\323\344\223\002#\"" +
-      "\036/v1/infrared_image_trans/trans:\001*Bv\n\031ze" +
-      "us.infrared_image_transB\034InfraredImageTr" +
-      "ansOuterClassZ;gitlab.yzygs.com/physicia" +
-      "n/idl/go/zeus/infrared_image_transb\006prot" +
-      "o3"
+      "iDu\030\t \003(\005\022\020\n\010startWin\030\n \001(\005\022\020\n\010widthWin\030" +
+      "\013 \001(\005\"0\n\rribbonRGBItem\022\t\n\001R\030\001 \001(\005\022\t\n\001G\030\002" +
+      " \001(\005\022\t\n\001B\030\003 \001(\0052\254\001\n\031InfraredImageTransSe" +
+      "rvice\022\216\001\n\010TransOne\022*.zeus.infrared_image" +
+      "_trans.TransOneRequest\032+.zeus.infrared_i" +
+      "mage_trans.TransOneResponse\")\202\323\344\223\002#\"\036/v1" +
+      "/infrared_image_trans/trans:\001*Bv\n\031zeus.i" +
+      "nfrared_image_transB\034InfraredImageTransO" +
+      "uterClassZ;gitlab.yzygs.com/physician/id" +
+      "l/go/zeus/infrared_image_transb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3704,7 +3888,7 @@ public final class InfraredImageTransOuterClass {
     internal_static_zeus_infrared_image_trans_TransOneResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_infrared_image_trans_TransOneResponse_descriptor,
-        new java.lang.String[] { "GrayArr", "TempArr", "ImageData", "Max", "Min", "ImageWidth", "ImageHeight", "RibbonRGB", "RibbonHuiDu", });
+        new java.lang.String[] { "GrayArr", "TempArr", "ImageData", "Max", "Min", "ImageWidth", "ImageHeight", "RibbonRGB", "RibbonHuiDu", "StartWin", "WidthWin", });
     internal_static_zeus_infrared_image_trans_ribbonRGBItem_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_zeus_infrared_image_trans_ribbonRGBItem_fieldAccessorTable = new

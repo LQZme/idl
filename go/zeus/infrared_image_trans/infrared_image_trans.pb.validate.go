@@ -232,6 +232,10 @@ func (m *TransOneResponse) validate(all bool) error {
 
 	}
 
+	// no validation rules for StartWin
+
+	// no validation rules for WidthWin
+
 	if len(errors) > 0 {
 		return TransOneResponseMultiError(errors)
 	}
