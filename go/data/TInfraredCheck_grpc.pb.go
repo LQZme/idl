@@ -24,7 +24,7 @@ const _ = grpc.SupportPackageIsVersion7
 type InfraredCheckServiceClient interface {
 	// 查询红外检查影像数据
 	GetTInfraredCheck(ctx context.Context, in *GetTInfraredCheckRequest, opts ...grpc.CallOption) (*ListInfraredCheckResponse, error)
-	// 接收红外检查数据
+	// 创建红外检查数据
 	CreateTInfraredCheck(ctx context.Context, in *CreateTInfraredCheckRequest, opts ...grpc.CallOption) (*CreateTInfraredCheckResponse, error)
 	// 接收红外检查完成通知
 	NotifyInfraredCheckFinish(ctx context.Context, in *InfraredCheckFinishRequest, opts ...grpc.CallOption) (*InfraredCheckFinishResponse, error)
@@ -71,7 +71,7 @@ func (c *infraredCheckServiceClient) NotifyInfraredCheckFinish(ctx context.Conte
 type InfraredCheckServiceServer interface {
 	// 查询红外检查影像数据
 	GetTInfraredCheck(context.Context, *GetTInfraredCheckRequest) (*ListInfraredCheckResponse, error)
-	// 接收红外检查数据
+	// 创建红外检查数据
 	CreateTInfraredCheck(context.Context, *CreateTInfraredCheckRequest) (*CreateTInfraredCheckResponse, error)
 	// 接收红外检查完成通知
 	NotifyInfraredCheckFinish(context.Context, *InfraredCheckFinishRequest) (*InfraredCheckFinishResponse, error)
