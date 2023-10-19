@@ -522,6 +522,26 @@
             "$ref": "#/definitions/medicalEnvironParamRequest"
           },
           "title": "环境参数数据"
+        },
+        "temMax": {
+          "type": "number",
+          "format": "float",
+          "title": "温度最大值"
+        },
+        "temMin": {
+          "type": "number",
+          "format": "float",
+          "title": "温度最小值"
+        },
+        "grayMax": {
+          "type": "integer",
+          "format": "int32",
+          "title": "灰度最大值"
+        },
+        "grayMin": {
+          "type": "integer",
+          "format": "int32",
+          "title": "灰度最小值"
         }
       }
     },

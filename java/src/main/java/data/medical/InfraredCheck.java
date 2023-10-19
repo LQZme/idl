@@ -9274,6 +9274,82 @@ public final class InfraredCheck {
      */
     data.medical.InfraredCheck.EnvironParamRequestOrBuilder getEnvironParamsOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     *温度最大值
+     * </pre>
+     *
+     * <code>optional float temMax = 16;</code>
+     * @return Whether the temMax field is set.
+     */
+    boolean hasTemMax();
+    /**
+     * <pre>
+     *温度最大值
+     * </pre>
+     *
+     * <code>optional float temMax = 16;</code>
+     * @return The temMax.
+     */
+    float getTemMax();
+
+    /**
+     * <pre>
+     *温度最小值
+     * </pre>
+     *
+     * <code>optional float temMin = 17;</code>
+     * @return Whether the temMin field is set.
+     */
+    boolean hasTemMin();
+    /**
+     * <pre>
+     *温度最小值
+     * </pre>
+     *
+     * <code>optional float temMin = 17;</code>
+     * @return The temMin.
+     */
+    float getTemMin();
+
+    /**
+     * <pre>
+     * 灰度最大值
+     * </pre>
+     *
+     * <code>optional int32 grayMax = 18;</code>
+     * @return Whether the grayMax field is set.
+     */
+    boolean hasGrayMax();
+    /**
+     * <pre>
+     * 灰度最大值
+     * </pre>
+     *
+     * <code>optional int32 grayMax = 18;</code>
+     * @return The grayMax.
+     */
+    int getGrayMax();
+
+    /**
+     * <pre>
+     *灰度最小值
+     * </pre>
+     *
+     * <code>optional int32 grayMin = 19;</code>
+     * @return Whether the grayMin field is set.
+     */
+    boolean hasGrayMin();
+    /**
+     * <pre>
+     *灰度最小值
+     * </pre>
+     *
+     * <code>optional int32 grayMin = 19;</code>
+     * @return The grayMin.
+     */
+    int getGrayMin();
   }
   /**
    * Protobuf type {@code data.medical.InfraredCheckResponse}
@@ -9320,6 +9396,7 @@ public final class InfraredCheck {
               data.medical.InfraredCheck.InfraredCheckResponse.class, data.medical.InfraredCheck.InfraredCheckResponse.Builder.class);
     }
 
+    private int bitField0_;
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
@@ -9864,6 +9941,114 @@ public final class InfraredCheck {
       return environParams_.get(index);
     }
 
+    public static final int TEMMAX_FIELD_NUMBER = 16;
+    private float temMax_ = 0F;
+    /**
+     * <pre>
+     *温度最大值
+     * </pre>
+     *
+     * <code>optional float temMax = 16;</code>
+     * @return Whether the temMax field is set.
+     */
+    @java.lang.Override
+    public boolean hasTemMax() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     *温度最大值
+     * </pre>
+     *
+     * <code>optional float temMax = 16;</code>
+     * @return The temMax.
+     */
+    @java.lang.Override
+    public float getTemMax() {
+      return temMax_;
+    }
+
+    public static final int TEMMIN_FIELD_NUMBER = 17;
+    private float temMin_ = 0F;
+    /**
+     * <pre>
+     *温度最小值
+     * </pre>
+     *
+     * <code>optional float temMin = 17;</code>
+     * @return Whether the temMin field is set.
+     */
+    @java.lang.Override
+    public boolean hasTemMin() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     *温度最小值
+     * </pre>
+     *
+     * <code>optional float temMin = 17;</code>
+     * @return The temMin.
+     */
+    @java.lang.Override
+    public float getTemMin() {
+      return temMin_;
+    }
+
+    public static final int GRAYMAX_FIELD_NUMBER = 18;
+    private int grayMax_ = 0;
+    /**
+     * <pre>
+     * 灰度最大值
+     * </pre>
+     *
+     * <code>optional int32 grayMax = 18;</code>
+     * @return Whether the grayMax field is set.
+     */
+    @java.lang.Override
+    public boolean hasGrayMax() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     * 灰度最大值
+     * </pre>
+     *
+     * <code>optional int32 grayMax = 18;</code>
+     * @return The grayMax.
+     */
+    @java.lang.Override
+    public int getGrayMax() {
+      return grayMax_;
+    }
+
+    public static final int GRAYMIN_FIELD_NUMBER = 19;
+    private int grayMin_ = 0;
+    /**
+     * <pre>
+     *灰度最小值
+     * </pre>
+     *
+     * <code>optional int32 grayMin = 19;</code>
+     * @return Whether the grayMin field is set.
+     */
+    @java.lang.Override
+    public boolean hasGrayMin() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <pre>
+     *灰度最小值
+     * </pre>
+     *
+     * <code>optional int32 grayMin = 19;</code>
+     * @return The grayMin.
+     */
+    @java.lang.Override
+    public int getGrayMin() {
+      return grayMin_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -9919,6 +10104,18 @@ public final class InfraredCheck {
       }
       for (int i = 0; i < environParams_.size(); i++) {
         output.writeMessage(14, environParams_.get(i));
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeFloat(16, temMax_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeFloat(17, temMin_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        output.writeInt32(18, grayMax_);
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        output.writeInt32(19, grayMin_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -9976,6 +10173,22 @@ public final class InfraredCheck {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(14, environParams_.get(i));
       }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(16, temMax_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(17, temMin_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(18, grayMax_);
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(19, grayMin_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -10019,6 +10232,28 @@ public final class InfraredCheck {
           .equals(other.getAcquisitionTime())) return false;
       if (!getEnvironParamsList()
           .equals(other.getEnvironParamsList())) return false;
+      if (hasTemMax() != other.hasTemMax()) return false;
+      if (hasTemMax()) {
+        if (java.lang.Float.floatToIntBits(getTemMax())
+            != java.lang.Float.floatToIntBits(
+                other.getTemMax())) return false;
+      }
+      if (hasTemMin() != other.hasTemMin()) return false;
+      if (hasTemMin()) {
+        if (java.lang.Float.floatToIntBits(getTemMin())
+            != java.lang.Float.floatToIntBits(
+                other.getTemMin())) return false;
+      }
+      if (hasGrayMax() != other.hasGrayMax()) return false;
+      if (hasGrayMax()) {
+        if (getGrayMax()
+            != other.getGrayMax()) return false;
+      }
+      if (hasGrayMin() != other.hasGrayMin()) return false;
+      if (hasGrayMin()) {
+        if (getGrayMin()
+            != other.getGrayMin()) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -10063,6 +10298,24 @@ public final class InfraredCheck {
       if (getEnvironParamsCount() > 0) {
         hash = (37 * hash) + ENVIRONPARAMS_FIELD_NUMBER;
         hash = (53 * hash) + getEnvironParamsList().hashCode();
+      }
+      if (hasTemMax()) {
+        hash = (37 * hash) + TEMMAX_FIELD_NUMBER;
+        hash = (53 * hash) + java.lang.Float.floatToIntBits(
+            getTemMax());
+      }
+      if (hasTemMin()) {
+        hash = (37 * hash) + TEMMIN_FIELD_NUMBER;
+        hash = (53 * hash) + java.lang.Float.floatToIntBits(
+            getTemMin());
+      }
+      if (hasGrayMax()) {
+        hash = (37 * hash) + GRAYMAX_FIELD_NUMBER;
+        hash = (53 * hash) + getGrayMax();
+      }
+      if (hasGrayMin()) {
+        hash = (37 * hash) + GRAYMIN_FIELD_NUMBER;
+        hash = (53 * hash) + getGrayMin();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -10215,6 +10468,10 @@ public final class InfraredCheck {
           environParamsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00002000);
+        temMax_ = 0F;
+        temMin_ = 0F;
+        grayMax_ = 0;
+        grayMin_ = 0;
         return this;
       }
 
@@ -10300,6 +10557,24 @@ public final class InfraredCheck {
         if (((from_bitField0_ & 0x00001000) != 0)) {
           result.acquisitionTime_ = acquisitionTime_;
         }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.temMax_ = temMax_;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00008000) != 0)) {
+          result.temMin_ = temMin_;
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00010000) != 0)) {
+          result.grayMax_ = grayMax_;
+          to_bitField0_ |= 0x00000004;
+        }
+        if (((from_bitField0_ & 0x00020000) != 0)) {
+          result.grayMin_ = grayMin_;
+          to_bitField0_ |= 0x00000008;
+        }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -10429,6 +10704,18 @@ public final class InfraredCheck {
             }
           }
         }
+        if (other.hasTemMax()) {
+          setTemMax(other.getTemMax());
+        }
+        if (other.hasTemMin()) {
+          setTemMin(other.getTemMin());
+        }
+        if (other.hasGrayMax()) {
+          setGrayMax(other.getGrayMax());
+        }
+        if (other.hasGrayMin()) {
+          setGrayMin(other.getGrayMin());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -10533,6 +10820,26 @@ public final class InfraredCheck {
                 }
                 break;
               } // case 114
+              case 133: {
+                temMax_ = input.readFloat();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 133
+              case 141: {
+                temMin_ = input.readFloat();
+                bitField0_ |= 0x00008000;
+                break;
+              } // case 141
+              case 144: {
+                grayMax_ = input.readInt32();
+                bitField0_ |= 0x00010000;
+                break;
+              } // case 144
+              case 152: {
+                grayMin_ = input.readInt32();
+                bitField0_ |= 0x00020000;
+                break;
+              } // case 152
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11864,6 +12171,230 @@ public final class InfraredCheck {
           environParams_ = null;
         }
         return environParamsBuilder_;
+      }
+
+      private float temMax_ ;
+      /**
+       * <pre>
+       *温度最大值
+       * </pre>
+       *
+       * <code>optional float temMax = 16;</code>
+       * @return Whether the temMax field is set.
+       */
+      @java.lang.Override
+      public boolean hasTemMax() {
+        return ((bitField0_ & 0x00004000) != 0);
+      }
+      /**
+       * <pre>
+       *温度最大值
+       * </pre>
+       *
+       * <code>optional float temMax = 16;</code>
+       * @return The temMax.
+       */
+      @java.lang.Override
+      public float getTemMax() {
+        return temMax_;
+      }
+      /**
+       * <pre>
+       *温度最大值
+       * </pre>
+       *
+       * <code>optional float temMax = 16;</code>
+       * @param value The temMax to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTemMax(float value) {
+
+        temMax_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *温度最大值
+       * </pre>
+       *
+       * <code>optional float temMax = 16;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTemMax() {
+        bitField0_ = (bitField0_ & ~0x00004000);
+        temMax_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float temMin_ ;
+      /**
+       * <pre>
+       *温度最小值
+       * </pre>
+       *
+       * <code>optional float temMin = 17;</code>
+       * @return Whether the temMin field is set.
+       */
+      @java.lang.Override
+      public boolean hasTemMin() {
+        return ((bitField0_ & 0x00008000) != 0);
+      }
+      /**
+       * <pre>
+       *温度最小值
+       * </pre>
+       *
+       * <code>optional float temMin = 17;</code>
+       * @return The temMin.
+       */
+      @java.lang.Override
+      public float getTemMin() {
+        return temMin_;
+      }
+      /**
+       * <pre>
+       *温度最小值
+       * </pre>
+       *
+       * <code>optional float temMin = 17;</code>
+       * @param value The temMin to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTemMin(float value) {
+
+        temMin_ = value;
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *温度最小值
+       * </pre>
+       *
+       * <code>optional float temMin = 17;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTemMin() {
+        bitField0_ = (bitField0_ & ~0x00008000);
+        temMin_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private int grayMax_ ;
+      /**
+       * <pre>
+       * 灰度最大值
+       * </pre>
+       *
+       * <code>optional int32 grayMax = 18;</code>
+       * @return Whether the grayMax field is set.
+       */
+      @java.lang.Override
+      public boolean hasGrayMax() {
+        return ((bitField0_ & 0x00010000) != 0);
+      }
+      /**
+       * <pre>
+       * 灰度最大值
+       * </pre>
+       *
+       * <code>optional int32 grayMax = 18;</code>
+       * @return The grayMax.
+       */
+      @java.lang.Override
+      public int getGrayMax() {
+        return grayMax_;
+      }
+      /**
+       * <pre>
+       * 灰度最大值
+       * </pre>
+       *
+       * <code>optional int32 grayMax = 18;</code>
+       * @param value The grayMax to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGrayMax(int value) {
+
+        grayMax_ = value;
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 灰度最大值
+       * </pre>
+       *
+       * <code>optional int32 grayMax = 18;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGrayMax() {
+        bitField0_ = (bitField0_ & ~0x00010000);
+        grayMax_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int grayMin_ ;
+      /**
+       * <pre>
+       *灰度最小值
+       * </pre>
+       *
+       * <code>optional int32 grayMin = 19;</code>
+       * @return Whether the grayMin field is set.
+       */
+      @java.lang.Override
+      public boolean hasGrayMin() {
+        return ((bitField0_ & 0x00020000) != 0);
+      }
+      /**
+       * <pre>
+       *灰度最小值
+       * </pre>
+       *
+       * <code>optional int32 grayMin = 19;</code>
+       * @return The grayMin.
+       */
+      @java.lang.Override
+      public int getGrayMin() {
+        return grayMin_;
+      }
+      /**
+       * <pre>
+       *灰度最小值
+       * </pre>
+       *
+       * <code>optional int32 grayMin = 19;</code>
+       * @param value The grayMin to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGrayMin(int value) {
+
+        grayMin_ = value;
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *灰度最小值
+       * </pre>
+       *
+       * <code>optional int32 grayMin = 19;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGrayMin() {
+        bitField0_ = (bitField0_ & ~0x00020000);
+        grayMin_ = 0;
+        onChanged();
+        return this;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -13897,7 +14428,7 @@ public final class InfraredCheck {
       "\013checkStatus\030\r \001(\003\022\027\n\017applicationTime\030\016 " +
       "\001(\t\022\021\n\tcheckTime\030\017 \001(\t\022\021\n\taliasCode\030\020 \001(" +
       "\t\022\021\n\taliasName\030\021 \001(\t\".\n\034CreateTInfraredC" +
-      "heckResponse\022\016\n\006result\030\001 \001(\t\"\341\002\n\025Infrare" +
+      "heckResponse\022\016\n\006result\030\001 \001(\t\"\345\003\n\025Infrare" +
       "dCheckResponse\022\n\n\002id\030\001 \001(\003\022\r\n\005msgId\030\002 \001(" +
       "\t\022\027\n\017temperaturesUrl\030\003 \001(\t\022\024\n\014grayscaleU" +
       "rl\030\004 \001(\t\022\020\n\010imageUrl\030\005 \001(\t\022\022\n\nimageWidth" +
@@ -13906,26 +14437,29 @@ public final class InfraredCheck {
       "eTime\030\n \001(\t\022\036\n\026temperatureCoefficient\030\013 " +
       "\001(\003\022\020\n\010uniqueId\030\014 \001(\t\022\027\n\017acquisitionTime" +
       "\030\r \001(\t\0228\n\renvironParams\030\016 \003(\0132!.data.med" +
-      "ical.EnvironParamRequest\"`\n\031ListInfrared" +
-      "CheckResponse\022C\n\026infraredCheckResponses\030" +
-      "\001 \003(\0132#.data.medical.InfraredCheckRespon" +
-      "se\"-\n\032InfraredCheckFinishRequest\022\017\n\007chec" +
-      "kId\030\001 \001(\t\"-\n\033InfraredCheckFinishResponse" +
-      "\022\016\n\006result\030\001 \001(\t2\322\003\n\024InfraredCheckServic" +
-      "e\022\212\001\n\021GetTInfraredCheck\022&.data.medical.G" +
-      "etTInfraredCheckRequest\032\'.data.medical.L" +
-      "istInfraredCheckResponse\"$\202\323\344\223\002\036\022\034/v1/in" +
-      "frared/check/{checkId}\022\214\001\n\024CreateTInfrar" +
-      "edCheck\022).data.medical.CreateTInfraredCh" +
-      "eckRequest\032*.data.medical.CreateTInfrare" +
-      "dCheckResponse\"\035\202\323\344\223\002\027\"\022/v1/infrared/che" +
-      "ck:\001*\022\235\001\n\031NotifyInfraredCheckFinish\022(.da" +
-      "ta.medical.InfraredCheckFinishRequest\032)." +
-      "data.medical.InfraredCheckFinishResponse" +
-      "\"+\202\323\344\223\002%\" /v1/infrared/check/notify/fini" +
-      "sh:\001*BE\n\014data.medicalB\rInfraredCheckZ&gi" +
-      "tlab.yzygs.com/physician/idl/go/datab\006pr" +
-      "oto3"
+      "ical.EnvironParamRequest\022\023\n\006temMax\030\020 \001(\002" +
+      "H\000\210\001\001\022\023\n\006temMin\030\021 \001(\002H\001\210\001\001\022\024\n\007grayMax\030\022 " +
+      "\001(\005H\002\210\001\001\022\024\n\007grayMin\030\023 \001(\005H\003\210\001\001B\t\n\007_temMa" +
+      "xB\t\n\007_temMinB\n\n\010_grayMaxB\n\n\010_grayMin\"`\n\031" +
+      "ListInfraredCheckResponse\022C\n\026infraredChe" +
+      "ckResponses\030\001 \003(\0132#.data.medical.Infrare" +
+      "dCheckResponse\"-\n\032InfraredCheckFinishReq" +
+      "uest\022\017\n\007checkId\030\001 \001(\t\"-\n\033InfraredCheckFi" +
+      "nishResponse\022\016\n\006result\030\001 \001(\t2\322\003\n\024Infrare" +
+      "dCheckService\022\212\001\n\021GetTInfraredCheck\022&.da" +
+      "ta.medical.GetTInfraredCheckRequest\032\'.da" +
+      "ta.medical.ListInfraredCheckResponse\"$\202\323" +
+      "\344\223\002\036\022\034/v1/infrared/check/{checkId}\022\214\001\n\024C" +
+      "reateTInfraredCheck\022).data.medical.Creat" +
+      "eTInfraredCheckRequest\032*.data.medical.Cr" +
+      "eateTInfraredCheckResponse\"\035\202\323\344\223\002\027\"\022/v1/" +
+      "infrared/check:\001*\022\235\001\n\031NotifyInfraredChec" +
+      "kFinish\022(.data.medical.InfraredCheckFini" +
+      "shRequest\032).data.medical.InfraredCheckFi" +
+      "nishResponse\"+\202\323\344\223\002%\" /v1/infrared/check" +
+      "/notify/finish:\001*BE\n\014data.medicalB\rInfra" +
+      "redCheckZ&gitlab.yzygs.com/physician/idl" +
+      "/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -13967,7 +14501,7 @@ public final class InfraredCheck {
     internal_static_data_medical_InfraredCheckResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_InfraredCheckResponse_descriptor,
-        new java.lang.String[] { "Id", "MsgId", "TemperaturesUrl", "GrayscaleUrl", "ImageUrl", "ImageWidth", "ImageHeight", "PositionType", "PositionName", "CreateTime", "TemperatureCoefficient", "UniqueId", "AcquisitionTime", "EnvironParams", });
+        new java.lang.String[] { "Id", "MsgId", "TemperaturesUrl", "GrayscaleUrl", "ImageUrl", "ImageWidth", "ImageHeight", "PositionType", "PositionName", "CreateTime", "TemperatureCoefficient", "UniqueId", "AcquisitionTime", "EnvironParams", "TemMax", "TemMin", "GrayMax", "GrayMin", "TemMax", "TemMin", "GrayMax", "GrayMin", });
     internal_static_data_medical_ListInfraredCheckResponse_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_data_medical_ListInfraredCheckResponse_fieldAccessorTable = new

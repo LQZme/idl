@@ -14103,6 +14103,16 @@
 					"title": "环境参数数据",
 					"type": "array"
 				},
+				"grayMax": {
+					"format": "int32",
+					"title": "灰度最大值",
+					"type": "integer"
+				},
+				"grayMin": {
+					"format": "int32",
+					"title": "灰度最小值",
+					"type": "integer"
+				},
 				"grayscaleUrl": {
 					"title": "灰度数组文件路径",
 					"type": "string"
@@ -14137,6 +14147,16 @@
 				"positionType": {
 					"title": "体位类型",
 					"type": "string"
+				},
+				"temMax": {
+					"format": "float",
+					"title": "温度最大值",
+					"type": "number"
+				},
+				"temMin": {
+					"format": "float",
+					"title": "温度最小值",
+					"type": "number"
 				},
 				"temperatureCoefficient": {
 					"format": "int64",
