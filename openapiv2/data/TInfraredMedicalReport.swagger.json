@@ -170,7 +170,7 @@
                   "type": "array",
                   "items": {
                     "type": "object",
-                    "$ref": "#/definitions/infrared_fusion_algorithmHbTempsItem"
+                    "$ref": "#/definitions/infrared_v2_algorithmHbTemps"
                   },
                   "description": "脏腑区域温度数组",
                   "title": "中医脏腑经络分区温度"
@@ -179,7 +179,7 @@
                   "type": "array",
                   "items": {
                     "type": "object",
-                    "$ref": "#/definitions/infrared_fusion_algorithmRenDuTemperatureListItem"
+                    "$ref": "#/definitions/infrared_v2_algorithmHbTemps"
                   },
                   "title": "任督脉温度数据"
                 },
@@ -187,7 +187,7 @@
                   "type": "array",
                   "items": {
                     "type": "object",
-                    "$ref": "#/definitions/infrared_fusion_algorithmSymptonListItem"
+                    "$ref": "#/definitions/infrared_v2_algorithmSyndrome"
                   },
                   "description": "证候实体",
                   "title": "红外检查中医提示"
@@ -196,7 +196,7 @@
                   "type": "array",
                   "items": {
                     "type": "object",
-                    "$ref": "#/definitions/infrared_fusion_algorithmConstitutionItem"
+                    "$ref": "#/definitions/infrared_v2_algorithmConstitution"
                   },
                   "title": "体质信息集合"
                 }
@@ -212,96 +212,45 @@
     }
   },
   "definitions": {
-    "infrared_fusion_algorithmConstitutionItem": {
+    "infrared_v2_algorithmConstitution": {
       "type": "object",
       "properties": {
         "name": {
-          "type": "string",
-          "title": "体质名称"
+          "type": "string"
         },
         "GB_code": {
-          "type": "string",
-          "title": "国标编码"
+          "type": "string"
         },
         "score": {
-          "type": "string",
-          "format": "int64",
-          "title": "体质得分"
+          "type": "number",
+          "format": "double"
         }
-      },
-      "title": "体质信息"
+      }
     },
-    "infrared_fusion_algorithmHbTempsItem": {
+    "infrared_v2_algorithmHbTemps": {
       "type": "object",
       "properties": {
-        "temp": {
-          "$ref": "#/definitions/infrared_fusion_algorithmTempItem",
-          "title": "脏腑区域温度"
-        },
         "name": {
           "type": "string",
           "title": "脏腑区域名称"
+        },
+        "temp": {
+          "$ref": "#/definitions/infrared_v2_algorithmHbTempsTemp",
+          "title": "脏腑区域温度"
         }
-      },
-      "title": "脏腑区域温度"
+      }
     },
-    "infrared_fusion_algorithmRenDuTemperatureListItem": {
+    "infrared_v2_algorithmHbTempsTemp": {
       "type": "object",
       "properties": {
-        "typeName": {
-          "type": "string",
-          "title": "所属经络（任脉、督脉）"
-        },
-        "acupointName": {
-          "type": "string",
-          "title": "穴位名称"
-        },
         "max": {
           "type": "number",
           "format": "double",
-          "title": "最大值"
+          "title": "脏腑区域温度最大值"
         },
         "min": {
           "type": "number",
           "format": "double",
-          "title": "最小值"
-        },
-        "average": {
-          "type": "number",
-          "format": "double",
-          "title": "平均值"
-        }
-      },
-      "title": "任督脉温度数据"
-    },
-    "infrared_fusion_algorithmSymptonListItem": {
-      "type": "object",
-      "properties": {
-        "zhengHou": {
-          "type": "string",
-          "title": "证候"
-        },
-        "performance": {
-          "type": "string",
-          "title": "表现"
-        },
-        "suggest": {
-          "type": "string",
-          "title": "治则"
-        },
-        "suggestDescription": {
-          "type": "string",
-          "title": "治则描述"
-        }
-      },
-      "title": "证候实体"
-    },
-    "infrared_fusion_algorithmTempItem": {
-      "type": "object",
-      "properties": {
-        "min": {
-          "type": "string",
-          "format": "int64",
           "title": "脏腑区域温度最小值"
         },
         "avg": {
@@ -309,15 +258,73 @@
           "format": "double",
           "title": "脏腑区域温度平均值"
         },
-        "max": {
-          "type": "string",
-          "format": "int64",
-          "title": "脏腑区域温度最大值"
-        },
         "delta": {
+          "type": "number",
+          "format": "double",
+          "title": "脏腑区域温度△T"
+        }
+      }
+    },
+    "infrared_v2_algorithmSyndrome": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "GB_Code": {
+          "type": "string"
+        },
+        "severity_score": {
+          "type": "number",
+          "format": "double",
+          "title": "体质得分"
+        },
+        "content": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/infrared_v2_algorithmSyndromeContent"
+          }
+        }
+      }
+    },
+    "infrared_v2_algorithmSyndromeContent": {
+      "type": "object",
+      "properties": {
+        "img_type": {
           "type": "string",
-          "format": "int64",
-          "title": "脏腑区域温度差值"
+          "title": "图片类型（体位）"
+        },
+        "mask_code": {
+          "type": "string",
+          "title": "图片所在mask编码"
+        },
+        "location": {
+          "$ref": "#/definitions/infrared_v2_algorithmSyndromeContentLocation",
+          "title": "坐标信息"
+        },
+        "res": {
+          "type": "string"
+        }
+      }
+    },
+    "infrared_v2_algorithmSyndromeContentLocation": {
+      "type": "object",
+      "properties": {
+        "region_label": {
+          "type": "string",
+          "title": "区域字典编码"
+        },
+        "region_name": {
+          "type": "string",
+          "title": "区域名称"
+        },
+        "region_location": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "index0为x轴 1为y轴"
         }
       }
     },
@@ -584,7 +591,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/infrared_fusion_algorithmHbTempsItem"
+            "$ref": "#/definitions/infrared_v2_algorithmHbTemps"
           },
           "description": "脏腑区域温度数组",
           "title": "中医脏腑经络分区温度"
@@ -593,7 +600,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/infrared_fusion_algorithmRenDuTemperatureListItem"
+            "$ref": "#/definitions/infrared_v2_algorithmHbTemps"
           },
           "title": "任督脉温度数据"
         },
@@ -601,7 +608,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/infrared_fusion_algorithmSymptonListItem"
+            "$ref": "#/definitions/infrared_v2_algorithmSyndrome"
           },
           "description": "证候实体",
           "title": "红外检查中医提示"
@@ -610,7 +617,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/infrared_fusion_algorithmConstitutionItem"
+            "$ref": "#/definitions/infrared_v2_algorithmConstitution"
           },
           "title": "体质信息集合"
         }
