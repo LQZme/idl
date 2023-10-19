@@ -2241,24 +2241,24 @@ public final class InfraredMedicalReportClass {
      *中医脏腑经络分区温度
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
      */
-    java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem> 
+    java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> 
         getHbTempsList();
     /**
      * <pre>
      *中医脏腑经络分区温度
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
      */
-    infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem getHbTemps(int index);
+    infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps getHbTemps(int index);
     /**
      * <pre>
      *中医脏腑经络分区温度
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
      */
     int getHbTempsCount();
     /**
@@ -2266,18 +2266,18 @@ public final class InfraredMedicalReportClass {
      *中医脏腑经络分区温度
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
      */
-    java.util.List<? extends infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItemOrBuilder> 
+    java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder> 
         getHbTempsOrBuilderList();
     /**
      * <pre>
      *中医脏腑经络分区温度
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
      */
-    infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItemOrBuilder getHbTempsOrBuilder(
+    infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder getHbTempsOrBuilder(
         int index);
 
     /**
@@ -2285,24 +2285,24 @@ public final class InfraredMedicalReportClass {
      *任督脉温度数据
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
      */
-    java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem> 
+    java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> 
         getRenDuTemperatureList();
     /**
      * <pre>
      *任督脉温度数据
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
      */
-    infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem getRenDuTemperature(int index);
+    infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps getRenDuTemperature(int index);
     /**
      * <pre>
      *任督脉温度数据
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
      */
     int getRenDuTemperatureCount();
     /**
@@ -2310,18 +2310,18 @@ public final class InfraredMedicalReportClass {
      *任督脉温度数据
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
      */
-    java.util.List<? extends infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItemOrBuilder> 
+    java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder> 
         getRenDuTemperatureOrBuilderList();
     /**
      * <pre>
      *任督脉温度数据
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
      */
-    infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItemOrBuilder getRenDuTemperatureOrBuilder(
+    infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder getRenDuTemperatureOrBuilder(
         int index);
 
     /**
@@ -2329,24 +2329,24 @@ public final class InfraredMedicalReportClass {
      *红外检查中医提示
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+     * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
      */
-    java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem> 
+    java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome> 
         getSymptonListList();
     /**
      * <pre>
      *红外检查中医提示
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+     * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
      */
-    infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem getSymptonList(int index);
+    infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome getSymptonList(int index);
     /**
      * <pre>
      *红外检查中医提示
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+     * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
      */
     int getSymptonListCount();
     /**
@@ -2354,18 +2354,18 @@ public final class InfraredMedicalReportClass {
      *红外检查中医提示
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+     * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
      */
-    java.util.List<? extends infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItemOrBuilder> 
+    java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder> 
         getSymptonListOrBuilderList();
     /**
      * <pre>
      *红外检查中医提示
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+     * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
      */
-    infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItemOrBuilder getSymptonListOrBuilder(
+    infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder getSymptonListOrBuilder(
         int index);
 
     /**
@@ -2373,24 +2373,24 @@ public final class InfraredMedicalReportClass {
      *体质信息集合
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
      */
-    java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem> 
+    java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution> 
         getConstitutionList();
     /**
      * <pre>
      *体质信息集合
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
      */
-    infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem getConstitution(int index);
+    infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution getConstitution(int index);
     /**
      * <pre>
      *体质信息集合
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
      */
     int getConstitutionCount();
     /**
@@ -2398,18 +2398,18 @@ public final class InfraredMedicalReportClass {
      *体质信息集合
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
      */
-    java.util.List<? extends infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItemOrBuilder> 
+    java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder> 
         getConstitutionOrBuilderList();
     /**
      * <pre>
      *体质信息集合
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
      */
-    infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItemOrBuilder getConstitutionOrBuilder(
+    infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder getConstitutionOrBuilder(
         int index);
   }
   /**
@@ -3006,16 +3006,16 @@ public final class InfraredMedicalReportClass {
 
     public static final int HB_TEMPS_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
-    private java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem> hbTemps_;
+    private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> hbTemps_;
     /**
      * <pre>
      *中医脏腑经络分区温度
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
      */
     @java.lang.Override
-    public java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem> getHbTempsList() {
+    public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> getHbTempsList() {
       return hbTemps_;
     }
     /**
@@ -3023,10 +3023,10 @@ public final class InfraredMedicalReportClass {
      *中医脏腑经络分区温度
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItemOrBuilder> 
+    public java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder> 
         getHbTempsOrBuilderList() {
       return hbTemps_;
     }
@@ -3035,7 +3035,7 @@ public final class InfraredMedicalReportClass {
      *中医脏腑经络分区温度
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
      */
     @java.lang.Override
     public int getHbTempsCount() {
@@ -3046,10 +3046,10 @@ public final class InfraredMedicalReportClass {
      *中医脏腑经络分区温度
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
      */
     @java.lang.Override
-    public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem getHbTemps(int index) {
+    public infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps getHbTemps(int index) {
       return hbTemps_.get(index);
     }
     /**
@@ -3057,26 +3057,26 @@ public final class InfraredMedicalReportClass {
      *中医脏腑经络分区温度
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
      */
     @java.lang.Override
-    public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItemOrBuilder getHbTempsOrBuilder(
+    public infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder getHbTempsOrBuilder(
         int index) {
       return hbTemps_.get(index);
     }
 
     public static final int REN_DU_TEMPERATURE_FIELD_NUMBER = 16;
     @SuppressWarnings("serial")
-    private java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem> renDuTemperature_;
+    private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> renDuTemperature_;
     /**
      * <pre>
      *任督脉温度数据
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
      */
     @java.lang.Override
-    public java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem> getRenDuTemperatureList() {
+    public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> getRenDuTemperatureList() {
       return renDuTemperature_;
     }
     /**
@@ -3084,10 +3084,10 @@ public final class InfraredMedicalReportClass {
      *任督脉温度数据
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItemOrBuilder> 
+    public java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder> 
         getRenDuTemperatureOrBuilderList() {
       return renDuTemperature_;
     }
@@ -3096,7 +3096,7 @@ public final class InfraredMedicalReportClass {
      *任督脉温度数据
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
      */
     @java.lang.Override
     public int getRenDuTemperatureCount() {
@@ -3107,10 +3107,10 @@ public final class InfraredMedicalReportClass {
      *任督脉温度数据
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
      */
     @java.lang.Override
-    public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem getRenDuTemperature(int index) {
+    public infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps getRenDuTemperature(int index) {
       return renDuTemperature_.get(index);
     }
     /**
@@ -3118,26 +3118,26 @@ public final class InfraredMedicalReportClass {
      *任督脉温度数据
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+     * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
      */
     @java.lang.Override
-    public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItemOrBuilder getRenDuTemperatureOrBuilder(
+    public infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder getRenDuTemperatureOrBuilder(
         int index) {
       return renDuTemperature_.get(index);
     }
 
     public static final int SYMPTON_LIST_FIELD_NUMBER = 17;
     @SuppressWarnings("serial")
-    private java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem> symptonList_;
+    private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome> symptonList_;
     /**
      * <pre>
      *红外检查中医提示
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+     * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
      */
     @java.lang.Override
-    public java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem> getSymptonListList() {
+    public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome> getSymptonListList() {
       return symptonList_;
     }
     /**
@@ -3145,10 +3145,10 @@ public final class InfraredMedicalReportClass {
      *红外检查中医提示
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+     * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItemOrBuilder> 
+    public java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder> 
         getSymptonListOrBuilderList() {
       return symptonList_;
     }
@@ -3157,7 +3157,7 @@ public final class InfraredMedicalReportClass {
      *红外检查中医提示
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+     * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
      */
     @java.lang.Override
     public int getSymptonListCount() {
@@ -3168,10 +3168,10 @@ public final class InfraredMedicalReportClass {
      *红外检查中医提示
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+     * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
      */
     @java.lang.Override
-    public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem getSymptonList(int index) {
+    public infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome getSymptonList(int index) {
       return symptonList_.get(index);
     }
     /**
@@ -3179,26 +3179,26 @@ public final class InfraredMedicalReportClass {
      *红外检查中医提示
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+     * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
      */
     @java.lang.Override
-    public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItemOrBuilder getSymptonListOrBuilder(
+    public infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder getSymptonListOrBuilder(
         int index) {
       return symptonList_.get(index);
     }
 
     public static final int CONSTITUTION_FIELD_NUMBER = 18;
     @SuppressWarnings("serial")
-    private java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem> constitution_;
+    private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution> constitution_;
     /**
      * <pre>
      *体质信息集合
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
      */
     @java.lang.Override
-    public java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem> getConstitutionList() {
+    public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution> getConstitutionList() {
       return constitution_;
     }
     /**
@@ -3206,10 +3206,10 @@ public final class InfraredMedicalReportClass {
      *体质信息集合
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItemOrBuilder> 
+    public java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder> 
         getConstitutionOrBuilderList() {
       return constitution_;
     }
@@ -3218,7 +3218,7 @@ public final class InfraredMedicalReportClass {
      *体质信息集合
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
      */
     @java.lang.Override
     public int getConstitutionCount() {
@@ -3229,10 +3229,10 @@ public final class InfraredMedicalReportClass {
      *体质信息集合
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
      */
     @java.lang.Override
-    public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem getConstitution(int index) {
+    public infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution getConstitution(int index) {
       return constitution_.get(index);
     }
     /**
@@ -3240,10 +3240,10 @@ public final class InfraredMedicalReportClass {
      *体质信息集合
      * </pre>
      *
-     * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
      */
     @java.lang.Override
-    public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItemOrBuilder getConstitutionOrBuilder(
+    public infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder getConstitutionOrBuilder(
         int index) {
       return constitution_.get(index);
     }
@@ -4122,9 +4122,9 @@ public final class InfraredMedicalReportClass {
                 break;
               } // case 114
               case 122: {
-                infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem m =
+                infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps m =
                     input.readMessage(
-                        infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem.parser(),
+                        infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.parser(),
                         extensionRegistry);
                 if (hbTempsBuilder_ == null) {
                   ensureHbTempsIsMutable();
@@ -4135,9 +4135,9 @@ public final class InfraredMedicalReportClass {
                 break;
               } // case 122
               case 130: {
-                infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem m =
+                infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps m =
                     input.readMessage(
-                        infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem.parser(),
+                        infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.parser(),
                         extensionRegistry);
                 if (renDuTemperatureBuilder_ == null) {
                   ensureRenDuTemperatureIsMutable();
@@ -4148,9 +4148,9 @@ public final class InfraredMedicalReportClass {
                 break;
               } // case 130
               case 138: {
-                infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem m =
+                infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome m =
                     input.readMessage(
-                        infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem.parser(),
+                        infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.parser(),
                         extensionRegistry);
                 if (symptonListBuilder_ == null) {
                   ensureSymptonListIsMutable();
@@ -4161,9 +4161,9 @@ public final class InfraredMedicalReportClass {
                 break;
               } // case 138
               case 146: {
-                infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem m =
+                infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution m =
                     input.readMessage(
-                        infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem.parser(),
+                        infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.parser(),
                         extensionRegistry);
                 if (constitutionBuilder_ == null) {
                   ensureConstitutionIsMutable();
@@ -5448,26 +5448,26 @@ public final class InfraredMedicalReportClass {
         return positiveListBuilder_;
       }
 
-      private java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem> hbTemps_ =
+      private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> hbTemps_ =
         java.util.Collections.emptyList();
       private void ensureHbTempsIsMutable() {
         if (!((bitField0_ & 0x00004000) != 0)) {
-          hbTemps_ = new java.util.ArrayList<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem>(hbTemps_);
+          hbTemps_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps>(hbTemps_);
           bitField0_ |= 0x00004000;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem.Builder, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItemOrBuilder> hbTempsBuilder_;
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder> hbTempsBuilder_;
 
       /**
        * <pre>
        *中医脏腑经络分区温度
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
        */
-      public java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem> getHbTempsList() {
+      public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> getHbTempsList() {
         if (hbTempsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(hbTemps_);
         } else {
@@ -5479,7 +5479,7 @@ public final class InfraredMedicalReportClass {
        *中医脏腑经络分区温度
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
        */
       public int getHbTempsCount() {
         if (hbTempsBuilder_ == null) {
@@ -5493,9 +5493,9 @@ public final class InfraredMedicalReportClass {
        *中医脏腑经络分区温度
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem getHbTemps(int index) {
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps getHbTemps(int index) {
         if (hbTempsBuilder_ == null) {
           return hbTemps_.get(index);
         } else {
@@ -5507,10 +5507,10 @@ public final class InfraredMedicalReportClass {
        *中医脏腑经络分区温度
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
        */
       public Builder setHbTemps(
-          int index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem value) {
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps value) {
         if (hbTempsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -5528,10 +5528,10 @@ public final class InfraredMedicalReportClass {
        *中医脏腑经络分区温度
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
        */
       public Builder setHbTemps(
-          int index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem.Builder builderForValue) {
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder builderForValue) {
         if (hbTempsBuilder_ == null) {
           ensureHbTempsIsMutable();
           hbTemps_.set(index, builderForValue.build());
@@ -5546,9 +5546,9 @@ public final class InfraredMedicalReportClass {
        *中医脏腑经络分区温度
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
        */
-      public Builder addHbTemps(infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem value) {
+      public Builder addHbTemps(infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps value) {
         if (hbTempsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -5566,10 +5566,10 @@ public final class InfraredMedicalReportClass {
        *中医脏腑经络分区温度
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
        */
       public Builder addHbTemps(
-          int index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem value) {
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps value) {
         if (hbTempsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -5587,10 +5587,10 @@ public final class InfraredMedicalReportClass {
        *中医脏腑经络分区温度
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
        */
       public Builder addHbTemps(
-          infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem.Builder builderForValue) {
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder builderForValue) {
         if (hbTempsBuilder_ == null) {
           ensureHbTempsIsMutable();
           hbTemps_.add(builderForValue.build());
@@ -5605,10 +5605,10 @@ public final class InfraredMedicalReportClass {
        *中医脏腑经络分区温度
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
        */
       public Builder addHbTemps(
-          int index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem.Builder builderForValue) {
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder builderForValue) {
         if (hbTempsBuilder_ == null) {
           ensureHbTempsIsMutable();
           hbTemps_.add(index, builderForValue.build());
@@ -5623,10 +5623,10 @@ public final class InfraredMedicalReportClass {
        *中医脏腑经络分区温度
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
        */
       public Builder addAllHbTemps(
-          java.lang.Iterable<? extends infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem> values) {
+          java.lang.Iterable<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> values) {
         if (hbTempsBuilder_ == null) {
           ensureHbTempsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -5642,7 +5642,7 @@ public final class InfraredMedicalReportClass {
        *中医脏腑经络分区温度
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
        */
       public Builder clearHbTemps() {
         if (hbTempsBuilder_ == null) {
@@ -5659,7 +5659,7 @@ public final class InfraredMedicalReportClass {
        *中医脏腑经络分区温度
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
        */
       public Builder removeHbTemps(int index) {
         if (hbTempsBuilder_ == null) {
@@ -5676,9 +5676,9 @@ public final class InfraredMedicalReportClass {
        *中医脏腑经络分区温度
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem.Builder getHbTempsBuilder(
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder getHbTempsBuilder(
           int index) {
         return getHbTempsFieldBuilder().getBuilder(index);
       }
@@ -5687,9 +5687,9 @@ public final class InfraredMedicalReportClass {
        *中医脏腑经络分区温度
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItemOrBuilder getHbTempsOrBuilder(
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder getHbTempsOrBuilder(
           int index) {
         if (hbTempsBuilder_ == null) {
           return hbTemps_.get(index);  } else {
@@ -5701,9 +5701,9 @@ public final class InfraredMedicalReportClass {
        *中医脏腑经络分区温度
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
        */
-      public java.util.List<? extends infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItemOrBuilder> 
+      public java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder> 
            getHbTempsOrBuilderList() {
         if (hbTempsBuilder_ != null) {
           return hbTempsBuilder_.getMessageOrBuilderList();
@@ -5716,41 +5716,41 @@ public final class InfraredMedicalReportClass {
        *中医脏腑经络分区温度
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem.Builder addHbTempsBuilder() {
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder addHbTempsBuilder() {
         return getHbTempsFieldBuilder().addBuilder(
-            infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem.getDefaultInstance());
+            infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.getDefaultInstance());
       }
       /**
        * <pre>
        *中医脏腑经络分区温度
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem.Builder addHbTempsBuilder(
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder addHbTempsBuilder(
           int index) {
         return getHbTempsFieldBuilder().addBuilder(
-            index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem.getDefaultInstance());
+            index, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.getDefaultInstance());
       }
       /**
        * <pre>
        *中医脏腑经络分区温度
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.HbTempsItem hb_temps = 15;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps hb_temps = 15;</code>
        */
-      public java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem.Builder> 
+      public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder> 
            getHbTempsBuilderList() {
         return getHbTempsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem.Builder, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItemOrBuilder> 
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder> 
           getHbTempsFieldBuilder() {
         if (hbTempsBuilder_ == null) {
           hbTempsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItem.Builder, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.HbTempsItemOrBuilder>(
+              infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder>(
                   hbTemps_,
                   ((bitField0_ & 0x00004000) != 0),
                   getParentForChildren(),
@@ -5760,26 +5760,26 @@ public final class InfraredMedicalReportClass {
         return hbTempsBuilder_;
       }
 
-      private java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem> renDuTemperature_ =
+      private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> renDuTemperature_ =
         java.util.Collections.emptyList();
       private void ensureRenDuTemperatureIsMutable() {
         if (!((bitField0_ & 0x00008000) != 0)) {
-          renDuTemperature_ = new java.util.ArrayList<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem>(renDuTemperature_);
+          renDuTemperature_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps>(renDuTemperature_);
           bitField0_ |= 0x00008000;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem.Builder, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItemOrBuilder> renDuTemperatureBuilder_;
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder> renDuTemperatureBuilder_;
 
       /**
        * <pre>
        *任督脉温度数据
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
        */
-      public java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem> getRenDuTemperatureList() {
+      public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> getRenDuTemperatureList() {
         if (renDuTemperatureBuilder_ == null) {
           return java.util.Collections.unmodifiableList(renDuTemperature_);
         } else {
@@ -5791,7 +5791,7 @@ public final class InfraredMedicalReportClass {
        *任督脉温度数据
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
        */
       public int getRenDuTemperatureCount() {
         if (renDuTemperatureBuilder_ == null) {
@@ -5805,9 +5805,9 @@ public final class InfraredMedicalReportClass {
        *任督脉温度数据
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem getRenDuTemperature(int index) {
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps getRenDuTemperature(int index) {
         if (renDuTemperatureBuilder_ == null) {
           return renDuTemperature_.get(index);
         } else {
@@ -5819,10 +5819,10 @@ public final class InfraredMedicalReportClass {
        *任督脉温度数据
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
        */
       public Builder setRenDuTemperature(
-          int index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem value) {
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps value) {
         if (renDuTemperatureBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -5840,10 +5840,10 @@ public final class InfraredMedicalReportClass {
        *任督脉温度数据
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
        */
       public Builder setRenDuTemperature(
-          int index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem.Builder builderForValue) {
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder builderForValue) {
         if (renDuTemperatureBuilder_ == null) {
           ensureRenDuTemperatureIsMutable();
           renDuTemperature_.set(index, builderForValue.build());
@@ -5858,9 +5858,9 @@ public final class InfraredMedicalReportClass {
        *任督脉温度数据
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
        */
-      public Builder addRenDuTemperature(infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem value) {
+      public Builder addRenDuTemperature(infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps value) {
         if (renDuTemperatureBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -5878,10 +5878,10 @@ public final class InfraredMedicalReportClass {
        *任督脉温度数据
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
        */
       public Builder addRenDuTemperature(
-          int index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem value) {
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps value) {
         if (renDuTemperatureBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -5899,10 +5899,10 @@ public final class InfraredMedicalReportClass {
        *任督脉温度数据
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
        */
       public Builder addRenDuTemperature(
-          infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem.Builder builderForValue) {
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder builderForValue) {
         if (renDuTemperatureBuilder_ == null) {
           ensureRenDuTemperatureIsMutable();
           renDuTemperature_.add(builderForValue.build());
@@ -5917,10 +5917,10 @@ public final class InfraredMedicalReportClass {
        *任督脉温度数据
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
        */
       public Builder addRenDuTemperature(
-          int index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem.Builder builderForValue) {
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder builderForValue) {
         if (renDuTemperatureBuilder_ == null) {
           ensureRenDuTemperatureIsMutable();
           renDuTemperature_.add(index, builderForValue.build());
@@ -5935,10 +5935,10 @@ public final class InfraredMedicalReportClass {
        *任督脉温度数据
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
        */
       public Builder addAllRenDuTemperature(
-          java.lang.Iterable<? extends infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem> values) {
+          java.lang.Iterable<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> values) {
         if (renDuTemperatureBuilder_ == null) {
           ensureRenDuTemperatureIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -5954,7 +5954,7 @@ public final class InfraredMedicalReportClass {
        *任督脉温度数据
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
        */
       public Builder clearRenDuTemperature() {
         if (renDuTemperatureBuilder_ == null) {
@@ -5971,7 +5971,7 @@ public final class InfraredMedicalReportClass {
        *任督脉温度数据
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
        */
       public Builder removeRenDuTemperature(int index) {
         if (renDuTemperatureBuilder_ == null) {
@@ -5988,9 +5988,9 @@ public final class InfraredMedicalReportClass {
        *任督脉温度数据
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem.Builder getRenDuTemperatureBuilder(
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder getRenDuTemperatureBuilder(
           int index) {
         return getRenDuTemperatureFieldBuilder().getBuilder(index);
       }
@@ -5999,9 +5999,9 @@ public final class InfraredMedicalReportClass {
        *任督脉温度数据
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItemOrBuilder getRenDuTemperatureOrBuilder(
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder getRenDuTemperatureOrBuilder(
           int index) {
         if (renDuTemperatureBuilder_ == null) {
           return renDuTemperature_.get(index);  } else {
@@ -6013,9 +6013,9 @@ public final class InfraredMedicalReportClass {
        *任督脉温度数据
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
        */
-      public java.util.List<? extends infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItemOrBuilder> 
+      public java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder> 
            getRenDuTemperatureOrBuilderList() {
         if (renDuTemperatureBuilder_ != null) {
           return renDuTemperatureBuilder_.getMessageOrBuilderList();
@@ -6028,41 +6028,41 @@ public final class InfraredMedicalReportClass {
        *任督脉温度数据
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem.Builder addRenDuTemperatureBuilder() {
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder addRenDuTemperatureBuilder() {
         return getRenDuTemperatureFieldBuilder().addBuilder(
-            infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem.getDefaultInstance());
+            infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.getDefaultInstance());
       }
       /**
        * <pre>
        *任督脉温度数据
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem.Builder addRenDuTemperatureBuilder(
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder addRenDuTemperatureBuilder(
           int index) {
         return getRenDuTemperatureFieldBuilder().addBuilder(
-            index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem.getDefaultInstance());
+            index, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.getDefaultInstance());
       }
       /**
        * <pre>
        *任督脉温度数据
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;</code>
+       * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
        */
-      public java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem.Builder> 
+      public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder> 
            getRenDuTemperatureBuilderList() {
         return getRenDuTemperatureFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem.Builder, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItemOrBuilder> 
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder> 
           getRenDuTemperatureFieldBuilder() {
         if (renDuTemperatureBuilder_ == null) {
           renDuTemperatureBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItem.Builder, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.RenDuTemperatureListItemOrBuilder>(
+              infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder>(
                   renDuTemperature_,
                   ((bitField0_ & 0x00008000) != 0),
                   getParentForChildren(),
@@ -6072,26 +6072,26 @@ public final class InfraredMedicalReportClass {
         return renDuTemperatureBuilder_;
       }
 
-      private java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem> symptonList_ =
+      private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome> symptonList_ =
         java.util.Collections.emptyList();
       private void ensureSymptonListIsMutable() {
         if (!((bitField0_ & 0x00010000) != 0)) {
-          symptonList_ = new java.util.ArrayList<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem>(symptonList_);
+          symptonList_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome>(symptonList_);
           bitField0_ |= 0x00010000;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem.Builder, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItemOrBuilder> symptonListBuilder_;
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome, infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder> symptonListBuilder_;
 
       /**
        * <pre>
        *红外检查中医提示
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+       * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
        */
-      public java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem> getSymptonListList() {
+      public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome> getSymptonListList() {
         if (symptonListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(symptonList_);
         } else {
@@ -6103,7 +6103,7 @@ public final class InfraredMedicalReportClass {
        *红外检查中医提示
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+       * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
        */
       public int getSymptonListCount() {
         if (symptonListBuilder_ == null) {
@@ -6117,9 +6117,9 @@ public final class InfraredMedicalReportClass {
        *红外检查中医提示
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+       * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem getSymptonList(int index) {
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome getSymptonList(int index) {
         if (symptonListBuilder_ == null) {
           return symptonList_.get(index);
         } else {
@@ -6131,10 +6131,10 @@ public final class InfraredMedicalReportClass {
        *红外检查中医提示
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+       * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
        */
       public Builder setSymptonList(
-          int index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem value) {
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome value) {
         if (symptonListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -6152,10 +6152,10 @@ public final class InfraredMedicalReportClass {
        *红外检查中医提示
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+       * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
        */
       public Builder setSymptonList(
-          int index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem.Builder builderForValue) {
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder builderForValue) {
         if (symptonListBuilder_ == null) {
           ensureSymptonListIsMutable();
           symptonList_.set(index, builderForValue.build());
@@ -6170,9 +6170,9 @@ public final class InfraredMedicalReportClass {
        *红外检查中医提示
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+       * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
        */
-      public Builder addSymptonList(infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem value) {
+      public Builder addSymptonList(infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome value) {
         if (symptonListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -6190,10 +6190,10 @@ public final class InfraredMedicalReportClass {
        *红外检查中医提示
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+       * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
        */
       public Builder addSymptonList(
-          int index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem value) {
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome value) {
         if (symptonListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -6211,10 +6211,10 @@ public final class InfraredMedicalReportClass {
        *红外检查中医提示
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+       * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
        */
       public Builder addSymptonList(
-          infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem.Builder builderForValue) {
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder builderForValue) {
         if (symptonListBuilder_ == null) {
           ensureSymptonListIsMutable();
           symptonList_.add(builderForValue.build());
@@ -6229,10 +6229,10 @@ public final class InfraredMedicalReportClass {
        *红外检查中医提示
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+       * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
        */
       public Builder addSymptonList(
-          int index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem.Builder builderForValue) {
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder builderForValue) {
         if (symptonListBuilder_ == null) {
           ensureSymptonListIsMutable();
           symptonList_.add(index, builderForValue.build());
@@ -6247,10 +6247,10 @@ public final class InfraredMedicalReportClass {
        *红外检查中医提示
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+       * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
        */
       public Builder addAllSymptonList(
-          java.lang.Iterable<? extends infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem> values) {
+          java.lang.Iterable<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome> values) {
         if (symptonListBuilder_ == null) {
           ensureSymptonListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -6266,7 +6266,7 @@ public final class InfraredMedicalReportClass {
        *红外检查中医提示
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+       * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
        */
       public Builder clearSymptonList() {
         if (symptonListBuilder_ == null) {
@@ -6283,7 +6283,7 @@ public final class InfraredMedicalReportClass {
        *红外检查中医提示
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+       * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
        */
       public Builder removeSymptonList(int index) {
         if (symptonListBuilder_ == null) {
@@ -6300,9 +6300,9 @@ public final class InfraredMedicalReportClass {
        *红外检查中医提示
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+       * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem.Builder getSymptonListBuilder(
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder getSymptonListBuilder(
           int index) {
         return getSymptonListFieldBuilder().getBuilder(index);
       }
@@ -6311,9 +6311,9 @@ public final class InfraredMedicalReportClass {
        *红外检查中医提示
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+       * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItemOrBuilder getSymptonListOrBuilder(
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder getSymptonListOrBuilder(
           int index) {
         if (symptonListBuilder_ == null) {
           return symptonList_.get(index);  } else {
@@ -6325,9 +6325,9 @@ public final class InfraredMedicalReportClass {
        *红外检查中医提示
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+       * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
        */
-      public java.util.List<? extends infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItemOrBuilder> 
+      public java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder> 
            getSymptonListOrBuilderList() {
         if (symptonListBuilder_ != null) {
           return symptonListBuilder_.getMessageOrBuilderList();
@@ -6340,41 +6340,41 @@ public final class InfraredMedicalReportClass {
        *红外检查中医提示
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+       * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem.Builder addSymptonListBuilder() {
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder addSymptonListBuilder() {
         return getSymptonListFieldBuilder().addBuilder(
-            infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem.getDefaultInstance());
+            infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.getDefaultInstance());
       }
       /**
        * <pre>
        *红外检查中医提示
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+       * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem.Builder addSymptonListBuilder(
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder addSymptonListBuilder(
           int index) {
         return getSymptonListFieldBuilder().addBuilder(
-            index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem.getDefaultInstance());
+            index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.getDefaultInstance());
       }
       /**
        * <pre>
        *红外检查中医提示
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.SymptonListItem sympton_list = 17;</code>
+       * <code>repeated .infrared_v2_algorithm.Syndrome sympton_list = 17;</code>
        */
-      public java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem.Builder> 
+      public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder> 
            getSymptonListBuilderList() {
         return getSymptonListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem.Builder, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItemOrBuilder> 
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome, infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder> 
           getSymptonListFieldBuilder() {
         if (symptonListBuilder_ == null) {
           symptonListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItem.Builder, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.SymptonListItemOrBuilder>(
+              infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome, infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder>(
                   symptonList_,
                   ((bitField0_ & 0x00010000) != 0),
                   getParentForChildren(),
@@ -6384,26 +6384,26 @@ public final class InfraredMedicalReportClass {
         return symptonListBuilder_;
       }
 
-      private java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem> constitution_ =
+      private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution> constitution_ =
         java.util.Collections.emptyList();
       private void ensureConstitutionIsMutable() {
         if (!((bitField0_ & 0x00020000) != 0)) {
-          constitution_ = new java.util.ArrayList<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem>(constitution_);
+          constitution_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution>(constitution_);
           bitField0_ |= 0x00020000;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem.Builder, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItemOrBuilder> constitutionBuilder_;
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder> constitutionBuilder_;
 
       /**
        * <pre>
        *体质信息集合
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
        */
-      public java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem> getConstitutionList() {
+      public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution> getConstitutionList() {
         if (constitutionBuilder_ == null) {
           return java.util.Collections.unmodifiableList(constitution_);
         } else {
@@ -6415,7 +6415,7 @@ public final class InfraredMedicalReportClass {
        *体质信息集合
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
        */
       public int getConstitutionCount() {
         if (constitutionBuilder_ == null) {
@@ -6429,9 +6429,9 @@ public final class InfraredMedicalReportClass {
        *体质信息集合
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem getConstitution(int index) {
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution getConstitution(int index) {
         if (constitutionBuilder_ == null) {
           return constitution_.get(index);
         } else {
@@ -6443,10 +6443,10 @@ public final class InfraredMedicalReportClass {
        *体质信息集合
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
        */
       public Builder setConstitution(
-          int index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem value) {
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution value) {
         if (constitutionBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -6464,10 +6464,10 @@ public final class InfraredMedicalReportClass {
        *体质信息集合
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
        */
       public Builder setConstitution(
-          int index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem.Builder builderForValue) {
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder builderForValue) {
         if (constitutionBuilder_ == null) {
           ensureConstitutionIsMutable();
           constitution_.set(index, builderForValue.build());
@@ -6482,9 +6482,9 @@ public final class InfraredMedicalReportClass {
        *体质信息集合
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
        */
-      public Builder addConstitution(infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem value) {
+      public Builder addConstitution(infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution value) {
         if (constitutionBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -6502,10 +6502,10 @@ public final class InfraredMedicalReportClass {
        *体质信息集合
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
        */
       public Builder addConstitution(
-          int index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem value) {
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution value) {
         if (constitutionBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -6523,10 +6523,10 @@ public final class InfraredMedicalReportClass {
        *体质信息集合
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
        */
       public Builder addConstitution(
-          infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem.Builder builderForValue) {
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder builderForValue) {
         if (constitutionBuilder_ == null) {
           ensureConstitutionIsMutable();
           constitution_.add(builderForValue.build());
@@ -6541,10 +6541,10 @@ public final class InfraredMedicalReportClass {
        *体质信息集合
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
        */
       public Builder addConstitution(
-          int index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem.Builder builderForValue) {
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder builderForValue) {
         if (constitutionBuilder_ == null) {
           ensureConstitutionIsMutable();
           constitution_.add(index, builderForValue.build());
@@ -6559,10 +6559,10 @@ public final class InfraredMedicalReportClass {
        *体质信息集合
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
        */
       public Builder addAllConstitution(
-          java.lang.Iterable<? extends infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem> values) {
+          java.lang.Iterable<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution> values) {
         if (constitutionBuilder_ == null) {
           ensureConstitutionIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -6578,7 +6578,7 @@ public final class InfraredMedicalReportClass {
        *体质信息集合
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
        */
       public Builder clearConstitution() {
         if (constitutionBuilder_ == null) {
@@ -6595,7 +6595,7 @@ public final class InfraredMedicalReportClass {
        *体质信息集合
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
        */
       public Builder removeConstitution(int index) {
         if (constitutionBuilder_ == null) {
@@ -6612,9 +6612,9 @@ public final class InfraredMedicalReportClass {
        *体质信息集合
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem.Builder getConstitutionBuilder(
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder getConstitutionBuilder(
           int index) {
         return getConstitutionFieldBuilder().getBuilder(index);
       }
@@ -6623,9 +6623,9 @@ public final class InfraredMedicalReportClass {
        *体质信息集合
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItemOrBuilder getConstitutionOrBuilder(
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder getConstitutionOrBuilder(
           int index) {
         if (constitutionBuilder_ == null) {
           return constitution_.get(index);  } else {
@@ -6637,9 +6637,9 @@ public final class InfraredMedicalReportClass {
        *体质信息集合
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
        */
-      public java.util.List<? extends infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItemOrBuilder> 
+      public java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder> 
            getConstitutionOrBuilderList() {
         if (constitutionBuilder_ != null) {
           return constitutionBuilder_.getMessageOrBuilderList();
@@ -6652,41 +6652,41 @@ public final class InfraredMedicalReportClass {
        *体质信息集合
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem.Builder addConstitutionBuilder() {
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder addConstitutionBuilder() {
         return getConstitutionFieldBuilder().addBuilder(
-            infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem.getDefaultInstance());
+            infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.getDefaultInstance());
       }
       /**
        * <pre>
        *体质信息集合
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
        */
-      public infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem.Builder addConstitutionBuilder(
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder addConstitutionBuilder(
           int index) {
         return getConstitutionFieldBuilder().addBuilder(
-            index, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem.getDefaultInstance());
+            index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.getDefaultInstance());
       }
       /**
        * <pre>
        *体质信息集合
        * </pre>
        *
-       * <code>repeated .infrared_fusion_algorithm.ConstitutionItem constitution = 18;</code>
+       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
        */
-      public java.util.List<infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem.Builder> 
+      public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder> 
            getConstitutionBuilderList() {
         return getConstitutionFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem.Builder, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItemOrBuilder> 
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder> 
           getConstitutionFieldBuilder() {
         if (constitutionBuilder_ == null) {
           constitutionBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItem.Builder, infrared_fusion_algorithm.InfraredFusionAlgorithmClass.ConstitutionItemOrBuilder>(
+              infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder>(
                   constitution_,
                   ((bitField0_ & 0x00020000) != 0),
                   getParentForChildren(),
@@ -6786,43 +6786,41 @@ public final class InfraredMedicalReportClass {
       "\n!data/TInfraredMedicalReport.proto\022\014dat" +
       "a.medical\032\034google/api/annotations.proto\032" +
       "\031data/TInfraredCheck.proto\032.algo/western" +
-      "_algorithm/western_algorithm.proto\032>algo" +
-      "/infrared_fusion_algorithm/infrared_fusi" +
-      "on_algorithm.proto\"\036\n\nGetRequest\022\020\n\010chec" +
-      "k_id\030\001 \001(\t\"\256\001\n\013GetResponse\0223\n\006report\030\001 \001" +
-      "(\0132#.data.medical.InfraredMedicalReport\022" +
-      "1\n\014check_record\030\002 \001(\0132\033.data.medical.Che" +
-      "ckRecordVo\0227\n\ncheck_info\030\003 \003(\0132#.data.me" +
-      "dical.InfraredCheckResponse\"\225\005\n\025Infrared" +
-      "MedicalReport\022\n\n\002id\030\001 \001(\003\022\021\n\treport_id\030\002" +
-      " \001(\t\022\020\n\010check_id\030\003 \001(\t\022\023\n\013report_time\030\004 " +
-      "\001(\t\022\021\n\tdoctor_id\030\005 \001(\t\022\023\n\013doctor_name\030\006 " +
-      "\001(\t\022\030\n\020last_update_time\030\007 \001(\t\022\036\n\026report_" +
-      "recommendations\030\010 \001(\t\022\022\n\npatient_id\030\t \001(" +
-      "\t\022\024\n\014patient_name\030\n \001(\t\022\023\n\013patient_age\030\013" +
-      " \001(\003\022\023\n\013patient_sex\030\014 \001(\003\0224\n\ncheck_list\030" +
-      "\r \001(\0132 .western_algorithm.CheckListItem\022" +
-      ":\n\rpositive_list\030\016 \001(\0132#.western_algorit" +
-      "hm.PositiveListItem\0228\n\010hb_temps\030\017 \003(\0132&." +
-      "infrared_fusion_algorithm.HbTempsItem\022O\n" +
-      "\022ren_du_temperature\030\020 \003(\01323.infrared_fus" +
-      "ion_algorithm.RenDuTemperatureListItem\022@" +
-      "\n\014sympton_list\030\021 \003(\0132*.infrared_fusion_a" +
-      "lgorithm.SymptonListItem\022A\n\014constitution" +
-      "\030\022 \003(\0132+.infrared_fusion_algorithm.Const" +
-      "itutionItem2\203\003\n\034InfraredMedicalReportSer" +
-      "vice\022_\n\003Get\022\030.data.medical.GetRequest\032\031." +
-      "data.medical.GetResponse\"#\202\323\344\223\002\035\022\033/v1/in" +
-      "frared/medical/report\022z\n\006Create\022#.data.m" +
-      "edical.InfraredMedicalReport\032#.data.medi" +
-      "cal.InfraredMedicalReport\"&\202\323\344\223\002 \"\033/v1/i" +
-      "nfrared/medical/report:\001*\022\205\001\n\006Update\022#.d" +
-      "ata.medical.InfraredMedicalReport\032#.data" +
-      ".medical.InfraredMedicalReport\"1\202\323\344\223\002+\"&" +
-      "/v1/infrared/medical/report/{check_id}:\001" +
-      "*BR\n\014data.medicalB\032InfraredMedicalReport" +
-      "ClassZ&gitlab.yzygs.com/physician/idl/go" +
-      "/datab\006proto3"
+      "_algorithm/western_algorithm.proto\0326algo" +
+      "/infrared_v2_algorithm/infrared_v2_algor" +
+      "ithm.proto\"\036\n\nGetRequest\022\020\n\010check_id\030\001 \001" +
+      "(\t\"\256\001\n\013GetResponse\0223\n\006report\030\001 \001(\0132#.dat" +
+      "a.medical.InfraredMedicalReport\0221\n\014check" +
+      "_record\030\002 \001(\0132\033.data.medical.CheckRecord" +
+      "Vo\0227\n\ncheck_info\030\003 \003(\0132#.data.medical.In" +
+      "fraredCheckResponse\"\345\004\n\025InfraredMedicalR" +
+      "eport\022\n\n\002id\030\001 \001(\003\022\021\n\treport_id\030\002 \001(\t\022\020\n\010" +
+      "check_id\030\003 \001(\t\022\023\n\013report_time\030\004 \001(\t\022\021\n\td" +
+      "octor_id\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001(\t\022\030\n\020l" +
+      "ast_update_time\030\007 \001(\t\022\036\n\026report_recommen" +
+      "dations\030\010 \001(\t\022\022\n\npatient_id\030\t \001(\t\022\024\n\014pat" +
+      "ient_name\030\n \001(\t\022\023\n\013patient_age\030\013 \001(\003\022\023\n\013" +
+      "patient_sex\030\014 \001(\003\0224\n\ncheck_list\030\r \001(\0132 ." +
+      "western_algorithm.CheckListItem\022:\n\rposit" +
+      "ive_list\030\016 \001(\0132#.western_algorithm.Posit" +
+      "iveListItem\0220\n\010hb_temps\030\017 \003(\0132\036.infrared" +
+      "_v2_algorithm.HbTemps\022:\n\022ren_du_temperat" +
+      "ure\030\020 \003(\0132\036.infrared_v2_algorithm.HbTemp" +
+      "s\0225\n\014sympton_list\030\021 \003(\0132\037.infrared_v2_al" +
+      "gorithm.Syndrome\0229\n\014constitution\030\022 \003(\0132#" +
+      ".infrared_v2_algorithm.Constitution2\203\003\n\034" +
+      "InfraredMedicalReportService\022_\n\003Get\022\030.da" +
+      "ta.medical.GetRequest\032\031.data.medical.Get" +
+      "Response\"#\202\323\344\223\002\035\022\033/v1/infrared/medical/r" +
+      "eport\022z\n\006Create\022#.data.medical.InfraredM" +
+      "edicalReport\032#.data.medical.InfraredMedi" +
+      "calReport\"&\202\323\344\223\002 \"\033/v1/infrared/medical/" +
+      "report:\001*\022\205\001\n\006Update\022#.data.medical.Infr" +
+      "aredMedicalReport\032#.data.medical.Infrare" +
+      "dMedicalReport\"1\202\323\344\223\002+\"&/v1/infrared/med" +
+      "ical/report/{check_id}:\001*BR\n\014data.medica" +
+      "lB\032InfraredMedicalReportClassZ&gitlab.yz" +
+      "ygs.com/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6830,7 +6828,7 @@ public final class InfraredMedicalReportClass {
           com.google.api.AnnotationsProto.getDescriptor(),
           data.medical.InfraredCheck.getDescriptor(),
           western_algorithm.WesternAlgorithmClass.getDescriptor(),
-          infrared_fusion_algorithm.InfraredFusionAlgorithmClass.getDescriptor(),
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.getDescriptor(),
         });
     internal_static_data_medical_GetRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -6858,7 +6856,7 @@ public final class InfraredMedicalReportClass {
     com.google.api.AnnotationsProto.getDescriptor();
     data.medical.InfraredCheck.getDescriptor();
     western_algorithm.WesternAlgorithmClass.getDescriptor();
-    infrared_fusion_algorithm.InfraredFusionAlgorithmClass.getDescriptor();
+    infrared_v2_algorithm.InfraredV2AlgorithmClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

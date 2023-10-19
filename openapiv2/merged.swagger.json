@@ -10836,6 +10836,122 @@
 			},
 			"type": "object"
 		},
+		"infrared_v2_algorithmConstitution": {
+			"properties": {
+				"GB_code": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"score": {
+					"format": "double",
+					"type": "number"
+				}
+			},
+			"type": "object"
+		},
+		"infrared_v2_algorithmHbTemps": {
+			"properties": {
+				"name": {
+					"title": "脏腑区域名称",
+					"type": "string"
+				},
+				"temp": {
+					"$ref": "#/definitions/infrared_v2_algorithmHbTempsTemp",
+					"title": "脏腑区域温度"
+				}
+			},
+			"type": "object"
+		},
+		"infrared_v2_algorithmHbTempsTemp": {
+			"properties": {
+				"avg": {
+					"format": "double",
+					"title": "脏腑区域温度平均值",
+					"type": "number"
+				},
+				"delta": {
+					"format": "double",
+					"title": "脏腑区域温度△T",
+					"type": "number"
+				},
+				"max": {
+					"format": "double",
+					"title": "脏腑区域温度最大值",
+					"type": "number"
+				},
+				"min": {
+					"format": "double",
+					"title": "脏腑区域温度最小值",
+					"type": "number"
+				}
+			},
+			"type": "object"
+		},
+		"infrared_v2_algorithmSyndrome": {
+			"properties": {
+				"GB_Code": {
+					"type": "string"
+				},
+				"content": {
+					"items": {
+						"$ref": "#/definitions/infrared_v2_algorithmSyndromeContent",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"name": {
+					"type": "string"
+				},
+				"severity_score": {
+					"format": "double",
+					"title": "体质得分",
+					"type": "number"
+				}
+			},
+			"type": "object"
+		},
+		"infrared_v2_algorithmSyndromeContent": {
+			"properties": {
+				"img_type": {
+					"title": "图片类型（体位）",
+					"type": "string"
+				},
+				"location": {
+					"$ref": "#/definitions/infrared_v2_algorithmSyndromeContentLocation",
+					"title": "坐标信息"
+				},
+				"mask_code": {
+					"title": "图片所在mask编码",
+					"type": "string"
+				},
+				"res": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"infrared_v2_algorithmSyndromeContentLocation": {
+			"properties": {
+				"region_label": {
+					"title": "区域字典编码",
+					"type": "string"
+				},
+				"region_location": {
+					"items": {
+						"type": "string"
+					},
+					"title": "index0为x轴 1为y轴",
+					"type": "array"
+				},
+				"region_name": {
+					"title": "区域名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"inspection_itemInspectionItem": {
 			"properties": {
 				"create_time": {

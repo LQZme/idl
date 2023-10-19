@@ -8,7 +8,7 @@ option java_outer_classname = "InfraredMedicalReportClass";
 import "google/api/annotations.proto";
 import "data/TInfraredCheck.proto";
 import "algo/western_algorithm/western_algorithm.proto";
-import "algo/infrared_fusion_algorithm/infrared_fusion_algorithm.proto";
+import "algo/infrared_v2_algorithm/infrared_v2_algorithm.proto";
 
 service InfraredMedicalReportService {
   // 根据check id获取红外医疗报告
@@ -63,10 +63,10 @@ message InfraredMedicalReport{
   western_algorithm.PositiveListItem positive_list = 14;//结果提示
 
   //中医脏腑经络分区温度
-  repeated infrared_fusion_algorithm.HbTempsItem hb_temps = 15;//脏腑区域温度数组
-  repeated infrared_fusion_algorithm.RenDuTemperatureListItem ren_du_temperature = 16;//任督脉温度数据
+  repeated infrared_v2_algorithm.HbTemps hb_temps = 15;//脏腑区域温度数组
+  repeated infrared_v2_algorithm.HbTemps ren_du_temperature = 16;//任督脉温度数据
 
   //红外检查中医提示
-  repeated infrared_fusion_algorithm.SymptonListItem sympton_list = 17;//证候实体
-  repeated infrared_fusion_algorithm.ConstitutionItem constitution = 18;//体质信息集合
+  repeated infrared_v2_algorithm.Syndrome sympton_list = 17;//证候实体
+  repeated infrared_v2_algorithm.Constitution constitution = 18;//体质信息集合
 }
