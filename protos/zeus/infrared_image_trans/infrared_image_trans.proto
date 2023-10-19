@@ -34,6 +34,8 @@ message TransOneResponse{
   int64 imageHeight = 7;//图像高度px
   repeated ribbonRGBItem ribbonRGB = 8;//条带rgb
   repeated int32 ribbonHuiDu = 9;//条带灰度
+  int32 startWin = 10;//起始温度
+  int32 widthWin = 11;//默认温宽
 }
 
 message ribbonRGBItem {
