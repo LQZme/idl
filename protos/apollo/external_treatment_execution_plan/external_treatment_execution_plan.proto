@@ -63,16 +63,10 @@ message ExternalTreatmentOrderExecRecord {
 }
 
 message CreateRequest {
-  string name = 3; // 姓名
-  int64 gender = 4; // 1男 2女
-  int64 age = 5; // 年龄
-  string phone = 6; // 手机号
-  string diagnosis = 7; // 诊断（取自病历的中医诊断）
-  repeated int64 implement_ids = 8; // 该订单下的项目列表
-  string doctor = 9; // 开方医生
-  string order_no = 10; // 订单编号（his）
-  string medical_advice_time = 11; // 医嘱开立时间
-  string remark = 12; // 备注（取自问诊病历外治医嘱）
+  string patient_id = 1; // 患者id 患者表中的patient_id字段
+  string outpatient_no = 2; // 门诊流水号
+  repeated int64 implement_ids = 3; // 该订单下的项目列表
+  string order_no = 4; // 订单编号（his）
 }
 
 message GetRequest {
