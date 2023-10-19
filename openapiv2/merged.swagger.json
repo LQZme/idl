@@ -9218,24 +9218,6 @@
 		},
 		"external_treatment_execution_planCreateRequest": {
 			"properties": {
-				"age": {
-					"format": "int64",
-					"title": "年龄",
-					"type": "string"
-				},
-				"diagnosis": {
-					"title": "诊断（取自病历的中医诊断）",
-					"type": "string"
-				},
-				"doctor": {
-					"title": "开方医生",
-					"type": "string"
-				},
-				"gender": {
-					"format": "int64",
-					"title": "1男 2女",
-					"type": "string"
-				},
 				"implement_ids": {
 					"items": {
 						"format": "int64",
@@ -9244,24 +9226,16 @@
 					"title": "该订单下的项目列表",
 					"type": "array"
 				},
-				"medical_advice_time": {
-					"title": "医嘱开立时间",
-					"type": "string"
-				},
-				"name": {
-					"title": "姓名",
-					"type": "string"
-				},
 				"order_no": {
 					"title": "订单编号（his）",
 					"type": "string"
 				},
-				"phone": {
-					"title": "手机号",
+				"outpatient_no": {
+					"title": "门诊流水号",
 					"type": "string"
 				},
-				"remark": {
-					"title": "备注（取自问诊病历外治医嘱）",
+				"patient_id": {
+					"title": "患者id 患者表中的patient_id字段",
 					"type": "string"
 				}
 			},

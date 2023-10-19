@@ -398,27 +398,13 @@
     "external_treatment_execution_planCreateRequest": {
       "type": "object",
       "properties": {
-        "name": {
+        "patient_id": {
           "type": "string",
-          "title": "姓名"
+          "title": "患者id 患者表中的patient_id字段"
         },
-        "gender": {
+        "outpatient_no": {
           "type": "string",
-          "format": "int64",
-          "title": "1男 2女"
-        },
-        "age": {
-          "type": "string",
-          "format": "int64",
-          "title": "年龄"
-        },
-        "phone": {
-          "type": "string",
-          "title": "手机号"
-        },
-        "diagnosis": {
-          "type": "string",
-          "title": "诊断（取自病历的中医诊断）"
+          "title": "门诊流水号"
         },
         "implement_ids": {
           "type": "array",
@@ -428,21 +414,9 @@
           },
           "title": "该订单下的项目列表"
         },
-        "doctor": {
-          "type": "string",
-          "title": "开方医生"
-        },
         "order_no": {
           "type": "string",
           "title": "订单编号（his）"
-        },
-        "medical_advice_time": {
-          "type": "string",
-          "title": "医嘱开立时间"
-        },
-        "remark": {
-          "type": "string",
-          "title": "备注（取自问诊病历外治医嘱）"
         }
       }
     },

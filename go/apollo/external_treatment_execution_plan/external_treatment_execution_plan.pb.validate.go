@@ -322,23 +322,11 @@ func (m *CreateRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Name
+	// no validation rules for PatientId
 
-	// no validation rules for Gender
-
-	// no validation rules for Age
-
-	// no validation rules for Phone
-
-	// no validation rules for Diagnosis
-
-	// no validation rules for Doctor
+	// no validation rules for OutpatientNo
 
 	// no validation rules for OrderNo
-
-	// no validation rules for MedicalAdviceTime
-
-	// no validation rules for Remark
 
 	if len(errors) > 0 {
 		return CreateRequestMultiError(errors)
