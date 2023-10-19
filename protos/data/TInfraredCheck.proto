@@ -162,6 +162,15 @@ message InfraredCheckResponse {
   string acquisitionTime = 13;
   //环境参数数据
   repeated EnvironParamRequest environParams = 14;
+
+  //温度最大值
+  optional float temMax = 16;
+  //温度最小值
+  optional float temMin = 17;
+  // 灰度最大值
+  optional int32 grayMax = 18;
+  //灰度最小值
+  optional int32 grayMin = 19;
 }
 
 message ListInfraredCheckResponse {
