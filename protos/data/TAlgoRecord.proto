@@ -37,24 +37,18 @@ service AlgoRecordService {
     };
   };
 
-
-//  // 接收头面2.0算法推送数据
-//  rpc ReceiveFaceV2TAlgoRecord(ReceiveTAlgoRecordRequest) returns (ReceiveTAlgoRecordResponse) {
-//    option (google.api.http) = {
-//      post: "/v1/algo/record/receive/face/v2"
-//      body: "*"
-//    };
-//  };
-//
-//  // 接收全身2.0算法推送数据
-//  rpc ReceiveBodyV2TAlgoRecord(ReceiveTAlgoRecordRequest) returns (ReceiveTAlgoRecordResponse) {
-//    option (google.api.http) = {
-//      post: "/v1/algo/record/receive/body/v2"
-//      body: "*"
-//    };
-//  };
+  // 订阅算法请求完成
+  rpc subAlgoReceiveFinish (AlgoReceiveFinishRequest) returns (stream AlgoReceiveFinishResponse) {};
 }
 
+message AlgoReceiveFinishRequest {
+  string thirdId = 1;
+}
+message AlgoReceiveFinishResponse {
+  string checkId = 1;
+  string algoVersion = 2;
+
+}
 message TAlgoRecord {
   //主键id
   int64 id = 1;
