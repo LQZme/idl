@@ -861,6 +861,22 @@ func (m *InfraredVoResponse) validate(all bool) error {
 
 	}
 
+	if m.TemMax != nil {
+		// no validation rules for TemMax
+	}
+
+	if m.TemMin != nil {
+		// no validation rules for TemMin
+	}
+
+	if m.GrayMax != nil {
+		// no validation rules for GrayMax
+	}
+
+	if m.GrayMin != nil {
+		// no validation rules for GrayMin
+	}
+
 	if len(errors) > 0 {
 		return InfraredVoResponseMultiError(errors)
 	}
