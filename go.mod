@@ -1,6 +1,6 @@
 module gitlab.yzygs.com/physician/idl
 
-go 1.20
+go 1.21
 
 require (
 	github.com/envoyproxy/protoc-gen-validate v0.10.1
