@@ -65,7 +65,7 @@ message TTreatmentRecord {
   //病房号
   string wardNumber = 7;
   //病床号
-  string bedNumber = 8;
+  int32 bedNumber = 8;
   //患者id
   string patientId = 9;
   //患者姓名

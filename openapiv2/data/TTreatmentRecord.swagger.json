@@ -242,7 +242,8 @@
           "title": "病房号"
         },
         "bedNumber": {
-          "type": "string",
+          "type": "integer",
+          "format": "int32",
           "title": "病床号"
         },
         "patientId": {
