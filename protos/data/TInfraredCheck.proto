@@ -67,12 +67,12 @@ message CreateTInfraredCheckRequest {
   CheckRecordVo checkRecordVo = 15;
 
   //温度最大值
-  optional int32 temMax = 16;
-  //温度最大值
-  optional int32 temMin = 17;
+  optional float temMax = 16;
+  //温度最小值
+  optional float temMin = 17;
   // 灰度最大值
   optional int32 grayMax = 18;
-  //灰度最大值
+  //灰度最小值
   optional int32 grayMin = 19;
 }
 
