@@ -215,6 +215,7 @@ message InfraredVoResponse {
     optional float grayMax = 18;
     //灰度最大值
     optional float grayMin = 19;
+
 }
 
 // 检查记录信息
