@@ -866,7 +866,7 @@ public final class InfraredCheck {
      *温度最大值
      * </pre>
      *
-     * <code>optional int32 temMax = 16;</code>
+     * <code>optional float temMax = 16;</code>
      * @return Whether the temMax field is set.
      */
     boolean hasTemMax();
@@ -875,29 +875,29 @@ public final class InfraredCheck {
      *温度最大值
      * </pre>
      *
-     * <code>optional int32 temMax = 16;</code>
+     * <code>optional float temMax = 16;</code>
      * @return The temMax.
      */
-    int getTemMax();
+    float getTemMax();
 
     /**
      * <pre>
-     *温度最大值
+     *温度最小值
      * </pre>
      *
-     * <code>optional int32 temMin = 17;</code>
+     * <code>optional float temMin = 17;</code>
      * @return Whether the temMin field is set.
      */
     boolean hasTemMin();
     /**
      * <pre>
-     *温度最大值
+     *温度最小值
      * </pre>
      *
-     * <code>optional int32 temMin = 17;</code>
+     * <code>optional float temMin = 17;</code>
      * @return The temMin.
      */
-    int getTemMin();
+    float getTemMin();
 
     /**
      * <pre>
@@ -920,7 +920,7 @@ public final class InfraredCheck {
 
     /**
      * <pre>
-     *灰度最大值
+     *灰度最小值
      * </pre>
      *
      * <code>optional int32 grayMin = 19;</code>
@@ -929,7 +929,7 @@ public final class InfraredCheck {
     boolean hasGrayMin();
     /**
      * <pre>
-     *灰度最大值
+     *灰度最小值
      * </pre>
      *
      * <code>optional int32 grayMin = 19;</code>
@@ -1566,13 +1566,13 @@ public final class InfraredCheck {
     }
 
     public static final int TEMMAX_FIELD_NUMBER = 16;
-    private int temMax_ = 0;
+    private float temMax_ = 0F;
     /**
      * <pre>
      *温度最大值
      * </pre>
      *
-     * <code>optional int32 temMax = 16;</code>
+     * <code>optional float temMax = 16;</code>
      * @return Whether the temMax field is set.
      */
     @java.lang.Override
@@ -1584,22 +1584,22 @@ public final class InfraredCheck {
      *温度最大值
      * </pre>
      *
-     * <code>optional int32 temMax = 16;</code>
+     * <code>optional float temMax = 16;</code>
      * @return The temMax.
      */
     @java.lang.Override
-    public int getTemMax() {
+    public float getTemMax() {
       return temMax_;
     }
 
     public static final int TEMMIN_FIELD_NUMBER = 17;
-    private int temMin_ = 0;
+    private float temMin_ = 0F;
     /**
      * <pre>
-     *温度最大值
+     *温度最小值
      * </pre>
      *
-     * <code>optional int32 temMin = 17;</code>
+     * <code>optional float temMin = 17;</code>
      * @return Whether the temMin field is set.
      */
     @java.lang.Override
@@ -1608,14 +1608,14 @@ public final class InfraredCheck {
     }
     /**
      * <pre>
-     *温度最大值
+     *温度最小值
      * </pre>
      *
-     * <code>optional int32 temMin = 17;</code>
+     * <code>optional float temMin = 17;</code>
      * @return The temMin.
      */
     @java.lang.Override
-    public int getTemMin() {
+    public float getTemMin() {
       return temMin_;
     }
 
@@ -1650,7 +1650,7 @@ public final class InfraredCheck {
     private int grayMin_ = 0;
     /**
      * <pre>
-     *灰度最大值
+     *灰度最小值
      * </pre>
      *
      * <code>optional int32 grayMin = 19;</code>
@@ -1662,7 +1662,7 @@ public final class InfraredCheck {
     }
     /**
      * <pre>
-     *灰度最大值
+     *灰度最小值
      * </pre>
      *
      * <code>optional int32 grayMin = 19;</code>
@@ -1733,10 +1733,10 @@ public final class InfraredCheck {
         output.writeMessage(15, getCheckRecordVo());
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeInt32(16, temMax_);
+        output.writeFloat(16, temMax_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeInt32(17, temMin_);
+        output.writeFloat(17, temMin_);
       }
       if (((bitField0_ & 0x00000004) != 0)) {
         output.writeInt32(18, grayMax_);
@@ -1806,11 +1806,11 @@ public final class InfraredCheck {
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(16, temMax_);
+          .computeFloatSize(16, temMax_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(17, temMin_);
+          .computeFloatSize(17, temMin_);
       }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
@@ -1870,13 +1870,15 @@ public final class InfraredCheck {
       }
       if (hasTemMax() != other.hasTemMax()) return false;
       if (hasTemMax()) {
-        if (getTemMax()
-            != other.getTemMax()) return false;
+        if (java.lang.Float.floatToIntBits(getTemMax())
+            != java.lang.Float.floatToIntBits(
+                other.getTemMax())) return false;
       }
       if (hasTemMin() != other.hasTemMin()) return false;
       if (hasTemMin()) {
-        if (getTemMin()
-            != other.getTemMin()) return false;
+        if (java.lang.Float.floatToIntBits(getTemMin())
+            != java.lang.Float.floatToIntBits(
+                other.getTemMin())) return false;
       }
       if (hasGrayMax() != other.hasGrayMax()) return false;
       if (hasGrayMax()) {
@@ -1939,11 +1941,13 @@ public final class InfraredCheck {
       }
       if (hasTemMax()) {
         hash = (37 * hash) + TEMMAX_FIELD_NUMBER;
-        hash = (53 * hash) + getTemMax();
+        hash = (53 * hash) + java.lang.Float.floatToIntBits(
+            getTemMax());
       }
       if (hasTemMin()) {
         hash = (37 * hash) + TEMMIN_FIELD_NUMBER;
-        hash = (53 * hash) + getTemMin();
+        hash = (53 * hash) + java.lang.Float.floatToIntBits(
+            getTemMin());
       }
       if (hasGrayMax()) {
         hash = (37 * hash) + GRAYMAX_FIELD_NUMBER;
@@ -2109,8 +2113,8 @@ public final class InfraredCheck {
           checkRecordVoBuilder_.dispose();
           checkRecordVoBuilder_ = null;
         }
-        temMax_ = 0;
-        temMin_ = 0;
+        temMax_ = 0F;
+        temMin_ = 0F;
         grayMax_ = 0;
         grayMin_ = 0;
         return this;
@@ -2476,16 +2480,16 @@ public final class InfraredCheck {
                 bitField0_ |= 0x00004000;
                 break;
               } // case 122
-              case 128: {
-                temMax_ = input.readInt32();
+              case 133: {
+                temMax_ = input.readFloat();
                 bitField0_ |= 0x00008000;
                 break;
-              } // case 128
-              case 136: {
-                temMin_ = input.readInt32();
+              } // case 133
+              case 141: {
+                temMin_ = input.readFloat();
                 bitField0_ |= 0x00010000;
                 break;
-              } // case 136
+              } // case 141
               case 144: {
                 grayMax_ = input.readInt32();
                 bitField0_ |= 0x00020000;
@@ -3984,13 +3988,13 @@ public final class InfraredCheck {
         return checkRecordVoBuilder_;
       }
 
-      private int temMax_ ;
+      private float temMax_ ;
       /**
        * <pre>
        *温度最大值
        * </pre>
        *
-       * <code>optional int32 temMax = 16;</code>
+       * <code>optional float temMax = 16;</code>
        * @return Whether the temMax field is set.
        */
       @java.lang.Override
@@ -4002,11 +4006,11 @@ public final class InfraredCheck {
        *温度最大值
        * </pre>
        *
-       * <code>optional int32 temMax = 16;</code>
+       * <code>optional float temMax = 16;</code>
        * @return The temMax.
        */
       @java.lang.Override
-      public int getTemMax() {
+      public float getTemMax() {
         return temMax_;
       }
       /**
@@ -4014,11 +4018,11 @@ public final class InfraredCheck {
        *温度最大值
        * </pre>
        *
-       * <code>optional int32 temMax = 16;</code>
+       * <code>optional float temMax = 16;</code>
        * @param value The temMax to set.
        * @return This builder for chaining.
        */
-      public Builder setTemMax(int value) {
+      public Builder setTemMax(float value) {
 
         temMax_ = value;
         bitField0_ |= 0x00008000;
@@ -4030,23 +4034,23 @@ public final class InfraredCheck {
        *温度最大值
        * </pre>
        *
-       * <code>optional int32 temMax = 16;</code>
+       * <code>optional float temMax = 16;</code>
        * @return This builder for chaining.
        */
       public Builder clearTemMax() {
         bitField0_ = (bitField0_ & ~0x00008000);
-        temMax_ = 0;
+        temMax_ = 0F;
         onChanged();
         return this;
       }
 
-      private int temMin_ ;
+      private float temMin_ ;
       /**
        * <pre>
-       *温度最大值
+       *温度最小值
        * </pre>
        *
-       * <code>optional int32 temMin = 17;</code>
+       * <code>optional float temMin = 17;</code>
        * @return Whether the temMin field is set.
        */
       @java.lang.Override
@@ -4055,26 +4059,26 @@ public final class InfraredCheck {
       }
       /**
        * <pre>
-       *温度最大值
+       *温度最小值
        * </pre>
        *
-       * <code>optional int32 temMin = 17;</code>
+       * <code>optional float temMin = 17;</code>
        * @return The temMin.
        */
       @java.lang.Override
-      public int getTemMin() {
+      public float getTemMin() {
         return temMin_;
       }
       /**
        * <pre>
-       *温度最大值
+       *温度最小值
        * </pre>
        *
-       * <code>optional int32 temMin = 17;</code>
+       * <code>optional float temMin = 17;</code>
        * @param value The temMin to set.
        * @return This builder for chaining.
        */
-      public Builder setTemMin(int value) {
+      public Builder setTemMin(float value) {
 
         temMin_ = value;
         bitField0_ |= 0x00010000;
@@ -4083,15 +4087,15 @@ public final class InfraredCheck {
       }
       /**
        * <pre>
-       *温度最大值
+       *温度最小值
        * </pre>
        *
-       * <code>optional int32 temMin = 17;</code>
+       * <code>optional float temMin = 17;</code>
        * @return This builder for chaining.
        */
       public Builder clearTemMin() {
         bitField0_ = (bitField0_ & ~0x00010000);
-        temMin_ = 0;
+        temMin_ = 0F;
         onChanged();
         return this;
       }
@@ -4155,7 +4159,7 @@ public final class InfraredCheck {
       private int grayMin_ ;
       /**
        * <pre>
-       *灰度最大值
+       *灰度最小值
        * </pre>
        *
        * <code>optional int32 grayMin = 19;</code>
@@ -4167,7 +4171,7 @@ public final class InfraredCheck {
       }
       /**
        * <pre>
-       *灰度最大值
+       *灰度最小值
        * </pre>
        *
        * <code>optional int32 grayMin = 19;</code>
@@ -4179,7 +4183,7 @@ public final class InfraredCheck {
       }
       /**
        * <pre>
-       *灰度最大值
+       *灰度最小值
        * </pre>
        *
        * <code>optional int32 grayMin = 19;</code>
@@ -4195,7 +4199,7 @@ public final class InfraredCheck {
       }
       /**
        * <pre>
-       *灰度最大值
+       *灰度最小值
        * </pre>
        *
        * <code>optional int32 grayMin = 19;</code>
@@ -13878,8 +13882,8 @@ public final class InfraredCheck {
       "cquisitionTime\030\r \001(\t\0228\n\renvironParams\030\016 " +
       "\003(\0132!.data.medical.EnvironParamRequest\0222" +
       "\n\rcheckRecordVo\030\017 \001(\0132\033.data.medical.Che" +
-      "ckRecordVo\022\023\n\006temMax\030\020 \001(\005H\000\210\001\001\022\023\n\006temMi" +
-      "n\030\021 \001(\005H\001\210\001\001\022\024\n\007grayMax\030\022 \001(\005H\002\210\001\001\022\024\n\007gr" +
+      "ckRecordVo\022\023\n\006temMax\030\020 \001(\002H\000\210\001\001\022\023\n\006temMi" +
+      "n\030\021 \001(\002H\001\210\001\001\022\024\n\007grayMax\030\022 \001(\005H\002\210\001\001\022\024\n\007gr" +
       "ayMin\030\023 \001(\005H\003\210\001\001B\t\n\007_temMaxB\t\n\007_temMinB\n" +
       "\n\010_grayMaxB\n\n\010_grayMin\"o\n\023EnvironParamRe" +
       "quest\022\014\n\004type\030\001 \001(\003\022\020\n\010typeText\030\002 \001(\t\022\021\n" +
