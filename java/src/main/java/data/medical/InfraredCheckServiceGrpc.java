@@ -168,7 +168,7 @@ public final class InfraredCheckServiceGrpc {
 
     /**
      * <pre>
-     * 接收红外检查数据
+     * 创建红外检查数据
      * </pre>
      */
     public void createTInfraredCheck(data.medical.InfraredCheck.CreateTInfraredCheckRequest request,
@@ -240,7 +240,7 @@ public final class InfraredCheckServiceGrpc {
 
     /**
      * <pre>
-     * 接收红外检查数据
+     * 创建红外检查数据
      * </pre>
      */
     public void createTInfraredCheck(data.medical.InfraredCheck.CreateTInfraredCheckRequest request,
@@ -287,7 +287,7 @@ public final class InfraredCheckServiceGrpc {
 
     /**
      * <pre>
-     * 接收红外检查数据
+     * 创建红外检查数据
      * </pre>
      */
     public data.medical.InfraredCheck.CreateTInfraredCheckResponse createTInfraredCheck(data.medical.InfraredCheck.CreateTInfraredCheckRequest request) {
@@ -333,7 +333,7 @@ public final class InfraredCheckServiceGrpc {
 
     /**
      * <pre>
-     * 接收红外检查数据
+     * 创建红外检查数据
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.InfraredCheck.CreateTInfraredCheckResponse> createTInfraredCheck(
