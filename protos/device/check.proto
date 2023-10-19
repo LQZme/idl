@@ -207,6 +207,14 @@ message InfraredVoResponse {
     repeated EnvironParamRequest environParams = 14;
     //检查记录信息
     optional CheckRecordVo checkRecordVo = 15;
+    //温度最大值
+    optional float temMax = 16;
+    //温度最大值
+    optional float temMin = 17;
+    // 灰度最大值
+    optional float grayMax = 18;
+    //灰度最大值
+    optional float grayMin = 19;
 }
 
 // 检查记录信息
