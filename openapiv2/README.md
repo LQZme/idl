@@ -12,6 +12,7 @@
 - #### [影像平台检查相关](device/check.swagger.json)
 - #### [设备相关](device/device.swagger.json)
 - #### [红外报告](data/TInfraredMedicalReport.swagger.json)
+- #### [红外测温工具](data/TInfraredCheckTempMeasureMask.swagger.json)
 #### 外治
 - #### [外治订单](zeus/external_treatment_execution_plan/external_treatment_execution_plan.swagger.json)
 - #### [问诊外治医嘱](zeus/external_treatment_medical_advice/external_treatment_medical_advice.swagger.json)
