@@ -24,6 +24,7 @@ const _ = grpc.SupportPackageIsVersion7
 type QiboConsultationServiceClient interface {
 	// 问诊
 	Consultation(ctx context.Context, in *ConsultationRequest, opts ...grpc.CallOption) (*ConsultationResponse, error)
+	MainSuit(ctx context.Context, in *MainSuitRequest, opts ...grpc.CallOption) (*MainSuitResponse, error)
 }
 
 type qiboConsultationServiceClient struct {
@@ -43,12 +44,22 @@ func (c *qiboConsultationServiceClient) Consultation(ctx context.Context, in *Co
 	return out, nil
 }
 
+func (c *qiboConsultationServiceClient) MainSuit(ctx context.Context, in *MainSuitRequest, opts ...grpc.CallOption) (*MainSuitResponse, error) {
+	out := new(MainSuitResponse)
+	err := c.cc.Invoke(ctx, "/apollo.qibo_consultation.QiboConsultationService/MainSuit", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // QiboConsultationServiceServer is the server API for QiboConsultationService service.
 // All implementations must embed UnimplementedQiboConsultationServiceServer
 // for forward compatibility
 type QiboConsultationServiceServer interface {
 	// 问诊
 	Consultation(context.Context, *ConsultationRequest) (*ConsultationResponse, error)
+	MainSuit(context.Context, *MainSuitRequest) (*MainSuitResponse, error)
 	mustEmbedUnimplementedQiboConsultationServiceServer()
 }
 
@@ -58,6 +69,9 @@ type UnimplementedQiboConsultationServiceServer struct {
 
 func (UnimplementedQiboConsultationServiceServer) Consultation(context.Context, *ConsultationRequest) (*ConsultationResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Consultation not implemented")
+}
+func (UnimplementedQiboConsultationServiceServer) MainSuit(context.Context, *MainSuitRequest) (*MainSuitResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method MainSuit not implemented")
 }
 func (UnimplementedQiboConsultationServiceServer) mustEmbedUnimplementedQiboConsultationServiceServer() {
 }
@@ -91,6 +105,24 @@ func _QiboConsultationService_Consultation_Handler(srv interface{}, ctx context.
 	return interceptor(ctx, in, info, handler)
 }
 
+func _QiboConsultationService_MainSuit_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(MainSuitRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(QiboConsultationServiceServer).MainSuit(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.qibo_consultation.QiboConsultationService/MainSuit",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(QiboConsultationServiceServer).MainSuit(ctx, req.(*MainSuitRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // QiboConsultationService_ServiceDesc is the grpc.ServiceDesc for QiboConsultationService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -101,6 +133,10 @@ var QiboConsultationService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Consultation",
 			Handler:    _QiboConsultationService_Consultation_Handler,
+		},
+		{
+			MethodName: "MainSuit",
+			Handler:    _QiboConsultationService_MainSuit_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

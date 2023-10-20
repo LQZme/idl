@@ -6694,6 +6694,37 @@
 				]
 			}
 		},
+		"/v1/qibo/consultation/main_suit": {
+			"get": {
+				"operationId": "QiboConsultationService_MainSuit",
+				"parameters": [
+					{
+						"description": "关键词，不传返回全部",
+						"in": "query",
+						"name": "keyword",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/qibo_consultationMainSuitResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"QiboConsultationService"
+				]
+			}
+		},
 		"/v1/region/{parent_id}": {
 			"get": {
 				"operationId": "RegionService_List",
@@ -22401,6 +22432,31 @@
 				"items": {
 					"items": {
 						"$ref": "#/definitions/qibo_consultationitem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_consultationMainSuitItem": {
+			"properties": {
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"name": {
+					"title": "展示名",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_consultationMainSuitResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationMainSuitItem",
 						"type": "object"
 					},
 					"type": "array"

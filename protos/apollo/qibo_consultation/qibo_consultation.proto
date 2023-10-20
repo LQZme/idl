@@ -16,6 +16,24 @@ service QiboConsultationService {
       body: "*"
     };
   };
+  rpc MainSuit(MainSuitRequest) returns(MainSuitResponse) {
+    option (google.api.http) = {
+      get: "/v1/qibo/consultation/main_suit"
+    };
+  };
+}
+
+message MainSuitRequest{
+  string keyword = 1;//关键词，不传返回全部
+}
+
+message MainSuitResponse{
+  repeated MainSuitItem items = 1;
+}
+
+message MainSuitItem{
+  string name = 1;//展示名
+  string code = 2;//编码
 }
 
 message ConsultationRequest{
