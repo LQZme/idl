@@ -150,11 +150,11 @@
                 },
                 "region_point_x": {
                   "type": "string",
-                  "title": "区域点x坐标"
+                  "title": "左下角区域点x坐标"
                 },
                 "region_point_y": {
                   "type": "string",
-                  "title": "区域点y坐标"
+                  "title": "左下角区域点y坐标"
                 },
                 "region_point_radius": {
                   "type": "string",
@@ -192,6 +192,14 @@
                 "position_name": {
                   "type": "string",
                   "title": "体位名称"
+                },
+                "right_region_point_x": {
+                  "type": "string",
+                  "title": "右下角区域点x坐标"
+                },
+                "right_region_point_y": {
+                  "type": "string",
+                  "title": "右下角区域点y坐标"
                 }
               }
             }
@@ -309,11 +317,11 @@
                 },
                 "region_point_x": {
                   "type": "string",
-                  "title": "区域点x坐标"
+                  "title": "左下角区域点x坐标"
                 },
                 "region_point_y": {
                   "type": "string",
-                  "title": "区域点y坐标"
+                  "title": "左下角区域点y坐标"
                 },
                 "region_point_radius": {
                   "type": "string",
@@ -351,6 +359,14 @@
                 "position_name": {
                   "type": "string",
                   "title": "体位名称"
+                },
+                "right_region_point_x": {
+                  "type": "string",
+                  "title": "右下角区域点x坐标"
+                },
+                "right_region_point_y": {
+                  "type": "string",
+                  "title": "右下角区域点y坐标"
                 }
               }
             }
@@ -405,11 +421,11 @@
         },
         "region_point_x": {
           "type": "string",
-          "title": "区域点x坐标"
+          "title": "左下角区域点x坐标"
         },
         "region_point_y": {
           "type": "string",
-          "title": "区域点y坐标"
+          "title": "左下角区域点y坐标"
         },
         "region_point_radius": {
           "type": "string",
@@ -447,6 +463,14 @@
         "position_name": {
           "type": "string",
           "title": "体位名称"
+        },
+        "right_region_point_x": {
+          "type": "string",
+          "title": "右下角区域点x坐标"
+        },
+        "right_region_point_y": {
+          "type": "string",
+          "title": "右下角区域点y坐标"
         }
       }
     },
