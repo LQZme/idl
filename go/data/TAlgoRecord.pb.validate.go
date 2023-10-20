@@ -35,6 +35,216 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on AlgoReceiveFinishRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *AlgoReceiveFinishRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on AlgoReceiveFinishRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// AlgoReceiveFinishRequestMultiError, or nil if none found.
+func (m *AlgoReceiveFinishRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AlgoReceiveFinishRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ThirdId
+
+	if len(errors) > 0 {
+		return AlgoReceiveFinishRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// AlgoReceiveFinishRequestMultiError is an error wrapping multiple validation
+// errors returned by AlgoReceiveFinishRequest.ValidateAll() if the designated
+// constraints aren't met.
+type AlgoReceiveFinishRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AlgoReceiveFinishRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AlgoReceiveFinishRequestMultiError) AllErrors() []error { return m }
+
+// AlgoReceiveFinishRequestValidationError is the validation error returned by
+// AlgoReceiveFinishRequest.Validate if the designated constraints aren't met.
+type AlgoReceiveFinishRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AlgoReceiveFinishRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AlgoReceiveFinishRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AlgoReceiveFinishRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AlgoReceiveFinishRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AlgoReceiveFinishRequestValidationError) ErrorName() string {
+	return "AlgoReceiveFinishRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e AlgoReceiveFinishRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAlgoReceiveFinishRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AlgoReceiveFinishRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AlgoReceiveFinishRequestValidationError{}
+
+// Validate checks the field values on AlgoReceiveFinishResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *AlgoReceiveFinishResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on AlgoReceiveFinishResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// AlgoReceiveFinishResponseMultiError, or nil if none found.
+func (m *AlgoReceiveFinishResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AlgoReceiveFinishResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for CheckId
+
+	// no validation rules for AlgoVersion
+
+	if len(errors) > 0 {
+		return AlgoReceiveFinishResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// AlgoReceiveFinishResponseMultiError is an error wrapping multiple validation
+// errors returned by AlgoReceiveFinishResponse.ValidateAll() if the
+// designated constraints aren't met.
+type AlgoReceiveFinishResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AlgoReceiveFinishResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AlgoReceiveFinishResponseMultiError) AllErrors() []error { return m }
+
+// AlgoReceiveFinishResponseValidationError is the validation error returned by
+// AlgoReceiveFinishResponse.Validate if the designated constraints aren't met.
+type AlgoReceiveFinishResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AlgoReceiveFinishResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AlgoReceiveFinishResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AlgoReceiveFinishResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AlgoReceiveFinishResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AlgoReceiveFinishResponseValidationError) ErrorName() string {
+	return "AlgoReceiveFinishResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e AlgoReceiveFinishResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAlgoReceiveFinishResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AlgoReceiveFinishResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AlgoReceiveFinishResponseValidationError{}
+
 // Validate checks the field values on TAlgoRecord with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
