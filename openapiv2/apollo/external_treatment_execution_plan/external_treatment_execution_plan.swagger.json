@@ -404,6 +404,49 @@
         }
       }
     },
+    "external_treatment_execution_planOrderCompensation": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id 患者表中的patient_id字段"
+        },
+        "outpatient_no": {
+          "type": "string",
+          "title": "门诊流水号"
+        },
+        "implement_ids": {
+          "type": "string",
+          "title": "该订单下的项目列表"
+        },
+        "order_no": {
+          "type": "string",
+          "title": "订单编号（his）"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态, 1开始 2成功 3失败"
+        },
+        "result": {
+          "type": "string",
+          "title": "补偿结果"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      },
+      "title": "订单补偿表"
+    },
     "external_treatment_execution_planOrderDetail": {
       "type": "object",
       "properties": {
