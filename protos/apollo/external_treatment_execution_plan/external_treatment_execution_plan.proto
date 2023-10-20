@@ -23,6 +23,8 @@ service ExternalTreatmentExecutionPlanService {
   rpc PrintSituation(PrintSituationRequest) returns(PrintSituationResponse) {};
   // 获取执行详情
   rpc GetExecRecord(GetExecRecordRequest) returns(GetExecRecordResponse) {};
+  // 生成补偿记录
+  rpc SaveOrderCompensation(OrderCompensation) returns(OrderCompensation) {};
 }
 
 // 外治订单表
@@ -178,4 +180,17 @@ message GetExecRecordResponse {
 message Acupoint {
   string acupoint_code = 1;
   string acupoint_name = 2;
+}
+
+// 订单补偿表
+message OrderCompensation {
+  int64 id = 1;
+  string patient_id = 2; // 患者id 患者表中的patient_id字段
+  string outpatient_no = 3; // 门诊流水号
+  string implement_ids = 4; // 该订单下的项目列表
+  string order_no = 5; // 订单编号（his）
+  int64 status = 6; // 状态, 1开始 2成功 3失败
+  string result = 7; // 补偿结果
+  string create_time = 8; // 创建时间
+  string update_time = 9; // 更新时间
 }

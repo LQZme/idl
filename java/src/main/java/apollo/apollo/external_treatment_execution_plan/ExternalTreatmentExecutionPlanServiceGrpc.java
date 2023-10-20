@@ -232,6 +232,37 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
     return getGetExecRecordMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation,
+      apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation> getSaveOrderCompensationMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "SaveOrderCompensation",
+      requestType = apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation.class,
+      responseType = apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation,
+      apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation> getSaveOrderCompensationMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation> getSaveOrderCompensationMethod;
+    if ((getSaveOrderCompensationMethod = ExternalTreatmentExecutionPlanServiceGrpc.getSaveOrderCompensationMethod) == null) {
+      synchronized (ExternalTreatmentExecutionPlanServiceGrpc.class) {
+        if ((getSaveOrderCompensationMethod = ExternalTreatmentExecutionPlanServiceGrpc.getSaveOrderCompensationMethod) == null) {
+          ExternalTreatmentExecutionPlanServiceGrpc.getSaveOrderCompensationMethod = getSaveOrderCompensationMethod =
+              io.grpc.MethodDescriptor.<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation, apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "SaveOrderCompensation"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation.getDefaultInstance()))
+              .setSchemaDescriptor(new ExternalTreatmentExecutionPlanServiceMethodDescriptorSupplier("SaveOrderCompensation"))
+              .build();
+        }
+      }
+    }
+    return getSaveOrderCompensationMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -350,6 +381,16 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetExecRecordMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 生成补偿记录
+     * </pre>
+     */
+    public void saveOrderCompensation(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSaveOrderCompensationMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -401,6 +442,13 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
                 apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest,
                 apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse>(
                   this, METHODID_GET_EXEC_RECORD)))
+          .addMethod(
+            getSaveOrderCompensationMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation,
+                apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation>(
+                  this, METHODID_SAVE_ORDER_COMPENSATION)))
           .build();
     }
   }
@@ -495,6 +543,17 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetExecRecordMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 生成补偿记录
+     * </pre>
+     */
+    public void saveOrderCompensation(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getSaveOrderCompensationMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -579,6 +638,16 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
     public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse getExecRecord(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetExecRecordMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 生成补偿记录
+     * </pre>
+     */
+    public apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation saveOrderCompensation(apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getSaveOrderCompensationMethod(), getCallOptions(), request);
     }
   }
 
@@ -672,6 +741,17 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetExecRecordMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 生成补偿记录
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation> saveOrderCompensation(
+        apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getSaveOrderCompensationMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE = 0;
@@ -681,6 +761,7 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
   private static final int METHODID_EXEC = 4;
   private static final int METHODID_PRINT_SITUATION = 5;
   private static final int METHODID_GET_EXEC_RECORD = 6;
+  private static final int METHODID_SAVE_ORDER_COMPENSATION = 7;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -726,6 +807,10 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
         case METHODID_GET_EXEC_RECORD:
           serviceImpl.getExecRecord((apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordRequest) request,
               (io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.GetExecRecordResponse>) responseObserver);
+          break;
+        case METHODID_SAVE_ORDER_COMPENSATION:
+          serviceImpl.saveOrderCompensation((apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanOuterClass.OrderCompensation>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -795,6 +880,7 @@ public final class ExternalTreatmentExecutionPlanServiceGrpc {
               .addMethod(getExecMethod())
               .addMethod(getPrintSituationMethod())
               .addMethod(getGetExecRecordMethod())
+              .addMethod(getSaveOrderCompensationMethod())
               .build();
         }
       }

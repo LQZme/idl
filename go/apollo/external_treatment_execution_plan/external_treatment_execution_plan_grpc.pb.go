@@ -37,6 +37,8 @@ type ExternalTreatmentExecutionPlanServiceClient interface {
 	PrintSituation(ctx context.Context, in *PrintSituationRequest, opts ...grpc.CallOption) (*PrintSituationResponse, error)
 	// 获取执行详情
 	GetExecRecord(ctx context.Context, in *GetExecRecordRequest, opts ...grpc.CallOption) (*GetExecRecordResponse, error)
+	// 生成补偿记录
+	SaveOrderCompensation(ctx context.Context, in *OrderCompensation, opts ...grpc.CallOption) (*OrderCompensation, error)
 }
 
 type externalTreatmentExecutionPlanServiceClient struct {
@@ -110,6 +112,15 @@ func (c *externalTreatmentExecutionPlanServiceClient) GetExecRecord(ctx context.
 	return out, nil
 }
 
+func (c *externalTreatmentExecutionPlanServiceClient) SaveOrderCompensation(ctx context.Context, in *OrderCompensation, opts ...grpc.CallOption) (*OrderCompensation, error) {
+	out := new(OrderCompensation)
+	err := c.cc.Invoke(ctx, "/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/SaveOrderCompensation", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ExternalTreatmentExecutionPlanServiceServer is the server API for ExternalTreatmentExecutionPlanService service.
 // All implementations must embed UnimplementedExternalTreatmentExecutionPlanServiceServer
 // for forward compatibility
@@ -128,6 +139,8 @@ type ExternalTreatmentExecutionPlanServiceServer interface {
 	PrintSituation(context.Context, *PrintSituationRequest) (*PrintSituationResponse, error)
 	// 获取执行详情
 	GetExecRecord(context.Context, *GetExecRecordRequest) (*GetExecRecordResponse, error)
+	// 生成补偿记录
+	SaveOrderCompensation(context.Context, *OrderCompensation) (*OrderCompensation, error)
 	mustEmbedUnimplementedExternalTreatmentExecutionPlanServiceServer()
 }
 
@@ -155,6 +168,9 @@ func (UnimplementedExternalTreatmentExecutionPlanServiceServer) PrintSituation(c
 }
 func (UnimplementedExternalTreatmentExecutionPlanServiceServer) GetExecRecord(context.Context, *GetExecRecordRequest) (*GetExecRecordResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetExecRecord not implemented")
+}
+func (UnimplementedExternalTreatmentExecutionPlanServiceServer) SaveOrderCompensation(context.Context, *OrderCompensation) (*OrderCompensation, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method SaveOrderCompensation not implemented")
 }
 func (UnimplementedExternalTreatmentExecutionPlanServiceServer) mustEmbedUnimplementedExternalTreatmentExecutionPlanServiceServer() {
 }
@@ -296,6 +312,24 @@ func _ExternalTreatmentExecutionPlanService_GetExecRecord_Handler(srv interface{
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExternalTreatmentExecutionPlanService_SaveOrderCompensation_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(OrderCompensation)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatmentExecutionPlanServiceServer).SaveOrderCompensation(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/SaveOrderCompensation",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatmentExecutionPlanServiceServer).SaveOrderCompensation(ctx, req.(*OrderCompensation))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ExternalTreatmentExecutionPlanService_ServiceDesc is the grpc.ServiceDesc for ExternalTreatmentExecutionPlanService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -330,6 +364,10 @@ var ExternalTreatmentExecutionPlanService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetExecRecord",
 			Handler:    _ExternalTreatmentExecutionPlanService_GetExecRecord_Handler,
+		},
+		{
+			MethodName: "SaveOrderCompensation",
+			Handler:    _ExternalTreatmentExecutionPlanService_SaveOrderCompensation_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
