@@ -30,6 +30,8 @@ type AlgoRecordServiceClient interface {
 	UpdateTAlgoRecord(ctx context.Context, in *UpdateTAlgoRecordRequest, opts ...grpc.CallOption) (*UpdateTAlgoRecordResponse, error)
 	// 分页查询算法记录
 	QueryTAlgoRecordInfo(ctx context.Context, in *QueryTAlgoRecordRequest, opts ...grpc.CallOption) (*ListAlgoRecordResponse, error)
+	// 订阅算法请求完成
+	SubAlgoReceiveFinish(ctx context.Context, in *AlgoReceiveFinishRequest, opts ...grpc.CallOption) (AlgoRecordService_SubAlgoReceiveFinishClient, error)
 }
 
 type algoRecordServiceClient struct {
@@ -76,6 +78,38 @@ func (c *algoRecordServiceClient) QueryTAlgoRecordInfo(ctx context.Context, in *
 	return out, nil
 }
 
+func (c *algoRecordServiceClient) SubAlgoReceiveFinish(ctx context.Context, in *AlgoReceiveFinishRequest, opts ...grpc.CallOption) (AlgoRecordService_SubAlgoReceiveFinishClient, error) {
+	stream, err := c.cc.NewStream(ctx, &AlgoRecordService_ServiceDesc.Streams[0], "/data.medical.AlgoRecordService/subAlgoReceiveFinish", opts...)
+	if err != nil {
+		return nil, err
+	}
+	x := &algoRecordServiceSubAlgoReceiveFinishClient{stream}
+	if err := x.ClientStream.SendMsg(in); err != nil {
+		return nil, err
+	}
+	if err := x.ClientStream.CloseSend(); err != nil {
+		return nil, err
+	}
+	return x, nil
+}
+
+type AlgoRecordService_SubAlgoReceiveFinishClient interface {
+	Recv() (*AlgoReceiveFinishResponse, error)
+	grpc.ClientStream
+}
+
+type algoRecordServiceSubAlgoReceiveFinishClient struct {
+	grpc.ClientStream
+}
+
+func (x *algoRecordServiceSubAlgoReceiveFinishClient) Recv() (*AlgoReceiveFinishResponse, error) {
+	m := new(AlgoReceiveFinishResponse)
+	if err := x.ClientStream.RecvMsg(m); err != nil {
+		return nil, err
+	}
+	return m, nil
+}
+
 // AlgoRecordServiceServer is the server API for AlgoRecordService service.
 // All implementations must embed UnimplementedAlgoRecordServiceServer
 // for forward compatibility
@@ -88,6 +122,8 @@ type AlgoRecordServiceServer interface {
 	UpdateTAlgoRecord(context.Context, *UpdateTAlgoRecordRequest) (*UpdateTAlgoRecordResponse, error)
 	// 分页查询算法记录
 	QueryTAlgoRecordInfo(context.Context, *QueryTAlgoRecordRequest) (*ListAlgoRecordResponse, error)
+	// 订阅算法请求完成
+	SubAlgoReceiveFinish(*AlgoReceiveFinishRequest, AlgoRecordService_SubAlgoReceiveFinishServer) error
 	mustEmbedUnimplementedAlgoRecordServiceServer()
 }
 
@@ -106,6 +142,9 @@ func (UnimplementedAlgoRecordServiceServer) UpdateTAlgoRecord(context.Context, *
 }
 func (UnimplementedAlgoRecordServiceServer) QueryTAlgoRecordInfo(context.Context, *QueryTAlgoRecordRequest) (*ListAlgoRecordResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryTAlgoRecordInfo not implemented")
+}
+func (UnimplementedAlgoRecordServiceServer) SubAlgoReceiveFinish(*AlgoReceiveFinishRequest, AlgoRecordService_SubAlgoReceiveFinishServer) error {
+	return status.Errorf(codes.Unimplemented, "method SubAlgoReceiveFinish not implemented")
 }
 func (UnimplementedAlgoRecordServiceServer) mustEmbedUnimplementedAlgoRecordServiceServer() {}
 
@@ -192,6 +231,27 @@ func _AlgoRecordService_QueryTAlgoRecordInfo_Handler(srv interface{}, ctx contex
 	return interceptor(ctx, in, info, handler)
 }
 
+func _AlgoRecordService_SubAlgoReceiveFinish_Handler(srv interface{}, stream grpc.ServerStream) error {
+	m := new(AlgoReceiveFinishRequest)
+	if err := stream.RecvMsg(m); err != nil {
+		return err
+	}
+	return srv.(AlgoRecordServiceServer).SubAlgoReceiveFinish(m, &algoRecordServiceSubAlgoReceiveFinishServer{stream})
+}
+
+type AlgoRecordService_SubAlgoReceiveFinishServer interface {
+	Send(*AlgoReceiveFinishResponse) error
+	grpc.ServerStream
+}
+
+type algoRecordServiceSubAlgoReceiveFinishServer struct {
+	grpc.ServerStream
+}
+
+func (x *algoRecordServiceSubAlgoReceiveFinishServer) Send(m *AlgoReceiveFinishResponse) error {
+	return x.ServerStream.SendMsg(m)
+}
+
 // AlgoRecordService_ServiceDesc is the grpc.ServiceDesc for AlgoRecordService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -216,6 +276,12 @@ var AlgoRecordService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _AlgoRecordService_QueryTAlgoRecordInfo_Handler,
 		},
 	},
-	Streams:  []grpc.StreamDesc{},
+	Streams: []grpc.StreamDesc{
+		{
+			StreamName:    "subAlgoReceiveFinish",
+			Handler:       _AlgoRecordService_SubAlgoReceiveFinish_Handler,
+			ServerStreams: true,
+		},
+	},
 	Metadata: "data/TAlgoRecord.proto",
 }

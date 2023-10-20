@@ -150,6 +150,17 @@
     }
   },
   "definitions": {
+    "medicalAlgoReceiveFinishResponse": {
+      "type": "object",
+      "properties": {
+        "checkId": {
+          "type": "string"
+        },
+        "algoVersion": {
+          "type": "string"
+        }
+      }
+    },
     "medicalCreateTAlgoRecordRequest": {
       "type": "object",
       "properties": {

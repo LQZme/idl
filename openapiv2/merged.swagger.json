@@ -11025,6 +11025,17 @@
 			"title": "- follow_main_suit: 跟着所属主诉的位置\n - MainSuit: 主诉\n - current_medical_history: 现病史\n - physical_examination: 体格检查",
 			"type": "string"
 		},
+		"medicalAlgoReceiveFinishResponse": {
+			"properties": {
+				"algoVersion": {
+					"type": "string"
+				},
+				"checkId": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"medicalAlgoRecordData": {
 			"properties": {
 				"algo_version": {
