@@ -8,6 +8,7 @@ option java_outer_classname = "TInfraredCheckTempMeasureMaskClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 
+// 红外测温工具
 service InfraredCheckTempMeasureMaskService {
   // 获取列表
   rpc List(ListRequest) returns(ListResponse) {
