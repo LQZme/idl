@@ -3,6 +3,9 @@ package data.medical;
 import static io.grpc.MethodDescriptor.generateFullMethodName;
 
 /**
+ * <pre>
+ * 红外测温工具
+ * </pre>
  */
 @javax.annotation.Generated(
     value = "by gRPC proto compiler (version 1.50.1)",
@@ -215,6 +218,9 @@ public final class InfraredCheckTempMeasureMaskServiceGrpc {
   }
 
   /**
+   * <pre>
+   * 红外测温工具
+   * </pre>
    */
   public static abstract class InfraredCheckTempMeasureMaskServiceImplBase implements io.grpc.BindableService {
 
@@ -310,6 +316,9 @@ public final class InfraredCheckTempMeasureMaskServiceGrpc {
   }
 
   /**
+   * <pre>
+   * 红外测温工具
+   * </pre>
    */
   public static final class InfraredCheckTempMeasureMaskServiceStub extends io.grpc.stub.AbstractAsyncStub<InfraredCheckTempMeasureMaskServiceStub> {
     private InfraredCheckTempMeasureMaskServiceStub(
@@ -380,6 +389,9 @@ public final class InfraredCheckTempMeasureMaskServiceGrpc {
   }
 
   /**
+   * <pre>
+   * 红外测温工具
+   * </pre>
    */
   public static final class InfraredCheckTempMeasureMaskServiceBlockingStub extends io.grpc.stub.AbstractBlockingStub<InfraredCheckTempMeasureMaskServiceBlockingStub> {
     private InfraredCheckTempMeasureMaskServiceBlockingStub(
@@ -445,6 +457,9 @@ public final class InfraredCheckTempMeasureMaskServiceGrpc {
   }
 
   /**
+   * <pre>
+   * 红外测温工具
+   * </pre>
    */
   public static final class InfraredCheckTempMeasureMaskServiceFutureStub extends io.grpc.stub.AbstractFutureStub<InfraredCheckTempMeasureMaskServiceFutureStub> {
     private InfraredCheckTempMeasureMaskServiceFutureStub(
