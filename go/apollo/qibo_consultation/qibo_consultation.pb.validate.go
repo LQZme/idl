@@ -35,6 +35,345 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on MainSuitRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *MainSuitRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MainSuitRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// MainSuitRequestMultiError, or nil if none found.
+func (m *MainSuitRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MainSuitRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Keyword
+
+	if len(errors) > 0 {
+		return MainSuitRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// MainSuitRequestMultiError is an error wrapping multiple validation errors
+// returned by MainSuitRequest.ValidateAll() if the designated constraints
+// aren't met.
+type MainSuitRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MainSuitRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MainSuitRequestMultiError) AllErrors() []error { return m }
+
+// MainSuitRequestValidationError is the validation error returned by
+// MainSuitRequest.Validate if the designated constraints aren't met.
+type MainSuitRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MainSuitRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MainSuitRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MainSuitRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MainSuitRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MainSuitRequestValidationError) ErrorName() string { return "MainSuitRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e MainSuitRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMainSuitRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MainSuitRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MainSuitRequestValidationError{}
+
+// Validate checks the field values on MainSuitResponse with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *MainSuitResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MainSuitResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// MainSuitResponseMultiError, or nil if none found.
+func (m *MainSuitResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MainSuitResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, MainSuitResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, MainSuitResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return MainSuitResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return MainSuitResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// MainSuitResponseMultiError is an error wrapping multiple validation errors
+// returned by MainSuitResponse.ValidateAll() if the designated constraints
+// aren't met.
+type MainSuitResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MainSuitResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MainSuitResponseMultiError) AllErrors() []error { return m }
+
+// MainSuitResponseValidationError is the validation error returned by
+// MainSuitResponse.Validate if the designated constraints aren't met.
+type MainSuitResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MainSuitResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MainSuitResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MainSuitResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MainSuitResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MainSuitResponseValidationError) ErrorName() string { return "MainSuitResponseValidationError" }
+
+// Error satisfies the builtin error interface
+func (e MainSuitResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMainSuitResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MainSuitResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MainSuitResponseValidationError{}
+
+// Validate checks the field values on MainSuitItem with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *MainSuitItem) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MainSuitItem with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in MainSuitItemMultiError, or
+// nil if none found.
+func (m *MainSuitItem) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MainSuitItem) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for Code
+
+	if len(errors) > 0 {
+		return MainSuitItemMultiError(errors)
+	}
+
+	return nil
+}
+
+// MainSuitItemMultiError is an error wrapping multiple validation errors
+// returned by MainSuitItem.ValidateAll() if the designated constraints aren't met.
+type MainSuitItemMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MainSuitItemMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MainSuitItemMultiError) AllErrors() []error { return m }
+
+// MainSuitItemValidationError is the validation error returned by
+// MainSuitItem.Validate if the designated constraints aren't met.
+type MainSuitItemValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MainSuitItemValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MainSuitItemValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MainSuitItemValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MainSuitItemValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MainSuitItemValidationError) ErrorName() string { return "MainSuitItemValidationError" }
+
+// Error satisfies the builtin error interface
+func (e MainSuitItemValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMainSuitItem.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MainSuitItemValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MainSuitItemValidationError{}
+
 // Validate checks the field values on ConsultationRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.

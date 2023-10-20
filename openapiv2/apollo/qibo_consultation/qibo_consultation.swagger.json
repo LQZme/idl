@@ -48,6 +48,37 @@
           "QiboConsultationService"
         ]
       }
+    },
+    "/v1/qibo/consultation/main_suit": {
+      "get": {
+        "operationId": "QiboConsultationService_MainSuit",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationMainSuitResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "keyword",
+            "description": "关键词，不传返回全部",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "QiboConsultationService"
+        ]
+      }
     }
   },
   "definitions": {
@@ -108,6 +139,31 @@
           "items": {
             "type": "object",
             "$ref": "#/definitions/qibo_consultationitem"
+          }
+        }
+      }
+    },
+    "qibo_consultationMainSuitItem": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "展示名"
+        },
+        "code": {
+          "type": "string",
+          "title": "编码"
+        }
+      }
+    },
+    "qibo_consultationMainSuitResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationMainSuitItem"
           }
         }
       }
