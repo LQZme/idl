@@ -3412,6 +3412,65 @@
 				]
 			}
 		},
+		"/v1/global/external_treatment_plan_allocation/mechanism": {
+			"get": {
+				"operationId": "ExternalTreatmentAllocationService_ListMechanism",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "namespace",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构名称",
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planListMechanismResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取机构列表",
+				"tags": [
+					"ExternalTreatmentAllocationService"
+				]
+			}
+		},
 		"/v1/global/external_treatment_plan_allocation/{id}": {
 			"put": {
 				"operationId": "ExternalTreatmentAllocationService_ChangeStatus",
@@ -10098,6 +10157,22 @@
 				}
 			},
 			"title": "操作列表只返回其一",
+			"type": "object"
+		},
+		"external_treatment_planListMechanismResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planMechanismInfo",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"external_treatment_planListPlanAllocationResponse": {

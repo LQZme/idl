@@ -111,6 +111,37 @@ public final class ExternalTreatmentAllocationServiceGrpc {
     return getChangeStatusMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismRequest,
+      hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismResponse> getListMechanismMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ListMechanism",
+      requestType = hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismRequest.class,
+      responseType = hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismRequest,
+      hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismResponse> getListMechanismMethod() {
+    io.grpc.MethodDescriptor<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismRequest, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismResponse> getListMechanismMethod;
+    if ((getListMechanismMethod = ExternalTreatmentAllocationServiceGrpc.getListMechanismMethod) == null) {
+      synchronized (ExternalTreatmentAllocationServiceGrpc.class) {
+        if ((getListMechanismMethod = ExternalTreatmentAllocationServiceGrpc.getListMechanismMethod) == null) {
+          ExternalTreatmentAllocationServiceGrpc.getListMechanismMethod = getListMechanismMethod =
+              io.grpc.MethodDescriptor.<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismRequest, hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ListMechanism"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ExternalTreatmentAllocationServiceMethodDescriptorSupplier("ListMechanism"))
+              .build();
+        }
+      }
+    }
+    return getListMechanismMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -192,6 +223,16 @@ public final class ExternalTreatmentAllocationServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getChangeStatusMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 获取机构列表
+     * </pre>
+     */
+    public void listMechanism(hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismRequest request,
+        io.grpc.stub.StreamObserver<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListMechanismMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -215,6 +256,13 @@ public final class ExternalTreatmentAllocationServiceGrpc {
                 apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_CHANGE_STATUS)))
+          .addMethod(
+            getListMechanismMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismRequest,
+                hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismResponse>(
+                  this, METHODID_LIST_MECHANISM)))
           .build();
     }
   }
@@ -268,6 +316,17 @@ public final class ExternalTreatmentAllocationServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getChangeStatusMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 获取机构列表
+     * </pre>
+     */
+    public void listMechanism(hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismRequest request,
+        io.grpc.stub.StreamObserver<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getListMechanismMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -315,6 +374,16 @@ public final class ExternalTreatmentAllocationServiceGrpc {
     public com.google.protobuf.Empty changeStatus(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getChangeStatusMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取机构列表
+     * </pre>
+     */
+    public hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismResponse listMechanism(hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getListMechanismMethod(), getCallOptions(), request);
     }
   }
 
@@ -367,11 +436,23 @@ public final class ExternalTreatmentAllocationServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getChangeStatusMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 获取机构列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismResponse> listMechanism(
+        hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getListMechanismMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE = 0;
   private static final int METHODID_LIST = 1;
   private static final int METHODID_CHANGE_STATUS = 2;
+  private static final int METHODID_LIST_MECHANISM = 3;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -401,6 +482,10 @@ public final class ExternalTreatmentAllocationServiceGrpc {
         case METHODID_CHANGE_STATUS:
           serviceImpl.changeStatus((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_LIST_MECHANISM:
+          serviceImpl.listMechanism((hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismRequest) request,
+              (io.grpc.stub.StreamObserver<hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListMechanismResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -466,6 +551,7 @@ public final class ExternalTreatmentAllocationServiceGrpc {
               .addMethod(getCreateMethod())
               .addMethod(getListMethod())
               .addMethod(getChangeStatusMethod())
+              .addMethod(getListMechanismMethod())
               .build();
         }
       }
