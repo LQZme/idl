@@ -6,6 +6,7 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment
 option java_package = "apollo.external_treatment_plan";
 option java_outer_classname = "ExternalTreatmentPlanOuterClass";
 import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
 
 service ExternalTreatmentPlanService {
   // 创建/更新古法经络按摩外治方案
@@ -23,13 +24,26 @@ service ExternalTreatmentPlanService {
   // 获取方案详情
   rpc Get(GetPlanRequest) returns(GetPlanResponse) {};
   // 根据方案编码获取方案详情
-  rpc GetByCode(GetPlanByCodeRequest) returns(GetPlanResponse) {};
+  rpc GetByCode(GetPlanByCodeRequest) returns(GetPlanResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_plan/{plan_code}"
+    };
+  };
   // 获取方案列表
   rpc List(ListPlanRequest) returns(ListPlanResponse) {};
   // 删除外治方案
-  rpc DeletePlan(DeletePlanRequest) returns(google.protobuf.Empty) {};
+  rpc DeletePlan(DeletePlanRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/external_treatment_plan/{id}"
+    };
+  };
   // 启用、停用
-  rpc ChangeStatus(ChangeStatusRequest) returns(google.protobuf.Empty){};
+  rpc ChangeStatus(ChangeStatusRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      put: "/v1/external_treatment_plan/{id}"
+      body: "*"
+    };
+  };
 
 }
 
@@ -40,7 +54,12 @@ service ExternalTreatmentPlanAllocationService {
   // 获取列表
   rpc List(ListPlanAllocationRequest) returns(ListPlanAllocationResponse) {};
   // 启用、停用
-  rpc ChangeStatus(ChangeStatusRequest) returns(google.protobuf.Empty){};
+  rpc ChangeStatus(ChangeStatusRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      put: "/v1/external_treatment_plan_allocation/{id}"
+      body: "*"
+    };
+  };
   // 更新授权配置
   rpc UpdatePlanAllocation(UpdatePlanAllocationRequest) returns(google.protobuf.Empty){};
 

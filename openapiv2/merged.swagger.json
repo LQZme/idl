@@ -530,7 +530,7 @@
 						}
 					}
 				},
-				"summary": "素问前台红外检查列表",
+				"summary": "素问前台红外舌面检查列表",
 				"tags": [
 					"CheckService"
 				]
@@ -628,7 +628,7 @@
 						}
 					}
 				},
-				"summary": "设备端红外检查列表",
+				"summary": "设备端红外舌面检查列表",
 				"tags": [
 					"CheckService"
 				]
@@ -827,72 +827,6 @@
 					}
 				},
 				"summary": "分页查询算法记录",
-				"tags": [
-					"AlgoRecordService"
-				]
-			}
-		},
-		"/v1/algo/record/receive/body/v2": {
-			"post": {
-				"operationId": "AlgoRecordService_ReceiveBodyV2TAlgoRecord",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/medicalReceiveTAlgoRecordRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicalReceiveTAlgoRecordResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "接收全身2.0算法推送数据",
-				"tags": [
-					"AlgoRecordService"
-				]
-			}
-		},
-		"/v1/algo/record/receive/face/v2": {
-			"post": {
-				"operationId": "AlgoRecordService_ReceiveFaceV2TAlgoRecord",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/medicalReceiveTAlgoRecordRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicalReceiveTAlgoRecordResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "接收头面2.0算法推送数据",
 				"tags": [
 					"AlgoRecordService"
 				]
@@ -1105,6 +1039,13 @@
 						"name": "user_id",
 						"required": true,
 						"type": "string"
+					},
+					{
+						"description": "string 体位名称",
+						"in": "query",
+						"name": "position_name",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -1174,16 +1115,24 @@
 									"type": "string"
 								},
 								"region_point_x": {
-									"title": "区域点x坐标",
+									"title": "左下角区域点x坐标",
 									"type": "string"
 								},
 								"region_point_y": {
-									"title": "区域点y坐标",
+									"title": "左下角区域点y坐标",
 									"type": "string"
 								},
 								"region_type": {
 									"format": "int64",
 									"title": "区域类型 1 点 2 方形 3 圆形",
+									"type": "string"
+								},
+								"right_region_point_x": {
+									"title": "右下角区域点x坐标",
+									"type": "string"
+								},
+								"right_region_point_y": {
+									"title": "右下角区域点y坐标",
 									"type": "string"
 								},
 								"status": {
@@ -1333,16 +1282,24 @@
 									"type": "string"
 								},
 								"region_point_x": {
-									"title": "区域点x坐标",
+									"title": "左下角区域点x坐标",
 									"type": "string"
 								},
 								"region_point_y": {
-									"title": "区域点y坐标",
+									"title": "左下角区域点y坐标",
 									"type": "string"
 								},
 								"region_type": {
 									"format": "int64",
 									"title": "区域类型 1 点 2 方形 3 圆形",
+									"type": "string"
+								},
+								"right_region_point_x": {
+									"title": "右下角区域点x坐标",
+									"type": "string"
+								},
+								"right_region_point_y": {
+									"title": "右下角区域点y坐标",
 									"type": "string"
 								},
 								"status": {
@@ -2683,7 +2640,7 @@
 		},
 		"/v1/external_treatment_plan_allocation/{id}": {
 			"put": {
-				"operationId": "ExternalTreatmentAllocationService_ChangeStatus",
+				"operationId": "ExternalTreatmentPlanAllocationService_ChangeStatus",
 				"parameters": [
 					{
 						"format": "int64",
@@ -2725,7 +2682,7 @@
 				},
 				"summary": "启用、停用",
 				"tags": [
-					"ExternalTreatmentAllocationService"
+					"ExternalTreatmentPlanAllocationService"
 				]
 			}
 		},
@@ -2989,7 +2946,7 @@
 						}
 					}
 				},
-				"summary": "创建/更新推拿外治方案",
+				"summary": "创建/更新古法经络按摩外治方案",
 				"tags": [
 					"GlobalExternalTreatmentPlanService"
 				]
@@ -3022,7 +2979,7 @@
 						}
 					}
 				},
-				"summary": "创建/更新灸外治方案",
+				"summary": "创建/更新智能红外光灸外治方案",
 				"tags": [
 					"GlobalExternalTreatmentPlanService"
 				]
@@ -3121,7 +3078,7 @@
 						}
 					}
 				},
-				"summary": "创建/更新罐外治方案",
+				"summary": "创建/更新纳米国瓷能量罐外治方案",
 				"tags": [
 					"GlobalExternalTreatmentPlanService"
 				]
@@ -3515,7 +3472,7 @@
 						}
 					}
 				},
-				"summary": "接收红外检查数据",
+				"summary": "创建红外检查数据",
 				"tags": [
 					"InfraredCheckService"
 				]
@@ -3671,7 +3628,7 @@
 								},
 								"constitution": {
 									"items": {
-										"$ref": "#/definitions/infrared_fusion_algorithmConstitutionItem",
+										"$ref": "#/definitions/infrared_v2_algorithmConstitution",
 										"type": "object"
 									},
 									"title": "体质信息集合",
@@ -3688,7 +3645,7 @@
 								"hb_temps": {
 									"description": "脏腑区域温度数组",
 									"items": {
-										"$ref": "#/definitions/infrared_fusion_algorithmHbTempsItem",
+										"$ref": "#/definitions/infrared_v2_algorithmHbTemps",
 										"type": "object"
 									},
 									"title": "中医脏腑经络分区温度",
@@ -3726,7 +3683,7 @@
 								},
 								"ren_du_temperature": {
 									"items": {
-										"$ref": "#/definitions/infrared_fusion_algorithmRenDuTemperatureListItem",
+										"$ref": "#/definitions/infrared_v2_algorithmHbTemps",
 										"type": "object"
 									},
 									"title": "任督脉温度数据",
@@ -3747,7 +3704,7 @@
 								"sympton_list": {
 									"description": "证候实体",
 									"items": {
-										"$ref": "#/definitions/infrared_fusion_algorithmSymptonListItem",
+										"$ref": "#/definitions/infrared_v2_algorithmSyndrome",
 										"type": "object"
 									},
 									"title": "红外检查中医提示",
@@ -5495,72 +5452,6 @@
 			}
 		},
 		"/v1/medical_record": {
-			"get": {
-				"operationId": "MedicalRecordService_GetMedicalRecordList",
-				"parameters": [
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "page",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "page_size",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "名字/手机号",
-						"in": "query",
-						"name": "filter",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "状态, 1待诊 2接诊中 3已完成",
-						"format": "int64",
-						"in": "query",
-						"name": "status",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "开始时间",
-						"in": "query",
-						"name": "start_time",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "结束时间",
-						"in": "query",
-						"name": "end_time",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medical_recordGetMedicalRecordListResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "病历列表",
-				"tags": [
-					"MedicalRecordService"
-				]
-			},
 			"post": {
 				"operationId": "MedicalRecordService_CreateMedicalRecord",
 				"parameters": [
@@ -5594,38 +5485,6 @@
 			}
 		},
 		"/v1/medical_record/{id}": {
-			"delete": {
-				"operationId": "MedicalRecordService_DeleteMedicalRecord",
-				"parameters": [
-					{
-						"description": "病历Id",
-						"format": "int64",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "删除病历",
-				"tags": [
-					"MedicalRecordService"
-				]
-			},
 			"get": {
 				"operationId": "MedicalRecordService_GetMedicalRecord",
 				"parameters": [
@@ -6476,6 +6335,12 @@
 						"name": "id",
 						"required": true,
 						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "check_id",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -7185,351 +7050,6 @@
 				]
 			}
 		},
-		"/v1/temperature_measurement_tools/check/{check_id}/user/{user_id}": {
-			"delete": {
-				"operationId": "TemperatureMeasurementToolsService_DeleteAll",
-				"parameters": [
-					{
-						"description": "检查id",
-						"in": "path",
-						"name": "check_id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"description": "用户id",
-						"in": "path",
-						"name": "user_id",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "删除全部",
-				"tags": [
-					"TemperatureMeasurementToolsService"
-				]
-			},
-			"get": {
-				"operationId": "TemperatureMeasurementToolsService_List",
-				"parameters": [
-					{
-						"description": "检查id",
-						"in": "path",
-						"name": "check_id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"description": "用户id",
-						"in": "path",
-						"name": "user_id",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/temperature_measurement_toolsListResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取列表",
-				"tags": [
-					"TemperatureMeasurementToolsService"
-				]
-			},
-			"post": {
-				"operationId": "TemperatureMeasurementToolsService_Create",
-				"parameters": [
-					{
-						"description": "检查id",
-						"in": "path",
-						"name": "check_id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"description": "用户id",
-						"in": "path",
-						"name": "user_id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"id": {
-									"format": "int64",
-									"type": "string"
-								},
-								"position": {
-									"title": "体位",
-									"type": "string"
-								},
-								"position_name": {
-									"title": "体位名称",
-									"type": "string"
-								},
-								"region_name": {
-									"title": "区域名称",
-									"type": "string"
-								},
-								"region_point_length": {
-									"title": "区域长度，用于方形工具",
-									"type": "string"
-								},
-								"region_point_radius": {
-									"title": "区域半径，用于圆形工具",
-									"type": "string"
-								},
-								"region_point_x": {
-									"title": "区域点x坐标",
-									"type": "string"
-								},
-								"region_point_y": {
-									"title": "区域点y坐标",
-									"type": "string"
-								},
-								"region_type": {
-									"format": "int64",
-									"title": "区域类型 1 点 2 方形 3 圆形",
-									"type": "string"
-								},
-								"status": {
-									"format": "int64",
-									"title": "是否隐藏 1是 2否",
-									"type": "string"
-								},
-								"temp_avg": {
-									"title": "平均温度",
-									"type": "string"
-								},
-								"temp_max": {
-									"title": "最高温度",
-									"type": "string"
-								},
-								"temp_min": {
-									"title": "最低温度",
-									"type": "string"
-								},
-								"update_time": {
-									"title": "更新时间",
-									"type": "string"
-								},
-								"user_name": {
-									"title": "用户名",
-									"type": "string"
-								}
-							},
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/temperature_measurement_toolsTemperatureMeasurementToolsItem"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建",
-				"tags": [
-					"TemperatureMeasurementToolsService"
-				]
-			}
-		},
-		"/v1/temperature_measurement_tools/check/{check_id}/user/{user_id}/item/{id}": {
-			"delete": {
-				"operationId": "TemperatureMeasurementToolsService_Delete",
-				"parameters": [
-					{
-						"description": "检查id",
-						"in": "path",
-						"name": "check_id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"description": "用户id",
-						"in": "path",
-						"name": "user_id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "删除",
-				"tags": [
-					"TemperatureMeasurementToolsService"
-				]
-			},
-			"put": {
-				"operationId": "TemperatureMeasurementToolsService_Update",
-				"parameters": [
-					{
-						"description": "检查id",
-						"in": "path",
-						"name": "check_id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"description": "用户id",
-						"in": "path",
-						"name": "user_id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"position": {
-									"title": "体位",
-									"type": "string"
-								},
-								"position_name": {
-									"title": "体位名称",
-									"type": "string"
-								},
-								"region_name": {
-									"title": "区域名称",
-									"type": "string"
-								},
-								"region_point_length": {
-									"title": "区域长度，用于方形工具",
-									"type": "string"
-								},
-								"region_point_radius": {
-									"title": "区域半径，用于圆形工具",
-									"type": "string"
-								},
-								"region_point_x": {
-									"title": "区域点x坐标",
-									"type": "string"
-								},
-								"region_point_y": {
-									"title": "区域点y坐标",
-									"type": "string"
-								},
-								"region_type": {
-									"format": "int64",
-									"title": "区域类型 1 点 2 方形 3 圆形",
-									"type": "string"
-								},
-								"status": {
-									"format": "int64",
-									"title": "是否隐藏 1是 2否",
-									"type": "string"
-								},
-								"temp_avg": {
-									"title": "平均温度",
-									"type": "string"
-								},
-								"temp_max": {
-									"title": "最高温度",
-									"type": "string"
-								},
-								"temp_min": {
-									"title": "最低温度",
-									"type": "string"
-								},
-								"update_time": {
-									"title": "更新时间",
-									"type": "string"
-								},
-								"user_name": {
-									"title": "用户名",
-									"type": "string"
-								}
-							},
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/temperature_measurement_toolsTemperatureMeasurementToolsItem"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "更新",
-				"tags": [
-					"TemperatureMeasurementToolsService"
-				]
-			}
-		},
 		"/v1/therapeutic_method": {
 			"get": {
 				"operationId": "TherapeuticMethodService_List",
@@ -8031,6 +7551,10 @@
 					"title": "机构编号",
 					"type": "string"
 				},
+				"clinicName": {
+					"title": "机构名称",
+					"type": "string"
+				},
 				"snCodes": {
 					"items": {
 						"type": "string"
@@ -8143,7 +7667,7 @@
 					"type": "string"
 				}
 			},
-			"title": "红外检查列表返回vo",
+			"title": "红外舌面检查列表返回vo",
 			"type": "object"
 		},
 		"deviceCheckRecord": {
@@ -8191,7 +7715,7 @@
 				},
 				"project": {
 					"format": "int64",
-					"title": "检查项目 1.全身红外检查 2.头面红外检查",
+					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)",
 					"type": "string"
 				},
 				"username": {
@@ -8267,11 +7791,11 @@
 				},
 				"project": {
 					"format": "int64",
-					"title": "检查项目 1.全身红外检查 2.头面红外检查",
+					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)",
 					"type": "string"
 				},
 				"projectName": {
-					"title": "检查项目名称 1.全身红外检查 2.头面红外检查",
+					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)",
 					"type": "string"
 				},
 				"username": {
@@ -8333,7 +7857,7 @@
 					"type": "string"
 				}
 			},
-			"title": "素问前台红外检查请求参数",
+			"title": "素问前台红外舌面检查请求参数",
 			"type": "object"
 		},
 		"deviceClinicInfo": {
@@ -8387,6 +7911,10 @@
 		},
 		"deviceDeactivateDeviceRequest": {
 			"properties": {
+				"enableFlag": {
+					"title": "true:启用；false:停用 - 为空默认为停用",
+					"type": "boolean"
+				},
 				"sn": {
 					"title": "设备编号",
 					"type": "string"
@@ -8446,7 +7974,7 @@
 					"type": "string"
 				}
 			},
-			"title": "设备端红外检查请求参数",
+			"title": "设备端红外舌面检查请求参数",
 			"type": "object"
 		},
 		"deviceDeviceCountVoResponse": {
@@ -8932,6 +8460,10 @@
 					},
 					"title": "图像温度数组不能为空,List\u003cint64\u003e",
 					"type": "array"
+				},
+				"temperaturesRaw": {
+					"title": "zip且base64编码之后的温度数组，结构为{\"temp_array\":[[]]}json字符串",
+					"type": "string"
 				}
 			},
 			"title": "红外图像上传参数",
@@ -8958,6 +8490,16 @@
 					},
 					"title": "环境参数数据",
 					"type": "array"
+				},
+				"grayMax": {
+					"format": "float",
+					"title": "灰度最大值",
+					"type": "number"
+				},
+				"grayMin": {
+					"format": "float",
+					"title": "灰度最大值",
+					"type": "number"
 				},
 				"grayscaleUrl": {
 					"title": "灰度数组文件路径",
@@ -8994,6 +8536,16 @@
 					"title": "体位类型",
 					"type": "string"
 				},
+				"temMax": {
+					"format": "float",
+					"title": "温度最大值",
+					"type": "number"
+				},
+				"temMin": {
+					"format": "float",
+					"title": "温度最大值",
+					"type": "number"
+				},
 				"temperatureCoefficient": {
 					"format": "int64",
 					"title": "温度系数",
@@ -9008,7 +8560,7 @@
 					"type": "string"
 				}
 			},
-			"title": "查询设备信息",
+			"title": "红外图像上传返回参数",
 			"type": "object"
 		},
 		"deviceSnCodesQueryRequest": {
@@ -9084,39 +8636,6 @@
 			"type": "object"
 		},
 		"examination_medical_adviceCreateResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"update_time": {
-					"title": "更新时间",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"examination_medical_adviceCreateUpdateRequest": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"medical_record_id": {
-					"format": "int64",
-					"title": "病历id",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"examination_medical_adviceCreateUpdateResponse": {
 			"properties": {
 				"items": {
 					"items": {
@@ -10361,59 +9880,6 @@
 			},
 			"type": "object"
 		},
-		"external_treatment_planPatStep": {
-			"properties": {
-				"content": {
-					"title": "步骤内容",
-					"type": "string"
-				},
-				"duration": {
-					"format": "int64",
-					"title": "时长（分钟）",
-					"type": "string"
-				},
-				"efficacy": {
-					"title": "功效",
-					"type": "string"
-				},
-				"external_treat_id": {
-					"format": "int64",
-					"title": "外治方案id",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"key_acupoint": {
-					"title": "重点穴位",
-					"type": "string"
-				},
-				"no": {
-					"format": "int64",
-					"title": "第几步",
-					"type": "string"
-				},
-				"operation_direction": {
-					"title": "操作方向",
-					"type": "string"
-				},
-				"pictures": {
-					"title": "配图",
-					"type": "string"
-				},
-				"position": {
-					"title": "体位",
-					"type": "string"
-				},
-				"technique": {
-					"title": "手法",
-					"type": "string"
-				}
-			},
-			"title": "自然拍打法步骤表",
-			"type": "object"
-		},
 		"external_treatment_planPatStepRequest": {
 			"properties": {
 				"content": {
@@ -10718,115 +10184,6 @@
 			},
 			"type": "object"
 		},
-		"infrared_fusion_algorithmConstitutionItem": {
-			"properties": {
-				"GB_code": {
-					"title": "国标编码",
-					"type": "string"
-				},
-				"name": {
-					"title": "体质名称",
-					"type": "string"
-				},
-				"score": {
-					"format": "int64",
-					"title": "体质得分",
-					"type": "string"
-				}
-			},
-			"title": "体质信息",
-			"type": "object"
-		},
-		"infrared_fusion_algorithmHbTempsItem": {
-			"properties": {
-				"name": {
-					"title": "脏腑区域名称",
-					"type": "string"
-				},
-				"temp": {
-					"$ref": "#/definitions/infrared_fusion_algorithmTempItem",
-					"title": "脏腑区域温度"
-				}
-			},
-			"title": "脏腑区域温度",
-			"type": "object"
-		},
-		"infrared_fusion_algorithmRenDuTemperatureListItem": {
-			"properties": {
-				"acupointName": {
-					"title": "穴位名称",
-					"type": "string"
-				},
-				"average": {
-					"format": "double",
-					"title": "平均值",
-					"type": "number"
-				},
-				"max": {
-					"format": "double",
-					"title": "最大值",
-					"type": "number"
-				},
-				"min": {
-					"format": "double",
-					"title": "最小值",
-					"type": "number"
-				},
-				"typeName": {
-					"title": "所属经络（任脉、督脉）",
-					"type": "string"
-				}
-			},
-			"title": "任督脉温度数据",
-			"type": "object"
-		},
-		"infrared_fusion_algorithmSymptonListItem": {
-			"properties": {
-				"performance": {
-					"title": "表现",
-					"type": "string"
-				},
-				"suggest": {
-					"title": "治则",
-					"type": "string"
-				},
-				"suggestDescription": {
-					"title": "治则描述",
-					"type": "string"
-				},
-				"zhengHou": {
-					"title": "证候",
-					"type": "string"
-				}
-			},
-			"title": "证候实体",
-			"type": "object"
-		},
-		"infrared_fusion_algorithmTempItem": {
-			"properties": {
-				"avg": {
-					"format": "double",
-					"title": "脏腑区域温度平均值",
-					"type": "number"
-				},
-				"delta": {
-					"format": "int64",
-					"title": "脏腑区域温度差值",
-					"type": "string"
-				},
-				"max": {
-					"format": "int64",
-					"title": "脏腑区域温度最大值",
-					"type": "string"
-				},
-				"min": {
-					"format": "int64",
-					"title": "脏腑区域温度最小值",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"infrared_image_transTransOneRequest": {
 			"properties": {
 				"check_id": {
@@ -11100,18 +10457,6 @@
 			},
 			"type": "object"
 		},
-		"itemenum_position": {
-			"default": "default",
-			"enum": [
-				"default",
-				"follow_main_suit",
-				"MainSuit",
-				"current_medical_history",
-				"physical_examination"
-			],
-			"title": "- follow_main_suit: 跟着所属主诉的位置\n - MainSuit: 主诉\n - current_medical_history: 现病史\n - physical_examination: 体格检查",
-			"type": "string"
-		},
 		"medicalAlgoReceiveFinishResponse": {
 			"properties": {
 				"algoVersion": {
@@ -11119,95 +10464,6 @@
 				},
 				"checkId": {
 					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"medicalAlgoRecordData": {
-			"properties": {
-				"algo_version": {
-					"type": "string"
-				},
-				"check_id": {
-					"type": "string"
-				},
-				"jingluo_array": {
-					"items": {
-						"$ref": "#/definitions/medicalJingluoArray",
-						"type": "object"
-					},
-					"title": "经络数组",
-					"type": "array"
-				},
-				"mask_array": {
-					"items": {
-						"$ref": "#/definitions/medicalMaskArray",
-						"type": "object"
-					},
-					"title": "标注信息集合",
-					"type": "array"
-				},
-				"point_array": {
-					"items": {
-						"$ref": "#/definitions/medicalPointArray",
-						"type": "object"
-					},
-					"title": "穴位信息集合",
-					"type": "array"
-				},
-				"request_id": {
-					"type": "string"
-				},
-				"result": {
-					"$ref": "#/definitions/medicalAlgoRecordResult"
-				}
-			},
-			"type": "object"
-		},
-		"medicalAlgoRecordResult": {
-			"properties": {
-				"constitution": {
-					"items": {
-						"$ref": "#/definitions/medicalConstitution",
-						"type": "object"
-					},
-					"title": "体质信息集合",
-					"type": "array"
-				},
-				"hb_temps": {
-					"items": {
-						"$ref": "#/definitions/medicalHbTemps",
-						"type": "object"
-					},
-					"title": "脏腑区域温度数组",
-					"type": "array"
-				},
-				"status_score": {
-					"format": "double",
-					"title": "全身状态得分",
-					"type": "number"
-				},
-				"syndrome": {
-					"items": {
-						"$ref": "#/definitions/medicalSyndrome",
-						"type": "object"
-					},
-					"title": "证候对象集合",
-					"type": "array"
-				},
-				"syndrome_status": {
-					"items": {
-						"type": "string"
-					},
-					"title": "证候状态",
-					"type": "array"
-				},
-				"yin_yang_status": {
-					"items": {
-						"type": "string"
-					},
-					"title": "阴阳状态",
-					"type": "array"
 				}
 			},
 			"type": "object"
@@ -11264,7 +10520,6 @@
 					"type": "string"
 				},
 				"patientId": {
-					"format": "int64",
 					"title": "患者id",
 					"type": "string"
 				},
@@ -11291,21 +10546,6 @@
 				}
 			},
 			"title": "检查记录信息",
-			"type": "object"
-		},
-		"medicalConstitution": {
-			"properties": {
-				"GB_code": {
-					"type": "string"
-				},
-				"name": {
-					"type": "string"
-				},
-				"score": {
-					"format": "double",
-					"type": "number"
-				}
-			},
 			"type": "object"
 		},
 		"medicalCreateTAlgoRecordRequest": {
@@ -11366,6 +10606,16 @@
 					"title": "环境参数数据",
 					"type": "array"
 				},
+				"grayMax": {
+					"format": "int32",
+					"title": "灰度最大值",
+					"type": "integer"
+				},
+				"grayMin": {
+					"format": "int32",
+					"title": "灰度最小值",
+					"type": "integer"
+				},
 				"grayscaleUrl": {
 					"title": "灰度数组文件路径",
 					"type": "string"
@@ -11401,6 +10651,16 @@
 					"title": "体位类型",
 					"type": "string"
 				},
+				"temMax": {
+					"format": "float",
+					"title": "温度最大值",
+					"type": "number"
+				},
+				"temMin": {
+					"format": "float",
+					"title": "温度最小值",
+					"type": "number"
+				},
 				"temperatureCoefficient": {
 					"format": "int64",
 					"title": "温度系数",
@@ -11420,9 +10680,8 @@
 		"medicalCreateTInfraredCheckResponse": {
 			"properties": {
 				"result": {
-					"format": "int32",
 					"title": "添加结果",
-					"type": "integer"
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -12572,6 +11831,10 @@
 				},
 				"outpatientId": {
 					"title": "病历id",
+					"type": "string"
+				},
+				"outpatientNo": {
+					"title": "门诊流水号",
 					"type": "string"
 				},
 				"outpatientNumber": {
@@ -14116,7 +13379,7 @@
 			"properties": {
 				"check_info": {
 					"items": {
-						"$ref": "#/definitions/medicalTInfraredCheck",
+						"$ref": "#/definitions/medicalInfraredCheckResponse",
 						"type": "object"
 					},
 					"title": "检查信息",
@@ -14133,44 +13396,6 @@
 			},
 			"type": "object"
 		},
-		"medicalHbTemps": {
-			"properties": {
-				"name": {
-					"title": "脏腑区域名称",
-					"type": "string"
-				},
-				"temp": {
-					"$ref": "#/definitions/medicalHbTempsTemp",
-					"title": "脏腑区域温度"
-				}
-			},
-			"type": "object"
-		},
-		"medicalHbTempsTemp": {
-			"properties": {
-				"avg": {
-					"format": "double",
-					"title": "脏腑区域温度平均值",
-					"type": "number"
-				},
-				"delta": {
-					"format": "double",
-					"title": "脏腑区域温度△T",
-					"type": "number"
-				},
-				"max": {
-					"format": "double",
-					"title": "脏腑区域温度最大值",
-					"type": "number"
-				},
-				"min": {
-					"format": "double",
-					"title": "脏腑区域温度最小值",
-					"type": "number"
-				}
-			},
-			"type": "object"
-		},
 		"medicalInfraredCheckFinishRequest": {
 			"properties": {
 				"checkId": {
@@ -14182,8 +13407,7 @@
 		"medicalInfraredCheckFinishResponse": {
 			"properties": {
 				"result": {
-					"format": "int32",
-					"type": "integer"
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -14290,7 +13514,7 @@
 				},
 				"constitution": {
 					"items": {
-						"$ref": "#/definitions/infrared_fusion_algorithmConstitutionItem",
+						"$ref": "#/definitions/infrared_v2_algorithmConstitution",
 						"type": "object"
 					},
 					"title": "体质信息集合",
@@ -14307,7 +13531,7 @@
 				"hb_temps": {
 					"description": "脏腑区域温度数组",
 					"items": {
-						"$ref": "#/definitions/infrared_fusion_algorithmHbTempsItem",
+						"$ref": "#/definitions/infrared_v2_algorithmHbTemps",
 						"type": "object"
 					},
 					"title": "中医脏腑经络分区温度",
@@ -14345,7 +13569,7 @@
 				},
 				"ren_du_temperature": {
 					"items": {
-						"$ref": "#/definitions/infrared_fusion_algorithmRenDuTemperatureListItem",
+						"$ref": "#/definitions/infrared_v2_algorithmHbTemps",
 						"type": "object"
 					},
 					"title": "任督脉温度数据",
@@ -14366,7 +13590,7 @@
 				"sympton_list": {
 					"description": "证候实体",
 					"items": {
-						"$ref": "#/definitions/infrared_fusion_algorithmSymptonListItem",
+						"$ref": "#/definitions/infrared_v2_algorithmSyndrome",
 						"type": "object"
 					},
 					"title": "红外检查中医提示",
@@ -14374,37 +13598,6 @@
 				}
 			},
 			"title": "报告主体",
-			"type": "object"
-		},
-		"medicalJingluoArray": {
-			"properties": {
-				"circle_deviation": {
-					"format": "double",
-					"title": "经络循环偏离值",
-					"type": "number"
-				},
-				"circle_status": {
-					"format": "int64",
-					"title": "经络偏离值",
-					"type": "string"
-				},
-				"code": {
-					"type": "string"
-				},
-				"jingluo_deviation": {
-					"format": "double",
-					"title": "经络偏离值",
-					"type": "number"
-				},
-				"jingluo_status": {
-					"format": "int64",
-					"title": "经络状态",
-					"type": "string"
-				},
-				"name": {
-					"type": "string"
-				}
-			},
 			"type": "object"
 		},
 		"medicalListAlgoRecordResponse": {
@@ -14422,12 +13615,11 @@
 		},
 		"medicalListInfraredCheckResponse": {
 			"properties": {
-				"items": {
+				"infraredCheckResponses": {
 					"items": {
-						"$ref": "#/definitions/medicalTInfraredCheck",
+						"$ref": "#/definitions/medicalInfraredCheckResponse",
 						"type": "object"
 					},
-					"title": "list",
 					"type": "array"
 				}
 			},
@@ -14696,131 +13888,6 @@
 					},
 					"title": "list",
 					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"medicalMaskArray": {
-			"properties": {
-				"img_type": {
-					"title": "图片类型（体位）",
-					"type": "string"
-				},
-				"mask_code": {
-					"title": "mask编码",
-					"type": "string"
-				},
-				"mask_img": {
-					"title": "标注的图片地址",
-					"type": "string"
-				},
-				"regions": {
-					"items": {
-						"$ref": "#/definitions/medicalMaskArrayRegions",
-						"type": "object"
-					},
-					"title": "标注区域信息集合",
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"medicalMaskArrayRegions": {
-			"properties": {
-				"avg": {
-					"format": "double",
-					"title": "平均温度",
-					"type": "number"
-				},
-				"deltat": {
-					"format": "double",
-					"type": "number"
-				},
-				"label_name": {
-					"title": "区域名称",
-					"type": "string"
-				},
-				"label_number": {
-					"format": "int64",
-					"title": "区域编码",
-					"type": "string"
-				},
-				"max": {
-					"format": "double",
-					"title": "最大温度",
-					"type": "number"
-				},
-				"min": {
-					"format": "double",
-					"title": "最小温度",
-					"type": "number"
-				},
-				"ratio": {
-					"format": "double",
-					"type": "number"
-				}
-			},
-			"type": "object"
-		},
-		"medicalPointArray": {
-			"properties": {
-				"img_type": {
-					"type": "string"
-				},
-				"points": {
-					"items": {
-						"$ref": "#/definitions/medicalPointArrayPoints",
-						"type": "object"
-					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"medicalPointArrayPoints": {
-			"properties": {
-				"code": {
-					"type": "string"
-				},
-				"current_temperature": {
-					"format": "double",
-					"title": "当前穴位温度",
-					"type": "number"
-				},
-				"deltat": {
-					"format": "double",
-					"type": "number"
-				},
-				"deviation": {
-					"format": "double",
-					"title": "偏离值",
-					"type": "number"
-				},
-				"difference": {
-					"format": "double",
-					"title": "差值",
-					"type": "number"
-				},
-				"location": {
-					"items": {
-						"format": "int64",
-						"type": "string"
-					},
-					"title": "index0为x轴 1为y轴",
-					"type": "array"
-				},
-				"name": {
-					"title": "穴位编码",
-					"type": "string"
-				},
-				"status": {
-					"format": "int64",
-					"type": "string"
-				},
-				"temp": {
-					"format": "double",
-					"title": "穴位温度",
-					"type": "number"
 				}
 			},
 			"type": "object"
@@ -15398,97 +14465,6 @@
 			},
 			"type": "object"
 		},
-		"medicalReceiveTAlgoRecordRequest": {
-			"properties": {
-				"code": {
-					"format": "int64",
-					"type": "string"
-				},
-				"data": {
-					"$ref": "#/definitions/medicalAlgoRecordData"
-				},
-				"msg": {
-					"type": "string"
-				},
-				"msgId": {
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"medicalReceiveTAlgoRecordResponse": {
-			"properties": {
-				"result": {
-					"format": "int32",
-					"title": "添加结果",
-					"type": "integer"
-				}
-			},
-			"type": "object"
-		},
-		"medicalSyndrome": {
-			"properties": {
-				"GB_Code": {
-					"type": "string"
-				},
-				"content": {
-					"items": {
-						"$ref": "#/definitions/medicalSyndromeContent",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"name": {
-					"type": "string"
-				},
-				"severity_score": {
-					"format": "double",
-					"title": "体质得分",
-					"type": "number"
-				}
-			},
-			"type": "object"
-		},
-		"medicalSyndromeContent": {
-			"properties": {
-				"img_type": {
-					"title": "图片类型（体位）",
-					"type": "string"
-				},
-				"location": {
-					"$ref": "#/definitions/medicalSyndromeContentLocation",
-					"title": "坐标信息"
-				},
-				"mask_code": {
-					"title": "图片所在mask编码",
-					"type": "string"
-				},
-				"res": {
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"medicalSyndromeContentLocation": {
-			"properties": {
-				"region_label": {
-					"title": "区域字典编码",
-					"type": "string"
-				},
-				"region_location": {
-					"items": {
-						"type": "string"
-					},
-					"title": "index0为x轴 1为y轴",
-					"type": "array"
-				},
-				"region_name": {
-					"title": "区域名称",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"medicalTAlgoRecord": {
 			"properties": {
 				"algo_id": {
@@ -15507,58 +14483,6 @@
 				},
 				"responseParam": {
 					"title": "响应参数",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"medicalTInfraredCheck": {
-			"properties": {
-				"checkId": {
-					"title": "检查id",
-					"type": "string"
-				},
-				"checkType": {
-					"title": "检查类型",
-					"type": "string"
-				},
-				"grayscaleUrl": {
-					"title": "灰度数组文件路径",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"title": "id  返回为空",
-					"type": "string"
-				},
-				"imageHeight": {
-					"format": "int64",
-					"title": "图像高度px",
-					"type": "string"
-				},
-				"imageUrl": {
-					"title": "灰度生成图像",
-					"type": "string"
-				},
-				"imageWidth": {
-					"format": "int64",
-					"title": "图像宽度px",
-					"type": "string"
-				},
-				"patientId": {
-					"title": "患者id",
-					"type": "string"
-				},
-				"positionName": {
-					"title": "体位名称",
-					"type": "string"
-				},
-				"positionType": {
-					"title": "体位类型",
-					"type": "string"
-				},
-				"temperaturesUrl": {
-					"title": "温度数组文件路径",
 					"type": "string"
 				}
 			},
@@ -16282,6 +15206,10 @@
 				},
 				"outpatientId": {
 					"title": "病历id",
+					"type": "string"
+				},
+				"outpatientNo": {
+					"title": "门诊流水号",
 					"type": "string"
 				},
 				"outpatientNumber": {
@@ -17314,6 +16242,10 @@
 		},
 		"medicalTPatientImage": {
 			"properties": {
+				"check_id": {
+					"title": "检查id",
+					"type": "string"
+				},
 				"createTime": {
 					"title": "系统创建时间 非采集时间 不用传",
 					"type": "string"
@@ -18274,8 +17206,9 @@
 					"type": "string"
 				},
 				"bedNumber": {
+					"format": "int32",
 					"title": "病床号",
-					"type": "string"
+					"type": "integer"
 				},
 				"clinicalDiagnosis": {
 					"title": "临床诊断",
@@ -18483,16 +17416,24 @@
 					"type": "string"
 				},
 				"region_point_x": {
-					"title": "区域点x坐标",
+					"title": "左下角区域点x坐标",
 					"type": "string"
 				},
 				"region_point_y": {
-					"title": "区域点y坐标",
+					"title": "左下角区域点y坐标",
 					"type": "string"
 				},
 				"region_type": {
 					"format": "int64",
 					"title": "区域类型 1 点 2 方形 3 圆形",
+					"type": "string"
+				},
+				"right_region_point_x": {
+					"title": "右下角区域点x坐标",
+					"type": "string"
+				},
+				"right_region_point_y": {
+					"title": "右下角区域点y坐标",
 					"type": "string"
 				},
 				"status": {
@@ -21570,8 +20511,8 @@
 		},
 		"medicalinspectSubResponse": {
 			"properties": {
-				"data": {
-					"type": "string"
+				"inspect": {
+					"$ref": "#/definitions/medicalTMedicalRecordInspect"
 				}
 			},
 			"type": "object"
@@ -21762,6 +20703,18 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"multiple_symptomsGetSymptomsElementScoreResp": {
+			"properties": {
+				"score": {
+					"additionalProperties": {
+						"format": "float",
+						"type": "number"
+					},
+					"type": "object"
 				}
 			},
 			"type": "object"
@@ -22422,6 +21375,24 @@
 			},
 			"type": "object"
 		},
+		"prescriptionGetPrescriptionResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
+						"type": "object"
+					},
+					"title": "处方列表",
+					"type": "array"
+				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"prescriptionPrescriptionBasicAndDrugInfo": {
 			"properties": {
 				"daily_dosage": {
@@ -22591,8 +21562,10 @@
 					"type": "string"
 				},
 				"position": {
-					"$ref": "#/definitions/itemenum_position",
-					"title": "位置编号[-1:跟着所属主诉的位置|1:主诉|2:现病史|3:体格检查]"
+					"description": "位置编号[-1:跟着所属主诉的位置|1:主诉|2:现病史|3:体格检查]",
+					"format": "int64",
+					"title": "enum enum_position{\n   default = 0;\n   follow_main_suit = -1;//跟着所属主诉的位置\n   MainSuit = 1;//主诉\n   current_medical_history = 2;//现病史\n   physical_examination = 3;//体格检查\n }",
+					"type": "string"
 				},
 				"subject_to": {
 					"items": {
@@ -22722,93 +21695,6 @@
 				}
 			},
 			"title": "证候字典表",
-			"type": "object"
-		},
-		"temperature_measurement_toolsListResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/temperature_measurement_toolsTemperatureMeasurementToolsItem",
-						"type": "object"
-					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"temperature_measurement_toolsTemperatureMeasurementToolsItem": {
-			"properties": {
-				"check_id": {
-					"title": "检查id",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"position": {
-					"title": "体位",
-					"type": "string"
-				},
-				"position_name": {
-					"title": "体位名称",
-					"type": "string"
-				},
-				"region_name": {
-					"title": "区域名称",
-					"type": "string"
-				},
-				"region_point_length": {
-					"title": "区域长度，用于方形工具",
-					"type": "string"
-				},
-				"region_point_radius": {
-					"title": "区域半径，用于圆形工具",
-					"type": "string"
-				},
-				"region_point_x": {
-					"title": "区域点x坐标",
-					"type": "string"
-				},
-				"region_point_y": {
-					"title": "区域点y坐标",
-					"type": "string"
-				},
-				"region_type": {
-					"format": "int64",
-					"title": "区域类型 1 点 2 方形 3 圆形",
-					"type": "string"
-				},
-				"status": {
-					"format": "int64",
-					"title": "是否隐藏 1是 2否",
-					"type": "string"
-				},
-				"temp_avg": {
-					"title": "平均温度",
-					"type": "string"
-				},
-				"temp_max": {
-					"title": "最高温度",
-					"type": "string"
-				},
-				"temp_min": {
-					"title": "最低温度",
-					"type": "string"
-				},
-				"update_time": {
-					"title": "更新时间",
-					"type": "string"
-				},
-				"user_id": {
-					"title": "用户id",
-					"type": "string"
-				},
-				"user_name": {
-					"title": "用户名",
-					"type": "string"
-				}
-			},
 			"type": "object"
 		},
 		"therapeutic_methodListResponse": {

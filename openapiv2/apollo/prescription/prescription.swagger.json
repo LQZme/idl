@@ -15,8 +15,185 @@
   "produces": [
     "application/json"
   ],
-  "paths": {},
+  "paths": {
+    "/v1/prescription": {
+      "post": {
+        "summary": "新建或更新处方",
+        "operationId": "PrescriptionService_CreateUpdatePrescription",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/prescriptionCreateUpdateResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
+            }
+          }
+        ],
+        "tags": [
+          "PrescriptionService"
+        ]
+      }
+    },
+    "/v1/prescription/collected": {
+      "get": {
+        "summary": "获取已收藏的处方",
+        "operationId": "PrescriptionService_GetCollectedPrescription",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/prescriptionGetCollectedPrescriptionResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "doctor_id",
+            "description": "医生（唯一标识）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "PrescriptionService"
+        ]
+      },
+      "post": {
+        "summary": "收藏处方",
+        "operationId": "PrescriptionService_CollectPrescription",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/prescriptionCollectPrescriptionRequest"
+            }
+          }
+        ],
+        "tags": [
+          "PrescriptionService"
+        ]
+      }
+    },
+    "/v1/prescription/{id}": {
+      "delete": {
+        "summary": "删除处方",
+        "operationId": "PrescriptionService_DeletePrescription",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "description": "处方id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "PrescriptionService"
+        ]
+      }
+    }
+  },
   "definitions": {
+    "prescriptionCollectPrescriptionRequest": {
+      "type": "object",
+      "properties": {
+        "doctor_id": {
+          "type": "string",
+          "title": "医生（唯一标识）"
+        },
+        "name": {
+          "type": "string",
+          "title": "处方名称"
+        },
+        "machining_type": {
+          "type": "string",
+          "format": "int64",
+          "title": "加工类型, 1无 2代煎 3打粉"
+        },
+        "dosage_total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总剂数"
+        },
+        "daily_dosage": {
+          "type": "string",
+          "format": "int64",
+          "title": "每日剂数"
+        },
+        "daily_frequency": {
+          "type": "string",
+          "format": "int64",
+          "title": "分几次服用"
+        },
+        "desc": {
+          "type": "string",
+          "title": "处方说明"
+        },
+        "drugs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/prescriptionDrugInfo"
+          },
+          "title": "药材信息"
+        }
+      }
+    },
     "prescriptionCollectedPrescriptionInfo": {
       "type": "object",
       "properties": {

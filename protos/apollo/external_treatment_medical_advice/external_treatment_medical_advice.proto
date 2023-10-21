@@ -6,12 +6,23 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/external_treatment
 option java_package = "apollo.external_treatment_medical_advice";
 option java_outer_classname = "ExternalTreatmentMedicalAdviceOuterClass";
 import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
 
 service ExternalTreatmentMedicalAdviceService {
   // 创建/更新外治方案
-  rpc CreateUpdate(ExternalTreatmentMedicalAdviceDetail) returns(CreateUpdateResponse) {};
+  rpc CreateUpdate(ExternalTreatmentMedicalAdviceDetail) returns(CreateUpdateResponse) {
+    option (google.api.http) = {
+      post: "/v1/external_treatment_medical_advice"
+      body: "*"
+    };
+  };
   // 删除外治方案
-  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {};
+  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/external_treatment_medical_advice/{id}"
+    };
+  };
   // 获取外治方案
   rpc Get(GetRequest) returns(ExternalTreatmentMedicalAdviceDetail) {};
 }

@@ -21,23 +21,11 @@ service MedicalRecordService {
       body: "*"
     };
   };
-  // 病历列表
-  rpc GetMedicalRecordList(apollo.medical_record.GetMedicalRecordListRequest) returns(apollo.medical_record.GetMedicalRecordListResponse) {
-    option (google.api.http) = {
-      get: "/v1/medical_record"
-    };
-  };
   // 更新病历
   rpc UpdateMedicalRecord(UpdateMedicalRecordRequest) returns(UpdateMedicalRecordResponse) {
     option (google.api.http) = {
       put: "/v1/medical_record/{id}"
       body: "*"
-    };
-  };
-  // 删除病历
-  rpc DeleteMedicalRecord(apollo.medical_record.DeleteMedicalRecordRequest) returns(google.protobuf.Empty) {
-    option (google.api.http) = {
-      delete: "/v1/medical_record/{id}"
     };
   };
   // 获取病历详情

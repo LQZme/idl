@@ -52,29 +52,10 @@ service ExternalTreatmentPlanService {
       body: "*"
     };
   };
-  // 根据方案编码获取方案详情
-  rpc GetByCode(apollo.external_treatment_plan.GetPlanByCodeRequest) returns(apollo.external_treatment_plan.GetPlanResponse) {
-    option (google.api.http) = {
-      get: "/v1/external_treatment_plan/{plan_code}"
-    };
-  };
   // 获取方案列表
   rpc List(apollo.external_treatment_plan.ListPlanRequest) returns(apollo.external_treatment_plan.ListPlanResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_plan"
-    };
-  };
-  // 删除外治方案
-  rpc DeletePlan(apollo.external_treatment_plan.DeletePlanRequest) returns(google.protobuf.Empty) {
-    option (google.api.http) = {
-      delete: "/v1/external_treatment_plan/{id}"
-    };
-  };
-  // 启用、停用
-  rpc ChangeStatus(apollo.external_treatment_plan.ChangeStatusRequest) returns(google.protobuf.Empty) {
-    option (google.api.http) = {
-      put: "/v1/external_treatment_plan/{id}"
-      body: "*"
     };
   };
 }
@@ -92,13 +73,6 @@ service ExternalTreatmentAllocationService {
   rpc List(ListPlanAllocationRequest) returns(apollo.external_treatment_plan.ListPlanAllocationResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_plan_allocation"
-    };
-  };
-  // 启用、停用
-  rpc ChangeStatus(apollo.external_treatment_plan.ChangeStatusRequest) returns(google.protobuf.Empty) {
-    option (google.api.http) = {
-      put: "/v1/external_treatment_plan_allocation/{id}"
-      body: "*"
     };
   };
 

@@ -15,7 +15,74 @@
   "produces": [
     "application/json"
   ],
-  "paths": {},
+  "paths": {
+    "/v1/external_treatment_medical_advice": {
+      "post": {
+        "summary": "创建/更新外治方案",
+        "operationId": "ExternalTreatmentMedicalAdviceService_CreateUpdate",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_medical_adviceCreateUpdateResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail"
+            }
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentMedicalAdviceService"
+        ]
+      }
+    },
+    "/v1/external_treatment_medical_advice/{id}": {
+      "delete": {
+        "summary": "删除外治方案",
+        "operationId": "ExternalTreatmentMedicalAdviceService_Delete",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentMedicalAdviceService"
+        ]
+      }
+    }
+  },
   "definitions": {
     "external_treatment_medical_adviceCreateUpdateResponse": {
       "type": "object",

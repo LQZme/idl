@@ -6649,29 +6649,22 @@ public final class MedicalRecordOuterClass {
       "i\n!external_treatment_medical_advice\030\003 \001" +
       "(\0132>.apollo.external_treatment_medical_a" +
       "dvice.CreateUpdateResponse\022(\n\007patient\030\004 " +
-      "\001(\0132\027.apollo.patient.Patient2\372\005\n\024Medical" +
+      "\001(\0132\027.apollo.patient.Patient2\330\003\n\024Medical" +
       "RecordService\022\213\001\n\023CreateMedicalRecord\022/." +
       "zeus.medical_record.CreateMedicalRecordR" +
       "equest\032$.apollo.medical_record.MedicalRe" +
-      "cord\"\035\202\323\344\223\002\027\"\022/v1/medical_record:\001*\022\233\001\n\024" +
-      "GetMedicalRecordList\0222.apollo.medical_re" +
-      "cord.GetMedicalRecordListRequest\0323.apoll" +
-      "o.medical_record.GetMedicalRecordListRes" +
-      "ponse\"\032\202\323\344\223\002\024\022\022/v1/medical_record\022\234\001\n\023Up" +
-      "dateMedicalRecord\022/.zeus.medical_record." +
-      "UpdateMedicalRecordRequest\0320.zeus.medica" +
-      "l_record.UpdateMedicalRecordResponse\"\"\202\323" +
-      "\344\223\002\034\032\027/v1/medical_record/{id}:\001*\022\201\001\n\023Del" +
-      "eteMedicalRecord\0221.apollo.medical_record" +
-      ".DeleteMedicalRecordRequest\032\026.google.pro" +
-      "tobuf.Empty\"\037\202\323\344\223\002\031*\027/v1/medical_record/" +
-      "{id}\022\222\001\n\020GetMedicalRecord\022..apollo.medic" +
-      "al_record.GetMedicalRecordRequest\032-.zeus" +
-      ".medical_record.GetMedicalRecordResponse" +
-      "\"\037\202\323\344\223\002\031\022\027/v1/medical_record/{id}Be\n\023zeu" +
-      "s.medical_recordB\027MedicalRecordOuterClas" +
-      "sZ5gitlab.yzygs.com/physician/idl/go/zeu" +
-      "s/medical_recordb\006proto3"
+      "cord\"\035\202\323\344\223\002\027\"\022/v1/medical_record:\001*\022\234\001\n\023" +
+      "UpdateMedicalRecord\022/.zeus.medical_recor" +
+      "d.UpdateMedicalRecordRequest\0320.zeus.medi" +
+      "cal_record.UpdateMedicalRecordResponse\"\"" +
+      "\202\323\344\223\002\034\032\027/v1/medical_record/{id}:\001*\022\222\001\n\020G" +
+      "etMedicalRecord\022..apollo.medical_record." +
+      "GetMedicalRecordRequest\032-.zeus.medical_r" +
+      "ecord.GetMedicalRecordResponse\"\037\202\323\344\223\002\031\022\027" +
+      "/v1/medical_record/{id}Be\n\023zeus.medical_" +
+      "recordB\027MedicalRecordOuterClassZ5gitlab." +
+      "yzygs.com/physician/idl/go/zeus/medical_" +
+      "recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

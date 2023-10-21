@@ -12517,69 +12517,72 @@ public final class MedicalRecordOuterClass {
     java.lang.String[] descriptorData = {
       "\n*apollo/medical_record/medical_record.p" +
       "roto\022\025apollo.medical_record\032\033google/prot" +
-      "obuf/empty.proto\"%\n\027GetMedicalRecordRequ" +
-      "est\022\n\n\002id\030\001 \001(\003\"\226\001\n\032CreateMedicalRecordR" +
-      "equest\022\014\n\004name\030\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n\010" +
-      "birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006doctor\030" +
-      "\005 \001(\t\022\022\n\npatient_id\030\006 \001(\t\022\025\n\routpatient_" +
-      "id\030\010 \001(\t\"\204\001\n\033GetMedicalRecordListRequest" +
-      "\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\016\n\006fil" +
-      "ter\030\004 \001(\t\022\016\n\006status\030\007 \001(\003\022\022\n\nstart_time\030" +
-      "\005 \001(\t\022\020\n\010end_time\030\006 \001(\t\"b\n\034GetMedicalRec" +
-      "ordListResponse\022\r\n\005total\030\001 \001(\003\0223\n\005items\030" +
-      "\002 \003(\0132$.apollo.medical_record.MedicalRec" +
-      "ord\"(\n\032DeleteMedicalRecordRequest\022\n\n\002id\030" +
-      "\001 \001(\003\"\341\010\n\rMedicalRecord\022\n\n\002id\030\025 \001(\003\022\025\n\ro" +
-      "utpatient_id\030\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(\t" +
-      "\022\025\n\routpatient_no\030\030 \001(\t\022\031\n\021medical_recor" +
-      "d_id\030\031 \001(\t\022\022\n\npatient_id\030\002 \001(\t\022\014\n\004name\030\003" +
-      " \001(\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006gender\030\005 \001(\003\022\020\n\010b" +
-      "irthday\030\006 \001(\t\022\016\n\006height\030\033 \001(\003\022\016\n\006weight\030" +
-      "\034 \001(\002\022\023\n\013temperature\030\035 \001(\002\022\023\n\013blood_suga" +
-      "r\030\036 \001(\002\022\031\n\021systolic_pressure\030\037 \001(\002\022\032\n\022di" +
-      "astolic_pressure\030  \001(\002\022\016\n\006breath\030! \001(\003\022\026" +
-      "\n\016family_history\030\" \001(\t\022$\n\034marital_reprod" +
-      "uctive_history\030# \001(\t\022\027\n\017allergy_history\030" +
-      "$ \001(\t\022 \n\030diagnosis_treatment_sign\030% \001(\003\022" +
-      "\030\n\020onset_solar_term\030& \001(\t\022!\n\031treatment_r" +
-      "ecommendations\030\' \001(\t\022\016\n\006doctor\030\013 \001(\t\022\027\n\017" +
-      "chief_complaint\030\014 \001(\t\022\037\n\027current_medical" +
-      "_history\030\007 \001(\t\022\024\n\014past_history\030\010 \001(\t\022\027\n\017" +
-      "pulse_condition\030\t \001(\t\022\024\n\014tongue_image\030\n " +
-      "\001(\t\022\022\n\nheart_rate\030\r \001(\003\022\034\n\024physical_exam" +
-      "ination\030\016 \001(\t\022\035\n\025auxiliary_examination\030(" +
-      " \001(\t\022\"\n\032western_medicine_diagnosis\030\017 \001(\t" +
-      "\022\'\n\037western_medicine_main_diagnosis\030) \001(" +
-      "\t\022\"\n\032chinese_medicine_diagnosis\030\020 \001(\t\022\'\n" +
-      "\037chinese_medicine_main_diagnosis\030* \001(\t\022\025" +
-      "\n\rsyndrome_type\030\021 \001(\t\022\032\n\022therapeutic_met" +
-      "hod\030\022 \001(\t\022\022\n\nvisit_time\030\023 \001(\t\022\016\n\006status\030" +
-      "\024 \001(\003\022\013\n\003age\0302 \001(\003\022\023\n\013create_time\030+ \001(\t\022" +
-      "\026\n\016mechanism_code\030, \001(\t\022\023\n\013update_time\030-" +
-      " \001(\t\022\026\n\016mechanism_name\030. \001(\t\022\023\n\013doctor_c" +
-      "ode\030/ \001(\t2\301\004\n\024MedicalRecordService\022p\n\023Cr" +
-      "eateMedicalRecord\0221.apollo.medical_recor" +
-      "d.CreateMedicalRecordRequest\032$.apollo.me" +
-      "dical_record.MedicalRecord\"\000\022\201\001\n\024GetMedi" +
-      "calRecordList\0222.apollo.medical_record.Ge" +
-      "tMedicalRecordListRequest\0323.apollo.medic" +
-      "al_record.GetMedicalRecordListResponse\"\000" +
-      "\022c\n\023UpdateMedicalRecord\022$.apollo.medical" +
-      "_record.MedicalRecord\032$.apollo.medical_r" +
-      "ecord.MedicalRecord\"\000\022b\n\023DeleteMedicalRe" +
-      "cord\0221.apollo.medical_record.DeleteMedic" +
-      "alRecordRequest\032\026.google.protobuf.Empty\"" +
-      "\000\022j\n\020GetMedicalRecord\022..apollo.medical_r" +
-      "ecord.GetMedicalRecordRequest\032$.apollo.m" +
-      "edical_record.MedicalRecord\"\000Bi\n\025apollo." +
-      "medical_recordB\027MedicalRecordOuterClassZ" +
-      "7gitlab.yzygs.com/physician/idl/go/apoll" +
-      "o/medical_recordb\006proto3"
+      "obuf/empty.proto\032\034google/api/annotations" +
+      ".proto\"%\n\027GetMedicalRecordRequest\022\n\n\002id\030" +
+      "\001 \001(\003\"\226\001\n\032CreateMedicalRecordRequest\022\014\n\004" +
+      "name\030\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n\010birthday\030\003" +
+      " \001(\t\022\r\n\005phone\030\004 \001(\t\022\016\n\006doctor\030\005 \001(\t\022\022\n\np" +
+      "atient_id\030\006 \001(\t\022\025\n\routpatient_id\030\010 \001(\t\"\204" +
+      "\001\n\033GetMedicalRecordListRequest\022\014\n\004page\030\001" +
+      " \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\016\n\006filter\030\004 \001(\t\022" +
+      "\016\n\006status\030\007 \001(\003\022\022\n\nstart_time\030\005 \001(\t\022\020\n\010e" +
+      "nd_time\030\006 \001(\t\"b\n\034GetMedicalRecordListRes" +
+      "ponse\022\r\n\005total\030\001 \001(\003\0223\n\005items\030\002 \003(\0132$.ap" +
+      "ollo.medical_record.MedicalRecord\"(\n\032Del" +
+      "eteMedicalRecordRequest\022\n\n\002id\030\001 \001(\003\"\341\010\n\r" +
+      "MedicalRecord\022\n\n\002id\030\025 \001(\003\022\025\n\routpatient_" +
+      "id\030\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(\t\022\025\n\routpat" +
+      "ient_no\030\030 \001(\t\022\031\n\021medical_record_id\030\031 \001(\t" +
+      "\022\022\n\npatient_id\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\r\n\005ph" +
+      "one\030\004 \001(\t\022\016\n\006gender\030\005 \001(\003\022\020\n\010birthday\030\006 " +
+      "\001(\t\022\016\n\006height\030\033 \001(\003\022\016\n\006weight\030\034 \001(\002\022\023\n\013t" +
+      "emperature\030\035 \001(\002\022\023\n\013blood_sugar\030\036 \001(\002\022\031\n" +
+      "\021systolic_pressure\030\037 \001(\002\022\032\n\022diastolic_pr" +
+      "essure\030  \001(\002\022\016\n\006breath\030! \001(\003\022\026\n\016family_h" +
+      "istory\030\" \001(\t\022$\n\034marital_reproductive_his" +
+      "tory\030# \001(\t\022\027\n\017allergy_history\030$ \001(\t\022 \n\030d" +
+      "iagnosis_treatment_sign\030% \001(\003\022\030\n\020onset_s" +
+      "olar_term\030& \001(\t\022!\n\031treatment_recommendat" +
+      "ions\030\' \001(\t\022\016\n\006doctor\030\013 \001(\t\022\027\n\017chief_comp" +
+      "laint\030\014 \001(\t\022\037\n\027current_medical_history\030\007" +
+      " \001(\t\022\024\n\014past_history\030\010 \001(\t\022\027\n\017pulse_cond" +
+      "ition\030\t \001(\t\022\024\n\014tongue_image\030\n \001(\t\022\022\n\nhea" +
+      "rt_rate\030\r \001(\003\022\034\n\024physical_examination\030\016 " +
+      "\001(\t\022\035\n\025auxiliary_examination\030( \001(\t\022\"\n\032we" +
+      "stern_medicine_diagnosis\030\017 \001(\t\022\'\n\037wester" +
+      "n_medicine_main_diagnosis\030) \001(\t\022\"\n\032chine" +
+      "se_medicine_diagnosis\030\020 \001(\t\022\'\n\037chinese_m" +
+      "edicine_main_diagnosis\030* \001(\t\022\025\n\rsyndrome" +
+      "_type\030\021 \001(\t\022\032\n\022therapeutic_method\030\022 \001(\t\022" +
+      "\022\n\nvisit_time\030\023 \001(\t\022\016\n\006status\030\024 \001(\003\022\013\n\003a" +
+      "ge\0302 \001(\003\022\023\n\013create_time\030+ \001(\t\022\026\n\016mechani" +
+      "sm_code\030, \001(\t\022\023\n\013update_time\030- \001(\t\022\026\n\016me" +
+      "chanism_name\030. \001(\t\022\023\n\013doctor_code\030/ \001(\t2" +
+      "\373\004\n\024MedicalRecordService\022p\n\023CreateMedica" +
+      "lRecord\0221.apollo.medical_record.CreateMe" +
+      "dicalRecordRequest\032$.apollo.medical_reco" +
+      "rd.MedicalRecord\"\000\022\233\001\n\024GetMedicalRecordL" +
+      "ist\0222.apollo.medical_record.GetMedicalRe" +
+      "cordListRequest\0323.apollo.medical_record." +
+      "GetMedicalRecordListResponse\"\032\202\323\344\223\002\024\022\022/v" +
+      "1/medical_record\022c\n\023UpdateMedicalRecord\022" +
+      "$.apollo.medical_record.MedicalRecord\032$." +
+      "apollo.medical_record.MedicalRecord\"\000\022\201\001" +
+      "\n\023DeleteMedicalRecord\0221.apollo.medical_r" +
+      "ecord.DeleteMedicalRecordRequest\032\026.googl" +
+      "e.protobuf.Empty\"\037\202\323\344\223\002\031*\027/v1/medical_re" +
+      "cord/{id}\022j\n\020GetMedicalRecord\022..apollo.m" +
+      "edical_record.GetMedicalRecordRequest\032$." +
+      "apollo.medical_record.MedicalRecord\"\000Bi\n" +
+      "\025apollo.medical_recordB\027MedicalRecordOut" +
+      "erClassZ7gitlab.yzygs.com/physician/idl/" +
+      "go/apollo/medical_recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_apollo_medical_record_GetMedicalRecordRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -12617,7 +12620,13 @@ public final class MedicalRecordOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_medical_record_MedicalRecord_descriptor,
         new java.lang.String[] { "Id", "OutpatientId", "InpatientId", "OutpatientNo", "MedicalRecordId", "PatientId", "Name", "Phone", "Gender", "Birthday", "Height", "Weight", "Temperature", "BloodSugar", "SystolicPressure", "DiastolicPressure", "Breath", "FamilyHistory", "MaritalReproductiveHistory", "AllergyHistory", "DiagnosisTreatmentSign", "OnsetSolarTerm", "TreatmentRecommendations", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "HeartRate", "PhysicalExamination", "AuxiliaryExamination", "WesternMedicineDiagnosis", "WesternMedicineMainDiagnosis", "ChineseMedicineDiagnosis", "ChineseMedicineMainDiagnosis", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", "Age", "CreateTime", "MechanismCode", "UpdateTime", "MechanismName", "DoctorCode", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

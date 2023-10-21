@@ -12,8 +12,6 @@ service MultipleSymptomsService {
 
   //获取所有病症的树行结构
   rpc GetDiseaseTree(google.protobuf.Empty) returns (apollo.multiple_symptoms.DiseaseTreeResp) {
-    option (google.api.http) = {
-      get: "/v1/symptoms/tree"
-    };
+
   };
 }
