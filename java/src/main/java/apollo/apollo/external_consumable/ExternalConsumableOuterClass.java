@@ -3000,32 +3000,37 @@ public final class ExternalConsumableOuterClass {
     java.lang.String[] descriptorData = {
       "\n4apollo/external_consumable/external_co" +
       "nsumable.proto\022\032apollo.external_consumab" +
-      "le\032\033google/protobuf/empty.proto\"\202\001\n\022Exte" +
-      "rnalConsumable\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t" +
-      "\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\006 \001(\t\022\014\n\004unit\030\004 \001" +
-      "(\t\022\023\n\013create_time\030\005 \001(\t\022\023\n\013update_time\030\007" +
-      " \001(\t\"M\n\014ListResponse\022=\n\005items\030\001 \003(\0132..ap" +
-      "ollo.external_consumable.ExternalConsuma" +
-      "ble\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\0032\216\003\n\031Ext" +
-      "ernalConsumableService\022J\n\004List\022\026.google." +
-      "protobuf.Empty\032(.apollo.external_consuma" +
-      "ble.ListResponse\"\000\022j\n\006Create\022..apollo.ex" +
-      "ternal_consumable.ExternalConsumable\032..a" +
-      "pollo.external_consumable.ExternalConsum" +
-      "able\"\000\022j\n\006Update\022..apollo.external_consu" +
-      "mable.ExternalConsumable\032..apollo.extern" +
-      "al_consumable.ExternalConsumable\"\000\022M\n\006De" +
-      "lete\022).apollo.external_consumable.Delete" +
-      "Request\032\026.google.protobuf.Empty\"\000Bx\n\032apo" +
-      "llo.external_consumableB\034ExternalConsuma" +
-      "bleOuterClassZ<gitlab.yzygs.com/physicia" +
-      "n/idl/go/apollo/external_consumableb\006pro" +
-      "to3"
+      "le\032\033google/protobuf/empty.proto\032\034google/" +
+      "api/annotations.proto\"\202\001\n\022ExternalConsum" +
+      "able\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003" +
+      " \001(\t\022\014\n\004type\030\006 \001(\t\022\014\n\004unit\030\004 \001(\t\022\023\n\013crea" +
+      "te_time\030\005 \001(\t\022\023\n\013update_time\030\007 \001(\t\"M\n\014Li" +
+      "stResponse\022=\n\005items\030\001 \003(\0132..apollo.exter" +
+      "nal_consumable.ExternalConsumable\"\033\n\rDel" +
+      "eteRequest\022\n\n\002id\030\001 \001(\0032\227\004\n\031ExternalConsu" +
+      "mableService\022i\n\004List\022\026.google.protobuf.E" +
+      "mpty\032(.apollo.external_consumable.ListRe" +
+      "sponse\"\037\202\323\344\223\002\031\022\027/v1/external_consumable\022" +
+      "\214\001\n\006Create\022..apollo.external_consumable." +
+      "ExternalConsumable\032..apollo.external_con" +
+      "sumable.ExternalConsumable\"\"\202\323\344\223\002\034\"\027/v1/" +
+      "external_consumable:\001*\022\214\001\n\006Update\022..apol" +
+      "lo.external_consumable.ExternalConsumabl" +
+      "e\032..apollo.external_consumable.ExternalC" +
+      "onsumable\"\"\202\323\344\223\002\034\032\027/v1/external_consumab" +
+      "le:\001*\022q\n\006Delete\022).apollo.external_consum" +
+      "able.DeleteRequest\032\026.google.protobuf.Emp" +
+      "ty\"$\202\323\344\223\002\036*\034/v1/external_consumable/{id}" +
+      "Bx\n\032apollo.external_consumableB\034External" +
+      "ConsumableOuterClassZ<gitlab.yzygs.com/p" +
+      "hysician/idl/go/apollo/external_consumab" +
+      "leb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_apollo_external_consumable_ExternalConsumable_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -3045,7 +3050,13 @@ public final class ExternalConsumableOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_consumable_DeleteRequest_descriptor,
         new java.lang.String[] { "Id", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

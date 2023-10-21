@@ -36,14 +36,6 @@ func request_AssistedConsultationService_GetDiseaseList_0(ctx context.Context, m
 	var protoReq emptypb.Empty
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
-	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
-
 	msg, err := client.GetDiseaseList(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
@@ -53,28 +45,23 @@ func local_request_AssistedConsultationService_GetDiseaseList_0(ctx context.Cont
 	var protoReq emptypb.Empty
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
-	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
-
 	msg, err := server.GetDiseaseList(ctx, &protoReq)
 	return msg, metadata, err
 
 }
 
+var (
+	filter_AssistedConsultationService_GetConsultationList_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+)
+
 func request_AssistedConsultationService_GetConsultationList_0(ctx context.Context, marshaler runtime.Marshaler, client AssistedConsultationServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq Disease
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_AssistedConsultationService_GetConsultationList_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -87,11 +74,10 @@ func local_request_AssistedConsultationService_GetConsultationList_0(ctx context
 	var protoReq Disease
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_AssistedConsultationService_GetConsultationList_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -100,15 +86,18 @@ func local_request_AssistedConsultationService_GetConsultationList_0(ctx context
 
 }
 
+var (
+	filter_AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+)
+
 func request_AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_0(ctx context.Context, marshaler runtime.Marshaler, client AssistedConsultationServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq GetDiseaseInfoAndTreatmentPlanRequest
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -121,11 +110,10 @@ func local_request_AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_0(
 	var protoReq GetDiseaseInfoAndTreatmentPlanRequest
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -174,7 +162,7 @@ func local_request_AssistedConsultationService_MultipleDiagnosticMerging_0(ctx c
 // Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterAssistedConsultationServiceHandlerFromEndpoint instead.
 func RegisterAssistedConsultationServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server AssistedConsultationServiceServer) error {
 
-	mux.Handle("POST", pattern_AssistedConsultationService_GetDiseaseList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_AssistedConsultationService_GetDiseaseList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -182,7 +170,7 @@ func RegisterAssistedConsultationServiceHandlerServer(ctx context.Context, mux *
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.assisted_consultation.AssistedConsultationService/GetDiseaseList", runtime.WithHTTPPathPattern("/apollo.assisted_consultation.AssistedConsultationService/GetDiseaseList"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.assisted_consultation.AssistedConsultationService/GetDiseaseList", runtime.WithHTTPPathPattern("/v1/assisted_consultation/disease"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -199,7 +187,7 @@ func RegisterAssistedConsultationServiceHandlerServer(ctx context.Context, mux *
 
 	})
 
-	mux.Handle("POST", pattern_AssistedConsultationService_GetConsultationList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_AssistedConsultationService_GetConsultationList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -207,7 +195,7 @@ func RegisterAssistedConsultationServiceHandlerServer(ctx context.Context, mux *
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.assisted_consultation.AssistedConsultationService/GetConsultationList", runtime.WithHTTPPathPattern("/apollo.assisted_consultation.AssistedConsultationService/GetConsultationList"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.assisted_consultation.AssistedConsultationService/GetConsultationList", runtime.WithHTTPPathPattern("/v1/assisted_consultation/consultation"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -224,7 +212,7 @@ func RegisterAssistedConsultationServiceHandlerServer(ctx context.Context, mux *
 
 	})
 
-	mux.Handle("POST", pattern_AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -232,7 +220,7 @@ func RegisterAssistedConsultationServiceHandlerServer(ctx context.Context, mux *
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.assisted_consultation.AssistedConsultationService/GetDiseaseInfoAndTreatmentPlan", runtime.WithHTTPPathPattern("/apollo.assisted_consultation.AssistedConsultationService/GetDiseaseInfoAndTreatmentPlan"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.assisted_consultation.AssistedConsultationService/GetDiseaseInfoAndTreatmentPlan", runtime.WithHTTPPathPattern("/v1/assisted_consultation/disease_and_treatment_plan"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -315,13 +303,13 @@ func RegisterAssistedConsultationServiceHandler(ctx context.Context, mux *runtim
 // "AssistedConsultationServiceClient" to call the correct interceptors.
 func RegisterAssistedConsultationServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client AssistedConsultationServiceClient) error {
 
-	mux.Handle("POST", pattern_AssistedConsultationService_GetDiseaseList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_AssistedConsultationService_GetDiseaseList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.assisted_consultation.AssistedConsultationService/GetDiseaseList", runtime.WithHTTPPathPattern("/apollo.assisted_consultation.AssistedConsultationService/GetDiseaseList"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.assisted_consultation.AssistedConsultationService/GetDiseaseList", runtime.WithHTTPPathPattern("/v1/assisted_consultation/disease"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -337,13 +325,13 @@ func RegisterAssistedConsultationServiceHandlerClient(ctx context.Context, mux *
 
 	})
 
-	mux.Handle("POST", pattern_AssistedConsultationService_GetConsultationList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_AssistedConsultationService_GetConsultationList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.assisted_consultation.AssistedConsultationService/GetConsultationList", runtime.WithHTTPPathPattern("/apollo.assisted_consultation.AssistedConsultationService/GetConsultationList"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.assisted_consultation.AssistedConsultationService/GetConsultationList", runtime.WithHTTPPathPattern("/v1/assisted_consultation/consultation"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -359,13 +347,13 @@ func RegisterAssistedConsultationServiceHandlerClient(ctx context.Context, mux *
 
 	})
 
-	mux.Handle("POST", pattern_AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.assisted_consultation.AssistedConsultationService/GetDiseaseInfoAndTreatmentPlan", runtime.WithHTTPPathPattern("/apollo.assisted_consultation.AssistedConsultationService/GetDiseaseInfoAndTreatmentPlan"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.assisted_consultation.AssistedConsultationService/GetDiseaseInfoAndTreatmentPlan", runtime.WithHTTPPathPattern("/v1/assisted_consultation/disease_and_treatment_plan"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -407,11 +395,11 @@ func RegisterAssistedConsultationServiceHandlerClient(ctx context.Context, mux *
 }
 
 var (
-	pattern_AssistedConsultationService_GetDiseaseList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.assisted_consultation.AssistedConsultationService", "GetDiseaseList"}, ""))
+	pattern_AssistedConsultationService_GetDiseaseList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "assisted_consultation", "disease"}, ""))
 
-	pattern_AssistedConsultationService_GetConsultationList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.assisted_consultation.AssistedConsultationService", "GetConsultationList"}, ""))
+	pattern_AssistedConsultationService_GetConsultationList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "assisted_consultation", "consultation"}, ""))
 
-	pattern_AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.assisted_consultation.AssistedConsultationService", "GetDiseaseInfoAndTreatmentPlan"}, ""))
+	pattern_AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "assisted_consultation", "disease_and_treatment_plan"}, ""))
 
 	pattern_AssistedConsultationService_MultipleDiagnosticMerging_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.assisted_consultation.AssistedConsultationService", "MultipleDiagnosticMerging"}, ""))
 )

@@ -15,7 +15,126 @@
   "produces": [
     "application/json"
   ],
-  "paths": {},
+  "paths": {
+    "/v1/external_consumable": {
+      "get": {
+        "summary": "获取列表",
+        "operationId": "ExternalConsumableService_List",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_consumableListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "ExternalConsumableService"
+        ]
+      },
+      "post": {
+        "summary": "创建",
+        "operationId": "ExternalConsumableService_Create",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_consumableExternalConsumable"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/external_consumableExternalConsumable"
+            }
+          }
+        ],
+        "tags": [
+          "ExternalConsumableService"
+        ]
+      },
+      "put": {
+        "summary": "更新",
+        "operationId": "ExternalConsumableService_Update",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_consumableExternalConsumable"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/external_consumableExternalConsumable"
+            }
+          }
+        ],
+        "tags": [
+          "ExternalConsumableService"
+        ]
+      }
+    },
+    "/v1/external_consumable/{id}": {
+      "delete": {
+        "summary": "删除",
+        "operationId": "ExternalConsumableService_Delete",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "ExternalConsumableService"
+        ]
+      }
+    }
+  },
   "definitions": {
     "external_consumableExternalConsumable": {
       "type": "object",
