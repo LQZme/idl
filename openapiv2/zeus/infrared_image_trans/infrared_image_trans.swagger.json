@@ -16,6 +16,39 @@
     "application/json"
   ],
   "paths": {
+    "/v1/infrared_image_trans/temp_info": {
+      "post": {
+        "summary": "根据图像数据获取矩形or圆形区域的最高温度、最低温度、平均温度",
+        "operationId": "InfraredImageTransService_GetTempInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/infrared_image_transGetTempInfoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/infrared_image_transGetTempInfoRequest"
+            }
+          }
+        ],
+        "tags": [
+          "InfraredImageTransService"
+        ]
+      }
+    },
     "/v1/infrared_image_trans/trans": {
       "post": {
         "summary": "转换检查项的温度、灰度数组",
@@ -51,6 +84,61 @@
     }
   },
   "definitions": {
+    "infrared_image_transGetTempInfoRequest": {
+      "type": "object",
+      "properties": {
+        "check_id": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "item": {
+          "$ref": "#/definitions/medicalInfraredCheckResponse",
+          "title": "检查条目"
+        },
+        "region_type": {
+          "type": "string",
+          "format": "int64",
+          "title": "区域类型 1 点 2 矩形 3 圆形"
+        },
+        "region_point_x": {
+          "type": "string",
+          "title": "左上角区域点x坐标[点:点/矩形：左上角]"
+        },
+        "region_point_y": {
+          "type": "string",
+          "title": "左上角区域点y坐标[点:点/矩形：左上角]"
+        },
+        "right_region_point_x": {
+          "type": "string",
+          "title": "右下角区域点x坐标"
+        },
+        "right_region_point_y": {
+          "type": "string",
+          "title": "右下角区域点y坐标"
+        },
+        "region_point_radius": {
+          "type": "string",
+          "title": "区域半径，用于圆形工具"
+        }
+      }
+    },
+    "infrared_image_transGetTempInfoResponse": {
+      "type": "object",
+      "properties": {
+        "temp_max": {
+          "type": "string",
+          "title": "最高温度"
+        },
+        "temp_min": {
+          "type": "string",
+          "title": "最低温度"
+        },
+        "temp_avg": {
+          "type": "string",
+          "title": "平均温度"
+        }
+      }
+    },
     "infrared_image_transTransOneRequest": {
       "type": "object",
       "properties": {

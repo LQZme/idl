@@ -157,11 +157,11 @@
                 },
                 "region_point_x": {
                   "type": "string",
-                  "title": "左下角区域点x坐标"
+                  "title": "左上角区域点x坐标"
                 },
                 "region_point_y": {
                   "type": "string",
-                  "title": "左下角区域点y坐标"
+                  "title": "左上角区域点y坐标"
                 },
                 "region_point_radius": {
                   "type": "string",
@@ -324,11 +324,11 @@
                 },
                 "region_point_x": {
                   "type": "string",
-                  "title": "左下角区域点x坐标"
+                  "title": "左上角区域点x坐标"
                 },
                 "region_point_y": {
                   "type": "string",
-                  "title": "左下角区域点y坐标"
+                  "title": "左上角区域点y坐标"
                 },
                 "region_point_radius": {
                   "type": "string",
@@ -428,11 +428,11 @@
         },
         "region_point_x": {
           "type": "string",
-          "title": "左下角区域点x坐标"
+          "title": "左上角区域点x坐标"
         },
         "region_point_y": {
           "type": "string",
-          "title": "左下角区域点y坐标"
+          "title": "左上角区域点y坐标"
         },
         "region_point_radius": {
           "type": "string",

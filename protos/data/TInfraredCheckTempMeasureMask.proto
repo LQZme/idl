@@ -72,8 +72,8 @@ message TemperatureMeasurementToolsItem{
   string position = 4;//体位
   int64 region_type = 5;//区域类型 1 点 2 方形 3 圆形
   string region_name = 6;//区域名称
-  string region_point_x = 7;//左下角区域点x坐标
-  string region_point_y = 8;//左下角区域点y坐标
+  string region_point_x = 7;//左上角区域点x坐标
+  string region_point_y = 8;//左上角区域点y坐标
   string region_point_radius = 9;//区域半径，用于圆形工具
   string region_point_length = 10;//区域长度，用于方形工具
   int64 status = 11;//是否隐藏 1是 2否

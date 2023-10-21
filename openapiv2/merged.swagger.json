@@ -3736,6 +3736,39 @@
 				]
 			}
 		},
+		"/v1/infrared_image_trans/temp_info": {
+			"post": {
+				"operationId": "InfraredImageTransService_GetTempInfo",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/infrared_image_transGetTempInfoRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/infrared_image_transGetTempInfoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据图像数据获取矩形or圆形区域的最高温度、最低温度、平均温度",
+				"tags": [
+					"InfraredImageTransService"
+				]
+			}
+		},
 		"/v1/infrared_image_trans/trans": {
 			"post": {
 				"operationId": "InfraredImageTransService_TransOne",
@@ -10180,6 +10213,61 @@
 						"type": "string"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"infrared_image_transGetTempInfoRequest": {
+			"properties": {
+				"check_id": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"item": {
+					"$ref": "#/definitions/medicalInfraredCheckResponse",
+					"title": "检查条目"
+				},
+				"region_point_radius": {
+					"title": "区域半径，用于圆形工具",
+					"type": "string"
+				},
+				"region_point_x": {
+					"title": "左上角区域点x坐标[点:点/矩形：左上角]",
+					"type": "string"
+				},
+				"region_point_y": {
+					"title": "左上角区域点y坐标[点:点/矩形：左上角]",
+					"type": "string"
+				},
+				"region_type": {
+					"format": "int64",
+					"title": "区域类型 1 点 2 矩形 3 圆形",
+					"type": "string"
+				},
+				"right_region_point_x": {
+					"title": "右下角区域点x坐标",
+					"type": "string"
+				},
+				"right_region_point_y": {
+					"title": "右下角区域点y坐标",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"infrared_image_transGetTempInfoResponse": {
+			"properties": {
+				"temp_avg": {
+					"title": "平均温度",
+					"type": "string"
+				},
+				"temp_max": {
+					"title": "最高温度",
+					"type": "string"
+				},
+				"temp_min": {
+					"title": "最低温度",
+					"type": "string"
 				}
 			},
 			"type": "object"

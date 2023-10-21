@@ -24,6 +24,8 @@ const _ = grpc.SupportPackageIsVersion7
 type InfraredImageTransServiceClient interface {
 	// 转换检查项的温度、灰度数组
 	TransOne(ctx context.Context, in *TransOneRequest, opts ...grpc.CallOption) (*TransOneResponse, error)
+	// 根据图像数据获取矩形or圆形区域的最高温度、最低温度、平均温度
+	GetTempInfo(ctx context.Context, in *GetTempInfoRequest, opts ...grpc.CallOption) (*GetTempInfoResponse, error)
 }
 
 type infraredImageTransServiceClient struct {
@@ -43,12 +45,23 @@ func (c *infraredImageTransServiceClient) TransOne(ctx context.Context, in *Tran
 	return out, nil
 }
 
+func (c *infraredImageTransServiceClient) GetTempInfo(ctx context.Context, in *GetTempInfoRequest, opts ...grpc.CallOption) (*GetTempInfoResponse, error) {
+	out := new(GetTempInfoResponse)
+	err := c.cc.Invoke(ctx, "/zeus.infrared_image_trans.InfraredImageTransService/GetTempInfo", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // InfraredImageTransServiceServer is the server API for InfraredImageTransService service.
 // All implementations must embed UnimplementedInfraredImageTransServiceServer
 // for forward compatibility
 type InfraredImageTransServiceServer interface {
 	// 转换检查项的温度、灰度数组
 	TransOne(context.Context, *TransOneRequest) (*TransOneResponse, error)
+	// 根据图像数据获取矩形or圆形区域的最高温度、最低温度、平均温度
+	GetTempInfo(context.Context, *GetTempInfoRequest) (*GetTempInfoResponse, error)
 	mustEmbedUnimplementedInfraredImageTransServiceServer()
 }
 
@@ -58,6 +71,9 @@ type UnimplementedInfraredImageTransServiceServer struct {
 
 func (UnimplementedInfraredImageTransServiceServer) TransOne(context.Context, *TransOneRequest) (*TransOneResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method TransOne not implemented")
+}
+func (UnimplementedInfraredImageTransServiceServer) GetTempInfo(context.Context, *GetTempInfoRequest) (*GetTempInfoResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetTempInfo not implemented")
 }
 func (UnimplementedInfraredImageTransServiceServer) mustEmbedUnimplementedInfraredImageTransServiceServer() {
 }
@@ -91,6 +107,24 @@ func _InfraredImageTransService_TransOne_Handler(srv interface{}, ctx context.Co
 	return interceptor(ctx, in, info, handler)
 }
 
+func _InfraredImageTransService_GetTempInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetTempInfoRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(InfraredImageTransServiceServer).GetTempInfo(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.infrared_image_trans.InfraredImageTransService/GetTempInfo",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(InfraredImageTransServiceServer).GetTempInfo(ctx, req.(*GetTempInfoRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // InfraredImageTransService_ServiceDesc is the grpc.ServiceDesc for InfraredImageTransService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -101,6 +135,10 @@ var InfraredImageTransService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "TransOne",
 			Handler:    _InfraredImageTransService_TransOne_Handler,
+		},
+		{
+			MethodName: "GetTempInfo",
+			Handler:    _InfraredImageTransService_GetTempInfo_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
