@@ -15,7 +15,186 @@
   "produces": [
     "application/json"
   ],
-  "paths": {},
+  "paths": {
+    "/v1/external_treatment_execution_plan": {
+      "post": {
+        "summary": "创建外治订单",
+        "operationId": "ExternalTreatmentExecutionPlanService_Create",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrder"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/external_treatment_execution_planCreateRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentExecutionPlanService"
+        ]
+      }
+    },
+    "/v1/external_treatment_execution_plan/record/detail/{id}": {
+      "get": {
+        "summary": "获取执行详情",
+        "operationId": "ExternalTreatmentExecutionPlanService_GetExecRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_execution_planGetExecRecordResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "description": "执行记录id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentExecutionPlanService"
+        ]
+      }
+    },
+    "/v1/external_treatment_execution_plan/record/{id}": {
+      "get": {
+        "summary": "获取打印时项目执行情况",
+        "operationId": "ExternalTreatmentExecutionPlanService_PrintSituation",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_execution_planPrintSituationResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "description": "外治订单项目执行记录id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentExecutionPlanService"
+        ]
+      },
+      "put": {
+        "summary": "执行某项目",
+        "operationId": "ExternalTreatmentExecutionPlanService_Exec",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "description": "外治订单项目执行记录id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "operation": {
+                  "type": "string",
+                  "format": "int64",
+                  "title": "操作选项， 1执行 -1取消 -2撤回 3开始 4结束"
+                }
+              }
+            }
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentExecutionPlanService"
+        ]
+      }
+    },
+    "/v1/external_treatment_execution_plan/{id}": {
+      "get": {
+        "summary": "获取详情",
+        "operationId": "ExternalTreatmentExecutionPlanService_Get",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_execution_planOrderDetail"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentExecutionPlanService"
+        ]
+      }
+    }
+  },
   "definitions": {
     "external_treatment_execution_planAcupoint": {
       "type": "object",
@@ -25,6 +204,31 @@
         },
         "acupoint_name": {
           "type": "string"
+        }
+      }
+    },
+    "external_treatment_execution_planCreateRequest": {
+      "type": "object",
+      "properties": {
+        "patient_id": {
+          "type": "string",
+          "title": "患者id 患者表中的patient_id字段"
+        },
+        "outpatient_no": {
+          "type": "string",
+          "title": "门诊流水号"
+        },
+        "implement_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "int64"
+          },
+          "title": "该订单下的项目列表"
+        },
+        "order_no": {
+          "type": "string",
+          "title": "订单编号（his）"
         }
       }
     },

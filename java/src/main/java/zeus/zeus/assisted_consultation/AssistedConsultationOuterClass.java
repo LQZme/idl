@@ -1274,31 +1274,17 @@ public final class AssistedConsultationOuterClass {
       "ssisted_consultation.proto\"\177\n\036MultipleDi" +
       "agnosticMergingParam\022\022\n\npatient_id\030\001 \001(\t" +
       "\022\026\n\016mechanism_code\030\002 \001(\t\022\032\n\022symptoms_ele" +
-      "m_code\030\003 \003(\t\022\025\n\routpatient_no\030\004 \001(\t2\233\006\n\033" +
-      "AssistedConsultationService\022\206\001\n\016GetDisea" +
-      "seList\022\026.google.protobuf.Empty\0321.apollo." +
-      "assisted_consultation.DiseaseListRespons" +
-      "e\")\202\323\344\223\002#\022!/v1/assisted_consultation/dis" +
-      "ease\022\244\001\n\023GetConsultationList\022%.apollo.as" +
-      "sisted_consultation.Disease\0326.apollo.ass" +
-      "isted_consultation.ConsultationListRespo" +
-      "nse\".\202\323\344\223\002(\022&/v1/assisted_consultation/c" +
-      "onsultation\022\351\001\n\036GetDiseaseInfoAndTreatme" +
-      "ntPlan\022C.apollo.assisted_consultation.Ge" +
-      "tDiseaseInfoAndTreatmentPlanRequest\032D.ap" +
-      "ollo.assisted_consultation.GetDiseaseInf" +
-      "oAndTreatmentPlanResponse\"<\202\323\344\223\0026\0224/v1/a" +
-      "ssisted_consultation/disease_and_treatme" +
-      "nt_plan\022\337\001\n\031MultipleDiagnosticMerging\022:." +
-      "zeus.assisted_consultation.MultipleDiagn" +
-      "osticMergingParam\032D.apollo.assisted_cons" +
-      "ultation.GetDiseaseInfoAndTreatmentPlanR" +
-      "esponse\"@\202\323\344\223\002:\"5/v1/assisted_consultati" +
-      "on/multiple_diagnostic_merging:\001*Bz\n\032zeu" +
-      "s.assisted_consultationB\036AssistedConsult" +
-      "ationOuterClassZ<gitlab.yzygs.com/physic" +
-      "ian/idl/go/zeus/assisted_consultationb\006p" +
-      "roto3"
+      "m_code\030\003 \003(\t\022\025\n\routpatient_no\030\004 \001(\t2\377\001\n\033" +
+      "AssistedConsultationService\022\337\001\n\031Multiple" +
+      "DiagnosticMerging\022:.zeus.assisted_consul" +
+      "tation.MultipleDiagnosticMergingParam\032D." +
+      "apollo.assisted_consultation.GetDiseaseI" +
+      "nfoAndTreatmentPlanResponse\"@\202\323\344\223\002:\"5/v1" +
+      "/assisted_consultation/multiple_diagnost" +
+      "ic_merging:\001*Bz\n\032zeus.assisted_consultat" +
+      "ionB\036AssistedConsultationOuterClassZ<git" +
+      "lab.yzygs.com/physician/idl/go/zeus/assi" +
+      "sted_consultationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

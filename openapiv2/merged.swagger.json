@@ -1822,37 +1822,6 @@
 				"tags": [
 					"ExternalTreatmentExecutionPlanService"
 				]
-			},
-			"post": {
-				"operationId": "ExternalTreatmentExecutionPlanService_Create",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/external_treatment_execution_planCreateRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/external_treatment_execution_planExternalTreatmentOrder"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建外治订单",
-				"tags": [
-					"ExternalTreatmentExecutionPlanService"
-				]
 			}
 		},
 		"/v1/external_treatment_execution_plan/all_record": {
@@ -9705,6 +9674,49 @@
 					"type": "string"
 				}
 			},
+			"type": "object"
+		},
+		"external_treatment_execution_planOrderCompensation": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"implement_ids": {
+					"title": "该订单下的项目列表",
+					"type": "string"
+				},
+				"order_no": {
+					"title": "订单编号（his）",
+					"type": "string"
+				},
+				"outpatient_no": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id 患者表中的patient_id字段",
+					"type": "string"
+				},
+				"result": {
+					"title": "补偿结果",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态, 1开始 2成功 3失败",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "订单补偿表",
 			"type": "object"
 		},
 		"external_treatment_execution_planOrderDetail": {

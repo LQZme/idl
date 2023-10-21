@@ -16810,77 +16810,82 @@ public final class AssistedConsultationOuterClass {
       "ultation\032\033google/protobuf/empty.proto\032\027v" +
       "alidate/validate.proto\032<apollo/external_" +
       "treatment_plan/external_treatment_plan.p" +
-      "roto\"\370\001\n MultipleDiagnosticMergingReques" +
-      "t\022!\n\031infrared_symptom_gb_codes\030\001 \003(\t\022i\n\016" +
-      "inquiry_scores\030\002 \003(\0132Q.apollo.assisted_c" +
-      "onsultation.MultipleDiagnosticMergingReq" +
-      "uest.InquiryScoresEntry\022\020\n\010check_id\030\003 \001(" +
-      "\t\0324\n\022InquiryScoresEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005" +
-      "value\030\002 \001(\002:\0028\001\"K\n\023DiseaseListResponse\0224" +
-      "\n\005items\030\001 \003(\0132%.apollo.assisted_consulta" +
-      "tion.Disease\"i\n\007Disease\022\036\n\014disease_name\030" +
-      "\001 \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014disease_code\030\002 \001(\tB\010\372" +
-      "B\005r\003\320\001\001\022\036\n\014disease_type\030\003 \001(\tB\010\372B\005r\003\320\001\001\"" +
-      "\252\001\n\030ConsultationListResponse\022\024\n\014disease_" +
-      "name\030\001 \001(\t\022\024\n\014disease_code\030\002 \001(\t\022\024\n\014dise" +
-      "ase_type\030\003 \001(\t\022L\n\023disease_option_info\030\004 " +
-      "\003(\0132/.apollo.assisted_consultation.Disea" +
-      "seOptionInfo\"6\n\nOptionName\022\023\n\013option_nam" +
-      "e\030\001 \001(\t\022\023\n\013option_code\030\002 \001(\t\"\267\001\n\021Disease" +
-      "OptionInfo\022\036\n\026symptom_classification\030\001 \001" +
-      "(\003\022\020\n\010question\030\002 \001(\t\022\025\n\rquestion_code\030\003 " +
-      "\001(\t\022\025\n\rquestion_type\030\004 \001(\003\022B\n\020option_nam" +
-      "e_list\030\005 \003(\0132(.apollo.assisted_consultat" +
-      "ion.OptionName\"\213\001\n%GetDiseaseInfoAndTrea" +
-      "tmentPlanRequest\022\036\n\014disease_name\030\001 \001(\tB\010" +
-      "\372B\005r\003\320\001\001\022\036\n\014disease_code\030\002 \001(\tB\010\372B\005r\003\320\001\001" +
-      "\022\"\n\020option_code_list\030\003 \003(\tB\010\372B\005\222\001\002(\001\"q\n&" +
-      "GetDiseaseInfoAndTreatmentPlanResponse\022G" +
-      "\n\004data\030\001 \003(\01329.apollo.assisted_consultat" +
-      "ion.DiseaseInfoAndTreatmentPlan\"\257\003\n\033Dise" +
-      "aseInfoAndTreatmentPlan\022\024\n\014disease_name\030" +
-      "\001 \001(\t\022\020\n\010syndrome\030\002 \001(\t\022\024\n\014result_score\030" +
-      "\003 \001(\003\022\024\n\014disease_code\030\004 \001(\t\022\025\n\rsyndrome_" +
-      "code\030\005 \001(\t\022\034\n\024symptoms_explanation\030\006 \001(\t" +
-      "\022!\n\031etiology_and_pathogenesis\030\007 \001(\t\022\036\n\026c" +
-      "linical_manifestation\030\010 \001(\t\022\035\n\025therapeut" +
-      "ic_principle\030\t \001(\t\022\027\n\017reference_files\030\n " +
-      "\001(\t\022D\n\017treatment_plans\030\013 \003(\0132+.apollo.as" +
-      "sisted_consultation.TreatmentPlan\022F\n\017ext" +
-      "ernal_treats\030\014 \003(\0132-.apollo.external_tre" +
-      "atment_plan.ExternalTreat\"\340\002\n\rTreatmentP" +
-      "lan\022Z\n\032granular_prescription_info\030\001 \001(\0132" +
-      "6.apollo.assisted_consultation.GranularP" +
-      "rescriptionInfo\022\026\n\016tea_substitute\030\002 \001(\t\022" +
-      "\026\n\016medicated_food\030\003 \001(\t\022\020\n\010ointment\030\004 \001(" +
-      "\t\022\032\n\022electroacupuncture\030\005 \001(\t\022\034\n\024cupping" +
-      "_and_scraping\030\006 \001(\t\022\023\n\013moxibustion\030\007 \001(\t" +
-      "\022\031\n\021acupoint_sticking\030\010 \001(\t\022\026\n\016energy_ch" +
-      "amber\030\t \001(\t\022\026\n\016manual_massage\030\n \001(\t\022\027\n\017r" +
-      "eference_files\030\013 \001(\t\"E\n\004Data\022\017\n\007drug_id\030" +
-      "\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\020\n\010qua" +
-      "ntity\030\004 \001(\003\"\177\n\030GranularPrescriptionInfo\022" +
-      "\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\027\n\017add_or_subt" +
-      "ract\030\003 \001(\t\0220\n\004data\030\004 \003(\0132\".apollo.assist" +
-      "ed_consultation.Data2\312\004\n\033AssistedConsult" +
-      "ationService\022]\n\016GetDiseaseList\022\026.google." +
-      "protobuf.Empty\0321.apollo.assisted_consult" +
-      "ation.DiseaseListResponse\"\000\022v\n\023GetConsul" +
-      "tationList\022%.apollo.assisted_consultatio" +
-      "n.Disease\0326.apollo.assisted_consultation" +
-      ".ConsultationListResponse\"\000\022\255\001\n\036GetDisea" +
-      "seInfoAndTreatmentPlan\022C.apollo.assisted" +
-      "_consultation.GetDiseaseInfoAndTreatment" +
-      "PlanRequest\032D.apollo.assisted_consultati" +
-      "on.GetDiseaseInfoAndTreatmentPlanRespons" +
-      "e\"\000\022\243\001\n\031MultipleDiagnosticMerging\022>.apol" +
-      "lo.assisted_consultation.MultipleDiagnos" +
-      "ticMergingRequest\032D.apollo.assisted_cons" +
-      "ultation.GetDiseaseInfoAndTreatmentPlanR" +
-      "esponse\"\000B~\n\034apollo.assisted_consultatio" +
-      "nB\036AssistedConsultationOuterClassZ>gitla" +
-      "b.yzygs.com/physician/idl/go/apollo/assi" +
-      "sted_consultationb\006proto3"
+      "roto\032\034google/api/annotations.proto\"\370\001\n M" +
+      "ultipleDiagnosticMergingRequest\022!\n\031infra" +
+      "red_symptom_gb_codes\030\001 \003(\t\022i\n\016inquiry_sc" +
+      "ores\030\002 \003(\0132Q.apollo.assisted_consultatio" +
+      "n.MultipleDiagnosticMergingRequest.Inqui" +
+      "ryScoresEntry\022\020\n\010check_id\030\003 \001(\t\0324\n\022Inqui" +
+      "ryScoresEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(" +
+      "\002:\0028\001\"K\n\023DiseaseListResponse\0224\n\005items\030\001 " +
+      "\003(\0132%.apollo.assisted_consultation.Disea" +
+      "se\"i\n\007Disease\022\036\n\014disease_name\030\001 \001(\tB\010\372B\005" +
+      "r\003\320\001\001\022\036\n\014disease_code\030\002 \001(\tB\010\372B\005r\003\320\001\001\022\036\n" +
+      "\014disease_type\030\003 \001(\tB\010\372B\005r\003\320\001\001\"\252\001\n\030Consul" +
+      "tationListResponse\022\024\n\014disease_name\030\001 \001(\t" +
+      "\022\024\n\014disease_code\030\002 \001(\t\022\024\n\014disease_type\030\003" +
+      " \001(\t\022L\n\023disease_option_info\030\004 \003(\0132/.apol" +
+      "lo.assisted_consultation.DiseaseOptionIn" +
+      "fo\"6\n\nOptionName\022\023\n\013option_name\030\001 \001(\t\022\023\n" +
+      "\013option_code\030\002 \001(\t\"\267\001\n\021DiseaseOptionInfo" +
+      "\022\036\n\026symptom_classification\030\001 \001(\003\022\020\n\010ques" +
+      "tion\030\002 \001(\t\022\025\n\rquestion_code\030\003 \001(\t\022\025\n\rque" +
+      "stion_type\030\004 \001(\003\022B\n\020option_name_list\030\005 \003" +
+      "(\0132(.apollo.assisted_consultation.Option" +
+      "Name\"\213\001\n%GetDiseaseInfoAndTreatmentPlanR" +
+      "equest\022\036\n\014disease_name\030\001 \001(\tB\010\372B\005r\003\320\001\001\022\036" +
+      "\n\014disease_code\030\002 \001(\tB\010\372B\005r\003\320\001\001\022\"\n\020option" +
+      "_code_list\030\003 \003(\tB\010\372B\005\222\001\002(\001\"q\n&GetDisease" +
+      "InfoAndTreatmentPlanResponse\022G\n\004data\030\001 \003" +
+      "(\01329.apollo.assisted_consultation.Diseas" +
+      "eInfoAndTreatmentPlan\"\257\003\n\033DiseaseInfoAnd" +
+      "TreatmentPlan\022\024\n\014disease_name\030\001 \001(\t\022\020\n\010s" +
+      "yndrome\030\002 \001(\t\022\024\n\014result_score\030\003 \001(\003\022\024\n\014d" +
+      "isease_code\030\004 \001(\t\022\025\n\rsyndrome_code\030\005 \001(\t" +
+      "\022\034\n\024symptoms_explanation\030\006 \001(\t\022!\n\031etiolo" +
+      "gy_and_pathogenesis\030\007 \001(\t\022\036\n\026clinical_ma" +
+      "nifestation\030\010 \001(\t\022\035\n\025therapeutic_princip" +
+      "le\030\t \001(\t\022\027\n\017reference_files\030\n \001(\t\022D\n\017tre" +
+      "atment_plans\030\013 \003(\0132+.apollo.assisted_con" +
+      "sultation.TreatmentPlan\022F\n\017external_trea" +
+      "ts\030\014 \003(\0132-.apollo.external_treatment_pla" +
+      "n.ExternalTreat\"\340\002\n\rTreatmentPlan\022Z\n\032gra" +
+      "nular_prescription_info\030\001 \001(\01326.apollo.a" +
+      "ssisted_consultation.GranularPrescriptio" +
+      "nInfo\022\026\n\016tea_substitute\030\002 \001(\t\022\026\n\016medicat" +
+      "ed_food\030\003 \001(\t\022\020\n\010ointment\030\004 \001(\t\022\032\n\022elect" +
+      "roacupuncture\030\005 \001(\t\022\034\n\024cupping_and_scrap" +
+      "ing\030\006 \001(\t\022\023\n\013moxibustion\030\007 \001(\t\022\031\n\021acupoi" +
+      "nt_sticking\030\010 \001(\t\022\026\n\016energy_chamber\030\t \001(" +
+      "\t\022\026\n\016manual_massage\030\n \001(\t\022\027\n\017reference_f" +
+      "iles\030\013 \001(\t\"E\n\004Data\022\017\n\007drug_id\030\001 \001(\t\022\014\n\004n" +
+      "ame\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\020\n\010quantity\030\004 \001(" +
+      "\003\"\177\n\030GranularPrescriptionInfo\022\n\n\002id\030\001 \001(" +
+      "\t\022\014\n\004name\030\002 \001(\t\022\027\n\017add_or_subtract\030\003 \001(\t" +
+      "\0220\n\004data\030\004 \003(\0132\".apollo.assisted_consult" +
+      "ation.Data2\337\005\n\033AssistedConsultationServi" +
+      "ce\022\206\001\n\016GetDiseaseList\022\026.google.protobuf." +
+      "Empty\0321.apollo.assisted_consultation.Dis" +
+      "easeListResponse\")\202\323\344\223\002#\022!/v1/assisted_c" +
+      "onsultation/disease\022\244\001\n\023GetConsultationL" +
+      "ist\022%.apollo.assisted_consultation.Disea" +
+      "se\0326.apollo.assisted_consultation.Consul" +
+      "tationListResponse\".\202\323\344\223\002(\022&/v1/assisted" +
+      "_consultation/consultation\022\351\001\n\036GetDiseas" +
+      "eInfoAndTreatmentPlan\022C.apollo.assisted_" +
+      "consultation.GetDiseaseInfoAndTreatmentP" +
+      "lanRequest\032D.apollo.assisted_consultatio" +
+      "n.GetDiseaseInfoAndTreatmentPlanResponse" +
+      "\"<\202\323\344\223\0026\0224/v1/assisted_consultation/dise" +
+      "ase_and_treatment_plan\022\243\001\n\031MultipleDiagn" +
+      "osticMerging\022>.apollo.assisted_consultat" +
+      "ion.MultipleDiagnosticMergingRequest\032D.a" +
+      "pollo.assisted_consultation.GetDiseaseIn" +
+      "foAndTreatmentPlanResponse\"\000B~\n\034apollo.a" +
+      "ssisted_consultationB\036AssistedConsultati" +
+      "onOuterClassZ>gitlab.yzygs.com/physician" +
+      "/idl/go/apollo/assisted_consultationb\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -16888,6 +16893,7 @@ public final class AssistedConsultationOuterClass {
           com.google.protobuf.EmptyProto.getDescriptor(),
           io.envoyproxy.pgv.validate.Validate.getDescriptor(),
           apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -16969,12 +16975,14 @@ public final class AssistedConsultationOuterClass {
         new java.lang.String[] { "Id", "Name", "AddOrSubtract", "Data", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
     registry.add(io.envoyproxy.pgv.validate.Validate.rules);
     com.google.protobuf.Descriptors.FileDescriptor
         .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
     io.envoyproxy.pgv.validate.Validate.getDescriptor();
     apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.getDescriptor();
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)
