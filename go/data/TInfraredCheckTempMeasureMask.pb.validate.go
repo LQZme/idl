@@ -61,6 +61,8 @@ func (m *ListRequest) validate(all bool) error {
 
 	// no validation rules for UserId
 
+	// no validation rules for PositionName
+
 	if len(errors) > 0 {
 		return ListRequestMultiError(errors)
 	}
