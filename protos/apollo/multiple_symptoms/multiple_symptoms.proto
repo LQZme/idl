@@ -5,10 +5,15 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/multiple_symptoms"
 option java_package = "apollo.multiple_symptoms";
 option java_outer_classname = "MultipleSymptomsOuterClass";
 import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
 
 service MultipleSymptomsService {
   //获取所有病症的树行结构
-  rpc GetDiseaseTree(google.protobuf.Empty) returns (DiseaseTreeResp) {};
+  rpc GetDiseaseTree(google.protobuf.Empty) returns (DiseaseTreeResp) {
+    option (google.api.http) = {
+      get: "/v1/symptoms/tree"
+    };
+  };
   //获取症素分数
   rpc GetSymptomsElementScore(GetSymptomsElementScoreParam) returns (GetSymptomsElementScoreResp) {};
 

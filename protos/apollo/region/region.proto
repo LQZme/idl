@@ -6,11 +6,15 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/region";
 option java_package = "apollo.region";
 option java_outer_classname = "RegionOuterClass";
 import "google/protobuf/empty.proto";
-
+import "google/api/annotations.proto";
 
 service RegionService {
   // 获取某级列表，parent_id为0则是省级
-  rpc List(ListRequest) returns(ListResponse) {};
+  rpc List(ListRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/region/{parent_id}"
+    };
+  };
 }
 
 

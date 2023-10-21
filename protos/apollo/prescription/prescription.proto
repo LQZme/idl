@@ -6,18 +6,37 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/prescription";
 option java_package = "apollo.prescription";
 option java_outer_classname = "PrescriptionOuterClass";
 import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
 
 service PrescriptionService {
   // 新建或更新处方
-  rpc CreateUpdatePrescription(PrescriptionBasicAndDrugInfo) returns(CreateUpdateResponse) {};
+  rpc CreateUpdatePrescription(PrescriptionBasicAndDrugInfo) returns(CreateUpdateResponse) {
+    option (google.api.http) = {
+      post: "/v1/prescription"
+      body: "*"
+    };
+  };
   // 获取病历下的处方列表
   rpc GetPrescription(GetPrescriptionRequest) returns(GetPrescriptionResponse) {};
   // 删除处方
-  rpc DeletePrescription(DeletePrescriptionRequest) returns(google.protobuf.Empty) {};
+  rpc DeletePrescription(DeletePrescriptionRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/prescription/{id}"
+    };
+  };
   // 收藏处方
-  rpc CollectPrescription(CollectPrescriptionRequest) returns(google.protobuf.Empty) {};
+  rpc CollectPrescription(CollectPrescriptionRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/prescription/collected"
+      body: "*"
+    };
+  };
   // 获取已收藏的处方
-  rpc GetCollectedPrescription(GetCollectedPrescriptionRequest) returns(GetCollectedPrescriptionResponse) {};
+  rpc GetCollectedPrescription(GetCollectedPrescriptionRequest) returns(GetCollectedPrescriptionResponse) {
+    option (google.api.http) = {
+      get: "/v1/prescription/collected"
+    };
+  };
 }
 
 
