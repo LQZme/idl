@@ -1628,6 +1628,18 @@ public final class PatientImage {
      * @return The id.
      */
     long getId();
+
+    /**
+     * <code>string check_id = 2;</code>
+     * @return The checkId.
+     */
+    java.lang.String getCheckId();
+    /**
+     * <code>string check_id = 2;</code>
+     * @return The bytes for checkId.
+     */
+    com.google.protobuf.ByteString
+        getCheckIdBytes();
   }
   /**
    * Protobuf type {@code data.medical.GetTPatientImageRequest}
@@ -1642,6 +1654,7 @@ public final class PatientImage {
       super(builder);
     }
     private GetTPatientImageRequest() {
+      checkId_ = "";
     }
 
     @java.lang.Override
@@ -1679,6 +1692,45 @@ public final class PatientImage {
       return id_;
     }
 
+    public static final int CHECK_ID_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkId_ = "";
+    /**
+     * <code>string check_id = 2;</code>
+     * @return The checkId.
+     */
+    @java.lang.Override
+    public java.lang.String getCheckId() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string check_id = 2;</code>
+     * @return The bytes for checkId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckIdBytes() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1696,6 +1748,9 @@ public final class PatientImage {
       if (id_ != 0L) {
         output.writeInt64(1, id_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, checkId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1708,6 +1763,9 @@ public final class PatientImage {
       if (id_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, checkId_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1726,6 +1784,8 @@ public final class PatientImage {
 
       if (getId()
           != other.getId()) return false;
+      if (!getCheckId()
+          .equals(other.getCheckId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1740,6 +1800,8 @@ public final class PatientImage {
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getId());
+      hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1872,6 +1934,7 @@ public final class PatientImage {
         super.clear();
         bitField0_ = 0;
         id_ = 0L;
+        checkId_ = "";
         return this;
       }
 
@@ -1907,6 +1970,9 @@ public final class PatientImage {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.checkId_ = checkId_;
         }
       }
 
@@ -1957,6 +2023,11 @@ public final class PatientImage {
         if (other.getId() != 0L) {
           setId(other.getId());
         }
+        if (!other.getCheckId().isEmpty()) {
+          checkId_ = other.checkId_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1988,6 +2059,11 @@ public final class PatientImage {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
+              case 18: {
+                checkId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2045,6 +2121,78 @@ public final class PatientImage {
       public Builder clearId() {
         bitField0_ = (bitField0_ & ~0x00000001);
         id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object checkId_ = "";
+      /**
+       * <code>string check_id = 2;</code>
+       * @return The checkId.
+       */
+      public java.lang.String getCheckId() {
+        java.lang.Object ref = checkId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string check_id = 2;</code>
+       * @return The bytes for checkId.
+       */
+      public com.google.protobuf.ByteString
+          getCheckIdBytes() {
+        java.lang.Object ref = checkId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string check_id = 2;</code>
+       * @param value The checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string check_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckId() {
+        checkId_ = getDefaultInstance().getCheckId();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string check_id = 2;</code>
+       * @param value The bytes for checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkId_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -6329,32 +6477,33 @@ public final class PatientImage {
       "entImage\022\n\n\002id\030\001 \001(\003\022\016\n\006mobile\030\002 \001(\t\022\023\n\013" +
       "hardwareNum\030\003 \001(\t\022\024\n\014doctorMobile\030\004 \001(\t\022" +
       "\020\n\010dataJson\030\005 \001(\t\022\022\n\ncreateTime\030\006 \001(\t\022\020\n" +
-      "\010check_id\030\007 \001(\t\"%\n\027GetTPatientImageReque" +
-      "st\022\n\n\002id\030\001 \001(\003\")\n\026patientImageSubRequest" +
-      "\022\017\n\007thirdId\030\001 \001(\t\"\'\n\027patientImageSubResp" +
-      "onse\022\014\n\004data\030\001 \001(\t\"-\n\033CreateTPatientImag" +
-      "eResponse\022\016\n\006result\030\001 \001(\005\"\251\001\n\031QueryTPati" +
-      "entImageRequest\022\n\n\002id\030\001 \001(\003\022\016\n\006mobile\030\002 " +
-      "\001(\t\022\023\n\013hardwareNum\030\003 \001(\t\022\024\n\014doctorMobile" +
-      "\030\004 \001(\t\022\021\n\tstartTime\030\005 \001(\t\022\017\n\007endTime\030\006 \001" +
-      "(\t\022\017\n\007pageNum\030\007 \001(\005\022\020\n\010pageSize\030\010 \001(\005\"U\n" +
-      "\030ListPatientImageResponse\022*\n\005items\030\001 \003(\013" +
-      "2\033.data.medical.TPatientImage\022\r\n\005count\030\002" +
-      " \001(\0032\377\003\n\023PatientImageService\022v\n\020GetTPati" +
-      "entImage\022%.data.medical.GetTPatientImage" +
-      "Request\032\033.data.medical.TPatientImage\"\036\202\323" +
-      "\344\223\002\030\022\026/v1/patient/image/{id}\022\200\001\n\023CreateT" +
-      "PatientImage\022\033.data.medical.TPatientImag" +
-      "e\032).data.medical.CreateTPatientImageResp" +
-      "onse\"!\202\323\344\223\002\033\"\026/v1/patient/image/info:\001*\022" +
-      "\210\001\n\022QueryTPatientImage\022\'.data.medical.Qu" +
-      "eryTPatientImageRequest\032&.data.medical.L" +
-      "istPatientImageResponse\"!\202\323\344\223\002\033\"\026/v1/pat" +
-      "ient/image/list:\001*\022b\n\017subPatientImage\022$." +
-      "data.medical.patientImageSubRequest\032%.da" +
-      "ta.medical.patientImageSubResponse\"\0000\001BD" +
-      "\n\014data.medicalB\014PatientImageZ&gitlab.yzy" +
-      "gs.com/physician/idl/go/datab\006proto3"
+      "\010check_id\030\007 \001(\t\"7\n\027GetTPatientImageReque" +
+      "st\022\n\n\002id\030\001 \001(\003\022\020\n\010check_id\030\002 \001(\t\")\n\026pati" +
+      "entImageSubRequest\022\017\n\007thirdId\030\001 \001(\t\"\'\n\027p" +
+      "atientImageSubResponse\022\014\n\004data\030\001 \001(\t\"-\n\033" +
+      "CreateTPatientImageResponse\022\016\n\006result\030\001 " +
+      "\001(\005\"\251\001\n\031QueryTPatientImageRequest\022\n\n\002id\030" +
+      "\001 \001(\003\022\016\n\006mobile\030\002 \001(\t\022\023\n\013hardwareNum\030\003 \001" +
+      "(\t\022\024\n\014doctorMobile\030\004 \001(\t\022\021\n\tstartTime\030\005 " +
+      "\001(\t\022\017\n\007endTime\030\006 \001(\t\022\017\n\007pageNum\030\007 \001(\005\022\020\n" +
+      "\010pageSize\030\010 \001(\005\"U\n\030ListPatientImageRespo" +
+      "nse\022*\n\005items\030\001 \003(\0132\033.data.medical.TPatie" +
+      "ntImage\022\r\n\005count\030\002 \001(\0032\377\003\n\023PatientImageS" +
+      "ervice\022v\n\020GetTPatientImage\022%.data.medica" +
+      "l.GetTPatientImageRequest\032\033.data.medical" +
+      ".TPatientImage\"\036\202\323\344\223\002\030\022\026/v1/patient/imag" +
+      "e/{id}\022\200\001\n\023CreateTPatientImage\022\033.data.me" +
+      "dical.TPatientImage\032).data.medical.Creat" +
+      "eTPatientImageResponse\"!\202\323\344\223\002\033\"\026/v1/pati" +
+      "ent/image/info:\001*\022\210\001\n\022QueryTPatientImage" +
+      "\022\'.data.medical.QueryTPatientImageReques" +
+      "t\032&.data.medical.ListPatientImageRespons" +
+      "e\"!\202\323\344\223\002\033\"\026/v1/patient/image/list:\001*\022b\n\017" +
+      "subPatientImage\022$.data.medical.patientIm" +
+      "ageSubRequest\032%.data.medical.patientImag" +
+      "eSubResponse\"\0000\001BD\n\014data.medicalB\014Patien" +
+      "tImageZ&gitlab.yzygs.com/physician/idl/g" +
+      "o/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6372,7 +6521,7 @@ public final class PatientImage {
     internal_static_data_medical_GetTPatientImageRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetTPatientImageRequest_descriptor,
-        new java.lang.String[] { "Id", });
+        new java.lang.String[] { "Id", "CheckId", });
     internal_static_data_medical_patientImageSubRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_data_medical_patientImageSubRequest_fieldAccessorTable = new
