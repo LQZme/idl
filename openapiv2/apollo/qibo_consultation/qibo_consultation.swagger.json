@@ -1,0 +1,235 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/qibo_consultation/qibo_consultation.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "QiboConsultationService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/qibo/consultation": {
+      "post": {
+        "summary": "问诊",
+        "operationId": "QiboConsultationService_Consultation",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationConsultationResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationConsultationRequest"
+            }
+          }
+        ],
+        "tags": [
+          "QiboConsultationService"
+        ]
+      }
+    },
+    "/v1/qibo/consultation/main_suit": {
+      "get": {
+        "operationId": "QiboConsultationService_MainSuit",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationMainSuitResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "keyword",
+            "description": "关键词，不传返回全部",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "QiboConsultationService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "qibo_consultationConsultationRequest": {
+      "type": "object",
+      "properties": {
+        "main_suit": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationitem"
+          }
+        },
+        "status": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationitem"
+          },
+          "title": "首次发送时为空数组"
+        },
+        "operation_status": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationitem"
+          },
+          "title": "首次发送时为空数组"
+        },
+        "sex": {
+          "type": "string",
+          "format": "int64",
+          "title": "0男1女"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64"
+        },
+        "content": {
+          "type": "string"
+        }
+      }
+    },
+    "qibo_consultationConsultationResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationitem"
+          }
+        }
+      }
+    },
+    "qibo_consultationMainSuitItem": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "展示名"
+        },
+        "code": {
+          "type": "string",
+          "title": "编码"
+        }
+      }
+    },
+    "qibo_consultationMainSuitResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationMainSuitItem"
+          }
+        }
+      }
+    },
+    "qibo_consultationitem": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "attribute_select": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationitem"
+          },
+          "title": "首次发送时为空数组"
+        },
+        "position": {
+          "type": "string",
+          "format": "int64",
+          "description": "位置编号[-1:跟着所属主诉的位置|1:主诉|2:现病史|3:体格检查]",
+          "title": "enum enum_position{\n   default = 0;\n   follow_main_suit = -1;//跟着所属主诉的位置\n   MainSuit = 1;//主诉\n   current_medical_history = 2;//现病史\n   physical_examination = 3;//体格检查\n }"
+        },
+        "operation": {
+          "type": "string",
+          "format": "int64",
+          "title": "操作状态，1代表正在进行，0代表已经完成"
+        },
+        "subject_to": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationitem"
+          }
+        },
+        "content": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationitem"
+          }
+        }
+      }
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}
