@@ -57,6 +57,26 @@ public final class TInfraredCheckTempMeasureMaskClass {
      */
     com.google.protobuf.ByteString
         getUserIdBytes();
+
+    /**
+     * <pre>
+     *  string 体位名称
+     * </pre>
+     *
+     * <code>string position_name = 4;</code>
+     * @return The positionName.
+     */
+    java.lang.String getPositionName();
+    /**
+     * <pre>
+     *  string 体位名称
+     * </pre>
+     *
+     * <code>string position_name = 4;</code>
+     * @return The bytes for positionName.
+     */
+    com.google.protobuf.ByteString
+        getPositionNameBytes();
   }
   /**
    * Protobuf type {@code data.medical.ListRequest}
@@ -73,6 +93,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
     private ListRequest() {
       checkId_ = "";
       userId_ = "";
+      positionName_ = "";
     }
 
     @java.lang.Override
@@ -189,6 +210,53 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
     }
 
+    public static final int POSITION_NAME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object positionName_ = "";
+    /**
+     * <pre>
+     *  string 体位名称
+     * </pre>
+     *
+     * <code>string position_name = 4;</code>
+     * @return The positionName.
+     */
+    @java.lang.Override
+    public java.lang.String getPositionName() {
+      java.lang.Object ref = positionName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        positionName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *  string 体位名称
+     * </pre>
+     *
+     * <code>string position_name = 4;</code>
+     * @return The bytes for positionName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPositionNameBytes() {
+      java.lang.Object ref = positionName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        positionName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -209,6 +277,9 @@ public final class TInfraredCheckTempMeasureMaskClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, userId_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, positionName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -223,6 +294,9 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, userId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, positionName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -243,6 +317,8 @@ public final class TInfraredCheckTempMeasureMaskClass {
           .equals(other.getCheckId())) return false;
       if (!getUserId()
           .equals(other.getUserId())) return false;
+      if (!getPositionName()
+          .equals(other.getPositionName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -258,6 +334,8 @@ public final class TInfraredCheckTempMeasureMaskClass {
       hash = (53 * hash) + getCheckId().hashCode();
       hash = (37 * hash) + USER_ID_FIELD_NUMBER;
       hash = (53 * hash) + getUserId().hashCode();
+      hash = (37 * hash) + POSITION_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getPositionName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -391,6 +469,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
         bitField0_ = 0;
         checkId_ = "";
         userId_ = "";
+        positionName_ = "";
         return this;
       }
 
@@ -429,6 +508,9 @@ public final class TInfraredCheckTempMeasureMaskClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.userId_ = userId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.positionName_ = positionName_;
         }
       }
 
@@ -486,6 +568,11 @@ public final class TInfraredCheckTempMeasureMaskClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getPositionName().isEmpty()) {
+          positionName_ = other.positionName_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -522,6 +609,11 @@ public final class TInfraredCheckTempMeasureMaskClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 26
+              case 34: {
+                positionName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -719,6 +811,98 @@ public final class TInfraredCheckTempMeasureMaskClass {
         checkByteStringIsUtf8(value);
         userId_ = value;
         bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object positionName_ = "";
+      /**
+       * <pre>
+       *  string 体位名称
+       * </pre>
+       *
+       * <code>string position_name = 4;</code>
+       * @return The positionName.
+       */
+      public java.lang.String getPositionName() {
+        java.lang.Object ref = positionName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          positionName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *  string 体位名称
+       * </pre>
+       *
+       * <code>string position_name = 4;</code>
+       * @return The bytes for positionName.
+       */
+      public com.google.protobuf.ByteString
+          getPositionNameBytes() {
+        java.lang.Object ref = positionName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          positionName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *  string 体位名称
+       * </pre>
+       *
+       * <code>string position_name = 4;</code>
+       * @param value The positionName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPositionName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        positionName_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *  string 体位名称
+       * </pre>
+       *
+       * <code>string position_name = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPositionName() {
+        positionName_ = getDefaultInstance().getPositionName();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *  string 体位名称
+       * </pre>
+       *
+       * <code>string position_name = 4;</code>
+       * @param value The bytes for positionName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPositionNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        positionName_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -3287,7 +3471,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
 
     /**
      * <pre>
-     *区域点x坐标
+     *左下角区域点x坐标
      * </pre>
      *
      * <code>string region_point_x = 7;</code>
@@ -3296,7 +3480,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
     java.lang.String getRegionPointX();
     /**
      * <pre>
-     *区域点x坐标
+     *左下角区域点x坐标
      * </pre>
      *
      * <code>string region_point_x = 7;</code>
@@ -3307,7 +3491,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
 
     /**
      * <pre>
-     *区域点y坐标
+     *左下角区域点y坐标
      * </pre>
      *
      * <code>string region_point_y = 8;</code>
@@ -3316,7 +3500,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
     java.lang.String getRegionPointY();
     /**
      * <pre>
-     *区域点y坐标
+     *左下角区域点y坐标
      * </pre>
      *
      * <code>string region_point_y = 8;</code>
@@ -3494,6 +3678,46 @@ public final class TInfraredCheckTempMeasureMaskClass {
      */
     com.google.protobuf.ByteString
         getPositionNameBytes();
+
+    /**
+     * <pre>
+     *右下角区域点x坐标
+     * </pre>
+     *
+     * <code>string right_region_point_x = 18;</code>
+     * @return The rightRegionPointX.
+     */
+    java.lang.String getRightRegionPointX();
+    /**
+     * <pre>
+     *右下角区域点x坐标
+     * </pre>
+     *
+     * <code>string right_region_point_x = 18;</code>
+     * @return The bytes for rightRegionPointX.
+     */
+    com.google.protobuf.ByteString
+        getRightRegionPointXBytes();
+
+    /**
+     * <pre>
+     *右下角区域点y坐标
+     * </pre>
+     *
+     * <code>string right_region_point_y = 19;</code>
+     * @return The rightRegionPointY.
+     */
+    java.lang.String getRightRegionPointY();
+    /**
+     * <pre>
+     *右下角区域点y坐标
+     * </pre>
+     *
+     * <code>string right_region_point_y = 19;</code>
+     * @return The bytes for rightRegionPointY.
+     */
+    com.google.protobuf.ByteString
+        getRightRegionPointYBytes();
   }
   /**
    * Protobuf type {@code data.medical.TemperatureMeasurementToolsItem}
@@ -3522,6 +3746,8 @@ public final class TInfraredCheckTempMeasureMaskClass {
       updateTime_ = "";
       userName_ = "";
       positionName_ = "";
+      rightRegionPointX_ = "";
+      rightRegionPointY_ = "";
     }
 
     @java.lang.Override
@@ -3763,7 +3989,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
     private volatile java.lang.Object regionPointX_ = "";
     /**
      * <pre>
-     *区域点x坐标
+     *左下角区域点x坐标
      * </pre>
      *
      * <code>string region_point_x = 7;</code>
@@ -3784,7 +4010,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
     }
     /**
      * <pre>
-     *区域点x坐标
+     *左下角区域点x坐标
      * </pre>
      *
      * <code>string region_point_x = 7;</code>
@@ -3810,7 +4036,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
     private volatile java.lang.Object regionPointY_ = "";
     /**
      * <pre>
-     *区域点y坐标
+     *左下角区域点y坐标
      * </pre>
      *
      * <code>string region_point_y = 8;</code>
@@ -3831,7 +4057,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
     }
     /**
      * <pre>
-     *区域点y坐标
+     *左下角区域点y坐标
      * </pre>
      *
      * <code>string region_point_y = 8;</code>
@@ -4243,6 +4469,100 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
     }
 
+    public static final int RIGHT_REGION_POINT_X_FIELD_NUMBER = 18;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object rightRegionPointX_ = "";
+    /**
+     * <pre>
+     *右下角区域点x坐标
+     * </pre>
+     *
+     * <code>string right_region_point_x = 18;</code>
+     * @return The rightRegionPointX.
+     */
+    @java.lang.Override
+    public java.lang.String getRightRegionPointX() {
+      java.lang.Object ref = rightRegionPointX_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        rightRegionPointX_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *右下角区域点x坐标
+     * </pre>
+     *
+     * <code>string right_region_point_x = 18;</code>
+     * @return The bytes for rightRegionPointX.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRightRegionPointXBytes() {
+      java.lang.Object ref = rightRegionPointX_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        rightRegionPointX_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int RIGHT_REGION_POINT_Y_FIELD_NUMBER = 19;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object rightRegionPointY_ = "";
+    /**
+     * <pre>
+     *右下角区域点y坐标
+     * </pre>
+     *
+     * <code>string right_region_point_y = 19;</code>
+     * @return The rightRegionPointY.
+     */
+    @java.lang.Override
+    public java.lang.String getRightRegionPointY() {
+      java.lang.Object ref = rightRegionPointY_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        rightRegionPointY_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *右下角区域点y坐标
+     * </pre>
+     *
+     * <code>string right_region_point_y = 19;</code>
+     * @return The bytes for rightRegionPointY.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRightRegionPointYBytes() {
+      java.lang.Object ref = rightRegionPointY_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        rightRegionPointY_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -4308,6 +4628,12 @@ public final class TInfraredCheckTempMeasureMaskClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 17, positionName_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(rightRegionPointX_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 18, rightRegionPointX_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(rightRegionPointY_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 19, rightRegionPointY_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -4371,6 +4697,12 @@ public final class TInfraredCheckTempMeasureMaskClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(17, positionName_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(rightRegionPointX_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(18, rightRegionPointX_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(rightRegionPointY_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(19, rightRegionPointY_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -4420,6 +4752,10 @@ public final class TInfraredCheckTempMeasureMaskClass {
           .equals(other.getUserName())) return false;
       if (!getPositionName()
           .equals(other.getPositionName())) return false;
+      if (!getRightRegionPointX()
+          .equals(other.getRightRegionPointX())) return false;
+      if (!getRightRegionPointY()
+          .equals(other.getRightRegionPointY())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4468,6 +4804,10 @@ public final class TInfraredCheckTempMeasureMaskClass {
       hash = (53 * hash) + getUserName().hashCode();
       hash = (37 * hash) + POSITION_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getPositionName().hashCode();
+      hash = (37 * hash) + RIGHT_REGION_POINT_X_FIELD_NUMBER;
+      hash = (53 * hash) + getRightRegionPointX().hashCode();
+      hash = (37 * hash) + RIGHT_REGION_POINT_Y_FIELD_NUMBER;
+      hash = (53 * hash) + getRightRegionPointY().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4616,6 +4956,8 @@ public final class TInfraredCheckTempMeasureMaskClass {
         updateTime_ = "";
         userName_ = "";
         positionName_ = "";
+        rightRegionPointX_ = "";
+        rightRegionPointY_ = "";
         return this;
       }
 
@@ -4699,6 +5041,12 @@ public final class TInfraredCheckTempMeasureMaskClass {
         }
         if (((from_bitField0_ & 0x00010000) != 0)) {
           result.positionName_ = positionName_;
+        }
+        if (((from_bitField0_ & 0x00020000) != 0)) {
+          result.rightRegionPointX_ = rightRegionPointX_;
+        }
+        if (((from_bitField0_ & 0x00040000) != 0)) {
+          result.rightRegionPointY_ = rightRegionPointY_;
         }
       }
 
@@ -4825,6 +5173,16 @@ public final class TInfraredCheckTempMeasureMaskClass {
           bitField0_ |= 0x00010000;
           onChanged();
         }
+        if (!other.getRightRegionPointX().isEmpty()) {
+          rightRegionPointX_ = other.rightRegionPointX_;
+          bitField0_ |= 0x00020000;
+          onChanged();
+        }
+        if (!other.getRightRegionPointY().isEmpty()) {
+          rightRegionPointY_ = other.rightRegionPointY_;
+          bitField0_ |= 0x00040000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -4936,6 +5294,16 @@ public final class TInfraredCheckTempMeasureMaskClass {
                 bitField0_ |= 0x00010000;
                 break;
               } // case 138
+              case 146: {
+                rightRegionPointX_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00020000;
+                break;
+              } // case 146
+              case 154: {
+                rightRegionPointY_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00040000;
+                break;
+              } // case 154
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5400,7 +5768,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       private java.lang.Object regionPointX_ = "";
       /**
        * <pre>
-       *区域点x坐标
+       *左下角区域点x坐标
        * </pre>
        *
        * <code>string region_point_x = 7;</code>
@@ -5420,7 +5788,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
       /**
        * <pre>
-       *区域点x坐标
+       *左下角区域点x坐标
        * </pre>
        *
        * <code>string region_point_x = 7;</code>
@@ -5441,7 +5809,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
       /**
        * <pre>
-       *区域点x坐标
+       *左下角区域点x坐标
        * </pre>
        *
        * <code>string region_point_x = 7;</code>
@@ -5458,7 +5826,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
       /**
        * <pre>
-       *区域点x坐标
+       *左下角区域点x坐标
        * </pre>
        *
        * <code>string region_point_x = 7;</code>
@@ -5472,7 +5840,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
       /**
        * <pre>
-       *区域点x坐标
+       *左下角区域点x坐标
        * </pre>
        *
        * <code>string region_point_x = 7;</code>
@@ -5492,7 +5860,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       private java.lang.Object regionPointY_ = "";
       /**
        * <pre>
-       *区域点y坐标
+       *左下角区域点y坐标
        * </pre>
        *
        * <code>string region_point_y = 8;</code>
@@ -5512,7 +5880,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
       /**
        * <pre>
-       *区域点y坐标
+       *左下角区域点y坐标
        * </pre>
        *
        * <code>string region_point_y = 8;</code>
@@ -5533,7 +5901,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
       /**
        * <pre>
-       *区域点y坐标
+       *左下角区域点y坐标
        * </pre>
        *
        * <code>string region_point_y = 8;</code>
@@ -5550,7 +5918,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
       /**
        * <pre>
-       *区域点y坐标
+       *左下角区域点y坐标
        * </pre>
        *
        * <code>string region_point_y = 8;</code>
@@ -5564,7 +5932,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
       /**
        * <pre>
-       *区域点y坐标
+       *左下角区域点y坐标
        * </pre>
        *
        * <code>string region_point_y = 8;</code>
@@ -6360,6 +6728,190 @@ public final class TInfraredCheckTempMeasureMaskClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object rightRegionPointX_ = "";
+      /**
+       * <pre>
+       *右下角区域点x坐标
+       * </pre>
+       *
+       * <code>string right_region_point_x = 18;</code>
+       * @return The rightRegionPointX.
+       */
+      public java.lang.String getRightRegionPointX() {
+        java.lang.Object ref = rightRegionPointX_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          rightRegionPointX_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *右下角区域点x坐标
+       * </pre>
+       *
+       * <code>string right_region_point_x = 18;</code>
+       * @return The bytes for rightRegionPointX.
+       */
+      public com.google.protobuf.ByteString
+          getRightRegionPointXBytes() {
+        java.lang.Object ref = rightRegionPointX_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          rightRegionPointX_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *右下角区域点x坐标
+       * </pre>
+       *
+       * <code>string right_region_point_x = 18;</code>
+       * @param value The rightRegionPointX to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRightRegionPointX(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        rightRegionPointX_ = value;
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *右下角区域点x坐标
+       * </pre>
+       *
+       * <code>string right_region_point_x = 18;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRightRegionPointX() {
+        rightRegionPointX_ = getDefaultInstance().getRightRegionPointX();
+        bitField0_ = (bitField0_ & ~0x00020000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *右下角区域点x坐标
+       * </pre>
+       *
+       * <code>string right_region_point_x = 18;</code>
+       * @param value The bytes for rightRegionPointX to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRightRegionPointXBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        rightRegionPointX_ = value;
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object rightRegionPointY_ = "";
+      /**
+       * <pre>
+       *右下角区域点y坐标
+       * </pre>
+       *
+       * <code>string right_region_point_y = 19;</code>
+       * @return The rightRegionPointY.
+       */
+      public java.lang.String getRightRegionPointY() {
+        java.lang.Object ref = rightRegionPointY_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          rightRegionPointY_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *右下角区域点y坐标
+       * </pre>
+       *
+       * <code>string right_region_point_y = 19;</code>
+       * @return The bytes for rightRegionPointY.
+       */
+      public com.google.protobuf.ByteString
+          getRightRegionPointYBytes() {
+        java.lang.Object ref = rightRegionPointY_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          rightRegionPointY_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *右下角区域点y坐标
+       * </pre>
+       *
+       * <code>string right_region_point_y = 19;</code>
+       * @param value The rightRegionPointY to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRightRegionPointY(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        rightRegionPointY_ = value;
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *右下角区域点y坐标
+       * </pre>
+       *
+       * <code>string right_region_point_y = 19;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRightRegionPointY() {
+        rightRegionPointY_ = getDefaultInstance().getRightRegionPointY();
+        bitField0_ = (bitField0_ & ~0x00040000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *右下角区域点y坐标
+       * </pre>
+       *
+       * <code>string right_region_point_y = 19;</code>
+       * @param value The bytes for rightRegionPointY to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRightRegionPointYBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        rightRegionPointY_ = value;
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -6460,48 +7012,50 @@ public final class TInfraredCheckTempMeasureMaskClass {
     java.lang.String[] descriptorData = {
       "\n(data/TInfraredCheckTempMeasureMask.pro" +
       "to\022\014data.medical\032\033google/protobuf/empty." +
-      "proto\032\034google/api/annotations.proto\"0\n\013L" +
+      "proto\032\034google/api/annotations.proto\"G\n\013L" +
       "istRequest\022\020\n\010check_id\030\002 \001(\t\022\017\n\007user_id\030" +
-      "\003 \001(\t\"L\n\014ListResponse\022<\n\005items\030\001 \003(\0132-.d" +
-      "ata.medical.TemperatureMeasurementToolsI" +
-      "tem\">\n\rDeleteRequest\022\n\n\002id\030\001 \001(\003\022\020\n\010chec" +
-      "k_id\030\002 \001(\t\022\017\n\007user_id\030\003 \001(\t\"5\n\020DeleteAll" +
-      "Request\022\020\n\010check_id\030\002 \001(\t\022\017\n\007user_id\030\003 \001" +
-      "(\t\"\373\002\n\037TemperatureMeasurementToolsItem\022\n" +
-      "\n\002id\030\001 \001(\003\022\020\n\010check_id\030\002 \001(\t\022\017\n\007user_id\030" +
-      "\003 \001(\t\022\020\n\010position\030\004 \001(\t\022\023\n\013region_type\030\005" +
-      " \001(\003\022\023\n\013region_name\030\006 \001(\t\022\026\n\016region_poin" +
-      "t_x\030\007 \001(\t\022\026\n\016region_point_y\030\010 \001(\t\022\033\n\023reg" +
-      "ion_point_radius\030\t \001(\t\022\033\n\023region_point_l" +
-      "ength\030\n \001(\t\022\016\n\006status\030\013 \001(\003\022\020\n\010temp_max\030" +
-      "\014 \001(\t\022\020\n\010temp_min\030\r \001(\t\022\020\n\010temp_avg\030\016 \001(" +
-      "\t\022\023\n\013update_time\030\017 \001(\t\022\021\n\tuser_name\030\020 \001(" +
-      "\t\022\025\n\rposition_name\030\021 \001(\t2\366\006\n#InfraredChe" +
-      "ckTempMeasureMaskService\022\220\001\n\004List\022\031.data" +
-      ".medical.ListRequest\032\032.data.medical.List" +
-      "Response\"Q\202\323\344\223\002K\022I/v1/data/infrared_chec" +
-      "k_temp_measure_mask/check/{check_id}/use" +
-      "r/{user_id}\022\274\001\n\006Create\022-.data.medical.Te" +
-      "mperatureMeasurementToolsItem\032-.data.med" +
-      "ical.TemperatureMeasurementToolsItem\"T\202\323" +
-      "\344\223\002N\"I/v1/data/infrared_check_temp_measu" +
-      "re_mask/check/{check_id}/user/{user_id}:" +
-      "\001*\022\306\001\n\006Update\022-.data.medical.Temperature" +
-      "MeasurementToolsItem\032-.data.medical.Temp" +
-      "eratureMeasurementToolsItem\"^\202\323\344\223\002X\032S/v1" +
-      "/data/infrared_check_temp_measure_mask/c" +
-      "heck/{check_id}/user/{user_id}/item/{id}" +
-      ":\001*\022\232\001\n\006Delete\022\033.data.medical.DeleteRequ" +
-      "est\032\026.google.protobuf.Empty\"[\202\323\344\223\002U*S/v1" +
-      "/data/infrared_check_temp_measure_mask/c" +
-      "heck/{check_id}/user/{user_id}/item/{id}" +
-      "\022\226\001\n\tDeleteAll\022\036.data.medical.DeleteAllR" +
-      "equest\032\026.google.protobuf.Empty\"Q\202\323\344\223\002K*I" +
+      "\003 \001(\t\022\025\n\rposition_name\030\004 \001(\t\"L\n\014ListResp" +
+      "onse\022<\n\005items\030\001 \003(\0132-.data.medical.Tempe" +
+      "ratureMeasurementToolsItem\">\n\rDeleteRequ" +
+      "est\022\n\n\002id\030\001 \001(\003\022\020\n\010check_id\030\002 \001(\t\022\017\n\007use" +
+      "r_id\030\003 \001(\t\"5\n\020DeleteAllRequest\022\020\n\010check_" +
+      "id\030\002 \001(\t\022\017\n\007user_id\030\003 \001(\t\"\267\003\n\037Temperatur" +
+      "eMeasurementToolsItem\022\n\n\002id\030\001 \001(\003\022\020\n\010che" +
+      "ck_id\030\002 \001(\t\022\017\n\007user_id\030\003 \001(\t\022\020\n\010position" +
+      "\030\004 \001(\t\022\023\n\013region_type\030\005 \001(\003\022\023\n\013region_na" +
+      "me\030\006 \001(\t\022\026\n\016region_point_x\030\007 \001(\t\022\026\n\016regi" +
+      "on_point_y\030\010 \001(\t\022\033\n\023region_point_radius\030" +
+      "\t \001(\t\022\033\n\023region_point_length\030\n \001(\t\022\016\n\006st" +
+      "atus\030\013 \001(\003\022\020\n\010temp_max\030\014 \001(\t\022\020\n\010temp_min" +
+      "\030\r \001(\t\022\020\n\010temp_avg\030\016 \001(\t\022\023\n\013update_time\030" +
+      "\017 \001(\t\022\021\n\tuser_name\030\020 \001(\t\022\025\n\rposition_nam" +
+      "e\030\021 \001(\t\022\034\n\024right_region_point_x\030\022 \001(\t\022\034\n" +
+      "\024right_region_point_y\030\023 \001(\t2\366\006\n#Infrared" +
+      "CheckTempMeasureMaskService\022\220\001\n\004List\022\031.d" +
+      "ata.medical.ListRequest\032\032.data.medical.L" +
+      "istResponse\"Q\202\323\344\223\002K\022I/v1/data/infrared_c" +
+      "heck_temp_measure_mask/check/{check_id}/" +
+      "user/{user_id}\022\274\001\n\006Create\022-.data.medical" +
+      ".TemperatureMeasurementToolsItem\032-.data." +
+      "medical.TemperatureMeasurementToolsItem\"" +
+      "T\202\323\344\223\002N\"I/v1/data/infrared_check_temp_me" +
+      "asure_mask/check/{check_id}/user/{user_i" +
+      "d}:\001*\022\306\001\n\006Update\022-.data.medical.Temperat" +
+      "ureMeasurementToolsItem\032-.data.medical.T" +
+      "emperatureMeasurementToolsItem\"^\202\323\344\223\002X\032S" +
       "/v1/data/infrared_check_temp_measure_mas" +
-      "k/check/{check_id}/user/{user_id}BZ\n\014dat" +
-      "a.medicalB\"TInfraredCheckTempMeasureMask" +
-      "ClassZ&gitlab.yzygs.com/physician/idl/go" +
-      "/datab\006proto3"
+      "k/check/{check_id}/user/{user_id}/item/{" +
+      "id}:\001*\022\232\001\n\006Delete\022\033.data.medical.DeleteR" +
+      "equest\032\026.google.protobuf.Empty\"[\202\323\344\223\002U*S" +
+      "/v1/data/infrared_check_temp_measure_mas" +
+      "k/check/{check_id}/user/{user_id}/item/{" +
+      "id}\022\226\001\n\tDeleteAll\022\036.data.medical.DeleteA" +
+      "llRequest\032\026.google.protobuf.Empty\"Q\202\323\344\223\002" +
+      "K*I/v1/data/infrared_check_temp_measure_" +
+      "mask/check/{check_id}/user/{user_id}BZ\n\014" +
+      "data.medicalB\"TInfraredCheckTempMeasureM" +
+      "askClassZ&gitlab.yzygs.com/physician/idl" +
+      "/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6514,7 +7068,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
     internal_static_data_medical_ListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListRequest_descriptor,
-        new java.lang.String[] { "CheckId", "UserId", });
+        new java.lang.String[] { "CheckId", "UserId", "PositionName", });
     internal_static_data_medical_ListResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_data_medical_ListResponse_fieldAccessorTable = new
@@ -6538,7 +7092,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
     internal_static_data_medical_TemperatureMeasurementToolsItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TemperatureMeasurementToolsItem_descriptor,
-        new java.lang.String[] { "Id", "CheckId", "UserId", "Position", "RegionType", "RegionName", "RegionPointX", "RegionPointY", "RegionPointRadius", "RegionPointLength", "Status", "TempMax", "TempMin", "TempAvg", "UpdateTime", "UserName", "PositionName", });
+        new java.lang.String[] { "Id", "CheckId", "UserId", "Position", "RegionType", "RegionName", "RegionPointX", "RegionPointY", "RegionPointRadius", "RegionPointLength", "Status", "TempMax", "TempMin", "TempAvg", "UpdateTime", "UserName", "PositionName", "RightRegionPointX", "RightRegionPointY", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

@@ -61,6 +61,8 @@ func (m *ListRequest) validate(all bool) error {
 
 	// no validation rules for UserId
 
+	// no validation rules for PositionName
+
 	if len(errors) > 0 {
 		return ListRequestMultiError(errors)
 	}
@@ -536,6 +538,10 @@ func (m *TemperatureMeasurementToolsItem) validate(all bool) error {
 	// no validation rules for UserName
 
 	// no validation rules for PositionName
+
+	// no validation rules for RightRegionPointX
+
+	// no validation rules for RightRegionPointY
 
 	if len(errors) > 0 {
 		return TemperatureMeasurementToolsItemMultiError(errors)

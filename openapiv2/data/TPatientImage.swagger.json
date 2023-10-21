@@ -108,6 +108,12 @@
             "required": true,
             "type": "string",
             "format": "int64"
+          },
+          {
+            "name": "check_id",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -211,6 +217,10 @@
         "createTime": {
           "type": "string",
           "title": "系统创建时间 非采集时间 不用传"
+        },
+        "check_id": {
+          "type": "string",
+          "title": "检查id"
         }
       }
     },
