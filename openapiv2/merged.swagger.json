@@ -10228,14 +10228,17 @@
 					"title": "检查条目"
 				},
 				"region_point_radius": {
+					"format": "int64",
 					"title": "区域半径，用于圆形工具",
 					"type": "string"
 				},
 				"region_point_x": {
+					"format": "int64",
 					"title": "左上角区域点x坐标[点:点/矩形：左上角]",
 					"type": "string"
 				},
 				"region_point_y": {
+					"format": "int64",
 					"title": "左上角区域点y坐标[点:点/矩形：左上角]",
 					"type": "string"
 				},
@@ -10245,10 +10248,12 @@
 					"type": "string"
 				},
 				"right_region_point_x": {
+					"format": "int64",
 					"title": "右下角区域点x坐标",
 					"type": "string"
 				},
 				"right_region_point_y": {
+					"format": "int64",
 					"title": "右下角区域点y坐标",
 					"type": "string"
 				}
@@ -10258,16 +10263,19 @@
 		"infrared_image_transGetTempInfoResponse": {
 			"properties": {
 				"temp_avg": {
+					"format": "float",
 					"title": "平均温度",
-					"type": "string"
+					"type": "number"
 				},
 				"temp_max": {
+					"format": "float",
 					"title": "最高温度",
-					"type": "string"
+					"type": "number"
 				},
 				"temp_min": {
+					"format": "float",
 					"title": "最低温度",
-					"type": "string"
+					"type": "number"
 				}
 			},
 			"type": "object"

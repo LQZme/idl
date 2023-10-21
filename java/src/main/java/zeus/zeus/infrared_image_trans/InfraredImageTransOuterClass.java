@@ -80,100 +80,50 @@ public final class InfraredImageTransOuterClass {
      *左上角区域点x坐标[点:点/矩形：左上角]
      * </pre>
      *
-     * <code>string region_point_x = 7;</code>
+     * <code>int64 region_point_x = 7;</code>
      * @return The regionPointX.
      */
-    java.lang.String getRegionPointX();
-    /**
-     * <pre>
-     *左上角区域点x坐标[点:点/矩形：左上角]
-     * </pre>
-     *
-     * <code>string region_point_x = 7;</code>
-     * @return The bytes for regionPointX.
-     */
-    com.google.protobuf.ByteString
-        getRegionPointXBytes();
+    long getRegionPointX();
 
     /**
      * <pre>
      *左上角区域点y坐标[点:点/矩形：左上角]
      * </pre>
      *
-     * <code>string region_point_y = 8;</code>
+     * <code>int64 region_point_y = 8;</code>
      * @return The regionPointY.
      */
-    java.lang.String getRegionPointY();
-    /**
-     * <pre>
-     *左上角区域点y坐标[点:点/矩形：左上角]
-     * </pre>
-     *
-     * <code>string region_point_y = 8;</code>
-     * @return The bytes for regionPointY.
-     */
-    com.google.protobuf.ByteString
-        getRegionPointYBytes();
+    long getRegionPointY();
 
     /**
      * <pre>
      *右下角区域点x坐标
      * </pre>
      *
-     * <code>string right_region_point_x = 18;</code>
+     * <code>int64 right_region_point_x = 18;</code>
      * @return The rightRegionPointX.
      */
-    java.lang.String getRightRegionPointX();
-    /**
-     * <pre>
-     *右下角区域点x坐标
-     * </pre>
-     *
-     * <code>string right_region_point_x = 18;</code>
-     * @return The bytes for rightRegionPointX.
-     */
-    com.google.protobuf.ByteString
-        getRightRegionPointXBytes();
+    long getRightRegionPointX();
 
     /**
      * <pre>
      *右下角区域点y坐标
      * </pre>
      *
-     * <code>string right_region_point_y = 19;</code>
+     * <code>int64 right_region_point_y = 19;</code>
      * @return The rightRegionPointY.
      */
-    java.lang.String getRightRegionPointY();
-    /**
-     * <pre>
-     *右下角区域点y坐标
-     * </pre>
-     *
-     * <code>string right_region_point_y = 19;</code>
-     * @return The bytes for rightRegionPointY.
-     */
-    com.google.protobuf.ByteString
-        getRightRegionPointYBytes();
+    long getRightRegionPointY();
 
     /**
      * <pre>
      *区域半径，用于圆形工具
      * </pre>
      *
-     * <code>string region_point_radius = 9;</code>
+     * <code>int64 region_point_radius = 9;</code>
      * @return The regionPointRadius.
      */
-    java.lang.String getRegionPointRadius();
-    /**
-     * <pre>
-     *区域半径，用于圆形工具
-     * </pre>
-     *
-     * <code>string region_point_radius = 9;</code>
-     * @return The bytes for regionPointRadius.
-     */
-    com.google.protobuf.ByteString
-        getRegionPointRadiusBytes();
+    long getRegionPointRadius();
   }
   /**
    * Protobuf type {@code zeus.infrared_image_trans.GetTempInfoRequest}
@@ -189,11 +139,6 @@ public final class InfraredImageTransOuterClass {
     }
     private GetTempInfoRequest() {
       checkId_ = "";
-      regionPointX_ = "";
-      regionPointY_ = "";
-      rightRegionPointX_ = "";
-      rightRegionPointY_ = "";
-      regionPointRadius_ = "";
     }
 
     @java.lang.Override
@@ -317,238 +262,78 @@ public final class InfraredImageTransOuterClass {
     }
 
     public static final int REGION_POINT_X_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object regionPointX_ = "";
+    private long regionPointX_ = 0L;
     /**
      * <pre>
      *左上角区域点x坐标[点:点/矩形：左上角]
      * </pre>
      *
-     * <code>string region_point_x = 7;</code>
+     * <code>int64 region_point_x = 7;</code>
      * @return The regionPointX.
      */
     @java.lang.Override
-    public java.lang.String getRegionPointX() {
-      java.lang.Object ref = regionPointX_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        regionPointX_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *左上角区域点x坐标[点:点/矩形：左上角]
-     * </pre>
-     *
-     * <code>string region_point_x = 7;</code>
-     * @return The bytes for regionPointX.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getRegionPointXBytes() {
-      java.lang.Object ref = regionPointX_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        regionPointX_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getRegionPointX() {
+      return regionPointX_;
     }
 
     public static final int REGION_POINT_Y_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object regionPointY_ = "";
+    private long regionPointY_ = 0L;
     /**
      * <pre>
      *左上角区域点y坐标[点:点/矩形：左上角]
      * </pre>
      *
-     * <code>string region_point_y = 8;</code>
+     * <code>int64 region_point_y = 8;</code>
      * @return The regionPointY.
      */
     @java.lang.Override
-    public java.lang.String getRegionPointY() {
-      java.lang.Object ref = regionPointY_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        regionPointY_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *左上角区域点y坐标[点:点/矩形：左上角]
-     * </pre>
-     *
-     * <code>string region_point_y = 8;</code>
-     * @return The bytes for regionPointY.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getRegionPointYBytes() {
-      java.lang.Object ref = regionPointY_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        regionPointY_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getRegionPointY() {
+      return regionPointY_;
     }
 
     public static final int RIGHT_REGION_POINT_X_FIELD_NUMBER = 18;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object rightRegionPointX_ = "";
+    private long rightRegionPointX_ = 0L;
     /**
      * <pre>
      *右下角区域点x坐标
      * </pre>
      *
-     * <code>string right_region_point_x = 18;</code>
+     * <code>int64 right_region_point_x = 18;</code>
      * @return The rightRegionPointX.
      */
     @java.lang.Override
-    public java.lang.String getRightRegionPointX() {
-      java.lang.Object ref = rightRegionPointX_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        rightRegionPointX_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *右下角区域点x坐标
-     * </pre>
-     *
-     * <code>string right_region_point_x = 18;</code>
-     * @return The bytes for rightRegionPointX.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getRightRegionPointXBytes() {
-      java.lang.Object ref = rightRegionPointX_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        rightRegionPointX_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getRightRegionPointX() {
+      return rightRegionPointX_;
     }
 
     public static final int RIGHT_REGION_POINT_Y_FIELD_NUMBER = 19;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object rightRegionPointY_ = "";
+    private long rightRegionPointY_ = 0L;
     /**
      * <pre>
      *右下角区域点y坐标
      * </pre>
      *
-     * <code>string right_region_point_y = 19;</code>
+     * <code>int64 right_region_point_y = 19;</code>
      * @return The rightRegionPointY.
      */
     @java.lang.Override
-    public java.lang.String getRightRegionPointY() {
-      java.lang.Object ref = rightRegionPointY_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        rightRegionPointY_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *右下角区域点y坐标
-     * </pre>
-     *
-     * <code>string right_region_point_y = 19;</code>
-     * @return The bytes for rightRegionPointY.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getRightRegionPointYBytes() {
-      java.lang.Object ref = rightRegionPointY_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        rightRegionPointY_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getRightRegionPointY() {
+      return rightRegionPointY_;
     }
 
     public static final int REGION_POINT_RADIUS_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object regionPointRadius_ = "";
+    private long regionPointRadius_ = 0L;
     /**
      * <pre>
      *区域半径，用于圆形工具
      * </pre>
      *
-     * <code>string region_point_radius = 9;</code>
+     * <code>int64 region_point_radius = 9;</code>
      * @return The regionPointRadius.
      */
     @java.lang.Override
-    public java.lang.String getRegionPointRadius() {
-      java.lang.Object ref = regionPointRadius_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        regionPointRadius_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *区域半径，用于圆形工具
-     * </pre>
-     *
-     * <code>string region_point_radius = 9;</code>
-     * @return The bytes for regionPointRadius.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getRegionPointRadiusBytes() {
-      java.lang.Object ref = regionPointRadius_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        regionPointRadius_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getRegionPointRadius() {
+      return regionPointRadius_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -574,20 +359,20 @@ public final class InfraredImageTransOuterClass {
       if (regionType_ != 0L) {
         output.writeInt64(5, regionType_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionPointX_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, regionPointX_);
+      if (regionPointX_ != 0L) {
+        output.writeInt64(7, regionPointX_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionPointY_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, regionPointY_);
+      if (regionPointY_ != 0L) {
+        output.writeInt64(8, regionPointY_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionPointRadius_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, regionPointRadius_);
+      if (regionPointRadius_ != 0L) {
+        output.writeInt64(9, regionPointRadius_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(rightRegionPointX_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 18, rightRegionPointX_);
+      if (rightRegionPointX_ != 0L) {
+        output.writeInt64(18, rightRegionPointX_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(rightRegionPointY_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 19, rightRegionPointY_);
+      if (rightRegionPointY_ != 0L) {
+        output.writeInt64(19, rightRegionPointY_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -609,20 +394,25 @@ public final class InfraredImageTransOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(5, regionType_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionPointX_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, regionPointX_);
+      if (regionPointX_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(7, regionPointX_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionPointY_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, regionPointY_);
+      if (regionPointY_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(8, regionPointY_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionPointRadius_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, regionPointRadius_);
+      if (regionPointRadius_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(9, regionPointRadius_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(rightRegionPointX_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(18, rightRegionPointX_);
+      if (rightRegionPointX_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(18, rightRegionPointX_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(rightRegionPointY_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(19, rightRegionPointY_);
+      if (rightRegionPointY_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(19, rightRegionPointY_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -648,16 +438,16 @@ public final class InfraredImageTransOuterClass {
       }
       if (getRegionType()
           != other.getRegionType()) return false;
-      if (!getRegionPointX()
-          .equals(other.getRegionPointX())) return false;
-      if (!getRegionPointY()
-          .equals(other.getRegionPointY())) return false;
-      if (!getRightRegionPointX()
-          .equals(other.getRightRegionPointX())) return false;
-      if (!getRightRegionPointY()
-          .equals(other.getRightRegionPointY())) return false;
-      if (!getRegionPointRadius()
-          .equals(other.getRegionPointRadius())) return false;
+      if (getRegionPointX()
+          != other.getRegionPointX()) return false;
+      if (getRegionPointY()
+          != other.getRegionPointY()) return false;
+      if (getRightRegionPointX()
+          != other.getRightRegionPointX()) return false;
+      if (getRightRegionPointY()
+          != other.getRightRegionPointY()) return false;
+      if (getRegionPointRadius()
+          != other.getRegionPointRadius()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -679,15 +469,20 @@ public final class InfraredImageTransOuterClass {
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getRegionType());
       hash = (37 * hash) + REGION_POINT_X_FIELD_NUMBER;
-      hash = (53 * hash) + getRegionPointX().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getRegionPointX());
       hash = (37 * hash) + REGION_POINT_Y_FIELD_NUMBER;
-      hash = (53 * hash) + getRegionPointY().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getRegionPointY());
       hash = (37 * hash) + RIGHT_REGION_POINT_X_FIELD_NUMBER;
-      hash = (53 * hash) + getRightRegionPointX().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getRightRegionPointX());
       hash = (37 * hash) + RIGHT_REGION_POINT_Y_FIELD_NUMBER;
-      hash = (53 * hash) + getRightRegionPointY().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getRightRegionPointY());
       hash = (37 * hash) + REGION_POINT_RADIUS_FIELD_NUMBER;
-      hash = (53 * hash) + getRegionPointRadius().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getRegionPointRadius());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -826,11 +621,11 @@ public final class InfraredImageTransOuterClass {
           itemBuilder_ = null;
         }
         regionType_ = 0L;
-        regionPointX_ = "";
-        regionPointY_ = "";
-        rightRegionPointX_ = "";
-        rightRegionPointY_ = "";
-        regionPointRadius_ = "";
+        regionPointX_ = 0L;
+        regionPointY_ = 0L;
+        rightRegionPointX_ = 0L;
+        rightRegionPointY_ = 0L;
+        regionPointRadius_ = 0L;
         return this;
       }
 
@@ -947,30 +742,20 @@ public final class InfraredImageTransOuterClass {
         if (other.getRegionType() != 0L) {
           setRegionType(other.getRegionType());
         }
-        if (!other.getRegionPointX().isEmpty()) {
-          regionPointX_ = other.regionPointX_;
-          bitField0_ |= 0x00000008;
-          onChanged();
+        if (other.getRegionPointX() != 0L) {
+          setRegionPointX(other.getRegionPointX());
         }
-        if (!other.getRegionPointY().isEmpty()) {
-          regionPointY_ = other.regionPointY_;
-          bitField0_ |= 0x00000010;
-          onChanged();
+        if (other.getRegionPointY() != 0L) {
+          setRegionPointY(other.getRegionPointY());
         }
-        if (!other.getRightRegionPointX().isEmpty()) {
-          rightRegionPointX_ = other.rightRegionPointX_;
-          bitField0_ |= 0x00000020;
-          onChanged();
+        if (other.getRightRegionPointX() != 0L) {
+          setRightRegionPointX(other.getRightRegionPointX());
         }
-        if (!other.getRightRegionPointY().isEmpty()) {
-          rightRegionPointY_ = other.rightRegionPointY_;
-          bitField0_ |= 0x00000040;
-          onChanged();
+        if (other.getRightRegionPointY() != 0L) {
+          setRightRegionPointY(other.getRightRegionPointY());
         }
-        if (!other.getRegionPointRadius().isEmpty()) {
-          regionPointRadius_ = other.regionPointRadius_;
-          bitField0_ |= 0x00000080;
-          onChanged();
+        if (other.getRegionPointRadius() != 0L) {
+          setRegionPointRadius(other.getRegionPointRadius());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1015,31 +800,31 @@ public final class InfraredImageTransOuterClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 40
-              case 58: {
-                regionPointX_ = input.readStringRequireUtf8();
+              case 56: {
+                regionPointX_ = input.readInt64();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 58
-              case 66: {
-                regionPointY_ = input.readStringRequireUtf8();
+              } // case 56
+              case 64: {
+                regionPointY_ = input.readInt64();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 66
-              case 74: {
-                regionPointRadius_ = input.readStringRequireUtf8();
+              } // case 64
+              case 72: {
+                regionPointRadius_ = input.readInt64();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 74
-              case 146: {
-                rightRegionPointX_ = input.readStringRequireUtf8();
+              } // case 72
+              case 144: {
+                rightRegionPointX_ = input.readInt64();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 146
-              case 154: {
-                rightRegionPointY_ = input.readStringRequireUtf8();
+              } // case 144
+              case 152: {
+                rightRegionPointY_ = input.readInt64();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 154
+              } // case 152
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1348,60 +1133,30 @@ public final class InfraredImageTransOuterClass {
         return this;
       }
 
-      private java.lang.Object regionPointX_ = "";
+      private long regionPointX_ ;
       /**
        * <pre>
        *左上角区域点x坐标[点:点/矩形：左上角]
        * </pre>
        *
-       * <code>string region_point_x = 7;</code>
+       * <code>int64 region_point_x = 7;</code>
        * @return The regionPointX.
        */
-      public java.lang.String getRegionPointX() {
-        java.lang.Object ref = regionPointX_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          regionPointX_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getRegionPointX() {
+        return regionPointX_;
       }
       /**
        * <pre>
        *左上角区域点x坐标[点:点/矩形：左上角]
        * </pre>
        *
-       * <code>string region_point_x = 7;</code>
-       * @return The bytes for regionPointX.
-       */
-      public com.google.protobuf.ByteString
-          getRegionPointXBytes() {
-        java.lang.Object ref = regionPointX_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          regionPointX_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *左上角区域点x坐标[点:点/矩形：左上角]
-       * </pre>
-       *
-       * <code>string region_point_x = 7;</code>
+       * <code>int64 region_point_x = 7;</code>
        * @param value The regionPointX to set.
        * @return This builder for chaining.
        */
-      public Builder setRegionPointX(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setRegionPointX(long value) {
+
         regionPointX_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
@@ -1412,88 +1167,40 @@ public final class InfraredImageTransOuterClass {
        *左上角区域点x坐标[点:点/矩形：左上角]
        * </pre>
        *
-       * <code>string region_point_x = 7;</code>
+       * <code>int64 region_point_x = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearRegionPointX() {
-        regionPointX_ = getDefaultInstance().getRegionPointX();
         bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *左上角区域点x坐标[点:点/矩形：左上角]
-       * </pre>
-       *
-       * <code>string region_point_x = 7;</code>
-       * @param value The bytes for regionPointX to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRegionPointXBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        regionPointX_ = value;
-        bitField0_ |= 0x00000008;
+        regionPointX_ = 0L;
         onChanged();
         return this;
       }
 
-      private java.lang.Object regionPointY_ = "";
+      private long regionPointY_ ;
       /**
        * <pre>
        *左上角区域点y坐标[点:点/矩形：左上角]
        * </pre>
        *
-       * <code>string region_point_y = 8;</code>
+       * <code>int64 region_point_y = 8;</code>
        * @return The regionPointY.
        */
-      public java.lang.String getRegionPointY() {
-        java.lang.Object ref = regionPointY_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          regionPointY_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getRegionPointY() {
+        return regionPointY_;
       }
       /**
        * <pre>
        *左上角区域点y坐标[点:点/矩形：左上角]
        * </pre>
        *
-       * <code>string region_point_y = 8;</code>
-       * @return The bytes for regionPointY.
-       */
-      public com.google.protobuf.ByteString
-          getRegionPointYBytes() {
-        java.lang.Object ref = regionPointY_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          regionPointY_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *左上角区域点y坐标[点:点/矩形：左上角]
-       * </pre>
-       *
-       * <code>string region_point_y = 8;</code>
+       * <code>int64 region_point_y = 8;</code>
        * @param value The regionPointY to set.
        * @return This builder for chaining.
        */
-      public Builder setRegionPointY(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setRegionPointY(long value) {
+
         regionPointY_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
@@ -1504,88 +1211,40 @@ public final class InfraredImageTransOuterClass {
        *左上角区域点y坐标[点:点/矩形：左上角]
        * </pre>
        *
-       * <code>string region_point_y = 8;</code>
+       * <code>int64 region_point_y = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearRegionPointY() {
-        regionPointY_ = getDefaultInstance().getRegionPointY();
         bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *左上角区域点y坐标[点:点/矩形：左上角]
-       * </pre>
-       *
-       * <code>string region_point_y = 8;</code>
-       * @param value The bytes for regionPointY to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRegionPointYBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        regionPointY_ = value;
-        bitField0_ |= 0x00000010;
+        regionPointY_ = 0L;
         onChanged();
         return this;
       }
 
-      private java.lang.Object rightRegionPointX_ = "";
+      private long rightRegionPointX_ ;
       /**
        * <pre>
        *右下角区域点x坐标
        * </pre>
        *
-       * <code>string right_region_point_x = 18;</code>
+       * <code>int64 right_region_point_x = 18;</code>
        * @return The rightRegionPointX.
        */
-      public java.lang.String getRightRegionPointX() {
-        java.lang.Object ref = rightRegionPointX_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          rightRegionPointX_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getRightRegionPointX() {
+        return rightRegionPointX_;
       }
       /**
        * <pre>
        *右下角区域点x坐标
        * </pre>
        *
-       * <code>string right_region_point_x = 18;</code>
-       * @return The bytes for rightRegionPointX.
-       */
-      public com.google.protobuf.ByteString
-          getRightRegionPointXBytes() {
-        java.lang.Object ref = rightRegionPointX_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          rightRegionPointX_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *右下角区域点x坐标
-       * </pre>
-       *
-       * <code>string right_region_point_x = 18;</code>
+       * <code>int64 right_region_point_x = 18;</code>
        * @param value The rightRegionPointX to set.
        * @return This builder for chaining.
        */
-      public Builder setRightRegionPointX(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setRightRegionPointX(long value) {
+
         rightRegionPointX_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
@@ -1596,88 +1255,40 @@ public final class InfraredImageTransOuterClass {
        *右下角区域点x坐标
        * </pre>
        *
-       * <code>string right_region_point_x = 18;</code>
+       * <code>int64 right_region_point_x = 18;</code>
        * @return This builder for chaining.
        */
       public Builder clearRightRegionPointX() {
-        rightRegionPointX_ = getDefaultInstance().getRightRegionPointX();
         bitField0_ = (bitField0_ & ~0x00000020);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *右下角区域点x坐标
-       * </pre>
-       *
-       * <code>string right_region_point_x = 18;</code>
-       * @param value The bytes for rightRegionPointX to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRightRegionPointXBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        rightRegionPointX_ = value;
-        bitField0_ |= 0x00000020;
+        rightRegionPointX_ = 0L;
         onChanged();
         return this;
       }
 
-      private java.lang.Object rightRegionPointY_ = "";
+      private long rightRegionPointY_ ;
       /**
        * <pre>
        *右下角区域点y坐标
        * </pre>
        *
-       * <code>string right_region_point_y = 19;</code>
+       * <code>int64 right_region_point_y = 19;</code>
        * @return The rightRegionPointY.
        */
-      public java.lang.String getRightRegionPointY() {
-        java.lang.Object ref = rightRegionPointY_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          rightRegionPointY_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getRightRegionPointY() {
+        return rightRegionPointY_;
       }
       /**
        * <pre>
        *右下角区域点y坐标
        * </pre>
        *
-       * <code>string right_region_point_y = 19;</code>
-       * @return The bytes for rightRegionPointY.
-       */
-      public com.google.protobuf.ByteString
-          getRightRegionPointYBytes() {
-        java.lang.Object ref = rightRegionPointY_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          rightRegionPointY_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *右下角区域点y坐标
-       * </pre>
-       *
-       * <code>string right_region_point_y = 19;</code>
+       * <code>int64 right_region_point_y = 19;</code>
        * @param value The rightRegionPointY to set.
        * @return This builder for chaining.
        */
-      public Builder setRightRegionPointY(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setRightRegionPointY(long value) {
+
         rightRegionPointY_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
@@ -1688,88 +1299,40 @@ public final class InfraredImageTransOuterClass {
        *右下角区域点y坐标
        * </pre>
        *
-       * <code>string right_region_point_y = 19;</code>
+       * <code>int64 right_region_point_y = 19;</code>
        * @return This builder for chaining.
        */
       public Builder clearRightRegionPointY() {
-        rightRegionPointY_ = getDefaultInstance().getRightRegionPointY();
         bitField0_ = (bitField0_ & ~0x00000040);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *右下角区域点y坐标
-       * </pre>
-       *
-       * <code>string right_region_point_y = 19;</code>
-       * @param value The bytes for rightRegionPointY to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRightRegionPointYBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        rightRegionPointY_ = value;
-        bitField0_ |= 0x00000040;
+        rightRegionPointY_ = 0L;
         onChanged();
         return this;
       }
 
-      private java.lang.Object regionPointRadius_ = "";
+      private long regionPointRadius_ ;
       /**
        * <pre>
        *区域半径，用于圆形工具
        * </pre>
        *
-       * <code>string region_point_radius = 9;</code>
+       * <code>int64 region_point_radius = 9;</code>
        * @return The regionPointRadius.
        */
-      public java.lang.String getRegionPointRadius() {
-        java.lang.Object ref = regionPointRadius_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          regionPointRadius_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getRegionPointRadius() {
+        return regionPointRadius_;
       }
       /**
        * <pre>
        *区域半径，用于圆形工具
        * </pre>
        *
-       * <code>string region_point_radius = 9;</code>
-       * @return The bytes for regionPointRadius.
-       */
-      public com.google.protobuf.ByteString
-          getRegionPointRadiusBytes() {
-        java.lang.Object ref = regionPointRadius_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          regionPointRadius_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *区域半径，用于圆形工具
-       * </pre>
-       *
-       * <code>string region_point_radius = 9;</code>
+       * <code>int64 region_point_radius = 9;</code>
        * @param value The regionPointRadius to set.
        * @return This builder for chaining.
        */
-      public Builder setRegionPointRadius(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setRegionPointRadius(long value) {
+
         regionPointRadius_ = value;
         bitField0_ |= 0x00000080;
         onChanged();
@@ -1780,30 +1343,12 @@ public final class InfraredImageTransOuterClass {
        *区域半径，用于圆形工具
        * </pre>
        *
-       * <code>string region_point_radius = 9;</code>
+       * <code>int64 region_point_radius = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearRegionPointRadius() {
-        regionPointRadius_ = getDefaultInstance().getRegionPointRadius();
         bitField0_ = (bitField0_ & ~0x00000080);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *区域半径，用于圆形工具
-       * </pre>
-       *
-       * <code>string region_point_radius = 9;</code>
-       * @param value The bytes for regionPointRadius to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRegionPointRadiusBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        regionPointRadius_ = value;
-        bitField0_ |= 0x00000080;
+        regionPointRadius_ = 0L;
         onChanged();
         return this;
       }
@@ -1880,60 +1425,30 @@ public final class InfraredImageTransOuterClass {
      *最高温度
      * </pre>
      *
-     * <code>string temp_max = 1;</code>
+     * <code>float temp_max = 1;</code>
      * @return The tempMax.
      */
-    java.lang.String getTempMax();
-    /**
-     * <pre>
-     *最高温度
-     * </pre>
-     *
-     * <code>string temp_max = 1;</code>
-     * @return The bytes for tempMax.
-     */
-    com.google.protobuf.ByteString
-        getTempMaxBytes();
+    float getTempMax();
 
     /**
      * <pre>
      *最低温度
      * </pre>
      *
-     * <code>string temp_min = 2;</code>
+     * <code>float temp_min = 2;</code>
      * @return The tempMin.
      */
-    java.lang.String getTempMin();
-    /**
-     * <pre>
-     *最低温度
-     * </pre>
-     *
-     * <code>string temp_min = 2;</code>
-     * @return The bytes for tempMin.
-     */
-    com.google.protobuf.ByteString
-        getTempMinBytes();
+    float getTempMin();
 
     /**
      * <pre>
      *平均温度
      * </pre>
      *
-     * <code>string temp_avg = 3;</code>
+     * <code>float temp_avg = 3;</code>
      * @return The tempAvg.
      */
-    java.lang.String getTempAvg();
-    /**
-     * <pre>
-     *平均温度
-     * </pre>
-     *
-     * <code>string temp_avg = 3;</code>
-     * @return The bytes for tempAvg.
-     */
-    com.google.protobuf.ByteString
-        getTempAvgBytes();
+    float getTempAvg();
   }
   /**
    * Protobuf type {@code zeus.infrared_image_trans.GetTempInfoResponse}
@@ -1948,9 +1463,6 @@ public final class InfraredImageTransOuterClass {
       super(builder);
     }
     private GetTempInfoResponse() {
-      tempMax_ = "";
-      tempMin_ = "";
-      tempAvg_ = "";
     }
 
     @java.lang.Override
@@ -1974,144 +1486,48 @@ public final class InfraredImageTransOuterClass {
     }
 
     public static final int TEMP_MAX_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object tempMax_ = "";
+    private float tempMax_ = 0F;
     /**
      * <pre>
      *最高温度
      * </pre>
      *
-     * <code>string temp_max = 1;</code>
+     * <code>float temp_max = 1;</code>
      * @return The tempMax.
      */
     @java.lang.Override
-    public java.lang.String getTempMax() {
-      java.lang.Object ref = tempMax_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        tempMax_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *最高温度
-     * </pre>
-     *
-     * <code>string temp_max = 1;</code>
-     * @return The bytes for tempMax.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getTempMaxBytes() {
-      java.lang.Object ref = tempMax_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        tempMax_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public float getTempMax() {
+      return tempMax_;
     }
 
     public static final int TEMP_MIN_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object tempMin_ = "";
+    private float tempMin_ = 0F;
     /**
      * <pre>
      *最低温度
      * </pre>
      *
-     * <code>string temp_min = 2;</code>
+     * <code>float temp_min = 2;</code>
      * @return The tempMin.
      */
     @java.lang.Override
-    public java.lang.String getTempMin() {
-      java.lang.Object ref = tempMin_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        tempMin_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *最低温度
-     * </pre>
-     *
-     * <code>string temp_min = 2;</code>
-     * @return The bytes for tempMin.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getTempMinBytes() {
-      java.lang.Object ref = tempMin_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        tempMin_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public float getTempMin() {
+      return tempMin_;
     }
 
     public static final int TEMP_AVG_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object tempAvg_ = "";
+    private float tempAvg_ = 0F;
     /**
      * <pre>
      *平均温度
      * </pre>
      *
-     * <code>string temp_avg = 3;</code>
+     * <code>float temp_avg = 3;</code>
      * @return The tempAvg.
      */
     @java.lang.Override
-    public java.lang.String getTempAvg() {
-      java.lang.Object ref = tempAvg_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        tempAvg_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *平均温度
-     * </pre>
-     *
-     * <code>string temp_avg = 3;</code>
-     * @return The bytes for tempAvg.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getTempAvgBytes() {
-      java.lang.Object ref = tempAvg_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        tempAvg_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public float getTempAvg() {
+      return tempAvg_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -2128,14 +1544,14 @@ public final class InfraredImageTransOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tempMax_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, tempMax_);
+      if (java.lang.Float.floatToRawIntBits(tempMax_) != 0) {
+        output.writeFloat(1, tempMax_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tempMin_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, tempMin_);
+      if (java.lang.Float.floatToRawIntBits(tempMin_) != 0) {
+        output.writeFloat(2, tempMin_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tempAvg_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, tempAvg_);
+      if (java.lang.Float.floatToRawIntBits(tempAvg_) != 0) {
+        output.writeFloat(3, tempAvg_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -2146,14 +1562,17 @@ public final class InfraredImageTransOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tempMax_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, tempMax_);
+      if (java.lang.Float.floatToRawIntBits(tempMax_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(1, tempMax_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tempMin_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, tempMin_);
+      if (java.lang.Float.floatToRawIntBits(tempMin_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(2, tempMin_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tempAvg_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, tempAvg_);
+      if (java.lang.Float.floatToRawIntBits(tempAvg_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(3, tempAvg_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2170,12 +1589,15 @@ public final class InfraredImageTransOuterClass {
       }
       zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse other = (zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse) obj;
 
-      if (!getTempMax()
-          .equals(other.getTempMax())) return false;
-      if (!getTempMin()
-          .equals(other.getTempMin())) return false;
-      if (!getTempAvg()
-          .equals(other.getTempAvg())) return false;
+      if (java.lang.Float.floatToIntBits(getTempMax())
+          != java.lang.Float.floatToIntBits(
+              other.getTempMax())) return false;
+      if (java.lang.Float.floatToIntBits(getTempMin())
+          != java.lang.Float.floatToIntBits(
+              other.getTempMin())) return false;
+      if (java.lang.Float.floatToIntBits(getTempAvg())
+          != java.lang.Float.floatToIntBits(
+              other.getTempAvg())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2188,11 +1610,14 @@ public final class InfraredImageTransOuterClass {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + TEMP_MAX_FIELD_NUMBER;
-      hash = (53 * hash) + getTempMax().hashCode();
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getTempMax());
       hash = (37 * hash) + TEMP_MIN_FIELD_NUMBER;
-      hash = (53 * hash) + getTempMin().hashCode();
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getTempMin());
       hash = (37 * hash) + TEMP_AVG_FIELD_NUMBER;
-      hash = (53 * hash) + getTempAvg().hashCode();
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getTempAvg());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2324,9 +1749,9 @@ public final class InfraredImageTransOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        tempMax_ = "";
-        tempMin_ = "";
-        tempAvg_ = "";
+        tempMax_ = 0F;
+        tempMin_ = 0F;
+        tempAvg_ = 0F;
         return this;
       }
 
@@ -2415,20 +1840,14 @@ public final class InfraredImageTransOuterClass {
 
       public Builder mergeFrom(zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse other) {
         if (other == zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse.getDefaultInstance()) return this;
-        if (!other.getTempMax().isEmpty()) {
-          tempMax_ = other.tempMax_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getTempMax() != 0F) {
+          setTempMax(other.getTempMax());
         }
-        if (!other.getTempMin().isEmpty()) {
-          tempMin_ = other.tempMin_;
-          bitField0_ |= 0x00000002;
-          onChanged();
+        if (other.getTempMin() != 0F) {
+          setTempMin(other.getTempMin());
         }
-        if (!other.getTempAvg().isEmpty()) {
-          tempAvg_ = other.tempAvg_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (other.getTempAvg() != 0F) {
+          setTempAvg(other.getTempAvg());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -2456,21 +1875,21 @@ public final class InfraredImageTransOuterClass {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                tempMax_ = input.readStringRequireUtf8();
+              case 13: {
+                tempMax_ = input.readFloat();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
-              case 18: {
-                tempMin_ = input.readStringRequireUtf8();
+              } // case 13
+              case 21: {
+                tempMin_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
-              case 26: {
-                tempAvg_ = input.readStringRequireUtf8();
+              } // case 21
+              case 29: {
+                tempAvg_ = input.readFloat();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
+              } // case 29
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2488,60 +1907,30 @@ public final class InfraredImageTransOuterClass {
       }
       private int bitField0_;
 
-      private java.lang.Object tempMax_ = "";
+      private float tempMax_ ;
       /**
        * <pre>
        *最高温度
        * </pre>
        *
-       * <code>string temp_max = 1;</code>
+       * <code>float temp_max = 1;</code>
        * @return The tempMax.
        */
-      public java.lang.String getTempMax() {
-        java.lang.Object ref = tempMax_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          tempMax_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public float getTempMax() {
+        return tempMax_;
       }
       /**
        * <pre>
        *最高温度
        * </pre>
        *
-       * <code>string temp_max = 1;</code>
-       * @return The bytes for tempMax.
-       */
-      public com.google.protobuf.ByteString
-          getTempMaxBytes() {
-        java.lang.Object ref = tempMax_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          tempMax_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *最高温度
-       * </pre>
-       *
-       * <code>string temp_max = 1;</code>
+       * <code>float temp_max = 1;</code>
        * @param value The tempMax to set.
        * @return This builder for chaining.
        */
-      public Builder setTempMax(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setTempMax(float value) {
+
         tempMax_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
@@ -2552,88 +1941,40 @@ public final class InfraredImageTransOuterClass {
        *最高温度
        * </pre>
        *
-       * <code>string temp_max = 1;</code>
+       * <code>float temp_max = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearTempMax() {
-        tempMax_ = getDefaultInstance().getTempMax();
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *最高温度
-       * </pre>
-       *
-       * <code>string temp_max = 1;</code>
-       * @param value The bytes for tempMax to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTempMaxBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        tempMax_ = value;
-        bitField0_ |= 0x00000001;
+        tempMax_ = 0F;
         onChanged();
         return this;
       }
 
-      private java.lang.Object tempMin_ = "";
+      private float tempMin_ ;
       /**
        * <pre>
        *最低温度
        * </pre>
        *
-       * <code>string temp_min = 2;</code>
+       * <code>float temp_min = 2;</code>
        * @return The tempMin.
        */
-      public java.lang.String getTempMin() {
-        java.lang.Object ref = tempMin_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          tempMin_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public float getTempMin() {
+        return tempMin_;
       }
       /**
        * <pre>
        *最低温度
        * </pre>
        *
-       * <code>string temp_min = 2;</code>
-       * @return The bytes for tempMin.
-       */
-      public com.google.protobuf.ByteString
-          getTempMinBytes() {
-        java.lang.Object ref = tempMin_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          tempMin_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *最低温度
-       * </pre>
-       *
-       * <code>string temp_min = 2;</code>
+       * <code>float temp_min = 2;</code>
        * @param value The tempMin to set.
        * @return This builder for chaining.
        */
-      public Builder setTempMin(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setTempMin(float value) {
+
         tempMin_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
@@ -2644,88 +1985,40 @@ public final class InfraredImageTransOuterClass {
        *最低温度
        * </pre>
        *
-       * <code>string temp_min = 2;</code>
+       * <code>float temp_min = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearTempMin() {
-        tempMin_ = getDefaultInstance().getTempMin();
         bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *最低温度
-       * </pre>
-       *
-       * <code>string temp_min = 2;</code>
-       * @param value The bytes for tempMin to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTempMinBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        tempMin_ = value;
-        bitField0_ |= 0x00000002;
+        tempMin_ = 0F;
         onChanged();
         return this;
       }
 
-      private java.lang.Object tempAvg_ = "";
+      private float tempAvg_ ;
       /**
        * <pre>
        *平均温度
        * </pre>
        *
-       * <code>string temp_avg = 3;</code>
+       * <code>float temp_avg = 3;</code>
        * @return The tempAvg.
        */
-      public java.lang.String getTempAvg() {
-        java.lang.Object ref = tempAvg_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          tempAvg_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public float getTempAvg() {
+        return tempAvg_;
       }
       /**
        * <pre>
        *平均温度
        * </pre>
        *
-       * <code>string temp_avg = 3;</code>
-       * @return The bytes for tempAvg.
-       */
-      public com.google.protobuf.ByteString
-          getTempAvgBytes() {
-        java.lang.Object ref = tempAvg_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          tempAvg_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *平均温度
-       * </pre>
-       *
-       * <code>string temp_avg = 3;</code>
+       * <code>float temp_avg = 3;</code>
        * @param value The tempAvg to set.
        * @return This builder for chaining.
        */
-      public Builder setTempAvg(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setTempAvg(float value) {
+
         tempAvg_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
@@ -2736,30 +2029,12 @@ public final class InfraredImageTransOuterClass {
        *平均温度
        * </pre>
        *
-       * <code>string temp_avg = 3;</code>
+       * <code>float temp_avg = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearTempAvg() {
-        tempAvg_ = getDefaultInstance().getTempAvg();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *平均温度
-       * </pre>
-       *
-       * <code>string temp_avg = 3;</code>
-       * @param value The bytes for tempAvg to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTempAvgBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        tempAvg_ = value;
-        bitField0_ |= 0x00000004;
+        tempAvg_ = 0F;
         onChanged();
         return this;
       }
@@ -6678,12 +5953,12 @@ public final class InfraredImageTransOuterClass {
       "nfraredCheck.proto\"\367\001\n\022GetTempInfoReques" +
       "t\022\020\n\010check_id\030\001 \001(\t\0221\n\004item\030\002 \001(\0132#.data" +
       ".medical.InfraredCheckResponse\022\023\n\013region" +
-      "_type\030\005 \001(\003\022\026\n\016region_point_x\030\007 \001(\t\022\026\n\016r" +
-      "egion_point_y\030\010 \001(\t\022\034\n\024right_region_poin" +
-      "t_x\030\022 \001(\t\022\034\n\024right_region_point_y\030\023 \001(\t\022" +
-      "\033\n\023region_point_radius\030\t \001(\t\"K\n\023GetTempI" +
-      "nfoResponse\022\020\n\010temp_max\030\001 \001(\t\022\020\n\010temp_mi" +
-      "n\030\002 \001(\t\022\020\n\010temp_avg\030\003 \001(\t\"V\n\017TransOneReq" +
+      "_type\030\005 \001(\003\022\026\n\016region_point_x\030\007 \001(\003\022\026\n\016r" +
+      "egion_point_y\030\010 \001(\003\022\034\n\024right_region_poin" +
+      "t_x\030\022 \001(\003\022\034\n\024right_region_point_y\030\023 \001(\003\022" +
+      "\033\n\023region_point_radius\030\t \001(\003\"K\n\023GetTempI" +
+      "nfoResponse\022\020\n\010temp_max\030\001 \001(\002\022\020\n\010temp_mi" +
+      "n\030\002 \001(\002\022\020\n\010temp_avg\030\003 \001(\002\"V\n\017TransOneReq" +
       "uest\022\020\n\010check_id\030\001 \001(\t\0221\n\004item\030\002 \001(\0132#.d" +
       "ata.medical.InfraredCheckResponse\"\200\002\n\020Tr" +
       "ansOneResponse\022\017\n\007grayArr\030\001 \003(\005\022\017\n\007tempA" +

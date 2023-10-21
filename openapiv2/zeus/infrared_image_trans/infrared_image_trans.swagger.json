@@ -102,22 +102,27 @@
         },
         "region_point_x": {
           "type": "string",
+          "format": "int64",
           "title": "左上角区域点x坐标[点:点/矩形：左上角]"
         },
         "region_point_y": {
           "type": "string",
+          "format": "int64",
           "title": "左上角区域点y坐标[点:点/矩形：左上角]"
         },
         "right_region_point_x": {
           "type": "string",
+          "format": "int64",
           "title": "右下角区域点x坐标"
         },
         "right_region_point_y": {
           "type": "string",
+          "format": "int64",
           "title": "右下角区域点y坐标"
         },
         "region_point_radius": {
           "type": "string",
+          "format": "int64",
           "title": "区域半径，用于圆形工具"
         }
       }
@@ -126,15 +131,18 @@
       "type": "object",
       "properties": {
         "temp_max": {
-          "type": "string",
+          "type": "number",
+          "format": "float",
           "title": "最高温度"
         },
         "temp_min": {
-          "type": "string",
+          "type": "number",
+          "format": "float",
           "title": "最低温度"
         },
         "temp_avg": {
-          "type": "string",
+          "type": "number",
+          "format": "float",
           "title": "平均温度"
         }
       }
