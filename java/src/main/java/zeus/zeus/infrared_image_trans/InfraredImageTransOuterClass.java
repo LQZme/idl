@@ -14,6 +14,2819 @@ public final class InfraredImageTransOuterClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface GetTempInfoRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.infrared_image_trans.GetTempInfoRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *检查id
+     * </pre>
+     *
+     * <code>string check_id = 1;</code>
+     * @return The checkId.
+     */
+    java.lang.String getCheckId();
+    /**
+     * <pre>
+     *检查id
+     * </pre>
+     *
+     * <code>string check_id = 1;</code>
+     * @return The bytes for checkId.
+     */
+    com.google.protobuf.ByteString
+        getCheckIdBytes();
+
+    /**
+     * <pre>
+     *检查条目
+     * </pre>
+     *
+     * <code>.data.medical.InfraredCheckResponse item = 2;</code>
+     * @return Whether the item field is set.
+     */
+    boolean hasItem();
+    /**
+     * <pre>
+     *检查条目
+     * </pre>
+     *
+     * <code>.data.medical.InfraredCheckResponse item = 2;</code>
+     * @return The item.
+     */
+    data.medical.InfraredCheck.InfraredCheckResponse getItem();
+    /**
+     * <pre>
+     *检查条目
+     * </pre>
+     *
+     * <code>.data.medical.InfraredCheckResponse item = 2;</code>
+     */
+    data.medical.InfraredCheck.InfraredCheckResponseOrBuilder getItemOrBuilder();
+
+    /**
+     * <pre>
+     *区域类型 1 点 2 矩形 3 圆形
+     * </pre>
+     *
+     * <code>int64 region_type = 5;</code>
+     * @return The regionType.
+     */
+    long getRegionType();
+
+    /**
+     * <pre>
+     *左上角区域点x坐标[点:点/矩形：左上角]
+     * </pre>
+     *
+     * <code>string region_point_x = 7;</code>
+     * @return The regionPointX.
+     */
+    java.lang.String getRegionPointX();
+    /**
+     * <pre>
+     *左上角区域点x坐标[点:点/矩形：左上角]
+     * </pre>
+     *
+     * <code>string region_point_x = 7;</code>
+     * @return The bytes for regionPointX.
+     */
+    com.google.protobuf.ByteString
+        getRegionPointXBytes();
+
+    /**
+     * <pre>
+     *左上角区域点y坐标[点:点/矩形：左上角]
+     * </pre>
+     *
+     * <code>string region_point_y = 8;</code>
+     * @return The regionPointY.
+     */
+    java.lang.String getRegionPointY();
+    /**
+     * <pre>
+     *左上角区域点y坐标[点:点/矩形：左上角]
+     * </pre>
+     *
+     * <code>string region_point_y = 8;</code>
+     * @return The bytes for regionPointY.
+     */
+    com.google.protobuf.ByteString
+        getRegionPointYBytes();
+
+    /**
+     * <pre>
+     *右下角区域点x坐标
+     * </pre>
+     *
+     * <code>string right_region_point_x = 18;</code>
+     * @return The rightRegionPointX.
+     */
+    java.lang.String getRightRegionPointX();
+    /**
+     * <pre>
+     *右下角区域点x坐标
+     * </pre>
+     *
+     * <code>string right_region_point_x = 18;</code>
+     * @return The bytes for rightRegionPointX.
+     */
+    com.google.protobuf.ByteString
+        getRightRegionPointXBytes();
+
+    /**
+     * <pre>
+     *右下角区域点y坐标
+     * </pre>
+     *
+     * <code>string right_region_point_y = 19;</code>
+     * @return The rightRegionPointY.
+     */
+    java.lang.String getRightRegionPointY();
+    /**
+     * <pre>
+     *右下角区域点y坐标
+     * </pre>
+     *
+     * <code>string right_region_point_y = 19;</code>
+     * @return The bytes for rightRegionPointY.
+     */
+    com.google.protobuf.ByteString
+        getRightRegionPointYBytes();
+
+    /**
+     * <pre>
+     *区域半径，用于圆形工具
+     * </pre>
+     *
+     * <code>string region_point_radius = 9;</code>
+     * @return The regionPointRadius.
+     */
+    java.lang.String getRegionPointRadius();
+    /**
+     * <pre>
+     *区域半径，用于圆形工具
+     * </pre>
+     *
+     * <code>string region_point_radius = 9;</code>
+     * @return The bytes for regionPointRadius.
+     */
+    com.google.protobuf.ByteString
+        getRegionPointRadiusBytes();
+  }
+  /**
+   * Protobuf type {@code zeus.infrared_image_trans.GetTempInfoRequest}
+   */
+  public static final class GetTempInfoRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.infrared_image_trans.GetTempInfoRequest)
+      GetTempInfoRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetTempInfoRequest.newBuilder() to construct.
+    private GetTempInfoRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetTempInfoRequest() {
+      checkId_ = "";
+      regionPointX_ = "";
+      regionPointY_ = "";
+      rightRegionPointX_ = "";
+      rightRegionPointY_ = "";
+      regionPointRadius_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetTempInfoRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.infrared_image_trans.InfraredImageTransOuterClass.internal_static_zeus_infrared_image_trans_GetTempInfoRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.infrared_image_trans.InfraredImageTransOuterClass.internal_static_zeus_infrared_image_trans_GetTempInfoRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest.class, zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest.Builder.class);
+    }
+
+    public static final int CHECK_ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkId_ = "";
+    /**
+     * <pre>
+     *检查id
+     * </pre>
+     *
+     * <code>string check_id = 1;</code>
+     * @return The checkId.
+     */
+    @java.lang.Override
+    public java.lang.String getCheckId() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *检查id
+     * </pre>
+     *
+     * <code>string check_id = 1;</code>
+     * @return The bytes for checkId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckIdBytes() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ITEM_FIELD_NUMBER = 2;
+    private data.medical.InfraredCheck.InfraredCheckResponse item_;
+    /**
+     * <pre>
+     *检查条目
+     * </pre>
+     *
+     * <code>.data.medical.InfraredCheckResponse item = 2;</code>
+     * @return Whether the item field is set.
+     */
+    @java.lang.Override
+    public boolean hasItem() {
+      return item_ != null;
+    }
+    /**
+     * <pre>
+     *检查条目
+     * </pre>
+     *
+     * <code>.data.medical.InfraredCheckResponse item = 2;</code>
+     * @return The item.
+     */
+    @java.lang.Override
+    public data.medical.InfraredCheck.InfraredCheckResponse getItem() {
+      return item_ == null ? data.medical.InfraredCheck.InfraredCheckResponse.getDefaultInstance() : item_;
+    }
+    /**
+     * <pre>
+     *检查条目
+     * </pre>
+     *
+     * <code>.data.medical.InfraredCheckResponse item = 2;</code>
+     */
+    @java.lang.Override
+    public data.medical.InfraredCheck.InfraredCheckResponseOrBuilder getItemOrBuilder() {
+      return item_ == null ? data.medical.InfraredCheck.InfraredCheckResponse.getDefaultInstance() : item_;
+    }
+
+    public static final int REGION_TYPE_FIELD_NUMBER = 5;
+    private long regionType_ = 0L;
+    /**
+     * <pre>
+     *区域类型 1 点 2 矩形 3 圆形
+     * </pre>
+     *
+     * <code>int64 region_type = 5;</code>
+     * @return The regionType.
+     */
+    @java.lang.Override
+    public long getRegionType() {
+      return regionType_;
+    }
+
+    public static final int REGION_POINT_X_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object regionPointX_ = "";
+    /**
+     * <pre>
+     *左上角区域点x坐标[点:点/矩形：左上角]
+     * </pre>
+     *
+     * <code>string region_point_x = 7;</code>
+     * @return The regionPointX.
+     */
+    @java.lang.Override
+    public java.lang.String getRegionPointX() {
+      java.lang.Object ref = regionPointX_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        regionPointX_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *左上角区域点x坐标[点:点/矩形：左上角]
+     * </pre>
+     *
+     * <code>string region_point_x = 7;</code>
+     * @return The bytes for regionPointX.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRegionPointXBytes() {
+      java.lang.Object ref = regionPointX_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        regionPointX_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REGION_POINT_Y_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object regionPointY_ = "";
+    /**
+     * <pre>
+     *左上角区域点y坐标[点:点/矩形：左上角]
+     * </pre>
+     *
+     * <code>string region_point_y = 8;</code>
+     * @return The regionPointY.
+     */
+    @java.lang.Override
+    public java.lang.String getRegionPointY() {
+      java.lang.Object ref = regionPointY_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        regionPointY_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *左上角区域点y坐标[点:点/矩形：左上角]
+     * </pre>
+     *
+     * <code>string region_point_y = 8;</code>
+     * @return The bytes for regionPointY.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRegionPointYBytes() {
+      java.lang.Object ref = regionPointY_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        regionPointY_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int RIGHT_REGION_POINT_X_FIELD_NUMBER = 18;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object rightRegionPointX_ = "";
+    /**
+     * <pre>
+     *右下角区域点x坐标
+     * </pre>
+     *
+     * <code>string right_region_point_x = 18;</code>
+     * @return The rightRegionPointX.
+     */
+    @java.lang.Override
+    public java.lang.String getRightRegionPointX() {
+      java.lang.Object ref = rightRegionPointX_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        rightRegionPointX_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *右下角区域点x坐标
+     * </pre>
+     *
+     * <code>string right_region_point_x = 18;</code>
+     * @return The bytes for rightRegionPointX.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRightRegionPointXBytes() {
+      java.lang.Object ref = rightRegionPointX_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        rightRegionPointX_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int RIGHT_REGION_POINT_Y_FIELD_NUMBER = 19;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object rightRegionPointY_ = "";
+    /**
+     * <pre>
+     *右下角区域点y坐标
+     * </pre>
+     *
+     * <code>string right_region_point_y = 19;</code>
+     * @return The rightRegionPointY.
+     */
+    @java.lang.Override
+    public java.lang.String getRightRegionPointY() {
+      java.lang.Object ref = rightRegionPointY_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        rightRegionPointY_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *右下角区域点y坐标
+     * </pre>
+     *
+     * <code>string right_region_point_y = 19;</code>
+     * @return The bytes for rightRegionPointY.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRightRegionPointYBytes() {
+      java.lang.Object ref = rightRegionPointY_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        rightRegionPointY_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REGION_POINT_RADIUS_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object regionPointRadius_ = "";
+    /**
+     * <pre>
+     *区域半径，用于圆形工具
+     * </pre>
+     *
+     * <code>string region_point_radius = 9;</code>
+     * @return The regionPointRadius.
+     */
+    @java.lang.Override
+    public java.lang.String getRegionPointRadius() {
+      java.lang.Object ref = regionPointRadius_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        regionPointRadius_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *区域半径，用于圆形工具
+     * </pre>
+     *
+     * <code>string region_point_radius = 9;</code>
+     * @return The bytes for regionPointRadius.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRegionPointRadiusBytes() {
+      java.lang.Object ref = regionPointRadius_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        regionPointRadius_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
+      }
+      if (item_ != null) {
+        output.writeMessage(2, getItem());
+      }
+      if (regionType_ != 0L) {
+        output.writeInt64(5, regionType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionPointX_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, regionPointX_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionPointY_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, regionPointY_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionPointRadius_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, regionPointRadius_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(rightRegionPointX_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 18, rightRegionPointX_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(rightRegionPointY_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 19, rightRegionPointY_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
+      }
+      if (item_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, getItem());
+      }
+      if (regionType_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, regionType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionPointX_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, regionPointX_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionPointY_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, regionPointY_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionPointRadius_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, regionPointRadius_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(rightRegionPointX_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(18, rightRegionPointX_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(rightRegionPointY_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(19, rightRegionPointY_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest)) {
+        return super.equals(obj);
+      }
+      zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest other = (zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest) obj;
+
+      if (!getCheckId()
+          .equals(other.getCheckId())) return false;
+      if (hasItem() != other.hasItem()) return false;
+      if (hasItem()) {
+        if (!getItem()
+            .equals(other.getItem())) return false;
+      }
+      if (getRegionType()
+          != other.getRegionType()) return false;
+      if (!getRegionPointX()
+          .equals(other.getRegionPointX())) return false;
+      if (!getRegionPointY()
+          .equals(other.getRegionPointY())) return false;
+      if (!getRightRegionPointX()
+          .equals(other.getRightRegionPointX())) return false;
+      if (!getRightRegionPointY()
+          .equals(other.getRightRegionPointY())) return false;
+      if (!getRegionPointRadius()
+          .equals(other.getRegionPointRadius())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckId().hashCode();
+      if (hasItem()) {
+        hash = (37 * hash) + ITEM_FIELD_NUMBER;
+        hash = (53 * hash) + getItem().hashCode();
+      }
+      hash = (37 * hash) + REGION_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getRegionType());
+      hash = (37 * hash) + REGION_POINT_X_FIELD_NUMBER;
+      hash = (53 * hash) + getRegionPointX().hashCode();
+      hash = (37 * hash) + REGION_POINT_Y_FIELD_NUMBER;
+      hash = (53 * hash) + getRegionPointY().hashCode();
+      hash = (37 * hash) + RIGHT_REGION_POINT_X_FIELD_NUMBER;
+      hash = (53 * hash) + getRightRegionPointX().hashCode();
+      hash = (37 * hash) + RIGHT_REGION_POINT_Y_FIELD_NUMBER;
+      hash = (53 * hash) + getRightRegionPointY().hashCode();
+      hash = (37 * hash) + REGION_POINT_RADIUS_FIELD_NUMBER;
+      hash = (53 * hash) + getRegionPointRadius().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code zeus.infrared_image_trans.GetTempInfoRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.infrared_image_trans.GetTempInfoRequest)
+        zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.infrared_image_trans.InfraredImageTransOuterClass.internal_static_zeus_infrared_image_trans_GetTempInfoRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.infrared_image_trans.InfraredImageTransOuterClass.internal_static_zeus_infrared_image_trans_GetTempInfoRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest.class, zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest.Builder.class);
+      }
+
+      // Construct using zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        checkId_ = "";
+        item_ = null;
+        if (itemBuilder_ != null) {
+          itemBuilder_.dispose();
+          itemBuilder_ = null;
+        }
+        regionType_ = 0L;
+        regionPointX_ = "";
+        regionPointY_ = "";
+        rightRegionPointX_ = "";
+        rightRegionPointY_ = "";
+        regionPointRadius_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.infrared_image_trans.InfraredImageTransOuterClass.internal_static_zeus_infrared_image_trans_GetTempInfoRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest getDefaultInstanceForType() {
+        return zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest build() {
+        zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest buildPartial() {
+        zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest result = new zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.checkId_ = checkId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.item_ = itemBuilder_ == null
+              ? item_
+              : itemBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.regionType_ = regionType_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.regionPointX_ = regionPointX_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.regionPointY_ = regionPointY_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.rightRegionPointX_ = rightRegionPointX_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.rightRegionPointY_ = rightRegionPointY_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.regionPointRadius_ = regionPointRadius_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest) {
+          return mergeFrom((zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest other) {
+        if (other == zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest.getDefaultInstance()) return this;
+        if (!other.getCheckId().isEmpty()) {
+          checkId_ = other.checkId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (other.hasItem()) {
+          mergeItem(other.getItem());
+        }
+        if (other.getRegionType() != 0L) {
+          setRegionType(other.getRegionType());
+        }
+        if (!other.getRegionPointX().isEmpty()) {
+          regionPointX_ = other.regionPointX_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.getRegionPointY().isEmpty()) {
+          regionPointY_ = other.regionPointY_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (!other.getRightRegionPointX().isEmpty()) {
+          rightRegionPointX_ = other.rightRegionPointX_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getRightRegionPointY().isEmpty()) {
+          rightRegionPointY_ = other.rightRegionPointY_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getRegionPointRadius().isEmpty()) {
+          regionPointRadius_ = other.regionPointRadius_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                checkId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                input.readMessage(
+                    getItemFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 40: {
+                regionType_ = input.readInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 40
+              case 58: {
+                regionPointX_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 58
+              case 66: {
+                regionPointY_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 66
+              case 74: {
+                regionPointRadius_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 74
+              case 146: {
+                rightRegionPointX_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 146
+              case 154: {
+                rightRegionPointY_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 154
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object checkId_ = "";
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @return The checkId.
+       */
+      public java.lang.String getCheckId() {
+        java.lang.Object ref = checkId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @return The bytes for checkId.
+       */
+      public com.google.protobuf.ByteString
+          getCheckIdBytes() {
+        java.lang.Object ref = checkId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @param value The checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckId() {
+        checkId_ = getDefaultInstance().getCheckId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
+       * <code>string check_id = 1;</code>
+       * @param value The bytes for checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private data.medical.InfraredCheck.InfraredCheckResponse item_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.InfraredCheck.InfraredCheckResponse, data.medical.InfraredCheck.InfraredCheckResponse.Builder, data.medical.InfraredCheck.InfraredCheckResponseOrBuilder> itemBuilder_;
+      /**
+       * <pre>
+       *检查条目
+       * </pre>
+       *
+       * <code>.data.medical.InfraredCheckResponse item = 2;</code>
+       * @return Whether the item field is set.
+       */
+      public boolean hasItem() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       *检查条目
+       * </pre>
+       *
+       * <code>.data.medical.InfraredCheckResponse item = 2;</code>
+       * @return The item.
+       */
+      public data.medical.InfraredCheck.InfraredCheckResponse getItem() {
+        if (itemBuilder_ == null) {
+          return item_ == null ? data.medical.InfraredCheck.InfraredCheckResponse.getDefaultInstance() : item_;
+        } else {
+          return itemBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       *检查条目
+       * </pre>
+       *
+       * <code>.data.medical.InfraredCheckResponse item = 2;</code>
+       */
+      public Builder setItem(data.medical.InfraredCheck.InfraredCheckResponse value) {
+        if (itemBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          item_ = value;
+        } else {
+          itemBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查条目
+       * </pre>
+       *
+       * <code>.data.medical.InfraredCheckResponse item = 2;</code>
+       */
+      public Builder setItem(
+          data.medical.InfraredCheck.InfraredCheckResponse.Builder builderForValue) {
+        if (itemBuilder_ == null) {
+          item_ = builderForValue.build();
+        } else {
+          itemBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查条目
+       * </pre>
+       *
+       * <code>.data.medical.InfraredCheckResponse item = 2;</code>
+       */
+      public Builder mergeItem(data.medical.InfraredCheck.InfraredCheckResponse value) {
+        if (itemBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0) &&
+            item_ != null &&
+            item_ != data.medical.InfraredCheck.InfraredCheckResponse.getDefaultInstance()) {
+            getItemBuilder().mergeFrom(value);
+          } else {
+            item_ = value;
+          }
+        } else {
+          itemBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查条目
+       * </pre>
+       *
+       * <code>.data.medical.InfraredCheckResponse item = 2;</code>
+       */
+      public Builder clearItem() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        item_ = null;
+        if (itemBuilder_ != null) {
+          itemBuilder_.dispose();
+          itemBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查条目
+       * </pre>
+       *
+       * <code>.data.medical.InfraredCheckResponse item = 2;</code>
+       */
+      public data.medical.InfraredCheck.InfraredCheckResponse.Builder getItemBuilder() {
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return getItemFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       *检查条目
+       * </pre>
+       *
+       * <code>.data.medical.InfraredCheckResponse item = 2;</code>
+       */
+      public data.medical.InfraredCheck.InfraredCheckResponseOrBuilder getItemOrBuilder() {
+        if (itemBuilder_ != null) {
+          return itemBuilder_.getMessageOrBuilder();
+        } else {
+          return item_ == null ?
+              data.medical.InfraredCheck.InfraredCheckResponse.getDefaultInstance() : item_;
+        }
+      }
+      /**
+       * <pre>
+       *检查条目
+       * </pre>
+       *
+       * <code>.data.medical.InfraredCheckResponse item = 2;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.InfraredCheck.InfraredCheckResponse, data.medical.InfraredCheck.InfraredCheckResponse.Builder, data.medical.InfraredCheck.InfraredCheckResponseOrBuilder> 
+          getItemFieldBuilder() {
+        if (itemBuilder_ == null) {
+          itemBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              data.medical.InfraredCheck.InfraredCheckResponse, data.medical.InfraredCheck.InfraredCheckResponse.Builder, data.medical.InfraredCheck.InfraredCheckResponseOrBuilder>(
+                  getItem(),
+                  getParentForChildren(),
+                  isClean());
+          item_ = null;
+        }
+        return itemBuilder_;
+      }
+
+      private long regionType_ ;
+      /**
+       * <pre>
+       *区域类型 1 点 2 矩形 3 圆形
+       * </pre>
+       *
+       * <code>int64 region_type = 5;</code>
+       * @return The regionType.
+       */
+      @java.lang.Override
+      public long getRegionType() {
+        return regionType_;
+      }
+      /**
+       * <pre>
+       *区域类型 1 点 2 矩形 3 圆形
+       * </pre>
+       *
+       * <code>int64 region_type = 5;</code>
+       * @param value The regionType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRegionType(long value) {
+
+        regionType_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *区域类型 1 点 2 矩形 3 圆形
+       * </pre>
+       *
+       * <code>int64 region_type = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRegionType() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        regionType_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object regionPointX_ = "";
+      /**
+       * <pre>
+       *左上角区域点x坐标[点:点/矩形：左上角]
+       * </pre>
+       *
+       * <code>string region_point_x = 7;</code>
+       * @return The regionPointX.
+       */
+      public java.lang.String getRegionPointX() {
+        java.lang.Object ref = regionPointX_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          regionPointX_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *左上角区域点x坐标[点:点/矩形：左上角]
+       * </pre>
+       *
+       * <code>string region_point_x = 7;</code>
+       * @return The bytes for regionPointX.
+       */
+      public com.google.protobuf.ByteString
+          getRegionPointXBytes() {
+        java.lang.Object ref = regionPointX_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          regionPointX_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *左上角区域点x坐标[点:点/矩形：左上角]
+       * </pre>
+       *
+       * <code>string region_point_x = 7;</code>
+       * @param value The regionPointX to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRegionPointX(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        regionPointX_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *左上角区域点x坐标[点:点/矩形：左上角]
+       * </pre>
+       *
+       * <code>string region_point_x = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRegionPointX() {
+        regionPointX_ = getDefaultInstance().getRegionPointX();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *左上角区域点x坐标[点:点/矩形：左上角]
+       * </pre>
+       *
+       * <code>string region_point_x = 7;</code>
+       * @param value The bytes for regionPointX to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRegionPointXBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        regionPointX_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object regionPointY_ = "";
+      /**
+       * <pre>
+       *左上角区域点y坐标[点:点/矩形：左上角]
+       * </pre>
+       *
+       * <code>string region_point_y = 8;</code>
+       * @return The regionPointY.
+       */
+      public java.lang.String getRegionPointY() {
+        java.lang.Object ref = regionPointY_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          regionPointY_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *左上角区域点y坐标[点:点/矩形：左上角]
+       * </pre>
+       *
+       * <code>string region_point_y = 8;</code>
+       * @return The bytes for regionPointY.
+       */
+      public com.google.protobuf.ByteString
+          getRegionPointYBytes() {
+        java.lang.Object ref = regionPointY_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          regionPointY_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *左上角区域点y坐标[点:点/矩形：左上角]
+       * </pre>
+       *
+       * <code>string region_point_y = 8;</code>
+       * @param value The regionPointY to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRegionPointY(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        regionPointY_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *左上角区域点y坐标[点:点/矩形：左上角]
+       * </pre>
+       *
+       * <code>string region_point_y = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRegionPointY() {
+        regionPointY_ = getDefaultInstance().getRegionPointY();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *左上角区域点y坐标[点:点/矩形：左上角]
+       * </pre>
+       *
+       * <code>string region_point_y = 8;</code>
+       * @param value The bytes for regionPointY to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRegionPointYBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        regionPointY_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object rightRegionPointX_ = "";
+      /**
+       * <pre>
+       *右下角区域点x坐标
+       * </pre>
+       *
+       * <code>string right_region_point_x = 18;</code>
+       * @return The rightRegionPointX.
+       */
+      public java.lang.String getRightRegionPointX() {
+        java.lang.Object ref = rightRegionPointX_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          rightRegionPointX_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *右下角区域点x坐标
+       * </pre>
+       *
+       * <code>string right_region_point_x = 18;</code>
+       * @return The bytes for rightRegionPointX.
+       */
+      public com.google.protobuf.ByteString
+          getRightRegionPointXBytes() {
+        java.lang.Object ref = rightRegionPointX_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          rightRegionPointX_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *右下角区域点x坐标
+       * </pre>
+       *
+       * <code>string right_region_point_x = 18;</code>
+       * @param value The rightRegionPointX to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRightRegionPointX(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        rightRegionPointX_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *右下角区域点x坐标
+       * </pre>
+       *
+       * <code>string right_region_point_x = 18;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRightRegionPointX() {
+        rightRegionPointX_ = getDefaultInstance().getRightRegionPointX();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *右下角区域点x坐标
+       * </pre>
+       *
+       * <code>string right_region_point_x = 18;</code>
+       * @param value The bytes for rightRegionPointX to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRightRegionPointXBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        rightRegionPointX_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object rightRegionPointY_ = "";
+      /**
+       * <pre>
+       *右下角区域点y坐标
+       * </pre>
+       *
+       * <code>string right_region_point_y = 19;</code>
+       * @return The rightRegionPointY.
+       */
+      public java.lang.String getRightRegionPointY() {
+        java.lang.Object ref = rightRegionPointY_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          rightRegionPointY_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *右下角区域点y坐标
+       * </pre>
+       *
+       * <code>string right_region_point_y = 19;</code>
+       * @return The bytes for rightRegionPointY.
+       */
+      public com.google.protobuf.ByteString
+          getRightRegionPointYBytes() {
+        java.lang.Object ref = rightRegionPointY_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          rightRegionPointY_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *右下角区域点y坐标
+       * </pre>
+       *
+       * <code>string right_region_point_y = 19;</code>
+       * @param value The rightRegionPointY to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRightRegionPointY(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        rightRegionPointY_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *右下角区域点y坐标
+       * </pre>
+       *
+       * <code>string right_region_point_y = 19;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRightRegionPointY() {
+        rightRegionPointY_ = getDefaultInstance().getRightRegionPointY();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *右下角区域点y坐标
+       * </pre>
+       *
+       * <code>string right_region_point_y = 19;</code>
+       * @param value The bytes for rightRegionPointY to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRightRegionPointYBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        rightRegionPointY_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object regionPointRadius_ = "";
+      /**
+       * <pre>
+       *区域半径，用于圆形工具
+       * </pre>
+       *
+       * <code>string region_point_radius = 9;</code>
+       * @return The regionPointRadius.
+       */
+      public java.lang.String getRegionPointRadius() {
+        java.lang.Object ref = regionPointRadius_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          regionPointRadius_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *区域半径，用于圆形工具
+       * </pre>
+       *
+       * <code>string region_point_radius = 9;</code>
+       * @return The bytes for regionPointRadius.
+       */
+      public com.google.protobuf.ByteString
+          getRegionPointRadiusBytes() {
+        java.lang.Object ref = regionPointRadius_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          regionPointRadius_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *区域半径，用于圆形工具
+       * </pre>
+       *
+       * <code>string region_point_radius = 9;</code>
+       * @param value The regionPointRadius to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRegionPointRadius(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        regionPointRadius_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *区域半径，用于圆形工具
+       * </pre>
+       *
+       * <code>string region_point_radius = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRegionPointRadius() {
+        regionPointRadius_ = getDefaultInstance().getRegionPointRadius();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *区域半径，用于圆形工具
+       * </pre>
+       *
+       * <code>string region_point_radius = 9;</code>
+       * @param value The bytes for regionPointRadius to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRegionPointRadiusBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        regionPointRadius_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.infrared_image_trans.GetTempInfoRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.infrared_image_trans.GetTempInfoRequest)
+    private static final zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest();
+    }
+
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetTempInfoRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetTempInfoRequest>() {
+      @java.lang.Override
+      public GetTempInfoRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetTempInfoRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetTempInfoRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetTempInfoResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.infrared_image_trans.GetTempInfoResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *最高温度
+     * </pre>
+     *
+     * <code>string temp_max = 1;</code>
+     * @return The tempMax.
+     */
+    java.lang.String getTempMax();
+    /**
+     * <pre>
+     *最高温度
+     * </pre>
+     *
+     * <code>string temp_max = 1;</code>
+     * @return The bytes for tempMax.
+     */
+    com.google.protobuf.ByteString
+        getTempMaxBytes();
+
+    /**
+     * <pre>
+     *最低温度
+     * </pre>
+     *
+     * <code>string temp_min = 2;</code>
+     * @return The tempMin.
+     */
+    java.lang.String getTempMin();
+    /**
+     * <pre>
+     *最低温度
+     * </pre>
+     *
+     * <code>string temp_min = 2;</code>
+     * @return The bytes for tempMin.
+     */
+    com.google.protobuf.ByteString
+        getTempMinBytes();
+
+    /**
+     * <pre>
+     *平均温度
+     * </pre>
+     *
+     * <code>string temp_avg = 3;</code>
+     * @return The tempAvg.
+     */
+    java.lang.String getTempAvg();
+    /**
+     * <pre>
+     *平均温度
+     * </pre>
+     *
+     * <code>string temp_avg = 3;</code>
+     * @return The bytes for tempAvg.
+     */
+    com.google.protobuf.ByteString
+        getTempAvgBytes();
+  }
+  /**
+   * Protobuf type {@code zeus.infrared_image_trans.GetTempInfoResponse}
+   */
+  public static final class GetTempInfoResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.infrared_image_trans.GetTempInfoResponse)
+      GetTempInfoResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetTempInfoResponse.newBuilder() to construct.
+    private GetTempInfoResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetTempInfoResponse() {
+      tempMax_ = "";
+      tempMin_ = "";
+      tempAvg_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetTempInfoResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.infrared_image_trans.InfraredImageTransOuterClass.internal_static_zeus_infrared_image_trans_GetTempInfoResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.infrared_image_trans.InfraredImageTransOuterClass.internal_static_zeus_infrared_image_trans_GetTempInfoResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse.class, zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse.Builder.class);
+    }
+
+    public static final int TEMP_MAX_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object tempMax_ = "";
+    /**
+     * <pre>
+     *最高温度
+     * </pre>
+     *
+     * <code>string temp_max = 1;</code>
+     * @return The tempMax.
+     */
+    @java.lang.Override
+    public java.lang.String getTempMax() {
+      java.lang.Object ref = tempMax_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        tempMax_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *最高温度
+     * </pre>
+     *
+     * <code>string temp_max = 1;</code>
+     * @return The bytes for tempMax.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTempMaxBytes() {
+      java.lang.Object ref = tempMax_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        tempMax_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TEMP_MIN_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object tempMin_ = "";
+    /**
+     * <pre>
+     *最低温度
+     * </pre>
+     *
+     * <code>string temp_min = 2;</code>
+     * @return The tempMin.
+     */
+    @java.lang.Override
+    public java.lang.String getTempMin() {
+      java.lang.Object ref = tempMin_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        tempMin_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *最低温度
+     * </pre>
+     *
+     * <code>string temp_min = 2;</code>
+     * @return The bytes for tempMin.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTempMinBytes() {
+      java.lang.Object ref = tempMin_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        tempMin_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TEMP_AVG_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object tempAvg_ = "";
+    /**
+     * <pre>
+     *平均温度
+     * </pre>
+     *
+     * <code>string temp_avg = 3;</code>
+     * @return The tempAvg.
+     */
+    @java.lang.Override
+    public java.lang.String getTempAvg() {
+      java.lang.Object ref = tempAvg_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        tempAvg_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *平均温度
+     * </pre>
+     *
+     * <code>string temp_avg = 3;</code>
+     * @return The bytes for tempAvg.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTempAvgBytes() {
+      java.lang.Object ref = tempAvg_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        tempAvg_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tempMax_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, tempMax_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tempMin_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, tempMin_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tempAvg_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, tempAvg_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tempMax_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, tempMax_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tempMin_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, tempMin_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tempAvg_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, tempAvg_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse)) {
+        return super.equals(obj);
+      }
+      zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse other = (zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse) obj;
+
+      if (!getTempMax()
+          .equals(other.getTempMax())) return false;
+      if (!getTempMin()
+          .equals(other.getTempMin())) return false;
+      if (!getTempAvg()
+          .equals(other.getTempAvg())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + TEMP_MAX_FIELD_NUMBER;
+      hash = (53 * hash) + getTempMax().hashCode();
+      hash = (37 * hash) + TEMP_MIN_FIELD_NUMBER;
+      hash = (53 * hash) + getTempMin().hashCode();
+      hash = (37 * hash) + TEMP_AVG_FIELD_NUMBER;
+      hash = (53 * hash) + getTempAvg().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code zeus.infrared_image_trans.GetTempInfoResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.infrared_image_trans.GetTempInfoResponse)
+        zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.infrared_image_trans.InfraredImageTransOuterClass.internal_static_zeus_infrared_image_trans_GetTempInfoResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.infrared_image_trans.InfraredImageTransOuterClass.internal_static_zeus_infrared_image_trans_GetTempInfoResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse.class, zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse.Builder.class);
+      }
+
+      // Construct using zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        tempMax_ = "";
+        tempMin_ = "";
+        tempAvg_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.infrared_image_trans.InfraredImageTransOuterClass.internal_static_zeus_infrared_image_trans_GetTempInfoResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse getDefaultInstanceForType() {
+        return zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse build() {
+        zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse buildPartial() {
+        zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse result = new zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.tempMax_ = tempMax_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.tempMin_ = tempMin_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.tempAvg_ = tempAvg_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse) {
+          return mergeFrom((zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse other) {
+        if (other == zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse.getDefaultInstance()) return this;
+        if (!other.getTempMax().isEmpty()) {
+          tempMax_ = other.tempMax_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getTempMin().isEmpty()) {
+          tempMin_ = other.tempMin_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getTempAvg().isEmpty()) {
+          tempAvg_ = other.tempAvg_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                tempMax_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                tempMin_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                tempAvg_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object tempMax_ = "";
+      /**
+       * <pre>
+       *最高温度
+       * </pre>
+       *
+       * <code>string temp_max = 1;</code>
+       * @return The tempMax.
+       */
+      public java.lang.String getTempMax() {
+        java.lang.Object ref = tempMax_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          tempMax_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *最高温度
+       * </pre>
+       *
+       * <code>string temp_max = 1;</code>
+       * @return The bytes for tempMax.
+       */
+      public com.google.protobuf.ByteString
+          getTempMaxBytes() {
+        java.lang.Object ref = tempMax_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          tempMax_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *最高温度
+       * </pre>
+       *
+       * <code>string temp_max = 1;</code>
+       * @param value The tempMax to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTempMax(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        tempMax_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *最高温度
+       * </pre>
+       *
+       * <code>string temp_max = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTempMax() {
+        tempMax_ = getDefaultInstance().getTempMax();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *最高温度
+       * </pre>
+       *
+       * <code>string temp_max = 1;</code>
+       * @param value The bytes for tempMax to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTempMaxBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        tempMax_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object tempMin_ = "";
+      /**
+       * <pre>
+       *最低温度
+       * </pre>
+       *
+       * <code>string temp_min = 2;</code>
+       * @return The tempMin.
+       */
+      public java.lang.String getTempMin() {
+        java.lang.Object ref = tempMin_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          tempMin_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *最低温度
+       * </pre>
+       *
+       * <code>string temp_min = 2;</code>
+       * @return The bytes for tempMin.
+       */
+      public com.google.protobuf.ByteString
+          getTempMinBytes() {
+        java.lang.Object ref = tempMin_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          tempMin_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *最低温度
+       * </pre>
+       *
+       * <code>string temp_min = 2;</code>
+       * @param value The tempMin to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTempMin(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        tempMin_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *最低温度
+       * </pre>
+       *
+       * <code>string temp_min = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTempMin() {
+        tempMin_ = getDefaultInstance().getTempMin();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *最低温度
+       * </pre>
+       *
+       * <code>string temp_min = 2;</code>
+       * @param value The bytes for tempMin to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTempMinBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        tempMin_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object tempAvg_ = "";
+      /**
+       * <pre>
+       *平均温度
+       * </pre>
+       *
+       * <code>string temp_avg = 3;</code>
+       * @return The tempAvg.
+       */
+      public java.lang.String getTempAvg() {
+        java.lang.Object ref = tempAvg_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          tempAvg_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *平均温度
+       * </pre>
+       *
+       * <code>string temp_avg = 3;</code>
+       * @return The bytes for tempAvg.
+       */
+      public com.google.protobuf.ByteString
+          getTempAvgBytes() {
+        java.lang.Object ref = tempAvg_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          tempAvg_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *平均温度
+       * </pre>
+       *
+       * <code>string temp_avg = 3;</code>
+       * @param value The tempAvg to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTempAvg(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        tempAvg_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *平均温度
+       * </pre>
+       *
+       * <code>string temp_avg = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTempAvg() {
+        tempAvg_ = getDefaultInstance().getTempAvg();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *平均温度
+       * </pre>
+       *
+       * <code>string temp_avg = 3;</code>
+       * @param value The bytes for tempAvg to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTempAvgBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        tempAvg_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.infrared_image_trans.GetTempInfoResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.infrared_image_trans.GetTempInfoResponse)
+    private static final zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse();
+    }
+
+    public static zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetTempInfoResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetTempInfoResponse>() {
+      @java.lang.Override
+      public GetTempInfoResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetTempInfoResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetTempInfoResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface TransOneRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:zeus.infrared_image_trans.TransOneRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -3826,6 +6639,16 @@ public final class InfraredImageTransOuterClass {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_infrared_image_trans_GetTempInfoRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_infrared_image_trans_GetTempInfoRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_infrared_image_trans_GetTempInfoResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_infrared_image_trans_GetTempInfoResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_zeus_infrared_image_trans_TransOneRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -3852,24 +6675,37 @@ public final class InfraredImageTransOuterClass {
       "\n4zeus/infrared_image_trans/infrared_ima" +
       "ge_trans.proto\022\031zeus.infrared_image_tran" +
       "s\032\034google/api/annotations.proto\032\031data/TI" +
-      "nfraredCheck.proto\"V\n\017TransOneRequest\022\020\n" +
-      "\010check_id\030\001 \001(\t\0221\n\004item\030\002 \001(\0132#.data.med" +
-      "ical.InfraredCheckResponse\"\200\002\n\020TransOneR" +
-      "esponse\022\017\n\007grayArr\030\001 \003(\005\022\017\n\007tempArr\030\002 \003(" +
-      "\002\022\021\n\timageData\030\003 \001(\t\022\013\n\003max\030\004 \001(\005\022\013\n\003min" +
-      "\030\005 \001(\005\022\022\n\nimageWidth\030\006 \001(\003\022\023\n\013imageHeigh" +
-      "t\030\007 \001(\003\022;\n\tribbonRGB\030\010 \003(\0132(.zeus.infrar" +
-      "ed_image_trans.ribbonRGBItem\022\023\n\013ribbonHu" +
-      "iDu\030\t \003(\005\022\020\n\010startWin\030\n \001(\005\022\020\n\010widthWin\030" +
-      "\013 \001(\005\"0\n\rribbonRGBItem\022\t\n\001R\030\001 \001(\005\022\t\n\001G\030\002" +
-      " \001(\005\022\t\n\001B\030\003 \001(\0052\254\001\n\031InfraredImageTransSe" +
-      "rvice\022\216\001\n\010TransOne\022*.zeus.infrared_image" +
-      "_trans.TransOneRequest\032+.zeus.infrared_i" +
-      "mage_trans.TransOneResponse\")\202\323\344\223\002#\"\036/v1" +
-      "/infrared_image_trans/trans:\001*Bv\n\031zeus.i" +
-      "nfrared_image_transB\034InfraredImageTransO" +
-      "uterClassZ;gitlab.yzygs.com/physician/id" +
-      "l/go/zeus/infrared_image_transb\006proto3"
+      "nfraredCheck.proto\"\367\001\n\022GetTempInfoReques" +
+      "t\022\020\n\010check_id\030\001 \001(\t\0221\n\004item\030\002 \001(\0132#.data" +
+      ".medical.InfraredCheckResponse\022\023\n\013region" +
+      "_type\030\005 \001(\003\022\026\n\016region_point_x\030\007 \001(\t\022\026\n\016r" +
+      "egion_point_y\030\010 \001(\t\022\034\n\024right_region_poin" +
+      "t_x\030\022 \001(\t\022\034\n\024right_region_point_y\030\023 \001(\t\022" +
+      "\033\n\023region_point_radius\030\t \001(\t\"K\n\023GetTempI" +
+      "nfoResponse\022\020\n\010temp_max\030\001 \001(\t\022\020\n\010temp_mi" +
+      "n\030\002 \001(\t\022\020\n\010temp_avg\030\003 \001(\t\"V\n\017TransOneReq" +
+      "uest\022\020\n\010check_id\030\001 \001(\t\0221\n\004item\030\002 \001(\0132#.d" +
+      "ata.medical.InfraredCheckResponse\"\200\002\n\020Tr" +
+      "ansOneResponse\022\017\n\007grayArr\030\001 \003(\005\022\017\n\007tempA" +
+      "rr\030\002 \003(\002\022\021\n\timageData\030\003 \001(\t\022\013\n\003max\030\004 \001(\005" +
+      "\022\013\n\003min\030\005 \001(\005\022\022\n\nimageWidth\030\006 \001(\003\022\023\n\013ima" +
+      "geHeight\030\007 \001(\003\022;\n\tribbonRGB\030\010 \003(\0132(.zeus" +
+      ".infrared_image_trans.ribbonRGBItem\022\023\n\013r" +
+      "ibbonHuiDu\030\t \003(\005\022\020\n\010startWin\030\n \001(\005\022\020\n\010wi" +
+      "dthWin\030\013 \001(\005\"0\n\rribbonRGBItem\022\t\n\001R\030\001 \001(\005" +
+      "\022\t\n\001G\030\002 \001(\005\022\t\n\001B\030\003 \001(\0052\312\002\n\031InfraredImage" +
+      "TransService\022\216\001\n\010TransOne\022*.zeus.infrare" +
+      "d_image_trans.TransOneRequest\032+.zeus.inf" +
+      "rared_image_trans.TransOneResponse\")\202\323\344\223" +
+      "\002#\"\036/v1/infrared_image_trans/trans:\001*\022\233\001" +
+      "\n\013GetTempInfo\022-.zeus.infrared_image_tran" +
+      "s.GetTempInfoRequest\032..zeus.infrared_ima" +
+      "ge_trans.GetTempInfoResponse\"-\202\323\344\223\002\'\"\"/v" +
+      "1/infrared_image_trans/temp_info:\001*Bv\n\031z" +
+      "eus.infrared_image_transB\034InfraredImageT" +
+      "ransOuterClassZ;gitlab.yzygs.com/physici" +
+      "an/idl/go/zeus/infrared_image_transb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3877,20 +6713,32 @@ public final class InfraredImageTransOuterClass {
           com.google.api.AnnotationsProto.getDescriptor(),
           data.medical.InfraredCheck.getDescriptor(),
         });
-    internal_static_zeus_infrared_image_trans_TransOneRequest_descriptor =
+    internal_static_zeus_infrared_image_trans_GetTempInfoRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_zeus_infrared_image_trans_GetTempInfoRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_infrared_image_trans_GetTempInfoRequest_descriptor,
+        new java.lang.String[] { "CheckId", "Item", "RegionType", "RegionPointX", "RegionPointY", "RightRegionPointX", "RightRegionPointY", "RegionPointRadius", });
+    internal_static_zeus_infrared_image_trans_GetTempInfoResponse_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_zeus_infrared_image_trans_GetTempInfoResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_infrared_image_trans_GetTempInfoResponse_descriptor,
+        new java.lang.String[] { "TempMax", "TempMin", "TempAvg", });
+    internal_static_zeus_infrared_image_trans_TransOneRequest_descriptor =
+      getDescriptor().getMessageTypes().get(2);
     internal_static_zeus_infrared_image_trans_TransOneRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_infrared_image_trans_TransOneRequest_descriptor,
         new java.lang.String[] { "CheckId", "Item", });
     internal_static_zeus_infrared_image_trans_TransOneResponse_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_zeus_infrared_image_trans_TransOneResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_infrared_image_trans_TransOneResponse_descriptor,
         new java.lang.String[] { "GrayArr", "TempArr", "ImageData", "Max", "Min", "ImageWidth", "ImageHeight", "RibbonRGB", "RibbonHuiDu", "StartWin", "WidthWin", });
     internal_static_zeus_infrared_image_trans_ribbonRGBItem_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_zeus_infrared_image_trans_ribbonRGBItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_infrared_image_trans_ribbonRGBItem_descriptor,

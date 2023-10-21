@@ -49,6 +49,37 @@ public final class InfraredImageTransServiceGrpc {
     return getTransOneMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest,
+      zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse> getGetTempInfoMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetTempInfo",
+      requestType = zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest.class,
+      responseType = zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest,
+      zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse> getGetTempInfoMethod() {
+    io.grpc.MethodDescriptor<zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest, zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse> getGetTempInfoMethod;
+    if ((getGetTempInfoMethod = InfraredImageTransServiceGrpc.getGetTempInfoMethod) == null) {
+      synchronized (InfraredImageTransServiceGrpc.class) {
+        if ((getGetTempInfoMethod = InfraredImageTransServiceGrpc.getGetTempInfoMethod) == null) {
+          InfraredImageTransServiceGrpc.getGetTempInfoMethod = getGetTempInfoMethod =
+              io.grpc.MethodDescriptor.<zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest, zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetTempInfo"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new InfraredImageTransServiceMethodDescriptorSupplier("GetTempInfo"))
+              .build();
+        }
+      }
+    }
+    return getGetTempInfoMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -110,6 +141,16 @@ public final class InfraredImageTransServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getTransOneMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 根据图像数据获取矩形or圆形区域的最高温度、最低温度、平均温度
+     * </pre>
+     */
+    public void getTempInfo(zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest request,
+        io.grpc.stub.StreamObserver<zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetTempInfoMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -119,6 +160,13 @@ public final class InfraredImageTransServiceGrpc {
                 zeus.infrared_image_trans.InfraredImageTransOuterClass.TransOneRequest,
                 zeus.infrared_image_trans.InfraredImageTransOuterClass.TransOneResponse>(
                   this, METHODID_TRANS_ONE)))
+          .addMethod(
+            getGetTempInfoMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest,
+                zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse>(
+                  this, METHODID_GET_TEMP_INFO)))
           .build();
     }
   }
@@ -150,6 +198,17 @@ public final class InfraredImageTransServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getTransOneMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 根据图像数据获取矩形or圆形区域的最高温度、最低温度、平均温度
+     * </pre>
+     */
+    public void getTempInfo(zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest request,
+        io.grpc.stub.StreamObserver<zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetTempInfoMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -177,6 +236,16 @@ public final class InfraredImageTransServiceGrpc {
     public zeus.infrared_image_trans.InfraredImageTransOuterClass.TransOneResponse transOne(zeus.infrared_image_trans.InfraredImageTransOuterClass.TransOneRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getTransOneMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 根据图像数据获取矩形or圆形区域的最高温度、最低温度、平均温度
+     * </pre>
+     */
+    public zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse getTempInfo(zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetTempInfoMethod(), getCallOptions(), request);
     }
   }
 
@@ -207,9 +276,21 @@ public final class InfraredImageTransServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getTransOneMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 根据图像数据获取矩形or圆形区域的最高温度、最低温度、平均温度
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse> getTempInfo(
+        zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetTempInfoMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_TRANS_ONE = 0;
+  private static final int METHODID_GET_TEMP_INFO = 1;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -231,6 +312,10 @@ public final class InfraredImageTransServiceGrpc {
         case METHODID_TRANS_ONE:
           serviceImpl.transOne((zeus.infrared_image_trans.InfraredImageTransOuterClass.TransOneRequest) request,
               (io.grpc.stub.StreamObserver<zeus.infrared_image_trans.InfraredImageTransOuterClass.TransOneResponse>) responseObserver);
+          break;
+        case METHODID_GET_TEMP_INFO:
+          serviceImpl.getTempInfo((zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoRequest) request,
+              (io.grpc.stub.StreamObserver<zeus.infrared_image_trans.InfraredImageTransOuterClass.GetTempInfoResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -294,6 +379,7 @@ public final class InfraredImageTransServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new InfraredImageTransServiceFileDescriptorSupplier())
               .addMethod(getTransOneMethod())
+              .addMethod(getGetTempInfoMethod())
               .build();
         }
       }

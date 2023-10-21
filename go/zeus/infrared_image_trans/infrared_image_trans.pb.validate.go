@@ -35,6 +35,259 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on GetTempInfoRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetTempInfoRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetTempInfoRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetTempInfoRequestMultiError, or nil if none found.
+func (m *GetTempInfoRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetTempInfoRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for CheckId
+
+	if all {
+		switch v := interface{}(m.GetItem()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, GetTempInfoRequestValidationError{
+					field:  "Item",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, GetTempInfoRequestValidationError{
+					field:  "Item",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetItem()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return GetTempInfoRequestValidationError{
+				field:  "Item",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	// no validation rules for RegionType
+
+	// no validation rules for RegionPointX
+
+	// no validation rules for RegionPointY
+
+	// no validation rules for RightRegionPointX
+
+	// no validation rules for RightRegionPointY
+
+	// no validation rules for RegionPointRadius
+
+	if len(errors) > 0 {
+		return GetTempInfoRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetTempInfoRequestMultiError is an error wrapping multiple validation errors
+// returned by GetTempInfoRequest.ValidateAll() if the designated constraints
+// aren't met.
+type GetTempInfoRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetTempInfoRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetTempInfoRequestMultiError) AllErrors() []error { return m }
+
+// GetTempInfoRequestValidationError is the validation error returned by
+// GetTempInfoRequest.Validate if the designated constraints aren't met.
+type GetTempInfoRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetTempInfoRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetTempInfoRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetTempInfoRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetTempInfoRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetTempInfoRequestValidationError) ErrorName() string {
+	return "GetTempInfoRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetTempInfoRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetTempInfoRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetTempInfoRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetTempInfoRequestValidationError{}
+
+// Validate checks the field values on GetTempInfoResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetTempInfoResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetTempInfoResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetTempInfoResponseMultiError, or nil if none found.
+func (m *GetTempInfoResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetTempInfoResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for TempMax
+
+	// no validation rules for TempMin
+
+	// no validation rules for TempAvg
+
+	if len(errors) > 0 {
+		return GetTempInfoResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetTempInfoResponseMultiError is an error wrapping multiple validation
+// errors returned by GetTempInfoResponse.ValidateAll() if the designated
+// constraints aren't met.
+type GetTempInfoResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetTempInfoResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetTempInfoResponseMultiError) AllErrors() []error { return m }
+
+// GetTempInfoResponseValidationError is the validation error returned by
+// GetTempInfoResponse.Validate if the designated constraints aren't met.
+type GetTempInfoResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetTempInfoResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetTempInfoResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetTempInfoResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetTempInfoResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetTempInfoResponseValidationError) ErrorName() string {
+	return "GetTempInfoResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetTempInfoResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetTempInfoResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetTempInfoResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetTempInfoResponseValidationError{}
+
 // Validate checks the field values on TransOneRequest with the rules defined
 // in the proto definition for this message. If any rules are violated, the
 // first error encountered is returned, or nil if there are no violations.
