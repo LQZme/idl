@@ -46,6 +46,8 @@ message TPatientImage {
   string dataJson = 5;
   //系统创建时间 非采集时间 不用传
   string createTime = 6;
+  //检查id
+  string check_id = 7;
 }
 
 
@@ -55,7 +57,7 @@ message GetTPatientImageRequest {
 }
 
 message patientImageSubRequest {
-  string requestId = 1;
+  string thirdId = 1;
 }
 
 message patientImageSubResponse{

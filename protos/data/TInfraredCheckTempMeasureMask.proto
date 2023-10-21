@@ -47,6 +47,7 @@ service InfraredCheckTempMeasureMaskService {
 message ListRequest{
   string check_id = 2;//检查id
   string user_id = 3;//用户id
+  string position_name = 4  ;//  string 体位名称
 }
 
 message ListResponse{
