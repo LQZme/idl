@@ -3471,7 +3471,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
 
     /**
      * <pre>
-     *左下角区域点x坐标
+     *左上角区域点x坐标
      * </pre>
      *
      * <code>string region_point_x = 7;</code>
@@ -3480,7 +3480,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
     java.lang.String getRegionPointX();
     /**
      * <pre>
-     *左下角区域点x坐标
+     *左上角区域点x坐标
      * </pre>
      *
      * <code>string region_point_x = 7;</code>
@@ -3491,7 +3491,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
 
     /**
      * <pre>
-     *左下角区域点y坐标
+     *左上角区域点y坐标
      * </pre>
      *
      * <code>string region_point_y = 8;</code>
@@ -3500,7 +3500,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
     java.lang.String getRegionPointY();
     /**
      * <pre>
-     *左下角区域点y坐标
+     *左上角区域点y坐标
      * </pre>
      *
      * <code>string region_point_y = 8;</code>
@@ -3989,7 +3989,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
     private volatile java.lang.Object regionPointX_ = "";
     /**
      * <pre>
-     *左下角区域点x坐标
+     *左上角区域点x坐标
      * </pre>
      *
      * <code>string region_point_x = 7;</code>
@@ -4010,7 +4010,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
     }
     /**
      * <pre>
-     *左下角区域点x坐标
+     *左上角区域点x坐标
      * </pre>
      *
      * <code>string region_point_x = 7;</code>
@@ -4036,7 +4036,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
     private volatile java.lang.Object regionPointY_ = "";
     /**
      * <pre>
-     *左下角区域点y坐标
+     *左上角区域点y坐标
      * </pre>
      *
      * <code>string region_point_y = 8;</code>
@@ -4057,7 +4057,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
     }
     /**
      * <pre>
-     *左下角区域点y坐标
+     *左上角区域点y坐标
      * </pre>
      *
      * <code>string region_point_y = 8;</code>
@@ -5768,7 +5768,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       private java.lang.Object regionPointX_ = "";
       /**
        * <pre>
-       *左下角区域点x坐标
+       *左上角区域点x坐标
        * </pre>
        *
        * <code>string region_point_x = 7;</code>
@@ -5788,7 +5788,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
       /**
        * <pre>
-       *左下角区域点x坐标
+       *左上角区域点x坐标
        * </pre>
        *
        * <code>string region_point_x = 7;</code>
@@ -5809,7 +5809,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
       /**
        * <pre>
-       *左下角区域点x坐标
+       *左上角区域点x坐标
        * </pre>
        *
        * <code>string region_point_x = 7;</code>
@@ -5826,7 +5826,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
       /**
        * <pre>
-       *左下角区域点x坐标
+       *左上角区域点x坐标
        * </pre>
        *
        * <code>string region_point_x = 7;</code>
@@ -5840,7 +5840,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
       /**
        * <pre>
-       *左下角区域点x坐标
+       *左上角区域点x坐标
        * </pre>
        *
        * <code>string region_point_x = 7;</code>
@@ -5860,7 +5860,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       private java.lang.Object regionPointY_ = "";
       /**
        * <pre>
-       *左下角区域点y坐标
+       *左上角区域点y坐标
        * </pre>
        *
        * <code>string region_point_y = 8;</code>
@@ -5880,7 +5880,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
       /**
        * <pre>
-       *左下角区域点y坐标
+       *左上角区域点y坐标
        * </pre>
        *
        * <code>string region_point_y = 8;</code>
@@ -5901,7 +5901,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
       /**
        * <pre>
-       *左下角区域点y坐标
+       *左上角区域点y坐标
        * </pre>
        *
        * <code>string region_point_y = 8;</code>
@@ -5918,7 +5918,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
       /**
        * <pre>
-       *左下角区域点y坐标
+       *左上角区域点y坐标
        * </pre>
        *
        * <code>string region_point_y = 8;</code>
@@ -5932,7 +5932,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
       /**
        * <pre>
-       *左下角区域点y坐标
+       *左上角区域点y坐标
        * </pre>
        *
        * <code>string region_point_y = 8;</code>
