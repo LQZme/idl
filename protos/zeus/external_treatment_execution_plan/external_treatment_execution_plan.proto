@@ -10,36 +10,10 @@ import "google/api/annotations.proto";
 import "apollo/external_treatment_execution_plan/external_treatment_execution_plan.proto";
 
 service ExternalTreatmentExecutionPlanService {
-  // 创建外治订单
-  rpc Create(apollo.external_treatment_execution_plan.CreateRequest) returns(apollo.external_treatment_execution_plan.ExternalTreatmentOrder) {
-    option (google.api.http) = {
-      post: "/v1/external_treatment_execution_plan"
-      body: "*"
-    };
-  };
-  // 获取详情
-  rpc Get(apollo.external_treatment_execution_plan.GetRequest) returns(apollo.external_treatment_execution_plan.OrderDetail) {
-    option (google.api.http) = {
-      get: "/v1/external_treatment_execution_plan/{id}"
-    };
-  };
   // 获取列表
   rpc List(apollo.external_treatment_execution_plan.ListRequest) returns(apollo.external_treatment_execution_plan.ListResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_execution_plan"
-    };
-  };
-  // 执行某项目
-  rpc Exec(apollo.external_treatment_execution_plan.ExecRequest) returns(google.protobuf.Empty) {
-    option (google.api.http) = {
-      put: "/v1/external_treatment_execution_plan/record/{id}"
-      body: "*"
-    };
-  };
-  // 获取打印时项目执行情况
-  rpc PrintSituation(apollo.external_treatment_execution_plan.PrintSituationRequest) returns(apollo.external_treatment_execution_plan.PrintSituationResponse) {
-    option (google.api.http) = {
-      get: "/v1/external_treatment_execution_plan/record/{id}"
     };
   };
   // 获取订单下各项目执行情况列表
@@ -52,12 +26,6 @@ service ExternalTreatmentExecutionPlanService {
   rpc ListAllExecRecord(ListAllRecordRequest) returns (apollo.external_treatment_execution_plan.ListExecRecordResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_execution_plan/all_record"
-    };
-  };
-  // 获取执行详情
-  rpc GetExecRecord(apollo.external_treatment_execution_plan.GetExecRecordRequest) returns(apollo.external_treatment_execution_plan.GetExecRecordResponse) {
-    option (google.api.http) = {
-      get: "/v1/external_treatment_execution_plan/record/detail/{id}"
     };
   };
 }

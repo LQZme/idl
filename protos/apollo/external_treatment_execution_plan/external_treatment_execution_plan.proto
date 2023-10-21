@@ -7,22 +7,46 @@ option java_package = "apollo.external_treatment_execution_plan";
 option java_outer_classname = "ExternalTreatmentExecutionPlanOuterClass";
 import "google/protobuf/empty.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
+import "google/api/annotations.proto";
+
 
 service ExternalTreatmentExecutionPlanService {
   // 创建外治订单
-  rpc Create(CreateRequest) returns(ExternalTreatmentOrder) {};
+  rpc Create(CreateRequest) returns(ExternalTreatmentOrder) {
+    option (google.api.http) = {
+      post: "/v1/external_treatment_execution_plan"
+      body: "*"
+    };
+  };
   // 获取详情
-  rpc Get(GetRequest) returns(OrderDetail) {};
+  rpc Get(GetRequest) returns(OrderDetail) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_execution_plan/{id}"
+    };
+  };
   // 获取列表
   rpc List(ListRequest) returns(ListResponse) {};
   // 获取各项目执行情况列表
   rpc ListExecRecord(ListExecRecordRequest) returns (ListExecRecordResponse) {};
   // 执行某项目
-  rpc Exec(ExecRequest) returns(google.protobuf.Empty) {};
+  rpc Exec(ExecRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/external_treatment_execution_plan/record/{id}"
+      body: "*"
+    };
+  };
   // 获取打印时项目执行情况
-  rpc PrintSituation(PrintSituationRequest) returns(PrintSituationResponse) {};
+  rpc PrintSituation(PrintSituationRequest) returns(PrintSituationResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_execution_plan/record/{id}"
+    };
+  };
   // 获取执行详情
-  rpc GetExecRecord(GetExecRecordRequest) returns(GetExecRecordResponse) {};
+  rpc GetExecRecord(GetExecRecordRequest) returns(GetExecRecordResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_execution_plan/record/detail/{id}"
+    };
+  };
   // 生成补偿记录
   rpc SaveOrderCompensation(OrderCompensation) returns(OrderCompensation) {};
 }

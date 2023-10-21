@@ -8,14 +8,27 @@ option java_outer_classname = "AssistedConsultationOuterClass";
 import "google/protobuf/empty.proto";
 import "validate/validate.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
+import "google/api/annotations.proto";
 
 service AssistedConsultationService {
   // 获取疾病列表
-  rpc GetDiseaseList(google.protobuf.Empty) returns(DiseaseListResponse){};
+  rpc GetDiseaseList(google.protobuf.Empty) returns(DiseaseListResponse){
+    option (google.api.http) = {
+      get: "/v1/assisted_consultation/disease"
+    };
+  };
   // 获取问诊列表
-  rpc GetConsultationList(Disease) returns(ConsultationListResponse){};
+  rpc GetConsultationList(Disease) returns(ConsultationListResponse){
+    option (google.api.http) = {
+      get: "/v1/assisted_consultation/consultation"
+    };
+  };
   // 获取证型结果及治疗方案
-  rpc GetDiseaseInfoAndTreatmentPlan(GetDiseaseInfoAndTreatmentPlanRequest) returns(GetDiseaseInfoAndTreatmentPlanResponse){};
+  rpc GetDiseaseInfoAndTreatmentPlan(GetDiseaseInfoAndTreatmentPlanRequest) returns(GetDiseaseInfoAndTreatmentPlanResponse){
+    option (google.api.http) = {
+      get: "/v1/assisted_consultation/disease_and_treatment_plan"
+    };
+  };
 
   // 多诊合参接口
   rpc MultipleDiagnosticMerging(MultipleDiagnosticMergingRequest)returns(GetDiseaseInfoAndTreatmentPlanResponse){};

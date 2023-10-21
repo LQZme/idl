@@ -11,24 +11,6 @@ import "validate/validate.proto";
 import "apollo/assisted_consultation/assisted_consultation.proto";
 
 service AssistedConsultationService {
-  // 获取疾病列表
-  rpc GetDiseaseList(google.protobuf.Empty) returns(apollo.assisted_consultation.DiseaseListResponse){
-    option (google.api.http) = {
-      get: "/v1/assisted_consultation/disease"
-    };
-  };
-  // 获取问诊列表
-  rpc GetConsultationList(apollo.assisted_consultation.Disease) returns(apollo.assisted_consultation.ConsultationListResponse){
-    option (google.api.http) = {
-      get: "/v1/assisted_consultation/consultation"
-    };
-  };
-  // 获取证型结果及治疗方案
-  rpc GetDiseaseInfoAndTreatmentPlan(apollo.assisted_consultation.GetDiseaseInfoAndTreatmentPlanRequest) returns(apollo.assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse){
-    option (google.api.http) = {
-      get: "/v1/assisted_consultation/disease_and_treatment_plan"
-    };
-  };
   // 多诊合参接口
   rpc MultipleDiagnosticMerging(MultipleDiagnosticMergingParam)returns(apollo.assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse){
     option (google.api.http) = {
