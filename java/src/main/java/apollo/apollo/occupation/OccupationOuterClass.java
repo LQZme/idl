@@ -2520,27 +2520,31 @@ public final class OccupationOuterClass {
     java.lang.String[] descriptorData = {
       "\n\"apollo/occupation/occupation.proto\022\021ap" +
       "ollo.occupation\032\033google/protobuf/empty.p" +
-      "roto\"^\n\nOccupation\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002" +
-      " \001(\t\022\014\n\004name\030\003 \001(\t\022\023\n\013create_time\030\004 \001(\t\022" +
-      "\023\n\013update_time\030\005 \001(\t\"<\n\014ListResponse\022,\n\005" +
-      "items\030\001 \003(\0132\035.apollo.occupation.Occupati" +
-      "on\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\0032\260\002\n\021Occu" +
-      "pationService\022A\n\004List\022\026.google.protobuf." +
-      "Empty\032\037.apollo.occupation.ListResponse\"\000" +
-      "\022H\n\006Create\022\035.apollo.occupation.Occupatio" +
-      "n\032\035.apollo.occupation.Occupation\"\000\022H\n\006Up" +
-      "date\022\035.apollo.occupation.Occupation\032\035.ap" +
-      "ollo.occupation.Occupation\"\000\022D\n\006Delete\022 " +
-      ".apollo.occupation.DeleteRequest\032\026.googl" +
-      "e.protobuf.Empty\"\000B^\n\021apollo.occupationB" +
-      "\024OccupationOuterClassZ3gitlab.yzygs.com/" +
-      "physician/idl/go/apollo/occupationb\006prot" +
-      "o3"
+      "roto\032\034google/api/annotations.proto\"^\n\nOc" +
+      "cupation\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004na" +
+      "me\030\003 \001(\t\022\023\n\013create_time\030\004 \001(\t\022\023\n\013update_" +
+      "time\030\005 \001(\t\"<\n\014ListResponse\022,\n\005items\030\001 \003(" +
+      "\0132\035.apollo.occupation.Occupation\"\033\n\rDele" +
+      "teRequest\022\n\n\002id\030\001 \001(\0032\223\003\n\021OccupationServ" +
+      "ice\022W\n\004List\022\026.google.protobuf.Empty\032\037.ap" +
+      "ollo.occupation.ListResponse\"\026\202\323\344\223\002\020\022\016/v" +
+      "1/occupation\022a\n\006Create\022\035.apollo.occupati" +
+      "on.Occupation\032\035.apollo.occupation.Occupa" +
+      "tion\"\031\202\323\344\223\002\023\"\016/v1/occupation:\001*\022a\n\006Updat" +
+      "e\022\035.apollo.occupation.Occupation\032\035.apoll" +
+      "o.occupation.Occupation\"\031\202\323\344\223\002\023\032\016/v1/occ" +
+      "upation:\001*\022_\n\006Delete\022 .apollo.occupation" +
+      ".DeleteRequest\032\026.google.protobuf.Empty\"\033" +
+      "\202\323\344\223\002\025*\023/v1/occupation/{id}B^\n\021apollo.oc" +
+      "cupationB\024OccupationOuterClassZ3gitlab.y" +
+      "zygs.com/physician/idl/go/apollo/occupat" +
+      "ionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_apollo_occupation_Occupation_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -2560,7 +2564,13 @@ public final class OccupationOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_occupation_DeleteRequest_descriptor,
         new java.lang.String[] { "Id", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

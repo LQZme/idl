@@ -27,14 +27,13 @@ public final class MultipleSymptomsOuterClass {
       "ms.proto\022\026zeus.multiple_symptoms\0320apollo" +
       "/multiple_symptoms/multiple_symptoms.pro" +
       "to\032\033google/protobuf/empty.proto\032\034google/" +
-      "api/annotations.proto2\211\001\n\027MultipleSympto" +
-      "msService\022n\n\016GetDiseaseTree\022\026.google.pro" +
-      "tobuf.Empty\032).apollo.multiple_symptoms.D" +
-      "iseaseTreeResp\"\031\202\323\344\223\002\023\022\021/v1/symptoms/tre" +
-      "eBn\n\026zeus.multiple_symptomsB\032MultipleSym" +
-      "ptomsOuterClassZ8gitlab.yzygs.com/physic" +
-      "ian/idl/go/zeus/multiple_symptomsb\006proto" +
-      "3"
+      "api/annotations.proto2p\n\027MultipleSymptom" +
+      "sService\022U\n\016GetDiseaseTree\022\026.google.prot" +
+      "obuf.Empty\032).apollo.multiple_symptoms.Di" +
+      "seaseTreeResp\"\000Bn\n\026zeus.multiple_symptom" +
+      "sB\032MultipleSymptomsOuterClassZ8gitlab.yz" +
+      "ygs.com/physician/idl/go/zeus/multiple_s" +
+      "ymptomsb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -43,11 +42,6 @@ public final class MultipleSymptomsOuterClass {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
-    com.google.protobuf.ExtensionRegistry registry =
-        com.google.protobuf.ExtensionRegistry.newInstance();
-    registry.add(com.google.api.AnnotationsProto.http);
-    com.google.protobuf.Descriptors.FileDescriptor
-        .internalUpdateFileDescriptor(descriptor, registry);
     apollo.multiple_symptoms.MultipleSymptomsOuterClass.getDescriptor();
     com.google.protobuf.EmptyProto.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();

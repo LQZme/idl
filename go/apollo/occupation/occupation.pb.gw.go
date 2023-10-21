@@ -36,14 +36,6 @@ func request_OccupationService_List_0(ctx context.Context, marshaler runtime.Mar
 	var protoReq emptypb.Empty
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
-	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
-
 	msg, err := client.List(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
@@ -52,14 +44,6 @@ func request_OccupationService_List_0(ctx context.Context, marshaler runtime.Mar
 func local_request_OccupationService_List_0(ctx context.Context, marshaler runtime.Marshaler, server OccupationServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq emptypb.Empty
 	var metadata runtime.ServerMetadata
-
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
-	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
 
 	msg, err := server.List(ctx, &protoReq)
 	return msg, metadata, err
@@ -138,12 +122,21 @@ func request_OccupationService_Delete_0(ctx context.Context, marshaler runtime.M
 	var protoReq DeleteRequest
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	var (
+		val string
+		ok  bool
+		err error
+		_   = err
+	)
+
+	val, ok = pathParams["id"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
 	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+
+	protoReq.Id, err = runtime.Int64(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
 	}
 
 	msg, err := client.Delete(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
@@ -155,12 +148,21 @@ func local_request_OccupationService_Delete_0(ctx context.Context, marshaler run
 	var protoReq DeleteRequest
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	var (
+		val string
+		ok  bool
+		err error
+		_   = err
+	)
+
+	val, ok = pathParams["id"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
 	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+
+	protoReq.Id, err = runtime.Int64(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
 	}
 
 	msg, err := server.Delete(ctx, &protoReq)
@@ -174,7 +176,7 @@ func local_request_OccupationService_Delete_0(ctx context.Context, marshaler run
 // Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterOccupationServiceHandlerFromEndpoint instead.
 func RegisterOccupationServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server OccupationServiceServer) error {
 
-	mux.Handle("POST", pattern_OccupationService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_OccupationService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -182,7 +184,7 @@ func RegisterOccupationServiceHandlerServer(ctx context.Context, mux *runtime.Se
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.occupation.OccupationService/List", runtime.WithHTTPPathPattern("/apollo.occupation.OccupationService/List"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.occupation.OccupationService/List", runtime.WithHTTPPathPattern("/v1/occupation"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -207,7 +209,7 @@ func RegisterOccupationServiceHandlerServer(ctx context.Context, mux *runtime.Se
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.occupation.OccupationService/Create", runtime.WithHTTPPathPattern("/apollo.occupation.OccupationService/Create"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.occupation.OccupationService/Create", runtime.WithHTTPPathPattern("/v1/occupation"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -224,7 +226,7 @@ func RegisterOccupationServiceHandlerServer(ctx context.Context, mux *runtime.Se
 
 	})
 
-	mux.Handle("POST", pattern_OccupationService_Update_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("PUT", pattern_OccupationService_Update_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -232,7 +234,7 @@ func RegisterOccupationServiceHandlerServer(ctx context.Context, mux *runtime.Se
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.occupation.OccupationService/Update", runtime.WithHTTPPathPattern("/apollo.occupation.OccupationService/Update"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.occupation.OccupationService/Update", runtime.WithHTTPPathPattern("/v1/occupation"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -249,7 +251,7 @@ func RegisterOccupationServiceHandlerServer(ctx context.Context, mux *runtime.Se
 
 	})
 
-	mux.Handle("POST", pattern_OccupationService_Delete_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("DELETE", pattern_OccupationService_Delete_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -257,7 +259,7 @@ func RegisterOccupationServiceHandlerServer(ctx context.Context, mux *runtime.Se
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.occupation.OccupationService/Delete", runtime.WithHTTPPathPattern("/apollo.occupation.OccupationService/Delete"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.occupation.OccupationService/Delete", runtime.WithHTTPPathPattern("/v1/occupation/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -315,13 +317,13 @@ func RegisterOccupationServiceHandler(ctx context.Context, mux *runtime.ServeMux
 // "OccupationServiceClient" to call the correct interceptors.
 func RegisterOccupationServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client OccupationServiceClient) error {
 
-	mux.Handle("POST", pattern_OccupationService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_OccupationService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.occupation.OccupationService/List", runtime.WithHTTPPathPattern("/apollo.occupation.OccupationService/List"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.occupation.OccupationService/List", runtime.WithHTTPPathPattern("/v1/occupation"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -343,7 +345,7 @@ func RegisterOccupationServiceHandlerClient(ctx context.Context, mux *runtime.Se
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.occupation.OccupationService/Create", runtime.WithHTTPPathPattern("/apollo.occupation.OccupationService/Create"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.occupation.OccupationService/Create", runtime.WithHTTPPathPattern("/v1/occupation"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -359,13 +361,13 @@ func RegisterOccupationServiceHandlerClient(ctx context.Context, mux *runtime.Se
 
 	})
 
-	mux.Handle("POST", pattern_OccupationService_Update_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("PUT", pattern_OccupationService_Update_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.occupation.OccupationService/Update", runtime.WithHTTPPathPattern("/apollo.occupation.OccupationService/Update"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.occupation.OccupationService/Update", runtime.WithHTTPPathPattern("/v1/occupation"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -381,13 +383,13 @@ func RegisterOccupationServiceHandlerClient(ctx context.Context, mux *runtime.Se
 
 	})
 
-	mux.Handle("POST", pattern_OccupationService_Delete_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("DELETE", pattern_OccupationService_Delete_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.occupation.OccupationService/Delete", runtime.WithHTTPPathPattern("/apollo.occupation.OccupationService/Delete"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.occupation.OccupationService/Delete", runtime.WithHTTPPathPattern("/v1/occupation/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -407,13 +409,13 @@ func RegisterOccupationServiceHandlerClient(ctx context.Context, mux *runtime.Se
 }
 
 var (
-	pattern_OccupationService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.occupation.OccupationService", "List"}, ""))
+	pattern_OccupationService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "occupation"}, ""))
 
-	pattern_OccupationService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.occupation.OccupationService", "Create"}, ""))
+	pattern_OccupationService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "occupation"}, ""))
 
-	pattern_OccupationService_Update_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.occupation.OccupationService", "Update"}, ""))
+	pattern_OccupationService_Update_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "occupation"}, ""))
 
-	pattern_OccupationService_Delete_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.occupation.OccupationService", "Delete"}, ""))
+	pattern_OccupationService_Delete_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "occupation", "id"}, ""))
 )
 
 var (

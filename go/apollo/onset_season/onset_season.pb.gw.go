@@ -36,14 +36,6 @@ func request_OnsetSeasonService_List_0(ctx context.Context, marshaler runtime.Ma
 	var protoReq emptypb.Empty
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
-	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
-
 	msg, err := client.List(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
@@ -52,14 +44,6 @@ func request_OnsetSeasonService_List_0(ctx context.Context, marshaler runtime.Ma
 func local_request_OnsetSeasonService_List_0(ctx context.Context, marshaler runtime.Marshaler, server OnsetSeasonServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq emptypb.Empty
 	var metadata runtime.ServerMetadata
-
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
-	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
 
 	msg, err := server.List(ctx, &protoReq)
 	return msg, metadata, err
@@ -138,12 +122,21 @@ func request_OnsetSeasonService_Delete_0(ctx context.Context, marshaler runtime.
 	var protoReq DeleteRequest
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	var (
+		val string
+		ok  bool
+		err error
+		_   = err
+	)
+
+	val, ok = pathParams["id"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
 	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+
+	protoReq.Id, err = runtime.Int64(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
 	}
 
 	msg, err := client.Delete(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
@@ -155,12 +148,21 @@ func local_request_OnsetSeasonService_Delete_0(ctx context.Context, marshaler ru
 	var protoReq DeleteRequest
 	var metadata runtime.ServerMetadata
 
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
+	var (
+		val string
+		ok  bool
+		err error
+		_   = err
+	)
+
+	val, ok = pathParams["id"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
 	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+
+	protoReq.Id, err = runtime.Int64(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
 	}
 
 	msg, err := server.Delete(ctx, &protoReq)
@@ -174,7 +176,7 @@ func local_request_OnsetSeasonService_Delete_0(ctx context.Context, marshaler ru
 // Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterOnsetSeasonServiceHandlerFromEndpoint instead.
 func RegisterOnsetSeasonServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server OnsetSeasonServiceServer) error {
 
-	mux.Handle("POST", pattern_OnsetSeasonService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_OnsetSeasonService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -182,7 +184,7 @@ func RegisterOnsetSeasonServiceHandlerServer(ctx context.Context, mux *runtime.S
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.onset_season.OnsetSeasonService/List", runtime.WithHTTPPathPattern("/apollo.onset_season.OnsetSeasonService/List"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.onset_season.OnsetSeasonService/List", runtime.WithHTTPPathPattern("/v1/onset_season"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -207,7 +209,7 @@ func RegisterOnsetSeasonServiceHandlerServer(ctx context.Context, mux *runtime.S
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.onset_season.OnsetSeasonService/Create", runtime.WithHTTPPathPattern("/apollo.onset_season.OnsetSeasonService/Create"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.onset_season.OnsetSeasonService/Create", runtime.WithHTTPPathPattern("/v1/onset_season"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -224,7 +226,7 @@ func RegisterOnsetSeasonServiceHandlerServer(ctx context.Context, mux *runtime.S
 
 	})
 
-	mux.Handle("POST", pattern_OnsetSeasonService_Update_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("PUT", pattern_OnsetSeasonService_Update_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -232,7 +234,7 @@ func RegisterOnsetSeasonServiceHandlerServer(ctx context.Context, mux *runtime.S
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.onset_season.OnsetSeasonService/Update", runtime.WithHTTPPathPattern("/apollo.onset_season.OnsetSeasonService/Update"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.onset_season.OnsetSeasonService/Update", runtime.WithHTTPPathPattern("/v1/onset_season"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -249,7 +251,7 @@ func RegisterOnsetSeasonServiceHandlerServer(ctx context.Context, mux *runtime.S
 
 	})
 
-	mux.Handle("POST", pattern_OnsetSeasonService_Delete_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("DELETE", pattern_OnsetSeasonService_Delete_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -257,7 +259,7 @@ func RegisterOnsetSeasonServiceHandlerServer(ctx context.Context, mux *runtime.S
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.onset_season.OnsetSeasonService/Delete", runtime.WithHTTPPathPattern("/apollo.onset_season.OnsetSeasonService/Delete"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.onset_season.OnsetSeasonService/Delete", runtime.WithHTTPPathPattern("/v1/onset_season/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -315,13 +317,13 @@ func RegisterOnsetSeasonServiceHandler(ctx context.Context, mux *runtime.ServeMu
 // "OnsetSeasonServiceClient" to call the correct interceptors.
 func RegisterOnsetSeasonServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client OnsetSeasonServiceClient) error {
 
-	mux.Handle("POST", pattern_OnsetSeasonService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_OnsetSeasonService_List_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.onset_season.OnsetSeasonService/List", runtime.WithHTTPPathPattern("/apollo.onset_season.OnsetSeasonService/List"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.onset_season.OnsetSeasonService/List", runtime.WithHTTPPathPattern("/v1/onset_season"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -343,7 +345,7 @@ func RegisterOnsetSeasonServiceHandlerClient(ctx context.Context, mux *runtime.S
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.onset_season.OnsetSeasonService/Create", runtime.WithHTTPPathPattern("/apollo.onset_season.OnsetSeasonService/Create"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.onset_season.OnsetSeasonService/Create", runtime.WithHTTPPathPattern("/v1/onset_season"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -359,13 +361,13 @@ func RegisterOnsetSeasonServiceHandlerClient(ctx context.Context, mux *runtime.S
 
 	})
 
-	mux.Handle("POST", pattern_OnsetSeasonService_Update_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("PUT", pattern_OnsetSeasonService_Update_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.onset_season.OnsetSeasonService/Update", runtime.WithHTTPPathPattern("/apollo.onset_season.OnsetSeasonService/Update"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.onset_season.OnsetSeasonService/Update", runtime.WithHTTPPathPattern("/v1/onset_season"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -381,13 +383,13 @@ func RegisterOnsetSeasonServiceHandlerClient(ctx context.Context, mux *runtime.S
 
 	})
 
-	mux.Handle("POST", pattern_OnsetSeasonService_Delete_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("DELETE", pattern_OnsetSeasonService_Delete_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.onset_season.OnsetSeasonService/Delete", runtime.WithHTTPPathPattern("/apollo.onset_season.OnsetSeasonService/Delete"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.onset_season.OnsetSeasonService/Delete", runtime.WithHTTPPathPattern("/v1/onset_season/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -407,13 +409,13 @@ func RegisterOnsetSeasonServiceHandlerClient(ctx context.Context, mux *runtime.S
 }
 
 var (
-	pattern_OnsetSeasonService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.onset_season.OnsetSeasonService", "List"}, ""))
+	pattern_OnsetSeasonService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "onset_season"}, ""))
 
-	pattern_OnsetSeasonService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.onset_season.OnsetSeasonService", "Create"}, ""))
+	pattern_OnsetSeasonService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "onset_season"}, ""))
 
-	pattern_OnsetSeasonService_Update_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.onset_season.OnsetSeasonService", "Update"}, ""))
+	pattern_OnsetSeasonService_Update_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "onset_season"}, ""))
 
-	pattern_OnsetSeasonService_Delete_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.onset_season.OnsetSeasonService", "Delete"}, ""))
+	pattern_OnsetSeasonService_Delete_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "onset_season", "id"}, ""))
 )
 
 var (

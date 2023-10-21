@@ -2520,27 +2520,32 @@ public final class OnsetSeasonOuterClass {
     java.lang.String[] descriptorData = {
       "\n&apollo/onset_season/onset_season.proto" +
       "\022\023apollo.onset_season\032\033google/protobuf/e" +
-      "mpty.proto\"_\n\013OnsetSeason\022\n\n\002id\030\001 \001(\003\022\014\n" +
-      "\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\023\n\013create_time" +
-      "\030\004 \001(\t\022\023\n\013update_time\030\005 \001(\t\"?\n\014ListRespo" +
-      "nse\022/\n\005items\030\001 \003(\0132 .apollo.onset_season" +
-      ".OnsetSeason\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(" +
-      "\0032\301\002\n\022OnsetSeasonService\022C\n\004List\022\026.googl" +
-      "e.protobuf.Empty\032!.apollo.onset_season.L" +
-      "istResponse\"\000\022N\n\006Create\022 .apollo.onset_s" +
-      "eason.OnsetSeason\032 .apollo.onset_season." +
-      "OnsetSeason\"\000\022N\n\006Update\022 .apollo.onset_s" +
-      "eason.OnsetSeason\032 .apollo.onset_season." +
-      "OnsetSeason\"\000\022F\n\006Delete\022\".apollo.onset_s" +
-      "eason.DeleteRequest\032\026.google.protobuf.Em" +
-      "pty\"\000Bc\n\023apollo.onset_seasonB\025OnsetSeaso" +
-      "nOuterClassZ5gitlab.yzygs.com/physician/" +
-      "idl/go/apollo/onset_seasonb\006proto3"
+      "mpty.proto\032\034google/api/annotations.proto" +
+      "\"_\n\013OnsetSeason\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(" +
+      "\t\022\014\n\004name\030\003 \001(\t\022\023\n\013create_time\030\004 \001(\t\022\023\n\013" +
+      "update_time\030\005 \001(\t\"?\n\014ListResponse\022/\n\005ite" +
+      "ms\030\001 \003(\0132 .apollo.onset_season.OnsetSeas" +
+      "on\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\0032\254\003\n\022Onse" +
+      "tSeasonService\022[\n\004List\022\026.google.protobuf" +
+      ".Empty\032!.apollo.onset_season.ListRespons" +
+      "e\"\030\202\323\344\223\002\022\022\020/v1/onset_season\022i\n\006Create\022 ." +
+      "apollo.onset_season.OnsetSeason\032 .apollo" +
+      ".onset_season.OnsetSeason\"\033\202\323\344\223\002\025\"\020/v1/o" +
+      "nset_season:\001*\022i\n\006Update\022 .apollo.onset_" +
+      "season.OnsetSeason\032 .apollo.onset_season" +
+      ".OnsetSeason\"\033\202\323\344\223\002\025\032\020/v1/onset_season:\001" +
+      "*\022c\n\006Delete\022\".apollo.onset_season.Delete" +
+      "Request\032\026.google.protobuf.Empty\"\035\202\323\344\223\002\027*" +
+      "\025/v1/onset_season/{id}Bc\n\023apollo.onset_s" +
+      "easonB\025OnsetSeasonOuterClassZ5gitlab.yzy" +
+      "gs.com/physician/idl/go/apollo/onset_sea" +
+      "sonb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_apollo_onset_season_OnsetSeason_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -2560,7 +2565,13 @@ public final class OnsetSeasonOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_onset_season_DeleteRequest_descriptor,
         new java.lang.String[] { "Id", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

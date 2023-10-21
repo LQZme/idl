@@ -16937,79 +16937,84 @@ public final class PrescriptionOuterClass {
     java.lang.String[] descriptorData = {
       "\n&apollo/prescription/prescription.proto" +
       "\022\023apollo.prescription\032\033google/protobuf/e" +
-      "mpty.proto\"\203\001\n\024CreateUpdateResponse\022A\n\006d" +
-      "etail\030\001 \001(\01321.apollo.prescription.Prescr" +
-      "iptionBasicAndDrugInfo\022\023\n\013create_time\030\003 " +
-      "\001(\t\022\023\n\013update_time\030\004 \001(\t\"\222\002\n\034Prescriptio" +
-      "nBasicAndDrugInfo\022\n\n\002id\030\n \001(\003\022\031\n\021medical" +
-      "_record_id\030\001 \001(\003\022\031\n\021prescription_name\030\002 " +
-      "\001(\t\022\026\n\016machining_type\030\004 \001(\003\022\024\n\014dosage_to" +
-      "tal\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily" +
-      "_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\027\n\017prescr" +
-      "iption_no\030\013 \001(\t\022,\n\005drugs\030\t \003(\0132\035.apollo." +
-      "prescription.DrugInfo\"\305\001\n\010DrugInfo\022\n\n\002id" +
-      "\030\001 \001(\003\022\027\n\017prescription_id\030\010 \001(\003\022\023\n\013his_d" +
-      "rug_id\030\002 \001(\t\022\025\n\rhis_drug_name\030\003 \001(\t\022\026\n\016c" +
-      "enter_drug_id\030\006 \001(\t\022\030\n\020center_drug_name\030" +
-      "\007 \001(\t\022\014\n\004unit\030\004 \001(\t\022\020\n\010quantity\030\005 \001(\003\022\026\n" +
-      "\016machining_type\030\t \001(\003\"3\n\026GetPrescription" +
-      "Request\022\031\n\021medical_record_id\030\001 \001(\003\"v\n\027Ge" +
-      "tPrescriptionResponse\022\031\n\021medical_record_" +
-      "id\030\001 \001(\003\022@\n\005items\030\002 \003(\01321.apollo.prescri" +
-      "ption.PrescriptionBasicAndDrugInfo\"\'\n\031De" +
-      "letePrescriptionRequest\022\n\n\002id\030\001 \001(\003\"p\n\004H" +
-      "erb\022\n\n\002id\030\005 \001(\003\022\026\n\016center_drug_id\030\001 \001(\t\022" +
-      "\030\n\020center_drug_name\030\002 \001(\t\022\023\n\013his_drug_id" +
-      "\030\003 \001(\t\022\025\n\rhis_drug_name\030\004 \001(\t\"\361\001\n\014Prescr" +
-      "iption\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_record_id\030" +
-      "\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\026\n\016machining_type\030\004 " +
-      "\001(\003\022\024\n\014dosage_total\030\005 \001(\003\022\024\n\014daily_dosag" +
-      "e\030\006 \001(\003\022\027\n\017daily_frequency\030\007 \001(\003\022\014\n\004desc" +
-      "\030\010 \001(\t\022\023\n\013create_time\030\t \001(\t\022\023\n\013update_ti" +
-      "me\030\n \001(\t\022\027\n\017prescription_no\030\013 \001(\t\"\325\001\n\023Pr" +
-      "escriptionCollect\022\n\n\002id\030\001 \001(\003\022\021\n\tdoctor_" +
-      "id\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\026\n\016machining_type" +
-      "\030\004 \001(\003\022\024\n\014dosage_total\030\005 \001(\003\022\024\n\014daily_do" +
-      "sage\030\006 \001(\003\022\027\n\017daily_frequency\030\007 \001(\003\022\014\n\004d" +
-      "esc\030\010 \001(\t\022\021\n\tdrug_info\030\t \001(\t\022\023\n\013create_t" +
-      "ime\030\n \001(\t\"\326\001\n\032CollectPrescriptionRequest" +
-      "\022\021\n\tdoctor_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\026\n\016mac" +
-      "hining_type\030\003 \001(\003\022\024\n\014dosage_total\030\004 \001(\003\022" +
-      "\024\n\014daily_dosage\030\005 \001(\003\022\027\n\017daily_frequency" +
-      "\030\006 \001(\003\022\014\n\004desc\030\007 \001(\t\022,\n\005drugs\030\010 \003(\0132\035.ap" +
-      "ollo.prescription.DrugInfo\"4\n\037GetCollect" +
-      "edPrescriptionRequest\022\021\n\tdoctor_id\030\001 \001(\t" +
-      "\"a\n GetCollectedPrescriptionResponse\022=\n\005" +
-      "items\030\001 \003(\0132..apollo.prescription.Collec" +
-      "tedPrescriptionInfo\"\352\001\n\031CollectedPrescri" +
-      "ptionInfo\022\021\n\tdoctor_id\030\001 \001(\t\022\014\n\004name\030\002 \001" +
-      "(\t\022\026\n\016machining_type\030\003 \001(\003\022\024\n\014dosage_tot" +
-      "al\030\004 \001(\003\022\024\n\014daily_dosage\030\005 \001(\003\022\027\n\017daily_" +
-      "frequency\030\006 \001(\003\022\014\n\004desc\030\007 \001(\t\022,\n\005drugs\030\010" +
-      " \003(\0132\035.apollo.prescription.DrugInfo\022\023\n\013c" +
-      "reate_time\030\n \001(\t2\317\004\n\023PrescriptionService" +
-      "\022z\n\030CreateUpdatePrescription\0221.apollo.pr" +
-      "escription.PrescriptionBasicAndDrugInfo\032" +
-      ").apollo.prescription.CreateUpdateRespon" +
-      "se\"\000\022n\n\017GetPrescription\022+.apollo.prescri" +
-      "ption.GetPrescriptionRequest\032,.apollo.pr" +
-      "escription.GetPrescriptionResponse\"\000\022^\n\022" +
-      "DeletePrescription\022..apollo.prescription" +
-      ".DeletePrescriptionRequest\032\026.google.prot" +
-      "obuf.Empty\"\000\022`\n\023CollectPrescription\022/.ap" +
-      "ollo.prescription.CollectPrescriptionReq" +
-      "uest\032\026.google.protobuf.Empty\"\000\022\211\001\n\030GetCo" +
-      "llectedPrescription\0224.apollo.prescriptio" +
-      "n.GetCollectedPrescriptionRequest\0325.apol" +
-      "lo.prescription.GetCollectedPrescription" +
-      "Response\"\000Bd\n\023apollo.prescriptionB\026Presc" +
-      "riptionOuterClassZ5gitlab.yzygs.com/phys" +
-      "ician/idl/go/apollo/prescriptionb\006proto3"
+      "mpty.proto\032\034google/api/annotations.proto" +
+      "\"\203\001\n\024CreateUpdateResponse\022A\n\006detail\030\001 \001(" +
+      "\01321.apollo.prescription.PrescriptionBasi" +
+      "cAndDrugInfo\022\023\n\013create_time\030\003 \001(\t\022\023\n\013upd" +
+      "ate_time\030\004 \001(\t\"\222\002\n\034PrescriptionBasicAndD" +
+      "rugInfo\022\n\n\002id\030\n \001(\003\022\031\n\021medical_record_id" +
+      "\030\001 \001(\003\022\031\n\021prescription_name\030\002 \001(\t\022\026\n\016mac" +
+      "hining_type\030\004 \001(\003\022\024\n\014dosage_total\030\005 \001(\003\022" +
+      "\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily_frequency" +
+      "\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\027\n\017prescription_no\030" +
+      "\013 \001(\t\022,\n\005drugs\030\t \003(\0132\035.apollo.prescripti" +
+      "on.DrugInfo\"\305\001\n\010DrugInfo\022\n\n\002id\030\001 \001(\003\022\027\n\017" +
+      "prescription_id\030\010 \001(\003\022\023\n\013his_drug_id\030\002 \001" +
+      "(\t\022\025\n\rhis_drug_name\030\003 \001(\t\022\026\n\016center_drug" +
+      "_id\030\006 \001(\t\022\030\n\020center_drug_name\030\007 \001(\t\022\014\n\004u" +
+      "nit\030\004 \001(\t\022\020\n\010quantity\030\005 \001(\003\022\026\n\016machining" +
+      "_type\030\t \001(\003\"3\n\026GetPrescriptionRequest\022\031\n" +
+      "\021medical_record_id\030\001 \001(\003\"v\n\027GetPrescript" +
+      "ionResponse\022\031\n\021medical_record_id\030\001 \001(\003\022@" +
+      "\n\005items\030\002 \003(\01321.apollo.prescription.Pres" +
+      "criptionBasicAndDrugInfo\"\'\n\031DeletePrescr" +
+      "iptionRequest\022\n\n\002id\030\001 \001(\003\"p\n\004Herb\022\n\n\002id\030" +
+      "\005 \001(\003\022\026\n\016center_drug_id\030\001 \001(\t\022\030\n\020center_" +
+      "drug_name\030\002 \001(\t\022\023\n\013his_drug_id\030\003 \001(\t\022\025\n\r" +
+      "his_drug_name\030\004 \001(\t\"\361\001\n\014Prescription\022\n\n\002" +
+      "id\030\001 \001(\003\022\031\n\021medical_record_id\030\002 \001(\003\022\014\n\004n" +
+      "ame\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\003\022\024\n\014dos" +
+      "age_total\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n" +
+      "\017daily_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\023\n\013" +
+      "create_time\030\t \001(\t\022\023\n\013update_time\030\n \001(\t\022\027" +
+      "\n\017prescription_no\030\013 \001(\t\"\325\001\n\023Prescription" +
+      "Collect\022\n\n\002id\030\001 \001(\003\022\021\n\tdoctor_id\030\002 \001(\t\022\014" +
+      "\n\004name\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\003\022\024\n\014" +
+      "dosage_total\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003" +
+      "\022\027\n\017daily_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022" +
+      "\021\n\tdrug_info\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\"" +
+      "\326\001\n\032CollectPrescriptionRequest\022\021\n\tdoctor" +
+      "_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\026\n\016machining_typ" +
+      "e\030\003 \001(\003\022\024\n\014dosage_total\030\004 \001(\003\022\024\n\014daily_d" +
+      "osage\030\005 \001(\003\022\027\n\017daily_frequency\030\006 \001(\003\022\014\n\004" +
+      "desc\030\007 \001(\t\022,\n\005drugs\030\010 \003(\0132\035.apollo.presc" +
+      "ription.DrugInfo\"4\n\037GetCollectedPrescrip" +
+      "tionRequest\022\021\n\tdoctor_id\030\001 \001(\t\"a\n GetCol" +
+      "lectedPrescriptionResponse\022=\n\005items\030\001 \003(" +
+      "\0132..apollo.prescription.CollectedPrescri" +
+      "ptionInfo\"\352\001\n\031CollectedPrescriptionInfo\022" +
+      "\021\n\tdoctor_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\026\n\016mach" +
+      "ining_type\030\003 \001(\003\022\024\n\014dosage_total\030\004 \001(\003\022\024" +
+      "\n\014daily_dosage\030\005 \001(\003\022\027\n\017daily_frequency\030" +
+      "\006 \001(\003\022\014\n\004desc\030\007 \001(\t\022,\n\005drugs\030\010 \003(\0132\035.apo" +
+      "llo.prescription.DrugInfo\022\023\n\013create_time" +
+      "\030\n \001(\t2\320\005\n\023PrescriptionService\022\225\001\n\030Creat" +
+      "eUpdatePrescription\0221.apollo.prescriptio" +
+      "n.PrescriptionBasicAndDrugInfo\032).apollo." +
+      "prescription.CreateUpdateResponse\"\033\202\323\344\223\002" +
+      "\025\"\020/v1/prescription:\001*\022n\n\017GetPrescriptio" +
+      "n\022+.apollo.prescription.GetPrescriptionR" +
+      "equest\032,.apollo.prescription.GetPrescrip" +
+      "tionResponse\"\000\022{\n\022DeletePrescription\022..a" +
+      "pollo.prescription.DeletePrescriptionReq" +
+      "uest\032\026.google.protobuf.Empty\"\035\202\323\344\223\002\027*\025/v" +
+      "1/prescription/{id}\022\205\001\n\023CollectPrescript" +
+      "ion\022/.apollo.prescription.CollectPrescri" +
+      "ptionRequest\032\026.google.protobuf.Empty\"%\202\323" +
+      "\344\223\002\037\"\032/v1/prescription/collected:\001*\022\253\001\n\030" +
+      "GetCollectedPrescription\0224.apollo.prescr" +
+      "iption.GetCollectedPrescriptionRequest\0325" +
+      ".apollo.prescription.GetCollectedPrescri" +
+      "ptionResponse\"\"\202\323\344\223\002\034\022\032/v1/prescription/" +
+      "collectedBd\n\023apollo.prescriptionB\026Prescr" +
+      "iptionOuterClassZ5gitlab.yzygs.com/physi" +
+      "cian/idl/go/apollo/prescriptionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_apollo_prescription_CreateUpdateResponse_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -17089,7 +17094,13 @@ public final class PrescriptionOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_prescription_CollectedPrescriptionInfo_descriptor,
         new java.lang.String[] { "DoctorId", "Name", "MachiningType", "DosageTotal", "DailyDosage", "DailyFrequency", "Desc", "Drugs", "CreateTime", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

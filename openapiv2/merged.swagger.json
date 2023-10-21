@@ -5495,72 +5495,6 @@
 			}
 		},
 		"/v1/medical_record": {
-			"get": {
-				"operationId": "MedicalRecordService_GetMedicalRecordList",
-				"parameters": [
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "page",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "page_size",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "名字/手机号",
-						"in": "query",
-						"name": "filter",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "状态, 1待诊 2接诊中 3已完成",
-						"format": "int64",
-						"in": "query",
-						"name": "status",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "开始时间",
-						"in": "query",
-						"name": "start_time",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "结束时间",
-						"in": "query",
-						"name": "end_time",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medical_recordGetMedicalRecordListResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "病历列表",
-				"tags": [
-					"MedicalRecordService"
-				]
-			},
 			"post": {
 				"operationId": "MedicalRecordService_CreateMedicalRecord",
 				"parameters": [
@@ -5594,38 +5528,6 @@
 			}
 		},
 		"/v1/medical_record/{id}": {
-			"delete": {
-				"operationId": "MedicalRecordService_DeleteMedicalRecord",
-				"parameters": [
-					{
-						"description": "病历Id",
-						"format": "int64",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "删除病历",
-				"tags": [
-					"MedicalRecordService"
-				]
-			},
 			"get": {
 				"operationId": "MedicalRecordService_GetMedicalRecord",
 				"parameters": [
@@ -21766,6 +21668,18 @@
 			},
 			"type": "object"
 		},
+		"multiple_symptomsGetSymptomsElementScoreResp": {
+			"properties": {
+				"score": {
+					"additionalProperties": {
+						"format": "float",
+						"type": "number"
+					},
+					"type": "object"
+				}
+			},
+			"type": "object"
+		},
 		"multiple_symptomsTreeNode": {
 			"properties": {
 				"child": {
@@ -22418,6 +22332,24 @@
 					},
 					"title": "收藏处方列表",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"prescriptionGetPrescriptionResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
+						"type": "object"
+					},
+					"title": "处方列表",
+					"type": "array"
+				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
 				}
 			},
 			"type": "object"

@@ -3860,25 +3860,27 @@ public final class RegionOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\032apollo/region/region.proto\022\rapollo.reg" +
-      "ion\032\033google/protobuf/empty.proto\"\200\001\n\nReg" +
-      "ionItem\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004nam" +
-      "e\030\003 \001(\t\022\021\n\tfull_name\030\004 \001(\t\022\017\n\007creator\030\005 " +
-      "\001(\t\022\023\n\013create_time\030\006 \001(\t\022\021\n\titem_type\030\007 " +
-      "\001(\003\"b\n\nRegionTree\022\n\n\002id\030\001 \001(\003\022\017\n\007item_id" +
-      "\030\002 \001(\003\022\021\n\tparent_id\030\003 \001(\003\022\017\n\007creator\030\004 \001" +
-      "(\t\022\023\n\013create_time\030\005 \001(\t\"8\n\014ListResponse\022" +
-      "(\n\005items\030\001 \003(\0132\031.apollo.region.RegionIte" +
-      "m\" \n\013ListRequest\022\021\n\tparent_id\030\001 \001(\0032R\n\rR" +
-      "egionService\022A\n\004List\022\032.apollo.region.Lis" +
-      "tRequest\032\033.apollo.region.ListResponse\"\000B" +
-      "R\n\rapollo.regionB\020RegionOuterClassZ/gitl" +
-      "ab.yzygs.com/physician/idl/go/apollo/reg" +
-      "ionb\006proto3"
+      "ion\032\033google/protobuf/empty.proto\032\034google" +
+      "/api/annotations.proto\"\200\001\n\nRegionItem\022\n\n" +
+      "\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\021\n" +
+      "\tfull_name\030\004 \001(\t\022\017\n\007creator\030\005 \001(\t\022\023\n\013cre" +
+      "ate_time\030\006 \001(\t\022\021\n\titem_type\030\007 \001(\003\"b\n\nReg" +
+      "ionTree\022\n\n\002id\030\001 \001(\003\022\017\n\007item_id\030\002 \001(\003\022\021\n\t" +
+      "parent_id\030\003 \001(\003\022\017\n\007creator\030\004 \001(\t\022\023\n\013crea" +
+      "te_time\030\005 \001(\t\"8\n\014ListResponse\022(\n\005items\030\001" +
+      " \003(\0132\031.apollo.region.RegionItem\" \n\013ListR" +
+      "equest\022\021\n\tparent_id\030\001 \001(\0032p\n\rRegionServi" +
+      "ce\022_\n\004List\022\032.apollo.region.ListRequest\032\033" +
+      ".apollo.region.ListResponse\"\036\202\323\344\223\002\030\022\026/v1" +
+      "/region/{parent_id}BR\n\rapollo.regionB\020Re" +
+      "gionOuterClassZ/gitlab.yzygs.com/physici" +
+      "an/idl/go/apollo/regionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_apollo_region_RegionItem_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -3904,7 +3906,13 @@ public final class RegionOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_region_ListRequest_descriptor,
         new java.lang.String[] { "ParentId", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

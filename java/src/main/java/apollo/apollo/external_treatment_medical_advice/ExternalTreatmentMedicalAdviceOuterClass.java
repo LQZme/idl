@@ -8871,57 +8871,62 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       "\nPapollo/external_treatment_medical_advi" +
       "ce/external_treatment_medical_advice.pro" +
       "to\022(apollo.external_treatment_medical_ad" +
-      "vice\032\033google/protobuf/empty.proto\"\240\001\n\024Cr" +
-      "eateUpdateResponse\022^\n\006detail\030\001 \001(\0132N.apo" +
-      "llo.external_treatment_medical_advice.Ex" +
-      "ternalTreatmentMedicalAdviceDetail\022\023\n\013cr" +
-      "eate_time\030\002 \001(\t\022\023\n\013update_time\030\003 \001(\t\"\313\001\n" +
-      "$ExternalTreatmentMedicalAdviceDetail\022\n\n" +
-      "\002id\030\001 \001(\003\022\031\n\021medical_record_id\030\005 \001(\003\022\026\n\016" +
-      "medical_advice\030\002 \001(\t\022\r\n\005price\030\003 \001(\003\022U\n\005i" +
-      "tems\030\004 \003(\0132F.apollo.external_treatment_m" +
-      "edical_advice.ExternalTreatmentPlanReque" +
-      "st\"\324\001\n\034ExternalTreatmentPlanRequest\022f\n\032e" +
-      "xternal_treatment_project\030\001 \001(\0132B.apollo" +
-      ".external_treatment_medical_advice.Exter" +
-      "nalTreatmentProject\022L\n\tmaterials\030\002 \003(\01329" +
-      ".apollo.external_treatment_medical_advic" +
-      "e.ProjectMaterial\"\230\001\n\036ExternalTreatmentM" +
-      "edicalAdvice\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_reco" +
-      "rd_id\030\002 \001(\003\022\026\n\016medical_advice\030\003 \001(\t\022\r\n\005p" +
-      "rice\030\004 \001(\003\022\023\n\013create_time\030\005 \001(\t\022\023\n\013updat" +
-      "e_time\030\006 \001(\t\"\331\001\n\030ExternalTreatmentProjec" +
-      "t\022\n\n\002id\030\001 \001(\003\022,\n$external_treatment_medi" +
-      "cal_advice_id\030\002 \001(\003\022\022\n\nproject_id\030\003 \001(\t\022" +
-      "\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\021\n\tfrequency" +
-      "\030\006 \001(\t\022\014\n\004days\030\007 \001(\003\022\r\n\005total\030\010 \001(\003\022#\n\033e" +
-      "xternal_treat_exec_plan_id\030\t \001(\003\"\233\001\n\017Pro" +
-      "jectMaterial\022\n\n\002id\030\001 \001(\003\022%\n\035external_tre" +
-      "atment_project_id\030\002 \001(\003\022\014\n\004code\030\010 \001(\t\022\014\n" +
-      "\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\016\n\006dosage\030\005 \001(" +
-      "\003\022\r\n\005total\030\006 \001(\003\022\014\n\004unit\030\007 \001(\t\"\033\n\rDelete" +
-      "Request\022\n\n\002id\030\001 \001(\003\"\'\n\nGetRequest\022\031\n\021med" +
-      "ical_record_id\030\001 \001(\0032\267\003\n%ExternalTreatme" +
-      "ntMedicalAdviceService\022\240\001\n\014CreateUpdate\022" +
-      "N.apollo.external_treatment_medical_advi" +
-      "ce.ExternalTreatmentMedicalAdviceDetail\032" +
-      ">.apollo.external_treatment_medical_advi" +
-      "ce.CreateUpdateResponse\"\000\022[\n\006Delete\0227.ap" +
-      "ollo.external_treatment_medical_advice.D" +
-      "eleteRequest\032\026.google.protobuf.Empty\"\000\022\215" +
-      "\001\n\003Get\0224.apollo.external_treatment_medic" +
-      "al_advice.GetRequest\032N.apollo.external_t" +
-      "reatment_medical_advice.ExternalTreatmen" +
-      "tMedicalAdviceDetail\"\000B\240\001\n(apollo.extern" +
-      "al_treatment_medical_adviceB(ExternalTre" +
-      "atmentMedicalAdviceOuterClassZJgitlab.yz" +
-      "ygs.com/physician/idl/go/apollo/external" +
-      "_treatment_medical_adviceb\006proto3"
+      "vice\032\033google/protobuf/empty.proto\032\034googl" +
+      "e/api/annotations.proto\"\240\001\n\024CreateUpdate" +
+      "Response\022^\n\006detail\030\001 \001(\0132N.apollo.extern" +
+      "al_treatment_medical_advice.ExternalTrea" +
+      "tmentMedicalAdviceDetail\022\023\n\013create_time\030" +
+      "\002 \001(\t\022\023\n\013update_time\030\003 \001(\t\"\313\001\n$ExternalT" +
+      "reatmentMedicalAdviceDetail\022\n\n\002id\030\001 \001(\003\022" +
+      "\031\n\021medical_record_id\030\005 \001(\003\022\026\n\016medical_ad" +
+      "vice\030\002 \001(\t\022\r\n\005price\030\003 \001(\003\022U\n\005items\030\004 \003(\013" +
+      "2F.apollo.external_treatment_medical_adv" +
+      "ice.ExternalTreatmentPlanRequest\"\324\001\n\034Ext" +
+      "ernalTreatmentPlanRequest\022f\n\032external_tr" +
+      "eatment_project\030\001 \001(\0132B.apollo.external_" +
+      "treatment_medical_advice.ExternalTreatme" +
+      "ntProject\022L\n\tmaterials\030\002 \003(\01329.apollo.ex" +
+      "ternal_treatment_medical_advice.ProjectM" +
+      "aterial\"\230\001\n\036ExternalTreatmentMedicalAdvi" +
+      "ce\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_record_id\030\002 \001(" +
+      "\003\022\026\n\016medical_advice\030\003 \001(\t\022\r\n\005price\030\004 \001(\003" +
+      "\022\023\n\013create_time\030\005 \001(\t\022\023\n\013update_time\030\006 \001" +
+      "(\t\"\331\001\n\030ExternalTreatmentProject\022\n\n\002id\030\001 " +
+      "\001(\003\022,\n$external_treatment_medical_advice" +
+      "_id\030\002 \001(\003\022\022\n\nproject_id\030\003 \001(\t\022\014\n\004name\030\004 " +
+      "\001(\t\022\014\n\004type\030\005 \001(\t\022\021\n\tfrequency\030\006 \001(\t\022\014\n\004" +
+      "days\030\007 \001(\003\022\r\n\005total\030\010 \001(\003\022#\n\033external_tr" +
+      "eat_exec_plan_id\030\t \001(\003\"\233\001\n\017ProjectMateri" +
+      "al\022\n\n\002id\030\001 \001(\003\022%\n\035external_treatment_pro" +
+      "ject_id\030\002 \001(\003\022\014\n\004code\030\010 \001(\t\022\014\n\004name\030\003 \001(" +
+      "\t\022\014\n\004type\030\004 \001(\t\022\016\n\006dosage\030\005 \001(\003\022\r\n\005total" +
+      "\030\006 \001(\003\022\014\n\004unit\030\007 \001(\t\"\033\n\rDeleteRequest\022\n\n" +
+      "\002id\030\001 \001(\003\"\'\n\nGetRequest\022\031\n\021medical_recor" +
+      "d_id\030\001 \001(\0032\232\004\n%ExternalTreatmentMedicalA" +
+      "dviceService\022\320\001\n\014CreateUpdate\022N.apollo.e" +
+      "xternal_treatment_medical_advice.Externa" +
+      "lTreatmentMedicalAdviceDetail\032>.apollo.e" +
+      "xternal_treatment_medical_advice.CreateU" +
+      "pdateResponse\"0\202\323\344\223\002*\"%/v1/external_trea" +
+      "tment_medical_advice:\001*\022\215\001\n\006Delete\0227.apo" +
+      "llo.external_treatment_medical_advice.De" +
+      "leteRequest\032\026.google.protobuf.Empty\"2\202\323\344" +
+      "\223\002,**/v1/external_treatment_medical_advi" +
+      "ce/{id}\022\215\001\n\003Get\0224.apollo.external_treatm" +
+      "ent_medical_advice.GetRequest\032N.apollo.e" +
+      "xternal_treatment_medical_advice.Externa" +
+      "lTreatmentMedicalAdviceDetail\"\000B\240\001\n(apol" +
+      "lo.external_treatment_medical_adviceB(Ex" +
+      "ternalTreatmentMedicalAdviceOuterClassZJ" +
+      "gitlab.yzygs.com/physician/idl/go/apollo" +
+      "/external_treatment_medical_adviceb\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_apollo_external_treatment_medical_advice_CreateUpdateResponse_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -8971,7 +8976,13 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_medical_advice_GetRequest_descriptor,
         new java.lang.String[] { "MedicalRecordId", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

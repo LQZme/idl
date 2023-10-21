@@ -9879,58 +9879,60 @@ public final class MultipleSymptomsOuterClass {
     java.lang.String[] descriptorData = {
       "\n0apollo/multiple_symptoms/multiple_symp" +
       "toms.proto\022\030apollo.multiple_symptoms\032\033go" +
-      "ogle/protobuf/empty.proto\"C\n\017DiseaseTree" +
-      "Resp\0220\n\004tree\030\001 \003(\0132\".apollo.multiple_sym" +
-      "ptoms.TreeNode\"r\n\010TreeNode\0223\n\004node\030\001 \001(\013" +
-      "2%.apollo.multiple_symptoms.DiseaseNode\022" +
-      "1\n\005child\030\002 \003(\0132\".apollo.multiple_symptom" +
-      "s.TreeNode\"l\n\013DiseaseNode\022\n\n\002id\030\001 \001(\003\022\014\n" +
-      "\004name\030\002 \001(\t\022\014\n\004code\030\003 \001(\t\022\020\n\010position\030\006 " +
-      "\001(\t\022\020\n\010sequence\030\004 \001(\003\022\021\n\tparent_id\030\005 \001(\003" +
-      "\"|\n\013DiseaseTree\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(" +
+      "ogle/protobuf/empty.proto\032\034google/api/an" +
+      "notations.proto\"C\n\017DiseaseTreeResp\0220\n\004tr" +
+      "ee\030\001 \003(\0132\".apollo.multiple_symptoms.Tree" +
+      "Node\"r\n\010TreeNode\0223\n\004node\030\001 \001(\0132%.apollo." +
+      "multiple_symptoms.DiseaseNode\0221\n\005child\030\002" +
+      " \003(\0132\".apollo.multiple_symptoms.TreeNode" +
+      "\"l\n\013DiseaseNode\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(" +
       "\t\022\014\n\004code\030\003 \001(\t\022\020\n\010position\030\006 \001(\t\022\020\n\010seq" +
-      "uence\030\004 \001(\003\022\021\n\tparent_id\030\005 \001(\003\022\016\n\006enable" +
-      "\030\007 \001(\003\":\n\034GetSymptomsElementScoreParam\022\032" +
-      "\n\022symptoms_elem_code\030\001 \003(\t\"\234\001\n\033GetSympto" +
-      "msElementScoreResp\022O\n\005score\030\001 \003(\0132@.apol" +
-      "lo.multiple_symptoms.GetSymptomsElementS" +
-      "coreResp.ScoreEntry\032,\n\nScoreEntry\022\013\n\003key" +
-      "\030\001 \001(\t\022\r\n\005value\030\002 \001(\002:\0028\001\"\235\006\n\024SymptomsEl" +
-      "ementScore\022\n\n\002id\030\001 \001(\003\022\024\n\014disease_name\030\002" +
-      " \001(\t\022\024\n\014disease_code\030\003 \001(\t\022\014\n\004mind\030\004 \001(\002" +
-      "\022\r\n\005heart\030\005 \001(\002\022\r\n\005lungs\030\006 \001(\002\022\016\n\006spleen" +
-      "\030\007 \001(\002\022\r\n\005liver\030\010 \001(\002\022\016\n\006kidney\030\t \001(\002\022\026\n" +
-      "\016smallIntestine\030\n \001(\002\022\026\n\016largeIntestine\030" +
-      "\013 \001(\002\022\017\n\007stomach\030\014 \001(\002\022\023\n\013gallBladder\030\r " +
-      "\001(\002\022\017\n\007bladder\030\016 \001(\002\022\026\n\016chestDiaphragm\030\017" +
-      " \001(\002\022\014\n\004skin\030\020 \001(\002\022\020\n\010meridian\030\021 \001(\002\022\020\n\010" +
-      "physique\030\022 \001(\002\022\020\n\010cellular\030\023 \001(\002\022\r\n\005tabl" +
-      "e\030\024 \001(\002\022\014\n\004wind\030\025 \001(\002\022\014\n\004cold\030\026 \001(\002\022\016\n\006s" +
-      "ummer\030\027 \001(\002\022\013\n\003wet\030\030 \001(\002\022\013\n\003dry\030\031 \001(\002\022\013\n" +
-      "\003hot\030\032 \001(\002\022\027\n\017deficiencyOfGas\030\033 \001(\002\022\025\n\ra" +
-      "irStagnation\030\034 \001(\002\022\025\n\rairDepression\030\035 \001(" +
-      "\002\022\025\n\rgasIsNotSolid\030\036 \001(\002\022\027\n\017bloodDeficie" +
-      "ncy\030\037 \001(\002\022\023\n\013bloodStasis\030  \001(\002\022\022\n\nbloodC" +
-      "hill\030! \001(\002\022\022\n\nbloodFever\030\" \001(\002\022\016\n\006phlegm" +
-      "\030# \001(\002\022\016\n\006losses\030$ \001(\002\022\014\n\004loss\030% \001(\002\022\030\n\020" +
-      "foodAccumulation\030& \001(\002\022\014\n\004yang\030\' \001(\002\022\021\n\t" +
-      "impotence\030( \001(\002\022\025\n\ryinDeficiency\030) \001(\002\022\031" +
-      "\n\021yangHyperactivity\030* \001(\0022\375\001\n\027MultipleSy" +
-      "mptomsService\022U\n\016GetDiseaseTree\022\026.google" +
-      ".protobuf.Empty\032).apollo.multiple_sympto" +
-      "ms.DiseaseTreeResp\"\000\022\212\001\n\027GetSymptomsElem" +
-      "entScore\0226.apollo.multiple_symptoms.GetS" +
-      "ymptomsElementScoreParam\0325.apollo.multip" +
-      "le_symptoms.GetSymptomsElementScoreResp\"" +
-      "\000Br\n\030apollo.multiple_symptomsB\032MultipleS" +
-      "ymptomsOuterClassZ:gitlab.yzygs.com/phys" +
-      "ician/idl/go/apollo/multiple_symptomsb\006p" +
-      "roto3"
+      "uence\030\004 \001(\003\022\021\n\tparent_id\030\005 \001(\003\"|\n\013Diseas" +
+      "eTree\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\022\014\n\004code\030" +
+      "\003 \001(\t\022\020\n\010position\030\006 \001(\t\022\020\n\010sequence\030\004 \001(" +
+      "\003\022\021\n\tparent_id\030\005 \001(\003\022\016\n\006enable\030\007 \001(\003\":\n\034" +
+      "GetSymptomsElementScoreParam\022\032\n\022symptoms" +
+      "_elem_code\030\001 \003(\t\"\234\001\n\033GetSymptomsElementS" +
+      "coreResp\022O\n\005score\030\001 \003(\0132@.apollo.multipl" +
+      "e_symptoms.GetSymptomsElementScoreResp.S" +
+      "coreEntry\032,\n\nScoreEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005" +
+      "value\030\002 \001(\002:\0028\001\"\235\006\n\024SymptomsElementScore" +
+      "\022\n\n\002id\030\001 \001(\003\022\024\n\014disease_name\030\002 \001(\t\022\024\n\014di" +
+      "sease_code\030\003 \001(\t\022\014\n\004mind\030\004 \001(\002\022\r\n\005heart\030" +
+      "\005 \001(\002\022\r\n\005lungs\030\006 \001(\002\022\016\n\006spleen\030\007 \001(\002\022\r\n\005" +
+      "liver\030\010 \001(\002\022\016\n\006kidney\030\t \001(\002\022\026\n\016smallInte" +
+      "stine\030\n \001(\002\022\026\n\016largeIntestine\030\013 \001(\002\022\017\n\007s" +
+      "tomach\030\014 \001(\002\022\023\n\013gallBladder\030\r \001(\002\022\017\n\007bla" +
+      "dder\030\016 \001(\002\022\026\n\016chestDiaphragm\030\017 \001(\002\022\014\n\004sk" +
+      "in\030\020 \001(\002\022\020\n\010meridian\030\021 \001(\002\022\020\n\010physique\030\022" +
+      " \001(\002\022\020\n\010cellular\030\023 \001(\002\022\r\n\005table\030\024 \001(\002\022\014\n" +
+      "\004wind\030\025 \001(\002\022\014\n\004cold\030\026 \001(\002\022\016\n\006summer\030\027 \001(" +
+      "\002\022\013\n\003wet\030\030 \001(\002\022\013\n\003dry\030\031 \001(\002\022\013\n\003hot\030\032 \001(\002" +
+      "\022\027\n\017deficiencyOfGas\030\033 \001(\002\022\025\n\rairStagnati" +
+      "on\030\034 \001(\002\022\025\n\rairDepression\030\035 \001(\002\022\025\n\rgasIs" +
+      "NotSolid\030\036 \001(\002\022\027\n\017bloodDeficiency\030\037 \001(\002\022" +
+      "\023\n\013bloodStasis\030  \001(\002\022\022\n\nbloodChill\030! \001(\002" +
+      "\022\022\n\nbloodFever\030\" \001(\002\022\016\n\006phlegm\030# \001(\002\022\016\n\006" +
+      "losses\030$ \001(\002\022\014\n\004loss\030% \001(\002\022\030\n\020foodAccumu" +
+      "lation\030& \001(\002\022\014\n\004yang\030\' \001(\002\022\021\n\timpotence\030" +
+      "( \001(\002\022\025\n\ryinDeficiency\030) \001(\002\022\031\n\021yangHype" +
+      "ractivity\030* \001(\0022\226\002\n\027MultipleSymptomsServ" +
+      "ice\022n\n\016GetDiseaseTree\022\026.google.protobuf." +
+      "Empty\032).apollo.multiple_symptoms.Disease" +
+      "TreeResp\"\031\202\323\344\223\002\023\022\021/v1/symptoms/tree\022\212\001\n\027" +
+      "GetSymptomsElementScore\0226.apollo.multipl" +
+      "e_symptoms.GetSymptomsElementScoreParam\032" +
+      "5.apollo.multiple_symptoms.GetSymptomsEl" +
+      "ementScoreResp\"\000Br\n\030apollo.multiple_symp" +
+      "tomsB\032MultipleSymptomsOuterClassZ:gitlab" +
+      ".yzygs.com/physician/idl/go/apollo/multi" +
+      "ple_symptomsb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_apollo_multiple_symptoms_DiseaseTreeResp_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -9980,7 +9982,13 @@ public final class MultipleSymptomsOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_multiple_symptoms_SymptomsElementScore_descriptor,
         new java.lang.String[] { "Id", "DiseaseName", "DiseaseCode", "Mind", "Heart", "Lungs", "Spleen", "Liver", "Kidney", "SmallIntestine", "LargeIntestine", "Stomach", "GallBladder", "Bladder", "ChestDiaphragm", "Skin", "Meridian", "Physique", "Cellular", "Table", "Wind", "Cold", "Summer", "Wet", "Dry", "Hot", "DeficiencyOfGas", "AirStagnation", "AirDepression", "GasIsNotSolid", "BloodDeficiency", "BloodStasis", "BloodChill", "BloodFever", "Phlegm", "Losses", "Loss", "FoodAccumulation", "Yang", "Impotence", "YinDeficiency", "YangHyperactivity", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

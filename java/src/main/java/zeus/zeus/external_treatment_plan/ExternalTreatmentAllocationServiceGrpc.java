@@ -80,37 +80,6 @@ public final class ExternalTreatmentAllocationServiceGrpc {
     return getListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest,
-      com.google.protobuf.Empty> getChangeStatusMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "ChangeStatus",
-      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest.class,
-      responseType = com.google.protobuf.Empty.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest,
-      com.google.protobuf.Empty> getChangeStatusMethod() {
-    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest, com.google.protobuf.Empty> getChangeStatusMethod;
-    if ((getChangeStatusMethod = ExternalTreatmentAllocationServiceGrpc.getChangeStatusMethod) == null) {
-      synchronized (ExternalTreatmentAllocationServiceGrpc.class) {
-        if ((getChangeStatusMethod = ExternalTreatmentAllocationServiceGrpc.getChangeStatusMethod) == null) {
-          ExternalTreatmentAllocationServiceGrpc.getChangeStatusMethod = getChangeStatusMethod =
-              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest, com.google.protobuf.Empty>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ChangeStatus"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
-              .setSchemaDescriptor(new ExternalTreatmentAllocationServiceMethodDescriptorSupplier("ChangeStatus"))
-              .build();
-        }
-      }
-    }
-    return getChangeStatusMethod;
-  }
-
   private static volatile io.grpc.MethodDescriptor<zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam,
       zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageResp> getUploadImageMethod;
 
@@ -215,16 +184,6 @@ public final class ExternalTreatmentAllocationServiceGrpc {
 
     /**
      * <pre>
-     * 启用、停用
-     * </pre>
-     */
-    public void changeStatus(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getChangeStatusMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
      *上传方案的图片
      * </pre>
      */
@@ -249,13 +208,6 @@ public final class ExternalTreatmentAllocationServiceGrpc {
                 zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest,
                 apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationResponse>(
                   this, METHODID_LIST)))
-          .addMethod(
-            getChangeStatusMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest,
-                com.google.protobuf.Empty>(
-                  this, METHODID_CHANGE_STATUS)))
           .addMethod(
             getUploadImageMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -308,17 +260,6 @@ public final class ExternalTreatmentAllocationServiceGrpc {
 
     /**
      * <pre>
-     * 启用、停用
-     * </pre>
-     */
-    public void changeStatus(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getChangeStatusMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     * <pre>
      *上传方案的图片
      * </pre>
      */
@@ -364,16 +305,6 @@ public final class ExternalTreatmentAllocationServiceGrpc {
     public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationResponse list(zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
-     * 启用、停用
-     * </pre>
-     */
-    public com.google.protobuf.Empty changeStatus(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getChangeStatusMethod(), getCallOptions(), request);
     }
 
     /**
@@ -428,17 +359,6 @@ public final class ExternalTreatmentAllocationServiceGrpc {
 
     /**
      * <pre>
-     * 启用、停用
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> changeStatus(
-        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getChangeStatusMethod(), getCallOptions()), request);
-    }
-
-    /**
-     * <pre>
      *上传方案的图片
      * </pre>
      */
@@ -451,8 +371,7 @@ public final class ExternalTreatmentAllocationServiceGrpc {
 
   private static final int METHODID_CREATE = 0;
   private static final int METHODID_LIST = 1;
-  private static final int METHODID_CHANGE_STATUS = 2;
-  private static final int METHODID_UPLOAD_IMAGE = 3;
+  private static final int METHODID_UPLOAD_IMAGE = 2;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -478,10 +397,6 @@ public final class ExternalTreatmentAllocationServiceGrpc {
         case METHODID_LIST:
           serviceImpl.list((zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationRequest) request,
               (io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanAllocationResponse>) responseObserver);
-          break;
-        case METHODID_CHANGE_STATUS:
-          serviceImpl.changeStatus((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangeStatusRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_UPLOAD_IMAGE:
           serviceImpl.uploadImage((zeus.external_treatment_plan.ExternalTreatmentPlanOuterClass.UploadImageParam) request,
@@ -550,7 +465,6 @@ public final class ExternalTreatmentAllocationServiceGrpc {
               .setSchemaDescriptor(new ExternalTreatmentAllocationServiceFileDescriptorSupplier())
               .addMethod(getCreateMethod())
               .addMethod(getListMethod())
-              .addMethod(getChangeStatusMethod())
               .addMethod(getUploadImageMethod())
               .build();
         }

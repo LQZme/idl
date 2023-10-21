@@ -12,7 +12,6 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
-	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -26,12 +25,8 @@ const _ = grpc.SupportPackageIsVersion7
 type MedicalRecordServiceClient interface {
 	// 新建病历
 	CreateMedicalRecord(ctx context.Context, in *CreateMedicalRecordRequest, opts ...grpc.CallOption) (*medical_record.MedicalRecord, error)
-	// 病历列表
-	GetMedicalRecordList(ctx context.Context, in *medical_record.GetMedicalRecordListRequest, opts ...grpc.CallOption) (*medical_record.GetMedicalRecordListResponse, error)
 	// 更新病历
 	UpdateMedicalRecord(ctx context.Context, in *UpdateMedicalRecordRequest, opts ...grpc.CallOption) (*UpdateMedicalRecordResponse, error)
-	// 删除病历
-	DeleteMedicalRecord(ctx context.Context, in *medical_record.DeleteMedicalRecordRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取病历详情
 	GetMedicalRecord(ctx context.Context, in *medical_record.GetMedicalRecordRequest, opts ...grpc.CallOption) (*GetMedicalRecordResponse, error)
 }
@@ -53,27 +48,9 @@ func (c *medicalRecordServiceClient) CreateMedicalRecord(ctx context.Context, in
 	return out, nil
 }
 
-func (c *medicalRecordServiceClient) GetMedicalRecordList(ctx context.Context, in *medical_record.GetMedicalRecordListRequest, opts ...grpc.CallOption) (*medical_record.GetMedicalRecordListResponse, error) {
-	out := new(medical_record.GetMedicalRecordListResponse)
-	err := c.cc.Invoke(ctx, "/zeus.medical_record.MedicalRecordService/GetMedicalRecordList", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
 func (c *medicalRecordServiceClient) UpdateMedicalRecord(ctx context.Context, in *UpdateMedicalRecordRequest, opts ...grpc.CallOption) (*UpdateMedicalRecordResponse, error) {
 	out := new(UpdateMedicalRecordResponse)
 	err := c.cc.Invoke(ctx, "/zeus.medical_record.MedicalRecordService/UpdateMedicalRecord", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *medicalRecordServiceClient) DeleteMedicalRecord(ctx context.Context, in *medical_record.DeleteMedicalRecordRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/zeus.medical_record.MedicalRecordService/DeleteMedicalRecord", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -95,12 +72,8 @@ func (c *medicalRecordServiceClient) GetMedicalRecord(ctx context.Context, in *m
 type MedicalRecordServiceServer interface {
 	// 新建病历
 	CreateMedicalRecord(context.Context, *CreateMedicalRecordRequest) (*medical_record.MedicalRecord, error)
-	// 病历列表
-	GetMedicalRecordList(context.Context, *medical_record.GetMedicalRecordListRequest) (*medical_record.GetMedicalRecordListResponse, error)
 	// 更新病历
 	UpdateMedicalRecord(context.Context, *UpdateMedicalRecordRequest) (*UpdateMedicalRecordResponse, error)
-	// 删除病历
-	DeleteMedicalRecord(context.Context, *medical_record.DeleteMedicalRecordRequest) (*emptypb.Empty, error)
 	// 获取病历详情
 	GetMedicalRecord(context.Context, *medical_record.GetMedicalRecordRequest) (*GetMedicalRecordResponse, error)
 	mustEmbedUnimplementedMedicalRecordServiceServer()
@@ -113,14 +86,8 @@ type UnimplementedMedicalRecordServiceServer struct {
 func (UnimplementedMedicalRecordServiceServer) CreateMedicalRecord(context.Context, *CreateMedicalRecordRequest) (*medical_record.MedicalRecord, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateMedicalRecord not implemented")
 }
-func (UnimplementedMedicalRecordServiceServer) GetMedicalRecordList(context.Context, *medical_record.GetMedicalRecordListRequest) (*medical_record.GetMedicalRecordListResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method GetMedicalRecordList not implemented")
-}
 func (UnimplementedMedicalRecordServiceServer) UpdateMedicalRecord(context.Context, *UpdateMedicalRecordRequest) (*UpdateMedicalRecordResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateMedicalRecord not implemented")
-}
-func (UnimplementedMedicalRecordServiceServer) DeleteMedicalRecord(context.Context, *medical_record.DeleteMedicalRecordRequest) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method DeleteMedicalRecord not implemented")
 }
 func (UnimplementedMedicalRecordServiceServer) GetMedicalRecord(context.Context, *medical_record.GetMedicalRecordRequest) (*GetMedicalRecordResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetMedicalRecord not implemented")
@@ -156,24 +123,6 @@ func _MedicalRecordService_CreateMedicalRecord_Handler(srv interface{}, ctx cont
 	return interceptor(ctx, in, info, handler)
 }
 
-func _MedicalRecordService_GetMedicalRecordList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(medical_record.GetMedicalRecordListRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(MedicalRecordServiceServer).GetMedicalRecordList(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/zeus.medical_record.MedicalRecordService/GetMedicalRecordList",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MedicalRecordServiceServer).GetMedicalRecordList(ctx, req.(*medical_record.GetMedicalRecordListRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
 func _MedicalRecordService_UpdateMedicalRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(UpdateMedicalRecordRequest)
 	if err := dec(in); err != nil {
@@ -188,24 +137,6 @@ func _MedicalRecordService_UpdateMedicalRecord_Handler(srv interface{}, ctx cont
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(MedicalRecordServiceServer).UpdateMedicalRecord(ctx, req.(*UpdateMedicalRecordRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _MedicalRecordService_DeleteMedicalRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(medical_record.DeleteMedicalRecordRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(MedicalRecordServiceServer).DeleteMedicalRecord(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/zeus.medical_record.MedicalRecordService/DeleteMedicalRecord",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MedicalRecordServiceServer).DeleteMedicalRecord(ctx, req.(*medical_record.DeleteMedicalRecordRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -240,16 +171,8 @@ var MedicalRecordService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _MedicalRecordService_CreateMedicalRecord_Handler,
 		},
 		{
-			MethodName: "GetMedicalRecordList",
-			Handler:    _MedicalRecordService_GetMedicalRecordList_Handler,
-		},
-		{
 			MethodName: "UpdateMedicalRecord",
 			Handler:    _MedicalRecordService_UpdateMedicalRecord_Handler,
-		},
-		{
-			MethodName: "DeleteMedicalRecord",
-			Handler:    _MedicalRecordService_DeleteMedicalRecord_Handler,
 		},
 		{
 			MethodName: "GetMedicalRecord",
