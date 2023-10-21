@@ -48,6 +48,13 @@
             "in": "path",
             "required": true,
             "type": "string"
+          },
+          {
+            "name": "position_name",
+            "description": "string 体位名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [

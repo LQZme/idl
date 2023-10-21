@@ -69,6 +69,8 @@ func (m *TPatientImage) validate(all bool) error {
 
 	// no validation rules for CreateTime
 
+	// no validation rules for CheckId
+
 	if len(errors) > 0 {
 		return TPatientImageMultiError(errors)
 	}
@@ -273,7 +275,7 @@ func (m *PatientImageSubRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for RequestId
+	// no validation rules for ThirdId
 
 	if len(errors) > 0 {
 		return PatientImageSubRequestMultiError(errors)

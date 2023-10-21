@@ -57,6 +57,26 @@ public final class TInfraredCheckTempMeasureMaskClass {
      */
     com.google.protobuf.ByteString
         getUserIdBytes();
+
+    /**
+     * <pre>
+     *  string 体位名称
+     * </pre>
+     *
+     * <code>string position_name = 4;</code>
+     * @return The positionName.
+     */
+    java.lang.String getPositionName();
+    /**
+     * <pre>
+     *  string 体位名称
+     * </pre>
+     *
+     * <code>string position_name = 4;</code>
+     * @return The bytes for positionName.
+     */
+    com.google.protobuf.ByteString
+        getPositionNameBytes();
   }
   /**
    * Protobuf type {@code data.medical.ListRequest}
@@ -73,6 +93,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
     private ListRequest() {
       checkId_ = "";
       userId_ = "";
+      positionName_ = "";
     }
 
     @java.lang.Override
@@ -189,6 +210,53 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
     }
 
+    public static final int POSITION_NAME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object positionName_ = "";
+    /**
+     * <pre>
+     *  string 体位名称
+     * </pre>
+     *
+     * <code>string position_name = 4;</code>
+     * @return The positionName.
+     */
+    @java.lang.Override
+    public java.lang.String getPositionName() {
+      java.lang.Object ref = positionName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        positionName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *  string 体位名称
+     * </pre>
+     *
+     * <code>string position_name = 4;</code>
+     * @return The bytes for positionName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPositionNameBytes() {
+      java.lang.Object ref = positionName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        positionName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -209,6 +277,9 @@ public final class TInfraredCheckTempMeasureMaskClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, userId_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, positionName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -223,6 +294,9 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, userId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, positionName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -243,6 +317,8 @@ public final class TInfraredCheckTempMeasureMaskClass {
           .equals(other.getCheckId())) return false;
       if (!getUserId()
           .equals(other.getUserId())) return false;
+      if (!getPositionName()
+          .equals(other.getPositionName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -258,6 +334,8 @@ public final class TInfraredCheckTempMeasureMaskClass {
       hash = (53 * hash) + getCheckId().hashCode();
       hash = (37 * hash) + USER_ID_FIELD_NUMBER;
       hash = (53 * hash) + getUserId().hashCode();
+      hash = (37 * hash) + POSITION_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getPositionName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -391,6 +469,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
         bitField0_ = 0;
         checkId_ = "";
         userId_ = "";
+        positionName_ = "";
         return this;
       }
 
@@ -429,6 +508,9 @@ public final class TInfraredCheckTempMeasureMaskClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.userId_ = userId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.positionName_ = positionName_;
         }
       }
 
@@ -486,6 +568,11 @@ public final class TInfraredCheckTempMeasureMaskClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getPositionName().isEmpty()) {
+          positionName_ = other.positionName_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -522,6 +609,11 @@ public final class TInfraredCheckTempMeasureMaskClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 26
+              case 34: {
+                positionName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -719,6 +811,98 @@ public final class TInfraredCheckTempMeasureMaskClass {
         checkByteStringIsUtf8(value);
         userId_ = value;
         bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object positionName_ = "";
+      /**
+       * <pre>
+       *  string 体位名称
+       * </pre>
+       *
+       * <code>string position_name = 4;</code>
+       * @return The positionName.
+       */
+      public java.lang.String getPositionName() {
+        java.lang.Object ref = positionName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          positionName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *  string 体位名称
+       * </pre>
+       *
+       * <code>string position_name = 4;</code>
+       * @return The bytes for positionName.
+       */
+      public com.google.protobuf.ByteString
+          getPositionNameBytes() {
+        java.lang.Object ref = positionName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          positionName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *  string 体位名称
+       * </pre>
+       *
+       * <code>string position_name = 4;</code>
+       * @param value The positionName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPositionName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        positionName_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *  string 体位名称
+       * </pre>
+       *
+       * <code>string position_name = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPositionName() {
+        positionName_ = getDefaultInstance().getPositionName();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *  string 体位名称
+       * </pre>
+       *
+       * <code>string position_name = 4;</code>
+       * @param value The bytes for positionName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPositionNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        positionName_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -6828,49 +7012,50 @@ public final class TInfraredCheckTempMeasureMaskClass {
     java.lang.String[] descriptorData = {
       "\n(data/TInfraredCheckTempMeasureMask.pro" +
       "to\022\014data.medical\032\033google/protobuf/empty." +
-      "proto\032\034google/api/annotations.proto\"0\n\013L" +
+      "proto\032\034google/api/annotations.proto\"G\n\013L" +
       "istRequest\022\020\n\010check_id\030\002 \001(\t\022\017\n\007user_id\030" +
-      "\003 \001(\t\"L\n\014ListResponse\022<\n\005items\030\001 \003(\0132-.d" +
-      "ata.medical.TemperatureMeasurementToolsI" +
-      "tem\">\n\rDeleteRequest\022\n\n\002id\030\001 \001(\003\022\020\n\010chec" +
-      "k_id\030\002 \001(\t\022\017\n\007user_id\030\003 \001(\t\"5\n\020DeleteAll" +
-      "Request\022\020\n\010check_id\030\002 \001(\t\022\017\n\007user_id\030\003 \001" +
-      "(\t\"\267\003\n\037TemperatureMeasurementToolsItem\022\n" +
-      "\n\002id\030\001 \001(\003\022\020\n\010check_id\030\002 \001(\t\022\017\n\007user_id\030" +
-      "\003 \001(\t\022\020\n\010position\030\004 \001(\t\022\023\n\013region_type\030\005" +
-      " \001(\003\022\023\n\013region_name\030\006 \001(\t\022\026\n\016region_poin" +
-      "t_x\030\007 \001(\t\022\026\n\016region_point_y\030\010 \001(\t\022\033\n\023reg" +
-      "ion_point_radius\030\t \001(\t\022\033\n\023region_point_l" +
-      "ength\030\n \001(\t\022\016\n\006status\030\013 \001(\003\022\020\n\010temp_max\030" +
-      "\014 \001(\t\022\020\n\010temp_min\030\r \001(\t\022\020\n\010temp_avg\030\016 \001(" +
-      "\t\022\023\n\013update_time\030\017 \001(\t\022\021\n\tuser_name\030\020 \001(" +
-      "\t\022\025\n\rposition_name\030\021 \001(\t\022\034\n\024right_region" +
-      "_point_x\030\022 \001(\t\022\034\n\024right_region_point_y\030\023" +
-      " \001(\t2\366\006\n#InfraredCheckTempMeasureMaskSer" +
-      "vice\022\220\001\n\004List\022\031.data.medical.ListRequest" +
-      "\032\032.data.medical.ListResponse\"Q\202\323\344\223\002K\022I/v" +
-      "1/data/infrared_check_temp_measure_mask/" +
-      "check/{check_id}/user/{user_id}\022\274\001\n\006Crea" +
-      "te\022-.data.medical.TemperatureMeasurement" +
-      "ToolsItem\032-.data.medical.TemperatureMeas" +
-      "urementToolsItem\"T\202\323\344\223\002N\"I/v1/data/infra" +
-      "red_check_temp_measure_mask/check/{check" +
-      "_id}/user/{user_id}:\001*\022\306\001\n\006Update\022-.data" +
-      ".medical.TemperatureMeasurementToolsItem" +
-      "\032-.data.medical.TemperatureMeasurementTo" +
-      "olsItem\"^\202\323\344\223\002X\032S/v1/data/infrared_check" +
-      "_temp_measure_mask/check/{check_id}/user" +
-      "/{user_id}/item/{id}:\001*\022\232\001\n\006Delete\022\033.dat" +
-      "a.medical.DeleteRequest\032\026.google.protobu" +
-      "f.Empty\"[\202\323\344\223\002U*S/v1/data/infrared_check" +
-      "_temp_measure_mask/check/{check_id}/user" +
-      "/{user_id}/item/{id}\022\226\001\n\tDeleteAll\022\036.dat" +
-      "a.medical.DeleteAllRequest\032\026.google.prot" +
-      "obuf.Empty\"Q\202\323\344\223\002K*I/v1/data/infrared_ch" +
-      "eck_temp_measure_mask/check/{check_id}/u" +
-      "ser/{user_id}BZ\n\014data.medicalB\"TInfrared" +
-      "CheckTempMeasureMaskClassZ&gitlab.yzygs." +
-      "com/physician/idl/go/datab\006proto3"
+      "\003 \001(\t\022\025\n\rposition_name\030\004 \001(\t\"L\n\014ListResp" +
+      "onse\022<\n\005items\030\001 \003(\0132-.data.medical.Tempe" +
+      "ratureMeasurementToolsItem\">\n\rDeleteRequ" +
+      "est\022\n\n\002id\030\001 \001(\003\022\020\n\010check_id\030\002 \001(\t\022\017\n\007use" +
+      "r_id\030\003 \001(\t\"5\n\020DeleteAllRequest\022\020\n\010check_" +
+      "id\030\002 \001(\t\022\017\n\007user_id\030\003 \001(\t\"\267\003\n\037Temperatur" +
+      "eMeasurementToolsItem\022\n\n\002id\030\001 \001(\003\022\020\n\010che" +
+      "ck_id\030\002 \001(\t\022\017\n\007user_id\030\003 \001(\t\022\020\n\010position" +
+      "\030\004 \001(\t\022\023\n\013region_type\030\005 \001(\003\022\023\n\013region_na" +
+      "me\030\006 \001(\t\022\026\n\016region_point_x\030\007 \001(\t\022\026\n\016regi" +
+      "on_point_y\030\010 \001(\t\022\033\n\023region_point_radius\030" +
+      "\t \001(\t\022\033\n\023region_point_length\030\n \001(\t\022\016\n\006st" +
+      "atus\030\013 \001(\003\022\020\n\010temp_max\030\014 \001(\t\022\020\n\010temp_min" +
+      "\030\r \001(\t\022\020\n\010temp_avg\030\016 \001(\t\022\023\n\013update_time\030" +
+      "\017 \001(\t\022\021\n\tuser_name\030\020 \001(\t\022\025\n\rposition_nam" +
+      "e\030\021 \001(\t\022\034\n\024right_region_point_x\030\022 \001(\t\022\034\n" +
+      "\024right_region_point_y\030\023 \001(\t2\366\006\n#Infrared" +
+      "CheckTempMeasureMaskService\022\220\001\n\004List\022\031.d" +
+      "ata.medical.ListRequest\032\032.data.medical.L" +
+      "istResponse\"Q\202\323\344\223\002K\022I/v1/data/infrared_c" +
+      "heck_temp_measure_mask/check/{check_id}/" +
+      "user/{user_id}\022\274\001\n\006Create\022-.data.medical" +
+      ".TemperatureMeasurementToolsItem\032-.data." +
+      "medical.TemperatureMeasurementToolsItem\"" +
+      "T\202\323\344\223\002N\"I/v1/data/infrared_check_temp_me" +
+      "asure_mask/check/{check_id}/user/{user_i" +
+      "d}:\001*\022\306\001\n\006Update\022-.data.medical.Temperat" +
+      "ureMeasurementToolsItem\032-.data.medical.T" +
+      "emperatureMeasurementToolsItem\"^\202\323\344\223\002X\032S" +
+      "/v1/data/infrared_check_temp_measure_mas" +
+      "k/check/{check_id}/user/{user_id}/item/{" +
+      "id}:\001*\022\232\001\n\006Delete\022\033.data.medical.DeleteR" +
+      "equest\032\026.google.protobuf.Empty\"[\202\323\344\223\002U*S" +
+      "/v1/data/infrared_check_temp_measure_mas" +
+      "k/check/{check_id}/user/{user_id}/item/{" +
+      "id}\022\226\001\n\tDeleteAll\022\036.data.medical.DeleteA" +
+      "llRequest\032\026.google.protobuf.Empty\"Q\202\323\344\223\002" +
+      "K*I/v1/data/infrared_check_temp_measure_" +
+      "mask/check/{check_id}/user/{user_id}BZ\n\014" +
+      "data.medicalB\"TInfraredCheckTempMeasureM" +
+      "askClassZ&gitlab.yzygs.com/physician/idl" +
+      "/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6883,7 +7068,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
     internal_static_data_medical_ListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListRequest_descriptor,
-        new java.lang.String[] { "CheckId", "UserId", });
+        new java.lang.String[] { "CheckId", "UserId", "PositionName", });
     internal_static_data_medical_ListResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_data_medical_ListResponse_fieldAccessorTable = new
