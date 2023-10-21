@@ -261,8 +261,8 @@ type TemperatureMeasurementToolsItem struct {
 	Position          string `protobuf:"bytes,4,opt,name=position,proto3" json:"position,omitempty"`                                                 //体位
 	RegionType        int64  `protobuf:"varint,5,opt,name=region_type,json=regionType,proto3" json:"region_type,omitempty"`                          //区域类型 1 点 2 方形 3 圆形
 	RegionName        string `protobuf:"bytes,6,opt,name=region_name,json=regionName,proto3" json:"region_name,omitempty"`                           //区域名称
-	RegionPointX      string `protobuf:"bytes,7,opt,name=region_point_x,json=regionPointX,proto3" json:"region_point_x,omitempty"`                   //左下角区域点x坐标
-	RegionPointY      string `protobuf:"bytes,8,opt,name=region_point_y,json=regionPointY,proto3" json:"region_point_y,omitempty"`                   //左下角区域点y坐标
+	RegionPointX      string `protobuf:"bytes,7,opt,name=region_point_x,json=regionPointX,proto3" json:"region_point_x,omitempty"`                   //左上角区域点x坐标
+	RegionPointY      string `protobuf:"bytes,8,opt,name=region_point_y,json=regionPointY,proto3" json:"region_point_y,omitempty"`                   //左上角区域点y坐标
 	RegionPointRadius string `protobuf:"bytes,9,opt,name=region_point_radius,json=regionPointRadius,proto3" json:"region_point_radius,omitempty"`    //区域半径，用于圆形工具
 	RegionPointLength string `protobuf:"bytes,10,opt,name=region_point_length,json=regionPointLength,proto3" json:"region_point_length,omitempty"`   //区域长度，用于方形工具
 	Status            int64  `protobuf:"varint,11,opt,name=status,proto3" json:"status,omitempty"`                                                   //是否隐藏 1是 2否
