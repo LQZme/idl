@@ -7,12 +7,12 @@ option java_package = "infrared_v2_algorithm";
 option java_outer_classname = "InfraredV2AlgorithmClass";
 
 
-//message InfraredV2AlgorithmResponse {
-//  int64 code = 1;
-//  string msg = 2;
-//  string msgId = 3;
-//  AlgoRecordData data = 4;
-//}
+message InfraredV2AlgorithmResponse {
+  int64 code = 1;
+  string msg = 2;
+  string msgId = 3;
+  InfraredV2AlgorithmData data = 4;
+}
 
 message InfraredV2AlgorithmData {
   string request_id = 1;
@@ -25,6 +25,9 @@ message InfraredV2AlgorithmData {
   repeated PointArray point_array = 6;
   // 经络数组
   repeated JingluoArray jingluo_array = 7;
+  // 错误信息
+  string error = 8;
+
 }
 
 message InfraredV2AlgorithmResult {

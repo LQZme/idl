@@ -359,6 +359,9 @@ message InfraredFusionAlgorithmData {
   string check_id = 2;//检查记录ID
   string algo_version = 3;//算法版本
   InfraredFusionAlgorithmResult result = 4;//返回实体
+  // 错误信息
+  string error = 5;
+
 }
 
 message InfraredFusionAlgorithmResponse {
