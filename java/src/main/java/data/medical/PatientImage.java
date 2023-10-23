@@ -1624,7 +1624,7 @@ public final class PatientImage {
      *主键id
      * </pre>
      *
-     * <code>string check_id = 2;</code>
+     * <code>string check_id = 1;</code>
      * @return The checkId.
      */
     java.lang.String getCheckId();
@@ -1633,7 +1633,7 @@ public final class PatientImage {
      *主键id
      * </pre>
      *
-     * <code>string check_id = 2;</code>
+     * <code>string check_id = 1;</code>
      * @return The bytes for checkId.
      */
     com.google.protobuf.ByteString
@@ -1675,7 +1675,7 @@ public final class PatientImage {
               data.medical.PatientImage.GetTPatientImageRequest.class, data.medical.PatientImage.GetTPatientImageRequest.Builder.class);
     }
 
-    public static final int CHECK_ID_FIELD_NUMBER = 2;
+    public static final int CHECK_ID_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object checkId_ = "";
     /**
@@ -1683,7 +1683,7 @@ public final class PatientImage {
      *主键id
      * </pre>
      *
-     * <code>string check_id = 2;</code>
+     * <code>string check_id = 1;</code>
      * @return The checkId.
      */
     @java.lang.Override
@@ -1704,7 +1704,7 @@ public final class PatientImage {
      *主键id
      * </pre>
      *
-     * <code>string check_id = 2;</code>
+     * <code>string check_id = 1;</code>
      * @return The bytes for checkId.
      */
     @java.lang.Override
@@ -1737,7 +1737,7 @@ public final class PatientImage {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, checkId_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1749,7 +1749,7 @@ public final class PatientImage {
 
       size = 0;
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, checkId_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2026,11 +2026,11 @@ public final class PatientImage {
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 10: {
                 checkId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 18
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2054,7 +2054,7 @@ public final class PatientImage {
        *主键id
        * </pre>
        *
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 1;</code>
        * @return The checkId.
        */
       public java.lang.String getCheckId() {
@@ -2074,7 +2074,7 @@ public final class PatientImage {
        *主键id
        * </pre>
        *
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 1;</code>
        * @return The bytes for checkId.
        */
       public com.google.protobuf.ByteString
@@ -2095,7 +2095,7 @@ public final class PatientImage {
        *主键id
        * </pre>
        *
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 1;</code>
        * @param value The checkId to set.
        * @return This builder for chaining.
        */
@@ -2112,7 +2112,7 @@ public final class PatientImage {
        *主键id
        * </pre>
        *
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckId() {
@@ -2126,7 +2126,7 @@ public final class PatientImage {
        *主键id
        * </pre>
        *
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 1;</code>
        * @param value The bytes for checkId to set.
        * @return This builder for chaining.
        */
@@ -6421,7 +6421,7 @@ public final class PatientImage {
       "hardwareNum\030\003 \001(\t\022\024\n\014doctorMobile\030\004 \001(\t\022" +
       "\020\n\010dataJson\030\005 \001(\t\022\022\n\ncreateTime\030\006 \001(\t\022\020\n" +
       "\010check_id\030\007 \001(\t\"+\n\027GetTPatientImageReque" +
-      "st\022\020\n\010check_id\030\002 \001(\t\")\n\026patientImageSubR" +
+      "st\022\020\n\010check_id\030\001 \001(\t\")\n\026patientImageSubR" +
       "equest\022\017\n\007thirdId\030\001 \001(\t\"\'\n\027patientImageS" +
       "ubResponse\022\014\n\004data\030\001 \001(\t\"-\n\033CreateTPatie" +
       "ntImageResponse\022\016\n\006result\030\001 \001(\005\"\251\001\n\031Quer" +
