@@ -11,7 +11,7 @@ service InfraredCheckService {
   // 查询红外检查影像数据
   rpc GetTInfraredCheck(GetTInfraredCheckRequest) returns (ListInfraredCheckResponse) {
     option (google.api.http) = {
-      get: "/v1/infrared/check"
+      get: "/v1/infrared/check/{checkId}"
     };
   };
   // 创建红外检查数据
