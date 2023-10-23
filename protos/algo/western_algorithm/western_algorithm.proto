@@ -40,6 +40,9 @@ message Data {
   repeated CheckListItem checkList = 4;//检查项目集合
   repeated PositiveListItem positiveList = 5;//阳性结果集合
   repeated SubHealthListItem subHealthList = 6;//亚健康状态集合
+  // 错误信息
+  string error = 7;
+
 }
 
 //西医算法

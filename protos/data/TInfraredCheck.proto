@@ -11,7 +11,7 @@ service InfraredCheckService {
   // 查询红外检查影像数据
   rpc GetTInfraredCheck(GetTInfraredCheckRequest) returns (ListInfraredCheckResponse) {
     option (google.api.http) = {
-      get: "/v1/infrared/check/{checkId}"
+      get: "/v1/infrared/check"
     };
   };
   // 创建红外检查数据
@@ -164,13 +164,13 @@ message InfraredCheckResponse {
   repeated EnvironParamRequest environParams = 14;
 
   //温度最大值
-  optional float temMax = 16;
+  optional float temMax = 15;
   //温度最小值
-  optional float temMin = 17;
+  optional float temMin = 16;
   // 灰度最大值
-  optional int32 grayMax = 18;
+  optional int32 grayMax = 17;
   //灰度最小值
-  optional int32 grayMin = 19;
+  optional int32 grayMin = 18;
 }
 
 message ListInfraredCheckResponse {

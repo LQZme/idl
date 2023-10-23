@@ -17,6 +17,35 @@
   ],
   "paths": {
     "/v1/infrared/check": {
+      "get": {
+        "summary": "查询红外检查影像数据",
+        "operationId": "InfraredCheckService_GetTInfraredCheck",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalListInfraredCheckResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "checkId",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "InfraredCheckService"
+        ]
+      },
       "post": {
         "summary": "创建红外检查数据",
         "operationId": "InfraredCheckService_CreateTInfraredCheck",
@@ -75,37 +104,6 @@
             "schema": {
               "$ref": "#/definitions/medicalInfraredCheckFinishRequest"
             }
-          }
-        ],
-        "tags": [
-          "InfraredCheckService"
-        ]
-      }
-    },
-    "/v1/infrared/check/{checkId}": {
-      "get": {
-        "summary": "查询红外检查影像数据",
-        "operationId": "InfraredCheckService_GetTInfraredCheck",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/medicalListInfraredCheckResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "checkId",
-            "in": "path",
-            "required": true,
-            "type": "string"
           }
         ],
         "tags": [

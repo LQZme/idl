@@ -59435,6 +59435,26 @@ public final class InfraredFusionAlgorithmClass {
      * <code>.infrared_fusion_algorithm.InfraredFusionAlgorithmResult result = 4;</code>
      */
     infrared_fusion_algorithm.InfraredFusionAlgorithmClass.InfraredFusionAlgorithmResultOrBuilder getResultOrBuilder();
+
+    /**
+     * <pre>
+     * 错误信息
+     * </pre>
+     *
+     * <code>string error = 5;</code>
+     * @return The error.
+     */
+    java.lang.String getError();
+    /**
+     * <pre>
+     * 错误信息
+     * </pre>
+     *
+     * <code>string error = 5;</code>
+     * @return The bytes for error.
+     */
+    com.google.protobuf.ByteString
+        getErrorBytes();
   }
   /**
    * Protobuf type {@code infrared_fusion_algorithm.InfraredFusionAlgorithmData}
@@ -59452,6 +59472,7 @@ public final class InfraredFusionAlgorithmClass {
       requestId_ = "";
       checkId_ = "";
       algoVersion_ = "";
+      error_ = "";
     }
 
     @java.lang.Override
@@ -59653,6 +59674,53 @@ public final class InfraredFusionAlgorithmClass {
       return result_ == null ? infrared_fusion_algorithm.InfraredFusionAlgorithmClass.InfraredFusionAlgorithmResult.getDefaultInstance() : result_;
     }
 
+    public static final int ERROR_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object error_ = "";
+    /**
+     * <pre>
+     * 错误信息
+     * </pre>
+     *
+     * <code>string error = 5;</code>
+     * @return The error.
+     */
+    @java.lang.Override
+    public java.lang.String getError() {
+      java.lang.Object ref = error_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        error_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 错误信息
+     * </pre>
+     *
+     * <code>string error = 5;</code>
+     * @return The bytes for error.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getErrorBytes() {
+      java.lang.Object ref = error_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        error_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -59679,6 +59747,9 @@ public final class InfraredFusionAlgorithmClass {
       if (result_ != null) {
         output.writeMessage(4, getResult());
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(error_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, error_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -59700,6 +59771,9 @@ public final class InfraredFusionAlgorithmClass {
       if (result_ != null) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, getResult());
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(error_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, error_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -59727,6 +59801,8 @@ public final class InfraredFusionAlgorithmClass {
         if (!getResult()
             .equals(other.getResult())) return false;
       }
+      if (!getError()
+          .equals(other.getError())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -59748,6 +59824,8 @@ public final class InfraredFusionAlgorithmClass {
         hash = (37 * hash) + RESULT_FIELD_NUMBER;
         hash = (53 * hash) + getResult().hashCode();
       }
+      hash = (37 * hash) + ERROR_FIELD_NUMBER;
+      hash = (53 * hash) + getError().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -59887,6 +59965,7 @@ public final class InfraredFusionAlgorithmClass {
           resultBuilder_.dispose();
           resultBuilder_ = null;
         }
+        error_ = "";
         return this;
       }
 
@@ -59933,6 +60012,9 @@ public final class InfraredFusionAlgorithmClass {
           result.result_ = resultBuilder_ == null
               ? result_
               : resultBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.error_ = error_;
         }
       }
 
@@ -59998,6 +60080,11 @@ public final class InfraredFusionAlgorithmClass {
         if (other.hasResult()) {
           mergeResult(other.getResult());
         }
+        if (!other.getError().isEmpty()) {
+          error_ = other.error_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -60046,6 +60133,11 @@ public final class InfraredFusionAlgorithmClass {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
+              case 42: {
+                error_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -60492,6 +60584,98 @@ public final class InfraredFusionAlgorithmClass {
           result_ = null;
         }
         return resultBuilder_;
+      }
+
+      private java.lang.Object error_ = "";
+      /**
+       * <pre>
+       * 错误信息
+       * </pre>
+       *
+       * <code>string error = 5;</code>
+       * @return The error.
+       */
+      public java.lang.String getError() {
+        java.lang.Object ref = error_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          error_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 错误信息
+       * </pre>
+       *
+       * <code>string error = 5;</code>
+       * @return The bytes for error.
+       */
+      public com.google.protobuf.ByteString
+          getErrorBytes() {
+        java.lang.Object ref = error_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          error_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 错误信息
+       * </pre>
+       *
+       * <code>string error = 5;</code>
+       * @param value The error to set.
+       * @return This builder for chaining.
+       */
+      public Builder setError(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        error_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 错误信息
+       * </pre>
+       *
+       * <code>string error = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearError() {
+        error_ = getDefaultInstance().getError();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 错误信息
+       * </pre>
+       *
+       * <code>string error = 5;</code>
+       * @param value The bytes for error to set.
+       * @return This builder for chaining.
+       */
+      public Builder setErrorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        error_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -62023,18 +62207,18 @@ public final class InfraredFusionAlgorithmClass {
       "abnormalArea\030\025 \001(\0132\'.infrared_fusion_alg" +
       "orithm.Abnormalarea\022E\n\020algoExternalPlan\030" +
       "\026 \001(\0132+.infrared_fusion_algorithm.Algoex" +
-      "ternalplan\"\243\001\n\033InfraredFusionAlgorithmDa" +
+      "ternalplan\"\262\001\n\033InfraredFusionAlgorithmDa" +
       "ta\022\022\n\nrequest_id\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t" +
       "\022\024\n\014algo_version\030\003 \001(\t\022H\n\006result\030\004 \001(\01328" +
       ".infrared_fusion_algorithm.InfraredFusio" +
-      "nAlgorithmResult\"\221\001\n\037InfraredFusionAlgor" +
-      "ithmResponse\022\014\n\004code\030\001 \001(\003\022\013\n\003msg\030\002 \001(\t\022" +
-      "\r\n\005msgId\030\003 \001(\t\022D\n\004data\030\004 \001(\01326.infrared_" +
-      "fusion_algorithm.InfraredFusionAlgorithm" +
-      "DataB{\n\031infrared_fusion_algorithmB\034Infra" +
-      "redFusionAlgorithmClassZ@gitlab.yzygs.co" +
-      "m/physician/idl/go/algo/infrared_fusion_" +
-      "algorithmb\006proto3"
+      "nAlgorithmResult\022\r\n\005error\030\005 \001(\t\"\221\001\n\037Infr" +
+      "aredFusionAlgorithmResponse\022\014\n\004code\030\001 \001(" +
+      "\003\022\013\n\003msg\030\002 \001(\t\022\r\n\005msgId\030\003 \001(\t\022D\n\004data\030\004 " +
+      "\001(\01326.infrared_fusion_algorithm.Infrared" +
+      "FusionAlgorithmDataB{\n\031infrared_fusion_a" +
+      "lgorithmB\034InfraredFusionAlgorithmClassZ@" +
+      "gitlab.yzygs.com/physician/idl/go/algo/i" +
+      "nfrared_fusion_algorithmb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -62249,7 +62433,7 @@ public final class InfraredFusionAlgorithmClass {
     internal_static_infrared_fusion_algorithm_InfraredFusionAlgorithmData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_infrared_fusion_algorithm_InfraredFusionAlgorithmData_descriptor,
-        new java.lang.String[] { "RequestId", "CheckId", "AlgoVersion", "Result", });
+        new java.lang.String[] { "RequestId", "CheckId", "AlgoVersion", "Result", "Error", });
     internal_static_infrared_fusion_algorithm_InfraredFusionAlgorithmResponse_descriptor =
       getDescriptor().getMessageTypes().get(35);
     internal_static_infrared_fusion_algorithm_InfraredFusionAlgorithmResponse_fieldAccessorTable = new
