@@ -59,8 +59,8 @@ message InfraredMedicalReport{
   int64 patient_sex = 12;//患者性别
 
   //病理生理状态检查与提示
-  western_algorithm.CheckListItem check_list = 13;//检查所见
-  western_algorithm.PositiveListItem positive_list = 14;//结果提示
+  repeated western_algorithm.CheckListItem check_list = 13;//检查所见
+  repeated western_algorithm.PositiveListItem positive_list = 14;//结果提示
 
   //中医脏腑经络分区温度
   repeated infrared_v2_algorithm.HbTemps hb_temps = 15;//脏腑区域温度数组
