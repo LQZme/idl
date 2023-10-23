@@ -12,7 +12,7 @@ service PatientImageService {
   //通过主键id三方舌面仪算法结果数据
   rpc GetTPatientImage(GetTPatientImageRequest) returns (TPatientImage) {
     option (google.api.http) = {
-      get: "/v1/patient/image/{id}/{check_id}"
+      get: "/v1/patient/image/{check_id}"
     };
   };
   //添加三方舌面仪算法结果数据
@@ -53,7 +53,6 @@ message TPatientImage {
 
 message GetTPatientImageRequest {
   //主键id
-  int64 id = 1;
   string check_id = 2;
 }
 
