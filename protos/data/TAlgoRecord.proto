@@ -52,12 +52,10 @@ message AlgoReceiveFinishResponse {
 message TAlgoRecord {
   //主键id
   int64 id = 1;
-  // 算法id
-  int64 algo_id = 2;
   // 检查id
-  string checkId = 3;
+  string checkId = 2;
   // 响应参数
-  string responseParam = 4;
+  string responseParam = 3;
 }
 
 
