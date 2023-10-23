@@ -269,8 +269,6 @@ func (m *TAlgoRecord) validate(all bool) error {
 
 	// no validation rules for Id
 
-	// no validation rules for AlgoId
-
 	// no validation rules for CheckId
 
 	// no validation rules for ResponseParam

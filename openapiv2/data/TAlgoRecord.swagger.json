@@ -250,11 +250,6 @@
           "format": "int64",
           "title": "主键id"
         },
-        "algo_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "算法id"
-        },
         "checkId": {
           "type": "string",
           "title": "检查id"
