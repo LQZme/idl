@@ -6396,6 +6396,45 @@
 				]
 			}
 		},
+		"/v1/patient/image/{id}/{check_id}": {
+			"get": {
+				"operationId": "PatientImageService_GetTPatientImage",
+				"parameters": [
+					{
+						"description": "主键id",
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "path",
+						"name": "check_id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalTPatientImage"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "通过主键id三方舌面仪算法结果数据",
+				"tags": [
+					"PatientImageService"
+				]
+			}
+		},
 		"/v1/patient/list": {
 			"get": {
 				"operationId": "PatientService_PatientList",

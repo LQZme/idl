@@ -6488,22 +6488,22 @@ public final class PatientImage {
       "\001(\t\022\017\n\007endTime\030\006 \001(\t\022\017\n\007pageNum\030\007 \001(\005\022\020\n" +
       "\010pageSize\030\010 \001(\005\"U\n\030ListPatientImageRespo" +
       "nse\022*\n\005items\030\001 \003(\0132\033.data.medical.TPatie" +
-      "ntImage\022\r\n\005count\030\002 \001(\0032\377\003\n\023PatientImageS" +
-      "ervice\022v\n\020GetTPatientImage\022%.data.medica" +
-      "l.GetTPatientImageRequest\032\033.data.medical" +
-      ".TPatientImage\"\036\202\323\344\223\002\030\022\026/v1/patient/imag" +
-      "e/{id}\022\200\001\n\023CreateTPatientImage\022\033.data.me" +
-      "dical.TPatientImage\032).data.medical.Creat" +
-      "eTPatientImageResponse\"!\202\323\344\223\002\033\"\026/v1/pati" +
-      "ent/image/info:\001*\022\210\001\n\022QueryTPatientImage" +
-      "\022\'.data.medical.QueryTPatientImageReques" +
-      "t\032&.data.medical.ListPatientImageRespons" +
-      "e\"!\202\323\344\223\002\033\"\026/v1/patient/image/list:\001*\022b\n\017" +
-      "subPatientImage\022$.data.medical.patientIm" +
-      "ageSubRequest\032%.data.medical.patientImag" +
-      "eSubResponse\"\0000\001BD\n\014data.medicalB\014Patien" +
-      "tImageZ&gitlab.yzygs.com/physician/idl/g" +
-      "o/datab\006proto3"
+      "ntImage\022\r\n\005count\030\002 \001(\0032\213\004\n\023PatientImageS" +
+      "ervice\022\201\001\n\020GetTPatientImage\022%.data.medic" +
+      "al.GetTPatientImageRequest\032\033.data.medica" +
+      "l.TPatientImage\")\202\323\344\223\002#\022!/v1/patient/ima" +
+      "ge/{id}/{check_id}\022\200\001\n\023CreateTPatientIma" +
+      "ge\022\033.data.medical.TPatientImage\032).data.m" +
+      "edical.CreateTPatientImageResponse\"!\202\323\344\223" +
+      "\002\033\"\026/v1/patient/image/info:\001*\022\210\001\n\022QueryT" +
+      "PatientImage\022\'.data.medical.QueryTPatien" +
+      "tImageRequest\032&.data.medical.ListPatient" +
+      "ImageResponse\"!\202\323\344\223\002\033\"\026/v1/patient/image" +
+      "/list:\001*\022b\n\017subPatientImage\022$.data.medic" +
+      "al.patientImageSubRequest\032%.data.medical" +
+      ".patientImageSubResponse\"\0000\001BD\n\014data.med" +
+      "icalB\014PatientImageZ&gitlab.yzygs.com/phy" +
+      "sician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
