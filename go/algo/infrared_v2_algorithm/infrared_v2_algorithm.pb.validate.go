@@ -35,6 +35,144 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on InfraredV2AlgorithmResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *InfraredV2AlgorithmResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on InfraredV2AlgorithmResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// InfraredV2AlgorithmResponseMultiError, or nil if none found.
+func (m *InfraredV2AlgorithmResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *InfraredV2AlgorithmResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Code
+
+	// no validation rules for Msg
+
+	// no validation rules for MsgId
+
+	if all {
+		switch v := interface{}(m.GetData()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, InfraredV2AlgorithmResponseValidationError{
+					field:  "Data",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, InfraredV2AlgorithmResponseValidationError{
+					field:  "Data",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetData()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return InfraredV2AlgorithmResponseValidationError{
+				field:  "Data",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if len(errors) > 0 {
+		return InfraredV2AlgorithmResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// InfraredV2AlgorithmResponseMultiError is an error wrapping multiple
+// validation errors returned by InfraredV2AlgorithmResponse.ValidateAll() if
+// the designated constraints aren't met.
+type InfraredV2AlgorithmResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m InfraredV2AlgorithmResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m InfraredV2AlgorithmResponseMultiError) AllErrors() []error { return m }
+
+// InfraredV2AlgorithmResponseValidationError is the validation error returned
+// by InfraredV2AlgorithmResponse.Validate if the designated constraints
+// aren't met.
+type InfraredV2AlgorithmResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e InfraredV2AlgorithmResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e InfraredV2AlgorithmResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e InfraredV2AlgorithmResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e InfraredV2AlgorithmResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e InfraredV2AlgorithmResponseValidationError) ErrorName() string {
+	return "InfraredV2AlgorithmResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e InfraredV2AlgorithmResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sInfraredV2AlgorithmResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = InfraredV2AlgorithmResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = InfraredV2AlgorithmResponseValidationError{}
+
 // Validate checks the field values on InfraredV2AlgorithmData with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -193,6 +331,8 @@ func (m *InfraredV2AlgorithmData) validate(all bool) error {
 		}
 
 	}
+
+	// no validation rules for Error
 
 	if len(errors) > 0 {
 		return InfraredV2AlgorithmDataMultiError(errors)

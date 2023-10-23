@@ -494,6 +494,8 @@ func (m *Data) validate(all bool) error {
 
 	}
 
+	// no validation rules for Error
+
 	if len(errors) > 0 {
 		return DataMultiError(errors)
 	}

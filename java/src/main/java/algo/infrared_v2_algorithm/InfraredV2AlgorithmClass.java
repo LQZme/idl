@@ -14,6 +14,975 @@ public final class InfraredV2AlgorithmClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface InfraredV2AlgorithmResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.InfraredV2AlgorithmResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 code = 1;</code>
+     * @return The code.
+     */
+    long getCode();
+
+    /**
+     * <code>string msg = 2;</code>
+     * @return The msg.
+     */
+    java.lang.String getMsg();
+    /**
+     * <code>string msg = 2;</code>
+     * @return The bytes for msg.
+     */
+    com.google.protobuf.ByteString
+        getMsgBytes();
+
+    /**
+     * <code>string msgId = 3;</code>
+     * @return The msgId.
+     */
+    java.lang.String getMsgId();
+    /**
+     * <code>string msgId = 3;</code>
+     * @return The bytes for msgId.
+     */
+    com.google.protobuf.ByteString
+        getMsgIdBytes();
+
+    /**
+     * <code>.infrared_v2_algorithm.InfraredV2AlgorithmData data = 4;</code>
+     * @return Whether the data field is set.
+     */
+    boolean hasData();
+    /**
+     * <code>.infrared_v2_algorithm.InfraredV2AlgorithmData data = 4;</code>
+     * @return The data.
+     */
+    infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData getData();
+    /**
+     * <code>.infrared_v2_algorithm.InfraredV2AlgorithmData data = 4;</code>
+     */
+    infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmDataOrBuilder getDataOrBuilder();
+  }
+  /**
+   * Protobuf type {@code infrared_v2_algorithm.InfraredV2AlgorithmResponse}
+   */
+  public static final class InfraredV2AlgorithmResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.InfraredV2AlgorithmResponse)
+      InfraredV2AlgorithmResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use InfraredV2AlgorithmResponse.newBuilder() to construct.
+    private InfraredV2AlgorithmResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private InfraredV2AlgorithmResponse() {
+      msg_ = "";
+      msgId_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new InfraredV2AlgorithmResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return infrared_v2_algorithm.InfraredV2AlgorithmClass.internal_static_infrared_v2_algorithm_InfraredV2AlgorithmResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return infrared_v2_algorithm.InfraredV2AlgorithmClass.internal_static_infrared_v2_algorithm_InfraredV2AlgorithmResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse.class, infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse.Builder.class);
+    }
+
+    public static final int CODE_FIELD_NUMBER = 1;
+    private long code_ = 0L;
+    /**
+     * <code>int64 code = 1;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public long getCode() {
+      return code_;
+    }
+
+    public static final int MSG_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object msg_ = "";
+    /**
+     * <code>string msg = 2;</code>
+     * @return The msg.
+     */
+    @java.lang.Override
+    public java.lang.String getMsg() {
+      java.lang.Object ref = msg_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        msg_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string msg = 2;</code>
+     * @return The bytes for msg.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMsgBytes() {
+      java.lang.Object ref = msg_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        msg_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MSGID_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object msgId_ = "";
+    /**
+     * <code>string msgId = 3;</code>
+     * @return The msgId.
+     */
+    @java.lang.Override
+    public java.lang.String getMsgId() {
+      java.lang.Object ref = msgId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        msgId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string msgId = 3;</code>
+     * @return The bytes for msgId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMsgIdBytes() {
+      java.lang.Object ref = msgId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        msgId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DATA_FIELD_NUMBER = 4;
+    private infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData data_;
+    /**
+     * <code>.infrared_v2_algorithm.InfraredV2AlgorithmData data = 4;</code>
+     * @return Whether the data field is set.
+     */
+    @java.lang.Override
+    public boolean hasData() {
+      return data_ != null;
+    }
+    /**
+     * <code>.infrared_v2_algorithm.InfraredV2AlgorithmData data = 4;</code>
+     * @return The data.
+     */
+    @java.lang.Override
+    public infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData getData() {
+      return data_ == null ? infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData.getDefaultInstance() : data_;
+    }
+    /**
+     * <code>.infrared_v2_algorithm.InfraredV2AlgorithmData data = 4;</code>
+     */
+    @java.lang.Override
+    public infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmDataOrBuilder getDataOrBuilder() {
+      return data_ == null ? infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData.getDefaultInstance() : data_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (code_ != 0L) {
+        output.writeInt64(1, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(msg_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, msg_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(msgId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, msgId_);
+      }
+      if (data_ != null) {
+        output.writeMessage(4, getData());
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (code_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(msg_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, msg_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(msgId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, msgId_);
+      }
+      if (data_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, getData());
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse)) {
+        return super.equals(obj);
+      }
+      infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse other = (infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse) obj;
+
+      if (getCode()
+          != other.getCode()) return false;
+      if (!getMsg()
+          .equals(other.getMsg())) return false;
+      if (!getMsgId()
+          .equals(other.getMsgId())) return false;
+      if (hasData() != other.hasData()) return false;
+      if (hasData()) {
+        if (!getData()
+            .equals(other.getData())) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getCode());
+      hash = (37 * hash) + MSG_FIELD_NUMBER;
+      hash = (53 * hash) + getMsg().hashCode();
+      hash = (37 * hash) + MSGID_FIELD_NUMBER;
+      hash = (53 * hash) + getMsgId().hashCode();
+      if (hasData()) {
+        hash = (37 * hash) + DATA_FIELD_NUMBER;
+        hash = (53 * hash) + getData().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code infrared_v2_algorithm.InfraredV2AlgorithmResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.InfraredV2AlgorithmResponse)
+        infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return infrared_v2_algorithm.InfraredV2AlgorithmClass.internal_static_infrared_v2_algorithm_InfraredV2AlgorithmResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return infrared_v2_algorithm.InfraredV2AlgorithmClass.internal_static_infrared_v2_algorithm_InfraredV2AlgorithmResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse.class, infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse.Builder.class);
+      }
+
+      // Construct using infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        code_ = 0L;
+        msg_ = "";
+        msgId_ = "";
+        data_ = null;
+        if (dataBuilder_ != null) {
+          dataBuilder_.dispose();
+          dataBuilder_ = null;
+        }
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return infrared_v2_algorithm.InfraredV2AlgorithmClass.internal_static_infrared_v2_algorithm_InfraredV2AlgorithmResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse getDefaultInstanceForType() {
+        return infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse build() {
+        infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse buildPartial() {
+        infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse result = new infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.msg_ = msg_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.msgId_ = msgId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.data_ = dataBuilder_ == null
+              ? data_
+              : dataBuilder_.build();
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse) {
+          return mergeFrom((infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse other) {
+        if (other == infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse.getDefaultInstance()) return this;
+        if (other.getCode() != 0L) {
+          setCode(other.getCode());
+        }
+        if (!other.getMsg().isEmpty()) {
+          msg_ = other.msg_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getMsgId().isEmpty()) {
+          msgId_ = other.msgId_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (other.hasData()) {
+          mergeData(other.getData());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                code_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                msg_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                msgId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                input.readMessage(
+                    getDataFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long code_ ;
+      /**
+       * <code>int64 code = 1;</code>
+       * @return The code.
+       */
+      @java.lang.Override
+      public long getCode() {
+        return code_;
+      }
+      /**
+       * <code>int64 code = 1;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(long value) {
+
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        code_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object msg_ = "";
+      /**
+       * <code>string msg = 2;</code>
+       * @return The msg.
+       */
+      public java.lang.String getMsg() {
+        java.lang.Object ref = msg_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          msg_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string msg = 2;</code>
+       * @return The bytes for msg.
+       */
+      public com.google.protobuf.ByteString
+          getMsgBytes() {
+        java.lang.Object ref = msg_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          msg_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string msg = 2;</code>
+       * @param value The msg to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMsg(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        msg_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string msg = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMsg() {
+        msg_ = getDefaultInstance().getMsg();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string msg = 2;</code>
+       * @param value The bytes for msg to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMsgBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        msg_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object msgId_ = "";
+      /**
+       * <code>string msgId = 3;</code>
+       * @return The msgId.
+       */
+      public java.lang.String getMsgId() {
+        java.lang.Object ref = msgId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          msgId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string msgId = 3;</code>
+       * @return The bytes for msgId.
+       */
+      public com.google.protobuf.ByteString
+          getMsgIdBytes() {
+        java.lang.Object ref = msgId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          msgId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string msgId = 3;</code>
+       * @param value The msgId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMsgId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        msgId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string msgId = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMsgId() {
+        msgId_ = getDefaultInstance().getMsgId();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string msgId = 3;</code>
+       * @param value The bytes for msgId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMsgIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        msgId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData data_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData, infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmDataOrBuilder> dataBuilder_;
+      /**
+       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmData data = 4;</code>
+       * @return Whether the data field is set.
+       */
+      public boolean hasData() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmData data = 4;</code>
+       * @return The data.
+       */
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData getData() {
+        if (dataBuilder_ == null) {
+          return data_ == null ? infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData.getDefaultInstance() : data_;
+        } else {
+          return dataBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmData data = 4;</code>
+       */
+      public Builder setData(infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData value) {
+        if (dataBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          data_ = value;
+        } else {
+          dataBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmData data = 4;</code>
+       */
+      public Builder setData(
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData.Builder builderForValue) {
+        if (dataBuilder_ == null) {
+          data_ = builderForValue.build();
+        } else {
+          dataBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmData data = 4;</code>
+       */
+      public Builder mergeData(infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData value) {
+        if (dataBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            data_ != null &&
+            data_ != infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData.getDefaultInstance()) {
+            getDataBuilder().mergeFrom(value);
+          } else {
+            data_ = value;
+          }
+        } else {
+          dataBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmData data = 4;</code>
+       */
+      public Builder clearData() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        data_ = null;
+        if (dataBuilder_ != null) {
+          dataBuilder_.dispose();
+          dataBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmData data = 4;</code>
+       */
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData.Builder getDataBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return getDataFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmData data = 4;</code>
+       */
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmDataOrBuilder getDataOrBuilder() {
+        if (dataBuilder_ != null) {
+          return dataBuilder_.getMessageOrBuilder();
+        } else {
+          return data_ == null ?
+              infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData.getDefaultInstance() : data_;
+        }
+      }
+      /**
+       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmData data = 4;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData, infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmDataOrBuilder> 
+          getDataFieldBuilder() {
+        if (dataBuilder_ == null) {
+          dataBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData, infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmDataOrBuilder>(
+                  getData(),
+                  getParentForChildren(),
+                  isClean());
+          data_ = null;
+        }
+        return dataBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.InfraredV2AlgorithmResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.InfraredV2AlgorithmResponse)
+    private static final infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse();
+    }
+
+    public static infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<InfraredV2AlgorithmResponse>
+        PARSER = new com.google.protobuf.AbstractParser<InfraredV2AlgorithmResponse>() {
+      @java.lang.Override
+      public InfraredV2AlgorithmResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<InfraredV2AlgorithmResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<InfraredV2AlgorithmResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface InfraredV2AlgorithmDataOrBuilder extends
       // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.InfraredV2AlgorithmData)
       com.google.protobuf.MessageOrBuilder {
@@ -200,6 +1169,26 @@ public final class InfraredV2AlgorithmClass {
      */
     infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArrayOrBuilder getJingluoArrayOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     * 错误信息
+     * </pre>
+     *
+     * <code>string error = 8;</code>
+     * @return The error.
+     */
+    java.lang.String getError();
+    /**
+     * <pre>
+     * 错误信息
+     * </pre>
+     *
+     * <code>string error = 8;</code>
+     * @return The bytes for error.
+     */
+    com.google.protobuf.ByteString
+        getErrorBytes();
   }
   /**
    * Protobuf type {@code infrared_v2_algorithm.InfraredV2AlgorithmData}
@@ -220,6 +1209,7 @@ public final class InfraredV2AlgorithmClass {
       maskArray_ = java.util.Collections.emptyList();
       pointArray_ = java.util.Collections.emptyList();
       jingluoArray_ = java.util.Collections.emptyList();
+      error_ = "";
     }
 
     @java.lang.Override
@@ -568,6 +1558,53 @@ public final class InfraredV2AlgorithmClass {
       return jingluoArray_.get(index);
     }
 
+    public static final int ERROR_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object error_ = "";
+    /**
+     * <pre>
+     * 错误信息
+     * </pre>
+     *
+     * <code>string error = 8;</code>
+     * @return The error.
+     */
+    @java.lang.Override
+    public java.lang.String getError() {
+      java.lang.Object ref = error_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        error_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 错误信息
+     * </pre>
+     *
+     * <code>string error = 8;</code>
+     * @return The bytes for error.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getErrorBytes() {
+      java.lang.Object ref = error_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        error_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -603,6 +1640,9 @@ public final class InfraredV2AlgorithmClass {
       for (int i = 0; i < jingluoArray_.size(); i++) {
         output.writeMessage(7, jingluoArray_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(error_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, error_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -637,6 +1677,9 @@ public final class InfraredV2AlgorithmClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(7, jingluoArray_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(error_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, error_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -669,6 +1712,8 @@ public final class InfraredV2AlgorithmClass {
           .equals(other.getPointArrayList())) return false;
       if (!getJingluoArrayList()
           .equals(other.getJingluoArrayList())) return false;
+      if (!getError()
+          .equals(other.getError())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -702,6 +1747,8 @@ public final class InfraredV2AlgorithmClass {
         hash = (37 * hash) + JINGLUO_ARRAY_FIELD_NUMBER;
         hash = (53 * hash) + getJingluoArrayList().hashCode();
       }
+      hash = (37 * hash) + ERROR_FIELD_NUMBER;
+      hash = (53 * hash) + getError().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -862,6 +1909,7 @@ public final class InfraredV2AlgorithmClass {
           jingluoArrayBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000040);
+        error_ = "";
         return this;
       }
 
@@ -939,6 +1987,9 @@ public final class InfraredV2AlgorithmClass {
           result.result_ = resultBuilder_ == null
               ? result_
               : resultBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.error_ = error_;
         }
       }
 
@@ -1082,6 +2133,11 @@ public final class InfraredV2AlgorithmClass {
             }
           }
         }
+        if (!other.getError().isEmpty()) {
+          error_ = other.error_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1169,6 +2225,11 @@ public final class InfraredV2AlgorithmClass {
                 }
                 break;
               } // case 58
+              case 66: {
+                error_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2455,6 +3516,98 @@ public final class InfraredV2AlgorithmClass {
           jingluoArray_ = null;
         }
         return jingluoArrayBuilder_;
+      }
+
+      private java.lang.Object error_ = "";
+      /**
+       * <pre>
+       * 错误信息
+       * </pre>
+       *
+       * <code>string error = 8;</code>
+       * @return The error.
+       */
+      public java.lang.String getError() {
+        java.lang.Object ref = error_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          error_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 错误信息
+       * </pre>
+       *
+       * <code>string error = 8;</code>
+       * @return The bytes for error.
+       */
+      public com.google.protobuf.ByteString
+          getErrorBytes() {
+        java.lang.Object ref = error_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          error_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 错误信息
+       * </pre>
+       *
+       * <code>string error = 8;</code>
+       * @param value The error to set.
+       * @return This builder for chaining.
+       */
+      public Builder setError(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        error_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 错误信息
+       * </pre>
+       *
+       * <code>string error = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearError() {
+        error_ = getDefaultInstance().getError();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 错误信息
+       * </pre>
+       *
+       * <code>string error = 8;</code>
+       * @param value The bytes for error to set.
+       * @return This builder for chaining.
+       */
+      public Builder setErrorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        error_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -16909,6 +18062,11 @@ public final class InfraredV2AlgorithmClass {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_infrared_v2_algorithm_InfraredV2AlgorithmResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_infrared_v2_algorithm_InfraredV2AlgorithmResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_infrared_v2_algorithm_InfraredV2AlgorithmData_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -16984,134 +18142,144 @@ public final class InfraredV2AlgorithmClass {
     java.lang.String[] descriptorData = {
       "\n6algo/infrared_v2_algorithm/infrared_v2" +
       "_algorithm.proto\022\025infrared_v2_algorithm\"" +
-      "\301\002\n\027InfraredV2AlgorithmData\022\022\n\nrequest_i" +
-      "d\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\024\n\014algo_versio" +
-      "n\030\003 \001(\t\022@\n\006result\030\004 \001(\01320.infrared_v2_al" +
-      "gorithm.InfraredV2AlgorithmResult\0224\n\nmas" +
-      "k_array\030\005 \003(\0132 .infrared_v2_algorithm.Ma" +
-      "skArray\0226\n\013point_array\030\006 \003(\0132!.infrared_" +
-      "v2_algorithm.PointArray\022:\n\rjingluo_array" +
-      "\030\007 \003(\0132#.infrared_v2_algorithm.JingluoAr" +
-      "ray\"\203\002\n\031InfraredV2AlgorithmResult\0229\n\014con" +
-      "stitution\030\001 \003(\0132#.infrared_v2_algorithm." +
-      "Constitution\0221\n\010syndrome\030\002 \003(\0132\037.infrare" +
-      "d_v2_algorithm.Syndrome\022\027\n\017syndrome_stat" +
-      "us\030\003 \003(\t\022\027\n\017yin_yang_status\030\004 \003(\t\022\024\n\014sta" +
-      "tus_score\030\005 \001(\001\0220\n\010hb_temps\030\006 \003(\0132\036.infr" +
-      "ared_v2_algorithm.HbTemps\"<\n\014Constitutio" +
-      "n\022\014\n\004name\030\001 \001(\t\022\017\n\007GB_code\030\002 \001(\t\022\r\n\005scor" +
-      "e\030\003 \001(\001\"z\n\010Syndrome\022\014\n\004name\030\001 \001(\t\022\017\n\007GB_" +
-      "Code\030\002 \001(\t\022\026\n\016severity_score\030\003 \001(\001\0227\n\007co" +
-      "ntent\030\004 \003(\0132&.infrared_v2_algorithm.Synd" +
-      "romeContent\"\205\001\n\017SyndromeContent\022\020\n\010img_t" +
-      "ype\030\001 \001(\t\022\021\n\tmask_code\030\002 \001(\t\022@\n\010location" +
-      "\030\003 \001(\0132..infrared_v2_algorithm.SyndromeC" +
-      "ontentLocation\022\013\n\003res\030\004 \001(\t\"]\n\027SyndromeC" +
-      "ontentLocation\022\024\n\014region_label\030\001 \001(\t\022\023\n\013" +
-      "region_name\030\002 \001(\t\022\027\n\017region_location\030\003 \003" +
-      "(\t\"I\n\007HbTemps\022\014\n\004name\030\001 \001(\t\0220\n\004temp\030\002 \001(" +
-      "\0132\".infrared_v2_algorithm.HbTempsTemp\"C\n" +
-      "\013HbTempsTemp\022\013\n\003max\030\001 \001(\001\022\013\n\003min\030\002 \001(\001\022\013" +
-      "\n\003avg\030\003 \001(\001\022\r\n\005delta\030\004 \001(\001\"|\n\tMaskArray\022" +
-      "\020\n\010img_type\030\001 \001(\t\022\021\n\tmask_code\030\002 \001(\t\022\020\n\010" +
-      "mask_img\030\003 \001(\t\0228\n\007regions\030\004 \003(\0132\'.infrar" +
-      "ed_v2_algorithm.MaskArrayRegions\"\202\001\n\020Mas" +
-      "kArrayRegions\022\024\n\014label_number\030\001 \001(\003\022\022\n\nl" +
-      "abel_name\030\002 \001(\t\022\013\n\003max\030\003 \001(\001\022\013\n\003min\030\004 \001(" +
-      "\001\022\013\n\003avg\030\005 \001(\001\022\016\n\006deltat\030\006 \001(\001\022\r\n\005ratio\030" +
-      "\007 \001(\001\"W\n\nPointArray\022\020\n\010img_type\030\001 \001(\t\0227\n" +
-      "\006points\030\002 \003(\0132\'.infrared_v2_algorithm.Po" +
-      "intArrayPoints\"\262\001\n\020PointArrayPoints\022\014\n\004n" +
-      "ame\030\001 \001(\t\022\020\n\010location\030\002 \003(\003\022\014\n\004temp\030\003 \001(" +
-      "\001\022\016\n\006deltat\030\004 \001(\001\022\014\n\004code\030\005 \001(\t\022\016\n\006statu" +
-      "s\030\006 \001(\003\022\021\n\tdeviation\030\007 \001(\001\022\022\n\ndifference" +
-      "\030\010 \001(\001\022\033\n\023current_temperature\030\t \001(\001\"\216\001\n\014" +
-      "JingluoArray\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t" +
-      "\022\026\n\016jingluo_status\030\003 \001(\003\022\031\n\021jingluo_devi" +
-      "ation\030\004 \001(\001\022\025\n\rcircle_status\030\005 \001(\003\022\030\n\020ci" +
-      "rcle_deviation\030\006 \001(\001Bo\n\025infrared_v2_algo" +
-      "rithmB\030InfraredV2AlgorithmClassZ<gitlab." +
-      "yzygs.com/physician/idl/go/algo/infrared" +
-      "_v2_algorithmb\006proto3"
+      "\205\001\n\033InfraredV2AlgorithmResponse\022\014\n\004code\030" +
+      "\001 \001(\003\022\013\n\003msg\030\002 \001(\t\022\r\n\005msgId\030\003 \001(\t\022<\n\004dat" +
+      "a\030\004 \001(\0132..infrared_v2_algorithm.Infrared" +
+      "V2AlgorithmData\"\320\002\n\027InfraredV2AlgorithmD" +
+      "ata\022\022\n\nrequest_id\030\001 \001(\t\022\020\n\010check_id\030\002 \001(" +
+      "\t\022\024\n\014algo_version\030\003 \001(\t\022@\n\006result\030\004 \001(\0132" +
+      "0.infrared_v2_algorithm.InfraredV2Algori" +
+      "thmResult\0224\n\nmask_array\030\005 \003(\0132 .infrared" +
+      "_v2_algorithm.MaskArray\0226\n\013point_array\030\006" +
+      " \003(\0132!.infrared_v2_algorithm.PointArray\022" +
+      ":\n\rjingluo_array\030\007 \003(\0132#.infrared_v2_alg" +
+      "orithm.JingluoArray\022\r\n\005error\030\010 \001(\t\"\203\002\n\031I" +
+      "nfraredV2AlgorithmResult\0229\n\014constitution" +
+      "\030\001 \003(\0132#.infrared_v2_algorithm.Constitut" +
+      "ion\0221\n\010syndrome\030\002 \003(\0132\037.infrared_v2_algo" +
+      "rithm.Syndrome\022\027\n\017syndrome_status\030\003 \003(\t\022" +
+      "\027\n\017yin_yang_status\030\004 \003(\t\022\024\n\014status_score" +
+      "\030\005 \001(\001\0220\n\010hb_temps\030\006 \003(\0132\036.infrared_v2_a" +
+      "lgorithm.HbTemps\"<\n\014Constitution\022\014\n\004name" +
+      "\030\001 \001(\t\022\017\n\007GB_code\030\002 \001(\t\022\r\n\005score\030\003 \001(\001\"z" +
+      "\n\010Syndrome\022\014\n\004name\030\001 \001(\t\022\017\n\007GB_Code\030\002 \001(" +
+      "\t\022\026\n\016severity_score\030\003 \001(\001\0227\n\007content\030\004 \003" +
+      "(\0132&.infrared_v2_algorithm.SyndromeConte" +
+      "nt\"\205\001\n\017SyndromeContent\022\020\n\010img_type\030\001 \001(\t" +
+      "\022\021\n\tmask_code\030\002 \001(\t\022@\n\010location\030\003 \001(\0132.." +
+      "infrared_v2_algorithm.SyndromeContentLoc" +
+      "ation\022\013\n\003res\030\004 \001(\t\"]\n\027SyndromeContentLoc" +
+      "ation\022\024\n\014region_label\030\001 \001(\t\022\023\n\013region_na" +
+      "me\030\002 \001(\t\022\027\n\017region_location\030\003 \003(\t\"I\n\007HbT" +
+      "emps\022\014\n\004name\030\001 \001(\t\0220\n\004temp\030\002 \001(\0132\".infra" +
+      "red_v2_algorithm.HbTempsTemp\"C\n\013HbTempsT" +
+      "emp\022\013\n\003max\030\001 \001(\001\022\013\n\003min\030\002 \001(\001\022\013\n\003avg\030\003 \001" +
+      "(\001\022\r\n\005delta\030\004 \001(\001\"|\n\tMaskArray\022\020\n\010img_ty" +
+      "pe\030\001 \001(\t\022\021\n\tmask_code\030\002 \001(\t\022\020\n\010mask_img\030" +
+      "\003 \001(\t\0228\n\007regions\030\004 \003(\0132\'.infrared_v2_alg" +
+      "orithm.MaskArrayRegions\"\202\001\n\020MaskArrayReg" +
+      "ions\022\024\n\014label_number\030\001 \001(\003\022\022\n\nlabel_name" +
+      "\030\002 \001(\t\022\013\n\003max\030\003 \001(\001\022\013\n\003min\030\004 \001(\001\022\013\n\003avg\030" +
+      "\005 \001(\001\022\016\n\006deltat\030\006 \001(\001\022\r\n\005ratio\030\007 \001(\001\"W\n\n" +
+      "PointArray\022\020\n\010img_type\030\001 \001(\t\0227\n\006points\030\002" +
+      " \003(\0132\'.infrared_v2_algorithm.PointArrayP" +
+      "oints\"\262\001\n\020PointArrayPoints\022\014\n\004name\030\001 \001(\t" +
+      "\022\020\n\010location\030\002 \003(\003\022\014\n\004temp\030\003 \001(\001\022\016\n\006delt" +
+      "at\030\004 \001(\001\022\014\n\004code\030\005 \001(\t\022\016\n\006status\030\006 \001(\003\022\021" +
+      "\n\tdeviation\030\007 \001(\001\022\022\n\ndifference\030\010 \001(\001\022\033\n" +
+      "\023current_temperature\030\t \001(\001\"\216\001\n\014JingluoAr" +
+      "ray\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\026\n\016jingl" +
+      "uo_status\030\003 \001(\003\022\031\n\021jingluo_deviation\030\004 \001" +
+      "(\001\022\025\n\rcircle_status\030\005 \001(\003\022\030\n\020circle_devi" +
+      "ation\030\006 \001(\001Bo\n\025infrared_v2_algorithmB\030In" +
+      "fraredV2AlgorithmClassZ<gitlab.yzygs.com" +
+      "/physician/idl/go/algo/infrared_v2_algor" +
+      "ithmb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
         });
-    internal_static_infrared_v2_algorithm_InfraredV2AlgorithmData_descriptor =
+    internal_static_infrared_v2_algorithm_InfraredV2AlgorithmResponse_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_infrared_v2_algorithm_InfraredV2AlgorithmResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_infrared_v2_algorithm_InfraredV2AlgorithmResponse_descriptor,
+        new java.lang.String[] { "Code", "Msg", "MsgId", "Data", });
+    internal_static_infrared_v2_algorithm_InfraredV2AlgorithmData_descriptor =
+      getDescriptor().getMessageTypes().get(1);
     internal_static_infrared_v2_algorithm_InfraredV2AlgorithmData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_infrared_v2_algorithm_InfraredV2AlgorithmData_descriptor,
-        new java.lang.String[] { "RequestId", "CheckId", "AlgoVersion", "Result", "MaskArray", "PointArray", "JingluoArray", });
+        new java.lang.String[] { "RequestId", "CheckId", "AlgoVersion", "Result", "MaskArray", "PointArray", "JingluoArray", "Error", });
     internal_static_infrared_v2_algorithm_InfraredV2AlgorithmResult_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(2);
     internal_static_infrared_v2_algorithm_InfraredV2AlgorithmResult_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_infrared_v2_algorithm_InfraredV2AlgorithmResult_descriptor,
         new java.lang.String[] { "Constitution", "Syndrome", "SyndromeStatus", "YinYangStatus", "StatusScore", "HbTemps", });
     internal_static_infrared_v2_algorithm_Constitution_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_infrared_v2_algorithm_Constitution_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_infrared_v2_algorithm_Constitution_descriptor,
         new java.lang.String[] { "Name", "GBCode", "Score", });
     internal_static_infrared_v2_algorithm_Syndrome_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_infrared_v2_algorithm_Syndrome_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_infrared_v2_algorithm_Syndrome_descriptor,
         new java.lang.String[] { "Name", "GBCode", "SeverityScore", "Content", });
     internal_static_infrared_v2_algorithm_SyndromeContent_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_infrared_v2_algorithm_SyndromeContent_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_infrared_v2_algorithm_SyndromeContent_descriptor,
         new java.lang.String[] { "ImgType", "MaskCode", "Location", "Res", });
     internal_static_infrared_v2_algorithm_SyndromeContentLocation_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_infrared_v2_algorithm_SyndromeContentLocation_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_infrared_v2_algorithm_SyndromeContentLocation_descriptor,
         new java.lang.String[] { "RegionLabel", "RegionName", "RegionLocation", });
     internal_static_infrared_v2_algorithm_HbTemps_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_infrared_v2_algorithm_HbTemps_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_infrared_v2_algorithm_HbTemps_descriptor,
         new java.lang.String[] { "Name", "Temp", });
     internal_static_infrared_v2_algorithm_HbTempsTemp_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_infrared_v2_algorithm_HbTempsTemp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_infrared_v2_algorithm_HbTempsTemp_descriptor,
         new java.lang.String[] { "Max", "Min", "Avg", "Delta", });
     internal_static_infrared_v2_algorithm_MaskArray_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_infrared_v2_algorithm_MaskArray_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_infrared_v2_algorithm_MaskArray_descriptor,
         new java.lang.String[] { "ImgType", "MaskCode", "MaskImg", "Regions", });
     internal_static_infrared_v2_algorithm_MaskArrayRegions_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_infrared_v2_algorithm_MaskArrayRegions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_infrared_v2_algorithm_MaskArrayRegions_descriptor,
         new java.lang.String[] { "LabelNumber", "LabelName", "Max", "Min", "Avg", "Deltat", "Ratio", });
     internal_static_infrared_v2_algorithm_PointArray_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_infrared_v2_algorithm_PointArray_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_infrared_v2_algorithm_PointArray_descriptor,
         new java.lang.String[] { "ImgType", "Points", });
     internal_static_infrared_v2_algorithm_PointArrayPoints_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_infrared_v2_algorithm_PointArrayPoints_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_infrared_v2_algorithm_PointArrayPoints_descriptor,
         new java.lang.String[] { "Name", "Location", "Temp", "Deltat", "Code", "Status", "Deviation", "Difference", "CurrentTemperature", });
     internal_static_infrared_v2_algorithm_JingluoArray_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_infrared_v2_algorithm_JingluoArray_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_infrared_v2_algorithm_JingluoArray_descriptor,

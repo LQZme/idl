@@ -4949,6 +4949,8 @@ func (m *InfraredFusionAlgorithmData) validate(all bool) error {
 		}
 	}
 
+	// no validation rules for Error
+
 	if len(errors) > 0 {
 		return InfraredFusionAlgorithmDataMultiError(errors)
 	}

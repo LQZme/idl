@@ -3478,6 +3478,26 @@ public final class WesternAlgorithmClass {
      */
     western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder getSubHealthListOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     * 错误信息
+     * </pre>
+     *
+     * <code>string error = 7;</code>
+     * @return The error.
+     */
+    java.lang.String getError();
+    /**
+     * <pre>
+     * 错误信息
+     * </pre>
+     *
+     * <code>string error = 7;</code>
+     * @return The bytes for error.
+     */
+    com.google.protobuf.ByteString
+        getErrorBytes();
   }
   /**
    * <pre>
@@ -3502,6 +3522,7 @@ public final class WesternAlgorithmClass {
       checkList_ = java.util.Collections.emptyList();
       positiveList_ = java.util.Collections.emptyList();
       subHealthList_ = java.util.Collections.emptyList();
+      error_ = "";
     }
 
     @java.lang.Override
@@ -3848,6 +3869,53 @@ public final class WesternAlgorithmClass {
       return subHealthList_.get(index);
     }
 
+    public static final int ERROR_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object error_ = "";
+    /**
+     * <pre>
+     * 错误信息
+     * </pre>
+     *
+     * <code>string error = 7;</code>
+     * @return The error.
+     */
+    @java.lang.Override
+    public java.lang.String getError() {
+      java.lang.Object ref = error_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        error_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 错误信息
+     * </pre>
+     *
+     * <code>string error = 7;</code>
+     * @return The bytes for error.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getErrorBytes() {
+      java.lang.Object ref = error_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        error_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3880,6 +3948,9 @@ public final class WesternAlgorithmClass {
       for (int i = 0; i < subHealthList_.size(); i++) {
         output.writeMessage(6, subHealthList_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(error_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, error_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3910,6 +3981,9 @@ public final class WesternAlgorithmClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(6, subHealthList_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(error_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, error_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -3937,6 +4011,8 @@ public final class WesternAlgorithmClass {
           .equals(other.getPositiveListList())) return false;
       if (!getSubHealthListList()
           .equals(other.getSubHealthListList())) return false;
+      if (!getError()
+          .equals(other.getError())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3966,6 +4042,8 @@ public final class WesternAlgorithmClass {
         hash = (37 * hash) + SUBHEALTHLIST_FIELD_NUMBER;
         hash = (53 * hash) + getSubHealthListList().hashCode();
       }
+      hash = (37 * hash) + ERROR_FIELD_NUMBER;
+      hash = (53 * hash) + getError().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4125,6 +4203,7 @@ public final class WesternAlgorithmClass {
           subHealthListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000020);
+        error_ = "";
         return this;
       }
 
@@ -4197,6 +4276,9 @@ public final class WesternAlgorithmClass {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.algoVersion_ = algoVersion_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.error_ = error_;
         }
       }
 
@@ -4337,6 +4419,11 @@ public final class WesternAlgorithmClass {
             }
           }
         }
+        if (!other.getError().isEmpty()) {
+          error_ = other.error_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -4417,6 +4504,11 @@ public final class WesternAlgorithmClass {
                 }
                 break;
               } // case 50
+              case 58: {
+                error_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5645,6 +5737,98 @@ public final class WesternAlgorithmClass {
         }
         return subHealthListBuilder_;
       }
+
+      private java.lang.Object error_ = "";
+      /**
+       * <pre>
+       * 错误信息
+       * </pre>
+       *
+       * <code>string error = 7;</code>
+       * @return The error.
+       */
+      public java.lang.String getError() {
+        java.lang.Object ref = error_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          error_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 错误信息
+       * </pre>
+       *
+       * <code>string error = 7;</code>
+       * @return The bytes for error.
+       */
+      public com.google.protobuf.ByteString
+          getErrorBytes() {
+        java.lang.Object ref = error_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          error_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 错误信息
+       * </pre>
+       *
+       * <code>string error = 7;</code>
+       * @param value The error to set.
+       * @return This builder for chaining.
+       */
+      public Builder setError(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        error_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 错误信息
+       * </pre>
+       *
+       * <code>string error = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearError() {
+        error_ = getDefaultInstance().getError();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 错误信息
+       * </pre>
+       *
+       * <code>string error = 7;</code>
+       * @param value The bytes for error to set.
+       * @return This builder for chaining.
+       */
+      public Builder setErrorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        error_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -6820,18 +7004,19 @@ public final class WesternAlgorithmClass {
       "e\030\003 \001(\001\022\017\n\007explain\030\004 \001(\t\022\r\n\005order\030\005 \001(\003\"" +
       "_\n\021SubHealthListItem\022\014\n\004name\030\001 \001(\t\022\r\n\005le" +
       "vel\030\002 \001(\t\022\r\n\005score\030\003 \001(\001\022\017\n\007explain\030\004 \001(" +
-      "\t\022\r\n\005order\030\005 \001(\003\"\357\001\n\004Data\022\022\n\nrequest_id\030" +
+      "\t\022\r\n\005order\030\005 \001(\003\"\376\001\n\004Data\022\022\n\nrequest_id\030" +
       "\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\024\n\014algo_version\030" +
       "\003 \001(\t\0223\n\tcheckList\030\004 \003(\0132 .western_algor" +
       "ithm.CheckListItem\0229\n\014positiveList\030\005 \003(\013" +
       "2#.western_algorithm.PositiveListItem\022;\n" +
       "\rsubHealthList\030\006 \003(\0132$.western_algorithm" +
-      ".SubHealthListItem\"k\n\030WesternAlgorithmRe" +
-      "sponse\022\014\n\004code\030\001 \001(\003\022\013\n\003msg\030\002 \001(\t\022\r\n\005msg" +
-      "Id\030\003 \001(\t\022%\n\004data\030\004 \001(\0132\027.western_algorit" +
-      "hm.DataBd\n\021western_algorithmB\025WesternAlg" +
-      "orithmClassZ8gitlab.yzygs.com/physician/" +
-      "idl/go/algo/western_algorithmb\006proto3"
+      ".SubHealthListItem\022\r\n\005error\030\007 \001(\t\"k\n\030Wes" +
+      "ternAlgorithmResponse\022\014\n\004code\030\001 \001(\003\022\013\n\003m" +
+      "sg\030\002 \001(\t\022\r\n\005msgId\030\003 \001(\t\022%\n\004data\030\004 \001(\0132\027." +
+      "western_algorithm.DataBd\n\021western_algori" +
+      "thmB\025WesternAlgorithmClassZ8gitlab.yzygs" +
+      ".com/physician/idl/go/algo/western_algor" +
+      "ithmb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6860,7 +7045,7 @@ public final class WesternAlgorithmClass {
     internal_static_western_algorithm_Data_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_western_algorithm_Data_descriptor,
-        new java.lang.String[] { "RequestId", "CheckId", "AlgoVersion", "CheckList", "PositiveList", "SubHealthList", });
+        new java.lang.String[] { "RequestId", "CheckId", "AlgoVersion", "CheckList", "PositiveList", "SubHealthList", "Error", });
     internal_static_western_algorithm_WesternAlgorithmResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_western_algorithm_WesternAlgorithmResponse_fieldAccessorTable = new
