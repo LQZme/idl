@@ -14445,21 +14445,21 @@ public final class InfraredCheck {
       "ckResponses\030\001 \003(\0132#.data.medical.Infrare" +
       "dCheckResponse\"-\n\032InfraredCheckFinishReq" +
       "uest\022\017\n\007checkId\030\001 \001(\t\"-\n\033InfraredCheckFi" +
-      "nishResponse\022\016\n\006result\030\001 \001(\t2\310\003\n\024Infrare" +
-      "dCheckService\022\200\001\n\021GetTInfraredCheck\022&.da" +
+      "nishResponse\022\016\n\006result\030\001 \001(\t2\322\003\n\024Infrare" +
+      "dCheckService\022\212\001\n\021GetTInfraredCheck\022&.da" +
       "ta.medical.GetTInfraredCheckRequest\032\'.da" +
-      "ta.medical.ListInfraredCheckResponse\"\032\202\323" +
-      "\344\223\002\024\022\022/v1/infrared/check\022\214\001\n\024CreateTInfr" +
-      "aredCheck\022).data.medical.CreateTInfrared" +
-      "CheckRequest\032*.data.medical.CreateTInfra" +
-      "redCheckResponse\"\035\202\323\344\223\002\027\"\022/v1/infrared/c" +
-      "heck:\001*\022\235\001\n\031NotifyInfraredCheckFinish\022(." +
-      "data.medical.InfraredCheckFinishRequest\032" +
-      ").data.medical.InfraredCheckFinishRespon" +
-      "se\"+\202\323\344\223\002%\" /v1/infrared/check/notify/fi" +
-      "nish:\001*BE\n\014data.medicalB\rInfraredCheckZ&" +
-      "gitlab.yzygs.com/physician/idl/go/datab\006" +
-      "proto3"
+      "ta.medical.ListInfraredCheckResponse\"$\202\323" +
+      "\344\223\002\036\022\034/v1/infrared/check/{checkId}\022\214\001\n\024C" +
+      "reateTInfraredCheck\022).data.medical.Creat" +
+      "eTInfraredCheckRequest\032*.data.medical.Cr" +
+      "eateTInfraredCheckResponse\"\035\202\323\344\223\002\027\"\022/v1/" +
+      "infrared/check:\001*\022\235\001\n\031NotifyInfraredChec" +
+      "kFinish\022(.data.medical.InfraredCheckFini" +
+      "shRequest\032).data.medical.InfraredCheckFi" +
+      "nishResponse\"+\202\323\344\223\002%\" /v1/infrared/check" +
+      "/notify/finish:\001*BE\n\014data.medicalB\rInfra" +
+      "redCheckZ&gitlab.yzygs.com/physician/idl" +
+      "/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
