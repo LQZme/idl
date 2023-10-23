@@ -373,62 +373,72 @@ func (m *InfraredMedicalReport) validate(all bool) error {
 
 	// no validation rules for PatientSex
 
-	if all {
-		switch v := interface{}(m.GetCheckList()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, InfraredMedicalReportValidationError{
-					field:  "CheckList",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
+	for idx, item := range m.GetCheckList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, InfraredMedicalReportValidationError{
+						field:  fmt.Sprintf("CheckList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, InfraredMedicalReportValidationError{
+						field:  fmt.Sprintf("CheckList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
 			}
-		case interface{ Validate() error }:
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				errors = append(errors, InfraredMedicalReportValidationError{
-					field:  "CheckList",
+				return InfraredMedicalReportValidationError{
+					field:  fmt.Sprintf("CheckList[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
-				})
+				}
 			}
 		}
-	} else if v, ok := interface{}(m.GetCheckList()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return InfraredMedicalReportValidationError{
-				field:  "CheckList",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
+
 	}
 
-	if all {
-		switch v := interface{}(m.GetPositiveList()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, InfraredMedicalReportValidationError{
-					field:  "PositiveList",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
+	for idx, item := range m.GetPositiveList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, InfraredMedicalReportValidationError{
+						field:  fmt.Sprintf("PositiveList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, InfraredMedicalReportValidationError{
+						field:  fmt.Sprintf("PositiveList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
 			}
-		case interface{ Validate() error }:
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				errors = append(errors, InfraredMedicalReportValidationError{
-					field:  "PositiveList",
+				return InfraredMedicalReportValidationError{
+					field:  fmt.Sprintf("PositiveList[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
-				})
+				}
 			}
 		}
-	} else if v, ok := interface{}(m.GetPositiveList()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return InfraredMedicalReportValidationError{
-				field:  "PositiveList",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
+
 	}
 
 	for idx, item := range m.GetHbTemps() {

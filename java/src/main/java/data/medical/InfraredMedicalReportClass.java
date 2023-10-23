@@ -2187,54 +2187,88 @@ public final class InfraredMedicalReportClass {
      *病理生理状态检查与提示
      * </pre>
      *
-     * <code>.western_algorithm.CheckListItem check_list = 13;</code>
-     * @return Whether the checkList field is set.
+     * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
      */
-    boolean hasCheckList();
+    java.util.List<western_algorithm.WesternAlgorithmClass.CheckListItem> 
+        getCheckListList();
     /**
      * <pre>
      *病理生理状态检查与提示
      * </pre>
      *
-     * <code>.western_algorithm.CheckListItem check_list = 13;</code>
-     * @return The checkList.
+     * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
      */
-    western_algorithm.WesternAlgorithmClass.CheckListItem getCheckList();
+    western_algorithm.WesternAlgorithmClass.CheckListItem getCheckList(int index);
     /**
      * <pre>
      *病理生理状态检查与提示
      * </pre>
      *
-     * <code>.western_algorithm.CheckListItem check_list = 13;</code>
+     * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
      */
-    western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder getCheckListOrBuilder();
+    int getCheckListCount();
+    /**
+     * <pre>
+     *病理生理状态检查与提示
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
+     */
+    java.util.List<? extends western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder> 
+        getCheckListOrBuilderList();
+    /**
+     * <pre>
+     *病理生理状态检查与提示
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
+     */
+    western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder getCheckListOrBuilder(
+        int index);
 
     /**
      * <pre>
      *结果提示
      * </pre>
      *
-     * <code>.western_algorithm.PositiveListItem positive_list = 14;</code>
-     * @return Whether the positiveList field is set.
+     * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
      */
-    boolean hasPositiveList();
+    java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> 
+        getPositiveListList();
     /**
      * <pre>
      *结果提示
      * </pre>
      *
-     * <code>.western_algorithm.PositiveListItem positive_list = 14;</code>
-     * @return The positiveList.
+     * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
      */
-    western_algorithm.WesternAlgorithmClass.PositiveListItem getPositiveList();
+    western_algorithm.WesternAlgorithmClass.PositiveListItem getPositiveList(int index);
     /**
      * <pre>
      *结果提示
      * </pre>
      *
-     * <code>.western_algorithm.PositiveListItem positive_list = 14;</code>
+     * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
      */
-    western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder getPositiveListOrBuilder();
+    int getPositiveListCount();
+    /**
+     * <pre>
+     *结果提示
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
+     */
+    java.util.List<? extends western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder> 
+        getPositiveListOrBuilderList();
+    /**
+     * <pre>
+     *结果提示
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
+     */
+    western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder getPositiveListOrBuilder(
+        int index);
 
     /**
      * <pre>
@@ -2438,6 +2472,8 @@ public final class InfraredMedicalReportClass {
       reportRecommendations_ = "";
       patientId_ = "";
       patientName_ = "";
+      checkList_ = java.util.Collections.emptyList();
+      positiveList_ = java.util.Collections.emptyList();
       hbTemps_ = java.util.Collections.emptyList();
       renDuTemperature_ = java.util.Collections.emptyList();
       symptonList_ = java.util.Collections.emptyList();
@@ -2929,79 +2965,125 @@ public final class InfraredMedicalReportClass {
     }
 
     public static final int CHECK_LIST_FIELD_NUMBER = 13;
-    private western_algorithm.WesternAlgorithmClass.CheckListItem checkList_;
+    @SuppressWarnings("serial")
+    private java.util.List<western_algorithm.WesternAlgorithmClass.CheckListItem> checkList_;
     /**
      * <pre>
      *病理生理状态检查与提示
      * </pre>
      *
-     * <code>.western_algorithm.CheckListItem check_list = 13;</code>
-     * @return Whether the checkList field is set.
+     * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
      */
     @java.lang.Override
-    public boolean hasCheckList() {
-      return checkList_ != null;
+    public java.util.List<western_algorithm.WesternAlgorithmClass.CheckListItem> getCheckListList() {
+      return checkList_;
     }
     /**
      * <pre>
      *病理生理状态检查与提示
      * </pre>
      *
-     * <code>.western_algorithm.CheckListItem check_list = 13;</code>
-     * @return The checkList.
+     * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
      */
     @java.lang.Override
-    public western_algorithm.WesternAlgorithmClass.CheckListItem getCheckList() {
-      return checkList_ == null ? western_algorithm.WesternAlgorithmClass.CheckListItem.getDefaultInstance() : checkList_;
+    public java.util.List<? extends western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder> 
+        getCheckListOrBuilderList() {
+      return checkList_;
     }
     /**
      * <pre>
      *病理生理状态检查与提示
      * </pre>
      *
-     * <code>.western_algorithm.CheckListItem check_list = 13;</code>
+     * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
      */
     @java.lang.Override
-    public western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder getCheckListOrBuilder() {
-      return checkList_ == null ? western_algorithm.WesternAlgorithmClass.CheckListItem.getDefaultInstance() : checkList_;
+    public int getCheckListCount() {
+      return checkList_.size();
+    }
+    /**
+     * <pre>
+     *病理生理状态检查与提示
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
+     */
+    @java.lang.Override
+    public western_algorithm.WesternAlgorithmClass.CheckListItem getCheckList(int index) {
+      return checkList_.get(index);
+    }
+    /**
+     * <pre>
+     *病理生理状态检查与提示
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
+     */
+    @java.lang.Override
+    public western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder getCheckListOrBuilder(
+        int index) {
+      return checkList_.get(index);
     }
 
     public static final int POSITIVE_LIST_FIELD_NUMBER = 14;
-    private western_algorithm.WesternAlgorithmClass.PositiveListItem positiveList_;
+    @SuppressWarnings("serial")
+    private java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> positiveList_;
     /**
      * <pre>
      *结果提示
      * </pre>
      *
-     * <code>.western_algorithm.PositiveListItem positive_list = 14;</code>
-     * @return Whether the positiveList field is set.
+     * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
      */
     @java.lang.Override
-    public boolean hasPositiveList() {
-      return positiveList_ != null;
+    public java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> getPositiveListList() {
+      return positiveList_;
     }
     /**
      * <pre>
      *结果提示
      * </pre>
      *
-     * <code>.western_algorithm.PositiveListItem positive_list = 14;</code>
-     * @return The positiveList.
+     * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
      */
     @java.lang.Override
-    public western_algorithm.WesternAlgorithmClass.PositiveListItem getPositiveList() {
-      return positiveList_ == null ? western_algorithm.WesternAlgorithmClass.PositiveListItem.getDefaultInstance() : positiveList_;
+    public java.util.List<? extends western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder> 
+        getPositiveListOrBuilderList() {
+      return positiveList_;
     }
     /**
      * <pre>
      *结果提示
      * </pre>
      *
-     * <code>.western_algorithm.PositiveListItem positive_list = 14;</code>
+     * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
      */
     @java.lang.Override
-    public western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder getPositiveListOrBuilder() {
-      return positiveList_ == null ? western_algorithm.WesternAlgorithmClass.PositiveListItem.getDefaultInstance() : positiveList_;
+    public int getPositiveListCount() {
+      return positiveList_.size();
+    }
+    /**
+     * <pre>
+     *结果提示
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
+     */
+    @java.lang.Override
+    public western_algorithm.WesternAlgorithmClass.PositiveListItem getPositiveList(int index) {
+      return positiveList_.get(index);
+    }
+    /**
+     * <pre>
+     *结果提示
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
+     */
+    @java.lang.Override
+    public western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder getPositiveListOrBuilder(
+        int index) {
+      return positiveList_.get(index);
     }
 
     public static final int HB_TEMPS_FIELD_NUMBER = 15;
@@ -3298,11 +3380,11 @@ public final class InfraredMedicalReportClass {
       if (patientSex_ != 0L) {
         output.writeInt64(12, patientSex_);
       }
-      if (checkList_ != null) {
-        output.writeMessage(13, getCheckList());
+      for (int i = 0; i < checkList_.size(); i++) {
+        output.writeMessage(13, checkList_.get(i));
       }
-      if (positiveList_ != null) {
-        output.writeMessage(14, getPositiveList());
+      for (int i = 0; i < positiveList_.size(); i++) {
+        output.writeMessage(14, positiveList_.get(i));
       }
       for (int i = 0; i < hbTemps_.size(); i++) {
         output.writeMessage(15, hbTemps_.get(i));
@@ -3364,13 +3446,13 @@ public final class InfraredMedicalReportClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(12, patientSex_);
       }
-      if (checkList_ != null) {
+      for (int i = 0; i < checkList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getCheckList());
+          .computeMessageSize(13, checkList_.get(i));
       }
-      if (positiveList_ != null) {
+      for (int i = 0; i < positiveList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getPositiveList());
+          .computeMessageSize(14, positiveList_.get(i));
       }
       for (int i = 0; i < hbTemps_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
@@ -3427,16 +3509,10 @@ public final class InfraredMedicalReportClass {
           != other.getPatientAge()) return false;
       if (getPatientSex()
           != other.getPatientSex()) return false;
-      if (hasCheckList() != other.hasCheckList()) return false;
-      if (hasCheckList()) {
-        if (!getCheckList()
-            .equals(other.getCheckList())) return false;
-      }
-      if (hasPositiveList() != other.hasPositiveList()) return false;
-      if (hasPositiveList()) {
-        if (!getPositiveList()
-            .equals(other.getPositiveList())) return false;
-      }
+      if (!getCheckListList()
+          .equals(other.getCheckListList())) return false;
+      if (!getPositiveListList()
+          .equals(other.getPositiveListList())) return false;
       if (!getHbTempsList()
           .equals(other.getHbTempsList())) return false;
       if (!getRenDuTemperatureList()
@@ -3483,13 +3559,13 @@ public final class InfraredMedicalReportClass {
       hash = (37 * hash) + PATIENT_SEX_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getPatientSex());
-      if (hasCheckList()) {
+      if (getCheckListCount() > 0) {
         hash = (37 * hash) + CHECK_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getCheckList().hashCode();
+        hash = (53 * hash) + getCheckListList().hashCode();
       }
-      if (hasPositiveList()) {
+      if (getPositiveListCount() > 0) {
         hash = (37 * hash) + POSITIVE_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getPositiveList().hashCode();
+        hash = (53 * hash) + getPositiveListList().hashCode();
       }
       if (getHbTempsCount() > 0) {
         hash = (37 * hash) + HB_TEMPS_FIELD_NUMBER;
@@ -3654,16 +3730,20 @@ public final class InfraredMedicalReportClass {
         patientName_ = "";
         patientAge_ = 0L;
         patientSex_ = 0L;
-        checkList_ = null;
-        if (checkListBuilder_ != null) {
-          checkListBuilder_.dispose();
-          checkListBuilder_ = null;
+        if (checkListBuilder_ == null) {
+          checkList_ = java.util.Collections.emptyList();
+        } else {
+          checkList_ = null;
+          checkListBuilder_.clear();
         }
-        positiveList_ = null;
-        if (positiveListBuilder_ != null) {
-          positiveListBuilder_.dispose();
-          positiveListBuilder_ = null;
+        bitField0_ = (bitField0_ & ~0x00001000);
+        if (positiveListBuilder_ == null) {
+          positiveList_ = java.util.Collections.emptyList();
+        } else {
+          positiveList_ = null;
+          positiveListBuilder_.clear();
         }
+        bitField0_ = (bitField0_ & ~0x00002000);
         if (hbTempsBuilder_ == null) {
           hbTemps_ = java.util.Collections.emptyList();
         } else {
@@ -3725,6 +3805,24 @@ public final class InfraredMedicalReportClass {
       }
 
       private void buildPartialRepeatedFields(data.medical.InfraredMedicalReportClass.InfraredMedicalReport result) {
+        if (checkListBuilder_ == null) {
+          if (((bitField0_ & 0x00001000) != 0)) {
+            checkList_ = java.util.Collections.unmodifiableList(checkList_);
+            bitField0_ = (bitField0_ & ~0x00001000);
+          }
+          result.checkList_ = checkList_;
+        } else {
+          result.checkList_ = checkListBuilder_.build();
+        }
+        if (positiveListBuilder_ == null) {
+          if (((bitField0_ & 0x00002000) != 0)) {
+            positiveList_ = java.util.Collections.unmodifiableList(positiveList_);
+            bitField0_ = (bitField0_ & ~0x00002000);
+          }
+          result.positiveList_ = positiveList_;
+        } else {
+          result.positiveList_ = positiveListBuilder_.build();
+        }
         if (hbTempsBuilder_ == null) {
           if (((bitField0_ & 0x00004000) != 0)) {
             hbTemps_ = java.util.Collections.unmodifiableList(hbTemps_);
@@ -3800,16 +3898,6 @@ public final class InfraredMedicalReportClass {
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
           result.patientSex_ = patientSex_;
-        }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.checkList_ = checkListBuilder_ == null
-              ? checkList_
-              : checkListBuilder_.build();
-        }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.positiveList_ = positiveListBuilder_ == null
-              ? positiveList_
-              : positiveListBuilder_.build();
         }
       }
 
@@ -3911,11 +3999,57 @@ public final class InfraredMedicalReportClass {
         if (other.getPatientSex() != 0L) {
           setPatientSex(other.getPatientSex());
         }
-        if (other.hasCheckList()) {
-          mergeCheckList(other.getCheckList());
+        if (checkListBuilder_ == null) {
+          if (!other.checkList_.isEmpty()) {
+            if (checkList_.isEmpty()) {
+              checkList_ = other.checkList_;
+              bitField0_ = (bitField0_ & ~0x00001000);
+            } else {
+              ensureCheckListIsMutable();
+              checkList_.addAll(other.checkList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.checkList_.isEmpty()) {
+            if (checkListBuilder_.isEmpty()) {
+              checkListBuilder_.dispose();
+              checkListBuilder_ = null;
+              checkList_ = other.checkList_;
+              bitField0_ = (bitField0_ & ~0x00001000);
+              checkListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getCheckListFieldBuilder() : null;
+            } else {
+              checkListBuilder_.addAllMessages(other.checkList_);
+            }
+          }
         }
-        if (other.hasPositiveList()) {
-          mergePositiveList(other.getPositiveList());
+        if (positiveListBuilder_ == null) {
+          if (!other.positiveList_.isEmpty()) {
+            if (positiveList_.isEmpty()) {
+              positiveList_ = other.positiveList_;
+              bitField0_ = (bitField0_ & ~0x00002000);
+            } else {
+              ensurePositiveListIsMutable();
+              positiveList_.addAll(other.positiveList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.positiveList_.isEmpty()) {
+            if (positiveListBuilder_.isEmpty()) {
+              positiveListBuilder_.dispose();
+              positiveListBuilder_ = null;
+              positiveList_ = other.positiveList_;
+              bitField0_ = (bitField0_ & ~0x00002000);
+              positiveListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getPositiveListFieldBuilder() : null;
+            } else {
+              positiveListBuilder_.addAllMessages(other.positiveList_);
+            }
+          }
         }
         if (hbTempsBuilder_ == null) {
           if (!other.hbTemps_.isEmpty()) {
@@ -4108,17 +4242,29 @@ public final class InfraredMedicalReportClass {
                 break;
               } // case 96
               case 106: {
-                input.readMessage(
-                    getCheckListFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00001000;
+                western_algorithm.WesternAlgorithmClass.CheckListItem m =
+                    input.readMessage(
+                        western_algorithm.WesternAlgorithmClass.CheckListItem.parser(),
+                        extensionRegistry);
+                if (checkListBuilder_ == null) {
+                  ensureCheckListIsMutable();
+                  checkList_.add(m);
+                } else {
+                  checkListBuilder_.addMessage(m);
+                }
                 break;
               } // case 106
               case 114: {
-                input.readMessage(
-                    getPositiveListFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00002000;
+                western_algorithm.WesternAlgorithmClass.PositiveListItem m =
+                    input.readMessage(
+                        western_algorithm.WesternAlgorithmClass.PositiveListItem.parser(),
+                        extensionRegistry);
+                if (positiveListBuilder_ == null) {
+                  ensurePositiveListIsMutable();
+                  positiveList_.add(m);
+                } else {
+                  positiveListBuilder_.addMessage(m);
+                }
                 break;
               } // case 114
               case 122: {
@@ -5138,33 +5284,30 @@ public final class InfraredMedicalReportClass {
         return this;
       }
 
-      private western_algorithm.WesternAlgorithmClass.CheckListItem checkList_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          western_algorithm.WesternAlgorithmClass.CheckListItem, western_algorithm.WesternAlgorithmClass.CheckListItem.Builder, western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder> checkListBuilder_;
-      /**
-       * <pre>
-       *病理生理状态检查与提示
-       * </pre>
-       *
-       * <code>.western_algorithm.CheckListItem check_list = 13;</code>
-       * @return Whether the checkList field is set.
-       */
-      public boolean hasCheckList() {
-        return ((bitField0_ & 0x00001000) != 0);
+      private java.util.List<western_algorithm.WesternAlgorithmClass.CheckListItem> checkList_ =
+        java.util.Collections.emptyList();
+      private void ensureCheckListIsMutable() {
+        if (!((bitField0_ & 0x00001000) != 0)) {
+          checkList_ = new java.util.ArrayList<western_algorithm.WesternAlgorithmClass.CheckListItem>(checkList_);
+          bitField0_ |= 0x00001000;
+         }
       }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          western_algorithm.WesternAlgorithmClass.CheckListItem, western_algorithm.WesternAlgorithmClass.CheckListItem.Builder, western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder> checkListBuilder_;
+
       /**
        * <pre>
        *病理生理状态检查与提示
        * </pre>
        *
-       * <code>.western_algorithm.CheckListItem check_list = 13;</code>
-       * @return The checkList.
+       * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
        */
-      public western_algorithm.WesternAlgorithmClass.CheckListItem getCheckList() {
+      public java.util.List<western_algorithm.WesternAlgorithmClass.CheckListItem> getCheckListList() {
         if (checkListBuilder_ == null) {
-          return checkList_ == null ? western_algorithm.WesternAlgorithmClass.CheckListItem.getDefaultInstance() : checkList_;
+          return java.util.Collections.unmodifiableList(checkList_);
         } else {
-          return checkListBuilder_.getMessage();
+          return checkListBuilder_.getMessageList();
         }
       }
       /**
@@ -5172,19 +5315,48 @@ public final class InfraredMedicalReportClass {
        *病理生理状态检查与提示
        * </pre>
        *
-       * <code>.western_algorithm.CheckListItem check_list = 13;</code>
+       * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
        */
-      public Builder setCheckList(western_algorithm.WesternAlgorithmClass.CheckListItem value) {
+      public int getCheckListCount() {
+        if (checkListBuilder_ == null) {
+          return checkList_.size();
+        } else {
+          return checkListBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *病理生理状态检查与提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
+       */
+      public western_algorithm.WesternAlgorithmClass.CheckListItem getCheckList(int index) {
+        if (checkListBuilder_ == null) {
+          return checkList_.get(index);
+        } else {
+          return checkListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *病理生理状态检查与提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
+       */
+      public Builder setCheckList(
+          int index, western_algorithm.WesternAlgorithmClass.CheckListItem value) {
         if (checkListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          checkList_ = value;
+          ensureCheckListIsMutable();
+          checkList_.set(index, value);
+          onChanged();
         } else {
-          checkListBuilder_.setMessage(value);
+          checkListBuilder_.setMessage(index, value);
         }
-        bitField0_ |= 0x00001000;
-        onChanged();
         return this;
       }
       /**
@@ -5192,17 +5364,76 @@ public final class InfraredMedicalReportClass {
        *病理生理状态检查与提示
        * </pre>
        *
-       * <code>.western_algorithm.CheckListItem check_list = 13;</code>
+       * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
        */
       public Builder setCheckList(
+          int index, western_algorithm.WesternAlgorithmClass.CheckListItem.Builder builderForValue) {
+        if (checkListBuilder_ == null) {
+          ensureCheckListIsMutable();
+          checkList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          checkListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *病理生理状态检查与提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
+       */
+      public Builder addCheckList(western_algorithm.WesternAlgorithmClass.CheckListItem value) {
+        if (checkListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCheckListIsMutable();
+          checkList_.add(value);
+          onChanged();
+        } else {
+          checkListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *病理生理状态检查与提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
+       */
+      public Builder addCheckList(
+          int index, western_algorithm.WesternAlgorithmClass.CheckListItem value) {
+        if (checkListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCheckListIsMutable();
+          checkList_.add(index, value);
+          onChanged();
+        } else {
+          checkListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *病理生理状态检查与提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
+       */
+      public Builder addCheckList(
           western_algorithm.WesternAlgorithmClass.CheckListItem.Builder builderForValue) {
         if (checkListBuilder_ == null) {
-          checkList_ = builderForValue.build();
+          ensureCheckListIsMutable();
+          checkList_.add(builderForValue.build());
+          onChanged();
         } else {
-          checkListBuilder_.setMessage(builderForValue.build());
+          checkListBuilder_.addMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00001000;
-        onChanged();
         return this;
       }
       /**
@@ -5210,22 +5441,17 @@ public final class InfraredMedicalReportClass {
        *病理生理状态检查与提示
        * </pre>
        *
-       * <code>.western_algorithm.CheckListItem check_list = 13;</code>
+       * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
        */
-      public Builder mergeCheckList(western_algorithm.WesternAlgorithmClass.CheckListItem value) {
+      public Builder addCheckList(
+          int index, western_algorithm.WesternAlgorithmClass.CheckListItem.Builder builderForValue) {
         if (checkListBuilder_ == null) {
-          if (((bitField0_ & 0x00001000) != 0) &&
-            checkList_ != null &&
-            checkList_ != western_algorithm.WesternAlgorithmClass.CheckListItem.getDefaultInstance()) {
-            getCheckListBuilder().mergeFrom(value);
-          } else {
-            checkList_ = value;
-          }
+          ensureCheckListIsMutable();
+          checkList_.add(index, builderForValue.build());
+          onChanged();
         } else {
-          checkListBuilder_.mergeFrom(value);
+          checkListBuilder_.addMessage(index, builderForValue.build());
         }
-        bitField0_ |= 0x00001000;
-        onChanged();
         return this;
       }
       /**
@@ -5233,16 +5459,35 @@ public final class InfraredMedicalReportClass {
        *病理生理状态检查与提示
        * </pre>
        *
-       * <code>.western_algorithm.CheckListItem check_list = 13;</code>
+       * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
+       */
+      public Builder addAllCheckList(
+          java.lang.Iterable<? extends western_algorithm.WesternAlgorithmClass.CheckListItem> values) {
+        if (checkListBuilder_ == null) {
+          ensureCheckListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, checkList_);
+          onChanged();
+        } else {
+          checkListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *病理生理状态检查与提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
        */
       public Builder clearCheckList() {
-        bitField0_ = (bitField0_ & ~0x00001000);
-        checkList_ = null;
-        if (checkListBuilder_ != null) {
-          checkListBuilder_.dispose();
-          checkListBuilder_ = null;
+        if (checkListBuilder_ == null) {
+          checkList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00001000);
+          onChanged();
+        } else {
+          checkListBuilder_.clear();
         }
-        onChanged();
         return this;
       }
       /**
@@ -5250,26 +5495,41 @@ public final class InfraredMedicalReportClass {
        *病理生理状态检查与提示
        * </pre>
        *
-       * <code>.western_algorithm.CheckListItem check_list = 13;</code>
+       * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
        */
-      public western_algorithm.WesternAlgorithmClass.CheckListItem.Builder getCheckListBuilder() {
-        bitField0_ |= 0x00001000;
-        onChanged();
-        return getCheckListFieldBuilder().getBuilder();
+      public Builder removeCheckList(int index) {
+        if (checkListBuilder_ == null) {
+          ensureCheckListIsMutable();
+          checkList_.remove(index);
+          onChanged();
+        } else {
+          checkListBuilder_.remove(index);
+        }
+        return this;
       }
       /**
        * <pre>
        *病理生理状态检查与提示
        * </pre>
        *
-       * <code>.western_algorithm.CheckListItem check_list = 13;</code>
+       * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
        */
-      public western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder getCheckListOrBuilder() {
-        if (checkListBuilder_ != null) {
-          return checkListBuilder_.getMessageOrBuilder();
-        } else {
-          return checkList_ == null ?
-              western_algorithm.WesternAlgorithmClass.CheckListItem.getDefaultInstance() : checkList_;
+      public western_algorithm.WesternAlgorithmClass.CheckListItem.Builder getCheckListBuilder(
+          int index) {
+        return getCheckListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *病理生理状态检查与提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
+       */
+      public western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder getCheckListOrBuilder(
+          int index) {
+        if (checkListBuilder_ == null) {
+          return checkList_.get(index);  } else {
+          return checkListBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
@@ -5277,15 +5537,58 @@ public final class InfraredMedicalReportClass {
        *病理生理状态检查与提示
        * </pre>
        *
-       * <code>.western_algorithm.CheckListItem check_list = 13;</code>
+       * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
        */
-      private com.google.protobuf.SingleFieldBuilderV3<
+      public java.util.List<? extends western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder> 
+           getCheckListOrBuilderList() {
+        if (checkListBuilder_ != null) {
+          return checkListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(checkList_);
+        }
+      }
+      /**
+       * <pre>
+       *病理生理状态检查与提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
+       */
+      public western_algorithm.WesternAlgorithmClass.CheckListItem.Builder addCheckListBuilder() {
+        return getCheckListFieldBuilder().addBuilder(
+            western_algorithm.WesternAlgorithmClass.CheckListItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *病理生理状态检查与提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
+       */
+      public western_algorithm.WesternAlgorithmClass.CheckListItem.Builder addCheckListBuilder(
+          int index) {
+        return getCheckListFieldBuilder().addBuilder(
+            index, western_algorithm.WesternAlgorithmClass.CheckListItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *病理生理状态检查与提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.CheckListItem check_list = 13;</code>
+       */
+      public java.util.List<western_algorithm.WesternAlgorithmClass.CheckListItem.Builder> 
+           getCheckListBuilderList() {
+        return getCheckListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
           western_algorithm.WesternAlgorithmClass.CheckListItem, western_algorithm.WesternAlgorithmClass.CheckListItem.Builder, western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder> 
           getCheckListFieldBuilder() {
         if (checkListBuilder_ == null) {
-          checkListBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+          checkListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               western_algorithm.WesternAlgorithmClass.CheckListItem, western_algorithm.WesternAlgorithmClass.CheckListItem.Builder, western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder>(
-                  getCheckList(),
+                  checkList_,
+                  ((bitField0_ & 0x00001000) != 0),
                   getParentForChildren(),
                   isClean());
           checkList_ = null;
@@ -5293,33 +5596,30 @@ public final class InfraredMedicalReportClass {
         return checkListBuilder_;
       }
 
-      private western_algorithm.WesternAlgorithmClass.PositiveListItem positiveList_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          western_algorithm.WesternAlgorithmClass.PositiveListItem, western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder, western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder> positiveListBuilder_;
-      /**
-       * <pre>
-       *结果提示
-       * </pre>
-       *
-       * <code>.western_algorithm.PositiveListItem positive_list = 14;</code>
-       * @return Whether the positiveList field is set.
-       */
-      public boolean hasPositiveList() {
-        return ((bitField0_ & 0x00002000) != 0);
+      private java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> positiveList_ =
+        java.util.Collections.emptyList();
+      private void ensurePositiveListIsMutable() {
+        if (!((bitField0_ & 0x00002000) != 0)) {
+          positiveList_ = new java.util.ArrayList<western_algorithm.WesternAlgorithmClass.PositiveListItem>(positiveList_);
+          bitField0_ |= 0x00002000;
+         }
       }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          western_algorithm.WesternAlgorithmClass.PositiveListItem, western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder, western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder> positiveListBuilder_;
+
       /**
        * <pre>
        *结果提示
        * </pre>
        *
-       * <code>.western_algorithm.PositiveListItem positive_list = 14;</code>
-       * @return The positiveList.
+       * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
        */
-      public western_algorithm.WesternAlgorithmClass.PositiveListItem getPositiveList() {
+      public java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> getPositiveListList() {
         if (positiveListBuilder_ == null) {
-          return positiveList_ == null ? western_algorithm.WesternAlgorithmClass.PositiveListItem.getDefaultInstance() : positiveList_;
+          return java.util.Collections.unmodifiableList(positiveList_);
         } else {
-          return positiveListBuilder_.getMessage();
+          return positiveListBuilder_.getMessageList();
         }
       }
       /**
@@ -5327,19 +5627,48 @@ public final class InfraredMedicalReportClass {
        *结果提示
        * </pre>
        *
-       * <code>.western_algorithm.PositiveListItem positive_list = 14;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
        */
-      public Builder setPositiveList(western_algorithm.WesternAlgorithmClass.PositiveListItem value) {
+      public int getPositiveListCount() {
+        if (positiveListBuilder_ == null) {
+          return positiveList_.size();
+        } else {
+          return positiveListBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *结果提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
+       */
+      public western_algorithm.WesternAlgorithmClass.PositiveListItem getPositiveList(int index) {
+        if (positiveListBuilder_ == null) {
+          return positiveList_.get(index);
+        } else {
+          return positiveListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *结果提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
+       */
+      public Builder setPositiveList(
+          int index, western_algorithm.WesternAlgorithmClass.PositiveListItem value) {
         if (positiveListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          positiveList_ = value;
+          ensurePositiveListIsMutable();
+          positiveList_.set(index, value);
+          onChanged();
         } else {
-          positiveListBuilder_.setMessage(value);
+          positiveListBuilder_.setMessage(index, value);
         }
-        bitField0_ |= 0x00002000;
-        onChanged();
         return this;
       }
       /**
@@ -5347,17 +5676,76 @@ public final class InfraredMedicalReportClass {
        *结果提示
        * </pre>
        *
-       * <code>.western_algorithm.PositiveListItem positive_list = 14;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
        */
       public Builder setPositiveList(
+          int index, western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder builderForValue) {
+        if (positiveListBuilder_ == null) {
+          ensurePositiveListIsMutable();
+          positiveList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          positiveListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *结果提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
+       */
+      public Builder addPositiveList(western_algorithm.WesternAlgorithmClass.PositiveListItem value) {
+        if (positiveListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePositiveListIsMutable();
+          positiveList_.add(value);
+          onChanged();
+        } else {
+          positiveListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *结果提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
+       */
+      public Builder addPositiveList(
+          int index, western_algorithm.WesternAlgorithmClass.PositiveListItem value) {
+        if (positiveListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePositiveListIsMutable();
+          positiveList_.add(index, value);
+          onChanged();
+        } else {
+          positiveListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *结果提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
+       */
+      public Builder addPositiveList(
           western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder builderForValue) {
         if (positiveListBuilder_ == null) {
-          positiveList_ = builderForValue.build();
+          ensurePositiveListIsMutable();
+          positiveList_.add(builderForValue.build());
+          onChanged();
         } else {
-          positiveListBuilder_.setMessage(builderForValue.build());
+          positiveListBuilder_.addMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00002000;
-        onChanged();
         return this;
       }
       /**
@@ -5365,22 +5753,17 @@ public final class InfraredMedicalReportClass {
        *结果提示
        * </pre>
        *
-       * <code>.western_algorithm.PositiveListItem positive_list = 14;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
        */
-      public Builder mergePositiveList(western_algorithm.WesternAlgorithmClass.PositiveListItem value) {
+      public Builder addPositiveList(
+          int index, western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder builderForValue) {
         if (positiveListBuilder_ == null) {
-          if (((bitField0_ & 0x00002000) != 0) &&
-            positiveList_ != null &&
-            positiveList_ != western_algorithm.WesternAlgorithmClass.PositiveListItem.getDefaultInstance()) {
-            getPositiveListBuilder().mergeFrom(value);
-          } else {
-            positiveList_ = value;
-          }
+          ensurePositiveListIsMutable();
+          positiveList_.add(index, builderForValue.build());
+          onChanged();
         } else {
-          positiveListBuilder_.mergeFrom(value);
+          positiveListBuilder_.addMessage(index, builderForValue.build());
         }
-        bitField0_ |= 0x00002000;
-        onChanged();
         return this;
       }
       /**
@@ -5388,16 +5771,35 @@ public final class InfraredMedicalReportClass {
        *结果提示
        * </pre>
        *
-       * <code>.western_algorithm.PositiveListItem positive_list = 14;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
+       */
+      public Builder addAllPositiveList(
+          java.lang.Iterable<? extends western_algorithm.WesternAlgorithmClass.PositiveListItem> values) {
+        if (positiveListBuilder_ == null) {
+          ensurePositiveListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, positiveList_);
+          onChanged();
+        } else {
+          positiveListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *结果提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
        */
       public Builder clearPositiveList() {
-        bitField0_ = (bitField0_ & ~0x00002000);
-        positiveList_ = null;
-        if (positiveListBuilder_ != null) {
-          positiveListBuilder_.dispose();
-          positiveListBuilder_ = null;
+        if (positiveListBuilder_ == null) {
+          positiveList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00002000);
+          onChanged();
+        } else {
+          positiveListBuilder_.clear();
         }
-        onChanged();
         return this;
       }
       /**
@@ -5405,26 +5807,41 @@ public final class InfraredMedicalReportClass {
        *结果提示
        * </pre>
        *
-       * <code>.western_algorithm.PositiveListItem positive_list = 14;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
        */
-      public western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder getPositiveListBuilder() {
-        bitField0_ |= 0x00002000;
-        onChanged();
-        return getPositiveListFieldBuilder().getBuilder();
+      public Builder removePositiveList(int index) {
+        if (positiveListBuilder_ == null) {
+          ensurePositiveListIsMutable();
+          positiveList_.remove(index);
+          onChanged();
+        } else {
+          positiveListBuilder_.remove(index);
+        }
+        return this;
       }
       /**
        * <pre>
        *结果提示
        * </pre>
        *
-       * <code>.western_algorithm.PositiveListItem positive_list = 14;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
        */
-      public western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder getPositiveListOrBuilder() {
-        if (positiveListBuilder_ != null) {
-          return positiveListBuilder_.getMessageOrBuilder();
-        } else {
-          return positiveList_ == null ?
-              western_algorithm.WesternAlgorithmClass.PositiveListItem.getDefaultInstance() : positiveList_;
+      public western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder getPositiveListBuilder(
+          int index) {
+        return getPositiveListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *结果提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
+       */
+      public western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder getPositiveListOrBuilder(
+          int index) {
+        if (positiveListBuilder_ == null) {
+          return positiveList_.get(index);  } else {
+          return positiveListBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
@@ -5432,15 +5849,58 @@ public final class InfraredMedicalReportClass {
        *结果提示
        * </pre>
        *
-       * <code>.western_algorithm.PositiveListItem positive_list = 14;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
        */
-      private com.google.protobuf.SingleFieldBuilderV3<
+      public java.util.List<? extends western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder> 
+           getPositiveListOrBuilderList() {
+        if (positiveListBuilder_ != null) {
+          return positiveListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(positiveList_);
+        }
+      }
+      /**
+       * <pre>
+       *结果提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
+       */
+      public western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder addPositiveListBuilder() {
+        return getPositiveListFieldBuilder().addBuilder(
+            western_algorithm.WesternAlgorithmClass.PositiveListItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *结果提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
+       */
+      public western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder addPositiveListBuilder(
+          int index) {
+        return getPositiveListFieldBuilder().addBuilder(
+            index, western_algorithm.WesternAlgorithmClass.PositiveListItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *结果提示
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
+       */
+      public java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder> 
+           getPositiveListBuilderList() {
+        return getPositiveListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
           western_algorithm.WesternAlgorithmClass.PositiveListItem, western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder, western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder> 
           getPositiveListFieldBuilder() {
         if (positiveListBuilder_ == null) {
-          positiveListBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+          positiveListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               western_algorithm.WesternAlgorithmClass.PositiveListItem, western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder, western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder>(
-                  getPositiveList(),
+                  positiveList_,
+                  ((bitField0_ & 0x00002000) != 0),
                   getParentForChildren(),
                   isClean());
           positiveList_ = null;
@@ -6800,9 +7260,9 @@ public final class InfraredMedicalReportClass {
       "ast_update_time\030\007 \001(\t\022\036\n\026report_recommen" +
       "dations\030\010 \001(\t\022\022\n\npatient_id\030\t \001(\t\022\024\n\014pat" +
       "ient_name\030\n \001(\t\022\023\n\013patient_age\030\013 \001(\003\022\023\n\013" +
-      "patient_sex\030\014 \001(\003\0224\n\ncheck_list\030\r \001(\0132 ." +
+      "patient_sex\030\014 \001(\003\0224\n\ncheck_list\030\r \003(\0132 ." +
       "western_algorithm.CheckListItem\022:\n\rposit" +
-      "ive_list\030\016 \001(\0132#.western_algorithm.Posit" +
+      "ive_list\030\016 \003(\0132#.western_algorithm.Posit" +
       "iveListItem\0220\n\010hb_temps\030\017 \003(\0132\036.infrared" +
       "_v2_algorithm.HbTemps\022:\n\022ren_du_temperat" +
       "ure\030\020 \003(\0132\036.infrared_v2_algorithm.HbTemp" +

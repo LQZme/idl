@@ -158,12 +158,20 @@
                   "title": "患者性别"
                 },
                 "check_list": {
-                  "$ref": "#/definitions/western_algorithmCheckListItem",
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "$ref": "#/definitions/western_algorithmCheckListItem"
+                  },
                   "description": "检查所见",
                   "title": "病理生理状态检查与提示"
                 },
                 "positive_list": {
-                  "$ref": "#/definitions/western_algorithmPositiveListItem",
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "$ref": "#/definitions/western_algorithmPositiveListItem"
+                  },
                   "title": "结果提示"
                 },
                 "hb_temps": {
@@ -599,12 +607,20 @@
           "title": "患者性别"
         },
         "check_list": {
-          "$ref": "#/definitions/western_algorithmCheckListItem",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/western_algorithmCheckListItem"
+          },
           "description": "检查所见",
           "title": "病理生理状态检查与提示"
         },
         "positive_list": {
-          "$ref": "#/definitions/western_algorithmPositiveListItem",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/western_algorithmPositiveListItem"
+          },
           "title": "结果提示"
         },
         "hb_temps": {
