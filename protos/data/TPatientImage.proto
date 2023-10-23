@@ -53,7 +53,7 @@ message TPatientImage {
 
 message GetTPatientImageRequest {
   //主键id
-  string check_id = 2;
+  string check_id = 1;
 }
 
 message patientImageSubRequest {
