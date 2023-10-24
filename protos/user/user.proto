@@ -43,13 +43,14 @@ message OidcCallbackRequest{
 
 //用户信息
 message Info{
-  string user_id = 1;//用户id
+  string username = 1;//用户名/登录账号
   string name = 2;//姓名
-  string avatar = 3;//头像
-  repeated Department departments = 4;//部门
-  repeated Role roles = 5;//角色
-  string access_token = 6;//访问令牌
-  string expires_at = 7;//过期时间
+  string email = 3;//邮箱
+  string avatar = 4;//头像
+  repeated Department departments = 5;//部门
+  repeated Role roles = 6;//角色
+  string access_token = 7;//访问令牌
+  string expires_at = 8;//过期时间
 }
 
 //角色
