@@ -1,0 +1,341 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "data/TAlgoRecord.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "AlgoRecordService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/algo/record": {
+      "get": {
+        "summary": "查询算法记录",
+        "operationId": "AlgoRecordService_GetTAlgoRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalTAlgoRecord"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "checkId",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "algoVersion",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "AlgoRecordService"
+        ]
+      },
+      "post": {
+        "summary": "添加算法记录",
+        "operationId": "AlgoRecordService_CreateTAlgoRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalCreateTAlgoRecordResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalCreateTAlgoRecordRequest"
+            }
+          }
+        ],
+        "tags": [
+          "AlgoRecordService"
+        ]
+      },
+      "put": {
+        "summary": "更新算法记录",
+        "operationId": "AlgoRecordService_UpdateTAlgoRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTAlgoRecordResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalUpdateTAlgoRecordRequest"
+            }
+          }
+        ],
+        "tags": [
+          "AlgoRecordService"
+        ]
+      }
+    },
+    "/v1/algo/record/list": {
+      "post": {
+        "summary": "分页查询算法记录",
+        "operationId": "AlgoRecordService_QueryTAlgoRecordInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalListAlgoRecordResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalQueryTAlgoRecordRequest"
+            }
+          }
+        ],
+        "tags": [
+          "AlgoRecordService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "medicalAlgoReceiveFinishResponse": {
+      "type": "object",
+      "properties": {
+        "checkId": {
+          "type": "string"
+        },
+        "algoVersion": {
+          "type": "string"
+        }
+      }
+    },
+    "medicalCreateTAlgoRecordRequest": {
+      "type": "object",
+      "properties": {
+        "algo_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "算法id"
+        },
+        "checkId": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "originParam": {
+          "type": "string",
+          "title": "原始请求参数"
+        },
+        "requestParam": {
+          "type": "string",
+          "title": "请求参数"
+        },
+        "responseParam": {
+          "type": "string",
+          "title": "响应参数"
+        }
+      }
+    },
+    "medicalCreateTAlgoRecordResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "添加结果"
+        }
+      }
+    },
+    "medicalListAlgoRecordResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTAlgoRecord"
+          },
+          "title": "list"
+        }
+      }
+    },
+    "medicalQueryTAlgoRecordRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键"
+        },
+        "checkId": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "startTime": {
+          "type": "string",
+          "title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "endTime": {
+          "type": "string",
+          "title": "创建日期-结束时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "pageNum": {
+          "type": "integer",
+          "format": "int32",
+          "title": "页数"
+        },
+        "pageSize": {
+          "type": "integer",
+          "format": "int32",
+          "title": "条数"
+        }
+      }
+    },
+    "medicalTAlgoRecord": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键id"
+        },
+        "checkId": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "responseParam": {
+          "type": "string",
+          "title": "响应参数"
+        }
+      }
+    },
+    "medicalUpdateTAlgoRecordRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键id"
+        },
+        "algo_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "算法id"
+        },
+        "checkId": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "originParam": {
+          "type": "string",
+          "title": "原始请求参数"
+        },
+        "requestParam": {
+          "type": "string",
+          "title": "请求参数"
+        },
+        "responseParam": {
+          "type": "string",
+          "title": "响应参数"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "updateTime": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
+    "medicalUpdateTAlgoRecordResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "更新结果"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}
