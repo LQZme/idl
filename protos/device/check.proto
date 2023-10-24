@@ -147,7 +147,7 @@ message InfraredDataRequest {
     int32 imageWidth = 4;
     // 图像高度，不能为空，单位为像素
     int32 imageHeight = 5;
-    //体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
+    //体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
     optional string positionType = 6;
     // 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
     optional string acquisitionTime = 7;
