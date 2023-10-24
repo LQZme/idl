@@ -1115,11 +1115,11 @@
 									"type": "string"
 								},
 								"region_point_x": {
-									"title": "左下角区域点x坐标",
+									"title": "左上角区域点x坐标",
 									"type": "string"
 								},
 								"region_point_y": {
-									"title": "左下角区域点y坐标",
+									"title": "左上角区域点y坐标",
 									"type": "string"
 								},
 								"region_type": {
@@ -1282,11 +1282,11 @@
 									"type": "string"
 								},
 								"region_point_x": {
-									"title": "左下角区域点x坐标",
+									"title": "左上角区域点x坐标",
 									"type": "string"
 								},
 								"region_point_y": {
-									"title": "左下角区域点y坐标",
+									"title": "左上角区域点y坐标",
 									"type": "string"
 								},
 								"region_type": {
@@ -3543,35 +3543,6 @@
 			}
 		},
 		"/v1/infrared/medical/report": {
-			"get": {
-				"operationId": "InfraredMedicalReportService_Get",
-				"parameters": [
-					{
-						"in": "query",
-						"name": "check_id",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicalGetResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "根据check id获取红外医疗报告",
-				"tags": [
-					"InfraredMedicalReportService"
-				]
-			},
 			"post": {
 				"operationId": "InfraredMedicalReportService_Create",
 				"parameters": [
@@ -3605,6 +3576,35 @@
 			}
 		},
 		"/v1/infrared/medical/report/{check_id}": {
+			"get": {
+				"operationId": "InfraredMedicalReportService_Get",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "check_id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalGetResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据check id获取红外医疗报告",
+				"tags": [
+					"InfraredMedicalReportService"
+				]
+			},
 			"post": {
 				"operationId": "InfraredMedicalReportService_Update",
 				"parameters": [
@@ -3622,9 +3622,13 @@
 						"schema": {
 							"properties": {
 								"check_list": {
-									"$ref": "#/definitions/western_algorithmCheckListItem",
 									"description": "检查所见",
-									"title": "病理生理状态检查与提示"
+									"items": {
+										"$ref": "#/definitions/western_algorithmCheckListItem",
+										"type": "object"
+									},
+									"title": "病理生理状态检查与提示",
+									"type": "array"
 								},
 								"constitution": {
 									"items": {
@@ -3678,8 +3682,12 @@
 									"type": "string"
 								},
 								"positive_list": {
-									"$ref": "#/definitions/western_algorithmPositiveListItem",
-									"title": "结果提示"
+									"items": {
+										"$ref": "#/definitions/western_algorithmPositiveListItem",
+										"type": "object"
+									},
+									"title": "结果提示",
+									"type": "array"
 								},
 								"ren_du_temperature": {
 									"items": {
@@ -6389,84 +6397,6 @@
 				]
 			}
 		},
-		"/v1/patient/image/{id}": {
-			"get": {
-				"operationId": "PatientImageService_GetTPatientImage",
-				"parameters": [
-					{
-						"description": "主键id",
-						"format": "int64",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "query",
-						"name": "check_id",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicalTPatientImage"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "通过主键id三方舌面仪算法结果数据",
-				"tags": [
-					"PatientImageService"
-				]
-			}
-		},
-		"/v1/patient/image/{id}/{check_id}": {
-			"get": {
-				"operationId": "PatientImageService_GetTPatientImage",
-				"parameters": [
-					{
-						"description": "主键id",
-						"format": "int64",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "path",
-						"name": "check_id",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicalTPatientImage"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "通过主键id三方舌面仪算法结果数据",
-				"tags": [
-					"PatientImageService"
-				]
-			}
-		},
 		"/v1/patient/list": {
 			"get": {
 				"operationId": "PatientService_PatientList",
@@ -7966,6 +7896,10 @@
 				},
 				"clinicCode": {
 					"title": "诊所code",
+					"type": "string"
+				},
+				"errorMessage": {
+					"title": "当检查状态为40报告生成失败时  显示失败原因",
 					"type": "string"
 				},
 				"gender": {
@@ -13768,9 +13702,13 @@
 					"type": "string"
 				},
 				"check_list": {
-					"$ref": "#/definitions/western_algorithmCheckListItem",
 					"description": "检查所见",
-					"title": "病理生理状态检查与提示"
+					"items": {
+						"$ref": "#/definitions/western_algorithmCheckListItem",
+						"type": "object"
+					},
+					"title": "病理生理状态检查与提示",
+					"type": "array"
 				},
 				"constitution": {
 					"items": {
@@ -13824,8 +13762,12 @@
 					"type": "string"
 				},
 				"positive_list": {
-					"$ref": "#/definitions/western_algorithmPositiveListItem",
-					"title": "结果提示"
+					"items": {
+						"$ref": "#/definitions/western_algorithmPositiveListItem",
+						"type": "object"
+					},
+					"title": "结果提示",
+					"type": "array"
 				},
 				"ren_du_temperature": {
 					"items": {
@@ -14727,11 +14669,6 @@
 		},
 		"medicalTAlgoRecord": {
 			"properties": {
-				"algo_id": {
-					"format": "int64",
-					"title": "算法id",
-					"type": "string"
-				},
 				"checkId": {
 					"title": "检查id",
 					"type": "string"
@@ -17676,11 +17613,11 @@
 					"type": "string"
 				},
 				"region_point_x": {
-					"title": "左下角区域点x坐标",
+					"title": "左上角区域点x坐标",
 					"type": "string"
 				},
 				"region_point_y": {
-					"title": "左下角区域点y坐标",
+					"title": "左上角区域点y坐标",
 					"type": "string"
 				},
 				"region_type": {
