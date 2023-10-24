@@ -1047,6 +1047,10 @@ func (m *CheckRecordVo) validate(all bool) error {
 		// no validation rules for AliasName
 	}
 
+	if m.ErrorMessage != nil {
+		// no validation rules for ErrorMessage
+	}
+
 	if len(errors) > 0 {
 		return CheckRecordVoMultiError(errors)
 	}
