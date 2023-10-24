@@ -1,0 +1,65 @@
+syntax = "proto3";
+
+package user;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/user";
+option java_package = "user";
+option java_outer_classname = "UserOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service UserService {
+  // 账号密码登录接口
+  rpc PasswordLogin(PasswordLoginRequest)returns(UserInfo){
+    option (google.api.http) = {
+      post: "/v1/user/password_login"
+      body: "*"
+    };
+  };
+  //oidc回调接口
+  rpc OidcCallback(OidcCallbackRequest)returns(UserInfo){
+    option (google.api.http) = {
+      get: "/v1/user/oidc_callback"
+    };
+  };
+  //获取当前登录用户详情
+  rpc UserInfo(google.protobuf.Empty)returns(UserInfo){
+    option (google.api.http) = {
+      get: "/v1/user/info"
+    };
+  };
+}
+//账号密码登录请求
+message PasswordLoginRequest{
+  string username = 1;
+  string password = 2;
+}
+
+//oidc回调请求
+message OidcCallbackRequest{
+  string code = 1;
+  string state = 2;
+}
+
+//用户信息
+message UserInfo{
+  string user_id = 1;//用户id
+  string name = 2;//姓名
+  string avatar = 3;//头像
+  repeated Department departments = 4;//部门
+  repeated Role roles = 5;//角色
+  string access_token = 6;//访问令牌
+  string expires_at = 7;//过期时间
+}
+
+//角色
+message Role{
+  string name = 1;//角色名称
+  string code = 2;//角色编码
+}
+
+//部门
+message Department{
+  string name = 2;//部门名称
+  string code = 3;//部门编码
+}
