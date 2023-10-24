@@ -5419,7 +5419,7 @@ public final class Check {
 
     /**
      * <pre>
-     *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
+     *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
      * </pre>
      *
      * <code>optional string positionType = 6;</code>
@@ -5428,7 +5428,7 @@ public final class Check {
     boolean hasPositionType();
     /**
      * <pre>
-     *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
+     *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
      * </pre>
      *
      * <code>optional string positionType = 6;</code>
@@ -5437,7 +5437,7 @@ public final class Check {
     java.lang.String getPositionType();
     /**
      * <pre>
-     *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
+     *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
      * </pre>
      *
      * <code>optional string positionType = 6;</code>
@@ -5777,7 +5777,7 @@ public final class Check {
     private volatile java.lang.Object positionType_ = "";
     /**
      * <pre>
-     *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
+     *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
      * </pre>
      *
      * <code>optional string positionType = 6;</code>
@@ -5789,7 +5789,7 @@ public final class Check {
     }
     /**
      * <pre>
-     *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
+     *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
      * </pre>
      *
      * <code>optional string positionType = 6;</code>
@@ -5810,7 +5810,7 @@ public final class Check {
     }
     /**
      * <pre>
-     *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
+     *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
      * </pre>
      *
      * <code>optional string positionType = 6;</code>
@@ -7110,7 +7110,7 @@ public final class Check {
       private java.lang.Object positionType_ = "";
       /**
        * <pre>
-       *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
+       *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
        * </pre>
        *
        * <code>optional string positionType = 6;</code>
@@ -7121,7 +7121,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
+       *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
        * </pre>
        *
        * <code>optional string positionType = 6;</code>
@@ -7141,7 +7141,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
+       *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
        * </pre>
        *
        * <code>optional string positionType = 6;</code>
@@ -7162,7 +7162,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
+       *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
        * </pre>
        *
        * <code>optional string positionType = 6;</code>
@@ -7179,7 +7179,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
+       *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
        * </pre>
        *
        * <code>optional string positionType = 6;</code>
@@ -7193,7 +7193,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位
+       *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
        * </pre>
        *
        * <code>optional string positionType = 6;</code>
