@@ -7202,6 +7202,124 @@
 				]
 			}
 		},
+		"/v1/tongue_pulse": {
+			"get": {
+				"operationId": "TonguePulseService_List",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/tongue_pulseListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取列表",
+				"tags": [
+					"TonguePulseService"
+				]
+			},
+			"post": {
+				"operationId": "TonguePulseService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/tongue_pulseTonguePulse"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/tongue_pulseTonguePulse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"TonguePulseService"
+				]
+			},
+			"put": {
+				"operationId": "TonguePulseService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/tongue_pulseTonguePulse"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/tongue_pulseTonguePulse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
+				"tags": [
+					"TonguePulseService"
+				]
+			}
+		},
+		"/v1/tongue_pulse/{id}": {
+			"delete": {
+				"operationId": "TonguePulseService_Delete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除",
+				"tags": [
+					"TonguePulseService"
+				]
+			}
+		},
 		"/v1/user/info": {
 			"get": {
 				"operationId": "UserService_UserInfo",
@@ -21947,6 +22065,57 @@
 				}
 			},
 			"title": "中医治则治法字典表",
+			"type": "object"
+		},
+		"tongue_pulseListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/tongue_pulseTonguePulse",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"tongue_pulseTonguePulse": {
+			"properties": {
+				"classification": {
+					"title": "分类名称",
+					"type": "string"
+				},
+				"classification_code": {
+					"title": "分类编码",
+					"type": "string"
+				},
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"type": {
+					"format": "int64",
+					"title": "类型 1舌象 2脉象",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "舌象脉象字典表",
 			"type": "object"
 		},
 		"userDepartment": {
