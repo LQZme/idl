@@ -1,0 +1,58 @@
+syntax = "proto3";
+
+package apollo.tongue_pulse;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/tongue_pulse";
+option java_package = "apollo.tonguePulse";
+option java_outer_classname = "TonguePulseOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service TonguePulseService {
+  // 获取列表
+  rpc List(google.protobuf.Empty) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/tongue_pulse"
+    };
+  };
+  // 创建
+  rpc Create(TonguePulse) returns(TonguePulse) {
+    option (google.api.http) = {
+      post: "/v1/tongue_pulse"
+      body: "*"
+    };
+  };
+  // 更新
+  rpc Update(TonguePulse) returns(TonguePulse) {
+    option (google.api.http) = {
+      put: "/v1/tongue_pulse"
+      body: "*"
+    };
+  };
+  // 删除
+  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/tongue_pulse/{id}"
+    };
+  };
+}
+
+// 舌象脉象字典表
+message TonguePulse {
+  int64 id = 1;
+  string code = 2; // 编码
+  string name = 3; // 名称
+  string classification_code = 4; // 分类编码
+  string classification = 5; // 分类名称
+  int64 type = 6; // 类型 1舌象 2脉象
+  string create_time = 11; // 创建时间
+  string update_time = 12; // 更新时间
+}
+
+message ListResponse {
+  repeated TonguePulse items = 1;
+}
+
+message DeleteRequest {
+  int64 id = 1;
+}
