@@ -10,20 +10,20 @@ import "google/api/annotations.proto";
 
 service UserService {
   // 账号密码登录接口
-  rpc PasswordLogin(PasswordLoginRequest)returns(UserInfo){
+  rpc PasswordLogin(PasswordLoginRequest)returns(Info){
     option (google.api.http) = {
       post: "/v1/user/password_login"
       body: "*"
     };
   };
   //oidc回调接口
-  rpc OidcCallback(OidcCallbackRequest)returns(UserInfo){
+  rpc OidcCallback(OidcCallbackRequest)returns(Info){
     option (google.api.http) = {
       get: "/v1/user/oidc_callback"
     };
   };
   //获取当前登录用户详情
-  rpc UserInfo(google.protobuf.Empty)returns(UserInfo){
+  rpc UserInfo(google.protobuf.Empty)returns(Info){
     option (google.api.http) = {
       get: "/v1/user/info"
     };
@@ -42,7 +42,7 @@ message OidcCallbackRequest{
 }
 
 //用户信息
-message UserInfo{
+message Info{
   string user_id = 1;//用户id
   string name = 2;//姓名
   string avatar = 3;//头像
