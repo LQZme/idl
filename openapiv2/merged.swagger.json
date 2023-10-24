@@ -22150,6 +22150,10 @@
 					"title": "部门",
 					"type": "array"
 				},
+				"email": {
+					"title": "邮箱",
+					"type": "string"
+				},
 				"expires_at": {
 					"title": "过期时间",
 					"type": "string"
@@ -22166,8 +22170,8 @@
 					"title": "角色",
 					"type": "array"
 				},
-				"user_id": {
-					"title": "用户id",
+				"username": {
+					"title": "用户名/登录账号",
 					"type": "string"
 				}
 			},

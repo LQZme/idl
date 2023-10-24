@@ -156,13 +156,17 @@
     "userInfo": {
       "type": "object",
       "properties": {
-        "user_id": {
+        "username": {
           "type": "string",
-          "title": "用户id"
+          "title": "用户名/登录账号"
         },
         "name": {
           "type": "string",
           "title": "姓名"
+        },
+        "email": {
+          "type": "string",
+          "title": "邮箱"
         },
         "avatar": {
           "type": "string",
