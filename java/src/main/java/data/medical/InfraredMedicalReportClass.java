@@ -7268,19 +7268,20 @@ public final class InfraredMedicalReportClass {
       "ure\030\020 \003(\0132\036.infrared_v2_algorithm.HbTemp" +
       "s\0225\n\014sympton_list\030\021 \003(\0132\037.infrared_v2_al" +
       "gorithm.Syndrome\0229\n\014constitution\030\022 \003(\0132#" +
-      ".infrared_v2_algorithm.Constitution2\203\003\n\034" +
-      "InfraredMedicalReportService\022_\n\003Get\022\030.da" +
+      ".infrared_v2_algorithm.Constitution2\216\003\n\034" +
+      "InfraredMedicalReportService\022j\n\003Get\022\030.da" +
       "ta.medical.GetRequest\032\031.data.medical.Get" +
-      "Response\"#\202\323\344\223\002\035\022\033/v1/infrared/medical/r" +
-      "eport\022z\n\006Create\022#.data.medical.InfraredM" +
-      "edicalReport\032#.data.medical.InfraredMedi" +
-      "calReport\"&\202\323\344\223\002 \"\033/v1/infrared/medical/" +
-      "report:\001*\022\205\001\n\006Update\022#.data.medical.Infr" +
-      "aredMedicalReport\032#.data.medical.Infrare" +
-      "dMedicalReport\"1\202\323\344\223\002+\"&/v1/infrared/med" +
-      "ical/report/{check_id}:\001*BR\n\014data.medica" +
-      "lB\032InfraredMedicalReportClassZ&gitlab.yz" +
-      "ygs.com/physician/idl/go/datab\006proto3"
+      "Response\".\202\323\344\223\002(\022&/v1/infrared/medical/r" +
+      "eport/{check_id}\022z\n\006Create\022#.data.medica" +
+      "l.InfraredMedicalReport\032#.data.medical.I" +
+      "nfraredMedicalReport\"&\202\323\344\223\002 \"\033/v1/infrar" +
+      "ed/medical/report:\001*\022\205\001\n\006Update\022#.data.m" +
+      "edical.InfraredMedicalReport\032#.data.medi" +
+      "cal.InfraredMedicalReport\"1\202\323\344\223\002+\"&/v1/i" +
+      "nfrared/medical/report/{check_id}:\001*BR\n\014" +
+      "data.medicalB\032InfraredMedicalReportClass" +
+      "Z&gitlab.yzygs.com/physician/idl/go/data" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
