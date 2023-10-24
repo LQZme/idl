@@ -526,6 +526,10 @@
         "aliasName": {
           "type": "string",
           "title": "前端实际展示的项目名称   (此字段为外部his自己内部的检测名称别名，如果是素问内部检查和projectName属性一致)"
+        },
+        "errorMessage": {
+          "type": "string",
+          "title": "当检查状态为40报告生成失败时  显示失败原因"
         }
       },
       "title": "检查记录信息"
