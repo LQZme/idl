@@ -14,7 +14,7 @@ service InfraredMedicalReportService {
   // 根据check id获取红外医疗报告
   rpc Get(GetRequest) returns (GetResponse) {
     option (google.api.http) = {
-      get: "/v1/infrared/medical/report"
+      get: "/v1/infrared/medical/report/{check_id}"
     };
   }
   // 创建红外医疗报告
