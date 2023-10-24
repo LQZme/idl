@@ -7271,6 +7271,99 @@
 					"TherapeuticMethodService"
 				]
 			}
+		},
+		"/v1/user/info": {
+			"get": {
+				"operationId": "UserService_UserInfo",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/userInfo"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取当前登录用户详情",
+				"tags": [
+					"UserService"
+				]
+			}
+		},
+		"/v1/user/oidc_callback": {
+			"get": {
+				"operationId": "UserService_OidcCallback",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "state",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/userInfo"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "oidc回调接口",
+				"tags": [
+					"UserService"
+				]
+			}
+		},
+		"/v1/user/password_login": {
+			"post": {
+				"operationId": "UserService_PasswordLogin",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/userPasswordLoginRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/userInfo"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "账号密码登录接口",
+				"tags": [
+					"UserService"
+				]
+			}
 		}
 	},
 	"definitions": {
@@ -21917,6 +22010,88 @@
 				}
 			},
 			"title": "中医治则治法字典表",
+			"type": "object"
+		},
+		"userDepartment": {
+			"properties": {
+				"code": {
+					"title": "部门编码",
+					"type": "string"
+				},
+				"name": {
+					"title": "部门名称",
+					"type": "string"
+				}
+			},
+			"title": "部门",
+			"type": "object"
+		},
+		"userInfo": {
+			"properties": {
+				"access_token": {
+					"title": "访问令牌",
+					"type": "string"
+				},
+				"avatar": {
+					"title": "头像",
+					"type": "string"
+				},
+				"departments": {
+					"items": {
+						"$ref": "#/definitions/userDepartment",
+						"type": "object"
+					},
+					"title": "部门",
+					"type": "array"
+				},
+				"expires_at": {
+					"title": "过期时间",
+					"type": "string"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"roles": {
+					"items": {
+						"$ref": "#/definitions/userRole",
+						"type": "object"
+					},
+					"title": "角色",
+					"type": "array"
+				},
+				"user_id": {
+					"title": "用户id",
+					"type": "string"
+				}
+			},
+			"title": "用户信息",
+			"type": "object"
+		},
+		"userPasswordLoginRequest": {
+			"properties": {
+				"password": {
+					"type": "string"
+				},
+				"username": {
+					"type": "string"
+				}
+			},
+			"title": "账号密码登录请求",
+			"type": "object"
+		},
+		"userRole": {
+			"properties": {
+				"code": {
+					"title": "角色编码",
+					"type": "string"
+				},
+				"name": {
+					"title": "角色名称",
+					"type": "string"
+				}
+			},
+			"title": "角色",
 			"type": "object"
 		},
 		"western_algorithmCheckListItem": {
