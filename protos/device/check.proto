@@ -264,6 +264,8 @@ message CheckRecordVo {
     optional string aliasName = 17;
     //当检查状态为40报告生成失败时  显示失败原因
     optional string errorMessage = 18;
+    //机构名称
+    optional string clinicName = 19;
 }
 // 设备检查创建实体
 message CreateCheckRecordInsertDtoRequest {

@@ -6240,6 +6240,64 @@ public final class InfraredCheck {
      */
     com.google.protobuf.ByteString
         getAliasNameBytes();
+
+    /**
+     * <pre>
+     *当检查状态为40报告生成失败时  显示失败原因
+     * </pre>
+     *
+     * <code>optional string errorMessage = 18;</code>
+     * @return Whether the errorMessage field is set.
+     */
+    boolean hasErrorMessage();
+    /**
+     * <pre>
+     *当检查状态为40报告生成失败时  显示失败原因
+     * </pre>
+     *
+     * <code>optional string errorMessage = 18;</code>
+     * @return The errorMessage.
+     */
+    java.lang.String getErrorMessage();
+    /**
+     * <pre>
+     *当检查状态为40报告生成失败时  显示失败原因
+     * </pre>
+     *
+     * <code>optional string errorMessage = 18;</code>
+     * @return The bytes for errorMessage.
+     */
+    com.google.protobuf.ByteString
+        getErrorMessageBytes();
+
+    /**
+     * <pre>
+     *机构名称
+     * </pre>
+     *
+     * <code>optional string clinicName = 19;</code>
+     * @return Whether the clinicName field is set.
+     */
+    boolean hasClinicName();
+    /**
+     * <pre>
+     *机构名称
+     * </pre>
+     *
+     * <code>optional string clinicName = 19;</code>
+     * @return The clinicName.
+     */
+    java.lang.String getClinicName();
+    /**
+     * <pre>
+     *机构名称
+     * </pre>
+     *
+     * <code>optional string clinicName = 19;</code>
+     * @return The bytes for clinicName.
+     */
+    com.google.protobuf.ByteString
+        getClinicNameBytes();
   }
   /**
    * <pre>
@@ -6269,6 +6327,8 @@ public final class InfraredCheck {
       checkTime_ = "";
       aliasCode_ = "";
       aliasName_ = "";
+      errorMessage_ = "";
+      clinicName_ = "";
     }
 
     @java.lang.Override
@@ -6291,6 +6351,7 @@ public final class InfraredCheck {
               data.medical.InfraredCheck.CheckRecordVo.class, data.medical.InfraredCheck.CheckRecordVo.Builder.class);
     }
 
+    private int bitField0_;
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
@@ -6898,6 +6959,124 @@ public final class InfraredCheck {
       }
     }
 
+    public static final int ERRORMESSAGE_FIELD_NUMBER = 18;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object errorMessage_ = "";
+    /**
+     * <pre>
+     *当检查状态为40报告生成失败时  显示失败原因
+     * </pre>
+     *
+     * <code>optional string errorMessage = 18;</code>
+     * @return Whether the errorMessage field is set.
+     */
+    @java.lang.Override
+    public boolean hasErrorMessage() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     *当检查状态为40报告生成失败时  显示失败原因
+     * </pre>
+     *
+     * <code>optional string errorMessage = 18;</code>
+     * @return The errorMessage.
+     */
+    @java.lang.Override
+    public java.lang.String getErrorMessage() {
+      java.lang.Object ref = errorMessage_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        errorMessage_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *当检查状态为40报告生成失败时  显示失败原因
+     * </pre>
+     *
+     * <code>optional string errorMessage = 18;</code>
+     * @return The bytes for errorMessage.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getErrorMessageBytes() {
+      java.lang.Object ref = errorMessage_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        errorMessage_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CLINICNAME_FIELD_NUMBER = 19;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object clinicName_ = "";
+    /**
+     * <pre>
+     *机构名称
+     * </pre>
+     *
+     * <code>optional string clinicName = 19;</code>
+     * @return Whether the clinicName field is set.
+     */
+    @java.lang.Override
+    public boolean hasClinicName() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     *机构名称
+     * </pre>
+     *
+     * <code>optional string clinicName = 19;</code>
+     * @return The clinicName.
+     */
+    @java.lang.Override
+    public java.lang.String getClinicName() {
+      java.lang.Object ref = clinicName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        clinicName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构名称
+     * </pre>
+     *
+     * <code>optional string clinicName = 19;</code>
+     * @return The bytes for clinicName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getClinicNameBytes() {
+      java.lang.Object ref = clinicName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        clinicName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -6962,6 +7141,12 @@ public final class InfraredCheck {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(aliasName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 17, aliasName_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 18, errorMessage_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 19, clinicName_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -7029,6 +7214,12 @@ public final class InfraredCheck {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(aliasName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(17, aliasName_);
       }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(18, errorMessage_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(19, clinicName_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -7078,6 +7269,16 @@ public final class InfraredCheck {
           .equals(other.getAliasCode())) return false;
       if (!getAliasName()
           .equals(other.getAliasName())) return false;
+      if (hasErrorMessage() != other.hasErrorMessage()) return false;
+      if (hasErrorMessage()) {
+        if (!getErrorMessage()
+            .equals(other.getErrorMessage())) return false;
+      }
+      if (hasClinicName() != other.hasClinicName()) return false;
+      if (hasClinicName()) {
+        if (!getClinicName()
+            .equals(other.getClinicName())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7129,6 +7330,14 @@ public final class InfraredCheck {
       hash = (53 * hash) + getAliasCode().hashCode();
       hash = (37 * hash) + ALIASNAME_FIELD_NUMBER;
       hash = (53 * hash) + getAliasName().hashCode();
+      if (hasErrorMessage()) {
+        hash = (37 * hash) + ERRORMESSAGE_FIELD_NUMBER;
+        hash = (53 * hash) + getErrorMessage().hashCode();
+      }
+      if (hasClinicName()) {
+        hash = (37 * hash) + CLINICNAME_FIELD_NUMBER;
+        hash = (53 * hash) + getClinicName().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7281,6 +7490,8 @@ public final class InfraredCheck {
         checkTime_ = "";
         aliasCode_ = "";
         aliasName_ = "";
+        errorMessage_ = "";
+        clinicName_ = "";
         return this;
       }
 
@@ -7365,6 +7576,16 @@ public final class InfraredCheck {
         if (((from_bitField0_ & 0x00010000) != 0)) {
           result.aliasName_ = aliasName_;
         }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00020000) != 0)) {
+          result.errorMessage_ = errorMessage_;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00040000) != 0)) {
+          result.clinicName_ = clinicName_;
+          to_bitField0_ |= 0x00000002;
+        }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -7484,6 +7705,16 @@ public final class InfraredCheck {
           bitField0_ |= 0x00010000;
           onChanged();
         }
+        if (other.hasErrorMessage()) {
+          errorMessage_ = other.errorMessage_;
+          bitField0_ |= 0x00020000;
+          onChanged();
+        }
+        if (other.hasClinicName()) {
+          clinicName_ = other.clinicName_;
+          bitField0_ |= 0x00040000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -7595,6 +7826,16 @@ public final class InfraredCheck {
                 bitField0_ |= 0x00010000;
                 break;
               } // case 138
+              case 146: {
+                errorMessage_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00020000;
+                break;
+              } // case 146
+              case 154: {
+                clinicName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00040000;
+                break;
+              } // case 154
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -8884,6 +9125,212 @@ public final class InfraredCheck {
         checkByteStringIsUtf8(value);
         aliasName_ = value;
         bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object errorMessage_ = "";
+      /**
+       * <pre>
+       *当检查状态为40报告生成失败时  显示失败原因
+       * </pre>
+       *
+       * <code>optional string errorMessage = 18;</code>
+       * @return Whether the errorMessage field is set.
+       */
+      public boolean hasErrorMessage() {
+        return ((bitField0_ & 0x00020000) != 0);
+      }
+      /**
+       * <pre>
+       *当检查状态为40报告生成失败时  显示失败原因
+       * </pre>
+       *
+       * <code>optional string errorMessage = 18;</code>
+       * @return The errorMessage.
+       */
+      public java.lang.String getErrorMessage() {
+        java.lang.Object ref = errorMessage_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          errorMessage_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *当检查状态为40报告生成失败时  显示失败原因
+       * </pre>
+       *
+       * <code>optional string errorMessage = 18;</code>
+       * @return The bytes for errorMessage.
+       */
+      public com.google.protobuf.ByteString
+          getErrorMessageBytes() {
+        java.lang.Object ref = errorMessage_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          errorMessage_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *当检查状态为40报告生成失败时  显示失败原因
+       * </pre>
+       *
+       * <code>optional string errorMessage = 18;</code>
+       * @param value The errorMessage to set.
+       * @return This builder for chaining.
+       */
+      public Builder setErrorMessage(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        errorMessage_ = value;
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *当检查状态为40报告生成失败时  显示失败原因
+       * </pre>
+       *
+       * <code>optional string errorMessage = 18;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearErrorMessage() {
+        errorMessage_ = getDefaultInstance().getErrorMessage();
+        bitField0_ = (bitField0_ & ~0x00020000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *当检查状态为40报告生成失败时  显示失败原因
+       * </pre>
+       *
+       * <code>optional string errorMessage = 18;</code>
+       * @param value The bytes for errorMessage to set.
+       * @return This builder for chaining.
+       */
+      public Builder setErrorMessageBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        errorMessage_ = value;
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object clinicName_ = "";
+      /**
+       * <pre>
+       *机构名称
+       * </pre>
+       *
+       * <code>optional string clinicName = 19;</code>
+       * @return Whether the clinicName field is set.
+       */
+      public boolean hasClinicName() {
+        return ((bitField0_ & 0x00040000) != 0);
+      }
+      /**
+       * <pre>
+       *机构名称
+       * </pre>
+       *
+       * <code>optional string clinicName = 19;</code>
+       * @return The clinicName.
+       */
+      public java.lang.String getClinicName() {
+        java.lang.Object ref = clinicName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          clinicName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构名称
+       * </pre>
+       *
+       * <code>optional string clinicName = 19;</code>
+       * @return The bytes for clinicName.
+       */
+      public com.google.protobuf.ByteString
+          getClinicNameBytes() {
+        java.lang.Object ref = clinicName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          clinicName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构名称
+       * </pre>
+       *
+       * <code>optional string clinicName = 19;</code>
+       * @param value The clinicName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        clinicName_ = value;
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构名称
+       * </pre>
+       *
+       * <code>optional string clinicName = 19;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClinicName() {
+        clinicName_ = getDefaultInstance().getClinicName();
+        bitField0_ = (bitField0_ & ~0x00040000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构名称
+       * </pre>
+       *
+       * <code>optional string clinicName = 19;</code>
+       * @param value The bytes for clinicName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClinicNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        clinicName_ = value;
+        bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
@@ -15487,7 +15934,7 @@ public final class InfraredCheck {
       "mRange\"o\n\023EnvironParamRequest\022\014\n\004type\030\001 " +
       "\001(\003\022\020\n\010typeText\030\002 \001(\t\022\021\n\tparamName\030\003 \001(\t" +
       "\022\022\n\nparamValue\030\004 \001(\t\022\021\n\tasDefault\030\005 \001(\010\"" +
-      "\302\002\n\rCheckRecordVo\022\n\n\002id\030\001 \001(\003\022\022\n\nclinicC" +
+      "\226\003\n\rCheckRecordVo\022\n\n\002id\030\001 \001(\003\022\022\n\nclinicC" +
       "ode\030\002 \001(\t\022\021\n\tpatientId\030\003 \001(\t\022\017\n\007checkId\030" +
       "\004 \001(\t\022\017\n\007visitNo\030\005 \001(\t\022\020\n\010username\030\006 \001(\t" +
       "\022\r\n\005phone\030\007 \001(\t\022\016\n\006gender\030\010 \001(\003\022\013\n\003age\030\t" +
@@ -15495,42 +15942,44 @@ public final class InfraredCheck {
       "\022\023\n\013projectName\030\014 \001(\t\022\023\n\013checkStatus\030\r \001" +
       "(\003\022\027\n\017applicationTime\030\016 \001(\t\022\021\n\tcheckTime" +
       "\030\017 \001(\t\022\021\n\taliasCode\030\020 \001(\t\022\021\n\taliasName\030\021" +
-      " \001(\t\".\n\034CreateTInfraredCheckResponse\022\016\n\006" +
-      "result\030\001 \001(\t\"\365\004\n\025InfraredCheckResponse\022\n" +
-      "\n\002id\030\001 \001(\003\022\r\n\005msgId\030\002 \001(\t\022\027\n\017temperature" +
-      "sUrl\030\003 \001(\t\022\024\n\014grayscaleUrl\030\004 \001(\t\022\020\n\010imag" +
-      "eUrl\030\005 \001(\t\022\022\n\nimageWidth\030\006 \001(\003\022\023\n\013imageH" +
-      "eight\030\007 \001(\003\022\024\n\014positionType\030\010 \001(\t\022\024\n\014pos" +
-      "itionName\030\t \001(\t\022\022\n\ncreateTime\030\n \001(\t\022\036\n\026t" +
-      "emperatureCoefficient\030\013 \001(\003\022\020\n\010uniqueId\030" +
-      "\014 \001(\t\022\027\n\017acquisitionTime\030\r \001(\t\0228\n\renviro" +
-      "nParams\030\016 \003(\0132!.data.medical.EnvironPara" +
-      "mRequest\022\023\n\006temMax\030\017 \001(\001H\000\210\001\001\022\023\n\006temMin\030" +
-      "\020 \001(\001H\001\210\001\001\022\024\n\007grayMax\030\021 \001(\005H\002\210\001\001\022\024\n\007gray" +
-      "Min\030\022 \001(\005H\003\210\001\001\022\023\n\006temAvg\030\023 \001(\001H\004\210\001\001\022\026\n\tt" +
-      "emPosDev\030\024 \001(\001H\005\210\001\001\022\026\n\ttemNegDev\030\025 \001(\001H\006" +
-      "\210\001\001\022\025\n\010temRange\030\026 \001(\001H\007\210\001\001B\t\n\007_temMaxB\t\n" +
-      "\007_temMinB\n\n\010_grayMaxB\n\n\010_grayMinB\t\n\007_tem" +
-      "AvgB\014\n\n_temPosDevB\014\n\n_temNegDevB\013\n\t_temR" +
-      "ange\"`\n\031ListInfraredCheckResponse\022C\n\026inf" +
-      "raredCheckResponses\030\001 \003(\0132#.data.medical" +
-      ".InfraredCheckResponse\"-\n\032InfraredCheckF" +
-      "inishRequest\022\017\n\007checkId\030\001 \001(\t\"-\n\033Infrare" +
-      "dCheckFinishResponse\022\016\n\006result\030\001 \001(\t2\322\003\n" +
-      "\024InfraredCheckService\022\212\001\n\021GetTInfraredCh" +
-      "eck\022&.data.medical.GetTInfraredCheckRequ" +
-      "est\032\'.data.medical.ListInfraredCheckResp" +
-      "onse\"$\202\323\344\223\002\036\022\034/v1/infrared/check/{checkI" +
-      "d}\022\214\001\n\024CreateTInfraredCheck\022).data.medic" +
-      "al.CreateTInfraredCheckRequest\032*.data.me" +
-      "dical.CreateTInfraredCheckResponse\"\035\202\323\344\223" +
-      "\002\027\"\022/v1/infrared/check:\001*\022\235\001\n\031NotifyInfr" +
-      "aredCheckFinish\022(.data.medical.InfraredC" +
-      "heckFinishRequest\032).data.medical.Infrare" +
-      "dCheckFinishResponse\"+\202\323\344\223\002%\" /v1/infrar" +
-      "ed/check/notify/finish:\001*BE\n\014data.medica" +
-      "lB\rInfraredCheckZ&gitlab.yzygs.com/physi" +
-      "cian/idl/go/datab\006proto3"
+      " \001(\t\022\031\n\014errorMessage\030\022 \001(\tH\000\210\001\001\022\027\n\nclini" +
+      "cName\030\023 \001(\tH\001\210\001\001B\017\n\r_errorMessageB\r\n\013_cl" +
+      "inicName\".\n\034CreateTInfraredCheckResponse" +
+      "\022\016\n\006result\030\001 \001(\t\"\365\004\n\025InfraredCheckRespon" +
+      "se\022\n\n\002id\030\001 \001(\003\022\r\n\005msgId\030\002 \001(\t\022\027\n\017tempera" +
+      "turesUrl\030\003 \001(\t\022\024\n\014grayscaleUrl\030\004 \001(\t\022\020\n\010" +
+      "imageUrl\030\005 \001(\t\022\022\n\nimageWidth\030\006 \001(\003\022\023\n\013im" +
+      "ageHeight\030\007 \001(\003\022\024\n\014positionType\030\010 \001(\t\022\024\n" +
+      "\014positionName\030\t \001(\t\022\022\n\ncreateTime\030\n \001(\t\022" +
+      "\036\n\026temperatureCoefficient\030\013 \001(\003\022\020\n\010uniqu" +
+      "eId\030\014 \001(\t\022\027\n\017acquisitionTime\030\r \001(\t\0228\n\ren" +
+      "vironParams\030\016 \003(\0132!.data.medical.Environ" +
+      "ParamRequest\022\023\n\006temMax\030\017 \001(\001H\000\210\001\001\022\023\n\006tem" +
+      "Min\030\020 \001(\001H\001\210\001\001\022\024\n\007grayMax\030\021 \001(\005H\002\210\001\001\022\024\n\007" +
+      "grayMin\030\022 \001(\005H\003\210\001\001\022\023\n\006temAvg\030\023 \001(\001H\004\210\001\001\022" +
+      "\026\n\ttemPosDev\030\024 \001(\001H\005\210\001\001\022\026\n\ttemNegDev\030\025 \001" +
+      "(\001H\006\210\001\001\022\025\n\010temRange\030\026 \001(\001H\007\210\001\001B\t\n\007_temMa" +
+      "xB\t\n\007_temMinB\n\n\010_grayMaxB\n\n\010_grayMinB\t\n\007" +
+      "_temAvgB\014\n\n_temPosDevB\014\n\n_temNegDevB\013\n\t_" +
+      "temRange\"`\n\031ListInfraredCheckResponse\022C\n" +
+      "\026infraredCheckResponses\030\001 \003(\0132#.data.med" +
+      "ical.InfraredCheckResponse\"-\n\032InfraredCh" +
+      "eckFinishRequest\022\017\n\007checkId\030\001 \001(\t\"-\n\033Inf" +
+      "raredCheckFinishResponse\022\016\n\006result\030\001 \001(\t" +
+      "2\322\003\n\024InfraredCheckService\022\212\001\n\021GetTInfrar" +
+      "edCheck\022&.data.medical.GetTInfraredCheck" +
+      "Request\032\'.data.medical.ListInfraredCheck" +
+      "Response\"$\202\323\344\223\002\036\022\034/v1/infrared/check/{ch" +
+      "eckId}\022\214\001\n\024CreateTInfraredCheck\022).data.m" +
+      "edical.CreateTInfraredCheckRequest\032*.dat" +
+      "a.medical.CreateTInfraredCheckResponse\"\035" +
+      "\202\323\344\223\002\027\"\022/v1/infrared/check:\001*\022\235\001\n\031Notify" +
+      "InfraredCheckFinish\022(.data.medical.Infra" +
+      "redCheckFinishRequest\032).data.medical.Inf" +
+      "raredCheckFinishResponse\"+\202\323\344\223\002%\" /v1/in" +
+      "frared/check/notify/finish:\001*BE\n\014data.me" +
+      "dicalB\rInfraredCheckZ&gitlab.yzygs.com/p" +
+      "hysician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -15560,7 +16009,7 @@ public final class InfraredCheck {
     internal_static_data_medical_CheckRecordVo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CheckRecordVo_descriptor,
-        new java.lang.String[] { "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "CheckType", "Project", "ProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", });
+        new java.lang.String[] { "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "CheckType", "Project", "ProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "ErrorMessage", "ClinicName", });
     internal_static_data_medical_CreateTInfraredCheckResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_data_medical_CreateTInfraredCheckResponse_fieldAccessorTable = new
