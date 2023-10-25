@@ -106,7 +106,8 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/medicalTemperatureMeasurementToolsItem"
+              "type": "object",
+              "properties": {}
             }
           },
           "default": {
@@ -119,14 +120,12 @@
         "parameters": [
           {
             "name": "check_id",
-            "description": "检查id",
             "in": "path",
             "required": true,
             "type": "string"
           },
           {
             "name": "user_id",
-            "description": "用户id",
             "in": "path",
             "required": true,
             "type": "string"
@@ -138,95 +137,12 @@
             "schema": {
               "type": "object",
               "properties": {
-                "id": {
-                  "type": "string",
-                  "format": "int64"
-                },
-                "position": {
-                  "type": "string",
-                  "title": "体位"
-                },
-                "region_type": {
-                  "type": "string",
-                  "format": "int64",
-                  "title": "区域类型 1 点 2 方形 3 圆形"
-                },
-                "region_name": {
-                  "type": "string",
-                  "title": "区域名称"
-                },
-                "region_point_x": {
-                  "type": "string",
-                  "title": "左上角区域点x坐标"
-                },
-                "region_point_y": {
-                  "type": "string",
-                  "title": "左上角区域点y坐标"
-                },
-                "region_point_radius": {
-                  "type": "string",
-                  "title": "区域半径，用于圆形工具"
-                },
-                "region_point_length": {
-                  "type": "string",
-                  "title": "区域长度，用于方形工具"
-                },
-                "status": {
-                  "type": "string",
-                  "format": "int64",
-                  "title": "是否隐藏 1是 2否"
-                },
-                "temp_max": {
-                  "type": "string",
-                  "title": "最高温度"
-                },
-                "temp_min": {
-                  "type": "string",
-                  "title": "最低温度"
-                },
-                "temp_avg": {
-                  "type": "string",
-                  "title": "平均温度"
-                },
-                "update_time": {
-                  "type": "string",
-                  "title": "更新时间"
-                },
-                "user_name": {
-                  "type": "string",
-                  "title": "用户名"
-                },
-                "position_name": {
-                  "type": "string",
-                  "title": "体位名称"
-                },
-                "right_region_point_x": {
-                  "type": "string",
-                  "title": "右下角区域点x坐标"
-                },
-                "right_region_point_y": {
-                  "type": "string",
-                  "title": "右下角区域点y坐标"
-                },
-                "point1": {
-                  "type": "string",
-                  "title": "体位1"
-                },
-                "point2": {
-                  "type": "string",
-                  "title": "体位2"
-                },
-                "number": {
-                  "type": "string",
-                  "title": "数量"
-                },
-                "position_type": {
-                  "type": "string",
-                  "title": "体位类型"
-                },
-                "type": {
-                  "type": "string",
-                  "title": "分类"
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "$ref": "#/definitions/medicalTemperatureMeasurementToolsItem"
+                  }
                 }
               }
             }

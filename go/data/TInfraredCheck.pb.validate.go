@@ -266,6 +266,22 @@ func (m *CreateTInfraredCheckRequest) validate(all bool) error {
 		// no validation rules for GrayMin
 	}
 
+	if m.TemAvg != nil {
+		// no validation rules for TemAvg
+	}
+
+	if m.TemPosDev != nil {
+		// no validation rules for TemPosDev
+	}
+
+	if m.TemNegDev != nil {
+		// no validation rules for TemNegDev
+	}
+
+	if m.TemRange != nil {
+		// no validation rules for TemRange
+	}
+
 	if len(errors) > 0 {
 		return CreateTInfraredCheckRequestMultiError(errors)
 	}
@@ -794,6 +810,22 @@ func (m *InfraredCheckResponse) validate(all bool) error {
 
 	if m.GrayMin != nil {
 		// no validation rules for GrayMin
+	}
+
+	if m.TemAvg != nil {
+		// no validation rules for TemAvg
+	}
+
+	if m.TemPosDev != nil {
+		// no validation rules for TemPosDev
+	}
+
+	if m.TemNegDev != nil {
+		// no validation rules for TemNegDev
+	}
+
+	if m.TemRange != nil {
+		// no validation rules for TemRange
 	}
 
 	if len(errors) > 0 {

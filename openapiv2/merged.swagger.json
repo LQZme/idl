@@ -984,6 +984,40 @@
 				]
 			}
 		},
+		"/v1/data/infrared_check_temp_measure_mask/check/user/create": {
+			"post": {
+				"operationId": "InfraredCheckTempMeasureMaskService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalcreateRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"InfraredCheckTempMeasureMaskService"
+				]
+			}
+		},
 		"/v1/data/infrared_check_temp_measure_mask/check/{check_id}/user/{user_id}": {
 			"delete": {
 				"operationId": "InfraredCheckTempMeasureMaskService_DeleteAll",
@@ -13743,14 +13777,14 @@
 					"type": "array"
 				},
 				"grayMax": {
-					"format": "int32",
+					"format": "double",
 					"title": "灰度最大值",
-					"type": "integer"
+					"type": "number"
 				},
 				"grayMin": {
-					"format": "int32",
-					"title": "灰度最小值",
-					"type": "integer"
+					"format": "double",
+					"title": "灰度最大值",
+					"type": "number"
 				},
 				"grayscaleUrl": {
 					"title": "灰度数组文件路径",
@@ -13787,14 +13821,34 @@
 					"title": "体位类型",
 					"type": "string"
 				},
+				"temAvg": {
+					"format": "double",
+					"title": "温度平均值",
+					"type": "number"
+				},
 				"temMax": {
-					"format": "float",
+					"format": "double",
 					"title": "温度最大值",
 					"type": "number"
 				},
 				"temMin": {
-					"format": "float",
-					"title": "温度最小值",
+					"format": "double",
+					"title": "温度最大值",
+					"type": "number"
+				},
+				"temNegDev": {
+					"format": "double",
+					"title": "温度 平均温度-最低温度",
+					"type": "number"
+				},
+				"temPosDev": {
+					"format": "double",
+					"title": "温度 最高温度-平均温度",
+					"type": "number"
+				},
+				"temRange": {
+					"format": "double",
+					"title": "温度 最高温度-最低温度",
 					"type": "number"
 				},
 				"temperatureCoefficient": {
@@ -20819,6 +20873,18 @@
 						"type": "object"
 					},
 					"title": "处理后的处方列表(展示用)",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"medicalcreateRequest": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicalTemperatureMeasurementToolsItem",
+						"type": "object"
+					},
 					"type": "array"
 				}
 			},
