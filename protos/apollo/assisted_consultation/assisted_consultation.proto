@@ -23,12 +23,10 @@ service AssistedConsultationService {
       get: "/v1/assisted_consultation/consultation"
     };
   };
-  // 获取证型结果及治疗方案
-  rpc GetDiseaseInfoAndTreatmentPlan(GetDiseaseInfoAndTreatmentPlanRequest) returns(GetDiseaseInfoAndTreatmentPlanResponse){
-    option (google.api.http) = {
-      get: "/v1/assisted_consultation/disease_and_treatment_plan"
-    };
-  };
+  // 获取证型结果
+  rpc GetDiseaseInfo(GetDiseaseInfoRequest) returns(GetDiseaseInfoResponse) {};
+  // 获取治疗方案
+  rpc GetTreatmentPlan(GetDiseaseInfoResponse) returns(GetDiseaseInfoAndTreatmentPlanResponse) {};
 
   // 多诊合参接口
   rpc MultipleDiagnosticMerging(MultipleDiagnosticMergingRequest)returns(GetDiseaseInfoAndTreatmentPlanResponse){};
@@ -70,16 +68,31 @@ message DiseaseOptionInfo {
   repeated OptionName option_name_list = 5; // 选项名称列表
 }
 
-
-message GetDiseaseInfoAndTreatmentPlanRequest {
+message GetDiseaseInfoRequest {
   string disease_name = 1[(validate.rules).string.ignore_empty = true]; // 病/症名称
   string disease_code = 2[(validate.rules).string.ignore_empty = true]; // 病/症编码
   repeated string option_code_list = 3[(validate.rules).repeated.ignore_empty = true]; // 编码列表
-  string outpatient_no = 4; // 门诊流水号
+}
+
+message GetDiseaseInfoResponse {
+  repeated DiseaseInfo diseases = 1;
 }
 
 message GetDiseaseInfoAndTreatmentPlanResponse {
   repeated DiseaseInfoAndTreatmentPlan data = 1;
+}
+
+message DiseaseInfo {
+  string disease_name = 1; // 病/症名称
+  string syndrome = 2; // 证候
+  int64 result_score = 3; // 分值
+  string disease_code = 4; // 病症编码
+  string syndrome_code = 5; // 证候编码
+  string symptoms_explanation = 6; // 病症解释
+  string etiology_and_pathogenesis = 7; // 病因病机
+  string clinical_manifestation = 8; // 临床表现
+  string therapeutic_principle = 9; // 治则
+  string reference_files = 10; // 参考文献
 }
 
 message DiseaseInfoAndTreatmentPlan {

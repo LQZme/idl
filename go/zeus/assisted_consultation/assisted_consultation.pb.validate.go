@@ -143,3 +143,126 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = MultipleDiagnosticMergingParamValidationError{}
+
+// Validate checks the field values on GetDiseaseInfoAndTreatmentPlanRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the first error encountered is returned, or nil if
+// there are no violations.
+func (m *GetDiseaseInfoAndTreatmentPlanRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetDiseaseInfoAndTreatmentPlanRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// GetDiseaseInfoAndTreatmentPlanRequestMultiError, or nil if none found.
+func (m *GetDiseaseInfoAndTreatmentPlanRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetDiseaseInfoAndTreatmentPlanRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if m.GetDiseaseName() != "" {
+
+	}
+
+	if m.GetDiseaseCode() != "" {
+
+	}
+
+	if len(m.GetOptionCodeList()) > 0 {
+
+	}
+
+	// no validation rules for OutpatientNo
+
+	// no validation rules for PatientId
+
+	// no validation rules for MechanismCode
+
+	if len(errors) > 0 {
+		return GetDiseaseInfoAndTreatmentPlanRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetDiseaseInfoAndTreatmentPlanRequestMultiError is an error wrapping
+// multiple validation errors returned by
+// GetDiseaseInfoAndTreatmentPlanRequest.ValidateAll() if the designated
+// constraints aren't met.
+type GetDiseaseInfoAndTreatmentPlanRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetDiseaseInfoAndTreatmentPlanRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetDiseaseInfoAndTreatmentPlanRequestMultiError) AllErrors() []error { return m }
+
+// GetDiseaseInfoAndTreatmentPlanRequestValidationError is the validation error
+// returned by GetDiseaseInfoAndTreatmentPlanRequest.Validate if the
+// designated constraints aren't met.
+type GetDiseaseInfoAndTreatmentPlanRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetDiseaseInfoAndTreatmentPlanRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetDiseaseInfoAndTreatmentPlanRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetDiseaseInfoAndTreatmentPlanRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetDiseaseInfoAndTreatmentPlanRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetDiseaseInfoAndTreatmentPlanRequestValidationError) ErrorName() string {
+	return "GetDiseaseInfoAndTreatmentPlanRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetDiseaseInfoAndTreatmentPlanRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetDiseaseInfoAndTreatmentPlanRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetDiseaseInfoAndTreatmentPlanRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetDiseaseInfoAndTreatmentPlanRequestValidationError{}

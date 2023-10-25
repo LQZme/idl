@@ -16,6 +16,77 @@
     "application/json"
   ],
   "paths": {
+    "/v1/assisted_consultation/disease_and_treatment_plan": {
+      "get": {
+        "summary": "获取证型结果及治疗方案",
+        "operationId": "AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/assisted_consultationGetDiseaseInfoAndTreatmentPlanResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "disease_name",
+            "description": "病/症名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "disease_code",
+            "description": "病/症编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "option_code_list",
+            "description": "编码列表",
+            "in": "query",
+            "required": false,
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "collectionFormat": "multi"
+          },
+          {
+            "name": "outpatient_no",
+            "description": "门诊流水号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "patient_id",
+            "description": "患者ID",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "AssistedConsultationService"
+        ]
+      }
+    },
     "/v1/assisted_consultation/multiple_diagnostic_merging": {
       "post": {
         "summary": "多诊合参接口",

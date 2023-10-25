@@ -27,8 +27,10 @@ type AssistedConsultationServiceClient interface {
 	GetDiseaseList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*DiseaseListResponse, error)
 	// 获取问诊列表
 	GetConsultationList(ctx context.Context, in *Disease, opts ...grpc.CallOption) (*ConsultationListResponse, error)
-	// 获取证型结果及治疗方案
-	GetDiseaseInfoAndTreatmentPlan(ctx context.Context, in *GetDiseaseInfoAndTreatmentPlanRequest, opts ...grpc.CallOption) (*GetDiseaseInfoAndTreatmentPlanResponse, error)
+	// 获取证型结果
+	GetDiseaseInfo(ctx context.Context, in *GetDiseaseInfoRequest, opts ...grpc.CallOption) (*GetDiseaseInfoResponse, error)
+	// 获取治疗方案
+	GetTreatmentPlan(ctx context.Context, in *GetDiseaseInfoResponse, opts ...grpc.CallOption) (*GetDiseaseInfoAndTreatmentPlanResponse, error)
 	// 多诊合参接口
 	MultipleDiagnosticMerging(ctx context.Context, in *MultipleDiagnosticMergingRequest, opts ...grpc.CallOption) (*GetDiseaseInfoAndTreatmentPlanResponse, error)
 }
@@ -59,9 +61,18 @@ func (c *assistedConsultationServiceClient) GetConsultationList(ctx context.Cont
 	return out, nil
 }
 
-func (c *assistedConsultationServiceClient) GetDiseaseInfoAndTreatmentPlan(ctx context.Context, in *GetDiseaseInfoAndTreatmentPlanRequest, opts ...grpc.CallOption) (*GetDiseaseInfoAndTreatmentPlanResponse, error) {
+func (c *assistedConsultationServiceClient) GetDiseaseInfo(ctx context.Context, in *GetDiseaseInfoRequest, opts ...grpc.CallOption) (*GetDiseaseInfoResponse, error) {
+	out := new(GetDiseaseInfoResponse)
+	err := c.cc.Invoke(ctx, "/apollo.assisted_consultation.AssistedConsultationService/GetDiseaseInfo", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *assistedConsultationServiceClient) GetTreatmentPlan(ctx context.Context, in *GetDiseaseInfoResponse, opts ...grpc.CallOption) (*GetDiseaseInfoAndTreatmentPlanResponse, error) {
 	out := new(GetDiseaseInfoAndTreatmentPlanResponse)
-	err := c.cc.Invoke(ctx, "/apollo.assisted_consultation.AssistedConsultationService/GetDiseaseInfoAndTreatmentPlan", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/apollo.assisted_consultation.AssistedConsultationService/GetTreatmentPlan", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -85,8 +96,10 @@ type AssistedConsultationServiceServer interface {
 	GetDiseaseList(context.Context, *emptypb.Empty) (*DiseaseListResponse, error)
 	// 获取问诊列表
 	GetConsultationList(context.Context, *Disease) (*ConsultationListResponse, error)
-	// 获取证型结果及治疗方案
-	GetDiseaseInfoAndTreatmentPlan(context.Context, *GetDiseaseInfoAndTreatmentPlanRequest) (*GetDiseaseInfoAndTreatmentPlanResponse, error)
+	// 获取证型结果
+	GetDiseaseInfo(context.Context, *GetDiseaseInfoRequest) (*GetDiseaseInfoResponse, error)
+	// 获取治疗方案
+	GetTreatmentPlan(context.Context, *GetDiseaseInfoResponse) (*GetDiseaseInfoAndTreatmentPlanResponse, error)
 	// 多诊合参接口
 	MultipleDiagnosticMerging(context.Context, *MultipleDiagnosticMergingRequest) (*GetDiseaseInfoAndTreatmentPlanResponse, error)
 	mustEmbedUnimplementedAssistedConsultationServiceServer()
@@ -102,8 +115,11 @@ func (UnimplementedAssistedConsultationServiceServer) GetDiseaseList(context.Con
 func (UnimplementedAssistedConsultationServiceServer) GetConsultationList(context.Context, *Disease) (*ConsultationListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetConsultationList not implemented")
 }
-func (UnimplementedAssistedConsultationServiceServer) GetDiseaseInfoAndTreatmentPlan(context.Context, *GetDiseaseInfoAndTreatmentPlanRequest) (*GetDiseaseInfoAndTreatmentPlanResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method GetDiseaseInfoAndTreatmentPlan not implemented")
+func (UnimplementedAssistedConsultationServiceServer) GetDiseaseInfo(context.Context, *GetDiseaseInfoRequest) (*GetDiseaseInfoResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetDiseaseInfo not implemented")
+}
+func (UnimplementedAssistedConsultationServiceServer) GetTreatmentPlan(context.Context, *GetDiseaseInfoResponse) (*GetDiseaseInfoAndTreatmentPlanResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetTreatmentPlan not implemented")
 }
 func (UnimplementedAssistedConsultationServiceServer) MultipleDiagnosticMerging(context.Context, *MultipleDiagnosticMergingRequest) (*GetDiseaseInfoAndTreatmentPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MultipleDiagnosticMerging not implemented")
@@ -158,20 +174,38 @@ func _AssistedConsultationService_GetConsultationList_Handler(srv interface{}, c
 	return interceptor(ctx, in, info, handler)
 }
 
-func _AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(GetDiseaseInfoAndTreatmentPlanRequest)
+func _AssistedConsultationService_GetDiseaseInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetDiseaseInfoRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(AssistedConsultationServiceServer).GetDiseaseInfoAndTreatmentPlan(ctx, in)
+		return srv.(AssistedConsultationServiceServer).GetDiseaseInfo(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.assisted_consultation.AssistedConsultationService/GetDiseaseInfoAndTreatmentPlan",
+		FullMethod: "/apollo.assisted_consultation.AssistedConsultationService/GetDiseaseInfo",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(AssistedConsultationServiceServer).GetDiseaseInfoAndTreatmentPlan(ctx, req.(*GetDiseaseInfoAndTreatmentPlanRequest))
+		return srv.(AssistedConsultationServiceServer).GetDiseaseInfo(ctx, req.(*GetDiseaseInfoRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _AssistedConsultationService_GetTreatmentPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetDiseaseInfoResponse)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(AssistedConsultationServiceServer).GetTreatmentPlan(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.assisted_consultation.AssistedConsultationService/GetTreatmentPlan",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(AssistedConsultationServiceServer).GetTreatmentPlan(ctx, req.(*GetDiseaseInfoResponse))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -210,8 +244,12 @@ var AssistedConsultationService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _AssistedConsultationService_GetConsultationList_Handler,
 		},
 		{
-			MethodName: "GetDiseaseInfoAndTreatmentPlan",
-			Handler:    _AssistedConsultationService_GetDiseaseInfoAndTreatmentPlan_Handler,
+			MethodName: "GetDiseaseInfo",
+			Handler:    _AssistedConsultationService_GetDiseaseInfo_Handler,
+		},
+		{
+			MethodName: "GetTreatmentPlan",
+			Handler:    _AssistedConsultationService_GetTreatmentPlan_Handler,
 		},
 		{
 			MethodName: "MultipleDiagnosticMerging",
