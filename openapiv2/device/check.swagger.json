@@ -820,17 +820,17 @@
         "temMin": {
           "type": "number",
           "format": "double",
-          "title": "温度最大值"
+          "title": "温度最小值"
         },
         "grayMax": {
-          "type": "number",
-          "format": "double",
+          "type": "integer",
+          "format": "int32",
           "title": "灰度最大值"
         },
         "grayMin": {
-          "type": "number",
-          "format": "double",
-          "title": "灰度最大值"
+          "type": "integer",
+          "format": "int32",
+          "title": "灰度最小值"
         },
         "temAvg": {
           "type": "number",

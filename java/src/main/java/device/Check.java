@@ -9546,7 +9546,7 @@ public final class Check {
 
     /**
      * <pre>
-     *温度最大值
+     *温度最小值
      * </pre>
      *
      * <code>optional double temMin = 17;</code>
@@ -9555,7 +9555,7 @@ public final class Check {
     boolean hasTemMin();
     /**
      * <pre>
-     *温度最大值
+     *温度最小值
      * </pre>
      *
      * <code>optional double temMin = 17;</code>
@@ -9568,7 +9568,7 @@ public final class Check {
      * 灰度最大值
      * </pre>
      *
-     * <code>optional double grayMax = 18;</code>
+     * <code>optional int32 grayMax = 18;</code>
      * @return Whether the grayMax field is set.
      */
     boolean hasGrayMax();
@@ -9577,29 +9577,29 @@ public final class Check {
      * 灰度最大值
      * </pre>
      *
-     * <code>optional double grayMax = 18;</code>
+     * <code>optional int32 grayMax = 18;</code>
      * @return The grayMax.
      */
-    double getGrayMax();
+    int getGrayMax();
 
     /**
      * <pre>
-     *灰度最大值
+     *灰度最小值
      * </pre>
      *
-     * <code>optional double grayMin = 19;</code>
+     * <code>optional int32 grayMin = 19;</code>
      * @return Whether the grayMin field is set.
      */
     boolean hasGrayMin();
     /**
      * <pre>
-     *灰度最大值
+     *灰度最小值
      * </pre>
      *
-     * <code>optional double grayMin = 19;</code>
+     * <code>optional int32 grayMin = 19;</code>
      * @return The grayMin.
      */
-    double getGrayMin();
+    int getGrayMin();
 
     /**
      * <pre>
@@ -10496,7 +10496,7 @@ public final class Check {
     private double temMin_ = 0D;
     /**
      * <pre>
-     *温度最大值
+     *温度最小值
      * </pre>
      *
      * <code>optional double temMin = 17;</code>
@@ -10508,7 +10508,7 @@ public final class Check {
     }
     /**
      * <pre>
-     *温度最大值
+     *温度最小值
      * </pre>
      *
      * <code>optional double temMin = 17;</code>
@@ -10520,13 +10520,13 @@ public final class Check {
     }
 
     public static final int GRAYMAX_FIELD_NUMBER = 18;
-    private double grayMax_ = 0D;
+    private int grayMax_ = 0;
     /**
      * <pre>
      * 灰度最大值
      * </pre>
      *
-     * <code>optional double grayMax = 18;</code>
+     * <code>optional int32 grayMax = 18;</code>
      * @return Whether the grayMax field is set.
      */
     @java.lang.Override
@@ -10538,22 +10538,22 @@ public final class Check {
      * 灰度最大值
      * </pre>
      *
-     * <code>optional double grayMax = 18;</code>
+     * <code>optional int32 grayMax = 18;</code>
      * @return The grayMax.
      */
     @java.lang.Override
-    public double getGrayMax() {
+    public int getGrayMax() {
       return grayMax_;
     }
 
     public static final int GRAYMIN_FIELD_NUMBER = 19;
-    private double grayMin_ = 0D;
+    private int grayMin_ = 0;
     /**
      * <pre>
-     *灰度最大值
+     *灰度最小值
      * </pre>
      *
-     * <code>optional double grayMin = 19;</code>
+     * <code>optional int32 grayMin = 19;</code>
      * @return Whether the grayMin field is set.
      */
     @java.lang.Override
@@ -10562,14 +10562,14 @@ public final class Check {
     }
     /**
      * <pre>
-     *灰度最大值
+     *灰度最小值
      * </pre>
      *
-     * <code>optional double grayMin = 19;</code>
+     * <code>optional int32 grayMin = 19;</code>
      * @return The grayMin.
      */
     @java.lang.Override
-    public double getGrayMin() {
+    public int getGrayMin() {
       return grayMin_;
     }
 
@@ -10747,10 +10747,10 @@ public final class Check {
         output.writeDouble(17, temMin_);
       }
       if (((bitField0_ & 0x00010000) != 0)) {
-        output.writeDouble(18, grayMax_);
+        output.writeInt32(18, grayMax_);
       }
       if (((bitField0_ & 0x00020000) != 0)) {
-        output.writeDouble(19, grayMin_);
+        output.writeInt32(19, grayMin_);
       }
       if (((bitField0_ & 0x00040000) != 0)) {
         output.writeDouble(20, temAvg_);
@@ -10834,11 +10834,11 @@ public final class Check {
       }
       if (((bitField0_ & 0x00010000) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeDoubleSize(18, grayMax_);
+          .computeInt32Size(18, grayMax_);
       }
       if (((bitField0_ & 0x00020000) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeDoubleSize(19, grayMin_);
+          .computeInt32Size(19, grayMin_);
       }
       if (((bitField0_ & 0x00040000) != 0)) {
         size += com.google.protobuf.CodedOutputStream
@@ -10957,15 +10957,13 @@ public final class Check {
       }
       if (hasGrayMax() != other.hasGrayMax()) return false;
       if (hasGrayMax()) {
-        if (java.lang.Double.doubleToLongBits(getGrayMax())
-            != java.lang.Double.doubleToLongBits(
-                other.getGrayMax())) return false;
+        if (getGrayMax()
+            != other.getGrayMax()) return false;
       }
       if (hasGrayMin() != other.hasGrayMin()) return false;
       if (hasGrayMin()) {
-        if (java.lang.Double.doubleToLongBits(getGrayMin())
-            != java.lang.Double.doubleToLongBits(
-                other.getGrayMin())) return false;
+        if (getGrayMin()
+            != other.getGrayMin()) return false;
       }
       if (hasTemAvg() != other.hasTemAvg()) return false;
       if (hasTemAvg()) {
@@ -11078,13 +11076,11 @@ public final class Check {
       }
       if (hasGrayMax()) {
         hash = (37 * hash) + GRAYMAX_FIELD_NUMBER;
-        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-            java.lang.Double.doubleToLongBits(getGrayMax()));
+        hash = (53 * hash) + getGrayMax();
       }
       if (hasGrayMin()) {
         hash = (37 * hash) + GRAYMIN_FIELD_NUMBER;
-        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-            java.lang.Double.doubleToLongBits(getGrayMin()));
+        hash = (53 * hash) + getGrayMin();
       }
       if (hasTemAvg()) {
         hash = (37 * hash) + TEMAVG_FIELD_NUMBER;
@@ -11275,8 +11271,8 @@ public final class Check {
         }
         temMax_ = 0D;
         temMin_ = 0D;
-        grayMax_ = 0D;
-        grayMin_ = 0D;
+        grayMax_ = 0;
+        grayMin_ = 0;
         temAvg_ = 0D;
         temPosDev_ = 0D;
         temNegDev_ = 0D;
@@ -11696,16 +11692,16 @@ public final class Check {
                 bitField0_ |= 0x00010000;
                 break;
               } // case 137
-              case 145: {
-                grayMax_ = input.readDouble();
+              case 144: {
+                grayMax_ = input.readInt32();
                 bitField0_ |= 0x00020000;
                 break;
-              } // case 145
-              case 153: {
-                grayMin_ = input.readDouble();
+              } // case 144
+              case 152: {
+                grayMin_ = input.readInt32();
                 bitField0_ |= 0x00040000;
                 break;
-              } // case 153
+              } // case 152
               case 161: {
                 temAvg_ = input.readDouble();
                 bitField0_ |= 0x00080000;
@@ -13420,7 +13416,7 @@ public final class Check {
       private double temMin_ ;
       /**
        * <pre>
-       *温度最大值
+       *温度最小值
        * </pre>
        *
        * <code>optional double temMin = 17;</code>
@@ -13432,7 +13428,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *温度最大值
+       *温度最小值
        * </pre>
        *
        * <code>optional double temMin = 17;</code>
@@ -13444,7 +13440,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *温度最大值
+       *温度最小值
        * </pre>
        *
        * <code>optional double temMin = 17;</code>
@@ -13460,7 +13456,7 @@ public final class Check {
       }
       /**
        * <pre>
-       *温度最大值
+       *温度最小值
        * </pre>
        *
        * <code>optional double temMin = 17;</code>
@@ -13473,13 +13469,13 @@ public final class Check {
         return this;
       }
 
-      private double grayMax_ ;
+      private int grayMax_ ;
       /**
        * <pre>
        * 灰度最大值
        * </pre>
        *
-       * <code>optional double grayMax = 18;</code>
+       * <code>optional int32 grayMax = 18;</code>
        * @return Whether the grayMax field is set.
        */
       @java.lang.Override
@@ -13491,11 +13487,11 @@ public final class Check {
        * 灰度最大值
        * </pre>
        *
-       * <code>optional double grayMax = 18;</code>
+       * <code>optional int32 grayMax = 18;</code>
        * @return The grayMax.
        */
       @java.lang.Override
-      public double getGrayMax() {
+      public int getGrayMax() {
         return grayMax_;
       }
       /**
@@ -13503,11 +13499,11 @@ public final class Check {
        * 灰度最大值
        * </pre>
        *
-       * <code>optional double grayMax = 18;</code>
+       * <code>optional int32 grayMax = 18;</code>
        * @param value The grayMax to set.
        * @return This builder for chaining.
        */
-      public Builder setGrayMax(double value) {
+      public Builder setGrayMax(int value) {
 
         grayMax_ = value;
         bitField0_ |= 0x00020000;
@@ -13519,23 +13515,23 @@ public final class Check {
        * 灰度最大值
        * </pre>
        *
-       * <code>optional double grayMax = 18;</code>
+       * <code>optional int32 grayMax = 18;</code>
        * @return This builder for chaining.
        */
       public Builder clearGrayMax() {
         bitField0_ = (bitField0_ & ~0x00020000);
-        grayMax_ = 0D;
+        grayMax_ = 0;
         onChanged();
         return this;
       }
 
-      private double grayMin_ ;
+      private int grayMin_ ;
       /**
        * <pre>
-       *灰度最大值
+       *灰度最小值
        * </pre>
        *
-       * <code>optional double grayMin = 19;</code>
+       * <code>optional int32 grayMin = 19;</code>
        * @return Whether the grayMin field is set.
        */
       @java.lang.Override
@@ -13544,26 +13540,26 @@ public final class Check {
       }
       /**
        * <pre>
-       *灰度最大值
+       *灰度最小值
        * </pre>
        *
-       * <code>optional double grayMin = 19;</code>
+       * <code>optional int32 grayMin = 19;</code>
        * @return The grayMin.
        */
       @java.lang.Override
-      public double getGrayMin() {
+      public int getGrayMin() {
         return grayMin_;
       }
       /**
        * <pre>
-       *灰度最大值
+       *灰度最小值
        * </pre>
        *
-       * <code>optional double grayMin = 19;</code>
+       * <code>optional int32 grayMin = 19;</code>
        * @param value The grayMin to set.
        * @return This builder for chaining.
        */
-      public Builder setGrayMin(double value) {
+      public Builder setGrayMin(int value) {
 
         grayMin_ = value;
         bitField0_ |= 0x00040000;
@@ -13572,15 +13568,15 @@ public final class Check {
       }
       /**
        * <pre>
-       *灰度最大值
+       *灰度最小值
        * </pre>
        *
-       * <code>optional double grayMin = 19;</code>
+       * <code>optional int32 grayMin = 19;</code>
        * @return This builder for chaining.
        */
       public Builder clearGrayMin() {
         bitField0_ = (bitField0_ & ~0x00040000);
-        grayMin_ = 0D;
+        grayMin_ = 0;
         onChanged();
         return this;
       }
@@ -26755,7 +26751,7 @@ public final class Check {
       "vironParamRequest\0221\n\rcheckRecordVo\030\017 \001(\013" +
       "2\025.device.CheckRecordVoH\r\210\001\001\022\023\n\006temMax\030\020" +
       " \001(\001H\016\210\001\001\022\023\n\006temMin\030\021 \001(\001H\017\210\001\001\022\024\n\007grayMa" +
-      "x\030\022 \001(\001H\020\210\001\001\022\024\n\007grayMin\030\023 \001(\001H\021\210\001\001\022\023\n\006te" +
+      "x\030\022 \001(\005H\020\210\001\001\022\024\n\007grayMin\030\023 \001(\005H\021\210\001\001\022\023\n\006te" +
       "mAvg\030\024 \001(\001H\022\210\001\001\022\026\n\ttemPosDev\030\025 \001(\001H\023\210\001\001\022" +
       "\026\n\ttemNegDev\030\026 \001(\001H\024\210\001\001\022\025\n\010temRange\030\027 \001(" +
       "\001H\025\210\001\001B\005\n\003_idB\010\n\006_msgIdB\022\n\020_temperatures" +

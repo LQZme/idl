@@ -277,13 +277,13 @@
           "title": "温度最大值"
         },
         "grayMax": {
-          "type": "number",
-          "format": "double",
+          "type": "integer",
+          "format": "int32",
           "title": "灰度最大值"
         },
         "grayMin": {
-          "type": "number",
-          "format": "double",
+          "type": "integer",
+          "format": "int32",
           "title": "灰度最大值"
         },
         "temAvg": {
@@ -438,13 +438,13 @@
           "title": "温度最大值"
         },
         "grayMax": {
-          "type": "number",
-          "format": "double",
+          "type": "integer",
+          "format": "int32",
           "title": "灰度最大值"
         },
         "grayMin": {
-          "type": "number",
-          "format": "double",
+          "type": "integer",
+          "format": "int32",
           "title": "灰度最大值"
         },
         "temAvg": {
