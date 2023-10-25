@@ -208,21 +208,21 @@ message InfraredVoResponse {
     //检查记录信息
     optional CheckRecordVo checkRecordVo = 15;
     //温度最大值
-    optional float temMax = 16;
+    optional double temMax = 16;
     //温度最大值
-    optional float temMin = 17;
+    optional double temMin = 17;
     // 灰度最大值
-    optional float grayMax = 18;
+    optional double grayMax = 18;
     //灰度最大值
-    optional float grayMin = 19;
+    optional double grayMin = 19;
     // 温度平均值
-    optional float temAvg = 20;
+    optional double temAvg = 20;
     //温度 最高温度-平均温度
-    optional float temPosDev = 21;
+    optional double temPosDev = 21;
     //温度 平均温度-最低温度
-    optional float temNegDev = 22;
+    optional double temNegDev = 22;
     //温度 最高温度-最低温度
-    optional float temRange = 23;
+    optional double temRange = 23;
 
 }
 
