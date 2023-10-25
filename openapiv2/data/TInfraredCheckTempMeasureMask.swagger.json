@@ -16,40 +16,6 @@
     "application/json"
   ],
   "paths": {
-    "/v1/data/infrared_check_temp_measure_mask/check/user/create": {
-      "post": {
-        "summary": "创建",
-        "operationId": "InfraredCheckTempMeasureMaskService_Create",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "type": "object",
-              "properties": {}
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/medicalcreateRequest"
-            }
-          }
-        ],
-        "tags": [
-          "InfraredCheckTempMeasureMaskService"
-        ]
-      }
-    },
     "/v1/data/infrared_check_temp_measure_mask/check/{check_id}/user/{user_id}": {
       "get": {
         "summary": "获取列表",
@@ -127,6 +93,59 @@
             "in": "path",
             "required": true,
             "type": "string"
+          }
+        ],
+        "tags": [
+          "InfraredCheckTempMeasureMaskService"
+        ]
+      },
+      "post": {
+        "summary": "创建",
+        "operationId": "InfraredCheckTempMeasureMaskService_Create",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "user_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "$ref": "#/definitions/medicalTemperatureMeasurementToolsItem"
+                  }
+                }
+              }
+            }
           }
         ],
         "tags": [
@@ -435,18 +454,6 @@
         "type": {
           "type": "string",
           "title": "分类"
-        }
-      }
-    },
-    "medicalcreateRequest": {
-      "type": "object",
-      "properties": {
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/medicalTemperatureMeasurementToolsItem"
-          }
         }
       }
     },

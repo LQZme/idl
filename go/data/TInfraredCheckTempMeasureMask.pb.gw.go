@@ -133,6 +133,33 @@ func request_InfraredCheckTempMeasureMaskService_Create_0(ctx context.Context, m
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
+	var (
+		val string
+		ok  bool
+		err error
+		_   = err
+	)
+
+	val, ok = pathParams["check_id"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "check_id")
+	}
+
+	protoReq.CheckId, err = runtime.String(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "check_id", err)
+	}
+
+	val, ok = pathParams["user_id"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "user_id")
+	}
+
+	protoReq.UserId, err = runtime.String(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "user_id", err)
+	}
+
 	msg, err := client.Create(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
@@ -148,6 +175,33 @@ func local_request_InfraredCheckTempMeasureMaskService_Create_0(ctx context.Cont
 	}
 	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+
+	var (
+		val string
+		ok  bool
+		err error
+		_   = err
+	)
+
+	val, ok = pathParams["check_id"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "check_id")
+	}
+
+	protoReq.CheckId, err = runtime.String(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "check_id", err)
+	}
+
+	val, ok = pathParams["user_id"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "user_id")
+	}
+
+	protoReq.UserId, err = runtime.String(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "user_id", err)
 	}
 
 	msg, err := server.Create(ctx, &protoReq)
@@ -466,7 +520,7 @@ func RegisterInfraredCheckTempMeasureMaskServiceHandlerServer(ctx context.Contex
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.InfraredCheckTempMeasureMaskService/Create", runtime.WithHTTPPathPattern("/v1/data/infrared_check_temp_measure_mask/check/user/create"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.InfraredCheckTempMeasureMaskService/Create", runtime.WithHTTPPathPattern("/v1/data/infrared_check_temp_measure_mask/check/{check_id}/user/{user_id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -627,7 +681,7 @@ func RegisterInfraredCheckTempMeasureMaskServiceHandlerClient(ctx context.Contex
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.InfraredCheckTempMeasureMaskService/Create", runtime.WithHTTPPathPattern("/v1/data/infrared_check_temp_measure_mask/check/user/create"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.InfraredCheckTempMeasureMaskService/Create", runtime.WithHTTPPathPattern("/v1/data/infrared_check_temp_measure_mask/check/{check_id}/user/{user_id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -715,7 +769,7 @@ func RegisterInfraredCheckTempMeasureMaskServiceHandlerClient(ctx context.Contex
 var (
 	pattern_InfraredCheckTempMeasureMaskService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 1, 0, 4, 1, 5, 4, 2, 5, 1, 0, 4, 1, 5, 6}, []string{"v1", "data", "infrared_check_temp_measure_mask", "check", "check_id", "user", "user_id"}, ""))
 
-	pattern_InfraredCheckTempMeasureMaskService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4, 2, 5}, []string{"v1", "data", "infrared_check_temp_measure_mask", "check", "user", "create"}, ""))
+	pattern_InfraredCheckTempMeasureMaskService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 1, 0, 4, 1, 5, 4, 2, 5, 1, 0, 4, 1, 5, 6}, []string{"v1", "data", "infrared_check_temp_measure_mask", "check", "check_id", "user", "user_id"}, ""))
 
 	pattern_InfraredCheckTempMeasureMaskService_Update_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 1, 0, 4, 1, 5, 4, 2, 5, 1, 0, 4, 1, 5, 6, 2, 7, 1, 0, 4, 1, 5, 8}, []string{"v1", "data", "infrared_check_temp_measure_mask", "check", "check_id", "user", "user_id", "item", "id"}, ""))
 

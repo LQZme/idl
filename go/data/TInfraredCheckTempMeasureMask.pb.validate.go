@@ -295,6 +295,10 @@ func (m *CreateRequest) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for CheckId
+
+	// no validation rules for UserId
+
 	for idx, item := range m.GetItems() {
 		_, _ = idx, item
 
