@@ -9530,7 +9530,7 @@ public final class Check {
      *温度最大值
      * </pre>
      *
-     * <code>optional float temMax = 16;</code>
+     * <code>optional double temMax = 16;</code>
      * @return Whether the temMax field is set.
      */
     boolean hasTemMax();
@@ -9539,17 +9539,17 @@ public final class Check {
      *温度最大值
      * </pre>
      *
-     * <code>optional float temMax = 16;</code>
+     * <code>optional double temMax = 16;</code>
      * @return The temMax.
      */
-    float getTemMax();
+    double getTemMax();
 
     /**
      * <pre>
      *温度最大值
      * </pre>
      *
-     * <code>optional float temMin = 17;</code>
+     * <code>optional double temMin = 17;</code>
      * @return Whether the temMin field is set.
      */
     boolean hasTemMin();
@@ -9558,17 +9558,17 @@ public final class Check {
      *温度最大值
      * </pre>
      *
-     * <code>optional float temMin = 17;</code>
+     * <code>optional double temMin = 17;</code>
      * @return The temMin.
      */
-    float getTemMin();
+    double getTemMin();
 
     /**
      * <pre>
      * 灰度最大值
      * </pre>
      *
-     * <code>optional float grayMax = 18;</code>
+     * <code>optional double grayMax = 18;</code>
      * @return Whether the grayMax field is set.
      */
     boolean hasGrayMax();
@@ -9577,17 +9577,17 @@ public final class Check {
      * 灰度最大值
      * </pre>
      *
-     * <code>optional float grayMax = 18;</code>
+     * <code>optional double grayMax = 18;</code>
      * @return The grayMax.
      */
-    float getGrayMax();
+    double getGrayMax();
 
     /**
      * <pre>
      *灰度最大值
      * </pre>
      *
-     * <code>optional float grayMin = 19;</code>
+     * <code>optional double grayMin = 19;</code>
      * @return Whether the grayMin field is set.
      */
     boolean hasGrayMin();
@@ -9596,17 +9596,17 @@ public final class Check {
      *灰度最大值
      * </pre>
      *
-     * <code>optional float grayMin = 19;</code>
+     * <code>optional double grayMin = 19;</code>
      * @return The grayMin.
      */
-    float getGrayMin();
+    double getGrayMin();
 
     /**
      * <pre>
      * 温度平均值
      * </pre>
      *
-     * <code>optional float temAvg = 20;</code>
+     * <code>optional double temAvg = 20;</code>
      * @return Whether the temAvg field is set.
      */
     boolean hasTemAvg();
@@ -9615,17 +9615,17 @@ public final class Check {
      * 温度平均值
      * </pre>
      *
-     * <code>optional float temAvg = 20;</code>
+     * <code>optional double temAvg = 20;</code>
      * @return The temAvg.
      */
-    float getTemAvg();
+    double getTemAvg();
 
     /**
      * <pre>
      *温度 最高温度-平均温度
      * </pre>
      *
-     * <code>optional float temPosDev = 21;</code>
+     * <code>optional double temPosDev = 21;</code>
      * @return Whether the temPosDev field is set.
      */
     boolean hasTemPosDev();
@@ -9634,17 +9634,17 @@ public final class Check {
      *温度 最高温度-平均温度
      * </pre>
      *
-     * <code>optional float temPosDev = 21;</code>
+     * <code>optional double temPosDev = 21;</code>
      * @return The temPosDev.
      */
-    float getTemPosDev();
+    double getTemPosDev();
 
     /**
      * <pre>
      *温度 平均温度-最低温度
      * </pre>
      *
-     * <code>optional float temNegDev = 22;</code>
+     * <code>optional double temNegDev = 22;</code>
      * @return Whether the temNegDev field is set.
      */
     boolean hasTemNegDev();
@@ -9653,17 +9653,17 @@ public final class Check {
      *温度 平均温度-最低温度
      * </pre>
      *
-     * <code>optional float temNegDev = 22;</code>
+     * <code>optional double temNegDev = 22;</code>
      * @return The temNegDev.
      */
-    float getTemNegDev();
+    double getTemNegDev();
 
     /**
      * <pre>
      *温度 最高温度-最低温度
      * </pre>
      *
-     * <code>optional float temRange = 23;</code>
+     * <code>optional double temRange = 23;</code>
      * @return Whether the temRange field is set.
      */
     boolean hasTemRange();
@@ -9672,10 +9672,10 @@ public final class Check {
      *温度 最高温度-最低温度
      * </pre>
      *
-     * <code>optional float temRange = 23;</code>
+     * <code>optional double temRange = 23;</code>
      * @return The temRange.
      */
-    float getTemRange();
+    double getTemRange();
   }
   /**
    * <pre>
@@ -10466,13 +10466,13 @@ public final class Check {
     }
 
     public static final int TEMMAX_FIELD_NUMBER = 16;
-    private float temMax_ = 0F;
+    private double temMax_ = 0D;
     /**
      * <pre>
      *温度最大值
      * </pre>
      *
-     * <code>optional float temMax = 16;</code>
+     * <code>optional double temMax = 16;</code>
      * @return Whether the temMax field is set.
      */
     @java.lang.Override
@@ -10484,22 +10484,22 @@ public final class Check {
      *温度最大值
      * </pre>
      *
-     * <code>optional float temMax = 16;</code>
+     * <code>optional double temMax = 16;</code>
      * @return The temMax.
      */
     @java.lang.Override
-    public float getTemMax() {
+    public double getTemMax() {
       return temMax_;
     }
 
     public static final int TEMMIN_FIELD_NUMBER = 17;
-    private float temMin_ = 0F;
+    private double temMin_ = 0D;
     /**
      * <pre>
      *温度最大值
      * </pre>
      *
-     * <code>optional float temMin = 17;</code>
+     * <code>optional double temMin = 17;</code>
      * @return Whether the temMin field is set.
      */
     @java.lang.Override
@@ -10511,22 +10511,22 @@ public final class Check {
      *温度最大值
      * </pre>
      *
-     * <code>optional float temMin = 17;</code>
+     * <code>optional double temMin = 17;</code>
      * @return The temMin.
      */
     @java.lang.Override
-    public float getTemMin() {
+    public double getTemMin() {
       return temMin_;
     }
 
     public static final int GRAYMAX_FIELD_NUMBER = 18;
-    private float grayMax_ = 0F;
+    private double grayMax_ = 0D;
     /**
      * <pre>
      * 灰度最大值
      * </pre>
      *
-     * <code>optional float grayMax = 18;</code>
+     * <code>optional double grayMax = 18;</code>
      * @return Whether the grayMax field is set.
      */
     @java.lang.Override
@@ -10538,22 +10538,22 @@ public final class Check {
      * 灰度最大值
      * </pre>
      *
-     * <code>optional float grayMax = 18;</code>
+     * <code>optional double grayMax = 18;</code>
      * @return The grayMax.
      */
     @java.lang.Override
-    public float getGrayMax() {
+    public double getGrayMax() {
       return grayMax_;
     }
 
     public static final int GRAYMIN_FIELD_NUMBER = 19;
-    private float grayMin_ = 0F;
+    private double grayMin_ = 0D;
     /**
      * <pre>
      *灰度最大值
      * </pre>
      *
-     * <code>optional float grayMin = 19;</code>
+     * <code>optional double grayMin = 19;</code>
      * @return Whether the grayMin field is set.
      */
     @java.lang.Override
@@ -10565,22 +10565,22 @@ public final class Check {
      *灰度最大值
      * </pre>
      *
-     * <code>optional float grayMin = 19;</code>
+     * <code>optional double grayMin = 19;</code>
      * @return The grayMin.
      */
     @java.lang.Override
-    public float getGrayMin() {
+    public double getGrayMin() {
       return grayMin_;
     }
 
     public static final int TEMAVG_FIELD_NUMBER = 20;
-    private float temAvg_ = 0F;
+    private double temAvg_ = 0D;
     /**
      * <pre>
      * 温度平均值
      * </pre>
      *
-     * <code>optional float temAvg = 20;</code>
+     * <code>optional double temAvg = 20;</code>
      * @return Whether the temAvg field is set.
      */
     @java.lang.Override
@@ -10592,22 +10592,22 @@ public final class Check {
      * 温度平均值
      * </pre>
      *
-     * <code>optional float temAvg = 20;</code>
+     * <code>optional double temAvg = 20;</code>
      * @return The temAvg.
      */
     @java.lang.Override
-    public float getTemAvg() {
+    public double getTemAvg() {
       return temAvg_;
     }
 
     public static final int TEMPOSDEV_FIELD_NUMBER = 21;
-    private float temPosDev_ = 0F;
+    private double temPosDev_ = 0D;
     /**
      * <pre>
      *温度 最高温度-平均温度
      * </pre>
      *
-     * <code>optional float temPosDev = 21;</code>
+     * <code>optional double temPosDev = 21;</code>
      * @return Whether the temPosDev field is set.
      */
     @java.lang.Override
@@ -10619,22 +10619,22 @@ public final class Check {
      *温度 最高温度-平均温度
      * </pre>
      *
-     * <code>optional float temPosDev = 21;</code>
+     * <code>optional double temPosDev = 21;</code>
      * @return The temPosDev.
      */
     @java.lang.Override
-    public float getTemPosDev() {
+    public double getTemPosDev() {
       return temPosDev_;
     }
 
     public static final int TEMNEGDEV_FIELD_NUMBER = 22;
-    private float temNegDev_ = 0F;
+    private double temNegDev_ = 0D;
     /**
      * <pre>
      *温度 平均温度-最低温度
      * </pre>
      *
-     * <code>optional float temNegDev = 22;</code>
+     * <code>optional double temNegDev = 22;</code>
      * @return Whether the temNegDev field is set.
      */
     @java.lang.Override
@@ -10646,22 +10646,22 @@ public final class Check {
      *温度 平均温度-最低温度
      * </pre>
      *
-     * <code>optional float temNegDev = 22;</code>
+     * <code>optional double temNegDev = 22;</code>
      * @return The temNegDev.
      */
     @java.lang.Override
-    public float getTemNegDev() {
+    public double getTemNegDev() {
       return temNegDev_;
     }
 
     public static final int TEMRANGE_FIELD_NUMBER = 23;
-    private float temRange_ = 0F;
+    private double temRange_ = 0D;
     /**
      * <pre>
      *温度 最高温度-最低温度
      * </pre>
      *
-     * <code>optional float temRange = 23;</code>
+     * <code>optional double temRange = 23;</code>
      * @return Whether the temRange field is set.
      */
     @java.lang.Override
@@ -10673,11 +10673,11 @@ public final class Check {
      *温度 最高温度-最低温度
      * </pre>
      *
-     * <code>optional float temRange = 23;</code>
+     * <code>optional double temRange = 23;</code>
      * @return The temRange.
      */
     @java.lang.Override
-    public float getTemRange() {
+    public double getTemRange() {
       return temRange_;
     }
 
@@ -10741,28 +10741,28 @@ public final class Check {
         output.writeMessage(15, getCheckRecordVo());
       }
       if (((bitField0_ & 0x00004000) != 0)) {
-        output.writeFloat(16, temMax_);
+        output.writeDouble(16, temMax_);
       }
       if (((bitField0_ & 0x00008000) != 0)) {
-        output.writeFloat(17, temMin_);
+        output.writeDouble(17, temMin_);
       }
       if (((bitField0_ & 0x00010000) != 0)) {
-        output.writeFloat(18, grayMax_);
+        output.writeDouble(18, grayMax_);
       }
       if (((bitField0_ & 0x00020000) != 0)) {
-        output.writeFloat(19, grayMin_);
+        output.writeDouble(19, grayMin_);
       }
       if (((bitField0_ & 0x00040000) != 0)) {
-        output.writeFloat(20, temAvg_);
+        output.writeDouble(20, temAvg_);
       }
       if (((bitField0_ & 0x00080000) != 0)) {
-        output.writeFloat(21, temPosDev_);
+        output.writeDouble(21, temPosDev_);
       }
       if (((bitField0_ & 0x00100000) != 0)) {
-        output.writeFloat(22, temNegDev_);
+        output.writeDouble(22, temNegDev_);
       }
       if (((bitField0_ & 0x00200000) != 0)) {
-        output.writeFloat(23, temRange_);
+        output.writeDouble(23, temRange_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -10826,35 +10826,35 @@ public final class Check {
       }
       if (((bitField0_ & 0x00004000) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(16, temMax_);
+          .computeDoubleSize(16, temMax_);
       }
       if (((bitField0_ & 0x00008000) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(17, temMin_);
+          .computeDoubleSize(17, temMin_);
       }
       if (((bitField0_ & 0x00010000) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(18, grayMax_);
+          .computeDoubleSize(18, grayMax_);
       }
       if (((bitField0_ & 0x00020000) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(19, grayMin_);
+          .computeDoubleSize(19, grayMin_);
       }
       if (((bitField0_ & 0x00040000) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20, temAvg_);
+          .computeDoubleSize(20, temAvg_);
       }
       if (((bitField0_ & 0x00080000) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(21, temPosDev_);
+          .computeDoubleSize(21, temPosDev_);
       }
       if (((bitField0_ & 0x00100000) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(22, temNegDev_);
+          .computeDoubleSize(22, temNegDev_);
       }
       if (((bitField0_ & 0x00200000) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(23, temRange_);
+          .computeDoubleSize(23, temRange_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -10945,50 +10945,50 @@ public final class Check {
       }
       if (hasTemMax() != other.hasTemMax()) return false;
       if (hasTemMax()) {
-        if (java.lang.Float.floatToIntBits(getTemMax())
-            != java.lang.Float.floatToIntBits(
+        if (java.lang.Double.doubleToLongBits(getTemMax())
+            != java.lang.Double.doubleToLongBits(
                 other.getTemMax())) return false;
       }
       if (hasTemMin() != other.hasTemMin()) return false;
       if (hasTemMin()) {
-        if (java.lang.Float.floatToIntBits(getTemMin())
-            != java.lang.Float.floatToIntBits(
+        if (java.lang.Double.doubleToLongBits(getTemMin())
+            != java.lang.Double.doubleToLongBits(
                 other.getTemMin())) return false;
       }
       if (hasGrayMax() != other.hasGrayMax()) return false;
       if (hasGrayMax()) {
-        if (java.lang.Float.floatToIntBits(getGrayMax())
-            != java.lang.Float.floatToIntBits(
+        if (java.lang.Double.doubleToLongBits(getGrayMax())
+            != java.lang.Double.doubleToLongBits(
                 other.getGrayMax())) return false;
       }
       if (hasGrayMin() != other.hasGrayMin()) return false;
       if (hasGrayMin()) {
-        if (java.lang.Float.floatToIntBits(getGrayMin())
-            != java.lang.Float.floatToIntBits(
+        if (java.lang.Double.doubleToLongBits(getGrayMin())
+            != java.lang.Double.doubleToLongBits(
                 other.getGrayMin())) return false;
       }
       if (hasTemAvg() != other.hasTemAvg()) return false;
       if (hasTemAvg()) {
-        if (java.lang.Float.floatToIntBits(getTemAvg())
-            != java.lang.Float.floatToIntBits(
+        if (java.lang.Double.doubleToLongBits(getTemAvg())
+            != java.lang.Double.doubleToLongBits(
                 other.getTemAvg())) return false;
       }
       if (hasTemPosDev() != other.hasTemPosDev()) return false;
       if (hasTemPosDev()) {
-        if (java.lang.Float.floatToIntBits(getTemPosDev())
-            != java.lang.Float.floatToIntBits(
+        if (java.lang.Double.doubleToLongBits(getTemPosDev())
+            != java.lang.Double.doubleToLongBits(
                 other.getTemPosDev())) return false;
       }
       if (hasTemNegDev() != other.hasTemNegDev()) return false;
       if (hasTemNegDev()) {
-        if (java.lang.Float.floatToIntBits(getTemNegDev())
-            != java.lang.Float.floatToIntBits(
+        if (java.lang.Double.doubleToLongBits(getTemNegDev())
+            != java.lang.Double.doubleToLongBits(
                 other.getTemNegDev())) return false;
       }
       if (hasTemRange() != other.hasTemRange()) return false;
       if (hasTemRange()) {
-        if (java.lang.Float.floatToIntBits(getTemRange())
-            != java.lang.Float.floatToIntBits(
+        if (java.lang.Double.doubleToLongBits(getTemRange())
+            != java.lang.Double.doubleToLongBits(
                 other.getTemRange())) return false;
       }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -11068,43 +11068,43 @@ public final class Check {
       }
       if (hasTemMax()) {
         hash = (37 * hash) + TEMMAX_FIELD_NUMBER;
-        hash = (53 * hash) + java.lang.Float.floatToIntBits(
-            getTemMax());
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            java.lang.Double.doubleToLongBits(getTemMax()));
       }
       if (hasTemMin()) {
         hash = (37 * hash) + TEMMIN_FIELD_NUMBER;
-        hash = (53 * hash) + java.lang.Float.floatToIntBits(
-            getTemMin());
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            java.lang.Double.doubleToLongBits(getTemMin()));
       }
       if (hasGrayMax()) {
         hash = (37 * hash) + GRAYMAX_FIELD_NUMBER;
-        hash = (53 * hash) + java.lang.Float.floatToIntBits(
-            getGrayMax());
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            java.lang.Double.doubleToLongBits(getGrayMax()));
       }
       if (hasGrayMin()) {
         hash = (37 * hash) + GRAYMIN_FIELD_NUMBER;
-        hash = (53 * hash) + java.lang.Float.floatToIntBits(
-            getGrayMin());
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            java.lang.Double.doubleToLongBits(getGrayMin()));
       }
       if (hasTemAvg()) {
         hash = (37 * hash) + TEMAVG_FIELD_NUMBER;
-        hash = (53 * hash) + java.lang.Float.floatToIntBits(
-            getTemAvg());
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            java.lang.Double.doubleToLongBits(getTemAvg()));
       }
       if (hasTemPosDev()) {
         hash = (37 * hash) + TEMPOSDEV_FIELD_NUMBER;
-        hash = (53 * hash) + java.lang.Float.floatToIntBits(
-            getTemPosDev());
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            java.lang.Double.doubleToLongBits(getTemPosDev()));
       }
       if (hasTemNegDev()) {
         hash = (37 * hash) + TEMNEGDEV_FIELD_NUMBER;
-        hash = (53 * hash) + java.lang.Float.floatToIntBits(
-            getTemNegDev());
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            java.lang.Double.doubleToLongBits(getTemNegDev()));
       }
       if (hasTemRange()) {
         hash = (37 * hash) + TEMRANGE_FIELD_NUMBER;
-        hash = (53 * hash) + java.lang.Float.floatToIntBits(
-            getTemRange());
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            java.lang.Double.doubleToLongBits(getTemRange()));
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -11273,14 +11273,14 @@ public final class Check {
           checkRecordVoBuilder_.dispose();
           checkRecordVoBuilder_ = null;
         }
-        temMax_ = 0F;
-        temMin_ = 0F;
-        grayMax_ = 0F;
-        grayMin_ = 0F;
-        temAvg_ = 0F;
-        temPosDev_ = 0F;
-        temNegDev_ = 0F;
-        temRange_ = 0F;
+        temMax_ = 0D;
+        temMin_ = 0D;
+        grayMax_ = 0D;
+        grayMin_ = 0D;
+        temAvg_ = 0D;
+        temPosDev_ = 0D;
+        temNegDev_ = 0D;
+        temRange_ = 0D;
         return this;
       }
 
@@ -11686,46 +11686,46 @@ public final class Check {
                 bitField0_ |= 0x00004000;
                 break;
               } // case 122
-              case 133: {
-                temMax_ = input.readFloat();
+              case 129: {
+                temMax_ = input.readDouble();
                 bitField0_ |= 0x00008000;
                 break;
-              } // case 133
-              case 141: {
-                temMin_ = input.readFloat();
+              } // case 129
+              case 137: {
+                temMin_ = input.readDouble();
                 bitField0_ |= 0x00010000;
                 break;
-              } // case 141
-              case 149: {
-                grayMax_ = input.readFloat();
+              } // case 137
+              case 145: {
+                grayMax_ = input.readDouble();
                 bitField0_ |= 0x00020000;
                 break;
-              } // case 149
-              case 157: {
-                grayMin_ = input.readFloat();
+              } // case 145
+              case 153: {
+                grayMin_ = input.readDouble();
                 bitField0_ |= 0x00040000;
                 break;
-              } // case 157
-              case 165: {
-                temAvg_ = input.readFloat();
+              } // case 153
+              case 161: {
+                temAvg_ = input.readDouble();
                 bitField0_ |= 0x00080000;
                 break;
-              } // case 165
-              case 173: {
-                temPosDev_ = input.readFloat();
+              } // case 161
+              case 169: {
+                temPosDev_ = input.readDouble();
                 bitField0_ |= 0x00100000;
                 break;
-              } // case 173
-              case 181: {
-                temNegDev_ = input.readFloat();
+              } // case 169
+              case 177: {
+                temNegDev_ = input.readDouble();
                 bitField0_ |= 0x00200000;
                 break;
-              } // case 181
-              case 189: {
-                temRange_ = input.readFloat();
+              } // case 177
+              case 185: {
+                temRange_ = input.readDouble();
                 bitField0_ |= 0x00400000;
                 break;
-              } // case 189
+              } // case 185
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -13361,13 +13361,13 @@ public final class Check {
         return checkRecordVoBuilder_;
       }
 
-      private float temMax_ ;
+      private double temMax_ ;
       /**
        * <pre>
        *温度最大值
        * </pre>
        *
-       * <code>optional float temMax = 16;</code>
+       * <code>optional double temMax = 16;</code>
        * @return Whether the temMax field is set.
        */
       @java.lang.Override
@@ -13379,11 +13379,11 @@ public final class Check {
        *温度最大值
        * </pre>
        *
-       * <code>optional float temMax = 16;</code>
+       * <code>optional double temMax = 16;</code>
        * @return The temMax.
        */
       @java.lang.Override
-      public float getTemMax() {
+      public double getTemMax() {
         return temMax_;
       }
       /**
@@ -13391,11 +13391,11 @@ public final class Check {
        *温度最大值
        * </pre>
        *
-       * <code>optional float temMax = 16;</code>
+       * <code>optional double temMax = 16;</code>
        * @param value The temMax to set.
        * @return This builder for chaining.
        */
-      public Builder setTemMax(float value) {
+      public Builder setTemMax(double value) {
 
         temMax_ = value;
         bitField0_ |= 0x00008000;
@@ -13407,23 +13407,23 @@ public final class Check {
        *温度最大值
        * </pre>
        *
-       * <code>optional float temMax = 16;</code>
+       * <code>optional double temMax = 16;</code>
        * @return This builder for chaining.
        */
       public Builder clearTemMax() {
         bitField0_ = (bitField0_ & ~0x00008000);
-        temMax_ = 0F;
+        temMax_ = 0D;
         onChanged();
         return this;
       }
 
-      private float temMin_ ;
+      private double temMin_ ;
       /**
        * <pre>
        *温度最大值
        * </pre>
        *
-       * <code>optional float temMin = 17;</code>
+       * <code>optional double temMin = 17;</code>
        * @return Whether the temMin field is set.
        */
       @java.lang.Override
@@ -13435,11 +13435,11 @@ public final class Check {
        *温度最大值
        * </pre>
        *
-       * <code>optional float temMin = 17;</code>
+       * <code>optional double temMin = 17;</code>
        * @return The temMin.
        */
       @java.lang.Override
-      public float getTemMin() {
+      public double getTemMin() {
         return temMin_;
       }
       /**
@@ -13447,11 +13447,11 @@ public final class Check {
        *温度最大值
        * </pre>
        *
-       * <code>optional float temMin = 17;</code>
+       * <code>optional double temMin = 17;</code>
        * @param value The temMin to set.
        * @return This builder for chaining.
        */
-      public Builder setTemMin(float value) {
+      public Builder setTemMin(double value) {
 
         temMin_ = value;
         bitField0_ |= 0x00010000;
@@ -13463,23 +13463,23 @@ public final class Check {
        *温度最大值
        * </pre>
        *
-       * <code>optional float temMin = 17;</code>
+       * <code>optional double temMin = 17;</code>
        * @return This builder for chaining.
        */
       public Builder clearTemMin() {
         bitField0_ = (bitField0_ & ~0x00010000);
-        temMin_ = 0F;
+        temMin_ = 0D;
         onChanged();
         return this;
       }
 
-      private float grayMax_ ;
+      private double grayMax_ ;
       /**
        * <pre>
        * 灰度最大值
        * </pre>
        *
-       * <code>optional float grayMax = 18;</code>
+       * <code>optional double grayMax = 18;</code>
        * @return Whether the grayMax field is set.
        */
       @java.lang.Override
@@ -13491,11 +13491,11 @@ public final class Check {
        * 灰度最大值
        * </pre>
        *
-       * <code>optional float grayMax = 18;</code>
+       * <code>optional double grayMax = 18;</code>
        * @return The grayMax.
        */
       @java.lang.Override
-      public float getGrayMax() {
+      public double getGrayMax() {
         return grayMax_;
       }
       /**
@@ -13503,11 +13503,11 @@ public final class Check {
        * 灰度最大值
        * </pre>
        *
-       * <code>optional float grayMax = 18;</code>
+       * <code>optional double grayMax = 18;</code>
        * @param value The grayMax to set.
        * @return This builder for chaining.
        */
-      public Builder setGrayMax(float value) {
+      public Builder setGrayMax(double value) {
 
         grayMax_ = value;
         bitField0_ |= 0x00020000;
@@ -13519,23 +13519,23 @@ public final class Check {
        * 灰度最大值
        * </pre>
        *
-       * <code>optional float grayMax = 18;</code>
+       * <code>optional double grayMax = 18;</code>
        * @return This builder for chaining.
        */
       public Builder clearGrayMax() {
         bitField0_ = (bitField0_ & ~0x00020000);
-        grayMax_ = 0F;
+        grayMax_ = 0D;
         onChanged();
         return this;
       }
 
-      private float grayMin_ ;
+      private double grayMin_ ;
       /**
        * <pre>
        *灰度最大值
        * </pre>
        *
-       * <code>optional float grayMin = 19;</code>
+       * <code>optional double grayMin = 19;</code>
        * @return Whether the grayMin field is set.
        */
       @java.lang.Override
@@ -13547,11 +13547,11 @@ public final class Check {
        *灰度最大值
        * </pre>
        *
-       * <code>optional float grayMin = 19;</code>
+       * <code>optional double grayMin = 19;</code>
        * @return The grayMin.
        */
       @java.lang.Override
-      public float getGrayMin() {
+      public double getGrayMin() {
         return grayMin_;
       }
       /**
@@ -13559,11 +13559,11 @@ public final class Check {
        *灰度最大值
        * </pre>
        *
-       * <code>optional float grayMin = 19;</code>
+       * <code>optional double grayMin = 19;</code>
        * @param value The grayMin to set.
        * @return This builder for chaining.
        */
-      public Builder setGrayMin(float value) {
+      public Builder setGrayMin(double value) {
 
         grayMin_ = value;
         bitField0_ |= 0x00040000;
@@ -13575,23 +13575,23 @@ public final class Check {
        *灰度最大值
        * </pre>
        *
-       * <code>optional float grayMin = 19;</code>
+       * <code>optional double grayMin = 19;</code>
        * @return This builder for chaining.
        */
       public Builder clearGrayMin() {
         bitField0_ = (bitField0_ & ~0x00040000);
-        grayMin_ = 0F;
+        grayMin_ = 0D;
         onChanged();
         return this;
       }
 
-      private float temAvg_ ;
+      private double temAvg_ ;
       /**
        * <pre>
        * 温度平均值
        * </pre>
        *
-       * <code>optional float temAvg = 20;</code>
+       * <code>optional double temAvg = 20;</code>
        * @return Whether the temAvg field is set.
        */
       @java.lang.Override
@@ -13603,11 +13603,11 @@ public final class Check {
        * 温度平均值
        * </pre>
        *
-       * <code>optional float temAvg = 20;</code>
+       * <code>optional double temAvg = 20;</code>
        * @return The temAvg.
        */
       @java.lang.Override
-      public float getTemAvg() {
+      public double getTemAvg() {
         return temAvg_;
       }
       /**
@@ -13615,11 +13615,11 @@ public final class Check {
        * 温度平均值
        * </pre>
        *
-       * <code>optional float temAvg = 20;</code>
+       * <code>optional double temAvg = 20;</code>
        * @param value The temAvg to set.
        * @return This builder for chaining.
        */
-      public Builder setTemAvg(float value) {
+      public Builder setTemAvg(double value) {
 
         temAvg_ = value;
         bitField0_ |= 0x00080000;
@@ -13631,23 +13631,23 @@ public final class Check {
        * 温度平均值
        * </pre>
        *
-       * <code>optional float temAvg = 20;</code>
+       * <code>optional double temAvg = 20;</code>
        * @return This builder for chaining.
        */
       public Builder clearTemAvg() {
         bitField0_ = (bitField0_ & ~0x00080000);
-        temAvg_ = 0F;
+        temAvg_ = 0D;
         onChanged();
         return this;
       }
 
-      private float temPosDev_ ;
+      private double temPosDev_ ;
       /**
        * <pre>
        *温度 最高温度-平均温度
        * </pre>
        *
-       * <code>optional float temPosDev = 21;</code>
+       * <code>optional double temPosDev = 21;</code>
        * @return Whether the temPosDev field is set.
        */
       @java.lang.Override
@@ -13659,11 +13659,11 @@ public final class Check {
        *温度 最高温度-平均温度
        * </pre>
        *
-       * <code>optional float temPosDev = 21;</code>
+       * <code>optional double temPosDev = 21;</code>
        * @return The temPosDev.
        */
       @java.lang.Override
-      public float getTemPosDev() {
+      public double getTemPosDev() {
         return temPosDev_;
       }
       /**
@@ -13671,11 +13671,11 @@ public final class Check {
        *温度 最高温度-平均温度
        * </pre>
        *
-       * <code>optional float temPosDev = 21;</code>
+       * <code>optional double temPosDev = 21;</code>
        * @param value The temPosDev to set.
        * @return This builder for chaining.
        */
-      public Builder setTemPosDev(float value) {
+      public Builder setTemPosDev(double value) {
 
         temPosDev_ = value;
         bitField0_ |= 0x00100000;
@@ -13687,23 +13687,23 @@ public final class Check {
        *温度 最高温度-平均温度
        * </pre>
        *
-       * <code>optional float temPosDev = 21;</code>
+       * <code>optional double temPosDev = 21;</code>
        * @return This builder for chaining.
        */
       public Builder clearTemPosDev() {
         bitField0_ = (bitField0_ & ~0x00100000);
-        temPosDev_ = 0F;
+        temPosDev_ = 0D;
         onChanged();
         return this;
       }
 
-      private float temNegDev_ ;
+      private double temNegDev_ ;
       /**
        * <pre>
        *温度 平均温度-最低温度
        * </pre>
        *
-       * <code>optional float temNegDev = 22;</code>
+       * <code>optional double temNegDev = 22;</code>
        * @return Whether the temNegDev field is set.
        */
       @java.lang.Override
@@ -13715,11 +13715,11 @@ public final class Check {
        *温度 平均温度-最低温度
        * </pre>
        *
-       * <code>optional float temNegDev = 22;</code>
+       * <code>optional double temNegDev = 22;</code>
        * @return The temNegDev.
        */
       @java.lang.Override
-      public float getTemNegDev() {
+      public double getTemNegDev() {
         return temNegDev_;
       }
       /**
@@ -13727,11 +13727,11 @@ public final class Check {
        *温度 平均温度-最低温度
        * </pre>
        *
-       * <code>optional float temNegDev = 22;</code>
+       * <code>optional double temNegDev = 22;</code>
        * @param value The temNegDev to set.
        * @return This builder for chaining.
        */
-      public Builder setTemNegDev(float value) {
+      public Builder setTemNegDev(double value) {
 
         temNegDev_ = value;
         bitField0_ |= 0x00200000;
@@ -13743,23 +13743,23 @@ public final class Check {
        *温度 平均温度-最低温度
        * </pre>
        *
-       * <code>optional float temNegDev = 22;</code>
+       * <code>optional double temNegDev = 22;</code>
        * @return This builder for chaining.
        */
       public Builder clearTemNegDev() {
         bitField0_ = (bitField0_ & ~0x00200000);
-        temNegDev_ = 0F;
+        temNegDev_ = 0D;
         onChanged();
         return this;
       }
 
-      private float temRange_ ;
+      private double temRange_ ;
       /**
        * <pre>
        *温度 最高温度-最低温度
        * </pre>
        *
-       * <code>optional float temRange = 23;</code>
+       * <code>optional double temRange = 23;</code>
        * @return Whether the temRange field is set.
        */
       @java.lang.Override
@@ -13771,11 +13771,11 @@ public final class Check {
        *温度 最高温度-最低温度
        * </pre>
        *
-       * <code>optional float temRange = 23;</code>
+       * <code>optional double temRange = 23;</code>
        * @return The temRange.
        */
       @java.lang.Override
-      public float getTemRange() {
+      public double getTemRange() {
         return temRange_;
       }
       /**
@@ -13783,11 +13783,11 @@ public final class Check {
        *温度 最高温度-最低温度
        * </pre>
        *
-       * <code>optional float temRange = 23;</code>
+       * <code>optional double temRange = 23;</code>
        * @param value The temRange to set.
        * @return This builder for chaining.
        */
-      public Builder setTemRange(float value) {
+      public Builder setTemRange(double value) {
 
         temRange_ = value;
         bitField0_ |= 0x00400000;
@@ -13799,12 +13799,12 @@ public final class Check {
        *温度 最高温度-最低温度
        * </pre>
        *
-       * <code>optional float temRange = 23;</code>
+       * <code>optional double temRange = 23;</code>
        * @return This builder for chaining.
        */
       public Builder clearTemRange() {
         bitField0_ = (bitField0_ & ~0x00400000);
-        temRange_ = 0F;
+        temRange_ = 0D;
         onChanged();
         return this;
       }
@@ -26754,11 +26754,11 @@ public final class Check {
       "H\014\210\001\001\0222\n\renvironParams\030\016 \003(\0132\033.device.En" +
       "vironParamRequest\0221\n\rcheckRecordVo\030\017 \001(\013" +
       "2\025.device.CheckRecordVoH\r\210\001\001\022\023\n\006temMax\030\020" +
-      " \001(\002H\016\210\001\001\022\023\n\006temMin\030\021 \001(\002H\017\210\001\001\022\024\n\007grayMa" +
-      "x\030\022 \001(\002H\020\210\001\001\022\024\n\007grayMin\030\023 \001(\002H\021\210\001\001\022\023\n\006te" +
-      "mAvg\030\024 \001(\002H\022\210\001\001\022\026\n\ttemPosDev\030\025 \001(\002H\023\210\001\001\022" +
-      "\026\n\ttemNegDev\030\026 \001(\002H\024\210\001\001\022\025\n\010temRange\030\027 \001(" +
-      "\002H\025\210\001\001B\005\n\003_idB\010\n\006_msgIdB\022\n\020_temperatures" +
+      " \001(\001H\016\210\001\001\022\023\n\006temMin\030\021 \001(\001H\017\210\001\001\022\024\n\007grayMa" +
+      "x\030\022 \001(\001H\020\210\001\001\022\024\n\007grayMin\030\023 \001(\001H\021\210\001\001\022\023\n\006te" +
+      "mAvg\030\024 \001(\001H\022\210\001\001\022\026\n\ttemPosDev\030\025 \001(\001H\023\210\001\001\022" +
+      "\026\n\ttemNegDev\030\026 \001(\001H\024\210\001\001\022\025\n\010temRange\030\027 \001(" +
+      "\001H\025\210\001\001B\005\n\003_idB\010\n\006_msgIdB\022\n\020_temperatures" +
       "UrlB\017\n\r_grayscaleUrlB\013\n\t_imageUrlB\r\n\013_im" +
       "ageWidthB\016\n\014_imageHeightB\017\n\r_positionTyp" +
       "eB\017\n\r_positionNameB\r\n\013_createTimeB\031\n\027_te" +
