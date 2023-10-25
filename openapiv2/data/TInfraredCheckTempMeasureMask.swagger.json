@@ -207,6 +207,26 @@
                 "right_region_point_y": {
                   "type": "string",
                   "title": "右下角区域点y坐标"
+                },
+                "point1": {
+                  "type": "string",
+                  "title": "体位1"
+                },
+                "point2": {
+                  "type": "string",
+                  "title": "体位2"
+                },
+                "number": {
+                  "type": "string",
+                  "title": "数量"
+                },
+                "position_type": {
+                  "type": "string",
+                  "title": "体位类型"
+                },
+                "type": {
+                  "type": "string",
+                  "title": "分类"
                 }
               }
             }
@@ -374,6 +394,26 @@
                 "right_region_point_y": {
                   "type": "string",
                   "title": "右下角区域点y坐标"
+                },
+                "point1": {
+                  "type": "string",
+                  "title": "体位1"
+                },
+                "point2": {
+                  "type": "string",
+                  "title": "体位2"
+                },
+                "number": {
+                  "type": "string",
+                  "title": "数量"
+                },
+                "position_type": {
+                  "type": "string",
+                  "title": "体位类型"
+                },
+                "type": {
+                  "type": "string",
+                  "title": "分类"
                 }
               }
             }
@@ -478,6 +518,26 @@
         "right_region_point_y": {
           "type": "string",
           "title": "右下角区域点y坐标"
+        },
+        "point1": {
+          "type": "string",
+          "title": "体位1"
+        },
+        "point2": {
+          "type": "string",
+          "title": "体位2"
+        },
+        "number": {
+          "type": "string",
+          "title": "数量"
+        },
+        "position_type": {
+          "type": "string",
+          "title": "体位类型"
+        },
+        "type": {
+          "type": "string",
+          "title": "分类"
         }
       }
     },
