@@ -20858,6 +20858,24 @@
 			},
 			"type": "object"
 		},
+		"medicalcreatePosition": {
+			"properties": {
+				"positionName": {
+					"type": "string"
+				},
+				"positionType": {
+					"type": "string"
+				},
+				"tables": {
+					"items": {
+						"$ref": "#/definitions/medicalTemperatureMeasurementToolsItem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"medicalcreateRequest": {
 			"properties": {
 				"items": {
