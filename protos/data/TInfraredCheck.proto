@@ -71,9 +71,9 @@ message CreateTInfraredCheckRequest {
   //温度最大值
   optional double temMin = 17;
   // 灰度最大值
-  optional double grayMax = 18;
+  optional int32 grayMax = 18;
   //灰度最大值
-  optional double grayMin = 19;
+  optional int32 grayMin = 19;
   // 温度平均值
   optional double temAvg = 20;
   //温度 最高温度-平均温度
@@ -176,9 +176,9 @@ message InfraredCheckResponse {
   //温度最大值
   optional double temMin = 16;
   // 灰度最大值
-  optional double grayMax = 17;
+  optional int32 grayMax = 17;
   //灰度最大值
-  optional double grayMin = 18;
+  optional int32 grayMin = 18;
   // 温度平均值
   optional double temAvg = 19;
   //温度 最高温度-平均温度
