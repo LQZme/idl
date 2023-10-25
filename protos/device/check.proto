@@ -215,6 +215,14 @@ message InfraredVoResponse {
     optional float grayMax = 18;
     //灰度最大值
     optional float grayMin = 19;
+    // 温度平均值
+    optional float temAvg = 20;
+    //温度 最高温度-平均温度
+    optional float temPosDev = 21;
+    //温度 平均温度-最低温度
+    optional float temNegDev = 22;
+    //温度 最高温度-最低温度
+    optional float temRange = 23;
 
 }
 
