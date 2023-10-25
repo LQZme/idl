@@ -67,13 +67,21 @@ message CreateTInfraredCheckRequest {
   CheckRecordVo checkRecordVo = 15;
 
   //温度最大值
-  optional float temMax = 16;
-  //温度最小值
-  optional float temMin = 17;
+  optional double temMax = 16;
+  //温度最大值
+  optional double temMin = 17;
   // 灰度最大值
-  optional int32 grayMax = 18;
-  //灰度最小值
-  optional int32 grayMin = 19;
+  optional double grayMax = 18;
+  //灰度最大值
+  optional double grayMin = 19;
+  // 温度平均值
+  optional double temAvg = 20;
+  //温度 最高温度-平均温度
+  optional double temPosDev = 21;
+  //温度 平均温度-最低温度
+  optional double temNegDev = 22;
+  //温度 最高温度-最低温度
+  optional double temRange = 23;
 }
 
 // 环境信息
@@ -164,13 +172,21 @@ message InfraredCheckResponse {
   repeated EnvironParamRequest environParams = 14;
 
   //温度最大值
-  optional float temMax = 15;
-  //温度最小值
-  optional float temMin = 16;
+  optional double temMax = 15;
+  //温度最大值
+  optional double temMin = 16;
   // 灰度最大值
-  optional int32 grayMax = 17;
-  //灰度最小值
-  optional int32 grayMin = 18;
+  optional double grayMax = 17;
+  //灰度最大值
+  optional double grayMin = 18;
+  // 温度平均值
+  optional double temAvg = 19;
+  //温度 最高温度-平均温度
+  optional double temPosDev = 20;
+  //温度 平均温度-最低温度
+  optional double temNegDev = 21;
+  //温度 最高温度-最低温度
+  optional double temRange = 22;
 }
 
 message ListInfraredCheckResponse {
