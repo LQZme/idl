@@ -9438,10 +9438,10 @@ public final class AssistedConsultationOuterClass {
      * 分值
      * </pre>
      *
-     * <code>int64 result_score = 3;</code>
+     * <code>float result_score = 3;</code>
      * @return The resultScore.
      */
-    long getResultScore();
+    float getResultScore();
 
     /**
      * <pre>
@@ -9722,17 +9722,17 @@ public final class AssistedConsultationOuterClass {
     }
 
     public static final int RESULT_SCORE_FIELD_NUMBER = 3;
-    private long resultScore_ = 0L;
+    private float resultScore_ = 0F;
     /**
      * <pre>
      * 分值
      * </pre>
      *
-     * <code>int64 result_score = 3;</code>
+     * <code>float result_score = 3;</code>
      * @return The resultScore.
      */
     @java.lang.Override
-    public long getResultScore() {
+    public float getResultScore() {
       return resultScore_;
     }
 
@@ -10085,8 +10085,8 @@ public final class AssistedConsultationOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndrome_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, syndrome_);
       }
-      if (resultScore_ != 0L) {
-        output.writeInt64(3, resultScore_);
+      if (java.lang.Float.floatToRawIntBits(resultScore_) != 0) {
+        output.writeFloat(3, resultScore_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, diseaseCode_);
@@ -10124,9 +10124,9 @@ public final class AssistedConsultationOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndrome_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, syndrome_);
       }
-      if (resultScore_ != 0L) {
+      if (java.lang.Float.floatToRawIntBits(resultScore_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, resultScore_);
+          .computeFloatSize(3, resultScore_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, diseaseCode_);
@@ -10168,8 +10168,9 @@ public final class AssistedConsultationOuterClass {
           .equals(other.getDiseaseName())) return false;
       if (!getSyndrome()
           .equals(other.getSyndrome())) return false;
-      if (getResultScore()
-          != other.getResultScore()) return false;
+      if (java.lang.Float.floatToIntBits(getResultScore())
+          != java.lang.Float.floatToIntBits(
+              other.getResultScore())) return false;
       if (!getDiseaseCode()
           .equals(other.getDiseaseCode())) return false;
       if (!getSyndromeCode()
@@ -10200,7 +10201,7 @@ public final class AssistedConsultationOuterClass {
       hash = (37 * hash) + SYNDROME_FIELD_NUMBER;
       hash = (53 * hash) + getSyndrome().hashCode();
       hash = (37 * hash) + RESULT_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getResultScore());
       hash = (37 * hash) + DISEASE_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getDiseaseCode().hashCode();
@@ -10349,7 +10350,7 @@ public final class AssistedConsultationOuterClass {
         bitField0_ = 0;
         diseaseName_ = "";
         syndrome_ = "";
-        resultScore_ = 0L;
+        resultScore_ = 0F;
         diseaseCode_ = "";
         syndromeCode_ = "";
         symptomsExplanation_ = "";
@@ -10476,7 +10477,7 @@ public final class AssistedConsultationOuterClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (other.getResultScore() != 0L) {
+        if (other.getResultScore() != 0F) {
           setResultScore(other.getResultScore());
         }
         if (!other.getDiseaseCode().isEmpty()) {
@@ -10550,11 +10551,11 @@ public final class AssistedConsultationOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 24: {
-                resultScore_ = input.readInt64();
+              case 29: {
+                resultScore_ = input.readFloat();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 29
               case 34: {
                 diseaseCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
@@ -10791,17 +10792,17 @@ public final class AssistedConsultationOuterClass {
         return this;
       }
 
-      private long resultScore_ ;
+      private float resultScore_ ;
       /**
        * <pre>
        * 分值
        * </pre>
        *
-       * <code>int64 result_score = 3;</code>
+       * <code>float result_score = 3;</code>
        * @return The resultScore.
        */
       @java.lang.Override
-      public long getResultScore() {
+      public float getResultScore() {
         return resultScore_;
       }
       /**
@@ -10809,11 +10810,11 @@ public final class AssistedConsultationOuterClass {
        * 分值
        * </pre>
        *
-       * <code>int64 result_score = 3;</code>
+       * <code>float result_score = 3;</code>
        * @param value The resultScore to set.
        * @return This builder for chaining.
        */
-      public Builder setResultScore(long value) {
+      public Builder setResultScore(float value) {
 
         resultScore_ = value;
         bitField0_ |= 0x00000004;
@@ -10825,12 +10826,12 @@ public final class AssistedConsultationOuterClass {
        * 分值
        * </pre>
        *
-       * <code>int64 result_score = 3;</code>
+       * <code>float result_score = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearResultScore() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        resultScore_ = 0L;
+        resultScore_ = 0F;
         onChanged();
         return this;
       }
@@ -11591,10 +11592,10 @@ public final class AssistedConsultationOuterClass {
      * 分值
      * </pre>
      *
-     * <code>int64 result_score = 3;</code>
+     * <code>float result_score = 3;</code>
      * @return The resultScore.
      */
-    long getResultScore();
+    float getResultScore();
 
     /**
      * <pre>
@@ -11965,17 +11966,17 @@ public final class AssistedConsultationOuterClass {
     }
 
     public static final int RESULT_SCORE_FIELD_NUMBER = 3;
-    private long resultScore_ = 0L;
+    private float resultScore_ = 0F;
     /**
      * <pre>
      * 分值
      * </pre>
      *
-     * <code>int64 result_score = 3;</code>
+     * <code>float result_score = 3;</code>
      * @return The resultScore.
      */
     @java.lang.Override
-    public long getResultScore() {
+    public float getResultScore() {
       return resultScore_;
     }
 
@@ -12450,8 +12451,8 @@ public final class AssistedConsultationOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndrome_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, syndrome_);
       }
-      if (resultScore_ != 0L) {
-        output.writeInt64(3, resultScore_);
+      if (java.lang.Float.floatToRawIntBits(resultScore_) != 0) {
+        output.writeFloat(3, resultScore_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, diseaseCode_);
@@ -12495,9 +12496,9 @@ public final class AssistedConsultationOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(syndrome_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, syndrome_);
       }
-      if (resultScore_ != 0L) {
+      if (java.lang.Float.floatToRawIntBits(resultScore_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, resultScore_);
+          .computeFloatSize(3, resultScore_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(diseaseCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, diseaseCode_);
@@ -12547,8 +12548,9 @@ public final class AssistedConsultationOuterClass {
           .equals(other.getDiseaseName())) return false;
       if (!getSyndrome()
           .equals(other.getSyndrome())) return false;
-      if (getResultScore()
-          != other.getResultScore()) return false;
+      if (java.lang.Float.floatToIntBits(getResultScore())
+          != java.lang.Float.floatToIntBits(
+              other.getResultScore())) return false;
       if (!getDiseaseCode()
           .equals(other.getDiseaseCode())) return false;
       if (!getSyndromeCode()
@@ -12583,7 +12585,7 @@ public final class AssistedConsultationOuterClass {
       hash = (37 * hash) + SYNDROME_FIELD_NUMBER;
       hash = (53 * hash) + getSyndrome().hashCode();
       hash = (37 * hash) + RESULT_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getResultScore());
       hash = (37 * hash) + DISEASE_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getDiseaseCode().hashCode();
@@ -12740,7 +12742,7 @@ public final class AssistedConsultationOuterClass {
         bitField0_ = 0;
         diseaseName_ = "";
         syndrome_ = "";
-        resultScore_ = 0L;
+        resultScore_ = 0F;
         diseaseCode_ = "";
         syndromeCode_ = "";
         symptomsExplanation_ = "";
@@ -12903,7 +12905,7 @@ public final class AssistedConsultationOuterClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (other.getResultScore() != 0L) {
+        if (other.getResultScore() != 0F) {
           setResultScore(other.getResultScore());
         }
         if (!other.getDiseaseCode().isEmpty()) {
@@ -13029,11 +13031,11 @@ public final class AssistedConsultationOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 24: {
-                resultScore_ = input.readInt64();
+              case 29: {
+                resultScore_ = input.readFloat();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 29
               case 34: {
                 diseaseCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
@@ -13296,17 +13298,17 @@ public final class AssistedConsultationOuterClass {
         return this;
       }
 
-      private long resultScore_ ;
+      private float resultScore_ ;
       /**
        * <pre>
        * 分值
        * </pre>
        *
-       * <code>int64 result_score = 3;</code>
+       * <code>float result_score = 3;</code>
        * @return The resultScore.
        */
       @java.lang.Override
-      public long getResultScore() {
+      public float getResultScore() {
         return resultScore_;
       }
       /**
@@ -13314,11 +13316,11 @@ public final class AssistedConsultationOuterClass {
        * 分值
        * </pre>
        *
-       * <code>int64 result_score = 3;</code>
+       * <code>float result_score = 3;</code>
        * @param value The resultScore to set.
        * @return This builder for chaining.
        */
-      public Builder setResultScore(long value) {
+      public Builder setResultScore(float value) {
 
         resultScore_ = value;
         bitField0_ |= 0x00000004;
@@ -13330,12 +13332,12 @@ public final class AssistedConsultationOuterClass {
        * 分值
        * </pre>
        *
-       * <code>int64 result_score = 3;</code>
+       * <code>float result_score = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearResultScore() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        resultScore_ = 0L;
+        resultScore_ = 0F;
         onChanged();
         return this;
       }
@@ -19787,14 +19789,14 @@ public final class AssistedConsultationOuterClass {
       "o.assisted_consultation.DiseaseInfoAndTr" +
       "eatmentPlan\"\221\002\n\013DiseaseInfo\022\024\n\014disease_n" +
       "ame\030\001 \001(\t\022\020\n\010syndrome\030\002 \001(\t\022\024\n\014result_sc" +
-      "ore\030\003 \001(\003\022\024\n\014disease_code\030\004 \001(\t\022\025\n\rsyndr" +
+      "ore\030\003 \001(\002\022\024\n\014disease_code\030\004 \001(\t\022\025\n\rsyndr" +
       "ome_code\030\005 \001(\t\022\034\n\024symptoms_explanation\030\006" +
       " \001(\t\022!\n\031etiology_and_pathogenesis\030\007 \001(\t\022" +
       "\036\n\026clinical_manifestation\030\010 \001(\t\022\035\n\025thera" +
       "peutic_principle\030\t \001(\t\022\027\n\017reference_file" +
       "s\030\n \001(\t\"\257\003\n\033DiseaseInfoAndTreatmentPlan\022" +
       "\024\n\014disease_name\030\001 \001(\t\022\020\n\010syndrome\030\002 \001(\t\022" +
-      "\024\n\014result_score\030\003 \001(\003\022\024\n\014disease_code\030\004 " +
+      "\024\n\014result_score\030\003 \001(\002\022\024\n\014disease_code\030\004 " +
       "\001(\t\022\025\n\rsyndrome_code\030\005 \001(\t\022\034\n\024symptoms_e" +
       "xplanation\030\006 \001(\t\022!\n\031etiology_and_pathoge" +
       "nesis\030\007 \001(\t\022\036\n\026clinical_manifestation\030\010 " +

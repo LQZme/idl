@@ -564,16 +564,16 @@ type DiseaseInfo struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	DiseaseName             string `protobuf:"bytes,1,opt,name=disease_name,json=diseaseName,proto3" json:"disease_name,omitempty"`                                       // 病/症名称
-	Syndrome                string `protobuf:"bytes,2,opt,name=syndrome,proto3" json:"syndrome,omitempty"`                                                                // 证候
-	ResultScore             int64  `protobuf:"varint,3,opt,name=result_score,json=resultScore,proto3" json:"result_score,omitempty"`                                      // 分值
-	DiseaseCode             string `protobuf:"bytes,4,opt,name=disease_code,json=diseaseCode,proto3" json:"disease_code,omitempty"`                                       // 病症编码
-	SyndromeCode            string `protobuf:"bytes,5,opt,name=syndrome_code,json=syndromeCode,proto3" json:"syndrome_code,omitempty"`                                    // 证候编码
-	SymptomsExplanation     string `protobuf:"bytes,6,opt,name=symptoms_explanation,json=symptomsExplanation,proto3" json:"symptoms_explanation,omitempty"`               // 病症解释
-	EtiologyAndPathogenesis string `protobuf:"bytes,7,opt,name=etiology_and_pathogenesis,json=etiologyAndPathogenesis,proto3" json:"etiology_and_pathogenesis,omitempty"` // 病因病机
-	ClinicalManifestation   string `protobuf:"bytes,8,opt,name=clinical_manifestation,json=clinicalManifestation,proto3" json:"clinical_manifestation,omitempty"`         // 临床表现
-	TherapeuticPrinciple    string `protobuf:"bytes,9,opt,name=therapeutic_principle,json=therapeuticPrinciple,proto3" json:"therapeutic_principle,omitempty"`            // 治则
-	ReferenceFiles          string `protobuf:"bytes,10,opt,name=reference_files,json=referenceFiles,proto3" json:"reference_files,omitempty"`                             // 参考文献
+	DiseaseName             string  `protobuf:"bytes,1,opt,name=disease_name,json=diseaseName,proto3" json:"disease_name,omitempty"`                                       // 病/症名称
+	Syndrome                string  `protobuf:"bytes,2,opt,name=syndrome,proto3" json:"syndrome,omitempty"`                                                                // 证候
+	ResultScore             float32 `protobuf:"fixed32,3,opt,name=result_score,json=resultScore,proto3" json:"result_score,omitempty"`                                     // 分值
+	DiseaseCode             string  `protobuf:"bytes,4,opt,name=disease_code,json=diseaseCode,proto3" json:"disease_code,omitempty"`                                       // 病症编码
+	SyndromeCode            string  `protobuf:"bytes,5,opt,name=syndrome_code,json=syndromeCode,proto3" json:"syndrome_code,omitempty"`                                    // 证候编码
+	SymptomsExplanation     string  `protobuf:"bytes,6,opt,name=symptoms_explanation,json=symptomsExplanation,proto3" json:"symptoms_explanation,omitempty"`               // 病症解释
+	EtiologyAndPathogenesis string  `protobuf:"bytes,7,opt,name=etiology_and_pathogenesis,json=etiologyAndPathogenesis,proto3" json:"etiology_and_pathogenesis,omitempty"` // 病因病机
+	ClinicalManifestation   string  `protobuf:"bytes,8,opt,name=clinical_manifestation,json=clinicalManifestation,proto3" json:"clinical_manifestation,omitempty"`         // 临床表现
+	TherapeuticPrinciple    string  `protobuf:"bytes,9,opt,name=therapeutic_principle,json=therapeuticPrinciple,proto3" json:"therapeutic_principle,omitempty"`            // 治则
+	ReferenceFiles          string  `protobuf:"bytes,10,opt,name=reference_files,json=referenceFiles,proto3" json:"reference_files,omitempty"`                             // 参考文献
 }
 
 func (x *DiseaseInfo) Reset() {
@@ -622,7 +622,7 @@ func (x *DiseaseInfo) GetSyndrome() string {
 	return ""
 }
 
-func (x *DiseaseInfo) GetResultScore() int64 {
+func (x *DiseaseInfo) GetResultScore() float32 {
 	if x != nil {
 		return x.ResultScore
 	}
@@ -685,7 +685,7 @@ type DiseaseInfoAndTreatmentPlan struct {
 
 	DiseaseName             string                                   `protobuf:"bytes,1,opt,name=disease_name,json=diseaseName,proto3" json:"disease_name,omitempty"`                                       // 病/症名称
 	Syndrome                string                                   `protobuf:"bytes,2,opt,name=syndrome,proto3" json:"syndrome,omitempty"`                                                                // 证候
-	ResultScore             int64                                    `protobuf:"varint,3,opt,name=result_score,json=resultScore,proto3" json:"result_score,omitempty"`                                      // 分值
+	ResultScore             float32                                  `protobuf:"fixed32,3,opt,name=result_score,json=resultScore,proto3" json:"result_score,omitempty"`                                     // 分值
 	DiseaseCode             string                                   `protobuf:"bytes,4,opt,name=disease_code,json=diseaseCode,proto3" json:"disease_code,omitempty"`                                       // 病症编码
 	SyndromeCode            string                                   `protobuf:"bytes,5,opt,name=syndrome_code,json=syndromeCode,proto3" json:"syndrome_code,omitempty"`                                    // 证候编码
 	SymptomsExplanation     string                                   `protobuf:"bytes,6,opt,name=symptoms_explanation,json=symptomsExplanation,proto3" json:"symptoms_explanation,omitempty"`               // 病症解释
@@ -743,7 +743,7 @@ func (x *DiseaseInfoAndTreatmentPlan) GetSyndrome() string {
 	return ""
 }
 
-func (x *DiseaseInfoAndTreatmentPlan) GetResultScore() int64 {
+func (x *DiseaseInfoAndTreatmentPlan) GetResultScore() float32 {
 	if x != nil {
 		return x.ResultScore
 	}
@@ -1199,7 +1199,7 @@ var file_apollo_assisted_consultation_assisted_consultation_proto_rawDesc = []by
 	0x64, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x4e, 0x61, 0x6d, 0x65, 0x12, 0x1a, 0x0a, 0x08, 0x73,
 	0x79, 0x6e, 0x64, 0x72, 0x6f, 0x6d, 0x65, 0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x08, 0x73,
 	0x79, 0x6e, 0x64, 0x72, 0x6f, 0x6d, 0x65, 0x12, 0x21, 0x0a, 0x0c, 0x72, 0x65, 0x73, 0x75, 0x6c,
-	0x74, 0x5f, 0x73, 0x63, 0x6f, 0x72, 0x65, 0x18, 0x03, 0x20, 0x01, 0x28, 0x03, 0x52, 0x0b, 0x72,
+	0x74, 0x5f, 0x73, 0x63, 0x6f, 0x72, 0x65, 0x18, 0x03, 0x20, 0x01, 0x28, 0x02, 0x52, 0x0b, 0x72,
 	0x65, 0x73, 0x75, 0x6c, 0x74, 0x53, 0x63, 0x6f, 0x72, 0x65, 0x12, 0x21, 0x0a, 0x0c, 0x64, 0x69,
 	0x73, 0x65, 0x61, 0x73, 0x65, 0x5f, 0x63, 0x6f, 0x64, 0x65, 0x18, 0x04, 0x20, 0x01, 0x28, 0x09,
 	0x52, 0x0b, 0x64, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x43, 0x6f, 0x64, 0x65, 0x12, 0x23, 0x0a,
@@ -1228,7 +1228,7 @@ var file_apollo_assisted_consultation_assisted_consultation_proto_rawDesc = []by
 	0x73, 0x65, 0x61, 0x73, 0x65, 0x4e, 0x61, 0x6d, 0x65, 0x12, 0x1a, 0x0a, 0x08, 0x73, 0x79, 0x6e,
 	0x64, 0x72, 0x6f, 0x6d, 0x65, 0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x08, 0x73, 0x79, 0x6e,
 	0x64, 0x72, 0x6f, 0x6d, 0x65, 0x12, 0x21, 0x0a, 0x0c, 0x72, 0x65, 0x73, 0x75, 0x6c, 0x74, 0x5f,
-	0x73, 0x63, 0x6f, 0x72, 0x65, 0x18, 0x03, 0x20, 0x01, 0x28, 0x03, 0x52, 0x0b, 0x72, 0x65, 0x73,
+	0x73, 0x63, 0x6f, 0x72, 0x65, 0x18, 0x03, 0x20, 0x01, 0x28, 0x02, 0x52, 0x0b, 0x72, 0x65, 0x73,
 	0x75, 0x6c, 0x74, 0x53, 0x63, 0x6f, 0x72, 0x65, 0x12, 0x21, 0x0a, 0x0c, 0x64, 0x69, 0x73, 0x65,
 	0x61, 0x73, 0x65, 0x5f, 0x63, 0x6f, 0x64, 0x65, 0x18, 0x04, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0b,
 	0x64, 0x69, 0x73, 0x65, 0x61, 0x73, 0x65, 0x43, 0x6f, 0x64, 0x65, 0x12, 0x23, 0x0a, 0x0d, 0x73,

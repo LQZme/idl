@@ -156,8 +156,8 @@
           "title": "证候"
         },
         "result_score": {
-          "type": "string",
-          "format": "int64",
+          "type": "number",
+          "format": "float",
           "title": "分值"
         },
         "disease_code": {
