@@ -814,6 +814,8 @@ func (m *GetDiseaseInfoAndTreatmentPlanRequest) validate(all bool) error {
 
 	}
 
+	// no validation rules for OutpatientNo
+
 	if len(errors) > 0 {
 		return GetDiseaseInfoAndTreatmentPlanRequestMultiError(errors)
 	}
