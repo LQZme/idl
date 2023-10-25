@@ -929,6 +929,27 @@
 						"name": "option_code_list",
 						"required": false,
 						"type": "array"
+					},
+					{
+						"description": "门诊流水号",
+						"in": "query",
+						"name": "outpatient_no",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "患者ID",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -7606,6 +7627,52 @@
 			},
 			"type": "object"
 		},
+		"assisted_consultationDiseaseInfo": {
+			"properties": {
+				"clinical_manifestation": {
+					"title": "临床表现",
+					"type": "string"
+				},
+				"disease_code": {
+					"title": "病症编码",
+					"type": "string"
+				},
+				"disease_name": {
+					"title": "病/症名称",
+					"type": "string"
+				},
+				"etiology_and_pathogenesis": {
+					"title": "病因病机",
+					"type": "string"
+				},
+				"reference_files": {
+					"title": "参考文献",
+					"type": "string"
+				},
+				"result_score": {
+					"format": "int64",
+					"title": "分值",
+					"type": "string"
+				},
+				"symptoms_explanation": {
+					"title": "病症解释",
+					"type": "string"
+				},
+				"syndrome": {
+					"title": "证候",
+					"type": "string"
+				},
+				"syndrome_code": {
+					"title": "证候编码",
+					"type": "string"
+				},
+				"therapeutic_principle": {
+					"title": "治则",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"assisted_consultationDiseaseInfoAndTreatmentPlan": {
 			"properties": {
 				"clinical_manifestation": {
@@ -7717,6 +7784,18 @@
 				"data": {
 					"items": {
 						"$ref": "#/definitions/assisted_consultationDiseaseInfoAndTreatmentPlan",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"assisted_consultationGetDiseaseInfoResponse": {
+			"properties": {
+				"diseases": {
+					"items": {
+						"$ref": "#/definitions/assisted_consultationDiseaseInfo",
 						"type": "object"
 					},
 					"type": "array"
