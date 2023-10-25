@@ -1,0 +1,40 @@
+syntax = "proto3";
+
+package apollo.symptoms_elem;
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/symptoms_elem";
+option java_package = "apollo.symptoms_elem";
+option java_outer_classname = "SymptomsElemOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+
+service SymptomsElemService {
+  //获取症型对应的症素分数
+  rpc GetSymptomsElem(GetSymptomsElemParam) returns (GetSymptomsElemResp) {
+    option (google.api.http) = {
+      get: "/v1/symptoms/elem"
+    };
+  };
+
+}
+
+message GetSymptomsElemParam {
+  string disease_code = 1; //病症code
+  string card_code = 2; //证名code
+  int64 type =3; //类型1：30病症；2：红外全身2.0
+}
+
+message GetSymptomsElemResp {
+  repeated SymptomsElem elems  =1;
+}
+
+message SymptomsElem {
+  int64 id = 1;
+  string disease_name =2; //病症名称
+  string disease_code =3; //病症code
+  string  card_name =4; //证名名称
+  string  card_code=5; //证名code
+  string symptoms_elem =6; //症素
+  int64 symptoms_elem_score =7; //症素得分
+  int64 type =8; //类型1：30病症；2：红外全身2.0'
+}

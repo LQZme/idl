@@ -6977,6 +6977,53 @@
 				]
 			}
 		},
+		"/v1/symptoms/elem": {
+			"get": {
+				"operationId": "SymptomsElemService_GetSymptomsElem",
+				"parameters": [
+					{
+						"description": "病症code",
+						"in": "query",
+						"name": "disease_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "证名code",
+						"in": "query",
+						"name": "card_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "类型1：30病症；2：红外全身2.0",
+						"format": "int64",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/symptoms_elemGetSymptomsElemResp"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取症型对应的症素分数",
+				"tags": [
+					"SymptomsElemService"
+				]
+			}
+		},
 		"/v1/symptoms/tree": {
 			"get": {
 				"operationId": "MultipleSymptomsService_GetDiseaseTree",
@@ -22019,6 +22066,57 @@
 					"type": "array"
 				},
 				"message": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"symptoms_elemGetSymptomsElemResp": {
+			"properties": {
+				"elems": {
+					"items": {
+						"$ref": "#/definitions/symptoms_elemSymptomsElem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"symptoms_elemSymptomsElem": {
+			"properties": {
+				"card_code": {
+					"title": "证名code",
+					"type": "string"
+				},
+				"card_name": {
+					"title": "证名名称",
+					"type": "string"
+				},
+				"disease_code": {
+					"title": "病症code",
+					"type": "string"
+				},
+				"disease_name": {
+					"title": "病症名称",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"symptoms_elem": {
+					"title": "症素",
+					"type": "string"
+				},
+				"symptoms_elem_score": {
+					"format": "int64",
+					"title": "症素得分",
+					"type": "string"
+				},
+				"type": {
+					"format": "int64",
+					"title": "类型1：30病症；2：红外全身2.0'",
 					"type": "string"
 				}
 			},
