@@ -50,6 +50,13 @@
             "type": "string"
           },
           {
+            "name": "card_name",
+            "description": "证名名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
             "name": "type",
             "description": "类型1：30病症；2：红外全身2.0",
             "in": "query",

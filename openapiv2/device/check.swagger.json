@@ -530,6 +530,10 @@
         "errorMessage": {
           "type": "string",
           "title": "当检查状态为40报告生成失败时  显示失败原因"
+        },
+        "clinicName": {
+          "type": "string",
+          "title": "机构名称"
         }
       },
       "title": "检查记录信息"

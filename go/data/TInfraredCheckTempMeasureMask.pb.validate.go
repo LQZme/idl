@@ -299,7 +299,7 @@ func (m *CreateRequest) validate(all bool) error {
 
 	// no validation rules for UserId
 
-	for idx, item := range m.GetItems() {
+	for idx, item := range m.GetItem() {
 		_, _ = idx, item
 
 		if all {
@@ -307,7 +307,7 @@ func (m *CreateRequest) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, CreateRequestValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
+						field:  fmt.Sprintf("Item[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -315,7 +315,7 @@ func (m *CreateRequest) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, CreateRequestValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
+						field:  fmt.Sprintf("Item[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -324,7 +324,7 @@ func (m *CreateRequest) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return CreateRequestValidationError{
-					field:  fmt.Sprintf("Items[%v]", idx),
+					field:  fmt.Sprintf("Item[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -410,6 +410,144 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = CreateRequestValidationError{}
+
+// Validate checks the field values on CreatePosition with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *CreatePosition) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CreatePosition with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in CreatePositionMultiError,
+// or nil if none found.
+func (m *CreatePosition) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CreatePosition) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for PositionName
+
+	// no validation rules for PositionType
+
+	for idx, item := range m.GetTables() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, CreatePositionValidationError{
+						field:  fmt.Sprintf("Tables[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, CreatePositionValidationError{
+						field:  fmt.Sprintf("Tables[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return CreatePositionValidationError{
+					field:  fmt.Sprintf("Tables[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return CreatePositionMultiError(errors)
+	}
+
+	return nil
+}
+
+// CreatePositionMultiError is an error wrapping multiple validation errors
+// returned by CreatePosition.ValidateAll() if the designated constraints
+// aren't met.
+type CreatePositionMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CreatePositionMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CreatePositionMultiError) AllErrors() []error { return m }
+
+// CreatePositionValidationError is the validation error returned by
+// CreatePosition.Validate if the designated constraints aren't met.
+type CreatePositionValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CreatePositionValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CreatePositionValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CreatePositionValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CreatePositionValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CreatePositionValidationError) ErrorName() string { return "CreatePositionValidationError" }
+
+// Error satisfies the builtin error interface
+func (e CreatePositionValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCreatePosition.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CreatePositionValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CreatePositionValidationError{}
 
 // Validate checks the field values on DeleteRequest with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
