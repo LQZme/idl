@@ -984,6 +984,40 @@
 				]
 			}
 		},
+		"/v1/data/infrared_check_temp_measure_mask/check/user/create": {
+			"post": {
+				"operationId": "InfraredCheckTempMeasureMaskService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalcreateRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"InfraredCheckTempMeasureMaskService"
+				]
+			}
+		},
 		"/v1/data/infrared_check_temp_measure_mask/check/{check_id}/user/{user_id}": {
 			"delete": {
 				"operationId": "InfraredCheckTempMeasureMaskService_DeleteAll",
@@ -20819,6 +20853,18 @@
 						"type": "object"
 					},
 					"title": "处理后的处方列表(展示用)",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"medicalcreateRequest": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicalTemperatureMeasurementToolsItem",
+						"type": "object"
+					},
 					"type": "array"
 				}
 			},

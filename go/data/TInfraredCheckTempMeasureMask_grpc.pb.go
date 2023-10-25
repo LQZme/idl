@@ -26,7 +26,7 @@ type InfraredCheckTempMeasureMaskServiceClient interface {
 	// 获取列表
 	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 创建
-	Create(ctx context.Context, in *TemperatureMeasurementToolsItem, opts ...grpc.CallOption) (*TemperatureMeasurementToolsItem, error)
+	Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新
 	Update(ctx context.Context, in *TemperatureMeasurementToolsItem, opts ...grpc.CallOption) (*TemperatureMeasurementToolsItem, error)
 	// 删除
@@ -52,8 +52,8 @@ func (c *infraredCheckTempMeasureMaskServiceClient) List(ctx context.Context, in
 	return out, nil
 }
 
-func (c *infraredCheckTempMeasureMaskServiceClient) Create(ctx context.Context, in *TemperatureMeasurementToolsItem, opts ...grpc.CallOption) (*TemperatureMeasurementToolsItem, error) {
-	out := new(TemperatureMeasurementToolsItem)
+func (c *infraredCheckTempMeasureMaskServiceClient) Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/data.medical.InfraredCheckTempMeasureMaskService/Create", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -95,7 +95,7 @@ type InfraredCheckTempMeasureMaskServiceServer interface {
 	// 获取列表
 	List(context.Context, *ListRequest) (*ListResponse, error)
 	// 创建
-	Create(context.Context, *TemperatureMeasurementToolsItem) (*TemperatureMeasurementToolsItem, error)
+	Create(context.Context, *CreateRequest) (*emptypb.Empty, error)
 	// 更新
 	Update(context.Context, *TemperatureMeasurementToolsItem) (*TemperatureMeasurementToolsItem, error)
 	// 删除
@@ -112,7 +112,7 @@ type UnimplementedInfraredCheckTempMeasureMaskServiceServer struct {
 func (UnimplementedInfraredCheckTempMeasureMaskServiceServer) List(context.Context, *ListRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
-func (UnimplementedInfraredCheckTempMeasureMaskServiceServer) Create(context.Context, *TemperatureMeasurementToolsItem) (*TemperatureMeasurementToolsItem, error) {
+func (UnimplementedInfraredCheckTempMeasureMaskServiceServer) Create(context.Context, *CreateRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
 func (UnimplementedInfraredCheckTempMeasureMaskServiceServer) Update(context.Context, *TemperatureMeasurementToolsItem) (*TemperatureMeasurementToolsItem, error) {
@@ -157,7 +157,7 @@ func _InfraredCheckTempMeasureMaskService_List_Handler(srv interface{}, ctx cont
 }
 
 func _InfraredCheckTempMeasureMaskService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(TemperatureMeasurementToolsItem)
+	in := new(CreateRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -169,7 +169,7 @@ func _InfraredCheckTempMeasureMaskService_Create_Handler(srv interface{}, ctx co
 		FullMethod: "/data.medical.InfraredCheckTempMeasureMaskService/Create",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(InfraredCheckTempMeasureMaskServiceServer).Create(ctx, req.(*TemperatureMeasurementToolsItem))
+		return srv.(InfraredCheckTempMeasureMaskServiceServer).Create(ctx, req.(*CreateRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
