@@ -21,7 +21,8 @@ service SymptomsElemService {
 message GetSymptomsElemParam {
   string disease_code = 1; //病症code
   string card_code = 2; //证名code
-  int64 type =3; //类型1：30病症；2：红外全身2.0
+  string card_name =3; //证名名称
+  int64 type =4; //类型1：30病症；2：红外全身2.0
 }
 
 message GetSymptomsElemResp {
