@@ -6855,6 +6855,26 @@ public final class AssistedConsultationOuterClass {
      */
     com.google.protobuf.ByteString
         getOptionCodeListBytes(int index);
+
+    /**
+     * <pre>
+     * 门诊流水号
+     * </pre>
+     *
+     * <code>string outpatient_no = 4;</code>
+     * @return The outpatientNo.
+     */
+    java.lang.String getOutpatientNo();
+    /**
+     * <pre>
+     * 门诊流水号
+     * </pre>
+     *
+     * <code>string outpatient_no = 4;</code>
+     * @return The bytes for outpatientNo.
+     */
+    com.google.protobuf.ByteString
+        getOutpatientNoBytes();
   }
   /**
    * Protobuf type {@code apollo.assisted_consultation.GetDiseaseInfoAndTreatmentPlanRequest}
@@ -6873,6 +6893,7 @@ public final class AssistedConsultationOuterClass {
       diseaseCode_ = "";
       optionCodeList_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
+      outpatientNo_ = "";
     }
 
     @java.lang.Override
@@ -7042,6 +7063,53 @@ public final class AssistedConsultationOuterClass {
       return optionCodeList_.getByteString(index);
     }
 
+    public static final int OUTPATIENT_NO_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object outpatientNo_ = "";
+    /**
+     * <pre>
+     * 门诊流水号
+     * </pre>
+     *
+     * <code>string outpatient_no = 4;</code>
+     * @return The outpatientNo.
+     */
+    @java.lang.Override
+    public java.lang.String getOutpatientNo() {
+      java.lang.Object ref = outpatientNo_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        outpatientNo_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 门诊流水号
+     * </pre>
+     *
+     * <code>string outpatient_no = 4;</code>
+     * @return The bytes for outpatientNo.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOutpatientNoBytes() {
+      java.lang.Object ref = outpatientNo_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        outpatientNo_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -7064,6 +7132,9 @@ public final class AssistedConsultationOuterClass {
       }
       for (int i = 0; i < optionCodeList_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, optionCodeList_.getRaw(i));
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, outpatientNo_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -7088,6 +7159,9 @@ public final class AssistedConsultationOuterClass {
         size += dataSize;
         size += 1 * getOptionCodeListList().size();
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, outpatientNo_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -7109,6 +7183,8 @@ public final class AssistedConsultationOuterClass {
           .equals(other.getDiseaseCode())) return false;
       if (!getOptionCodeListList()
           .equals(other.getOptionCodeListList())) return false;
+      if (!getOutpatientNo()
+          .equals(other.getOutpatientNo())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7128,6 +7204,8 @@ public final class AssistedConsultationOuterClass {
         hash = (37 * hash) + OPTION_CODE_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getOptionCodeListList().hashCode();
       }
+      hash = (37 * hash) + OUTPATIENT_NO_FIELD_NUMBER;
+      hash = (53 * hash) + getOutpatientNo().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7263,6 +7341,7 @@ public final class AssistedConsultationOuterClass {
         diseaseCode_ = "";
         optionCodeList_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
+        outpatientNo_ = "";
         return this;
       }
 
@@ -7305,6 +7384,9 @@ public final class AssistedConsultationOuterClass {
         if (((from_bitField0_ & 0x00000004) != 0)) {
           optionCodeList_.makeImmutable();
           result.optionCodeList_ = optionCodeList_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.outpatientNo_ = outpatientNo_;
         }
       }
 
@@ -7372,6 +7454,11 @@ public final class AssistedConsultationOuterClass {
           }
           onChanged();
         }
+        if (!other.getOutpatientNo().isEmpty()) {
+          outpatientNo_ = other.outpatientNo_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -7414,6 +7501,11 @@ public final class AssistedConsultationOuterClass {
                 optionCodeList_.add(s);
                 break;
               } // case 26
+              case 34: {
+                outpatientNo_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -7758,6 +7850,98 @@ public final class AssistedConsultationOuterClass {
         ensureOptionCodeListIsMutable();
         optionCodeList_.add(value);
         bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object outpatientNo_ = "";
+      /**
+       * <pre>
+       * 门诊流水号
+       * </pre>
+       *
+       * <code>string outpatient_no = 4;</code>
+       * @return The outpatientNo.
+       */
+      public java.lang.String getOutpatientNo() {
+        java.lang.Object ref = outpatientNo_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          outpatientNo_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 门诊流水号
+       * </pre>
+       *
+       * <code>string outpatient_no = 4;</code>
+       * @return The bytes for outpatientNo.
+       */
+      public com.google.protobuf.ByteString
+          getOutpatientNoBytes() {
+        java.lang.Object ref = outpatientNo_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          outpatientNo_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 门诊流水号
+       * </pre>
+       *
+       * <code>string outpatient_no = 4;</code>
+       * @param value The outpatientNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOutpatientNo(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        outpatientNo_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 门诊流水号
+       * </pre>
+       *
+       * <code>string outpatient_no = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOutpatientNo() {
+        outpatientNo_ = getDefaultInstance().getOutpatientNo();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 门诊流水号
+       * </pre>
+       *
+       * <code>string outpatient_no = 4;</code>
+       * @param value The bytes for outpatientNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOutpatientNoBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        outpatientNo_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -16832,60 +17016,60 @@ public final class AssistedConsultationOuterClass {
       "tion\030\002 \001(\t\022\025\n\rquestion_code\030\003 \001(\t\022\025\n\rque" +
       "stion_type\030\004 \001(\003\022B\n\020option_name_list\030\005 \003" +
       "(\0132(.apollo.assisted_consultation.Option" +
-      "Name\"\213\001\n%GetDiseaseInfoAndTreatmentPlanR" +
+      "Name\"\242\001\n%GetDiseaseInfoAndTreatmentPlanR" +
       "equest\022\036\n\014disease_name\030\001 \001(\tB\010\372B\005r\003\320\001\001\022\036" +
       "\n\014disease_code\030\002 \001(\tB\010\372B\005r\003\320\001\001\022\"\n\020option" +
-      "_code_list\030\003 \003(\tB\010\372B\005\222\001\002(\001\"q\n&GetDisease" +
-      "InfoAndTreatmentPlanResponse\022G\n\004data\030\001 \003" +
-      "(\01329.apollo.assisted_consultation.Diseas" +
-      "eInfoAndTreatmentPlan\"\257\003\n\033DiseaseInfoAnd" +
-      "TreatmentPlan\022\024\n\014disease_name\030\001 \001(\t\022\020\n\010s" +
-      "yndrome\030\002 \001(\t\022\024\n\014result_score\030\003 \001(\003\022\024\n\014d" +
-      "isease_code\030\004 \001(\t\022\025\n\rsyndrome_code\030\005 \001(\t" +
-      "\022\034\n\024symptoms_explanation\030\006 \001(\t\022!\n\031etiolo" +
-      "gy_and_pathogenesis\030\007 \001(\t\022\036\n\026clinical_ma" +
-      "nifestation\030\010 \001(\t\022\035\n\025therapeutic_princip" +
-      "le\030\t \001(\t\022\027\n\017reference_files\030\n \001(\t\022D\n\017tre" +
-      "atment_plans\030\013 \003(\0132+.apollo.assisted_con" +
-      "sultation.TreatmentPlan\022F\n\017external_trea" +
-      "ts\030\014 \003(\0132-.apollo.external_treatment_pla" +
-      "n.ExternalTreat\"\340\002\n\rTreatmentPlan\022Z\n\032gra" +
-      "nular_prescription_info\030\001 \001(\01326.apollo.a" +
-      "ssisted_consultation.GranularPrescriptio" +
-      "nInfo\022\026\n\016tea_substitute\030\002 \001(\t\022\026\n\016medicat" +
-      "ed_food\030\003 \001(\t\022\020\n\010ointment\030\004 \001(\t\022\032\n\022elect" +
-      "roacupuncture\030\005 \001(\t\022\034\n\024cupping_and_scrap" +
-      "ing\030\006 \001(\t\022\023\n\013moxibustion\030\007 \001(\t\022\031\n\021acupoi" +
-      "nt_sticking\030\010 \001(\t\022\026\n\016energy_chamber\030\t \001(" +
-      "\t\022\026\n\016manual_massage\030\n \001(\t\022\027\n\017reference_f" +
-      "iles\030\013 \001(\t\"E\n\004Data\022\017\n\007drug_id\030\001 \001(\t\022\014\n\004n" +
-      "ame\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\020\n\010quantity\030\004 \001(" +
-      "\003\"\177\n\030GranularPrescriptionInfo\022\n\n\002id\030\001 \001(" +
-      "\t\022\014\n\004name\030\002 \001(\t\022\027\n\017add_or_subtract\030\003 \001(\t" +
-      "\0220\n\004data\030\004 \003(\0132\".apollo.assisted_consult" +
-      "ation.Data2\337\005\n\033AssistedConsultationServi" +
-      "ce\022\206\001\n\016GetDiseaseList\022\026.google.protobuf." +
-      "Empty\0321.apollo.assisted_consultation.Dis" +
-      "easeListResponse\")\202\323\344\223\002#\022!/v1/assisted_c" +
-      "onsultation/disease\022\244\001\n\023GetConsultationL" +
-      "ist\022%.apollo.assisted_consultation.Disea" +
-      "se\0326.apollo.assisted_consultation.Consul" +
-      "tationListResponse\".\202\323\344\223\002(\022&/v1/assisted" +
-      "_consultation/consultation\022\351\001\n\036GetDiseas" +
-      "eInfoAndTreatmentPlan\022C.apollo.assisted_" +
-      "consultation.GetDiseaseInfoAndTreatmentP" +
-      "lanRequest\032D.apollo.assisted_consultatio" +
-      "n.GetDiseaseInfoAndTreatmentPlanResponse" +
-      "\"<\202\323\344\223\0026\0224/v1/assisted_consultation/dise" +
-      "ase_and_treatment_plan\022\243\001\n\031MultipleDiagn" +
-      "osticMerging\022>.apollo.assisted_consultat" +
-      "ion.MultipleDiagnosticMergingRequest\032D.a" +
-      "pollo.assisted_consultation.GetDiseaseIn" +
-      "foAndTreatmentPlanResponse\"\000B~\n\034apollo.a" +
-      "ssisted_consultationB\036AssistedConsultati" +
-      "onOuterClassZ>gitlab.yzygs.com/physician" +
-      "/idl/go/apollo/assisted_consultationb\006pr" +
-      "oto3"
+      "_code_list\030\003 \003(\tB\010\372B\005\222\001\002(\001\022\025\n\routpatient" +
+      "_no\030\004 \001(\t\"q\n&GetDiseaseInfoAndTreatmentP" +
+      "lanResponse\022G\n\004data\030\001 \003(\01329.apollo.assis" +
+      "ted_consultation.DiseaseInfoAndTreatment" +
+      "Plan\"\257\003\n\033DiseaseInfoAndTreatmentPlan\022\024\n\014" +
+      "disease_name\030\001 \001(\t\022\020\n\010syndrome\030\002 \001(\t\022\024\n\014" +
+      "result_score\030\003 \001(\003\022\024\n\014disease_code\030\004 \001(\t" +
+      "\022\025\n\rsyndrome_code\030\005 \001(\t\022\034\n\024symptoms_expl" +
+      "anation\030\006 \001(\t\022!\n\031etiology_and_pathogenes" +
+      "is\030\007 \001(\t\022\036\n\026clinical_manifestation\030\010 \001(\t" +
+      "\022\035\n\025therapeutic_principle\030\t \001(\t\022\027\n\017refer" +
+      "ence_files\030\n \001(\t\022D\n\017treatment_plans\030\013 \003(" +
+      "\0132+.apollo.assisted_consultation.Treatme" +
+      "ntPlan\022F\n\017external_treats\030\014 \003(\0132-.apollo" +
+      ".external_treatment_plan.ExternalTreat\"\340" +
+      "\002\n\rTreatmentPlan\022Z\n\032granular_prescriptio" +
+      "n_info\030\001 \001(\01326.apollo.assisted_consultat" +
+      "ion.GranularPrescriptionInfo\022\026\n\016tea_subs" +
+      "titute\030\002 \001(\t\022\026\n\016medicated_food\030\003 \001(\t\022\020\n\010" +
+      "ointment\030\004 \001(\t\022\032\n\022electroacupuncture\030\005 \001" +
+      "(\t\022\034\n\024cupping_and_scraping\030\006 \001(\t\022\023\n\013moxi" +
+      "bustion\030\007 \001(\t\022\031\n\021acupoint_sticking\030\010 \001(\t" +
+      "\022\026\n\016energy_chamber\030\t \001(\t\022\026\n\016manual_massa" +
+      "ge\030\n \001(\t\022\027\n\017reference_files\030\013 \001(\t\"E\n\004Dat" +
+      "a\022\017\n\007drug_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004unit" +
+      "\030\003 \001(\t\022\020\n\010quantity\030\004 \001(\003\"\177\n\030GranularPres" +
+      "criptionInfo\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\027" +
+      "\n\017add_or_subtract\030\003 \001(\t\0220\n\004data\030\004 \003(\0132\"." +
+      "apollo.assisted_consultation.Data2\337\005\n\033As" +
+      "sistedConsultationService\022\206\001\n\016GetDisease" +
+      "List\022\026.google.protobuf.Empty\0321.apollo.as" +
+      "sisted_consultation.DiseaseListResponse\"" +
+      ")\202\323\344\223\002#\022!/v1/assisted_consultation/disea" +
+      "se\022\244\001\n\023GetConsultationList\022%.apollo.assi" +
+      "sted_consultation.Disease\0326.apollo.assis" +
+      "ted_consultation.ConsultationListRespons" +
+      "e\".\202\323\344\223\002(\022&/v1/assisted_consultation/con" +
+      "sultation\022\351\001\n\036GetDiseaseInfoAndTreatment" +
+      "Plan\022C.apollo.assisted_consultation.GetD" +
+      "iseaseInfoAndTreatmentPlanRequest\032D.apol" +
+      "lo.assisted_consultation.GetDiseaseInfoA" +
+      "ndTreatmentPlanResponse\"<\202\323\344\223\0026\0224/v1/ass" +
+      "isted_consultation/disease_and_treatment" +
+      "_plan\022\243\001\n\031MultipleDiagnosticMerging\022>.ap" +
+      "ollo.assisted_consultation.MultipleDiagn" +
+      "osticMergingRequest\032D.apollo.assisted_co" +
+      "nsultation.GetDiseaseInfoAndTreatmentPla" +
+      "nResponse\"\000B~\n\034apollo.assisted_consultat" +
+      "ionB\036AssistedConsultationOuterClassZ>git" +
+      "lab.yzygs.com/physician/idl/go/apollo/as" +
+      "sisted_consultationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -16942,7 +17126,7 @@ public final class AssistedConsultationOuterClass {
     internal_static_apollo_assisted_consultation_GetDiseaseInfoAndTreatmentPlanRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_GetDiseaseInfoAndTreatmentPlanRequest_descriptor,
-        new java.lang.String[] { "DiseaseName", "DiseaseCode", "OptionCodeList", });
+        new java.lang.String[] { "DiseaseName", "DiseaseCode", "OptionCodeList", "OutpatientNo", });
     internal_static_apollo_assisted_consultation_GetDiseaseInfoAndTreatmentPlanResponse_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_assisted_consultation_GetDiseaseInfoAndTreatmentPlanResponse_fieldAccessorTable = new
