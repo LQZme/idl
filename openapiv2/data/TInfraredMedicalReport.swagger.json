@@ -533,23 +533,43 @@
         },
         "temMax": {
           "type": "number",
-          "format": "float",
+          "format": "double",
           "title": "温度最大值"
         },
         "temMin": {
           "type": "number",
-          "format": "float",
-          "title": "温度最小值"
+          "format": "double",
+          "title": "温度最大值"
         },
         "grayMax": {
-          "type": "integer",
-          "format": "int32",
+          "type": "number",
+          "format": "double",
           "title": "灰度最大值"
         },
         "grayMin": {
-          "type": "integer",
-          "format": "int32",
-          "title": "灰度最小值"
+          "type": "number",
+          "format": "double",
+          "title": "灰度最大值"
+        },
+        "temAvg": {
+          "type": "number",
+          "format": "double",
+          "title": "温度平均值"
+        },
+        "temPosDev": {
+          "type": "number",
+          "format": "double",
+          "title": "温度 最高温度-平均温度"
+        },
+        "temNegDev": {
+          "type": "number",
+          "format": "double",
+          "title": "温度 平均温度-最低温度"
+        },
+        "temRange": {
+          "type": "number",
+          "format": "double",
+          "title": "温度 最高温度-最低温度"
         }
       }
     },

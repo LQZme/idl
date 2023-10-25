@@ -13743,14 +13743,14 @@
 					"type": "array"
 				},
 				"grayMax": {
-					"format": "int32",
+					"format": "double",
 					"title": "灰度最大值",
-					"type": "integer"
+					"type": "number"
 				},
 				"grayMin": {
-					"format": "int32",
-					"title": "灰度最小值",
-					"type": "integer"
+					"format": "double",
+					"title": "灰度最大值",
+					"type": "number"
 				},
 				"grayscaleUrl": {
 					"title": "灰度数组文件路径",
@@ -13787,14 +13787,34 @@
 					"title": "体位类型",
 					"type": "string"
 				},
+				"temAvg": {
+					"format": "double",
+					"title": "温度平均值",
+					"type": "number"
+				},
 				"temMax": {
-					"format": "float",
+					"format": "double",
 					"title": "温度最大值",
 					"type": "number"
 				},
 				"temMin": {
-					"format": "float",
-					"title": "温度最小值",
+					"format": "double",
+					"title": "温度最大值",
+					"type": "number"
+				},
+				"temNegDev": {
+					"format": "double",
+					"title": "温度 平均温度-最低温度",
+					"type": "number"
+				},
+				"temPosDev": {
+					"format": "double",
+					"title": "温度 最高温度-平均温度",
+					"type": "number"
+				},
+				"temRange": {
+					"format": "double",
+					"title": "温度 最高温度-最低温度",
 					"type": "number"
 				},
 				"temperatureCoefficient": {
