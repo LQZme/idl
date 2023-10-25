@@ -13824,14 +13824,14 @@
 					"type": "array"
 				},
 				"grayMax": {
-					"format": "double",
+					"format": "int32",
 					"title": "灰度最大值",
-					"type": "number"
+					"type": "integer"
 				},
 				"grayMin": {
-					"format": "double",
+					"format": "int32",
 					"title": "灰度最大值",
-					"type": "number"
+					"type": "integer"
 				},
 				"grayscaleUrl": {
 					"title": "灰度数组文件路径",
