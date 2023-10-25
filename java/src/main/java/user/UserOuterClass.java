@@ -1436,23 +1436,23 @@ public final class UserOuterClass {
 
     /**
      * <pre>
-     *用户id
+     *用户名/登录账号
      * </pre>
      *
-     * <code>string user_id = 1;</code>
-     * @return The userId.
+     * <code>string username = 1;</code>
+     * @return The username.
      */
-    java.lang.String getUserId();
+    java.lang.String getUsername();
     /**
      * <pre>
-     *用户id
+     *用户名/登录账号
      * </pre>
      *
-     * <code>string user_id = 1;</code>
-     * @return The bytes for userId.
+     * <code>string username = 1;</code>
+     * @return The bytes for username.
      */
     com.google.protobuf.ByteString
-        getUserIdBytes();
+        getUsernameBytes();
 
     /**
      * <pre>
@@ -1476,10 +1476,30 @@ public final class UserOuterClass {
 
     /**
      * <pre>
+     *邮箱
+     * </pre>
+     *
+     * <code>string email = 3;</code>
+     * @return The email.
+     */
+    java.lang.String getEmail();
+    /**
+     * <pre>
+     *邮箱
+     * </pre>
+     *
+     * <code>string email = 3;</code>
+     * @return The bytes for email.
+     */
+    com.google.protobuf.ByteString
+        getEmailBytes();
+
+    /**
+     * <pre>
      *头像
      * </pre>
      *
-     * <code>string avatar = 3;</code>
+     * <code>string avatar = 4;</code>
      * @return The avatar.
      */
     java.lang.String getAvatar();
@@ -1488,7 +1508,7 @@ public final class UserOuterClass {
      *头像
      * </pre>
      *
-     * <code>string avatar = 3;</code>
+     * <code>string avatar = 4;</code>
      * @return The bytes for avatar.
      */
     com.google.protobuf.ByteString
@@ -1499,7 +1519,7 @@ public final class UserOuterClass {
      *部门
      * </pre>
      *
-     * <code>repeated .user.Department departments = 4;</code>
+     * <code>repeated .user.Department departments = 5;</code>
      */
     java.util.List<user.UserOuterClass.Department> 
         getDepartmentsList();
@@ -1508,7 +1528,7 @@ public final class UserOuterClass {
      *部门
      * </pre>
      *
-     * <code>repeated .user.Department departments = 4;</code>
+     * <code>repeated .user.Department departments = 5;</code>
      */
     user.UserOuterClass.Department getDepartments(int index);
     /**
@@ -1516,7 +1536,7 @@ public final class UserOuterClass {
      *部门
      * </pre>
      *
-     * <code>repeated .user.Department departments = 4;</code>
+     * <code>repeated .user.Department departments = 5;</code>
      */
     int getDepartmentsCount();
     /**
@@ -1524,7 +1544,7 @@ public final class UserOuterClass {
      *部门
      * </pre>
      *
-     * <code>repeated .user.Department departments = 4;</code>
+     * <code>repeated .user.Department departments = 5;</code>
      */
     java.util.List<? extends user.UserOuterClass.DepartmentOrBuilder> 
         getDepartmentsOrBuilderList();
@@ -1533,7 +1553,7 @@ public final class UserOuterClass {
      *部门
      * </pre>
      *
-     * <code>repeated .user.Department departments = 4;</code>
+     * <code>repeated .user.Department departments = 5;</code>
      */
     user.UserOuterClass.DepartmentOrBuilder getDepartmentsOrBuilder(
         int index);
@@ -1543,7 +1563,7 @@ public final class UserOuterClass {
      *角色
      * </pre>
      *
-     * <code>repeated .user.Role roles = 5;</code>
+     * <code>repeated .user.Role roles = 6;</code>
      */
     java.util.List<user.UserOuterClass.Role> 
         getRolesList();
@@ -1552,7 +1572,7 @@ public final class UserOuterClass {
      *角色
      * </pre>
      *
-     * <code>repeated .user.Role roles = 5;</code>
+     * <code>repeated .user.Role roles = 6;</code>
      */
     user.UserOuterClass.Role getRoles(int index);
     /**
@@ -1560,7 +1580,7 @@ public final class UserOuterClass {
      *角色
      * </pre>
      *
-     * <code>repeated .user.Role roles = 5;</code>
+     * <code>repeated .user.Role roles = 6;</code>
      */
     int getRolesCount();
     /**
@@ -1568,7 +1588,7 @@ public final class UserOuterClass {
      *角色
      * </pre>
      *
-     * <code>repeated .user.Role roles = 5;</code>
+     * <code>repeated .user.Role roles = 6;</code>
      */
     java.util.List<? extends user.UserOuterClass.RoleOrBuilder> 
         getRolesOrBuilderList();
@@ -1577,7 +1597,7 @@ public final class UserOuterClass {
      *角色
      * </pre>
      *
-     * <code>repeated .user.Role roles = 5;</code>
+     * <code>repeated .user.Role roles = 6;</code>
      */
     user.UserOuterClass.RoleOrBuilder getRolesOrBuilder(
         int index);
@@ -1587,7 +1607,7 @@ public final class UserOuterClass {
      *访问令牌
      * </pre>
      *
-     * <code>string access_token = 6;</code>
+     * <code>string access_token = 7;</code>
      * @return The accessToken.
      */
     java.lang.String getAccessToken();
@@ -1596,7 +1616,7 @@ public final class UserOuterClass {
      *访问令牌
      * </pre>
      *
-     * <code>string access_token = 6;</code>
+     * <code>string access_token = 7;</code>
      * @return The bytes for accessToken.
      */
     com.google.protobuf.ByteString
@@ -1607,7 +1627,7 @@ public final class UserOuterClass {
      *过期时间
      * </pre>
      *
-     * <code>string expires_at = 7;</code>
+     * <code>string expires_at = 8;</code>
      * @return The expiresAt.
      */
     java.lang.String getExpiresAt();
@@ -1616,7 +1636,7 @@ public final class UserOuterClass {
      *过期时间
      * </pre>
      *
-     * <code>string expires_at = 7;</code>
+     * <code>string expires_at = 8;</code>
      * @return The bytes for expiresAt.
      */
     com.google.protobuf.ByteString
@@ -1639,8 +1659,9 @@ public final class UserOuterClass {
       super(builder);
     }
     private Info() {
-      userId_ = "";
+      username_ = "";
       name_ = "";
+      email_ = "";
       avatar_ = "";
       departments_ = java.util.Collections.emptyList();
       roles_ = java.util.Collections.emptyList();
@@ -1668,47 +1689,47 @@ public final class UserOuterClass {
               user.UserOuterClass.Info.class, user.UserOuterClass.Info.Builder.class);
     }
 
-    public static final int USER_ID_FIELD_NUMBER = 1;
+    public static final int USERNAME_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object userId_ = "";
+    private volatile java.lang.Object username_ = "";
     /**
      * <pre>
-     *用户id
+     *用户名/登录账号
      * </pre>
      *
-     * <code>string user_id = 1;</code>
-     * @return The userId.
+     * <code>string username = 1;</code>
+     * @return The username.
      */
     @java.lang.Override
-    public java.lang.String getUserId() {
-      java.lang.Object ref = userId_;
+    public java.lang.String getUsername() {
+      java.lang.Object ref = username_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        userId_ = s;
+        username_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     *用户id
+     *用户名/登录账号
      * </pre>
      *
-     * <code>string user_id = 1;</code>
-     * @return The bytes for userId.
+     * <code>string username = 1;</code>
+     * @return The bytes for username.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getUserIdBytes() {
-      java.lang.Object ref = userId_;
+        getUsernameBytes() {
+      java.lang.Object ref = username_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        userId_ = b;
+        username_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -1762,7 +1783,54 @@ public final class UserOuterClass {
       }
     }
 
-    public static final int AVATAR_FIELD_NUMBER = 3;
+    public static final int EMAIL_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object email_ = "";
+    /**
+     * <pre>
+     *邮箱
+     * </pre>
+     *
+     * <code>string email = 3;</code>
+     * @return The email.
+     */
+    @java.lang.Override
+    public java.lang.String getEmail() {
+      java.lang.Object ref = email_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        email_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *邮箱
+     * </pre>
+     *
+     * <code>string email = 3;</code>
+     * @return The bytes for email.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEmailBytes() {
+      java.lang.Object ref = email_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        email_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int AVATAR_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private volatile java.lang.Object avatar_ = "";
     /**
@@ -1770,7 +1838,7 @@ public final class UserOuterClass {
      *头像
      * </pre>
      *
-     * <code>string avatar = 3;</code>
+     * <code>string avatar = 4;</code>
      * @return The avatar.
      */
     @java.lang.Override
@@ -1791,7 +1859,7 @@ public final class UserOuterClass {
      *头像
      * </pre>
      *
-     * <code>string avatar = 3;</code>
+     * <code>string avatar = 4;</code>
      * @return The bytes for avatar.
      */
     @java.lang.Override
@@ -1809,7 +1877,7 @@ public final class UserOuterClass {
       }
     }
 
-    public static final int DEPARTMENTS_FIELD_NUMBER = 4;
+    public static final int DEPARTMENTS_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<user.UserOuterClass.Department> departments_;
     /**
@@ -1817,7 +1885,7 @@ public final class UserOuterClass {
      *部门
      * </pre>
      *
-     * <code>repeated .user.Department departments = 4;</code>
+     * <code>repeated .user.Department departments = 5;</code>
      */
     @java.lang.Override
     public java.util.List<user.UserOuterClass.Department> getDepartmentsList() {
@@ -1828,7 +1896,7 @@ public final class UserOuterClass {
      *部门
      * </pre>
      *
-     * <code>repeated .user.Department departments = 4;</code>
+     * <code>repeated .user.Department departments = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends user.UserOuterClass.DepartmentOrBuilder> 
@@ -1840,7 +1908,7 @@ public final class UserOuterClass {
      *部门
      * </pre>
      *
-     * <code>repeated .user.Department departments = 4;</code>
+     * <code>repeated .user.Department departments = 5;</code>
      */
     @java.lang.Override
     public int getDepartmentsCount() {
@@ -1851,7 +1919,7 @@ public final class UserOuterClass {
      *部门
      * </pre>
      *
-     * <code>repeated .user.Department departments = 4;</code>
+     * <code>repeated .user.Department departments = 5;</code>
      */
     @java.lang.Override
     public user.UserOuterClass.Department getDepartments(int index) {
@@ -1862,7 +1930,7 @@ public final class UserOuterClass {
      *部门
      * </pre>
      *
-     * <code>repeated .user.Department departments = 4;</code>
+     * <code>repeated .user.Department departments = 5;</code>
      */
     @java.lang.Override
     public user.UserOuterClass.DepartmentOrBuilder getDepartmentsOrBuilder(
@@ -1870,7 +1938,7 @@ public final class UserOuterClass {
       return departments_.get(index);
     }
 
-    public static final int ROLES_FIELD_NUMBER = 5;
+    public static final int ROLES_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private java.util.List<user.UserOuterClass.Role> roles_;
     /**
@@ -1878,7 +1946,7 @@ public final class UserOuterClass {
      *角色
      * </pre>
      *
-     * <code>repeated .user.Role roles = 5;</code>
+     * <code>repeated .user.Role roles = 6;</code>
      */
     @java.lang.Override
     public java.util.List<user.UserOuterClass.Role> getRolesList() {
@@ -1889,7 +1957,7 @@ public final class UserOuterClass {
      *角色
      * </pre>
      *
-     * <code>repeated .user.Role roles = 5;</code>
+     * <code>repeated .user.Role roles = 6;</code>
      */
     @java.lang.Override
     public java.util.List<? extends user.UserOuterClass.RoleOrBuilder> 
@@ -1901,7 +1969,7 @@ public final class UserOuterClass {
      *角色
      * </pre>
      *
-     * <code>repeated .user.Role roles = 5;</code>
+     * <code>repeated .user.Role roles = 6;</code>
      */
     @java.lang.Override
     public int getRolesCount() {
@@ -1912,7 +1980,7 @@ public final class UserOuterClass {
      *角色
      * </pre>
      *
-     * <code>repeated .user.Role roles = 5;</code>
+     * <code>repeated .user.Role roles = 6;</code>
      */
     @java.lang.Override
     public user.UserOuterClass.Role getRoles(int index) {
@@ -1923,7 +1991,7 @@ public final class UserOuterClass {
      *角色
      * </pre>
      *
-     * <code>repeated .user.Role roles = 5;</code>
+     * <code>repeated .user.Role roles = 6;</code>
      */
     @java.lang.Override
     public user.UserOuterClass.RoleOrBuilder getRolesOrBuilder(
@@ -1931,7 +1999,7 @@ public final class UserOuterClass {
       return roles_.get(index);
     }
 
-    public static final int ACCESS_TOKEN_FIELD_NUMBER = 6;
+    public static final int ACCESS_TOKEN_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private volatile java.lang.Object accessToken_ = "";
     /**
@@ -1939,7 +2007,7 @@ public final class UserOuterClass {
      *访问令牌
      * </pre>
      *
-     * <code>string access_token = 6;</code>
+     * <code>string access_token = 7;</code>
      * @return The accessToken.
      */
     @java.lang.Override
@@ -1960,7 +2028,7 @@ public final class UserOuterClass {
      *访问令牌
      * </pre>
      *
-     * <code>string access_token = 6;</code>
+     * <code>string access_token = 7;</code>
      * @return The bytes for accessToken.
      */
     @java.lang.Override
@@ -1978,7 +2046,7 @@ public final class UserOuterClass {
       }
     }
 
-    public static final int EXPIRES_AT_FIELD_NUMBER = 7;
+    public static final int EXPIRES_AT_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private volatile java.lang.Object expiresAt_ = "";
     /**
@@ -1986,7 +2054,7 @@ public final class UserOuterClass {
      *过期时间
      * </pre>
      *
-     * <code>string expires_at = 7;</code>
+     * <code>string expires_at = 8;</code>
      * @return The expiresAt.
      */
     @java.lang.Override
@@ -2007,7 +2075,7 @@ public final class UserOuterClass {
      *过期时间
      * </pre>
      *
-     * <code>string expires_at = 7;</code>
+     * <code>string expires_at = 8;</code>
      * @return The bytes for expiresAt.
      */
     @java.lang.Override
@@ -2039,26 +2107,29 @@ public final class UserOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, userId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(username_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, username_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(email_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, email_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(avatar_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, avatar_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, avatar_);
       }
       for (int i = 0; i < departments_.size(); i++) {
-        output.writeMessage(4, departments_.get(i));
+        output.writeMessage(5, departments_.get(i));
       }
       for (int i = 0; i < roles_.size(); i++) {
-        output.writeMessage(5, roles_.get(i));
+        output.writeMessage(6, roles_.get(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(accessToken_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, accessToken_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, accessToken_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expiresAt_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, expiresAt_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, expiresAt_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -2069,28 +2140,31 @@ public final class UserOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, userId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(username_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, username_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(email_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, email_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(avatar_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, avatar_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, avatar_);
       }
       for (int i = 0; i < departments_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, departments_.get(i));
+          .computeMessageSize(5, departments_.get(i));
       }
       for (int i = 0; i < roles_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, roles_.get(i));
+          .computeMessageSize(6, roles_.get(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(accessToken_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, accessToken_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, accessToken_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expiresAt_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, expiresAt_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, expiresAt_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2107,10 +2181,12 @@ public final class UserOuterClass {
       }
       user.UserOuterClass.Info other = (user.UserOuterClass.Info) obj;
 
-      if (!getUserId()
-          .equals(other.getUserId())) return false;
+      if (!getUsername()
+          .equals(other.getUsername())) return false;
       if (!getName()
           .equals(other.getName())) return false;
+      if (!getEmail()
+          .equals(other.getEmail())) return false;
       if (!getAvatar()
           .equals(other.getAvatar())) return false;
       if (!getDepartmentsList()
@@ -2132,10 +2208,12 @@ public final class UserOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + USER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getUserId().hashCode();
+      hash = (37 * hash) + USERNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getUsername().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + EMAIL_FIELD_NUMBER;
+      hash = (53 * hash) + getEmail().hashCode();
       hash = (37 * hash) + AVATAR_FIELD_NUMBER;
       hash = (53 * hash) + getAvatar().hashCode();
       if (getDepartmentsCount() > 0) {
@@ -2285,8 +2363,9 @@ public final class UserOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        userId_ = "";
+        username_ = "";
         name_ = "";
+        email_ = "";
         avatar_ = "";
         if (departmentsBuilder_ == null) {
           departments_ = java.util.Collections.emptyList();
@@ -2294,14 +2373,14 @@ public final class UserOuterClass {
           departments_ = null;
           departmentsBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         if (rolesBuilder_ == null) {
           roles_ = java.util.Collections.emptyList();
         } else {
           roles_ = null;
           rolesBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         accessToken_ = "";
         expiresAt_ = "";
         return this;
@@ -2338,18 +2417,18 @@ public final class UserOuterClass {
 
       private void buildPartialRepeatedFields(user.UserOuterClass.Info result) {
         if (departmentsBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0)) {
+          if (((bitField0_ & 0x00000010) != 0)) {
             departments_ = java.util.Collections.unmodifiableList(departments_);
-            bitField0_ = (bitField0_ & ~0x00000008);
+            bitField0_ = (bitField0_ & ~0x00000010);
           }
           result.departments_ = departments_;
         } else {
           result.departments_ = departmentsBuilder_.build();
         }
         if (rolesBuilder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0)) {
+          if (((bitField0_ & 0x00000020) != 0)) {
             roles_ = java.util.Collections.unmodifiableList(roles_);
-            bitField0_ = (bitField0_ & ~0x00000010);
+            bitField0_ = (bitField0_ & ~0x00000020);
           }
           result.roles_ = roles_;
         } else {
@@ -2360,18 +2439,21 @@ public final class UserOuterClass {
       private void buildPartial0(user.UserOuterClass.Info result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.userId_ = userId_;
+          result.username_ = username_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.name_ = name_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.email_ = email_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.avatar_ = avatar_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.accessToken_ = accessToken_;
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.expiresAt_ = expiresAt_;
         }
       }
@@ -2420,8 +2502,8 @@ public final class UserOuterClass {
 
       public Builder mergeFrom(user.UserOuterClass.Info other) {
         if (other == user.UserOuterClass.Info.getDefaultInstance()) return this;
-        if (!other.getUserId().isEmpty()) {
-          userId_ = other.userId_;
+        if (!other.getUsername().isEmpty()) {
+          username_ = other.username_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
@@ -2430,16 +2512,21 @@ public final class UserOuterClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getEmail().isEmpty()) {
+          email_ = other.email_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         if (!other.getAvatar().isEmpty()) {
           avatar_ = other.avatar_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         if (departmentsBuilder_ == null) {
           if (!other.departments_.isEmpty()) {
             if (departments_.isEmpty()) {
               departments_ = other.departments_;
-              bitField0_ = (bitField0_ & ~0x00000008);
+              bitField0_ = (bitField0_ & ~0x00000010);
             } else {
               ensureDepartmentsIsMutable();
               departments_.addAll(other.departments_);
@@ -2452,7 +2539,7 @@ public final class UserOuterClass {
               departmentsBuilder_.dispose();
               departmentsBuilder_ = null;
               departments_ = other.departments_;
-              bitField0_ = (bitField0_ & ~0x00000008);
+              bitField0_ = (bitField0_ & ~0x00000010);
               departmentsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getDepartmentsFieldBuilder() : null;
@@ -2465,7 +2552,7 @@ public final class UserOuterClass {
           if (!other.roles_.isEmpty()) {
             if (roles_.isEmpty()) {
               roles_ = other.roles_;
-              bitField0_ = (bitField0_ & ~0x00000010);
+              bitField0_ = (bitField0_ & ~0x00000020);
             } else {
               ensureRolesIsMutable();
               roles_.addAll(other.roles_);
@@ -2478,7 +2565,7 @@ public final class UserOuterClass {
               rolesBuilder_.dispose();
               rolesBuilder_ = null;
               roles_ = other.roles_;
-              bitField0_ = (bitField0_ & ~0x00000010);
+              bitField0_ = (bitField0_ & ~0x00000020);
               rolesBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getRolesFieldBuilder() : null;
@@ -2489,12 +2576,12 @@ public final class UserOuterClass {
         }
         if (!other.getAccessToken().isEmpty()) {
           accessToken_ = other.accessToken_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         if (!other.getExpiresAt().isEmpty()) {
           expiresAt_ = other.expiresAt_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -2524,7 +2611,7 @@ public final class UserOuterClass {
                 done = true;
                 break;
               case 10: {
-                userId_ = input.readStringRequireUtf8();
+                username_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
@@ -2534,11 +2621,16 @@ public final class UserOuterClass {
                 break;
               } // case 18
               case 26: {
-                avatar_ = input.readStringRequireUtf8();
+                email_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 34: {
+                avatar_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
                 user.UserOuterClass.Department m =
                     input.readMessage(
                         user.UserOuterClass.Department.parser(),
@@ -2550,8 +2642,8 @@ public final class UserOuterClass {
                   departmentsBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
-              case 42: {
+              } // case 42
+              case 50: {
                 user.UserOuterClass.Role m =
                     input.readMessage(
                         user.UserOuterClass.Role.parser(),
@@ -2563,17 +2655,17 @@ public final class UserOuterClass {
                   rolesBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
-              case 50: {
-                accessToken_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
-                break;
               } // case 50
               case 58: {
-                expiresAt_ = input.readStringRequireUtf8();
+                accessToken_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
+              case 66: {
+                expiresAt_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2591,22 +2683,22 @@ public final class UserOuterClass {
       }
       private int bitField0_;
 
-      private java.lang.Object userId_ = "";
+      private java.lang.Object username_ = "";
       /**
        * <pre>
-       *用户id
+       *用户名/登录账号
        * </pre>
        *
-       * <code>string user_id = 1;</code>
-       * @return The userId.
+       * <code>string username = 1;</code>
+       * @return The username.
        */
-      public java.lang.String getUserId() {
-        java.lang.Object ref = userId_;
+      public java.lang.String getUsername() {
+        java.lang.Object ref = username_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          userId_ = s;
+          username_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -2614,20 +2706,20 @@ public final class UserOuterClass {
       }
       /**
        * <pre>
-       *用户id
+       *用户名/登录账号
        * </pre>
        *
-       * <code>string user_id = 1;</code>
-       * @return The bytes for userId.
+       * <code>string username = 1;</code>
+       * @return The bytes for username.
        */
       public com.google.protobuf.ByteString
-          getUserIdBytes() {
-        java.lang.Object ref = userId_;
+          getUsernameBytes() {
+        java.lang.Object ref = username_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          userId_ = b;
+          username_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -2635,49 +2727,49 @@ public final class UserOuterClass {
       }
       /**
        * <pre>
-       *用户id
+       *用户名/登录账号
        * </pre>
        *
-       * <code>string user_id = 1;</code>
-       * @param value The userId to set.
+       * <code>string username = 1;</code>
+       * @param value The username to set.
        * @return This builder for chaining.
        */
-      public Builder setUserId(
+      public Builder setUsername(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        userId_ = value;
+        username_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *用户id
+       *用户名/登录账号
        * </pre>
        *
-       * <code>string user_id = 1;</code>
+       * <code>string username = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearUserId() {
-        userId_ = getDefaultInstance().getUserId();
+      public Builder clearUsername() {
+        username_ = getDefaultInstance().getUsername();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *用户id
+       *用户名/登录账号
        * </pre>
        *
-       * <code>string user_id = 1;</code>
-       * @param value The bytes for userId to set.
+       * <code>string username = 1;</code>
+       * @param value The bytes for username to set.
        * @return This builder for chaining.
        */
-      public Builder setUserIdBytes(
+      public Builder setUsernameBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        userId_ = value;
+        username_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -2775,13 +2867,105 @@ public final class UserOuterClass {
         return this;
       }
 
+      private java.lang.Object email_ = "";
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 3;</code>
+       * @return The email.
+       */
+      public java.lang.String getEmail() {
+        java.lang.Object ref = email_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          email_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 3;</code>
+       * @return The bytes for email.
+       */
+      public com.google.protobuf.ByteString
+          getEmailBytes() {
+        java.lang.Object ref = email_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          email_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 3;</code>
+       * @param value The email to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEmail(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        email_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEmail() {
+        email_ = getDefaultInstance().getEmail();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 3;</code>
+       * @param value The bytes for email to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEmailBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        email_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object avatar_ = "";
       /**
        * <pre>
        *头像
        * </pre>
        *
-       * <code>string avatar = 3;</code>
+       * <code>string avatar = 4;</code>
        * @return The avatar.
        */
       public java.lang.String getAvatar() {
@@ -2801,7 +2985,7 @@ public final class UserOuterClass {
        *头像
        * </pre>
        *
-       * <code>string avatar = 3;</code>
+       * <code>string avatar = 4;</code>
        * @return The bytes for avatar.
        */
       public com.google.protobuf.ByteString
@@ -2822,7 +3006,7 @@ public final class UserOuterClass {
        *头像
        * </pre>
        *
-       * <code>string avatar = 3;</code>
+       * <code>string avatar = 4;</code>
        * @param value The avatar to set.
        * @return This builder for chaining.
        */
@@ -2830,7 +3014,7 @@ public final class UserOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         avatar_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -2839,12 +3023,12 @@ public final class UserOuterClass {
        *头像
        * </pre>
        *
-       * <code>string avatar = 3;</code>
+       * <code>string avatar = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatar() {
         avatar_ = getDefaultInstance().getAvatar();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -2853,7 +3037,7 @@ public final class UserOuterClass {
        *头像
        * </pre>
        *
-       * <code>string avatar = 3;</code>
+       * <code>string avatar = 4;</code>
        * @param value The bytes for avatar to set.
        * @return This builder for chaining.
        */
@@ -2862,7 +3046,7 @@ public final class UserOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         avatar_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -2870,9 +3054,9 @@ public final class UserOuterClass {
       private java.util.List<user.UserOuterClass.Department> departments_ =
         java.util.Collections.emptyList();
       private void ensureDepartmentsIsMutable() {
-        if (!((bitField0_ & 0x00000008) != 0)) {
+        if (!((bitField0_ & 0x00000010) != 0)) {
           departments_ = new java.util.ArrayList<user.UserOuterClass.Department>(departments_);
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000010;
          }
       }
 
@@ -2884,7 +3068,7 @@ public final class UserOuterClass {
        *部门
        * </pre>
        *
-       * <code>repeated .user.Department departments = 4;</code>
+       * <code>repeated .user.Department departments = 5;</code>
        */
       public java.util.List<user.UserOuterClass.Department> getDepartmentsList() {
         if (departmentsBuilder_ == null) {
@@ -2898,7 +3082,7 @@ public final class UserOuterClass {
        *部门
        * </pre>
        *
-       * <code>repeated .user.Department departments = 4;</code>
+       * <code>repeated .user.Department departments = 5;</code>
        */
       public int getDepartmentsCount() {
         if (departmentsBuilder_ == null) {
@@ -2912,7 +3096,7 @@ public final class UserOuterClass {
        *部门
        * </pre>
        *
-       * <code>repeated .user.Department departments = 4;</code>
+       * <code>repeated .user.Department departments = 5;</code>
        */
       public user.UserOuterClass.Department getDepartments(int index) {
         if (departmentsBuilder_ == null) {
@@ -2926,7 +3110,7 @@ public final class UserOuterClass {
        *部门
        * </pre>
        *
-       * <code>repeated .user.Department departments = 4;</code>
+       * <code>repeated .user.Department departments = 5;</code>
        */
       public Builder setDepartments(
           int index, user.UserOuterClass.Department value) {
@@ -2947,7 +3131,7 @@ public final class UserOuterClass {
        *部门
        * </pre>
        *
-       * <code>repeated .user.Department departments = 4;</code>
+       * <code>repeated .user.Department departments = 5;</code>
        */
       public Builder setDepartments(
           int index, user.UserOuterClass.Department.Builder builderForValue) {
@@ -2965,7 +3149,7 @@ public final class UserOuterClass {
        *部门
        * </pre>
        *
-       * <code>repeated .user.Department departments = 4;</code>
+       * <code>repeated .user.Department departments = 5;</code>
        */
       public Builder addDepartments(user.UserOuterClass.Department value) {
         if (departmentsBuilder_ == null) {
@@ -2985,7 +3169,7 @@ public final class UserOuterClass {
        *部门
        * </pre>
        *
-       * <code>repeated .user.Department departments = 4;</code>
+       * <code>repeated .user.Department departments = 5;</code>
        */
       public Builder addDepartments(
           int index, user.UserOuterClass.Department value) {
@@ -3006,7 +3190,7 @@ public final class UserOuterClass {
        *部门
        * </pre>
        *
-       * <code>repeated .user.Department departments = 4;</code>
+       * <code>repeated .user.Department departments = 5;</code>
        */
       public Builder addDepartments(
           user.UserOuterClass.Department.Builder builderForValue) {
@@ -3024,7 +3208,7 @@ public final class UserOuterClass {
        *部门
        * </pre>
        *
-       * <code>repeated .user.Department departments = 4;</code>
+       * <code>repeated .user.Department departments = 5;</code>
        */
       public Builder addDepartments(
           int index, user.UserOuterClass.Department.Builder builderForValue) {
@@ -3042,7 +3226,7 @@ public final class UserOuterClass {
        *部门
        * </pre>
        *
-       * <code>repeated .user.Department departments = 4;</code>
+       * <code>repeated .user.Department departments = 5;</code>
        */
       public Builder addAllDepartments(
           java.lang.Iterable<? extends user.UserOuterClass.Department> values) {
@@ -3061,12 +3245,12 @@ public final class UserOuterClass {
        *部门
        * </pre>
        *
-       * <code>repeated .user.Department departments = 4;</code>
+       * <code>repeated .user.Department departments = 5;</code>
        */
       public Builder clearDepartments() {
         if (departmentsBuilder_ == null) {
           departments_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000008);
+          bitField0_ = (bitField0_ & ~0x00000010);
           onChanged();
         } else {
           departmentsBuilder_.clear();
@@ -3078,7 +3262,7 @@ public final class UserOuterClass {
        *部门
        * </pre>
        *
-       * <code>repeated .user.Department departments = 4;</code>
+       * <code>repeated .user.Department departments = 5;</code>
        */
       public Builder removeDepartments(int index) {
         if (departmentsBuilder_ == null) {
@@ -3095,7 +3279,7 @@ public final class UserOuterClass {
        *部门
        * </pre>
        *
-       * <code>repeated .user.Department departments = 4;</code>
+       * <code>repeated .user.Department departments = 5;</code>
        */
       public user.UserOuterClass.Department.Builder getDepartmentsBuilder(
           int index) {
@@ -3106,7 +3290,7 @@ public final class UserOuterClass {
        *部门
        * </pre>
        *
-       * <code>repeated .user.Department departments = 4;</code>
+       * <code>repeated .user.Department departments = 5;</code>
        */
       public user.UserOuterClass.DepartmentOrBuilder getDepartmentsOrBuilder(
           int index) {
@@ -3120,7 +3304,7 @@ public final class UserOuterClass {
        *部门
        * </pre>
        *
-       * <code>repeated .user.Department departments = 4;</code>
+       * <code>repeated .user.Department departments = 5;</code>
        */
       public java.util.List<? extends user.UserOuterClass.DepartmentOrBuilder> 
            getDepartmentsOrBuilderList() {
@@ -3135,7 +3319,7 @@ public final class UserOuterClass {
        *部门
        * </pre>
        *
-       * <code>repeated .user.Department departments = 4;</code>
+       * <code>repeated .user.Department departments = 5;</code>
        */
       public user.UserOuterClass.Department.Builder addDepartmentsBuilder() {
         return getDepartmentsFieldBuilder().addBuilder(
@@ -3146,7 +3330,7 @@ public final class UserOuterClass {
        *部门
        * </pre>
        *
-       * <code>repeated .user.Department departments = 4;</code>
+       * <code>repeated .user.Department departments = 5;</code>
        */
       public user.UserOuterClass.Department.Builder addDepartmentsBuilder(
           int index) {
@@ -3158,7 +3342,7 @@ public final class UserOuterClass {
        *部门
        * </pre>
        *
-       * <code>repeated .user.Department departments = 4;</code>
+       * <code>repeated .user.Department departments = 5;</code>
        */
       public java.util.List<user.UserOuterClass.Department.Builder> 
            getDepartmentsBuilderList() {
@@ -3171,7 +3355,7 @@ public final class UserOuterClass {
           departmentsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               user.UserOuterClass.Department, user.UserOuterClass.Department.Builder, user.UserOuterClass.DepartmentOrBuilder>(
                   departments_,
-                  ((bitField0_ & 0x00000008) != 0),
+                  ((bitField0_ & 0x00000010) != 0),
                   getParentForChildren(),
                   isClean());
           departments_ = null;
@@ -3182,9 +3366,9 @@ public final class UserOuterClass {
       private java.util.List<user.UserOuterClass.Role> roles_ =
         java.util.Collections.emptyList();
       private void ensureRolesIsMutable() {
-        if (!((bitField0_ & 0x00000010) != 0)) {
+        if (!((bitField0_ & 0x00000020) != 0)) {
           roles_ = new java.util.ArrayList<user.UserOuterClass.Role>(roles_);
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000020;
          }
       }
 
@@ -3196,7 +3380,7 @@ public final class UserOuterClass {
        *角色
        * </pre>
        *
-       * <code>repeated .user.Role roles = 5;</code>
+       * <code>repeated .user.Role roles = 6;</code>
        */
       public java.util.List<user.UserOuterClass.Role> getRolesList() {
         if (rolesBuilder_ == null) {
@@ -3210,7 +3394,7 @@ public final class UserOuterClass {
        *角色
        * </pre>
        *
-       * <code>repeated .user.Role roles = 5;</code>
+       * <code>repeated .user.Role roles = 6;</code>
        */
       public int getRolesCount() {
         if (rolesBuilder_ == null) {
@@ -3224,7 +3408,7 @@ public final class UserOuterClass {
        *角色
        * </pre>
        *
-       * <code>repeated .user.Role roles = 5;</code>
+       * <code>repeated .user.Role roles = 6;</code>
        */
       public user.UserOuterClass.Role getRoles(int index) {
         if (rolesBuilder_ == null) {
@@ -3238,7 +3422,7 @@ public final class UserOuterClass {
        *角色
        * </pre>
        *
-       * <code>repeated .user.Role roles = 5;</code>
+       * <code>repeated .user.Role roles = 6;</code>
        */
       public Builder setRoles(
           int index, user.UserOuterClass.Role value) {
@@ -3259,7 +3443,7 @@ public final class UserOuterClass {
        *角色
        * </pre>
        *
-       * <code>repeated .user.Role roles = 5;</code>
+       * <code>repeated .user.Role roles = 6;</code>
        */
       public Builder setRoles(
           int index, user.UserOuterClass.Role.Builder builderForValue) {
@@ -3277,7 +3461,7 @@ public final class UserOuterClass {
        *角色
        * </pre>
        *
-       * <code>repeated .user.Role roles = 5;</code>
+       * <code>repeated .user.Role roles = 6;</code>
        */
       public Builder addRoles(user.UserOuterClass.Role value) {
         if (rolesBuilder_ == null) {
@@ -3297,7 +3481,7 @@ public final class UserOuterClass {
        *角色
        * </pre>
        *
-       * <code>repeated .user.Role roles = 5;</code>
+       * <code>repeated .user.Role roles = 6;</code>
        */
       public Builder addRoles(
           int index, user.UserOuterClass.Role value) {
@@ -3318,7 +3502,7 @@ public final class UserOuterClass {
        *角色
        * </pre>
        *
-       * <code>repeated .user.Role roles = 5;</code>
+       * <code>repeated .user.Role roles = 6;</code>
        */
       public Builder addRoles(
           user.UserOuterClass.Role.Builder builderForValue) {
@@ -3336,7 +3520,7 @@ public final class UserOuterClass {
        *角色
        * </pre>
        *
-       * <code>repeated .user.Role roles = 5;</code>
+       * <code>repeated .user.Role roles = 6;</code>
        */
       public Builder addRoles(
           int index, user.UserOuterClass.Role.Builder builderForValue) {
@@ -3354,7 +3538,7 @@ public final class UserOuterClass {
        *角色
        * </pre>
        *
-       * <code>repeated .user.Role roles = 5;</code>
+       * <code>repeated .user.Role roles = 6;</code>
        */
       public Builder addAllRoles(
           java.lang.Iterable<? extends user.UserOuterClass.Role> values) {
@@ -3373,12 +3557,12 @@ public final class UserOuterClass {
        *角色
        * </pre>
        *
-       * <code>repeated .user.Role roles = 5;</code>
+       * <code>repeated .user.Role roles = 6;</code>
        */
       public Builder clearRoles() {
         if (rolesBuilder_ == null) {
           roles_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000010);
+          bitField0_ = (bitField0_ & ~0x00000020);
           onChanged();
         } else {
           rolesBuilder_.clear();
@@ -3390,7 +3574,7 @@ public final class UserOuterClass {
        *角色
        * </pre>
        *
-       * <code>repeated .user.Role roles = 5;</code>
+       * <code>repeated .user.Role roles = 6;</code>
        */
       public Builder removeRoles(int index) {
         if (rolesBuilder_ == null) {
@@ -3407,7 +3591,7 @@ public final class UserOuterClass {
        *角色
        * </pre>
        *
-       * <code>repeated .user.Role roles = 5;</code>
+       * <code>repeated .user.Role roles = 6;</code>
        */
       public user.UserOuterClass.Role.Builder getRolesBuilder(
           int index) {
@@ -3418,7 +3602,7 @@ public final class UserOuterClass {
        *角色
        * </pre>
        *
-       * <code>repeated .user.Role roles = 5;</code>
+       * <code>repeated .user.Role roles = 6;</code>
        */
       public user.UserOuterClass.RoleOrBuilder getRolesOrBuilder(
           int index) {
@@ -3432,7 +3616,7 @@ public final class UserOuterClass {
        *角色
        * </pre>
        *
-       * <code>repeated .user.Role roles = 5;</code>
+       * <code>repeated .user.Role roles = 6;</code>
        */
       public java.util.List<? extends user.UserOuterClass.RoleOrBuilder> 
            getRolesOrBuilderList() {
@@ -3447,7 +3631,7 @@ public final class UserOuterClass {
        *角色
        * </pre>
        *
-       * <code>repeated .user.Role roles = 5;</code>
+       * <code>repeated .user.Role roles = 6;</code>
        */
       public user.UserOuterClass.Role.Builder addRolesBuilder() {
         return getRolesFieldBuilder().addBuilder(
@@ -3458,7 +3642,7 @@ public final class UserOuterClass {
        *角色
        * </pre>
        *
-       * <code>repeated .user.Role roles = 5;</code>
+       * <code>repeated .user.Role roles = 6;</code>
        */
       public user.UserOuterClass.Role.Builder addRolesBuilder(
           int index) {
@@ -3470,7 +3654,7 @@ public final class UserOuterClass {
        *角色
        * </pre>
        *
-       * <code>repeated .user.Role roles = 5;</code>
+       * <code>repeated .user.Role roles = 6;</code>
        */
       public java.util.List<user.UserOuterClass.Role.Builder> 
            getRolesBuilderList() {
@@ -3483,7 +3667,7 @@ public final class UserOuterClass {
           rolesBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               user.UserOuterClass.Role, user.UserOuterClass.Role.Builder, user.UserOuterClass.RoleOrBuilder>(
                   roles_,
-                  ((bitField0_ & 0x00000010) != 0),
+                  ((bitField0_ & 0x00000020) != 0),
                   getParentForChildren(),
                   isClean());
           roles_ = null;
@@ -3497,7 +3681,7 @@ public final class UserOuterClass {
        *访问令牌
        * </pre>
        *
-       * <code>string access_token = 6;</code>
+       * <code>string access_token = 7;</code>
        * @return The accessToken.
        */
       public java.lang.String getAccessToken() {
@@ -3517,7 +3701,7 @@ public final class UserOuterClass {
        *访问令牌
        * </pre>
        *
-       * <code>string access_token = 6;</code>
+       * <code>string access_token = 7;</code>
        * @return The bytes for accessToken.
        */
       public com.google.protobuf.ByteString
@@ -3538,7 +3722,7 @@ public final class UserOuterClass {
        *访问令牌
        * </pre>
        *
-       * <code>string access_token = 6;</code>
+       * <code>string access_token = 7;</code>
        * @param value The accessToken to set.
        * @return This builder for chaining.
        */
@@ -3546,7 +3730,7 @@ public final class UserOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         accessToken_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -3555,12 +3739,12 @@ public final class UserOuterClass {
        *访问令牌
        * </pre>
        *
-       * <code>string access_token = 6;</code>
+       * <code>string access_token = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearAccessToken() {
         accessToken_ = getDefaultInstance().getAccessToken();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -3569,7 +3753,7 @@ public final class UserOuterClass {
        *访问令牌
        * </pre>
        *
-       * <code>string access_token = 6;</code>
+       * <code>string access_token = 7;</code>
        * @param value The bytes for accessToken to set.
        * @return This builder for chaining.
        */
@@ -3578,7 +3762,7 @@ public final class UserOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         accessToken_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -3589,7 +3773,7 @@ public final class UserOuterClass {
        *过期时间
        * </pre>
        *
-       * <code>string expires_at = 7;</code>
+       * <code>string expires_at = 8;</code>
        * @return The expiresAt.
        */
       public java.lang.String getExpiresAt() {
@@ -3609,7 +3793,7 @@ public final class UserOuterClass {
        *过期时间
        * </pre>
        *
-       * <code>string expires_at = 7;</code>
+       * <code>string expires_at = 8;</code>
        * @return The bytes for expiresAt.
        */
       public com.google.protobuf.ByteString
@@ -3630,7 +3814,7 @@ public final class UserOuterClass {
        *过期时间
        * </pre>
        *
-       * <code>string expires_at = 7;</code>
+       * <code>string expires_at = 8;</code>
        * @param value The expiresAt to set.
        * @return This builder for chaining.
        */
@@ -3638,7 +3822,7 @@ public final class UserOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         expiresAt_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -3647,12 +3831,12 @@ public final class UserOuterClass {
        *过期时间
        * </pre>
        *
-       * <code>string expires_at = 7;</code>
+       * <code>string expires_at = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearExpiresAt() {
         expiresAt_ = getDefaultInstance().getExpiresAt();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -3661,7 +3845,7 @@ public final class UserOuterClass {
        *过期时间
        * </pre>
        *
-       * <code>string expires_at = 7;</code>
+       * <code>string expires_at = 8;</code>
        * @param value The bytes for expiresAt to set.
        * @return This builder for chaining.
        */
@@ -3670,7 +3854,7 @@ public final class UserOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         expiresAt_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -5336,22 +5520,22 @@ public final class UserOuterClass {
       "/empty.proto\032\034google/api/annotations.pro" +
       "to\":\n\024PasswordLoginRequest\022\020\n\010username\030\001" +
       " \001(\t\022\020\n\010password\030\002 \001(\t\"2\n\023OidcCallbackRe" +
-      "quest\022\014\n\004code\030\001 \001(\t\022\r\n\005state\030\002 \001(\t\"\241\001\n\004I" +
-      "nfo\022\017\n\007user_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\016\n\006av" +
-      "atar\030\003 \001(\t\022%\n\013departments\030\004 \003(\0132\020.user.D" +
-      "epartment\022\031\n\005roles\030\005 \003(\0132\n.user.Role\022\024\n\014" +
-      "access_token\030\006 \001(\t\022\022\n\nexpires_at\030\007 \001(\t\"\"" +
-      "\n\004Role\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\"(\n\nDe" +
-      "partment\022\014\n\004name\030\002 \001(\t\022\014\n\004code\030\003 \001(\t2\210\002\n" +
-      "\013UserService\022[\n\rPasswordLogin\022\032.user.Pas" +
-      "swordLoginRequest\032\n.user.Info\"\"\202\323\344\223\002\034\"\027/" +
-      "v1/user/password_login:\001*\022U\n\014OidcCallbac" +
-      "k\022\031.user.OidcCallbackRequest\032\n.user.Info" +
-      "\"\036\202\323\344\223\002\030\022\026/v1/user/oidc_callback\022E\n\010User" +
-      "Info\022\026.google.protobuf.Empty\032\n.user.Info" +
-      "\"\025\202\323\344\223\002\017\022\r/v1/user/infoB>\n\004userB\016UserOut" +
-      "erClassZ&gitlab.yzygs.com/physician/idl/" +
-      "go/userb\006proto3"
+      "quest\022\014\n\004code\030\001 \001(\t\022\r\n\005state\030\002 \001(\t\"\261\001\n\004I" +
+      "nfo\022\020\n\010username\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005e" +
+      "mail\030\003 \001(\t\022\016\n\006avatar\030\004 \001(\t\022%\n\013department" +
+      "s\030\005 \003(\0132\020.user.Department\022\031\n\005roles\030\006 \003(\013" +
+      "2\n.user.Role\022\024\n\014access_token\030\007 \001(\t\022\022\n\nex" +
+      "pires_at\030\010 \001(\t\"\"\n\004Role\022\014\n\004name\030\001 \001(\t\022\014\n\004" +
+      "code\030\002 \001(\t\"(\n\nDepartment\022\014\n\004name\030\002 \001(\t\022\014" +
+      "\n\004code\030\003 \001(\t2\210\002\n\013UserService\022[\n\rPassword" +
+      "Login\022\032.user.PasswordLoginRequest\032\n.user" +
+      ".Info\"\"\202\323\344\223\002\034\"\027/v1/user/password_login:\001" +
+      "*\022U\n\014OidcCallback\022\031.user.OidcCallbackReq" +
+      "uest\032\n.user.Info\"\036\202\323\344\223\002\030\022\026/v1/user/oidc_" +
+      "callback\022E\n\010UserInfo\022\026.google.protobuf.E" +
+      "mpty\032\n.user.Info\"\025\202\323\344\223\002\017\022\r/v1/user/infoB" +
+      ">\n\004userB\016UserOuterClassZ&gitlab.yzygs.co" +
+      "m/physician/idl/go/userb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -5376,7 +5560,7 @@ public final class UserOuterClass {
     internal_static_user_Info_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_user_Info_descriptor,
-        new java.lang.String[] { "UserId", "Name", "Avatar", "Departments", "Roles", "AccessToken", "ExpiresAt", });
+        new java.lang.String[] { "Username", "Name", "Email", "Avatar", "Departments", "Roles", "AccessToken", "ExpiresAt", });
     internal_static_user_Role_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_user_Role_fieldAccessorTable = new

@@ -543,6 +543,16 @@ func (m *TemperatureMeasurementToolsItem) validate(all bool) error {
 
 	// no validation rules for RightRegionPointY
 
+	// no validation rules for Point1
+
+	// no validation rules for Point2
+
+	// no validation rules for Number
+
+	// no validation rules for PositionType
+
+	// no validation rules for Type
+
 	if len(errors) > 0 {
 		return TemperatureMeasurementToolsItemMultiError(errors)
 	}

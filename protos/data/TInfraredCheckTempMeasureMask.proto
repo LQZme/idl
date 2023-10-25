@@ -85,5 +85,10 @@ message TemperatureMeasurementToolsItem{
   string position_name = 17;//体位名称
   string right_region_point_x = 18;//右下角区域点x坐标
   string right_region_point_y = 19;//右下角区域点y坐标
+  string point1 = 20;//体位1
+  string point2 =21;//体位2
+  string number = 22;//数量
+  string position_type = 23;//体位类型
+  string type  =24;//分类
 }
 
