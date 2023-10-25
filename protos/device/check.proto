@@ -209,12 +209,12 @@ message InfraredVoResponse {
     optional CheckRecordVo checkRecordVo = 15;
     //温度最大值
     optional double temMax = 16;
-    //温度最大值
+    //温度最小值
     optional double temMin = 17;
     // 灰度最大值
-    optional double grayMax = 18;
-    //灰度最大值
-    optional double grayMin = 19;
+    optional int32 grayMax = 18;
+    //灰度最小值
+    optional int32 grayMin = 19;
     // 温度平均值
     optional double temAvg = 20;
     //温度 最高温度-平均温度
