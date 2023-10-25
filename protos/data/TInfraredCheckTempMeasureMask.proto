@@ -19,7 +19,7 @@ service InfraredCheckTempMeasureMaskService {
   // 创建
   rpc Create(createRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      post: "/v1/data/infrared_check_temp_measure_mask/check/{check_id}/user/{user_id}"
+      post: "/v1/data/infrared_check_temp_measure_mask/check/user/create"
       body: "*"
     };
   };
