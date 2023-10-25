@@ -7704,9 +7704,9 @@
 					"type": "string"
 				},
 				"result_score": {
-					"format": "int64",
+					"format": "float",
 					"title": "分值",
-					"type": "string"
+					"type": "number"
 				},
 				"symptoms_explanation": {
 					"title": "病症解释",
