@@ -1752,6 +1752,1084 @@ public final class TInfraredCheckTempMeasureMaskClass {
 
   }
 
+  public interface createRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.createRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The checkId.
+     */
+    java.lang.String getCheckId();
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The bytes for checkId.
+     */
+    com.google.protobuf.ByteString
+        getCheckIdBytes();
+
+    /**
+     * <code>string user_id = 2;</code>
+     * @return The userId.
+     */
+    java.lang.String getUserId();
+    /**
+     * <code>string user_id = 2;</code>
+     * @return The bytes for userId.
+     */
+    com.google.protobuf.ByteString
+        getUserIdBytes();
+
+    /**
+     * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+     */
+    java.util.List<data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem> 
+        getItemsList();
+    /**
+     * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+     */
+    data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem getItems(int index);
+    /**
+     * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+     */
+    int getItemsCount();
+    /**
+     * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+     */
+    java.util.List<? extends data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItemOrBuilder> 
+        getItemsOrBuilderList();
+    /**
+     * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+     */
+    data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItemOrBuilder getItemsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code data.medical.createRequest}
+   */
+  public static final class createRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.createRequest)
+      createRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use createRequest.newBuilder() to construct.
+    private createRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private createRequest() {
+      checkId_ = "";
+      userId_ = "";
+      items_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new createRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.TInfraredCheckTempMeasureMaskClass.internal_static_data_medical_createRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.TInfraredCheckTempMeasureMaskClass.internal_static_data_medical_createRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.TInfraredCheckTempMeasureMaskClass.createRequest.class, data.medical.TInfraredCheckTempMeasureMaskClass.createRequest.Builder.class);
+    }
+
+    public static final int CHECK_ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkId_ = "";
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The checkId.
+     */
+    @java.lang.Override
+    public java.lang.String getCheckId() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The bytes for checkId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckIdBytes() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int USER_ID_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object userId_ = "";
+    /**
+     * <code>string user_id = 2;</code>
+     * @return The userId.
+     */
+    @java.lang.Override
+    public java.lang.String getUserId() {
+      java.lang.Object ref = userId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        userId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string user_id = 2;</code>
+     * @return The bytes for userId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUserIdBytes() {
+      java.lang.Object ref = userId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        userId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ITEMS_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private java.util.List<data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem> items_;
+    /**
+     * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem> getItemsList() {
+      return items_;
+    }
+    /**
+     * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItemOrBuilder> 
+        getItemsOrBuilderList() {
+      return items_;
+    }
+    /**
+     * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+     */
+    @java.lang.Override
+    public int getItemsCount() {
+      return items_.size();
+    }
+    /**
+     * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+     */
+    @java.lang.Override
+    public data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem getItems(int index) {
+      return items_.get(index);
+    }
+    /**
+     * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+     */
+    @java.lang.Override
+    public data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItemOrBuilder getItemsOrBuilder(
+        int index) {
+      return items_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, userId_);
+      }
+      for (int i = 0; i < items_.size(); i++) {
+        output.writeMessage(3, items_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, userId_);
+      }
+      for (int i = 0; i < items_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, items_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.TInfraredCheckTempMeasureMaskClass.createRequest)) {
+        return super.equals(obj);
+      }
+      data.medical.TInfraredCheckTempMeasureMaskClass.createRequest other = (data.medical.TInfraredCheckTempMeasureMaskClass.createRequest) obj;
+
+      if (!getCheckId()
+          .equals(other.getCheckId())) return false;
+      if (!getUserId()
+          .equals(other.getUserId())) return false;
+      if (!getItemsList()
+          .equals(other.getItemsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckId().hashCode();
+      hash = (37 * hash) + USER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getUserId().hashCode();
+      if (getItemsCount() > 0) {
+        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
+        hash = (53 * hash) + getItemsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.TInfraredCheckTempMeasureMaskClass.createRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.TInfraredCheckTempMeasureMaskClass.createRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.TInfraredCheckTempMeasureMaskClass.createRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.TInfraredCheckTempMeasureMaskClass.createRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.TInfraredCheckTempMeasureMaskClass.createRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.TInfraredCheckTempMeasureMaskClass.createRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.TInfraredCheckTempMeasureMaskClass.createRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.TInfraredCheckTempMeasureMaskClass.createRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.TInfraredCheckTempMeasureMaskClass.createRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.TInfraredCheckTempMeasureMaskClass.createRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.TInfraredCheckTempMeasureMaskClass.createRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.TInfraredCheckTempMeasureMaskClass.createRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.TInfraredCheckTempMeasureMaskClass.createRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.createRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.createRequest)
+        data.medical.TInfraredCheckTempMeasureMaskClass.createRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.TInfraredCheckTempMeasureMaskClass.internal_static_data_medical_createRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.TInfraredCheckTempMeasureMaskClass.internal_static_data_medical_createRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.TInfraredCheckTempMeasureMaskClass.createRequest.class, data.medical.TInfraredCheckTempMeasureMaskClass.createRequest.Builder.class);
+      }
+
+      // Construct using data.medical.TInfraredCheckTempMeasureMaskClass.createRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        checkId_ = "";
+        userId_ = "";
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+        } else {
+          items_ = null;
+          itemsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000004);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.TInfraredCheckTempMeasureMaskClass.internal_static_data_medical_createRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.TInfraredCheckTempMeasureMaskClass.createRequest getDefaultInstanceForType() {
+        return data.medical.TInfraredCheckTempMeasureMaskClass.createRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.TInfraredCheckTempMeasureMaskClass.createRequest build() {
+        data.medical.TInfraredCheckTempMeasureMaskClass.createRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.TInfraredCheckTempMeasureMaskClass.createRequest buildPartial() {
+        data.medical.TInfraredCheckTempMeasureMaskClass.createRequest result = new data.medical.TInfraredCheckTempMeasureMaskClass.createRequest(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(data.medical.TInfraredCheckTempMeasureMaskClass.createRequest result) {
+        if (itemsBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0)) {
+            items_ = java.util.Collections.unmodifiableList(items_);
+            bitField0_ = (bitField0_ & ~0x00000004);
+          }
+          result.items_ = items_;
+        } else {
+          result.items_ = itemsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(data.medical.TInfraredCheckTempMeasureMaskClass.createRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.checkId_ = checkId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.userId_ = userId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.TInfraredCheckTempMeasureMaskClass.createRequest) {
+          return mergeFrom((data.medical.TInfraredCheckTempMeasureMaskClass.createRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.TInfraredCheckTempMeasureMaskClass.createRequest other) {
+        if (other == data.medical.TInfraredCheckTempMeasureMaskClass.createRequest.getDefaultInstance()) return this;
+        if (!other.getCheckId().isEmpty()) {
+          checkId_ = other.checkId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getUserId().isEmpty()) {
+          userId_ = other.userId_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (itemsBuilder_ == null) {
+          if (!other.items_.isEmpty()) {
+            if (items_.isEmpty()) {
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+            } else {
+              ensureItemsIsMutable();
+              items_.addAll(other.items_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.items_.isEmpty()) {
+            if (itemsBuilder_.isEmpty()) {
+              itemsBuilder_.dispose();
+              itemsBuilder_ = null;
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+              itemsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getItemsFieldBuilder() : null;
+            } else {
+              itemsBuilder_.addAllMessages(other.items_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                checkId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                userId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem m =
+                    input.readMessage(
+                        data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem.parser(),
+                        extensionRegistry);
+                if (itemsBuilder_ == null) {
+                  ensureItemsIsMutable();
+                  items_.add(m);
+                } else {
+                  itemsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object checkId_ = "";
+      /**
+       * <code>string check_id = 1;</code>
+       * @return The checkId.
+       */
+      public java.lang.String getCheckId() {
+        java.lang.Object ref = checkId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @return The bytes for checkId.
+       */
+      public com.google.protobuf.ByteString
+          getCheckIdBytes() {
+        java.lang.Object ref = checkId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @param value The checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckId() {
+        checkId_ = getDefaultInstance().getCheckId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @param value The bytes for checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object userId_ = "";
+      /**
+       * <code>string user_id = 2;</code>
+       * @return The userId.
+       */
+      public java.lang.String getUserId() {
+        java.lang.Object ref = userId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          userId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string user_id = 2;</code>
+       * @return The bytes for userId.
+       */
+      public com.google.protobuf.ByteString
+          getUserIdBytes() {
+        java.lang.Object ref = userId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          userId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string user_id = 2;</code>
+       * @param value The userId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        userId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string user_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserId() {
+        userId_ = getDefaultInstance().getUserId();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string user_id = 2;</code>
+       * @param value The bytes for userId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        userId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem> items_ =
+        java.util.Collections.emptyList();
+      private void ensureItemsIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          items_ = new java.util.ArrayList<data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem>(items_);
+          bitField0_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem, data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem.Builder, data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItemOrBuilder> itemsBuilder_;
+
+      /**
+       * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+       */
+      public java.util.List<data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem> getItemsList() {
+        if (itemsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(items_);
+        } else {
+          return itemsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+       */
+      public int getItemsCount() {
+        if (itemsBuilder_ == null) {
+          return items_.size();
+        } else {
+          return itemsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+       */
+      public data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem getItems(int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);
+        } else {
+          return itemsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+       */
+      public Builder setItems(
+          int index, data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.set(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+       */
+      public Builder setItems(
+          int index, data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+       */
+      public Builder addItems(data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+       */
+      public Builder addItems(
+          int index, data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+       */
+      public Builder addItems(
+          data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+       */
+      public Builder addItems(
+          int index, data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+       */
+      public Builder addAllItems(
+          java.lang.Iterable<? extends data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem> values) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, items_);
+          onChanged();
+        } else {
+          itemsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+       */
+      public Builder clearItems() {
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          itemsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+       */
+      public Builder removeItems(int index) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.remove(index);
+          onChanged();
+        } else {
+          itemsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+       */
+      public data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem.Builder getItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+       */
+      public data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItemOrBuilder getItemsOrBuilder(
+          int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);  } else {
+          return itemsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+       */
+      public java.util.List<? extends data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItemOrBuilder> 
+           getItemsOrBuilderList() {
+        if (itemsBuilder_ != null) {
+          return itemsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(items_);
+        }
+      }
+      /**
+       * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+       */
+      public data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem.Builder addItemsBuilder() {
+        return getItemsFieldBuilder().addBuilder(
+            data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+       */
+      public data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem.Builder addItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().addBuilder(
+            index, data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .data.medical.TemperatureMeasurementToolsItem items = 3;</code>
+       */
+      public java.util.List<data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem.Builder> 
+           getItemsBuilderList() {
+        return getItemsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem, data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem.Builder, data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItemOrBuilder> 
+          getItemsFieldBuilder() {
+        if (itemsBuilder_ == null) {
+          itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem, data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem.Builder, data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItemOrBuilder>(
+                  items_,
+                  ((bitField0_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          items_ = null;
+        }
+        return itemsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.createRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.createRequest)
+    private static final data.medical.TInfraredCheckTempMeasureMaskClass.createRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.TInfraredCheckTempMeasureMaskClass.createRequest();
+    }
+
+    public static data.medical.TInfraredCheckTempMeasureMaskClass.createRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<createRequest>
+        PARSER = new com.google.protobuf.AbstractParser<createRequest>() {
+      @java.lang.Override
+      public createRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<createRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<createRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.TInfraredCheckTempMeasureMaskClass.createRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface DeleteRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:data.medical.DeleteRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -7907,6 +8985,11 @@ public final class TInfraredCheckTempMeasureMaskClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_data_medical_ListResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_createRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_createRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_DeleteRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -7936,48 +9019,50 @@ public final class TInfraredCheckTempMeasureMaskClass {
       "istRequest\022\020\n\010check_id\030\002 \001(\t\022\017\n\007user_id\030" +
       "\003 \001(\t\022\025\n\rposition_name\030\004 \001(\t\"L\n\014ListResp" +
       "onse\022<\n\005items\030\001 \003(\0132-.data.medical.Tempe" +
-      "ratureMeasurementToolsItem\">\n\rDeleteRequ" +
-      "est\022\n\n\002id\030\001 \001(\003\022\020\n\010check_id\030\002 \001(\t\022\017\n\007use" +
-      "r_id\030\003 \001(\t\"5\n\020DeleteAllRequest\022\020\n\010check_" +
-      "id\030\002 \001(\t\022\017\n\007user_id\030\003 \001(\t\"\214\004\n\037Temperatur" +
-      "eMeasurementToolsItem\022\n\n\002id\030\001 \001(\003\022\020\n\010che" +
-      "ck_id\030\002 \001(\t\022\017\n\007user_id\030\003 \001(\t\022\020\n\010position" +
-      "\030\004 \001(\t\022\023\n\013region_type\030\005 \001(\003\022\023\n\013region_na" +
-      "me\030\006 \001(\t\022\026\n\016region_point_x\030\007 \001(\t\022\026\n\016regi" +
-      "on_point_y\030\010 \001(\t\022\033\n\023region_point_radius\030" +
-      "\t \001(\t\022\033\n\023region_point_length\030\n \001(\t\022\016\n\006st" +
-      "atus\030\013 \001(\003\022\020\n\010temp_max\030\014 \001(\t\022\020\n\010temp_min" +
-      "\030\r \001(\t\022\020\n\010temp_avg\030\016 \001(\t\022\023\n\013update_time\030" +
-      "\017 \001(\t\022\021\n\tuser_name\030\020 \001(\t\022\025\n\rposition_nam" +
-      "e\030\021 \001(\t\022\034\n\024right_region_point_x\030\022 \001(\t\022\034\n" +
-      "\024right_region_point_y\030\023 \001(\t\022\016\n\006point1\030\024 " +
-      "\001(\t\022\016\n\006point2\030\025 \001(\t\022\016\n\006number\030\026 \001(\t\022\025\n\rp" +
-      "osition_type\030\027 \001(\t\022\014\n\004type\030\030 \001(\t2\366\006\n#Inf" +
-      "raredCheckTempMeasureMaskService\022\220\001\n\004Lis" +
-      "t\022\031.data.medical.ListRequest\032\032.data.medi" +
-      "cal.ListResponse\"Q\202\323\344\223\002K\022I/v1/data/infra" +
-      "red_check_temp_measure_mask/check/{check" +
-      "_id}/user/{user_id}\022\274\001\n\006Create\022-.data.me" +
-      "dical.TemperatureMeasurementToolsItem\032-." +
-      "data.medical.TemperatureMeasurementTools" +
-      "Item\"T\202\323\344\223\002N\"I/v1/data/infrared_check_te" +
-      "mp_measure_mask/check/{check_id}/user/{u" +
-      "ser_id}:\001*\022\306\001\n\006Update\022-.data.medical.Tem" +
-      "peratureMeasurementToolsItem\032-.data.medi" +
-      "cal.TemperatureMeasurementToolsItem\"^\202\323\344" +
-      "\223\002X\032S/v1/data/infrared_check_temp_measur" +
-      "e_mask/check/{check_id}/user/{user_id}/i" +
-      "tem/{id}:\001*\022\232\001\n\006Delete\022\033.data.medical.De" +
-      "leteRequest\032\026.google.protobuf.Empty\"[\202\323\344" +
-      "\223\002U*S/v1/data/infrared_check_temp_measur" +
-      "e_mask/check/{check_id}/user/{user_id}/i" +
-      "tem/{id}\022\226\001\n\tDeleteAll\022\036.data.medical.De" +
-      "leteAllRequest\032\026.google.protobuf.Empty\"Q" +
-      "\202\323\344\223\002K*I/v1/data/infrared_check_temp_mea" +
-      "sure_mask/check/{check_id}/user/{user_id" +
-      "}BZ\n\014data.medicalB\"TInfraredCheckTempMea" +
-      "sureMaskClassZ&gitlab.yzygs.com/physicia" +
-      "n/idl/go/datab\006proto3"
+      "ratureMeasurementToolsItem\"p\n\rcreateRequ" +
+      "est\022\020\n\010check_id\030\001 \001(\t\022\017\n\007user_id\030\002 \001(\t\022<" +
+      "\n\005items\030\003 \003(\0132-.data.medical.Temperature" +
+      "MeasurementToolsItem\">\n\rDeleteRequest\022\n\n" +
+      "\002id\030\001 \001(\003\022\020\n\010check_id\030\002 \001(\t\022\017\n\007user_id\030\003" +
+      " \001(\t\"5\n\020DeleteAllRequest\022\020\n\010check_id\030\002 \001" +
+      "(\t\022\017\n\007user_id\030\003 \001(\t\"\214\004\n\037TemperatureMeasu" +
+      "rementToolsItem\022\n\n\002id\030\001 \001(\003\022\020\n\010check_id\030" +
+      "\002 \001(\t\022\017\n\007user_id\030\003 \001(\t\022\020\n\010position\030\004 \001(\t" +
+      "\022\023\n\013region_type\030\005 \001(\003\022\023\n\013region_name\030\006 \001" +
+      "(\t\022\026\n\016region_point_x\030\007 \001(\t\022\026\n\016region_poi" +
+      "nt_y\030\010 \001(\t\022\033\n\023region_point_radius\030\t \001(\t\022" +
+      "\033\n\023region_point_length\030\n \001(\t\022\016\n\006status\030\013" +
+      " \001(\003\022\020\n\010temp_max\030\014 \001(\t\022\020\n\010temp_min\030\r \001(\t" +
+      "\022\020\n\010temp_avg\030\016 \001(\t\022\023\n\013update_time\030\017 \001(\t\022" +
+      "\021\n\tuser_name\030\020 \001(\t\022\025\n\rposition_name\030\021 \001(" +
+      "\t\022\034\n\024right_region_point_x\030\022 \001(\t\022\034\n\024right" +
+      "_region_point_y\030\023 \001(\t\022\016\n\006point1\030\024 \001(\t\022\016\n" +
+      "\006point2\030\025 \001(\t\022\016\n\006number\030\026 \001(\t\022\025\n\rpositio" +
+      "n_type\030\027 \001(\t\022\014\n\004type\030\030 \001(\t2\315\006\n#InfraredC" +
+      "heckTempMeasureMaskService\022\220\001\n\004List\022\031.da" +
+      "ta.medical.ListRequest\032\032.data.medical.Li" +
+      "stResponse\"Q\202\323\344\223\002K\022I/v1/data/infrared_ch" +
+      "eck_temp_measure_mask/check/{check_id}/u" +
+      "ser/{user_id}\022\223\001\n\006Create\022\033.data.medical." +
+      "createRequest\032\026.google.protobuf.Empty\"T\202" +
+      "\323\344\223\002N\"I/v1/data/infrared_check_temp_meas" +
+      "ure_mask/check/{check_id}/user/{user_id}" +
+      ":\001*\022\306\001\n\006Update\022-.data.medical.Temperatur" +
+      "eMeasurementToolsItem\032-.data.medical.Tem" +
+      "peratureMeasurementToolsItem\"^\202\323\344\223\002X\032S/v" +
+      "1/data/infrared_check_temp_measure_mask/" +
+      "check/{check_id}/user/{user_id}/item/{id" +
+      "}:\001*\022\232\001\n\006Delete\022\033.data.medical.DeleteReq" +
+      "uest\032\026.google.protobuf.Empty\"[\202\323\344\223\002U*S/v" +
+      "1/data/infrared_check_temp_measure_mask/" +
+      "check/{check_id}/user/{user_id}/item/{id" +
+      "}\022\226\001\n\tDeleteAll\022\036.data.medical.DeleteAll" +
+      "Request\032\026.google.protobuf.Empty\"Q\202\323\344\223\002K*" +
+      "I/v1/data/infrared_check_temp_measure_ma" +
+      "sk/check/{check_id}/user/{user_id}BZ\n\014da" +
+      "ta.medicalB\"TInfraredCheckTempMeasureMas" +
+      "kClassZ&gitlab.yzygs.com/physician/idl/g" +
+      "o/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -7997,20 +9082,26 @@ public final class TInfraredCheckTempMeasureMaskClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListResponse_descriptor,
         new java.lang.String[] { "Items", });
-    internal_static_data_medical_DeleteRequest_descriptor =
+    internal_static_data_medical_createRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
+    internal_static_data_medical_createRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_createRequest_descriptor,
+        new java.lang.String[] { "CheckId", "UserId", "Items", });
+    internal_static_data_medical_DeleteRequest_descriptor =
+      getDescriptor().getMessageTypes().get(3);
     internal_static_data_medical_DeleteRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_DeleteRequest_descriptor,
         new java.lang.String[] { "Id", "CheckId", "UserId", });
     internal_static_data_medical_DeleteAllRequest_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_data_medical_DeleteAllRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_DeleteAllRequest_descriptor,
         new java.lang.String[] { "CheckId", "UserId", });
     internal_static_data_medical_TemperatureMeasurementToolsItem_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_data_medical_TemperatureMeasurementToolsItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TemperatureMeasurementToolsItem_descriptor,

@@ -49,29 +49,29 @@ public final class InfraredCheckTempMeasureMaskServiceGrpc {
     return getListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem,
-      data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem> getCreateMethod;
+  private static volatile io.grpc.MethodDescriptor<data.medical.TInfraredCheckTempMeasureMaskClass.createRequest,
+      com.google.protobuf.Empty> getCreateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Create",
-      requestType = data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem.class,
-      responseType = data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem.class,
+      requestType = data.medical.TInfraredCheckTempMeasureMaskClass.createRequest.class,
+      responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem,
-      data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem> getCreateMethod() {
-    io.grpc.MethodDescriptor<data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem, data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem> getCreateMethod;
+  public static io.grpc.MethodDescriptor<data.medical.TInfraredCheckTempMeasureMaskClass.createRequest,
+      com.google.protobuf.Empty> getCreateMethod() {
+    io.grpc.MethodDescriptor<data.medical.TInfraredCheckTempMeasureMaskClass.createRequest, com.google.protobuf.Empty> getCreateMethod;
     if ((getCreateMethod = InfraredCheckTempMeasureMaskServiceGrpc.getCreateMethod) == null) {
       synchronized (InfraredCheckTempMeasureMaskServiceGrpc.class) {
         if ((getCreateMethod = InfraredCheckTempMeasureMaskServiceGrpc.getCreateMethod) == null) {
           InfraredCheckTempMeasureMaskServiceGrpc.getCreateMethod = getCreateMethod =
-              io.grpc.MethodDescriptor.<data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem, data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem>newBuilder()
+              io.grpc.MethodDescriptor.<data.medical.TInfraredCheckTempMeasureMaskClass.createRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Create"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem.getDefaultInstance()))
+                  data.medical.TInfraredCheckTempMeasureMaskClass.createRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem.getDefaultInstance()))
+                  com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new InfraredCheckTempMeasureMaskServiceMethodDescriptorSupplier("Create"))
               .build();
         }
@@ -239,8 +239,8 @@ public final class InfraredCheckTempMeasureMaskServiceGrpc {
      * 创建
      * </pre>
      */
-    public void create(data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem request,
-        io.grpc.stub.StreamObserver<data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem> responseObserver) {
+    public void create(data.medical.TInfraredCheckTempMeasureMaskClass.createRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateMethod(), responseObserver);
     }
 
@@ -287,8 +287,8 @@ public final class InfraredCheckTempMeasureMaskServiceGrpc {
             getCreateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem,
-                data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem>(
+                data.medical.TInfraredCheckTempMeasureMaskClass.createRequest,
+                com.google.protobuf.Empty>(
                   this, METHODID_CREATE)))
           .addMethod(
             getUpdateMethod(),
@@ -348,8 +348,8 @@ public final class InfraredCheckTempMeasureMaskServiceGrpc {
      * 创建
      * </pre>
      */
-    public void create(data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem request,
-        io.grpc.stub.StreamObserver<data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem> responseObserver) {
+    public void create(data.medical.TInfraredCheckTempMeasureMaskClass.createRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request, responseObserver);
     }
@@ -420,7 +420,7 @@ public final class InfraredCheckTempMeasureMaskServiceGrpc {
      * 创建
      * </pre>
      */
-    public data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem create(data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem request) {
+    public com.google.protobuf.Empty create(data.medical.TInfraredCheckTempMeasureMaskClass.createRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateMethod(), getCallOptions(), request);
     }
@@ -489,8 +489,8 @@ public final class InfraredCheckTempMeasureMaskServiceGrpc {
      * 创建
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem> create(
-        data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem request) {
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> create(
+        data.medical.TInfraredCheckTempMeasureMaskClass.createRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request);
     }
@@ -557,8 +557,8 @@ public final class InfraredCheckTempMeasureMaskServiceGrpc {
               (io.grpc.stub.StreamObserver<data.medical.TInfraredCheckTempMeasureMaskClass.ListResponse>) responseObserver);
           break;
         case METHODID_CREATE:
-          serviceImpl.create((data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem) request,
-              (io.grpc.stub.StreamObserver<data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem>) responseObserver);
+          serviceImpl.create((data.medical.TInfraredCheckTempMeasureMaskClass.createRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_UPDATE:
           serviceImpl.update((data.medical.TInfraredCheckTempMeasureMaskClass.TemperatureMeasurementToolsItem) request,

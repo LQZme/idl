@@ -17,7 +17,7 @@ service InfraredCheckTempMeasureMaskService {
     };
   };
   // 创建
-  rpc Create(TemperatureMeasurementToolsItem) returns(TemperatureMeasurementToolsItem) {
+  rpc Create(createRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/v1/data/infrared_check_temp_measure_mask/check/{check_id}/user/{user_id}"
       body: "*"
@@ -52,6 +52,12 @@ message ListRequest{
 
 message ListResponse{
   repeated TemperatureMeasurementToolsItem items = 1;
+}
+
+message createRequest{
+  string check_id = 1;
+  string user_id = 2;
+  repeated TemperatureMeasurementToolsItem items = 3;
 }
 
 message DeleteRequest{

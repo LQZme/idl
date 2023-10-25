@@ -122,7 +122,7 @@ func local_request_InfraredCheckTempMeasureMaskService_List_0(ctx context.Contex
 }
 
 func request_InfraredCheckTempMeasureMaskService_Create_0(ctx context.Context, marshaler runtime.Marshaler, client InfraredCheckTempMeasureMaskServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq TemperatureMeasurementToolsItem
+	var protoReq CreateRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -166,7 +166,7 @@ func request_InfraredCheckTempMeasureMaskService_Create_0(ctx context.Context, m
 }
 
 func local_request_InfraredCheckTempMeasureMaskService_Create_0(ctx context.Context, marshaler runtime.Marshaler, server InfraredCheckTempMeasureMaskServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq TemperatureMeasurementToolsItem
+	var protoReq CreateRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
