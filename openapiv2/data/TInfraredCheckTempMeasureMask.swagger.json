@@ -137,11 +137,11 @@
             "schema": {
               "type": "object",
               "properties": {
-                "items": {
+                "item": {
                   "type": "array",
                   "items": {
                     "type": "object",
-                    "$ref": "#/definitions/medicalTemperatureMeasurementToolsItem"
+                    "$ref": "#/definitions/medicalcreatePosition"
                   }
                 }
               }
@@ -454,6 +454,24 @@
         "type": {
           "type": "string",
           "title": "分类"
+        }
+      }
+    },
+    "medicalcreatePosition": {
+      "type": "object",
+      "properties": {
+        "positionName": {
+          "type": "string"
+        },
+        "positionType": {
+          "type": "string"
+        },
+        "tables": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTemperatureMeasurementToolsItem"
+          }
         }
       }
     },

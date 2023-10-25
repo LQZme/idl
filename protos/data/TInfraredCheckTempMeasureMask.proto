@@ -57,7 +57,13 @@ message ListResponse{
 message createRequest{
   string check_id = 1;
   string user_id = 2;
-  repeated TemperatureMeasurementToolsItem items = 3;
+  repeated createPosition item = 3;
+}
+
+message createPosition{
+  string positionName = 1;
+  string positionType = 2;
+  repeated TemperatureMeasurementToolsItem tables = 3;
 }
 
 message DeleteRequest{
