@@ -60,10 +60,30 @@ public final class SymptomsElemOuterClass {
 
     /**
      * <pre>
+     *证名名称
+     * </pre>
+     *
+     * <code>string card_name = 3;</code>
+     * @return The cardName.
+     */
+    java.lang.String getCardName();
+    /**
+     * <pre>
+     *证名名称
+     * </pre>
+     *
+     * <code>string card_name = 3;</code>
+     * @return The bytes for cardName.
+     */
+    com.google.protobuf.ByteString
+        getCardNameBytes();
+
+    /**
+     * <pre>
      *类型1：30病症；2：红外全身2.0
      * </pre>
      *
-     * <code>int64 type = 3;</code>
+     * <code>int64 type = 4;</code>
      * @return The type.
      */
     long getType();
@@ -83,6 +103,7 @@ public final class SymptomsElemOuterClass {
     private GetSymptomsElemParam() {
       diseaseCode_ = "";
       cardCode_ = "";
+      cardName_ = "";
     }
 
     @java.lang.Override
@@ -199,14 +220,61 @@ public final class SymptomsElemOuterClass {
       }
     }
 
-    public static final int TYPE_FIELD_NUMBER = 3;
+    public static final int CARD_NAME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object cardName_ = "";
+    /**
+     * <pre>
+     *证名名称
+     * </pre>
+     *
+     * <code>string card_name = 3;</code>
+     * @return The cardName.
+     */
+    @java.lang.Override
+    public java.lang.String getCardName() {
+      java.lang.Object ref = cardName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        cardName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *证名名称
+     * </pre>
+     *
+     * <code>string card_name = 3;</code>
+     * @return The bytes for cardName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCardNameBytes() {
+      java.lang.Object ref = cardName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        cardName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TYPE_FIELD_NUMBER = 4;
     private long type_ = 0L;
     /**
      * <pre>
      *类型1：30病症；2：红外全身2.0
      * </pre>
      *
-     * <code>int64 type = 3;</code>
+     * <code>int64 type = 4;</code>
      * @return The type.
      */
     @java.lang.Override
@@ -234,8 +302,11 @@ public final class SymptomsElemOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cardCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, cardCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cardName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, cardName_);
+      }
       if (type_ != 0L) {
-        output.writeInt64(3, type_);
+        output.writeInt64(4, type_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -252,9 +323,12 @@ public final class SymptomsElemOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cardCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, cardCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cardName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, cardName_);
+      }
       if (type_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, type_);
+          .computeInt64Size(4, type_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -275,6 +349,8 @@ public final class SymptomsElemOuterClass {
           .equals(other.getDiseaseCode())) return false;
       if (!getCardCode()
           .equals(other.getCardCode())) return false;
+      if (!getCardName()
+          .equals(other.getCardName())) return false;
       if (getType()
           != other.getType()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -292,6 +368,8 @@ public final class SymptomsElemOuterClass {
       hash = (53 * hash) + getDiseaseCode().hashCode();
       hash = (37 * hash) + CARD_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getCardCode().hashCode();
+      hash = (37 * hash) + CARD_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getCardName().hashCode();
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getType());
@@ -428,6 +506,7 @@ public final class SymptomsElemOuterClass {
         bitField0_ = 0;
         diseaseCode_ = "";
         cardCode_ = "";
+        cardName_ = "";
         type_ = 0L;
         return this;
       }
@@ -469,6 +548,9 @@ public final class SymptomsElemOuterClass {
           result.cardCode_ = cardCode_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.cardName_ = cardName_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.type_ = type_;
         }
       }
@@ -527,6 +609,11 @@ public final class SymptomsElemOuterClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getCardName().isEmpty()) {
+          cardName_ = other.cardName_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         if (other.getType() != 0L) {
           setType(other.getType());
         }
@@ -566,11 +653,16 @@ public final class SymptomsElemOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 24: {
-                type_ = input.readInt64();
+              case 26: {
+                cardName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 26
+              case 32: {
+                type_ = input.readInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -772,13 +864,105 @@ public final class SymptomsElemOuterClass {
         return this;
       }
 
+      private java.lang.Object cardName_ = "";
+      /**
+       * <pre>
+       *证名名称
+       * </pre>
+       *
+       * <code>string card_name = 3;</code>
+       * @return The cardName.
+       */
+      public java.lang.String getCardName() {
+        java.lang.Object ref = cardName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          cardName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *证名名称
+       * </pre>
+       *
+       * <code>string card_name = 3;</code>
+       * @return The bytes for cardName.
+       */
+      public com.google.protobuf.ByteString
+          getCardNameBytes() {
+        java.lang.Object ref = cardName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          cardName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *证名名称
+       * </pre>
+       *
+       * <code>string card_name = 3;</code>
+       * @param value The cardName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCardName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        cardName_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *证名名称
+       * </pre>
+       *
+       * <code>string card_name = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCardName() {
+        cardName_ = getDefaultInstance().getCardName();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *证名名称
+       * </pre>
+       *
+       * <code>string card_name = 3;</code>
+       * @param value The bytes for cardName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCardNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        cardName_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
       private long type_ ;
       /**
        * <pre>
        *类型1：30病症；2：红外全身2.0
        * </pre>
        *
-       * <code>int64 type = 3;</code>
+       * <code>int64 type = 4;</code>
        * @return The type.
        */
       @java.lang.Override
@@ -790,14 +974,14 @@ public final class SymptomsElemOuterClass {
        *类型1：30病症；2：红外全身2.0
        * </pre>
        *
-       * <code>int64 type = 3;</code>
+       * <code>int64 type = 4;</code>
        * @param value The type to set.
        * @return This builder for chaining.
        */
       public Builder setType(long value) {
 
         type_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -806,11 +990,11 @@ public final class SymptomsElemOuterClass {
        *类型1：30病症；2：红外全身2.0
        * </pre>
        *
-       * <code>int64 type = 3;</code>
+       * <code>int64 type = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         type_ = 0L;
         onChanged();
         return this;
@@ -3271,22 +3455,22 @@ public final class SymptomsElemOuterClass {
       "\n(apollo/symptoms_elem/symptoms_elem.pro" +
       "to\022\024apollo.symptoms_elem\032\033google/protobu" +
       "f/empty.proto\032\034google/api/annotations.pr" +
-      "oto\"M\n\024GetSymptomsElemParam\022\024\n\014disease_c" +
-      "ode\030\001 \001(\t\022\021\n\tcard_code\030\002 \001(\t\022\014\n\004type\030\003 \001" +
-      "(\003\"H\n\023GetSymptomsElemResp\0221\n\005elems\030\001 \003(\013" +
-      "2\".apollo.symptoms_elem.SymptomsElem\"\256\001\n" +
-      "\014SymptomsElem\022\n\n\002id\030\001 \001(\003\022\024\n\014disease_nam" +
-      "e\030\002 \001(\t\022\024\n\014disease_code\030\003 \001(\t\022\021\n\tcard_na" +
-      "me\030\004 \001(\t\022\021\n\tcard_code\030\005 \001(\t\022\025\n\rsymptoms_" +
-      "elem\030\006 \001(\t\022\033\n\023symptoms_elem_score\030\007 \001(\003\022" +
-      "\014\n\004type\030\010 \001(\0032\233\001\n\023SymptomsElemService\022\203\001" +
-      "\n\017GetSymptomsElem\022*.apollo.symptoms_elem" +
-      ".GetSymptomsElemParam\032).apollo.symptoms_" +
-      "elem.GetSymptomsElemResp\"\031\202\323\344\223\002\023\022\021/v1/sy" +
-      "mptoms/elemBf\n\024apollo.symptoms_elemB\026Sym" +
-      "ptomsElemOuterClassZ6gitlab.yzygs.com/ph" +
-      "ysician/idl/go/apollo/symptoms_elemb\006pro" +
-      "to3"
+      "oto\"`\n\024GetSymptomsElemParam\022\024\n\014disease_c" +
+      "ode\030\001 \001(\t\022\021\n\tcard_code\030\002 \001(\t\022\021\n\tcard_nam" +
+      "e\030\003 \001(\t\022\014\n\004type\030\004 \001(\003\"H\n\023GetSymptomsElem" +
+      "Resp\0221\n\005elems\030\001 \003(\0132\".apollo.symptoms_el" +
+      "em.SymptomsElem\"\256\001\n\014SymptomsElem\022\n\n\002id\030\001" +
+      " \001(\003\022\024\n\014disease_name\030\002 \001(\t\022\024\n\014disease_co" +
+      "de\030\003 \001(\t\022\021\n\tcard_name\030\004 \001(\t\022\021\n\tcard_code" +
+      "\030\005 \001(\t\022\025\n\rsymptoms_elem\030\006 \001(\t\022\033\n\023symptom" +
+      "s_elem_score\030\007 \001(\003\022\014\n\004type\030\010 \001(\0032\233\001\n\023Sym" +
+      "ptomsElemService\022\203\001\n\017GetSymptomsElem\022*.a" +
+      "pollo.symptoms_elem.GetSymptomsElemParam" +
+      "\032).apollo.symptoms_elem.GetSymptomsElemR" +
+      "esp\"\031\202\323\344\223\002\023\022\021/v1/symptoms/elemBf\n\024apollo" +
+      ".symptoms_elemB\026SymptomsElemOuterClassZ6" +
+      "gitlab.yzygs.com/physician/idl/go/apollo" +
+      "/symptoms_elemb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3299,7 +3483,7 @@ public final class SymptomsElemOuterClass {
     internal_static_apollo_symptoms_elem_GetSymptomsElemParam_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_symptoms_elem_GetSymptomsElemParam_descriptor,
-        new java.lang.String[] { "DiseaseCode", "CardCode", "Type", });
+        new java.lang.String[] { "DiseaseCode", "CardCode", "CardName", "Type", });
     internal_static_apollo_symptoms_elem_GetSymptomsElemResp_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_symptoms_elem_GetSymptomsElemResp_fieldAccessorTable = new
