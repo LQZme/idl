@@ -85,7 +85,7 @@ message GetDiseaseInfoAndTreatmentPlanResponse {
 message DiseaseInfo {
   string disease_name = 1; // 病/症名称
   string syndrome = 2; // 证候
-  int64 result_score = 3; // 分值
+  float result_score = 3; // 分值
   string disease_code = 4; // 病症编码
   string syndrome_code = 5; // 证候编码
   string symptoms_explanation = 6; // 病症解释
@@ -98,7 +98,7 @@ message DiseaseInfo {
 message DiseaseInfoAndTreatmentPlan {
   string disease_name = 1; // 病/症名称
   string syndrome = 2; // 证候
-  int64 result_score = 3; // 分值
+  float result_score = 3; // 分值
   string disease_code = 4; // 病症编码
   string syndrome_code = 5; // 证候编码
   string symptoms_explanation = 6; // 病症解释
