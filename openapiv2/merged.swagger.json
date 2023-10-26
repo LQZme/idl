@@ -20871,6 +20871,9 @@
 					"title": "住院ID",
 					"type": "string"
 				},
+				"main_suit": {
+					"type": "string"
+				},
 				"marital_reproductive_history": {
 					"title": "婚育史",
 					"type": "string"
@@ -20893,6 +20896,9 @@
 				},
 				"onset_solar_term": {
 					"title": "发病节气",
+					"type": "string"
+				},
+				"operation_status": {
 					"type": "string"
 				},
 				"outpatient_id": {
@@ -20921,6 +20927,9 @@
 				},
 				"pulse_condition": {
 					"title": "脉象",
+					"type": "string"
+				},
+				"qibo_status": {
 					"type": "string"
 				},
 				"status": {

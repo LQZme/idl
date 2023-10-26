@@ -626,6 +626,15 @@
         "doctor_code": {
           "type": "string",
           "title": "接诊医生code"
+        },
+        "main_suit": {
+          "type": "string"
+        },
+        "operation_status": {
+          "type": "string"
+        },
+        "qibo_status": {
+          "type": "string"
         }
       },
       "title": "病历"
