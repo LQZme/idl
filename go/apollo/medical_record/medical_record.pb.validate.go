@@ -727,6 +727,12 @@ func (m *MedicalRecord) validate(all bool) error {
 
 	// no validation rules for DoctorCode
 
+	// no validation rules for MainSuit
+
+	// no validation rules for OperationStatus
+
+	// no validation rules for QiboStatus
+
 	if len(errors) > 0 {
 		return MedicalRecordMultiError(errors)
 	}

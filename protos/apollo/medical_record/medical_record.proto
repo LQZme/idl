@@ -109,4 +109,7 @@ message MedicalRecord {
   string update_time = 45; // 更新时间
   string mechanism_name = 46; //机构名称
   string doctor_code = 47; //接诊医生code
+  string main_suit = 48;
+  string operation_status = 49;
+  string qibo_status = 51;
 }

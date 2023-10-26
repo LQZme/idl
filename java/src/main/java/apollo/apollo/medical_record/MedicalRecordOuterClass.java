@@ -5564,6 +5564,42 @@ public final class MedicalRecordOuterClass {
      */
     com.google.protobuf.ByteString
         getDoctorCodeBytes();
+
+    /**
+     * <code>string main_suit = 48;</code>
+     * @return The mainSuit.
+     */
+    java.lang.String getMainSuit();
+    /**
+     * <code>string main_suit = 48;</code>
+     * @return The bytes for mainSuit.
+     */
+    com.google.protobuf.ByteString
+        getMainSuitBytes();
+
+    /**
+     * <code>string operation_status = 49;</code>
+     * @return The operationStatus.
+     */
+    java.lang.String getOperationStatus();
+    /**
+     * <code>string operation_status = 49;</code>
+     * @return The bytes for operationStatus.
+     */
+    com.google.protobuf.ByteString
+        getOperationStatusBytes();
+
+    /**
+     * <code>string qibo_status = 51;</code>
+     * @return The qiboStatus.
+     */
+    java.lang.String getQiboStatus();
+    /**
+     * <code>string qibo_status = 51;</code>
+     * @return The bytes for qiboStatus.
+     */
+    com.google.protobuf.ByteString
+        getQiboStatusBytes();
   }
   /**
    * <pre>
@@ -5615,6 +5651,9 @@ public final class MedicalRecordOuterClass {
       updateTime_ = "";
       mechanismName_ = "";
       doctorCode_ = "";
+      mainSuit_ = "";
+      operationStatus_ = "";
+      qiboStatus_ = "";
     }
 
     @java.lang.Override
@@ -7383,6 +7422,123 @@ public final class MedicalRecordOuterClass {
       }
     }
 
+    public static final int MAIN_SUIT_FIELD_NUMBER = 48;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mainSuit_ = "";
+    /**
+     * <code>string main_suit = 48;</code>
+     * @return The mainSuit.
+     */
+    @java.lang.Override
+    public java.lang.String getMainSuit() {
+      java.lang.Object ref = mainSuit_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mainSuit_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string main_suit = 48;</code>
+     * @return The bytes for mainSuit.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMainSuitBytes() {
+      java.lang.Object ref = mainSuit_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mainSuit_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int OPERATION_STATUS_FIELD_NUMBER = 49;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object operationStatus_ = "";
+    /**
+     * <code>string operation_status = 49;</code>
+     * @return The operationStatus.
+     */
+    @java.lang.Override
+    public java.lang.String getOperationStatus() {
+      java.lang.Object ref = operationStatus_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        operationStatus_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string operation_status = 49;</code>
+     * @return The bytes for operationStatus.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOperationStatusBytes() {
+      java.lang.Object ref = operationStatus_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        operationStatus_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int QIBO_STATUS_FIELD_NUMBER = 51;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object qiboStatus_ = "";
+    /**
+     * <code>string qibo_status = 51;</code>
+     * @return The qiboStatus.
+     */
+    @java.lang.Override
+    public java.lang.String getQiboStatus() {
+      java.lang.Object ref = qiboStatus_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        qiboStatus_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string qibo_status = 51;</code>
+     * @return The bytes for qiboStatus.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getQiboStatusBytes() {
+      java.lang.Object ref = qiboStatus_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        qiboStatus_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -7532,8 +7688,17 @@ public final class MedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 47, doctorCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mainSuit_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 48, mainSuit_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationStatus_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 49, operationStatus_);
+      }
       if (age_ != 0L) {
         output.writeInt64(50, age_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(qiboStatus_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 51, qiboStatus_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -7691,9 +7856,18 @@ public final class MedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(47, doctorCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mainSuit_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(48, mainSuit_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationStatus_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(49, operationStatus_);
+      }
       if (age_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(50, age_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(qiboStatus_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(51, qiboStatus_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -7807,6 +7981,12 @@ public final class MedicalRecordOuterClass {
           .equals(other.getMechanismName())) return false;
       if (!getDoctorCode()
           .equals(other.getDoctorCode())) return false;
+      if (!getMainSuit()
+          .equals(other.getMainSuit())) return false;
+      if (!getOperationStatus()
+          .equals(other.getOperationStatus())) return false;
+      if (!getQiboStatus()
+          .equals(other.getQiboStatus())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7923,6 +8103,12 @@ public final class MedicalRecordOuterClass {
       hash = (53 * hash) + getMechanismName().hashCode();
       hash = (37 * hash) + DOCTOR_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getDoctorCode().hashCode();
+      hash = (37 * hash) + MAIN_SUIT_FIELD_NUMBER;
+      hash = (53 * hash) + getMainSuit().hashCode();
+      hash = (37 * hash) + OPERATION_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + getOperationStatus().hashCode();
+      hash = (37 * hash) + QIBO_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + getQiboStatus().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -8105,6 +8291,9 @@ public final class MedicalRecordOuterClass {
         updateTime_ = "";
         mechanismName_ = "";
         doctorCode_ = "";
+        mainSuit_ = "";
+        operationStatus_ = "";
+        qiboStatus_ = "";
         return this;
       }
 
@@ -8280,6 +8469,15 @@ public final class MedicalRecordOuterClass {
         }
         if (((from_bitField1_ & 0x00002000) != 0)) {
           result.doctorCode_ = doctorCode_;
+        }
+        if (((from_bitField1_ & 0x00004000) != 0)) {
+          result.mainSuit_ = mainSuit_;
+        }
+        if (((from_bitField1_ & 0x00008000) != 0)) {
+          result.operationStatus_ = operationStatus_;
+        }
+        if (((from_bitField1_ & 0x00010000) != 0)) {
+          result.qiboStatus_ = qiboStatus_;
         }
       }
 
@@ -8529,6 +8727,21 @@ public final class MedicalRecordOuterClass {
         if (!other.getDoctorCode().isEmpty()) {
           doctorCode_ = other.doctorCode_;
           bitField1_ |= 0x00002000;
+          onChanged();
+        }
+        if (!other.getMainSuit().isEmpty()) {
+          mainSuit_ = other.mainSuit_;
+          bitField1_ |= 0x00004000;
+          onChanged();
+        }
+        if (!other.getOperationStatus().isEmpty()) {
+          operationStatus_ = other.operationStatus_;
+          bitField1_ |= 0x00008000;
+          onChanged();
+        }
+        if (!other.getQiboStatus().isEmpty()) {
+          qiboStatus_ = other.qiboStatus_;
+          bitField1_ |= 0x00010000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -8782,11 +8995,26 @@ public final class MedicalRecordOuterClass {
                 bitField1_ |= 0x00002000;
                 break;
               } // case 378
+              case 386: {
+                mainSuit_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00004000;
+                break;
+              } // case 386
+              case 394: {
+                operationStatus_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00008000;
+                break;
+              } // case 394
               case 400: {
                 age_ = input.readInt64();
                 bitField1_ |= 0x00000100;
                 break;
               } // case 400
+              case 410: {
+                qiboStatus_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00010000;
+                break;
+              } // case 410
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -12412,6 +12640,222 @@ public final class MedicalRecordOuterClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object mainSuit_ = "";
+      /**
+       * <code>string main_suit = 48;</code>
+       * @return The mainSuit.
+       */
+      public java.lang.String getMainSuit() {
+        java.lang.Object ref = mainSuit_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mainSuit_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string main_suit = 48;</code>
+       * @return The bytes for mainSuit.
+       */
+      public com.google.protobuf.ByteString
+          getMainSuitBytes() {
+        java.lang.Object ref = mainSuit_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mainSuit_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string main_suit = 48;</code>
+       * @param value The mainSuit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMainSuit(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mainSuit_ = value;
+        bitField1_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string main_suit = 48;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMainSuit() {
+        mainSuit_ = getDefaultInstance().getMainSuit();
+        bitField1_ = (bitField1_ & ~0x00004000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string main_suit = 48;</code>
+       * @param value The bytes for mainSuit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMainSuitBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mainSuit_ = value;
+        bitField1_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object operationStatus_ = "";
+      /**
+       * <code>string operation_status = 49;</code>
+       * @return The operationStatus.
+       */
+      public java.lang.String getOperationStatus() {
+        java.lang.Object ref = operationStatus_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          operationStatus_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string operation_status = 49;</code>
+       * @return The bytes for operationStatus.
+       */
+      public com.google.protobuf.ByteString
+          getOperationStatusBytes() {
+        java.lang.Object ref = operationStatus_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          operationStatus_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string operation_status = 49;</code>
+       * @param value The operationStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOperationStatus(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        operationStatus_ = value;
+        bitField1_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string operation_status = 49;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOperationStatus() {
+        operationStatus_ = getDefaultInstance().getOperationStatus();
+        bitField1_ = (bitField1_ & ~0x00008000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string operation_status = 49;</code>
+       * @param value The bytes for operationStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOperationStatusBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        operationStatus_ = value;
+        bitField1_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object qiboStatus_ = "";
+      /**
+       * <code>string qibo_status = 51;</code>
+       * @return The qiboStatus.
+       */
+      public java.lang.String getQiboStatus() {
+        java.lang.Object ref = qiboStatus_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          qiboStatus_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string qibo_status = 51;</code>
+       * @return The bytes for qiboStatus.
+       */
+      public com.google.protobuf.ByteString
+          getQiboStatusBytes() {
+        java.lang.Object ref = qiboStatus_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          qiboStatus_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string qibo_status = 51;</code>
+       * @param value The qiboStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQiboStatus(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        qiboStatus_ = value;
+        bitField1_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string qibo_status = 51;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQiboStatus() {
+        qiboStatus_ = getDefaultInstance().getQiboStatus();
+        bitField1_ = (bitField1_ & ~0x00010000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string qibo_status = 51;</code>
+       * @param value The bytes for qiboStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQiboStatusBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        qiboStatus_ = value;
+        bitField1_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -12529,7 +12973,7 @@ public final class MedicalRecordOuterClass {
       "nd_time\030\006 \001(\t\"b\n\034GetMedicalRecordListRes" +
       "ponse\022\r\n\005total\030\001 \001(\003\0223\n\005items\030\002 \003(\0132$.ap" +
       "ollo.medical_record.MedicalRecord\"(\n\032Del" +
-      "eteMedicalRecordRequest\022\n\n\002id\030\001 \001(\003\"\341\010\n\r" +
+      "eteMedicalRecordRequest\022\n\n\002id\030\001 \001(\003\"\243\t\n\r" +
       "MedicalRecord\022\n\n\002id\030\025 \001(\003\022\025\n\routpatient_" +
       "id\030\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(\t\022\025\n\routpat" +
       "ient_no\030\030 \001(\t\022\031\n\021medical_record_id\030\031 \001(\t" +
@@ -12557,26 +13001,28 @@ public final class MedicalRecordOuterClass {
       "\022\n\nvisit_time\030\023 \001(\t\022\016\n\006status\030\024 \001(\003\022\013\n\003a" +
       "ge\0302 \001(\003\022\023\n\013create_time\030+ \001(\t\022\026\n\016mechani" +
       "sm_code\030, \001(\t\022\023\n\013update_time\030- \001(\t\022\026\n\016me" +
-      "chanism_name\030. \001(\t\022\023\n\013doctor_code\030/ \001(\t2" +
-      "\373\004\n\024MedicalRecordService\022p\n\023CreateMedica" +
-      "lRecord\0221.apollo.medical_record.CreateMe" +
-      "dicalRecordRequest\032$.apollo.medical_reco" +
-      "rd.MedicalRecord\"\000\022\233\001\n\024GetMedicalRecordL" +
-      "ist\0222.apollo.medical_record.GetMedicalRe" +
-      "cordListRequest\0323.apollo.medical_record." +
-      "GetMedicalRecordListResponse\"\032\202\323\344\223\002\024\022\022/v" +
-      "1/medical_record\022c\n\023UpdateMedicalRecord\022" +
-      "$.apollo.medical_record.MedicalRecord\032$." +
-      "apollo.medical_record.MedicalRecord\"\000\022\201\001" +
-      "\n\023DeleteMedicalRecord\0221.apollo.medical_r" +
-      "ecord.DeleteMedicalRecordRequest\032\026.googl" +
-      "e.protobuf.Empty\"\037\202\323\344\223\002\031*\027/v1/medical_re" +
-      "cord/{id}\022j\n\020GetMedicalRecord\022..apollo.m" +
-      "edical_record.GetMedicalRecordRequest\032$." +
-      "apollo.medical_record.MedicalRecord\"\000Bi\n" +
-      "\025apollo.medical_recordB\027MedicalRecordOut" +
-      "erClassZ7gitlab.yzygs.com/physician/idl/" +
-      "go/apollo/medical_recordb\006proto3"
+      "chanism_name\030. \001(\t\022\023\n\013doctor_code\030/ \001(\t\022" +
+      "\021\n\tmain_suit\0300 \001(\t\022\030\n\020operation_status\0301" +
+      " \001(\t\022\023\n\013qibo_status\0303 \001(\t2\373\004\n\024MedicalRec" +
+      "ordService\022p\n\023CreateMedicalRecord\0221.apol" +
+      "lo.medical_record.CreateMedicalRecordReq" +
+      "uest\032$.apollo.medical_record.MedicalReco" +
+      "rd\"\000\022\233\001\n\024GetMedicalRecordList\0222.apollo.m" +
+      "edical_record.GetMedicalRecordListReques" +
+      "t\0323.apollo.medical_record.GetMedicalReco" +
+      "rdListResponse\"\032\202\323\344\223\002\024\022\022/v1/medical_reco" +
+      "rd\022c\n\023UpdateMedicalRecord\022$.apollo.medic" +
+      "al_record.MedicalRecord\032$.apollo.medical" +
+      "_record.MedicalRecord\"\000\022\201\001\n\023DeleteMedica" +
+      "lRecord\0221.apollo.medical_record.DeleteMe" +
+      "dicalRecordRequest\032\026.google.protobuf.Emp" +
+      "ty\"\037\202\323\344\223\002\031*\027/v1/medical_record/{id}\022j\n\020G" +
+      "etMedicalRecord\022..apollo.medical_record." +
+      "GetMedicalRecordRequest\032$.apollo.medical" +
+      "_record.MedicalRecord\"\000Bi\n\025apollo.medica" +
+      "l_recordB\027MedicalRecordOuterClassZ7gitla" +
+      "b.yzygs.com/physician/idl/go/apollo/medi" +
+      "cal_recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -12619,7 +13065,7 @@ public final class MedicalRecordOuterClass {
     internal_static_apollo_medical_record_MedicalRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_medical_record_MedicalRecord_descriptor,
-        new java.lang.String[] { "Id", "OutpatientId", "InpatientId", "OutpatientNo", "MedicalRecordId", "PatientId", "Name", "Phone", "Gender", "Birthday", "Height", "Weight", "Temperature", "BloodSugar", "SystolicPressure", "DiastolicPressure", "Breath", "FamilyHistory", "MaritalReproductiveHistory", "AllergyHistory", "DiagnosisTreatmentSign", "OnsetSolarTerm", "TreatmentRecommendations", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "HeartRate", "PhysicalExamination", "AuxiliaryExamination", "WesternMedicineDiagnosis", "WesternMedicineMainDiagnosis", "ChineseMedicineDiagnosis", "ChineseMedicineMainDiagnosis", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", "Age", "CreateTime", "MechanismCode", "UpdateTime", "MechanismName", "DoctorCode", });
+        new java.lang.String[] { "Id", "OutpatientId", "InpatientId", "OutpatientNo", "MedicalRecordId", "PatientId", "Name", "Phone", "Gender", "Birthday", "Height", "Weight", "Temperature", "BloodSugar", "SystolicPressure", "DiastolicPressure", "Breath", "FamilyHistory", "MaritalReproductiveHistory", "AllergyHistory", "DiagnosisTreatmentSign", "OnsetSolarTerm", "TreatmentRecommendations", "Doctor", "ChiefComplaint", "CurrentMedicalHistory", "PastHistory", "PulseCondition", "TongueImage", "HeartRate", "PhysicalExamination", "AuxiliaryExamination", "WesternMedicineDiagnosis", "WesternMedicineMainDiagnosis", "ChineseMedicineDiagnosis", "ChineseMedicineMainDiagnosis", "SyndromeType", "TherapeuticMethod", "VisitTime", "Status", "Age", "CreateTime", "MechanismCode", "UpdateTime", "MechanismName", "DoctorCode", "MainSuit", "OperationStatus", "QiboStatus", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
