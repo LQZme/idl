@@ -61,6 +61,7 @@ message InfraredMedicalReport{
   //病理生理状态检查与提示
   repeated western_algorithm.CheckListItem check_list = 13;//检查所见
   repeated western_algorithm.PositiveListItem positive_list = 14;//结果提示
+  repeated western_algorithm.PositiveListItem alg_positive_list = 19;//ai结果提示,不支持修改
 
   //中医脏腑经络分区温度
   repeated infrared_v2_algorithm.HbTemps hb_temps = 15;//脏腑区域温度数组
@@ -68,5 +69,8 @@ message InfraredMedicalReport{
 
   //红外检查中医提示
   repeated infrared_v2_algorithm.Syndrome sympton_list = 17;//证候实体
+  repeated infrared_v2_algorithm.Syndrome alg_sympton_list = 20;//ai证候实体,不支持修改
+
   repeated infrared_v2_algorithm.Constitution constitution = 18;//体质信息集合
+  repeated infrared_v2_algorithm.Constitution alg_constitution = 21;//ai体质信息集合，不支持修改
 }
