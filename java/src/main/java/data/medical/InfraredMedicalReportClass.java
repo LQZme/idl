@@ -2104,7 +2104,7 @@ public final class InfraredMedicalReportClass {
 
     /**
      * <pre>
-     *报告建议，由医生手动编辑
+     *报告建议，由医生手动编辑(可以修改)
      * </pre>
      *
      * <code>string report_recommendations = 8;</code>
@@ -2113,7 +2113,7 @@ public final class InfraredMedicalReportClass {
     java.lang.String getReportRecommendations();
     /**
      * <pre>
-     *报告建议，由医生手动编辑
+     *报告建议，由医生手动编辑(可以修改)
      * </pre>
      *
      * <code>string report_recommendations = 8;</code>
@@ -2228,7 +2228,7 @@ public final class InfraredMedicalReportClass {
 
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -2237,7 +2237,7 @@ public final class InfraredMedicalReportClass {
         getPositiveListList();
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -2245,7 +2245,7 @@ public final class InfraredMedicalReportClass {
     western_algorithm.WesternAlgorithmClass.PositiveListItem getPositiveList(int index);
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -2253,7 +2253,7 @@ public final class InfraredMedicalReportClass {
     int getPositiveListCount();
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -2262,7 +2262,7 @@ public final class InfraredMedicalReportClass {
         getPositiveListOrBuilderList();
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -2360,7 +2360,7 @@ public final class InfraredMedicalReportClass {
 
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -2369,7 +2369,7 @@ public final class InfraredMedicalReportClass {
         getRenDuTemperatureList();
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -2377,7 +2377,7 @@ public final class InfraredMedicalReportClass {
     infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps getRenDuTemperature(int index);
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -2385,7 +2385,7 @@ public final class InfraredMedicalReportClass {
     int getRenDuTemperatureCount();
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -2394,7 +2394,7 @@ public final class InfraredMedicalReportClass {
         getRenDuTemperatureOrBuilderList();
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -2492,7 +2492,7 @@ public final class InfraredMedicalReportClass {
 
     /**
      * <pre>
-     *体质信息集合
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -2501,7 +2501,7 @@ public final class InfraredMedicalReportClass {
         getConstitutionList();
     /**
      * <pre>
-     *体质信息集合
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -2509,7 +2509,7 @@ public final class InfraredMedicalReportClass {
     infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution getConstitution(int index);
     /**
      * <pre>
-     *体质信息集合
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -2517,7 +2517,7 @@ public final class InfraredMedicalReportClass {
     int getConstitutionCount();
     /**
      * <pre>
-     *体质信息集合
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -2526,7 +2526,7 @@ public final class InfraredMedicalReportClass {
         getConstitutionOrBuilderList();
     /**
      * <pre>
-     *体质信息集合
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -2933,7 +2933,7 @@ public final class InfraredMedicalReportClass {
     private volatile java.lang.Object reportRecommendations_ = "";
     /**
      * <pre>
-     *报告建议，由医生手动编辑
+     *报告建议，由医生手动编辑(可以修改)
      * </pre>
      *
      * <code>string report_recommendations = 8;</code>
@@ -2954,7 +2954,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *报告建议，由医生手动编辑
+     *报告建议，由医生手动编辑(可以修改)
      * </pre>
      *
      * <code>string report_recommendations = 8;</code>
@@ -3165,7 +3165,7 @@ public final class InfraredMedicalReportClass {
     private java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> positiveList_;
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -3176,7 +3176,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -3188,7 +3188,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -3199,7 +3199,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -3210,7 +3210,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -3348,7 +3348,7 @@ public final class InfraredMedicalReportClass {
     private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> renDuTemperature_;
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -3359,7 +3359,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -3371,7 +3371,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -3382,7 +3382,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -3393,7 +3393,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -3531,7 +3531,7 @@ public final class InfraredMedicalReportClass {
     private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution> constitution_;
     /**
      * <pre>
-     *体质信息集合
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -3542,7 +3542,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *体质信息集合
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -3554,7 +3554,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *体质信息集合
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -3565,7 +3565,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *体质信息集合
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -3576,7 +3576,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *体质信息集合
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -5445,7 +5445,7 @@ public final class InfraredMedicalReportClass {
       private java.lang.Object reportRecommendations_ = "";
       /**
        * <pre>
-       *报告建议，由医生手动编辑
+       *报告建议，由医生手动编辑(可以修改)
        * </pre>
        *
        * <code>string report_recommendations = 8;</code>
@@ -5465,7 +5465,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *报告建议，由医生手动编辑
+       *报告建议，由医生手动编辑(可以修改)
        * </pre>
        *
        * <code>string report_recommendations = 8;</code>
@@ -5486,7 +5486,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *报告建议，由医生手动编辑
+       *报告建议，由医生手动编辑(可以修改)
        * </pre>
        *
        * <code>string report_recommendations = 8;</code>
@@ -5503,7 +5503,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *报告建议，由医生手动编辑
+       *报告建议，由医生手动编辑(可以修改)
        * </pre>
        *
        * <code>string report_recommendations = 8;</code>
@@ -5517,7 +5517,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *报告建议，由医生手动编辑
+       *报告建议，由医生手动编辑(可以修改)
        * </pre>
        *
        * <code>string report_recommendations = 8;</code>
@@ -6132,7 +6132,7 @@ public final class InfraredMedicalReportClass {
 
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -6146,7 +6146,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -6160,7 +6160,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -6174,7 +6174,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -6195,7 +6195,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -6213,7 +6213,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -6233,7 +6233,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -6254,7 +6254,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -6272,7 +6272,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -6290,7 +6290,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -6309,7 +6309,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -6326,7 +6326,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -6343,7 +6343,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -6354,7 +6354,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -6368,7 +6368,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -6383,7 +6383,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -6394,7 +6394,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -6406,7 +6406,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -7068,7 +7068,7 @@ public final class InfraredMedicalReportClass {
 
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -7082,7 +7082,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -7096,7 +7096,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -7110,7 +7110,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -7131,7 +7131,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -7149,7 +7149,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -7169,7 +7169,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -7190,7 +7190,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -7208,7 +7208,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -7226,7 +7226,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -7245,7 +7245,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -7262,7 +7262,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -7279,7 +7279,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -7290,7 +7290,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -7304,7 +7304,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -7319,7 +7319,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -7330,7 +7330,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -7342,7 +7342,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -8004,7 +8004,7 @@ public final class InfraredMedicalReportClass {
 
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -8018,7 +8018,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -8032,7 +8032,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -8046,7 +8046,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -8067,7 +8067,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -8085,7 +8085,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -8105,7 +8105,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -8126,7 +8126,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -8144,7 +8144,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -8162,7 +8162,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -8181,7 +8181,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -8198,7 +8198,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -8215,7 +8215,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -8226,7 +8226,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -8240,7 +8240,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -8255,7 +8255,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -8266,7 +8266,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -8278,7 +8278,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
