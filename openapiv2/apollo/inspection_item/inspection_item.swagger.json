@@ -176,6 +176,10 @@
         "update_time": {
           "type": "string",
           "title": "更新时间"
+        },
+        "code": {
+          "type": "string",
+          "title": "编码"
         }
       },
       "title": "检查项目表"

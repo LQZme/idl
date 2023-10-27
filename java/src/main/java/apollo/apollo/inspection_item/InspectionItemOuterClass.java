@@ -163,6 +163,26 @@ public final class InspectionItemOuterClass {
      */
     com.google.protobuf.ByteString
         getUpdateTimeBytes();
+
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 10;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 10;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
   }
   /**
    * <pre>
@@ -187,6 +207,7 @@ public final class InspectionItemOuterClass {
       remark_ = "";
       createTime_ = "";
       updateTime_ = "";
+      code_ = "";
     }
 
     @java.lang.Override
@@ -532,6 +553,53 @@ public final class InspectionItemOuterClass {
       }
     }
 
+    public static final int CODE_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 10;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 10;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -573,6 +641,9 @@ public final class InspectionItemOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, updateTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, code_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -612,6 +683,9 @@ public final class InspectionItemOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, updateTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, code_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -645,6 +719,8 @@ public final class InspectionItemOuterClass {
           .equals(other.getCreateTime())) return false;
       if (!getUpdateTime()
           .equals(other.getUpdateTime())) return false;
+      if (!getCode()
+          .equals(other.getCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -677,6 +753,8 @@ public final class InspectionItemOuterClass {
       hash = (53 * hash) + getCreateTime().hashCode();
       hash = (37 * hash) + UPDATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getUpdateTime().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -821,6 +899,7 @@ public final class InspectionItemOuterClass {
         remark_ = "";
         createTime_ = "";
         updateTime_ = "";
+        code_ = "";
         return this;
       }
 
@@ -880,6 +959,9 @@ public final class InspectionItemOuterClass {
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.updateTime_ = updateTime_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.code_ = code_;
         }
       }
 
@@ -966,6 +1048,11 @@ public final class InspectionItemOuterClass {
           bitField0_ |= 0x00000100;
           onChanged();
         }
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1037,6 +1124,11 @@ public final class InspectionItemOuterClass {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
+              case 82: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1722,6 +1814,98 @@ public final class InspectionItemOuterClass {
         checkByteStringIsUtf8(value);
         updateTime_ = value;
         bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object code_ = "";
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 10;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 10;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 10;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 10;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -3075,28 +3259,28 @@ public final class InspectionItemOuterClass {
       "\n,apollo/inspection_item/inspection_item" +
       ".proto\022\026apollo.inspection_item\032\033google/p" +
       "rotobuf/empty.proto\032\034google/api/annotati" +
-      "ons.proto\"\237\001\n\016InspectionItem\022\n\n\002id\030\001 \001(\003" +
+      "ons.proto\"\255\001\n\016InspectionItem\022\n\n\002id\030\001 \001(\003" +
       "\022\014\n\004type\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004unit\030\004 \001" +
       "(\t\022\r\n\005price\030\005 \001(\003\022\016\n\006status\030\006 \001(\003\022\016\n\006rem" +
       "ark\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t\022\023\n\013update" +
-      "_time\030\t \001(\t\"E\n\014ListResponse\0225\n\005items\030\001 \003" +
-      "(\0132&.apollo.inspection_item.InspectionIt" +
-      "em\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\0032\331\003\n\025Insp" +
-      "ectionItemService\022a\n\004List\022\026.google.proto" +
-      "buf.Empty\032$.apollo.inspection_item.ListR" +
-      "esponse\"\033\202\323\344\223\002\025\022\023/v1/inspection_item\022x\n\006" +
-      "Create\022&.apollo.inspection_item.Inspecti" +
-      "onItem\032&.apollo.inspection_item.Inspecti" +
-      "onItem\"\036\202\323\344\223\002\030\"\023/v1/inspection_item:\001*\022x" +
-      "\n\006Update\022&.apollo.inspection_item.Inspec" +
-      "tionItem\032&.apollo.inspection_item.Inspec" +
-      "tionItem\"\036\202\323\344\223\002\030\032\023/v1/inspection_item:\001*" +
-      "\022i\n\006Delete\022%.apollo.inspection_item.Dele" +
-      "teRequest\032\026.google.protobuf.Empty\" \202\323\344\223\002" +
-      "\032*\030/v1/inspection_item/{id}Bl\n\026apollo.in" +
-      "spection_itemB\030InspectionItemOuterClassZ" +
-      "8gitlab.yzygs.com/physician/idl/go/apoll" +
-      "o/inspection_itemb\006proto3"
+      "_time\030\t \001(\t\022\014\n\004code\030\n \001(\t\"E\n\014ListRespons" +
+      "e\0225\n\005items\030\001 \003(\0132&.apollo.inspection_ite" +
+      "m.InspectionItem\"\033\n\rDeleteRequest\022\n\n\002id\030" +
+      "\001 \001(\0032\331\003\n\025InspectionItemService\022a\n\004List\022" +
+      "\026.google.protobuf.Empty\032$.apollo.inspect" +
+      "ion_item.ListResponse\"\033\202\323\344\223\002\025\022\023/v1/inspe" +
+      "ction_item\022x\n\006Create\022&.apollo.inspection" +
+      "_item.InspectionItem\032&.apollo.inspection" +
+      "_item.InspectionItem\"\036\202\323\344\223\002\030\"\023/v1/inspec" +
+      "tion_item:\001*\022x\n\006Update\022&.apollo.inspecti" +
+      "on_item.InspectionItem\032&.apollo.inspecti" +
+      "on_item.InspectionItem\"\036\202\323\344\223\002\030\032\023/v1/insp" +
+      "ection_item:\001*\022i\n\006Delete\022%.apollo.inspec" +
+      "tion_item.DeleteRequest\032\026.google.protobu" +
+      "f.Empty\" \202\323\344\223\002\032*\030/v1/inspection_item/{id" +
+      "}Bl\n\026apollo.inspection_itemB\030InspectionI" +
+      "temOuterClassZ8gitlab.yzygs.com/physicia" +
+      "n/idl/go/apollo/inspection_itemb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3109,7 +3293,7 @@ public final class InspectionItemOuterClass {
     internal_static_apollo_inspection_item_InspectionItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_inspection_item_InspectionItem_descriptor,
-        new java.lang.String[] { "Id", "Type", "Name", "Unit", "Price", "Status", "Remark", "CreateTime", "UpdateTime", });
+        new java.lang.String[] { "Id", "Type", "Name", "Unit", "Price", "Status", "Remark", "CreateTime", "UpdateTime", "Code", });
     internal_static_apollo_inspection_item_ListResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_inspection_item_ListResponse_fieldAccessorTable = new

@@ -75,6 +75,8 @@ func (m *InspectionItem) validate(all bool) error {
 
 	// no validation rules for UpdateTime
 
+	// no validation rules for Code
+
 	if len(errors) > 0 {
 		return InspectionItemMultiError(errors)
 	}
