@@ -137,7 +137,7 @@
                 },
                 "report_recommendations": {
                   "type": "string",
-                  "title": "报告建议，由医生手动编辑"
+                  "title": "报告建议，由医生手动编辑(可以修改)"
                 },
                 "patient_id": {
                   "type": "string",
@@ -163,7 +163,7 @@
                     "type": "object",
                     "$ref": "#/definitions/western_algorithmCheckListItem"
                   },
-                  "description": "检查所见",
+                  "description": "检查所见(不支持修改)",
                   "title": "病理生理状态检查与提示"
                 },
                 "positive_list": {
@@ -172,7 +172,15 @@
                     "type": "object",
                     "$ref": "#/definitions/western_algorithmPositiveListItem"
                   },
-                  "title": "结果提示"
+                  "title": "结果提示(可以修改)"
+                },
+                "alg_positive_list": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "$ref": "#/definitions/western_algorithmPositiveListItem"
+                  },
+                  "title": "ai结果提示,不支持修改"
                 },
                 "hb_temps": {
                   "type": "array",
@@ -180,7 +188,7 @@
                     "type": "object",
                     "$ref": "#/definitions/infrared_v2_algorithmHbTemps"
                   },
-                  "description": "脏腑区域温度数组",
+                  "description": "脏腑区域温度数组(不支持修改)",
                   "title": "中医脏腑经络分区温度"
                 },
                 "ren_du_temperature": {
@@ -189,7 +197,7 @@
                     "type": "object",
                     "$ref": "#/definitions/infrared_v2_algorithmHbTemps"
                   },
-                  "title": "任督脉温度数据"
+                  "title": "任督脉温度数据(不支持修改)"
                 },
                 "sympton_list": {
                   "type": "array",
@@ -197,8 +205,16 @@
                     "type": "object",
                     "$ref": "#/definitions/infrared_v2_algorithmSyndrome"
                   },
-                  "description": "证候实体",
+                  "description": "证候实体(可以修改)",
                   "title": "红外检查中医提示"
+                },
+                "alg_sympton_list": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "$ref": "#/definitions/infrared_v2_algorithmSyndrome"
+                  },
+                  "title": "ai证候实体,不支持修改"
                 },
                 "constitution": {
                   "type": "array",
@@ -206,7 +222,15 @@
                     "type": "object",
                     "$ref": "#/definitions/infrared_v2_algorithmConstitution"
                   },
-                  "title": "体质信息集合"
+                  "title": "体质信息集合(可以修改)"
+                },
+                "alg_constitution": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "$ref": "#/definitions/infrared_v2_algorithmConstitution"
+                  },
+                  "title": "ai体质信息集合，不支持修改"
                 }
               },
               "title": "报告主体"
@@ -614,7 +638,7 @@
         },
         "report_recommendations": {
           "type": "string",
-          "title": "报告建议，由医生手动编辑"
+          "title": "报告建议，由医生手动编辑(可以修改)"
         },
         "patient_id": {
           "type": "string",
@@ -640,7 +664,7 @@
             "type": "object",
             "$ref": "#/definitions/western_algorithmCheckListItem"
           },
-          "description": "检查所见",
+          "description": "检查所见(不支持修改)",
           "title": "病理生理状态检查与提示"
         },
         "positive_list": {
@@ -649,7 +673,15 @@
             "type": "object",
             "$ref": "#/definitions/western_algorithmPositiveListItem"
           },
-          "title": "结果提示"
+          "title": "结果提示(可以修改)"
+        },
+        "alg_positive_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/western_algorithmPositiveListItem"
+          },
+          "title": "ai结果提示,不支持修改"
         },
         "hb_temps": {
           "type": "array",
@@ -657,7 +689,7 @@
             "type": "object",
             "$ref": "#/definitions/infrared_v2_algorithmHbTemps"
           },
-          "description": "脏腑区域温度数组",
+          "description": "脏腑区域温度数组(不支持修改)",
           "title": "中医脏腑经络分区温度"
         },
         "ren_du_temperature": {
@@ -666,7 +698,7 @@
             "type": "object",
             "$ref": "#/definitions/infrared_v2_algorithmHbTemps"
           },
-          "title": "任督脉温度数据"
+          "title": "任督脉温度数据(不支持修改)"
         },
         "sympton_list": {
           "type": "array",
@@ -674,8 +706,16 @@
             "type": "object",
             "$ref": "#/definitions/infrared_v2_algorithmSyndrome"
           },
-          "description": "证候实体",
+          "description": "证候实体(可以修改)",
           "title": "红外检查中医提示"
+        },
+        "alg_sympton_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/infrared_v2_algorithmSyndrome"
+          },
+          "title": "ai证候实体,不支持修改"
         },
         "constitution": {
           "type": "array",
@@ -683,7 +723,15 @@
             "type": "object",
             "$ref": "#/definitions/infrared_v2_algorithmConstitution"
           },
-          "title": "体质信息集合"
+          "title": "体质信息集合(可以修改)"
+        },
+        "alg_constitution": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/infrared_v2_algorithmConstitution"
+          },
+          "title": "ai体质信息集合，不支持修改"
         }
       },
       "title": "报告主体"

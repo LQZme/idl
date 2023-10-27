@@ -273,6 +273,10 @@ func (m *TAlgoRecord) validate(all bool) error {
 
 	// no validation rules for ResponseParam
 
+	// no validation rules for Status
+
+	// no validation rules for Message
+
 	if len(errors) > 0 {
 		return TAlgoRecordMultiError(errors)
 	}

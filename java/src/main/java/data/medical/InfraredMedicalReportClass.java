@@ -2104,7 +2104,7 @@ public final class InfraredMedicalReportClass {
 
     /**
      * <pre>
-     *报告建议，由医生手动编辑
+     *报告建议，由医生手动编辑(可以修改)
      * </pre>
      *
      * <code>string report_recommendations = 8;</code>
@@ -2113,7 +2113,7 @@ public final class InfraredMedicalReportClass {
     java.lang.String getReportRecommendations();
     /**
      * <pre>
-     *报告建议，由医生手动编辑
+     *报告建议，由医生手动编辑(可以修改)
      * </pre>
      *
      * <code>string report_recommendations = 8;</code>
@@ -2228,7 +2228,7 @@ public final class InfraredMedicalReportClass {
 
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -2237,7 +2237,7 @@ public final class InfraredMedicalReportClass {
         getPositiveListList();
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -2245,7 +2245,7 @@ public final class InfraredMedicalReportClass {
     western_algorithm.WesternAlgorithmClass.PositiveListItem getPositiveList(int index);
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -2253,7 +2253,7 @@ public final class InfraredMedicalReportClass {
     int getPositiveListCount();
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -2262,12 +2262,56 @@ public final class InfraredMedicalReportClass {
         getPositiveListOrBuilderList();
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
      */
     western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder getPositiveListOrBuilder(
+        int index);
+
+    /**
+     * <pre>
+     *ai结果提示,不支持修改
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+     */
+    java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> 
+        getAlgPositiveListList();
+    /**
+     * <pre>
+     *ai结果提示,不支持修改
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+     */
+    western_algorithm.WesternAlgorithmClass.PositiveListItem getAlgPositiveList(int index);
+    /**
+     * <pre>
+     *ai结果提示,不支持修改
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+     */
+    int getAlgPositiveListCount();
+    /**
+     * <pre>
+     *ai结果提示,不支持修改
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+     */
+    java.util.List<? extends western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder> 
+        getAlgPositiveListOrBuilderList();
+    /**
+     * <pre>
+     *ai结果提示,不支持修改
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+     */
+    western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder getAlgPositiveListOrBuilder(
         int index);
 
     /**
@@ -2316,7 +2360,7 @@ public final class InfraredMedicalReportClass {
 
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -2325,7 +2369,7 @@ public final class InfraredMedicalReportClass {
         getRenDuTemperatureList();
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -2333,7 +2377,7 @@ public final class InfraredMedicalReportClass {
     infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps getRenDuTemperature(int index);
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -2341,7 +2385,7 @@ public final class InfraredMedicalReportClass {
     int getRenDuTemperatureCount();
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -2350,7 +2394,7 @@ public final class InfraredMedicalReportClass {
         getRenDuTemperatureOrBuilderList();
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -2404,7 +2448,51 @@ public final class InfraredMedicalReportClass {
 
     /**
      * <pre>
-     *体质信息集合
+     *ai证候实体,不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+     */
+    java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome> 
+        getAlgSymptonListList();
+    /**
+     * <pre>
+     *ai证候实体,不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+     */
+    infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome getAlgSymptonList(int index);
+    /**
+     * <pre>
+     *ai证候实体,不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+     */
+    int getAlgSymptonListCount();
+    /**
+     * <pre>
+     *ai证候实体,不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+     */
+    java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder> 
+        getAlgSymptonListOrBuilderList();
+    /**
+     * <pre>
+     *ai证候实体,不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+     */
+    infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder getAlgSymptonListOrBuilder(
+        int index);
+
+    /**
+     * <pre>
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -2413,7 +2501,7 @@ public final class InfraredMedicalReportClass {
         getConstitutionList();
     /**
      * <pre>
-     *体质信息集合
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -2421,7 +2509,7 @@ public final class InfraredMedicalReportClass {
     infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution getConstitution(int index);
     /**
      * <pre>
-     *体质信息集合
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -2429,7 +2517,7 @@ public final class InfraredMedicalReportClass {
     int getConstitutionCount();
     /**
      * <pre>
-     *体质信息集合
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -2438,12 +2526,56 @@ public final class InfraredMedicalReportClass {
         getConstitutionOrBuilderList();
     /**
      * <pre>
-     *体质信息集合
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
      */
     infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder getConstitutionOrBuilder(
+        int index);
+
+    /**
+     * <pre>
+     *ai体质信息集合，不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+     */
+    java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution> 
+        getAlgConstitutionList();
+    /**
+     * <pre>
+     *ai体质信息集合，不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+     */
+    infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution getAlgConstitution(int index);
+    /**
+     * <pre>
+     *ai体质信息集合，不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+     */
+    int getAlgConstitutionCount();
+    /**
+     * <pre>
+     *ai体质信息集合，不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+     */
+    java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder> 
+        getAlgConstitutionOrBuilderList();
+    /**
+     * <pre>
+     *ai体质信息集合，不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+     */
+    infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder getAlgConstitutionOrBuilder(
         int index);
   }
   /**
@@ -2474,10 +2606,13 @@ public final class InfraredMedicalReportClass {
       patientName_ = "";
       checkList_ = java.util.Collections.emptyList();
       positiveList_ = java.util.Collections.emptyList();
+      algPositiveList_ = java.util.Collections.emptyList();
       hbTemps_ = java.util.Collections.emptyList();
       renDuTemperature_ = java.util.Collections.emptyList();
       symptonList_ = java.util.Collections.emptyList();
+      algSymptonList_ = java.util.Collections.emptyList();
       constitution_ = java.util.Collections.emptyList();
+      algConstitution_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -2798,7 +2933,7 @@ public final class InfraredMedicalReportClass {
     private volatile java.lang.Object reportRecommendations_ = "";
     /**
      * <pre>
-     *报告建议，由医生手动编辑
+     *报告建议，由医生手动编辑(可以修改)
      * </pre>
      *
      * <code>string report_recommendations = 8;</code>
@@ -2819,7 +2954,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *报告建议，由医生手动编辑
+     *报告建议，由医生手动编辑(可以修改)
      * </pre>
      *
      * <code>string report_recommendations = 8;</code>
@@ -3030,7 +3165,7 @@ public final class InfraredMedicalReportClass {
     private java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> positiveList_;
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -3041,7 +3176,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -3053,7 +3188,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -3064,7 +3199,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -3075,7 +3210,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *结果提示
+     *结果提示(可以修改)
      * </pre>
      *
      * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -3084,6 +3219,67 @@ public final class InfraredMedicalReportClass {
     public western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder getPositiveListOrBuilder(
         int index) {
       return positiveList_.get(index);
+    }
+
+    public static final int ALG_POSITIVE_LIST_FIELD_NUMBER = 19;
+    @SuppressWarnings("serial")
+    private java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> algPositiveList_;
+    /**
+     * <pre>
+     *ai结果提示,不支持修改
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+     */
+    @java.lang.Override
+    public java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> getAlgPositiveListList() {
+      return algPositiveList_;
+    }
+    /**
+     * <pre>
+     *ai结果提示,不支持修改
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder> 
+        getAlgPositiveListOrBuilderList() {
+      return algPositiveList_;
+    }
+    /**
+     * <pre>
+     *ai结果提示,不支持修改
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+     */
+    @java.lang.Override
+    public int getAlgPositiveListCount() {
+      return algPositiveList_.size();
+    }
+    /**
+     * <pre>
+     *ai结果提示,不支持修改
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+     */
+    @java.lang.Override
+    public western_algorithm.WesternAlgorithmClass.PositiveListItem getAlgPositiveList(int index) {
+      return algPositiveList_.get(index);
+    }
+    /**
+     * <pre>
+     *ai结果提示,不支持修改
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+     */
+    @java.lang.Override
+    public western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder getAlgPositiveListOrBuilder(
+        int index) {
+      return algPositiveList_.get(index);
     }
 
     public static final int HB_TEMPS_FIELD_NUMBER = 15;
@@ -3152,7 +3348,7 @@ public final class InfraredMedicalReportClass {
     private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> renDuTemperature_;
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -3163,7 +3359,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -3175,7 +3371,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -3186,7 +3382,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -3197,7 +3393,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *任督脉温度数据
+     *任督脉温度数据(不支持修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -3269,12 +3465,73 @@ public final class InfraredMedicalReportClass {
       return symptonList_.get(index);
     }
 
+    public static final int ALG_SYMPTON_LIST_FIELD_NUMBER = 20;
+    @SuppressWarnings("serial")
+    private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome> algSymptonList_;
+    /**
+     * <pre>
+     *ai证候实体,不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+     */
+    @java.lang.Override
+    public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome> getAlgSymptonListList() {
+      return algSymptonList_;
+    }
+    /**
+     * <pre>
+     *ai证候实体,不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder> 
+        getAlgSymptonListOrBuilderList() {
+      return algSymptonList_;
+    }
+    /**
+     * <pre>
+     *ai证候实体,不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+     */
+    @java.lang.Override
+    public int getAlgSymptonListCount() {
+      return algSymptonList_.size();
+    }
+    /**
+     * <pre>
+     *ai证候实体,不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+     */
+    @java.lang.Override
+    public infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome getAlgSymptonList(int index) {
+      return algSymptonList_.get(index);
+    }
+    /**
+     * <pre>
+     *ai证候实体,不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+     */
+    @java.lang.Override
+    public infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder getAlgSymptonListOrBuilder(
+        int index) {
+      return algSymptonList_.get(index);
+    }
+
     public static final int CONSTITUTION_FIELD_NUMBER = 18;
     @SuppressWarnings("serial")
     private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution> constitution_;
     /**
      * <pre>
-     *体质信息集合
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -3285,7 +3542,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *体质信息集合
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -3297,7 +3554,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *体质信息集合
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -3308,7 +3565,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *体质信息集合
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -3319,7 +3576,7 @@ public final class InfraredMedicalReportClass {
     }
     /**
      * <pre>
-     *体质信息集合
+     *体质信息集合(可以修改)
      * </pre>
      *
      * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -3328,6 +3585,67 @@ public final class InfraredMedicalReportClass {
     public infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder getConstitutionOrBuilder(
         int index) {
       return constitution_.get(index);
+    }
+
+    public static final int ALG_CONSTITUTION_FIELD_NUMBER = 21;
+    @SuppressWarnings("serial")
+    private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution> algConstitution_;
+    /**
+     * <pre>
+     *ai体质信息集合，不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+     */
+    @java.lang.Override
+    public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution> getAlgConstitutionList() {
+      return algConstitution_;
+    }
+    /**
+     * <pre>
+     *ai体质信息集合，不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder> 
+        getAlgConstitutionOrBuilderList() {
+      return algConstitution_;
+    }
+    /**
+     * <pre>
+     *ai体质信息集合，不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+     */
+    @java.lang.Override
+    public int getAlgConstitutionCount() {
+      return algConstitution_.size();
+    }
+    /**
+     * <pre>
+     *ai体质信息集合，不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+     */
+    @java.lang.Override
+    public infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution getAlgConstitution(int index) {
+      return algConstitution_.get(index);
+    }
+    /**
+     * <pre>
+     *ai体质信息集合，不支持修改
+     * </pre>
+     *
+     * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+     */
+    @java.lang.Override
+    public infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder getAlgConstitutionOrBuilder(
+        int index) {
+      return algConstitution_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -3397,6 +3715,15 @@ public final class InfraredMedicalReportClass {
       }
       for (int i = 0; i < constitution_.size(); i++) {
         output.writeMessage(18, constitution_.get(i));
+      }
+      for (int i = 0; i < algPositiveList_.size(); i++) {
+        output.writeMessage(19, algPositiveList_.get(i));
+      }
+      for (int i = 0; i < algSymptonList_.size(); i++) {
+        output.writeMessage(20, algSymptonList_.get(i));
+      }
+      for (int i = 0; i < algConstitution_.size(); i++) {
+        output.writeMessage(21, algConstitution_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -3470,6 +3797,18 @@ public final class InfraredMedicalReportClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(18, constitution_.get(i));
       }
+      for (int i = 0; i < algPositiveList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(19, algPositiveList_.get(i));
+      }
+      for (int i = 0; i < algSymptonList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20, algSymptonList_.get(i));
+      }
+      for (int i = 0; i < algConstitution_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(21, algConstitution_.get(i));
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -3513,14 +3852,20 @@ public final class InfraredMedicalReportClass {
           .equals(other.getCheckListList())) return false;
       if (!getPositiveListList()
           .equals(other.getPositiveListList())) return false;
+      if (!getAlgPositiveListList()
+          .equals(other.getAlgPositiveListList())) return false;
       if (!getHbTempsList()
           .equals(other.getHbTempsList())) return false;
       if (!getRenDuTemperatureList()
           .equals(other.getRenDuTemperatureList())) return false;
       if (!getSymptonListList()
           .equals(other.getSymptonListList())) return false;
+      if (!getAlgSymptonListList()
+          .equals(other.getAlgSymptonListList())) return false;
       if (!getConstitutionList()
           .equals(other.getConstitutionList())) return false;
+      if (!getAlgConstitutionList()
+          .equals(other.getAlgConstitutionList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3567,6 +3912,10 @@ public final class InfraredMedicalReportClass {
         hash = (37 * hash) + POSITIVE_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getPositiveListList().hashCode();
       }
+      if (getAlgPositiveListCount() > 0) {
+        hash = (37 * hash) + ALG_POSITIVE_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getAlgPositiveListList().hashCode();
+      }
       if (getHbTempsCount() > 0) {
         hash = (37 * hash) + HB_TEMPS_FIELD_NUMBER;
         hash = (53 * hash) + getHbTempsList().hashCode();
@@ -3579,9 +3928,17 @@ public final class InfraredMedicalReportClass {
         hash = (37 * hash) + SYMPTON_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getSymptonListList().hashCode();
       }
+      if (getAlgSymptonListCount() > 0) {
+        hash = (37 * hash) + ALG_SYMPTON_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getAlgSymptonListList().hashCode();
+      }
       if (getConstitutionCount() > 0) {
         hash = (37 * hash) + CONSTITUTION_FIELD_NUMBER;
         hash = (53 * hash) + getConstitutionList().hashCode();
+      }
+      if (getAlgConstitutionCount() > 0) {
+        hash = (37 * hash) + ALG_CONSTITUTION_FIELD_NUMBER;
+        hash = (53 * hash) + getAlgConstitutionList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -3744,34 +4101,55 @@ public final class InfraredMedicalReportClass {
           positiveListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00002000);
+        if (algPositiveListBuilder_ == null) {
+          algPositiveList_ = java.util.Collections.emptyList();
+        } else {
+          algPositiveList_ = null;
+          algPositiveListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00004000);
         if (hbTempsBuilder_ == null) {
           hbTemps_ = java.util.Collections.emptyList();
         } else {
           hbTemps_ = null;
           hbTempsBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00004000);
+        bitField0_ = (bitField0_ & ~0x00008000);
         if (renDuTemperatureBuilder_ == null) {
           renDuTemperature_ = java.util.Collections.emptyList();
         } else {
           renDuTemperature_ = null;
           renDuTemperatureBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00008000);
+        bitField0_ = (bitField0_ & ~0x00010000);
         if (symptonListBuilder_ == null) {
           symptonList_ = java.util.Collections.emptyList();
         } else {
           symptonList_ = null;
           symptonListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00010000);
+        bitField0_ = (bitField0_ & ~0x00020000);
+        if (algSymptonListBuilder_ == null) {
+          algSymptonList_ = java.util.Collections.emptyList();
+        } else {
+          algSymptonList_ = null;
+          algSymptonListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00040000);
         if (constitutionBuilder_ == null) {
           constitution_ = java.util.Collections.emptyList();
         } else {
           constitution_ = null;
           constitutionBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00020000);
+        bitField0_ = (bitField0_ & ~0x00080000);
+        if (algConstitutionBuilder_ == null) {
+          algConstitution_ = java.util.Collections.emptyList();
+        } else {
+          algConstitution_ = null;
+          algConstitutionBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00100000);
         return this;
       }
 
@@ -3823,41 +4201,68 @@ public final class InfraredMedicalReportClass {
         } else {
           result.positiveList_ = positiveListBuilder_.build();
         }
-        if (hbTempsBuilder_ == null) {
+        if (algPositiveListBuilder_ == null) {
           if (((bitField0_ & 0x00004000) != 0)) {
-            hbTemps_ = java.util.Collections.unmodifiableList(hbTemps_);
+            algPositiveList_ = java.util.Collections.unmodifiableList(algPositiveList_);
             bitField0_ = (bitField0_ & ~0x00004000);
+          }
+          result.algPositiveList_ = algPositiveList_;
+        } else {
+          result.algPositiveList_ = algPositiveListBuilder_.build();
+        }
+        if (hbTempsBuilder_ == null) {
+          if (((bitField0_ & 0x00008000) != 0)) {
+            hbTemps_ = java.util.Collections.unmodifiableList(hbTemps_);
+            bitField0_ = (bitField0_ & ~0x00008000);
           }
           result.hbTemps_ = hbTemps_;
         } else {
           result.hbTemps_ = hbTempsBuilder_.build();
         }
         if (renDuTemperatureBuilder_ == null) {
-          if (((bitField0_ & 0x00008000) != 0)) {
+          if (((bitField0_ & 0x00010000) != 0)) {
             renDuTemperature_ = java.util.Collections.unmodifiableList(renDuTemperature_);
-            bitField0_ = (bitField0_ & ~0x00008000);
+            bitField0_ = (bitField0_ & ~0x00010000);
           }
           result.renDuTemperature_ = renDuTemperature_;
         } else {
           result.renDuTemperature_ = renDuTemperatureBuilder_.build();
         }
         if (symptonListBuilder_ == null) {
-          if (((bitField0_ & 0x00010000) != 0)) {
+          if (((bitField0_ & 0x00020000) != 0)) {
             symptonList_ = java.util.Collections.unmodifiableList(symptonList_);
-            bitField0_ = (bitField0_ & ~0x00010000);
+            bitField0_ = (bitField0_ & ~0x00020000);
           }
           result.symptonList_ = symptonList_;
         } else {
           result.symptonList_ = symptonListBuilder_.build();
         }
+        if (algSymptonListBuilder_ == null) {
+          if (((bitField0_ & 0x00040000) != 0)) {
+            algSymptonList_ = java.util.Collections.unmodifiableList(algSymptonList_);
+            bitField0_ = (bitField0_ & ~0x00040000);
+          }
+          result.algSymptonList_ = algSymptonList_;
+        } else {
+          result.algSymptonList_ = algSymptonListBuilder_.build();
+        }
         if (constitutionBuilder_ == null) {
-          if (((bitField0_ & 0x00020000) != 0)) {
+          if (((bitField0_ & 0x00080000) != 0)) {
             constitution_ = java.util.Collections.unmodifiableList(constitution_);
-            bitField0_ = (bitField0_ & ~0x00020000);
+            bitField0_ = (bitField0_ & ~0x00080000);
           }
           result.constitution_ = constitution_;
         } else {
           result.constitution_ = constitutionBuilder_.build();
+        }
+        if (algConstitutionBuilder_ == null) {
+          if (((bitField0_ & 0x00100000) != 0)) {
+            algConstitution_ = java.util.Collections.unmodifiableList(algConstitution_);
+            bitField0_ = (bitField0_ & ~0x00100000);
+          }
+          result.algConstitution_ = algConstitution_;
+        } else {
+          result.algConstitution_ = algConstitutionBuilder_.build();
         }
       }
 
@@ -4051,11 +4456,37 @@ public final class InfraredMedicalReportClass {
             }
           }
         }
+        if (algPositiveListBuilder_ == null) {
+          if (!other.algPositiveList_.isEmpty()) {
+            if (algPositiveList_.isEmpty()) {
+              algPositiveList_ = other.algPositiveList_;
+              bitField0_ = (bitField0_ & ~0x00004000);
+            } else {
+              ensureAlgPositiveListIsMutable();
+              algPositiveList_.addAll(other.algPositiveList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.algPositiveList_.isEmpty()) {
+            if (algPositiveListBuilder_.isEmpty()) {
+              algPositiveListBuilder_.dispose();
+              algPositiveListBuilder_ = null;
+              algPositiveList_ = other.algPositiveList_;
+              bitField0_ = (bitField0_ & ~0x00004000);
+              algPositiveListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getAlgPositiveListFieldBuilder() : null;
+            } else {
+              algPositiveListBuilder_.addAllMessages(other.algPositiveList_);
+            }
+          }
+        }
         if (hbTempsBuilder_ == null) {
           if (!other.hbTemps_.isEmpty()) {
             if (hbTemps_.isEmpty()) {
               hbTemps_ = other.hbTemps_;
-              bitField0_ = (bitField0_ & ~0x00004000);
+              bitField0_ = (bitField0_ & ~0x00008000);
             } else {
               ensureHbTempsIsMutable();
               hbTemps_.addAll(other.hbTemps_);
@@ -4068,7 +4499,7 @@ public final class InfraredMedicalReportClass {
               hbTempsBuilder_.dispose();
               hbTempsBuilder_ = null;
               hbTemps_ = other.hbTemps_;
-              bitField0_ = (bitField0_ & ~0x00004000);
+              bitField0_ = (bitField0_ & ~0x00008000);
               hbTempsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getHbTempsFieldBuilder() : null;
@@ -4081,7 +4512,7 @@ public final class InfraredMedicalReportClass {
           if (!other.renDuTemperature_.isEmpty()) {
             if (renDuTemperature_.isEmpty()) {
               renDuTemperature_ = other.renDuTemperature_;
-              bitField0_ = (bitField0_ & ~0x00008000);
+              bitField0_ = (bitField0_ & ~0x00010000);
             } else {
               ensureRenDuTemperatureIsMutable();
               renDuTemperature_.addAll(other.renDuTemperature_);
@@ -4094,7 +4525,7 @@ public final class InfraredMedicalReportClass {
               renDuTemperatureBuilder_.dispose();
               renDuTemperatureBuilder_ = null;
               renDuTemperature_ = other.renDuTemperature_;
-              bitField0_ = (bitField0_ & ~0x00008000);
+              bitField0_ = (bitField0_ & ~0x00010000);
               renDuTemperatureBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getRenDuTemperatureFieldBuilder() : null;
@@ -4107,7 +4538,7 @@ public final class InfraredMedicalReportClass {
           if (!other.symptonList_.isEmpty()) {
             if (symptonList_.isEmpty()) {
               symptonList_ = other.symptonList_;
-              bitField0_ = (bitField0_ & ~0x00010000);
+              bitField0_ = (bitField0_ & ~0x00020000);
             } else {
               ensureSymptonListIsMutable();
               symptonList_.addAll(other.symptonList_);
@@ -4120,7 +4551,7 @@ public final class InfraredMedicalReportClass {
               symptonListBuilder_.dispose();
               symptonListBuilder_ = null;
               symptonList_ = other.symptonList_;
-              bitField0_ = (bitField0_ & ~0x00010000);
+              bitField0_ = (bitField0_ & ~0x00020000);
               symptonListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getSymptonListFieldBuilder() : null;
@@ -4129,11 +4560,37 @@ public final class InfraredMedicalReportClass {
             }
           }
         }
+        if (algSymptonListBuilder_ == null) {
+          if (!other.algSymptonList_.isEmpty()) {
+            if (algSymptonList_.isEmpty()) {
+              algSymptonList_ = other.algSymptonList_;
+              bitField0_ = (bitField0_ & ~0x00040000);
+            } else {
+              ensureAlgSymptonListIsMutable();
+              algSymptonList_.addAll(other.algSymptonList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.algSymptonList_.isEmpty()) {
+            if (algSymptonListBuilder_.isEmpty()) {
+              algSymptonListBuilder_.dispose();
+              algSymptonListBuilder_ = null;
+              algSymptonList_ = other.algSymptonList_;
+              bitField0_ = (bitField0_ & ~0x00040000);
+              algSymptonListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getAlgSymptonListFieldBuilder() : null;
+            } else {
+              algSymptonListBuilder_.addAllMessages(other.algSymptonList_);
+            }
+          }
+        }
         if (constitutionBuilder_ == null) {
           if (!other.constitution_.isEmpty()) {
             if (constitution_.isEmpty()) {
               constitution_ = other.constitution_;
-              bitField0_ = (bitField0_ & ~0x00020000);
+              bitField0_ = (bitField0_ & ~0x00080000);
             } else {
               ensureConstitutionIsMutable();
               constitution_.addAll(other.constitution_);
@@ -4146,12 +4603,38 @@ public final class InfraredMedicalReportClass {
               constitutionBuilder_.dispose();
               constitutionBuilder_ = null;
               constitution_ = other.constitution_;
-              bitField0_ = (bitField0_ & ~0x00020000);
+              bitField0_ = (bitField0_ & ~0x00080000);
               constitutionBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getConstitutionFieldBuilder() : null;
             } else {
               constitutionBuilder_.addAllMessages(other.constitution_);
+            }
+          }
+        }
+        if (algConstitutionBuilder_ == null) {
+          if (!other.algConstitution_.isEmpty()) {
+            if (algConstitution_.isEmpty()) {
+              algConstitution_ = other.algConstitution_;
+              bitField0_ = (bitField0_ & ~0x00100000);
+            } else {
+              ensureAlgConstitutionIsMutable();
+              algConstitution_.addAll(other.algConstitution_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.algConstitution_.isEmpty()) {
+            if (algConstitutionBuilder_.isEmpty()) {
+              algConstitutionBuilder_.dispose();
+              algConstitutionBuilder_ = null;
+              algConstitution_ = other.algConstitution_;
+              bitField0_ = (bitField0_ & ~0x00100000);
+              algConstitutionBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getAlgConstitutionFieldBuilder() : null;
+            } else {
+              algConstitutionBuilder_.addAllMessages(other.algConstitution_);
             }
           }
         }
@@ -4319,6 +4802,45 @@ public final class InfraredMedicalReportClass {
                 }
                 break;
               } // case 146
+              case 154: {
+                western_algorithm.WesternAlgorithmClass.PositiveListItem m =
+                    input.readMessage(
+                        western_algorithm.WesternAlgorithmClass.PositiveListItem.parser(),
+                        extensionRegistry);
+                if (algPositiveListBuilder_ == null) {
+                  ensureAlgPositiveListIsMutable();
+                  algPositiveList_.add(m);
+                } else {
+                  algPositiveListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 154
+              case 162: {
+                infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome m =
+                    input.readMessage(
+                        infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.parser(),
+                        extensionRegistry);
+                if (algSymptonListBuilder_ == null) {
+                  ensureAlgSymptonListIsMutable();
+                  algSymptonList_.add(m);
+                } else {
+                  algSymptonListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 162
+              case 170: {
+                infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution m =
+                    input.readMessage(
+                        infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.parser(),
+                        extensionRegistry);
+                if (algConstitutionBuilder_ == null) {
+                  ensureAlgConstitutionIsMutable();
+                  algConstitution_.add(m);
+                } else {
+                  algConstitutionBuilder_.addMessage(m);
+                }
+                break;
+              } // case 170
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4923,7 +5445,7 @@ public final class InfraredMedicalReportClass {
       private java.lang.Object reportRecommendations_ = "";
       /**
        * <pre>
-       *报告建议，由医生手动编辑
+       *报告建议，由医生手动编辑(可以修改)
        * </pre>
        *
        * <code>string report_recommendations = 8;</code>
@@ -4943,7 +5465,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *报告建议，由医生手动编辑
+       *报告建议，由医生手动编辑(可以修改)
        * </pre>
        *
        * <code>string report_recommendations = 8;</code>
@@ -4964,7 +5486,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *报告建议，由医生手动编辑
+       *报告建议，由医生手动编辑(可以修改)
        * </pre>
        *
        * <code>string report_recommendations = 8;</code>
@@ -4981,7 +5503,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *报告建议，由医生手动编辑
+       *报告建议，由医生手动编辑(可以修改)
        * </pre>
        *
        * <code>string report_recommendations = 8;</code>
@@ -4995,7 +5517,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *报告建议，由医生手动编辑
+       *报告建议，由医生手动编辑(可以修改)
        * </pre>
        *
        * <code>string report_recommendations = 8;</code>
@@ -5610,7 +6132,7 @@ public final class InfraredMedicalReportClass {
 
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -5624,7 +6146,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -5638,7 +6160,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -5652,7 +6174,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -5673,7 +6195,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -5691,7 +6213,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -5711,7 +6233,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -5732,7 +6254,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -5750,7 +6272,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -5768,7 +6290,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -5787,7 +6309,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -5804,7 +6326,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -5821,7 +6343,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -5832,7 +6354,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -5846,7 +6368,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -5861,7 +6383,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -5872,7 +6394,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -5884,7 +6406,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *结果提示
+       *结果提示(可以修改)
        * </pre>
        *
        * <code>repeated .western_algorithm.PositiveListItem positive_list = 14;</code>
@@ -5908,12 +6430,324 @@ public final class InfraredMedicalReportClass {
         return positiveListBuilder_;
       }
 
+      private java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> algPositiveList_ =
+        java.util.Collections.emptyList();
+      private void ensureAlgPositiveListIsMutable() {
+        if (!((bitField0_ & 0x00004000) != 0)) {
+          algPositiveList_ = new java.util.ArrayList<western_algorithm.WesternAlgorithmClass.PositiveListItem>(algPositiveList_);
+          bitField0_ |= 0x00004000;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          western_algorithm.WesternAlgorithmClass.PositiveListItem, western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder, western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder> algPositiveListBuilder_;
+
+      /**
+       * <pre>
+       *ai结果提示,不支持修改
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+       */
+      public java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> getAlgPositiveListList() {
+        if (algPositiveListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(algPositiveList_);
+        } else {
+          return algPositiveListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       *ai结果提示,不支持修改
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+       */
+      public int getAlgPositiveListCount() {
+        if (algPositiveListBuilder_ == null) {
+          return algPositiveList_.size();
+        } else {
+          return algPositiveListBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *ai结果提示,不支持修改
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+       */
+      public western_algorithm.WesternAlgorithmClass.PositiveListItem getAlgPositiveList(int index) {
+        if (algPositiveListBuilder_ == null) {
+          return algPositiveList_.get(index);
+        } else {
+          return algPositiveListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *ai结果提示,不支持修改
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+       */
+      public Builder setAlgPositiveList(
+          int index, western_algorithm.WesternAlgorithmClass.PositiveListItem value) {
+        if (algPositiveListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAlgPositiveListIsMutable();
+          algPositiveList_.set(index, value);
+          onChanged();
+        } else {
+          algPositiveListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai结果提示,不支持修改
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+       */
+      public Builder setAlgPositiveList(
+          int index, western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder builderForValue) {
+        if (algPositiveListBuilder_ == null) {
+          ensureAlgPositiveListIsMutable();
+          algPositiveList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          algPositiveListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai结果提示,不支持修改
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+       */
+      public Builder addAlgPositiveList(western_algorithm.WesternAlgorithmClass.PositiveListItem value) {
+        if (algPositiveListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAlgPositiveListIsMutable();
+          algPositiveList_.add(value);
+          onChanged();
+        } else {
+          algPositiveListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai结果提示,不支持修改
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+       */
+      public Builder addAlgPositiveList(
+          int index, western_algorithm.WesternAlgorithmClass.PositiveListItem value) {
+        if (algPositiveListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAlgPositiveListIsMutable();
+          algPositiveList_.add(index, value);
+          onChanged();
+        } else {
+          algPositiveListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai结果提示,不支持修改
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+       */
+      public Builder addAlgPositiveList(
+          western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder builderForValue) {
+        if (algPositiveListBuilder_ == null) {
+          ensureAlgPositiveListIsMutable();
+          algPositiveList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          algPositiveListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai结果提示,不支持修改
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+       */
+      public Builder addAlgPositiveList(
+          int index, western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder builderForValue) {
+        if (algPositiveListBuilder_ == null) {
+          ensureAlgPositiveListIsMutable();
+          algPositiveList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          algPositiveListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai结果提示,不支持修改
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+       */
+      public Builder addAllAlgPositiveList(
+          java.lang.Iterable<? extends western_algorithm.WesternAlgorithmClass.PositiveListItem> values) {
+        if (algPositiveListBuilder_ == null) {
+          ensureAlgPositiveListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, algPositiveList_);
+          onChanged();
+        } else {
+          algPositiveListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai结果提示,不支持修改
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+       */
+      public Builder clearAlgPositiveList() {
+        if (algPositiveListBuilder_ == null) {
+          algPositiveList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00004000);
+          onChanged();
+        } else {
+          algPositiveListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai结果提示,不支持修改
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+       */
+      public Builder removeAlgPositiveList(int index) {
+        if (algPositiveListBuilder_ == null) {
+          ensureAlgPositiveListIsMutable();
+          algPositiveList_.remove(index);
+          onChanged();
+        } else {
+          algPositiveListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai结果提示,不支持修改
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+       */
+      public western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder getAlgPositiveListBuilder(
+          int index) {
+        return getAlgPositiveListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *ai结果提示,不支持修改
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+       */
+      public western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder getAlgPositiveListOrBuilder(
+          int index) {
+        if (algPositiveListBuilder_ == null) {
+          return algPositiveList_.get(index);  } else {
+          return algPositiveListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       *ai结果提示,不支持修改
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+       */
+      public java.util.List<? extends western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder> 
+           getAlgPositiveListOrBuilderList() {
+        if (algPositiveListBuilder_ != null) {
+          return algPositiveListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(algPositiveList_);
+        }
+      }
+      /**
+       * <pre>
+       *ai结果提示,不支持修改
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+       */
+      public western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder addAlgPositiveListBuilder() {
+        return getAlgPositiveListFieldBuilder().addBuilder(
+            western_algorithm.WesternAlgorithmClass.PositiveListItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *ai结果提示,不支持修改
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+       */
+      public western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder addAlgPositiveListBuilder(
+          int index) {
+        return getAlgPositiveListFieldBuilder().addBuilder(
+            index, western_algorithm.WesternAlgorithmClass.PositiveListItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *ai结果提示,不支持修改
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.PositiveListItem alg_positive_list = 19;</code>
+       */
+      public java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder> 
+           getAlgPositiveListBuilderList() {
+        return getAlgPositiveListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          western_algorithm.WesternAlgorithmClass.PositiveListItem, western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder, western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder> 
+          getAlgPositiveListFieldBuilder() {
+        if (algPositiveListBuilder_ == null) {
+          algPositiveListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              western_algorithm.WesternAlgorithmClass.PositiveListItem, western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder, western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder>(
+                  algPositiveList_,
+                  ((bitField0_ & 0x00004000) != 0),
+                  getParentForChildren(),
+                  isClean());
+          algPositiveList_ = null;
+        }
+        return algPositiveListBuilder_;
+      }
+
       private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> hbTemps_ =
         java.util.Collections.emptyList();
       private void ensureHbTempsIsMutable() {
-        if (!((bitField0_ & 0x00004000) != 0)) {
+        if (!((bitField0_ & 0x00008000) != 0)) {
           hbTemps_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps>(hbTemps_);
-          bitField0_ |= 0x00004000;
+          bitField0_ |= 0x00008000;
          }
       }
 
@@ -6107,7 +6941,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearHbTemps() {
         if (hbTempsBuilder_ == null) {
           hbTemps_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00004000);
+          bitField0_ = (bitField0_ & ~0x00008000);
           onChanged();
         } else {
           hbTempsBuilder_.clear();
@@ -6212,7 +7046,7 @@ public final class InfraredMedicalReportClass {
           hbTempsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder>(
                   hbTemps_,
-                  ((bitField0_ & 0x00004000) != 0),
+                  ((bitField0_ & 0x00008000) != 0),
                   getParentForChildren(),
                   isClean());
           hbTemps_ = null;
@@ -6223,9 +7057,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> renDuTemperature_ =
         java.util.Collections.emptyList();
       private void ensureRenDuTemperatureIsMutable() {
-        if (!((bitField0_ & 0x00008000) != 0)) {
+        if (!((bitField0_ & 0x00010000) != 0)) {
           renDuTemperature_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps>(renDuTemperature_);
-          bitField0_ |= 0x00008000;
+          bitField0_ |= 0x00010000;
          }
       }
 
@@ -6234,7 +7068,7 @@ public final class InfraredMedicalReportClass {
 
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -6248,7 +7082,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -6262,7 +7096,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -6276,7 +7110,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -6297,7 +7131,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -6315,7 +7149,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -6335,7 +7169,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -6356,7 +7190,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -6374,7 +7208,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -6392,7 +7226,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -6411,7 +7245,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -6419,7 +7253,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearRenDuTemperature() {
         if (renDuTemperatureBuilder_ == null) {
           renDuTemperature_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00008000);
+          bitField0_ = (bitField0_ & ~0x00010000);
           onChanged();
         } else {
           renDuTemperatureBuilder_.clear();
@@ -6428,7 +7262,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -6445,7 +7279,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -6456,7 +7290,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -6470,7 +7304,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -6485,7 +7319,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -6496,7 +7330,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -6508,7 +7342,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *任督脉温度数据
+       *任督脉温度数据(不支持修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.HbTemps ren_du_temperature = 16;</code>
@@ -6524,7 +7358,7 @@ public final class InfraredMedicalReportClass {
           renDuTemperatureBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder>(
                   renDuTemperature_,
-                  ((bitField0_ & 0x00008000) != 0),
+                  ((bitField0_ & 0x00010000) != 0),
                   getParentForChildren(),
                   isClean());
           renDuTemperature_ = null;
@@ -6535,9 +7369,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome> symptonList_ =
         java.util.Collections.emptyList();
       private void ensureSymptonListIsMutable() {
-        if (!((bitField0_ & 0x00010000) != 0)) {
+        if (!((bitField0_ & 0x00020000) != 0)) {
           symptonList_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome>(symptonList_);
-          bitField0_ |= 0x00010000;
+          bitField0_ |= 0x00020000;
          }
       }
 
@@ -6731,7 +7565,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearSymptonList() {
         if (symptonListBuilder_ == null) {
           symptonList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00010000);
+          bitField0_ = (bitField0_ & ~0x00020000);
           onChanged();
         } else {
           symptonListBuilder_.clear();
@@ -6836,7 +7670,7 @@ public final class InfraredMedicalReportClass {
           symptonListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome, infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder>(
                   symptonList_,
-                  ((bitField0_ & 0x00010000) != 0),
+                  ((bitField0_ & 0x00020000) != 0),
                   getParentForChildren(),
                   isClean());
           symptonList_ = null;
@@ -6844,12 +7678,324 @@ public final class InfraredMedicalReportClass {
         return symptonListBuilder_;
       }
 
+      private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome> algSymptonList_ =
+        java.util.Collections.emptyList();
+      private void ensureAlgSymptonListIsMutable() {
+        if (!((bitField0_ & 0x00040000) != 0)) {
+          algSymptonList_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome>(algSymptonList_);
+          bitField0_ |= 0x00040000;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome, infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder> algSymptonListBuilder_;
+
+      /**
+       * <pre>
+       *ai证候实体,不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+       */
+      public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome> getAlgSymptonListList() {
+        if (algSymptonListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(algSymptonList_);
+        } else {
+          return algSymptonListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       *ai证候实体,不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+       */
+      public int getAlgSymptonListCount() {
+        if (algSymptonListBuilder_ == null) {
+          return algSymptonList_.size();
+        } else {
+          return algSymptonListBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *ai证候实体,不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+       */
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome getAlgSymptonList(int index) {
+        if (algSymptonListBuilder_ == null) {
+          return algSymptonList_.get(index);
+        } else {
+          return algSymptonListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *ai证候实体,不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+       */
+      public Builder setAlgSymptonList(
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome value) {
+        if (algSymptonListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAlgSymptonListIsMutable();
+          algSymptonList_.set(index, value);
+          onChanged();
+        } else {
+          algSymptonListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai证候实体,不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+       */
+      public Builder setAlgSymptonList(
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder builderForValue) {
+        if (algSymptonListBuilder_ == null) {
+          ensureAlgSymptonListIsMutable();
+          algSymptonList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          algSymptonListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai证候实体,不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+       */
+      public Builder addAlgSymptonList(infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome value) {
+        if (algSymptonListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAlgSymptonListIsMutable();
+          algSymptonList_.add(value);
+          onChanged();
+        } else {
+          algSymptonListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai证候实体,不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+       */
+      public Builder addAlgSymptonList(
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome value) {
+        if (algSymptonListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAlgSymptonListIsMutable();
+          algSymptonList_.add(index, value);
+          onChanged();
+        } else {
+          algSymptonListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai证候实体,不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+       */
+      public Builder addAlgSymptonList(
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder builderForValue) {
+        if (algSymptonListBuilder_ == null) {
+          ensureAlgSymptonListIsMutable();
+          algSymptonList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          algSymptonListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai证候实体,不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+       */
+      public Builder addAlgSymptonList(
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder builderForValue) {
+        if (algSymptonListBuilder_ == null) {
+          ensureAlgSymptonListIsMutable();
+          algSymptonList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          algSymptonListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai证候实体,不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+       */
+      public Builder addAllAlgSymptonList(
+          java.lang.Iterable<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome> values) {
+        if (algSymptonListBuilder_ == null) {
+          ensureAlgSymptonListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, algSymptonList_);
+          onChanged();
+        } else {
+          algSymptonListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai证候实体,不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+       */
+      public Builder clearAlgSymptonList() {
+        if (algSymptonListBuilder_ == null) {
+          algSymptonList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00040000);
+          onChanged();
+        } else {
+          algSymptonListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai证候实体,不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+       */
+      public Builder removeAlgSymptonList(int index) {
+        if (algSymptonListBuilder_ == null) {
+          ensureAlgSymptonListIsMutable();
+          algSymptonList_.remove(index);
+          onChanged();
+        } else {
+          algSymptonListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai证候实体,不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+       */
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder getAlgSymptonListBuilder(
+          int index) {
+        return getAlgSymptonListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *ai证候实体,不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+       */
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder getAlgSymptonListOrBuilder(
+          int index) {
+        if (algSymptonListBuilder_ == null) {
+          return algSymptonList_.get(index);  } else {
+          return algSymptonListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       *ai证候实体,不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+       */
+      public java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder> 
+           getAlgSymptonListOrBuilderList() {
+        if (algSymptonListBuilder_ != null) {
+          return algSymptonListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(algSymptonList_);
+        }
+      }
+      /**
+       * <pre>
+       *ai证候实体,不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+       */
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder addAlgSymptonListBuilder() {
+        return getAlgSymptonListFieldBuilder().addBuilder(
+            infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *ai证候实体,不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+       */
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder addAlgSymptonListBuilder(
+          int index) {
+        return getAlgSymptonListFieldBuilder().addBuilder(
+            index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *ai证候实体,不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Syndrome alg_sympton_list = 20;</code>
+       */
+      public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder> 
+           getAlgSymptonListBuilderList() {
+        return getAlgSymptonListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome, infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder> 
+          getAlgSymptonListFieldBuilder() {
+        if (algSymptonListBuilder_ == null) {
+          algSymptonListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome, infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder>(
+                  algSymptonList_,
+                  ((bitField0_ & 0x00040000) != 0),
+                  getParentForChildren(),
+                  isClean());
+          algSymptonList_ = null;
+        }
+        return algSymptonListBuilder_;
+      }
+
       private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution> constitution_ =
         java.util.Collections.emptyList();
       private void ensureConstitutionIsMutable() {
-        if (!((bitField0_ & 0x00020000) != 0)) {
+        if (!((bitField0_ & 0x00080000) != 0)) {
           constitution_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution>(constitution_);
-          bitField0_ |= 0x00020000;
+          bitField0_ |= 0x00080000;
          }
       }
 
@@ -6858,7 +8004,7 @@ public final class InfraredMedicalReportClass {
 
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -6872,7 +8018,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -6886,7 +8032,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -6900,7 +8046,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -6921,7 +8067,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -6939,7 +8085,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -6959,7 +8105,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -6980,7 +8126,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -6998,7 +8144,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -7016,7 +8162,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -7035,7 +8181,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -7043,7 +8189,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearConstitution() {
         if (constitutionBuilder_ == null) {
           constitution_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00020000);
+          bitField0_ = (bitField0_ & ~0x00080000);
           onChanged();
         } else {
           constitutionBuilder_.clear();
@@ -7052,7 +8198,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -7069,7 +8215,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -7080,7 +8226,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -7094,7 +8240,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -7109,7 +8255,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -7120,7 +8266,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -7132,7 +8278,7 @@ public final class InfraredMedicalReportClass {
       }
       /**
        * <pre>
-       *体质信息集合
+       *体质信息集合(可以修改)
        * </pre>
        *
        * <code>repeated .infrared_v2_algorithm.Constitution constitution = 18;</code>
@@ -7148,12 +8294,324 @@ public final class InfraredMedicalReportClass {
           constitutionBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder>(
                   constitution_,
-                  ((bitField0_ & 0x00020000) != 0),
+                  ((bitField0_ & 0x00080000) != 0),
                   getParentForChildren(),
                   isClean());
           constitution_ = null;
         }
         return constitutionBuilder_;
+      }
+
+      private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution> algConstitution_ =
+        java.util.Collections.emptyList();
+      private void ensureAlgConstitutionIsMutable() {
+        if (!((bitField0_ & 0x00100000) != 0)) {
+          algConstitution_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution>(algConstitution_);
+          bitField0_ |= 0x00100000;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder> algConstitutionBuilder_;
+
+      /**
+       * <pre>
+       *ai体质信息集合，不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+       */
+      public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution> getAlgConstitutionList() {
+        if (algConstitutionBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(algConstitution_);
+        } else {
+          return algConstitutionBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       *ai体质信息集合，不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+       */
+      public int getAlgConstitutionCount() {
+        if (algConstitutionBuilder_ == null) {
+          return algConstitution_.size();
+        } else {
+          return algConstitutionBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *ai体质信息集合，不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+       */
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution getAlgConstitution(int index) {
+        if (algConstitutionBuilder_ == null) {
+          return algConstitution_.get(index);
+        } else {
+          return algConstitutionBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *ai体质信息集合，不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+       */
+      public Builder setAlgConstitution(
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution value) {
+        if (algConstitutionBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAlgConstitutionIsMutable();
+          algConstitution_.set(index, value);
+          onChanged();
+        } else {
+          algConstitutionBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai体质信息集合，不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+       */
+      public Builder setAlgConstitution(
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder builderForValue) {
+        if (algConstitutionBuilder_ == null) {
+          ensureAlgConstitutionIsMutable();
+          algConstitution_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          algConstitutionBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai体质信息集合，不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+       */
+      public Builder addAlgConstitution(infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution value) {
+        if (algConstitutionBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAlgConstitutionIsMutable();
+          algConstitution_.add(value);
+          onChanged();
+        } else {
+          algConstitutionBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai体质信息集合，不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+       */
+      public Builder addAlgConstitution(
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution value) {
+        if (algConstitutionBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAlgConstitutionIsMutable();
+          algConstitution_.add(index, value);
+          onChanged();
+        } else {
+          algConstitutionBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai体质信息集合，不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+       */
+      public Builder addAlgConstitution(
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder builderForValue) {
+        if (algConstitutionBuilder_ == null) {
+          ensureAlgConstitutionIsMutable();
+          algConstitution_.add(builderForValue.build());
+          onChanged();
+        } else {
+          algConstitutionBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai体质信息集合，不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+       */
+      public Builder addAlgConstitution(
+          int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder builderForValue) {
+        if (algConstitutionBuilder_ == null) {
+          ensureAlgConstitutionIsMutable();
+          algConstitution_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          algConstitutionBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai体质信息集合，不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+       */
+      public Builder addAllAlgConstitution(
+          java.lang.Iterable<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution> values) {
+        if (algConstitutionBuilder_ == null) {
+          ensureAlgConstitutionIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, algConstitution_);
+          onChanged();
+        } else {
+          algConstitutionBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai体质信息集合，不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+       */
+      public Builder clearAlgConstitution() {
+        if (algConstitutionBuilder_ == null) {
+          algConstitution_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00100000);
+          onChanged();
+        } else {
+          algConstitutionBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai体质信息集合，不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+       */
+      public Builder removeAlgConstitution(int index) {
+        if (algConstitutionBuilder_ == null) {
+          ensureAlgConstitutionIsMutable();
+          algConstitution_.remove(index);
+          onChanged();
+        } else {
+          algConstitutionBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *ai体质信息集合，不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+       */
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder getAlgConstitutionBuilder(
+          int index) {
+        return getAlgConstitutionFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *ai体质信息集合，不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+       */
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder getAlgConstitutionOrBuilder(
+          int index) {
+        if (algConstitutionBuilder_ == null) {
+          return algConstitution_.get(index);  } else {
+          return algConstitutionBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       *ai体质信息集合，不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+       */
+      public java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder> 
+           getAlgConstitutionOrBuilderList() {
+        if (algConstitutionBuilder_ != null) {
+          return algConstitutionBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(algConstitution_);
+        }
+      }
+      /**
+       * <pre>
+       *ai体质信息集合，不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+       */
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder addAlgConstitutionBuilder() {
+        return getAlgConstitutionFieldBuilder().addBuilder(
+            infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *ai体质信息集合，不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+       */
+      public infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder addAlgConstitutionBuilder(
+          int index) {
+        return getAlgConstitutionFieldBuilder().addBuilder(
+            index, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *ai体质信息集合，不支持修改
+       * </pre>
+       *
+       * <code>repeated .infrared_v2_algorithm.Constitution alg_constitution = 21;</code>
+       */
+      public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder> 
+           getAlgConstitutionBuilderList() {
+        return getAlgConstitutionFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder> 
+          getAlgConstitutionFieldBuilder() {
+        if (algConstitutionBuilder_ == null) {
+          algConstitutionBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder>(
+                  algConstitution_,
+                  ((bitField0_ & 0x00100000) != 0),
+                  getParentForChildren(),
+                  isClean());
+          algConstitution_ = null;
+        }
+        return algConstitutionBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -7253,7 +8711,7 @@ public final class InfraredMedicalReportClass {
       "a.medical.InfraredMedicalReport\0221\n\014check" +
       "_record\030\002 \001(\0132\033.data.medical.CheckRecord" +
       "Vo\0227\n\ncheck_info\030\003 \003(\0132#.data.medical.In" +
-      "fraredCheckResponse\"\345\004\n\025InfraredMedicalR" +
+      "fraredCheckResponse\"\237\006\n\025InfraredMedicalR" +
       "eport\022\n\n\002id\030\001 \001(\003\022\021\n\treport_id\030\002 \001(\t\022\020\n\010" +
       "check_id\030\003 \001(\t\022\023\n\013report_time\030\004 \001(\t\022\021\n\td" +
       "octor_id\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001(\t\022\030\n\020l" +
@@ -7263,25 +8721,29 @@ public final class InfraredMedicalReportClass {
       "patient_sex\030\014 \001(\003\0224\n\ncheck_list\030\r \003(\0132 ." +
       "western_algorithm.CheckListItem\022:\n\rposit" +
       "ive_list\030\016 \003(\0132#.western_algorithm.Posit" +
-      "iveListItem\0220\n\010hb_temps\030\017 \003(\0132\036.infrared" +
-      "_v2_algorithm.HbTemps\022:\n\022ren_du_temperat" +
-      "ure\030\020 \003(\0132\036.infrared_v2_algorithm.HbTemp" +
-      "s\0225\n\014sympton_list\030\021 \003(\0132\037.infrared_v2_al" +
-      "gorithm.Syndrome\0229\n\014constitution\030\022 \003(\0132#" +
-      ".infrared_v2_algorithm.Constitution2\216\003\n\034" +
-      "InfraredMedicalReportService\022j\n\003Get\022\030.da" +
-      "ta.medical.GetRequest\032\031.data.medical.Get" +
-      "Response\".\202\323\344\223\002(\022&/v1/infrared/medical/r" +
-      "eport/{check_id}\022z\n\006Create\022#.data.medica" +
-      "l.InfraredMedicalReport\032#.data.medical.I" +
-      "nfraredMedicalReport\"&\202\323\344\223\002 \"\033/v1/infrar" +
-      "ed/medical/report:\001*\022\205\001\n\006Update\022#.data.m" +
-      "edical.InfraredMedicalReport\032#.data.medi" +
-      "cal.InfraredMedicalReport\"1\202\323\344\223\002+\"&/v1/i" +
-      "nfrared/medical/report/{check_id}:\001*BR\n\014" +
-      "data.medicalB\032InfraredMedicalReportClass" +
-      "Z&gitlab.yzygs.com/physician/idl/go/data" +
-      "b\006proto3"
+      "iveListItem\022>\n\021alg_positive_list\030\023 \003(\0132#" +
+      ".western_algorithm.PositiveListItem\0220\n\010h" +
+      "b_temps\030\017 \003(\0132\036.infrared_v2_algorithm.Hb" +
+      "Temps\022:\n\022ren_du_temperature\030\020 \003(\0132\036.infr" +
+      "ared_v2_algorithm.HbTemps\0225\n\014sympton_lis" +
+      "t\030\021 \003(\0132\037.infrared_v2_algorithm.Syndrome" +
+      "\0229\n\020alg_sympton_list\030\024 \003(\0132\037.infrared_v2" +
+      "_algorithm.Syndrome\0229\n\014constitution\030\022 \003(" +
+      "\0132#.infrared_v2_algorithm.Constitution\022=" +
+      "\n\020alg_constitution\030\025 \003(\0132#.infrared_v2_a" +
+      "lgorithm.Constitution2\216\003\n\034InfraredMedica" +
+      "lReportService\022j\n\003Get\022\030.data.medical.Get" +
+      "Request\032\031.data.medical.GetResponse\".\202\323\344\223" +
+      "\002(\022&/v1/infrared/medical/report/{check_i" +
+      "d}\022z\n\006Create\022#.data.medical.InfraredMedi" +
+      "calReport\032#.data.medical.InfraredMedical" +
+      "Report\"&\202\323\344\223\002 \"\033/v1/infrared/medical/rep" +
+      "ort:\001*\022\205\001\n\006Update\022#.data.medical.Infrare" +
+      "dMedicalReport\032#.data.medical.InfraredMe" +
+      "dicalReport\"1\202\323\344\223\002+\"&/v1/infrared/medica" +
+      "l/report/{check_id}:\001*BR\n\014data.medicalB\032" +
+      "InfraredMedicalReportClassZ&gitlab.yzygs" +
+      ".com/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -7308,7 +8770,7 @@ public final class InfraredMedicalReportClass {
     internal_static_data_medical_InfraredMedicalReport_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_InfraredMedicalReport_descriptor,
-        new java.lang.String[] { "Id", "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "Constitution", });
+        new java.lang.String[] { "Id", "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
