@@ -257,6 +257,15 @@
         "responseParam": {
           "type": "string",
           "title": "响应参数"
+        },
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "状态  1 已提交  2 回调成功  3 回调失败"
+        },
+        "message": {
+          "type": "string",
+          "title": "信息"
         }
       }
     },

@@ -56,6 +56,10 @@ message TAlgoRecord {
   string checkId = 2;
   // 响应参数
   string responseParam = 3;
+  // 状态  1 已提交  2 回调成功  3 回调失败
+  int32 status = 4;
+  // 信息
+  string message = 5;
 }
 
 

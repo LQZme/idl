@@ -2,9 +2,9 @@
 // versions:
 // - protoc-gen-go-grpc v1.2.0
 // - protoc             v4.23.4
-// source: user/user.proto
+// source: zeus/user/zeus_user.proto
 
-package user
+package zeus_user
 
 import (
 	context "context"
@@ -41,7 +41,7 @@ func NewUserServiceClient(cc grpc.ClientConnInterface) UserServiceClient {
 
 func (c *userServiceClient) PasswordLogin(ctx context.Context, in *PasswordLoginRequest, opts ...grpc.CallOption) (*Info, error) {
 	out := new(Info)
-	err := c.cc.Invoke(ctx, "/user.UserService/PasswordLogin", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus_user.UserService/PasswordLogin", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -50,7 +50,7 @@ func (c *userServiceClient) PasswordLogin(ctx context.Context, in *PasswordLogin
 
 func (c *userServiceClient) OidcCallback(ctx context.Context, in *OidcCallbackRequest, opts ...grpc.CallOption) (*Info, error) {
 	out := new(Info)
-	err := c.cc.Invoke(ctx, "/user.UserService/OidcCallback", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus_user.UserService/OidcCallback", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -59,7 +59,7 @@ func (c *userServiceClient) OidcCallback(ctx context.Context, in *OidcCallbackRe
 
 func (c *userServiceClient) UserInfo(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*Info, error) {
 	out := new(Info)
-	err := c.cc.Invoke(ctx, "/user.UserService/UserInfo", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/zeus_user.UserService/UserInfo", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -115,7 +115,7 @@ func _UserService_PasswordLogin_Handler(srv interface{}, ctx context.Context, de
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/user.UserService/PasswordLogin",
+		FullMethod: "/zeus_user.UserService/PasswordLogin",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(UserServiceServer).PasswordLogin(ctx, req.(*PasswordLoginRequest))
@@ -133,7 +133,7 @@ func _UserService_OidcCallback_Handler(srv interface{}, ctx context.Context, dec
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/user.UserService/OidcCallback",
+		FullMethod: "/zeus_user.UserService/OidcCallback",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(UserServiceServer).OidcCallback(ctx, req.(*OidcCallbackRequest))
@@ -151,7 +151,7 @@ func _UserService_UserInfo_Handler(srv interface{}, ctx context.Context, dec fun
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/user.UserService/UserInfo",
+		FullMethod: "/zeus_user.UserService/UserInfo",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(UserServiceServer).UserInfo(ctx, req.(*emptypb.Empty))
@@ -163,7 +163,7 @@ func _UserService_UserInfo_Handler(srv interface{}, ctx context.Context, dec fun
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var UserService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "user.UserService",
+	ServiceName: "zeus_user.UserService",
 	HandlerType: (*UserServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
@@ -180,5 +180,5 @@ var UserService_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "user/user.proto",
+	Metadata: "zeus/user/zeus_user.proto",
 }

@@ -7358,7 +7358,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/userInfo"
+							"$ref": "#/definitions/zeus_userInfo"
 						}
 					},
 					"default": {
@@ -7395,7 +7395,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/userInfo"
+							"$ref": "#/definitions/zeus_userInfo"
 						}
 					},
 					"default": {
@@ -7420,7 +7420,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/userPasswordLoginRequest"
+							"$ref": "#/definitions/zeus_userPasswordLoginRequest"
 						}
 					}
 				],
@@ -7428,7 +7428,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/userInfo"
+							"$ref": "#/definitions/zeus_userInfo"
 						}
 					},
 					"default": {
@@ -22517,6 +22517,92 @@
 				}
 			},
 			"title": "阳性结果集合",
+			"type": "object"
+		},
+		"zeus_userDepartment": {
+			"properties": {
+				"code": {
+					"title": "部门编码",
+					"type": "string"
+				},
+				"name": {
+					"title": "部门名称",
+					"type": "string"
+				}
+			},
+			"title": "部门",
+			"type": "object"
+		},
+		"zeus_userInfo": {
+			"properties": {
+				"access_token": {
+					"title": "访问令牌",
+					"type": "string"
+				},
+				"avatar": {
+					"title": "头像",
+					"type": "string"
+				},
+				"departments": {
+					"items": {
+						"$ref": "#/definitions/zeus_userDepartment",
+						"type": "object"
+					},
+					"title": "部门",
+					"type": "array"
+				},
+				"email": {
+					"title": "邮箱",
+					"type": "string"
+				},
+				"expires_at": {
+					"title": "过期时间",
+					"type": "string"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"roles": {
+					"items": {
+						"$ref": "#/definitions/zeus_userRole",
+						"type": "object"
+					},
+					"title": "角色",
+					"type": "array"
+				},
+				"username": {
+					"title": "用户名/登录账号",
+					"type": "string"
+				}
+			},
+			"title": "用户信息",
+			"type": "object"
+		},
+		"zeus_userPasswordLoginRequest": {
+			"properties": {
+				"password": {
+					"type": "string"
+				},
+				"username": {
+					"type": "string"
+				}
+			},
+			"title": "账号密码登录请求",
+			"type": "object"
+		},
+		"zeus_userRole": {
+			"properties": {
+				"code": {
+					"title": "角色编码",
+					"type": "string"
+				},
+				"name": {
+					"title": "角色名称",
+					"type": "string"
+				}
+			},
+			"title": "角色",
 			"type": "object"
 		},
 		"zeusexternal_treatment_planCreatePlanAllocationRequest": {
