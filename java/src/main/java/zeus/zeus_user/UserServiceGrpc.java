@@ -1,4 +1,4 @@
-package user;
+package zeus_user;
 
 import static io.grpc.MethodDescriptor.generateFullMethodName;
 
@@ -6,38 +6,38 @@ import static io.grpc.MethodDescriptor.generateFullMethodName;
  */
 @javax.annotation.Generated(
     value = "by gRPC proto compiler (version 1.50.1)",
-    comments = "Source: user/zeus_user.proto")
+    comments = "Source: zeus/user/zeus_user.proto")
 @io.grpc.stub.annotations.GrpcGenerated
 public final class UserServiceGrpc {
 
   private UserServiceGrpc() {}
 
-  public static final String SERVICE_NAME = "user.UserService";
+  public static final String SERVICE_NAME = "zeus_user.UserService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<user.UserOuterClass.PasswordLoginRequest,
-      user.UserOuterClass.Info> getPasswordLoginMethod;
+  private static volatile io.grpc.MethodDescriptor<zeus_user.ZeusUserOuterClass.PasswordLoginRequest,
+      zeus_user.ZeusUserOuterClass.Info> getPasswordLoginMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "PasswordLogin",
-      requestType = user.UserOuterClass.PasswordLoginRequest.class,
-      responseType = user.UserOuterClass.Info.class,
+      requestType = zeus_user.ZeusUserOuterClass.PasswordLoginRequest.class,
+      responseType = zeus_user.ZeusUserOuterClass.Info.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<user.UserOuterClass.PasswordLoginRequest,
-      user.UserOuterClass.Info> getPasswordLoginMethod() {
-    io.grpc.MethodDescriptor<user.UserOuterClass.PasswordLoginRequest, user.UserOuterClass.Info> getPasswordLoginMethod;
+  public static io.grpc.MethodDescriptor<zeus_user.ZeusUserOuterClass.PasswordLoginRequest,
+      zeus_user.ZeusUserOuterClass.Info> getPasswordLoginMethod() {
+    io.grpc.MethodDescriptor<zeus_user.ZeusUserOuterClass.PasswordLoginRequest, zeus_user.ZeusUserOuterClass.Info> getPasswordLoginMethod;
     if ((getPasswordLoginMethod = UserServiceGrpc.getPasswordLoginMethod) == null) {
       synchronized (UserServiceGrpc.class) {
         if ((getPasswordLoginMethod = UserServiceGrpc.getPasswordLoginMethod) == null) {
           UserServiceGrpc.getPasswordLoginMethod = getPasswordLoginMethod =
-              io.grpc.MethodDescriptor.<user.UserOuterClass.PasswordLoginRequest, user.UserOuterClass.Info>newBuilder()
+              io.grpc.MethodDescriptor.<zeus_user.ZeusUserOuterClass.PasswordLoginRequest, zeus_user.ZeusUserOuterClass.Info>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "PasswordLogin"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  user.UserOuterClass.PasswordLoginRequest.getDefaultInstance()))
+                  zeus_user.ZeusUserOuterClass.PasswordLoginRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  user.UserOuterClass.Info.getDefaultInstance()))
+                  zeus_user.ZeusUserOuterClass.Info.getDefaultInstance()))
               .setSchemaDescriptor(new UserServiceMethodDescriptorSupplier("PasswordLogin"))
               .build();
         }
@@ -46,29 +46,29 @@ public final class UserServiceGrpc {
     return getPasswordLoginMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<user.UserOuterClass.OidcCallbackRequest,
-      user.UserOuterClass.Info> getOidcCallbackMethod;
+  private static volatile io.grpc.MethodDescriptor<zeus_user.ZeusUserOuterClass.OidcCallbackRequest,
+      zeus_user.ZeusUserOuterClass.Info> getOidcCallbackMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "OidcCallback",
-      requestType = user.UserOuterClass.OidcCallbackRequest.class,
-      responseType = user.UserOuterClass.Info.class,
+      requestType = zeus_user.ZeusUserOuterClass.OidcCallbackRequest.class,
+      responseType = zeus_user.ZeusUserOuterClass.Info.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<user.UserOuterClass.OidcCallbackRequest,
-      user.UserOuterClass.Info> getOidcCallbackMethod() {
-    io.grpc.MethodDescriptor<user.UserOuterClass.OidcCallbackRequest, user.UserOuterClass.Info> getOidcCallbackMethod;
+  public static io.grpc.MethodDescriptor<zeus_user.ZeusUserOuterClass.OidcCallbackRequest,
+      zeus_user.ZeusUserOuterClass.Info> getOidcCallbackMethod() {
+    io.grpc.MethodDescriptor<zeus_user.ZeusUserOuterClass.OidcCallbackRequest, zeus_user.ZeusUserOuterClass.Info> getOidcCallbackMethod;
     if ((getOidcCallbackMethod = UserServiceGrpc.getOidcCallbackMethod) == null) {
       synchronized (UserServiceGrpc.class) {
         if ((getOidcCallbackMethod = UserServiceGrpc.getOidcCallbackMethod) == null) {
           UserServiceGrpc.getOidcCallbackMethod = getOidcCallbackMethod =
-              io.grpc.MethodDescriptor.<user.UserOuterClass.OidcCallbackRequest, user.UserOuterClass.Info>newBuilder()
+              io.grpc.MethodDescriptor.<zeus_user.ZeusUserOuterClass.OidcCallbackRequest, zeus_user.ZeusUserOuterClass.Info>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "OidcCallback"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  user.UserOuterClass.OidcCallbackRequest.getDefaultInstance()))
+                  zeus_user.ZeusUserOuterClass.OidcCallbackRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  user.UserOuterClass.Info.getDefaultInstance()))
+                  zeus_user.ZeusUserOuterClass.Info.getDefaultInstance()))
               .setSchemaDescriptor(new UserServiceMethodDescriptorSupplier("OidcCallback"))
               .build();
         }
@@ -78,28 +78,28 @@ public final class UserServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      user.UserOuterClass.Info> getUserInfoMethod;
+      zeus_user.ZeusUserOuterClass.Info> getUserInfoMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "UserInfo",
       requestType = com.google.protobuf.Empty.class,
-      responseType = user.UserOuterClass.Info.class,
+      responseType = zeus_user.ZeusUserOuterClass.Info.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      user.UserOuterClass.Info> getUserInfoMethod() {
-    io.grpc.MethodDescriptor<com.google.protobuf.Empty, user.UserOuterClass.Info> getUserInfoMethod;
+      zeus_user.ZeusUserOuterClass.Info> getUserInfoMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, zeus_user.ZeusUserOuterClass.Info> getUserInfoMethod;
     if ((getUserInfoMethod = UserServiceGrpc.getUserInfoMethod) == null) {
       synchronized (UserServiceGrpc.class) {
         if ((getUserInfoMethod = UserServiceGrpc.getUserInfoMethod) == null) {
           UserServiceGrpc.getUserInfoMethod = getUserInfoMethod =
-              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, user.UserOuterClass.Info>newBuilder()
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, zeus_user.ZeusUserOuterClass.Info>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UserInfo"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  user.UserOuterClass.Info.getDefaultInstance()))
+                  zeus_user.ZeusUserOuterClass.Info.getDefaultInstance()))
               .setSchemaDescriptor(new UserServiceMethodDescriptorSupplier("UserInfo"))
               .build();
         }
@@ -161,8 +161,8 @@ public final class UserServiceGrpc {
      * 账号密码登录接口
      * </pre>
      */
-    public void passwordLogin(user.UserOuterClass.PasswordLoginRequest request,
-        io.grpc.stub.StreamObserver<user.UserOuterClass.Info> responseObserver) {
+    public void passwordLogin(zeus_user.ZeusUserOuterClass.PasswordLoginRequest request,
+        io.grpc.stub.StreamObserver<zeus_user.ZeusUserOuterClass.Info> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPasswordLoginMethod(), responseObserver);
     }
 
@@ -171,8 +171,8 @@ public final class UserServiceGrpc {
      *oidc回调接口
      * </pre>
      */
-    public void oidcCallback(user.UserOuterClass.OidcCallbackRequest request,
-        io.grpc.stub.StreamObserver<user.UserOuterClass.Info> responseObserver) {
+    public void oidcCallback(zeus_user.ZeusUserOuterClass.OidcCallbackRequest request,
+        io.grpc.stub.StreamObserver<zeus_user.ZeusUserOuterClass.Info> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getOidcCallbackMethod(), responseObserver);
     }
 
@@ -182,7 +182,7 @@ public final class UserServiceGrpc {
      * </pre>
      */
     public void userInfo(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<user.UserOuterClass.Info> responseObserver) {
+        io.grpc.stub.StreamObserver<zeus_user.ZeusUserOuterClass.Info> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUserInfoMethod(), responseObserver);
     }
 
@@ -192,22 +192,22 @@ public final class UserServiceGrpc {
             getPasswordLoginMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                user.UserOuterClass.PasswordLoginRequest,
-                user.UserOuterClass.Info>(
+                zeus_user.ZeusUserOuterClass.PasswordLoginRequest,
+                zeus_user.ZeusUserOuterClass.Info>(
                   this, METHODID_PASSWORD_LOGIN)))
           .addMethod(
             getOidcCallbackMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                user.UserOuterClass.OidcCallbackRequest,
-                user.UserOuterClass.Info>(
+                zeus_user.ZeusUserOuterClass.OidcCallbackRequest,
+                zeus_user.ZeusUserOuterClass.Info>(
                   this, METHODID_OIDC_CALLBACK)))
           .addMethod(
             getUserInfoMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 com.google.protobuf.Empty,
-                user.UserOuterClass.Info>(
+                zeus_user.ZeusUserOuterClass.Info>(
                   this, METHODID_USER_INFO)))
           .build();
     }
@@ -232,8 +232,8 @@ public final class UserServiceGrpc {
      * 账号密码登录接口
      * </pre>
      */
-    public void passwordLogin(user.UserOuterClass.PasswordLoginRequest request,
-        io.grpc.stub.StreamObserver<user.UserOuterClass.Info> responseObserver) {
+    public void passwordLogin(zeus_user.ZeusUserOuterClass.PasswordLoginRequest request,
+        io.grpc.stub.StreamObserver<zeus_user.ZeusUserOuterClass.Info> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getPasswordLoginMethod(), getCallOptions()), request, responseObserver);
     }
@@ -243,8 +243,8 @@ public final class UserServiceGrpc {
      *oidc回调接口
      * </pre>
      */
-    public void oidcCallback(user.UserOuterClass.OidcCallbackRequest request,
-        io.grpc.stub.StreamObserver<user.UserOuterClass.Info> responseObserver) {
+    public void oidcCallback(zeus_user.ZeusUserOuterClass.OidcCallbackRequest request,
+        io.grpc.stub.StreamObserver<zeus_user.ZeusUserOuterClass.Info> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getOidcCallbackMethod(), getCallOptions()), request, responseObserver);
     }
@@ -255,7 +255,7 @@ public final class UserServiceGrpc {
      * </pre>
      */
     public void userInfo(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<user.UserOuterClass.Info> responseObserver) {
+        io.grpc.stub.StreamObserver<zeus_user.ZeusUserOuterClass.Info> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUserInfoMethod(), getCallOptions()), request, responseObserver);
     }
@@ -280,7 +280,7 @@ public final class UserServiceGrpc {
      * 账号密码登录接口
      * </pre>
      */
-    public user.UserOuterClass.Info passwordLogin(user.UserOuterClass.PasswordLoginRequest request) {
+    public zeus_user.ZeusUserOuterClass.Info passwordLogin(zeus_user.ZeusUserOuterClass.PasswordLoginRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getPasswordLoginMethod(), getCallOptions(), request);
     }
@@ -290,7 +290,7 @@ public final class UserServiceGrpc {
      *oidc回调接口
      * </pre>
      */
-    public user.UserOuterClass.Info oidcCallback(user.UserOuterClass.OidcCallbackRequest request) {
+    public zeus_user.ZeusUserOuterClass.Info oidcCallback(zeus_user.ZeusUserOuterClass.OidcCallbackRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getOidcCallbackMethod(), getCallOptions(), request);
     }
@@ -300,7 +300,7 @@ public final class UserServiceGrpc {
      *获取当前登录用户详情
      * </pre>
      */
-    public user.UserOuterClass.Info userInfo(com.google.protobuf.Empty request) {
+    public zeus_user.ZeusUserOuterClass.Info userInfo(com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUserInfoMethod(), getCallOptions(), request);
     }
@@ -325,8 +325,8 @@ public final class UserServiceGrpc {
      * 账号密码登录接口
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<user.UserOuterClass.Info> passwordLogin(
-        user.UserOuterClass.PasswordLoginRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<zeus_user.ZeusUserOuterClass.Info> passwordLogin(
+        zeus_user.ZeusUserOuterClass.PasswordLoginRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getPasswordLoginMethod(), getCallOptions()), request);
     }
@@ -336,8 +336,8 @@ public final class UserServiceGrpc {
      *oidc回调接口
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<user.UserOuterClass.Info> oidcCallback(
-        user.UserOuterClass.OidcCallbackRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<zeus_user.ZeusUserOuterClass.Info> oidcCallback(
+        zeus_user.ZeusUserOuterClass.OidcCallbackRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getOidcCallbackMethod(), getCallOptions()), request);
     }
@@ -347,7 +347,7 @@ public final class UserServiceGrpc {
      *获取当前登录用户详情
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<user.UserOuterClass.Info> userInfo(
+    public com.google.common.util.concurrent.ListenableFuture<zeus_user.ZeusUserOuterClass.Info> userInfo(
         com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUserInfoMethod(), getCallOptions()), request);
@@ -376,16 +376,16 @@ public final class UserServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_PASSWORD_LOGIN:
-          serviceImpl.passwordLogin((user.UserOuterClass.PasswordLoginRequest) request,
-              (io.grpc.stub.StreamObserver<user.UserOuterClass.Info>) responseObserver);
+          serviceImpl.passwordLogin((zeus_user.ZeusUserOuterClass.PasswordLoginRequest) request,
+              (io.grpc.stub.StreamObserver<zeus_user.ZeusUserOuterClass.Info>) responseObserver);
           break;
         case METHODID_OIDC_CALLBACK:
-          serviceImpl.oidcCallback((user.UserOuterClass.OidcCallbackRequest) request,
-              (io.grpc.stub.StreamObserver<user.UserOuterClass.Info>) responseObserver);
+          serviceImpl.oidcCallback((zeus_user.ZeusUserOuterClass.OidcCallbackRequest) request,
+              (io.grpc.stub.StreamObserver<zeus_user.ZeusUserOuterClass.Info>) responseObserver);
           break;
         case METHODID_USER_INFO:
           serviceImpl.userInfo((com.google.protobuf.Empty) request,
-              (io.grpc.stub.StreamObserver<user.UserOuterClass.Info>) responseObserver);
+              (io.grpc.stub.StreamObserver<zeus_user.ZeusUserOuterClass.Info>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -409,7 +409,7 @@ public final class UserServiceGrpc {
 
     @java.lang.Override
     public com.google.protobuf.Descriptors.FileDescriptor getFileDescriptor() {
-      return user.UserOuterClass.getDescriptor();
+      return zeus_user.ZeusUserOuterClass.getDescriptor();
     }
 
     @java.lang.Override
