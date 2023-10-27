@@ -5535,9 +5535,9 @@ public final class ZeusUserOuterClass {
       "uest\032\017.zeus_user.Info\"\036\202\323\344\223\002\030\022\026/v1/user/" +
       "oidc_callback\022J\n\010UserInfo\022\026.google.proto" +
       "buf.Empty\032\017.zeus_user.Info\"\025\202\323\344\223\002\017\022\r/v1/" +
-      "user/infoBV\n\tzeus_userB\022ZeusUserOuterCla" +
-      "ssZ5gitlab.yzygs.com/physician/idl/go/ze" +
-      "us/user/zeus_userb\006proto3"
+      "user/infoBQ\n\tzeus_userB\022ZeusUserOuterCla" +
+      "ssZ0gitlab.yzygs.com/physician/idl/go/ze" +
+      "us/zeus_userb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
