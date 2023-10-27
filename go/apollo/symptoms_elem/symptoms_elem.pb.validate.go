@@ -61,6 +61,8 @@ func (m *GetSymptomsElemParam) validate(all bool) error {
 
 	// no validation rules for CardCode
 
+	// no validation rules for CardName
+
 	// no validation rules for Type
 
 	if len(errors) > 0 {
