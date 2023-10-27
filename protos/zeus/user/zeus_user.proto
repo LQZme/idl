@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package zeus_user;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/zeus_user";
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/zeus_user";
 option java_package = "zeus_user";
 option java_outer_classname = "ZeusUserOuterClass";
 import "google/protobuf/empty.proto";
