@@ -52,25 +52,25 @@ message InfraredMedicalReport{
   string doctor_id = 5;//医生id
   string doctor_name = 6;//医生姓名
   string last_update_time = 7;//最后更新时间
-  string report_recommendations = 8;//报告建议，由医生手动编辑
+  string report_recommendations = 8;//报告建议，由医生手动编辑(可以修改)
   string patient_id = 9;//患者id
   string patient_name = 10;//患者姓名
   int64 patient_age = 11;//患者年龄/岁
   int64 patient_sex = 12;//患者性别
 
   //病理生理状态检查与提示
-  repeated western_algorithm.CheckListItem check_list = 13;//检查所见
-  repeated western_algorithm.PositiveListItem positive_list = 14;//结果提示
+  repeated western_algorithm.CheckListItem check_list = 13;//检查所见(不支持修改)
+  repeated western_algorithm.PositiveListItem positive_list = 14;//结果提示(可以修改)
   repeated western_algorithm.PositiveListItem alg_positive_list = 19;//ai结果提示,不支持修改
 
   //中医脏腑经络分区温度
-  repeated infrared_v2_algorithm.HbTemps hb_temps = 15;//脏腑区域温度数组
-  repeated infrared_v2_algorithm.HbTemps ren_du_temperature = 16;//任督脉温度数据
+  repeated infrared_v2_algorithm.HbTemps hb_temps = 15;//脏腑区域温度数组(不支持修改)
+  repeated infrared_v2_algorithm.HbTemps ren_du_temperature = 16;//任督脉温度数据(不支持修改)
 
   //红外检查中医提示
-  repeated infrared_v2_algorithm.Syndrome sympton_list = 17;//证候实体
+  repeated infrared_v2_algorithm.Syndrome sympton_list = 17;//证候实体(可以修改)
   repeated infrared_v2_algorithm.Syndrome alg_sympton_list = 20;//ai证候实体,不支持修改
 
-  repeated infrared_v2_algorithm.Constitution constitution = 18;//体质信息集合
+  repeated infrared_v2_algorithm.Constitution constitution = 18;//体质信息集合(可以修改)
   repeated infrared_v2_algorithm.Constitution alg_constitution = 21;//ai体质信息集合，不支持修改
 }
