@@ -43,6 +43,7 @@ message OidcCallbackRequest{
 
 //用户信息
 message Info{
+  string user_id = 9;
   string username = 1;//用户名/登录账号
   string name = 2;//姓名
   string email = 3;//邮箱
