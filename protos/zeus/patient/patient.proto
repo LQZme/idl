@@ -100,6 +100,7 @@ message OutpatientMedicalRecord{
   string treatment = 23;//治法
   string western_diagnosis = 24;//西医诊断
   string outpatientNo = 25;//门诊流水号
+  string is_first = 28; // 诊疗标识
   repeated ChinesePrescription chinese_prescriptions = 26;//中药处方
   repeated data.medical.TMedicalRecordInspect inspects = 27;//检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
 }
@@ -155,7 +156,8 @@ message ChinesePrescription{
   string prescription_grant_doctor = 35;
   //处方备注信息
   string prescription_note = 36;
-
+  int64 daily_dosage = 38; // 每日剂数
+  int64 daily_frequency = 39; // 分几次服用
   //处方药品详情
   repeated data.medical.TMedicalRecordOutpatientChinesePrescription items = 37;
 }
