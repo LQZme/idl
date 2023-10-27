@@ -1005,40 +1005,6 @@
 				]
 			}
 		},
-		"/v1/data/infrared_check_temp_measure_mask/check/user/create": {
-			"post": {
-				"operationId": "InfraredCheckTempMeasureMaskService_Create",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/medicalcreateRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建",
-				"tags": [
-					"InfraredCheckTempMeasureMaskService"
-				]
-			}
-		},
 		"/v1/data/infrared_check_temp_measure_mask/check/{check_id}/user/{user_id}": {
 			"delete": {
 				"operationId": "InfraredCheckTempMeasureMaskService_DeleteAll",
@@ -1126,14 +1092,12 @@
 				"operationId": "InfraredCheckTempMeasureMaskService_Create",
 				"parameters": [
 					{
-						"description": "检查id",
 						"in": "path",
 						"name": "check_id",
 						"required": true,
 						"type": "string"
 					},
 					{
-						"description": "用户id",
 						"in": "path",
 						"name": "user_id",
 						"required": true,
@@ -1145,75 +1109,12 @@
 						"required": true,
 						"schema": {
 							"properties": {
-								"id": {
-									"format": "int64",
-									"type": "string"
-								},
-								"position": {
-									"title": "体位",
-									"type": "string"
-								},
-								"position_name": {
-									"title": "体位名称",
-									"type": "string"
-								},
-								"region_name": {
-									"title": "区域名称",
-									"type": "string"
-								},
-								"region_point_length": {
-									"title": "区域长度，用于方形工具",
-									"type": "string"
-								},
-								"region_point_radius": {
-									"title": "区域半径，用于圆形工具",
-									"type": "string"
-								},
-								"region_point_x": {
-									"title": "左上角区域点x坐标",
-									"type": "string"
-								},
-								"region_point_y": {
-									"title": "左上角区域点y坐标",
-									"type": "string"
-								},
-								"region_type": {
-									"format": "int64",
-									"title": "区域类型 1 点 2 方形 3 圆形",
-									"type": "string"
-								},
-								"right_region_point_x": {
-									"title": "右下角区域点x坐标",
-									"type": "string"
-								},
-								"right_region_point_y": {
-									"title": "右下角区域点y坐标",
-									"type": "string"
-								},
-								"status": {
-									"format": "int64",
-									"title": "是否隐藏 1是 2否",
-									"type": "string"
-								},
-								"temp_avg": {
-									"title": "平均温度",
-									"type": "string"
-								},
-								"temp_max": {
-									"title": "最高温度",
-									"type": "string"
-								},
-								"temp_min": {
-									"title": "最低温度",
-									"type": "string"
-								},
-								"update_time": {
-									"title": "更新时间",
-									"type": "string"
-								},
-								"user_name": {
-									"title": "用户名",
-									"type": "string"
+								"item": {
+									"items": {
+										"$ref": "#/definitions/medicalcreatePosition",
+										"type": "object"
+									},
+									"type": "array"
 								}
 							},
 							"type": "object"
@@ -1224,7 +1125,8 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medicalTemperatureMeasurementToolsItem"
+							"properties": {},
+							"type": "object"
 						}
 					},
 					"default": {
@@ -1316,12 +1218,28 @@
 						"required": true,
 						"schema": {
 							"properties": {
+								"number": {
+									"title": "数量",
+									"type": "string"
+								},
+								"point1": {
+									"title": "体位1",
+									"type": "string"
+								},
+								"point2": {
+									"title": "体位2",
+									"type": "string"
+								},
 								"position": {
 									"title": "体位",
 									"type": "string"
 								},
 								"position_name": {
 									"title": "体位名称",
+									"type": "string"
+								},
+								"position_type": {
+									"title": "体位类型",
 									"type": "string"
 								},
 								"region_name": {
@@ -1372,6 +1290,10 @@
 								},
 								"temp_min": {
 									"title": "最低温度",
+									"type": "string"
+								},
+								"type": {
+									"title": "分类",
 									"type": "string"
 								},
 								"update_time": {
@@ -7017,6 +6939,13 @@
 						"type": "string"
 					},
 					{
+						"description": "证名名称",
+						"in": "query",
+						"name": "card_name",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"description": "类型1：30病症；2：红外全身2.0",
 						"format": "int64",
 						"in": "query",
@@ -7650,9 +7579,9 @@
 					"type": "string"
 				},
 				"result_score": {
-					"format": "int64",
+					"format": "float",
 					"title": "分值",
-					"type": "string"
+					"type": "number"
 				},
 				"symptoms_explanation": {
 					"title": "病症解释",
@@ -8174,6 +8103,10 @@
 				},
 				"clinicCode": {
 					"title": "诊所code",
+					"type": "string"
+				},
+				"clinicName": {
+					"title": "机构名称",
 					"type": "string"
 				},
 				"errorMessage": {
@@ -8850,7 +8783,7 @@
 					"type": "string"
 				},
 				"positionType": {
-					"title": "体位类型 01 代表 面部前位 02 代表 面部后位 03 代表 侧面左位 04 代表 侧面右位 05 代表 举手前位 06 代表 抱头前位 07 代表 抱头左位 08 代表 抱头右位 09 代表 胸部前位 10 代表 胸部后位 11 代表 举手后位 12 代表 整体后位 13 代表 整体前位 14 代表 整体左位 15 代表 整体右位",
+					"title": "体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位",
 					"type": "string"
 				},
 				"sn": {
@@ -8901,14 +8834,14 @@
 					"type": "array"
 				},
 				"grayMax": {
-					"format": "float",
+					"format": "int32",
 					"title": "灰度最大值",
-					"type": "number"
+					"type": "integer"
 				},
 				"grayMin": {
-					"format": "float",
-					"title": "灰度最大值",
-					"type": "number"
+					"format": "int32",
+					"title": "灰度最小值",
+					"type": "integer"
 				},
 				"grayscaleUrl": {
 					"title": "灰度数组文件路径",
@@ -8945,14 +8878,34 @@
 					"title": "体位类型",
 					"type": "string"
 				},
+				"temAvg": {
+					"format": "double",
+					"title": "温度平均值",
+					"type": "number"
+				},
 				"temMax": {
-					"format": "float",
+					"format": "double",
 					"title": "温度最大值",
 					"type": "number"
 				},
 				"temMin": {
-					"format": "float",
-					"title": "温度最大值",
+					"format": "double",
+					"title": "温度最小值",
+					"type": "number"
+				},
+				"temNegDev": {
+					"format": "double",
+					"title": "温度 平均温度-最低温度",
+					"type": "number"
+				},
+				"temPosDev": {
+					"format": "double",
+					"title": "温度 最高温度-平均温度",
+					"type": "number"
+				},
+				"temRange": {
+					"format": "double",
+					"title": "温度 最高温度-最低温度",
 					"type": "number"
 				},
 				"temperatureCoefficient": {
@@ -10875,6 +10828,10 @@
 		},
 		"inspection_itemInspectionItem": {
 			"properties": {
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
 				"create_time": {
 					"title": "创建时间",
 					"type": "string"
@@ -10981,6 +10938,14 @@
 					"title": "诊所code",
 					"type": "string"
 				},
+				"clinicName": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"errorMessage": {
+					"title": "当检查状态为40报告生成失败时  显示失败原因",
+					"type": "string"
+				},
 				"gender": {
 					"format": "int64",
 					"title": "性别 1.男 2.女",
@@ -11085,7 +11050,7 @@
 				},
 				"grayMin": {
 					"format": "int32",
-					"title": "灰度最小值",
+					"title": "灰度最大值",
 					"type": "integer"
 				},
 				"grayscaleUrl": {
@@ -11123,14 +11088,34 @@
 					"title": "体位类型",
 					"type": "string"
 				},
+				"temAvg": {
+					"format": "double",
+					"title": "温度平均值",
+					"type": "number"
+				},
 				"temMax": {
-					"format": "float",
+					"format": "double",
 					"title": "温度最大值",
 					"type": "number"
 				},
 				"temMin": {
-					"format": "float",
-					"title": "温度最小值",
+					"format": "double",
+					"title": "温度最大值",
+					"type": "number"
+				},
+				"temNegDev": {
+					"format": "double",
+					"title": "温度 平均温度-最低温度",
+					"type": "number"
+				},
+				"temPosDev": {
+					"format": "double",
+					"title": "温度 最高温度-平均温度",
+					"type": "number"
+				},
+				"temRange": {
+					"format": "double",
+					"title": "温度 最高温度-最低温度",
 					"type": "number"
 				},
 				"temperatureCoefficient": {
@@ -17890,12 +17875,28 @@
 					"format": "int64",
 					"type": "string"
 				},
+				"number": {
+					"title": "数量",
+					"type": "string"
+				},
+				"point1": {
+					"title": "体位1",
+					"type": "string"
+				},
+				"point2": {
+					"title": "体位2",
+					"type": "string"
+				},
 				"position": {
 					"title": "体位",
 					"type": "string"
 				},
 				"position_name": {
 					"title": "体位名称",
+					"type": "string"
+				},
+				"position_type": {
+					"title": "体位类型",
 					"type": "string"
 				},
 				"region_name": {
@@ -17946,6 +17947,10 @@
 				},
 				"temp_min": {
 					"title": "最低温度",
+					"type": "string"
+				},
+				"type": {
+					"title": "分类",
 					"type": "string"
 				},
 				"update_time": {
@@ -21022,18 +21027,6 @@
 					"type": "string"
 				},
 				"tables": {
-					"items": {
-						"$ref": "#/definitions/medicalTemperatureMeasurementToolsItem",
-						"type": "object"
-					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"medicalcreateRequest": {
-			"properties": {
-				"items": {
 					"items": {
 						"$ref": "#/definitions/medicalTemperatureMeasurementToolsItem",
 						"type": "object"
