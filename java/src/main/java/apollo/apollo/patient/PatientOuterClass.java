@@ -5327,32 +5327,34 @@ public final class PatientOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\034apollo/patient/patient.proto\022\016apollo.p" +
-      "atient\032\033google/protobuf/empty.proto\"\311\002\n\007" +
-      "Patient\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\022\r\n\005pho" +
-      "ne\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\017\n\007id_card\030\005 \001(" +
-      "\t\022\022\n\noccupation\030\006 \001(\t\022\020\n\010province\030\013 \001(\t\022" +
-      "\014\n\004city\030\014 \001(\t\022\016\n\006county\030\r \001(\t\022\023\n\013provinc" +
-      "e_id\030\016 \001(\003\022\017\n\007city_id\030\017 \001(\003\022\021\n\tcounty_id" +
-      "\030\020 \001(\003\022\017\n\007address\030\010 \001(\t\022\020\n\010birthday\030\t \001(" +
-      "\t\022\023\n\013create_time\030\n \001(\t\022\025\n\routpatient_id\030" +
-      "\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(\t\022\022\n\npatient_i" +
-      "d\030\030 \001(\t\"\035\n\013ListRequest\022\016\n\006filter\030\001 \001(\t\"9" +
-      "\n\014ListResponse\022)\n\010patients\030\001 \003(\0132\027.apoll" +
-      "o.patient.Patient\" \n\nGetRequest\022\022\n\npatie" +
-      "nt_id\030\001 \001(\t2\327\001\n\016PatientService\022B\n\014Create" +
-      "Update\022\027.apollo.patient.Patient\032\027.apollo" +
-      ".patient.Patient\"\000\022C\n\004List\022\033.apollo.pati" +
-      "ent.ListRequest\032\034.apollo.patient.ListRes" +
-      "ponse\"\000\022<\n\003Get\022\032.apollo.patient.GetReque" +
-      "st\032\027.apollo.patient.Patient\"\000BU\n\016apollo." +
-      "patientB\021PatientOuterClassZ0gitlab.yzygs" +
-      ".com/physician/idl/go/apollo/patientb\006pr" +
-      "oto3"
+      "atient\032\033google/protobuf/empty.proto\032\034goo" +
+      "gle/api/annotations.proto\"\311\002\n\007Patient\022\n\n" +
+      "\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016" +
+      "\n\006gender\030\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022\022\n\noccup" +
+      "ation\030\006 \001(\t\022\020\n\010province\030\013 \001(\t\022\014\n\004city\030\014 " +
+      "\001(\t\022\016\n\006county\030\r \001(\t\022\023\n\013province_id\030\016 \001(\003" +
+      "\022\017\n\007city_id\030\017 \001(\003\022\021\n\tcounty_id\030\020 \001(\003\022\017\n\007" +
+      "address\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\023\n\013creat" +
+      "e_time\030\n \001(\t\022\025\n\routpatient_id\030\026 \001(\t\022\024\n\014i" +
+      "npatient_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\"\035\n" +
+      "\013ListRequest\022\016\n\006filter\030\001 \001(\t\"9\n\014ListResp" +
+      "onse\022)\n\010patients\030\001 \003(\0132\027.apollo.patient." +
+      "Patient\" \n\nGetRequest\022\022\n\npatient_id\030\001 \001(" +
+      "\t2\352\001\n\016PatientService\022B\n\014CreateUpdate\022\027.a" +
+      "pollo.patient.Patient\032\027.apollo.patient.P" +
+      "atient\"\000\022V\n\004List\022\033.apollo.patient.ListRe" +
+      "quest\032\034.apollo.patient.ListResponse\"\023\202\323\344" +
+      "\223\002\r\022\013/v1/patient\022<\n\003Get\022\032.apollo.patient" +
+      ".GetRequest\032\027.apollo.patient.Patient\"\000BU" +
+      "\n\016apollo.patientB\021PatientOuterClassZ0git" +
+      "lab.yzygs.com/physician/idl/go/apollo/pa" +
+      "tientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
+          com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_apollo_patient_Patient_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -5378,7 +5380,13 @@ public final class PatientOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_GetRequest_descriptor,
         new java.lang.String[] { "PatientId", });
+    com.google.protobuf.ExtensionRegistry registry =
+        com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.AnnotationsProto.http);
+    com.google.protobuf.Descriptors.FileDescriptor
+        .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
+    com.google.api.AnnotationsProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)
