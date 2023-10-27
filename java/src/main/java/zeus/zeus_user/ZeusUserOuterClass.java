@@ -1435,6 +1435,18 @@ public final class ZeusUserOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>string user_id = 9;</code>
+     * @return The userId.
+     */
+    java.lang.String getUserId();
+    /**
+     * <code>string user_id = 9;</code>
+     * @return The bytes for userId.
+     */
+    com.google.protobuf.ByteString
+        getUserIdBytes();
+
+    /**
      * <pre>
      *用户名/登录账号
      * </pre>
@@ -1659,6 +1671,7 @@ public final class ZeusUserOuterClass {
       super(builder);
     }
     private Info() {
+      userId_ = "";
       username_ = "";
       name_ = "";
       email_ = "";
@@ -1687,6 +1700,45 @@ public final class ZeusUserOuterClass {
       return zeus_user.ZeusUserOuterClass.internal_static_zeus_user_Info_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               zeus_user.ZeusUserOuterClass.Info.class, zeus_user.ZeusUserOuterClass.Info.Builder.class);
+    }
+
+    public static final int USER_ID_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object userId_ = "";
+    /**
+     * <code>string user_id = 9;</code>
+     * @return The userId.
+     */
+    @java.lang.Override
+    public java.lang.String getUserId() {
+      java.lang.Object ref = userId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        userId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string user_id = 9;</code>
+     * @return The bytes for userId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUserIdBytes() {
+      java.lang.Object ref = userId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        userId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int USERNAME_FIELD_NUMBER = 1;
@@ -2131,6 +2183,9 @@ public final class ZeusUserOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expiresAt_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, expiresAt_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, userId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2166,6 +2221,9 @@ public final class ZeusUserOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expiresAt_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, expiresAt_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, userId_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -2181,6 +2239,8 @@ public final class ZeusUserOuterClass {
       }
       zeus_user.ZeusUserOuterClass.Info other = (zeus_user.ZeusUserOuterClass.Info) obj;
 
+      if (!getUserId()
+          .equals(other.getUserId())) return false;
       if (!getUsername()
           .equals(other.getUsername())) return false;
       if (!getName()
@@ -2208,6 +2268,8 @@ public final class ZeusUserOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + USER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getUserId().hashCode();
       hash = (37 * hash) + USERNAME_FIELD_NUMBER;
       hash = (53 * hash) + getUsername().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
@@ -2363,6 +2425,7 @@ public final class ZeusUserOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        userId_ = "";
         username_ = "";
         name_ = "";
         email_ = "";
@@ -2373,14 +2436,14 @@ public final class ZeusUserOuterClass {
           departments_ = null;
           departmentsBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         if (rolesBuilder_ == null) {
           roles_ = java.util.Collections.emptyList();
         } else {
           roles_ = null;
           rolesBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         accessToken_ = "";
         expiresAt_ = "";
         return this;
@@ -2417,18 +2480,18 @@ public final class ZeusUserOuterClass {
 
       private void buildPartialRepeatedFields(zeus_user.ZeusUserOuterClass.Info result) {
         if (departmentsBuilder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0)) {
+          if (((bitField0_ & 0x00000020) != 0)) {
             departments_ = java.util.Collections.unmodifiableList(departments_);
-            bitField0_ = (bitField0_ & ~0x00000010);
+            bitField0_ = (bitField0_ & ~0x00000020);
           }
           result.departments_ = departments_;
         } else {
           result.departments_ = departmentsBuilder_.build();
         }
         if (rolesBuilder_ == null) {
-          if (((bitField0_ & 0x00000020) != 0)) {
+          if (((bitField0_ & 0x00000040) != 0)) {
             roles_ = java.util.Collections.unmodifiableList(roles_);
-            bitField0_ = (bitField0_ & ~0x00000020);
+            bitField0_ = (bitField0_ & ~0x00000040);
           }
           result.roles_ = roles_;
         } else {
@@ -2439,21 +2502,24 @@ public final class ZeusUserOuterClass {
       private void buildPartial0(zeus_user.ZeusUserOuterClass.Info result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.username_ = username_;
+          result.userId_ = userId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.name_ = name_;
+          result.username_ = username_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.email_ = email_;
+          result.name_ = name_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.email_ = email_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.avatar_ = avatar_;
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.accessToken_ = accessToken_;
         }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
+        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.expiresAt_ = expiresAt_;
         }
       }
@@ -2502,31 +2568,36 @@ public final class ZeusUserOuterClass {
 
       public Builder mergeFrom(zeus_user.ZeusUserOuterClass.Info other) {
         if (other == zeus_user.ZeusUserOuterClass.Info.getDefaultInstance()) return this;
+        if (!other.getUserId().isEmpty()) {
+          userId_ = other.userId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
         if (!other.getUsername().isEmpty()) {
           username_ = other.username_;
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         if (!other.getName().isEmpty()) {
           name_ = other.name_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         if (!other.getEmail().isEmpty()) {
           email_ = other.email_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         if (!other.getAvatar().isEmpty()) {
           avatar_ = other.avatar_;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         if (departmentsBuilder_ == null) {
           if (!other.departments_.isEmpty()) {
             if (departments_.isEmpty()) {
               departments_ = other.departments_;
-              bitField0_ = (bitField0_ & ~0x00000010);
+              bitField0_ = (bitField0_ & ~0x00000020);
             } else {
               ensureDepartmentsIsMutable();
               departments_.addAll(other.departments_);
@@ -2539,7 +2610,7 @@ public final class ZeusUserOuterClass {
               departmentsBuilder_.dispose();
               departmentsBuilder_ = null;
               departments_ = other.departments_;
-              bitField0_ = (bitField0_ & ~0x00000010);
+              bitField0_ = (bitField0_ & ~0x00000020);
               departmentsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getDepartmentsFieldBuilder() : null;
@@ -2552,7 +2623,7 @@ public final class ZeusUserOuterClass {
           if (!other.roles_.isEmpty()) {
             if (roles_.isEmpty()) {
               roles_ = other.roles_;
-              bitField0_ = (bitField0_ & ~0x00000020);
+              bitField0_ = (bitField0_ & ~0x00000040);
             } else {
               ensureRolesIsMutable();
               roles_.addAll(other.roles_);
@@ -2565,7 +2636,7 @@ public final class ZeusUserOuterClass {
               rolesBuilder_.dispose();
               rolesBuilder_ = null;
               roles_ = other.roles_;
-              bitField0_ = (bitField0_ & ~0x00000020);
+              bitField0_ = (bitField0_ & ~0x00000040);
               rolesBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getRolesFieldBuilder() : null;
@@ -2576,12 +2647,12 @@ public final class ZeusUserOuterClass {
         }
         if (!other.getAccessToken().isEmpty()) {
           accessToken_ = other.accessToken_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         if (!other.getExpiresAt().isEmpty()) {
           expiresAt_ = other.expiresAt_;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -2612,22 +2683,22 @@ public final class ZeusUserOuterClass {
                 break;
               case 10: {
                 username_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 10
               case 18: {
                 name_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 18
               case 26: {
                 email_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 26
               case 34: {
                 avatar_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 34
               case 42: {
@@ -2658,14 +2729,19 @@ public final class ZeusUserOuterClass {
               } // case 50
               case 58: {
                 accessToken_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 58
               case 66: {
                 expiresAt_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 66
+              case 74: {
+                userId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2682,6 +2758,78 @@ public final class ZeusUserOuterClass {
         return this;
       }
       private int bitField0_;
+
+      private java.lang.Object userId_ = "";
+      /**
+       * <code>string user_id = 9;</code>
+       * @return The userId.
+       */
+      public java.lang.String getUserId() {
+        java.lang.Object ref = userId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          userId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string user_id = 9;</code>
+       * @return The bytes for userId.
+       */
+      public com.google.protobuf.ByteString
+          getUserIdBytes() {
+        java.lang.Object ref = userId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          userId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string user_id = 9;</code>
+       * @param value The userId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        userId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string user_id = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserId() {
+        userId_ = getDefaultInstance().getUserId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string user_id = 9;</code>
+       * @param value The bytes for userId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        userId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
 
       private java.lang.Object username_ = "";
       /**
@@ -2738,7 +2886,7 @@ public final class ZeusUserOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         username_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -2752,7 +2900,7 @@ public final class ZeusUserOuterClass {
        */
       public Builder clearUsername() {
         username_ = getDefaultInstance().getUsername();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -2770,7 +2918,7 @@ public final class ZeusUserOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         username_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -2830,7 +2978,7 @@ public final class ZeusUserOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         name_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -2844,7 +2992,7 @@ public final class ZeusUserOuterClass {
        */
       public Builder clearName() {
         name_ = getDefaultInstance().getName();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -2862,7 +3010,7 @@ public final class ZeusUserOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         name_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -2922,7 +3070,7 @@ public final class ZeusUserOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         email_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -2936,7 +3084,7 @@ public final class ZeusUserOuterClass {
        */
       public Builder clearEmail() {
         email_ = getDefaultInstance().getEmail();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -2954,7 +3102,7 @@ public final class ZeusUserOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         email_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -3014,7 +3162,7 @@ public final class ZeusUserOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         avatar_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -3028,7 +3176,7 @@ public final class ZeusUserOuterClass {
        */
       public Builder clearAvatar() {
         avatar_ = getDefaultInstance().getAvatar();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
@@ -3046,7 +3194,7 @@ public final class ZeusUserOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         avatar_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -3054,9 +3202,9 @@ public final class ZeusUserOuterClass {
       private java.util.List<zeus_user.ZeusUserOuterClass.Department> departments_ =
         java.util.Collections.emptyList();
       private void ensureDepartmentsIsMutable() {
-        if (!((bitField0_ & 0x00000010) != 0)) {
+        if (!((bitField0_ & 0x00000020) != 0)) {
           departments_ = new java.util.ArrayList<zeus_user.ZeusUserOuterClass.Department>(departments_);
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000020;
          }
       }
 
@@ -3250,7 +3398,7 @@ public final class ZeusUserOuterClass {
       public Builder clearDepartments() {
         if (departmentsBuilder_ == null) {
           departments_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000010);
+          bitField0_ = (bitField0_ & ~0x00000020);
           onChanged();
         } else {
           departmentsBuilder_.clear();
@@ -3355,7 +3503,7 @@ public final class ZeusUserOuterClass {
           departmentsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               zeus_user.ZeusUserOuterClass.Department, zeus_user.ZeusUserOuterClass.Department.Builder, zeus_user.ZeusUserOuterClass.DepartmentOrBuilder>(
                   departments_,
-                  ((bitField0_ & 0x00000010) != 0),
+                  ((bitField0_ & 0x00000020) != 0),
                   getParentForChildren(),
                   isClean());
           departments_ = null;
@@ -3366,9 +3514,9 @@ public final class ZeusUserOuterClass {
       private java.util.List<zeus_user.ZeusUserOuterClass.Role> roles_ =
         java.util.Collections.emptyList();
       private void ensureRolesIsMutable() {
-        if (!((bitField0_ & 0x00000020) != 0)) {
+        if (!((bitField0_ & 0x00000040) != 0)) {
           roles_ = new java.util.ArrayList<zeus_user.ZeusUserOuterClass.Role>(roles_);
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000040;
          }
       }
 
@@ -3562,7 +3710,7 @@ public final class ZeusUserOuterClass {
       public Builder clearRoles() {
         if (rolesBuilder_ == null) {
           roles_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000020);
+          bitField0_ = (bitField0_ & ~0x00000040);
           onChanged();
         } else {
           rolesBuilder_.clear();
@@ -3667,7 +3815,7 @@ public final class ZeusUserOuterClass {
           rolesBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               zeus_user.ZeusUserOuterClass.Role, zeus_user.ZeusUserOuterClass.Role.Builder, zeus_user.ZeusUserOuterClass.RoleOrBuilder>(
                   roles_,
-                  ((bitField0_ & 0x00000020) != 0),
+                  ((bitField0_ & 0x00000040) != 0),
                   getParentForChildren(),
                   isClean());
           roles_ = null;
@@ -3730,7 +3878,7 @@ public final class ZeusUserOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         accessToken_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -3744,7 +3892,7 @@ public final class ZeusUserOuterClass {
        */
       public Builder clearAccessToken() {
         accessToken_ = getDefaultInstance().getAccessToken();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -3762,7 +3910,7 @@ public final class ZeusUserOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         accessToken_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -3822,7 +3970,7 @@ public final class ZeusUserOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         expiresAt_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -3836,7 +3984,7 @@ public final class ZeusUserOuterClass {
        */
       public Builder clearExpiresAt() {
         expiresAt_ = getDefaultInstance().getExpiresAt();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -3854,7 +4002,7 @@ public final class ZeusUserOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         expiresAt_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -5521,23 +5669,24 @@ public final class ZeusUserOuterClass {
       "annotations.proto\":\n\024PasswordLoginReques" +
       "t\022\020\n\010username\030\001 \001(\t\022\020\n\010password\030\002 \001(\t\"2\n" +
       "\023OidcCallbackRequest\022\014\n\004code\030\001 \001(\t\022\r\n\005st" +
-      "ate\030\002 \001(\t\"\273\001\n\004Info\022\020\n\010username\030\001 \001(\t\022\014\n\004" +
-      "name\030\002 \001(\t\022\r\n\005email\030\003 \001(\t\022\016\n\006avatar\030\004 \001(" +
-      "\t\022*\n\013departments\030\005 \003(\0132\025.zeus_user.Depar" +
-      "tment\022\036\n\005roles\030\006 \003(\0132\017.zeus_user.Role\022\024\n" +
-      "\014access_token\030\007 \001(\t\022\022\n\nexpires_at\030\010 \001(\t\"" +
-      "\"\n\004Role\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\"(\n\nD" +
-      "epartment\022\014\n\004name\030\002 \001(\t\022\014\n\004code\030\003 \001(\t2\241\002" +
-      "\n\013UserService\022e\n\rPasswordLogin\022\037.zeus_us" +
-      "er.PasswordLoginRequest\032\017.zeus_user.Info" +
-      "\"\"\202\323\344\223\002\034\"\027/v1/user/password_login:\001*\022_\n\014" +
-      "OidcCallback\022\036.zeus_user.OidcCallbackReq" +
-      "uest\032\017.zeus_user.Info\"\036\202\323\344\223\002\030\022\026/v1/user/" +
-      "oidc_callback\022J\n\010UserInfo\022\026.google.proto" +
-      "buf.Empty\032\017.zeus_user.Info\"\025\202\323\344\223\002\017\022\r/v1/" +
-      "user/infoBQ\n\tzeus_userB\022ZeusUserOuterCla" +
-      "ssZ0gitlab.yzygs.com/physician/idl/go/ze" +
-      "us/zeus_userb\006proto3"
+      "ate\030\002 \001(\t\"\314\001\n\004Info\022\017\n\007user_id\030\t \001(\t\022\020\n\010u" +
+      "sername\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005email\030\003 \001" +
+      "(\t\022\016\n\006avatar\030\004 \001(\t\022*\n\013departments\030\005 \003(\0132" +
+      "\025.zeus_user.Department\022\036\n\005roles\030\006 \003(\0132\017." +
+      "zeus_user.Role\022\024\n\014access_token\030\007 \001(\t\022\022\n\n" +
+      "expires_at\030\010 \001(\t\"\"\n\004Role\022\014\n\004name\030\001 \001(\t\022\014" +
+      "\n\004code\030\002 \001(\t\"(\n\nDepartment\022\014\n\004name\030\002 \001(\t" +
+      "\022\014\n\004code\030\003 \001(\t2\241\002\n\013UserService\022e\n\rPasswo" +
+      "rdLogin\022\037.zeus_user.PasswordLoginRequest" +
+      "\032\017.zeus_user.Info\"\"\202\323\344\223\002\034\"\027/v1/user/pass" +
+      "word_login:\001*\022_\n\014OidcCallback\022\036.zeus_use" +
+      "r.OidcCallbackRequest\032\017.zeus_user.Info\"\036" +
+      "\202\323\344\223\002\030\022\026/v1/user/oidc_callback\022J\n\010UserIn" +
+      "fo\022\026.google.protobuf.Empty\032\017.zeus_user.I" +
+      "nfo\"\025\202\323\344\223\002\017\022\r/v1/user/infoBV\n\tzeus_userB" +
+      "\022ZeusUserOuterClassZ5gitlab.yzygs.com/ph" +
+      "ysician/idl/go/zeus/user/zeus_userb\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -5562,7 +5711,7 @@ public final class ZeusUserOuterClass {
     internal_static_zeus_user_Info_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_user_Info_descriptor,
-        new java.lang.String[] { "Username", "Name", "Email", "Avatar", "Departments", "Roles", "AccessToken", "ExpiresAt", });
+        new java.lang.String[] { "UserId", "Username", "Name", "Email", "Avatar", "Departments", "Roles", "AccessToken", "ExpiresAt", });
     internal_static_zeus_user_Role_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_zeus_user_Role_fieldAccessorTable = new
