@@ -146,22 +146,22 @@ type InfraredMedicalReport struct {
 	DoctorId              string `protobuf:"bytes,5,opt,name=doctor_id,json=doctorId,proto3" json:"doctor_id,omitempty"`                                        //医生id
 	DoctorName            string `protobuf:"bytes,6,opt,name=doctor_name,json=doctorName,proto3" json:"doctor_name,omitempty"`                                  //医生姓名
 	LastUpdateTime        string `protobuf:"bytes,7,opt,name=last_update_time,json=lastUpdateTime,proto3" json:"last_update_time,omitempty"`                    //最后更新时间
-	ReportRecommendations string `protobuf:"bytes,8,opt,name=report_recommendations,json=reportRecommendations,proto3" json:"report_recommendations,omitempty"` //报告建议，由医生手动编辑
+	ReportRecommendations string `protobuf:"bytes,8,opt,name=report_recommendations,json=reportRecommendations,proto3" json:"report_recommendations,omitempty"` //报告建议，由医生手动编辑(可以修改)
 	PatientId             string `protobuf:"bytes,9,opt,name=patient_id,json=patientId,proto3" json:"patient_id,omitempty"`                                     //患者id
 	PatientName           string `protobuf:"bytes,10,opt,name=patient_name,json=patientName,proto3" json:"patient_name,omitempty"`                              //患者姓名
 	PatientAge            int64  `protobuf:"varint,11,opt,name=patient_age,json=patientAge,proto3" json:"patient_age,omitempty"`                                //患者年龄/岁
 	PatientSex            int64  `protobuf:"varint,12,opt,name=patient_sex,json=patientSex,proto3" json:"patient_sex,omitempty"`                                //患者性别
 	// 病理生理状态检查与提示
-	CheckList       []*western_algorithm.CheckListItem    `protobuf:"bytes,13,rep,name=check_list,json=checkList,proto3" json:"check_list,omitempty"`                     //检查所见
-	PositiveList    []*western_algorithm.PositiveListItem `protobuf:"bytes,14,rep,name=positive_list,json=positiveList,proto3" json:"positive_list,omitempty"`            //结果提示
+	CheckList       []*western_algorithm.CheckListItem    `protobuf:"bytes,13,rep,name=check_list,json=checkList,proto3" json:"check_list,omitempty"`                     //检查所见(不支持修改)
+	PositiveList    []*western_algorithm.PositiveListItem `protobuf:"bytes,14,rep,name=positive_list,json=positiveList,proto3" json:"positive_list,omitempty"`            //结果提示(可以修改)
 	AlgPositiveList []*western_algorithm.PositiveListItem `protobuf:"bytes,19,rep,name=alg_positive_list,json=algPositiveList,proto3" json:"alg_positive_list,omitempty"` //ai结果提示,不支持修改
 	// 中医脏腑经络分区温度
-	HbTemps          []*infrared_v2_algorithm.HbTemps `protobuf:"bytes,15,rep,name=hb_temps,json=hbTemps,proto3" json:"hb_temps,omitempty"`                              //脏腑区域温度数组
-	RenDuTemperature []*infrared_v2_algorithm.HbTemps `protobuf:"bytes,16,rep,name=ren_du_temperature,json=renDuTemperature,proto3" json:"ren_du_temperature,omitempty"` //任督脉温度数据
+	HbTemps          []*infrared_v2_algorithm.HbTemps `protobuf:"bytes,15,rep,name=hb_temps,json=hbTemps,proto3" json:"hb_temps,omitempty"`                              //脏腑区域温度数组(不支持修改)
+	RenDuTemperature []*infrared_v2_algorithm.HbTemps `protobuf:"bytes,16,rep,name=ren_du_temperature,json=renDuTemperature,proto3" json:"ren_du_temperature,omitempty"` //任督脉温度数据(不支持修改)
 	// 红外检查中医提示
-	SymptonList     []*infrared_v2_algorithm.Syndrome     `protobuf:"bytes,17,rep,name=sympton_list,json=symptonList,proto3" json:"sympton_list,omitempty"`             //证候实体
+	SymptonList     []*infrared_v2_algorithm.Syndrome     `protobuf:"bytes,17,rep,name=sympton_list,json=symptonList,proto3" json:"sympton_list,omitempty"`             //证候实体(可以修改)
 	AlgSymptonList  []*infrared_v2_algorithm.Syndrome     `protobuf:"bytes,20,rep,name=alg_sympton_list,json=algSymptonList,proto3" json:"alg_sympton_list,omitempty"`  //ai证候实体,不支持修改
-	Constitution    []*infrared_v2_algorithm.Constitution `protobuf:"bytes,18,rep,name=constitution,proto3" json:"constitution,omitempty"`                              //体质信息集合
+	Constitution    []*infrared_v2_algorithm.Constitution `protobuf:"bytes,18,rep,name=constitution,proto3" json:"constitution,omitempty"`                              //体质信息集合(可以修改)
 	AlgConstitution []*infrared_v2_algorithm.Constitution `protobuf:"bytes,21,rep,name=alg_constitution,json=algConstitution,proto3" json:"alg_constitution,omitempty"` //ai体质信息集合，不支持修改
 }
 
