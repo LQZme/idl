@@ -156,6 +156,10 @@
     "zeus_userInfo": {
       "type": "object",
       "properties": {
+        "user_id": {
+          "type": "string",
+          "title": "用户ID"
+        },
         "username": {
           "type": "string",
           "title": "用户名/登录账号"

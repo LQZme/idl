@@ -22571,6 +22571,10 @@
 					"title": "角色",
 					"type": "array"
 				},
+				"user_id": {
+					"title": "用户ID",
+					"type": "string"
+				},
 				"username": {
 					"title": "用户名/登录账号",
 					"type": "string"
