@@ -740,6 +740,16 @@
           "type": "string",
           "title": "处方备注信息"
         },
+        "daily_dosage": {
+          "type": "string",
+          "format": "int64",
+          "title": "每日剂数"
+        },
+        "daily_frequency": {
+          "type": "string",
+          "format": "int64",
+          "title": "分几次服用"
+        },
         "items": {
           "type": "array",
           "items": {
@@ -852,6 +862,10 @@
         "outpatientNo": {
           "type": "string",
           "title": "门诊流水号"
+        },
+        "is_first": {
+          "type": "string",
+          "title": "诊疗标识"
         },
         "chinese_prescriptions": {
           "type": "array",
