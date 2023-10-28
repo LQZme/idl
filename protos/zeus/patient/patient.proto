@@ -156,8 +156,6 @@ message ChinesePrescription{
   string prescription_grant_doctor = 35;
   //处方备注信息
   string prescription_note = 36;
-  int64 daily_dosage = 38; // 每日剂数
-  int64 daily_frequency = 39; // 分几次服用
   //处方药品详情
   repeated data.medical.TMedicalRecordOutpatientChinesePrescription items = 37;
 }
