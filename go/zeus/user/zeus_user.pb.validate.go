@@ -268,6 +268,8 @@ func (m *Info) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for UserId
+
 	// no validation rules for Username
 
 	// no validation rules for Name
