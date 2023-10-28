@@ -13044,26 +13044,6 @@ public final class PatientOuterClass {
 
     /**
      * <pre>
-     * 每日剂数
-     * </pre>
-     *
-     * <code>int64 daily_dosage = 38;</code>
-     * @return The dailyDosage.
-     */
-    long getDailyDosage();
-
-    /**
-     * <pre>
-     * 分几次服用
-     * </pre>
-     *
-     * <code>int64 daily_frequency = 39;</code>
-     * @return The dailyFrequency.
-     */
-    long getDailyFrequency();
-
-    /**
-     * <pre>
      *处方药品详情
      * </pre>
      *
@@ -14276,36 +14256,6 @@ public final class PatientOuterClass {
       }
     }
 
-    public static final int DAILY_DOSAGE_FIELD_NUMBER = 38;
-    private long dailyDosage_ = 0L;
-    /**
-     * <pre>
-     * 每日剂数
-     * </pre>
-     *
-     * <code>int64 daily_dosage = 38;</code>
-     * @return The dailyDosage.
-     */
-    @java.lang.Override
-    public long getDailyDosage() {
-      return dailyDosage_;
-    }
-
-    public static final int DAILY_FREQUENCY_FIELD_NUMBER = 39;
-    private long dailyFrequency_ = 0L;
-    /**
-     * <pre>
-     * 分几次服用
-     * </pre>
-     *
-     * <code>int64 daily_frequency = 39;</code>
-     * @return The dailyFrequency.
-     */
-    @java.lang.Override
-    public long getDailyFrequency() {
-      return dailyFrequency_;
-    }
-
     public static final int ITEMS_FIELD_NUMBER = 37;
     @SuppressWarnings("serial")
     private java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.TMedicalRecordOutpatientChinesePrescription> items_;
@@ -14459,12 +14409,6 @@ public final class PatientOuterClass {
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(37, items_.get(i));
       }
-      if (dailyDosage_ != 0L) {
-        output.writeInt64(38, dailyDosage_);
-      }
-      if (dailyFrequency_ != 0L) {
-        output.writeInt64(39, dailyFrequency_);
-      }
       getUnknownFields().writeTo(output);
     }
 
@@ -14555,14 +14499,6 @@ public final class PatientOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(37, items_.get(i));
       }
-      if (dailyDosage_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(38, dailyDosage_);
-      }
-      if (dailyFrequency_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(39, dailyFrequency_);
-      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -14628,10 +14564,6 @@ public final class PatientOuterClass {
           .equals(other.getPrescriptionGrantDoctor())) return false;
       if (!getPrescriptionNote()
           .equals(other.getPrescriptionNote())) return false;
-      if (getDailyDosage()
-          != other.getDailyDosage()) return false;
-      if (getDailyFrequency()
-          != other.getDailyFrequency()) return false;
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -14695,12 +14627,6 @@ public final class PatientOuterClass {
       hash = (53 * hash) + getPrescriptionGrantDoctor().hashCode();
       hash = (37 * hash) + PRESCRIPTION_NOTE_FIELD_NUMBER;
       hash = (53 * hash) + getPrescriptionNote().hashCode();
-      hash = (37 * hash) + DAILY_DOSAGE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getDailyDosage());
-      hash = (37 * hash) + DAILY_FREQUENCY_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getDailyFrequency());
       if (getItemsCount() > 0) {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
@@ -14861,15 +14787,13 @@ public final class PatientOuterClass {
         prescriptionCheckDoctor_ = "";
         prescriptionGrantDoctor_ = "";
         prescriptionNote_ = "";
-        dailyDosage_ = 0L;
-        dailyFrequency_ = 0L;
         if (itemsBuilder_ == null) {
           items_ = java.util.Collections.emptyList();
         } else {
           items_ = null;
           itemsBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x08000000);
+        bitField0_ = (bitField0_ & ~0x02000000);
         return this;
       }
 
@@ -14904,9 +14828,9 @@ public final class PatientOuterClass {
 
       private void buildPartialRepeatedFields(zeus.patient.PatientOuterClass.ChinesePrescription result) {
         if (itemsBuilder_ == null) {
-          if (((bitField0_ & 0x08000000) != 0)) {
+          if (((bitField0_ & 0x02000000) != 0)) {
             items_ = java.util.Collections.unmodifiableList(items_);
-            bitField0_ = (bitField0_ & ~0x08000000);
+            bitField0_ = (bitField0_ & ~0x02000000);
           }
           result.items_ = items_;
         } else {
@@ -14990,12 +14914,6 @@ public final class PatientOuterClass {
         }
         if (((from_bitField0_ & 0x01000000) != 0)) {
           result.prescriptionNote_ = prescriptionNote_;
-        }
-        if (((from_bitField0_ & 0x02000000) != 0)) {
-          result.dailyDosage_ = dailyDosage_;
-        }
-        if (((from_bitField0_ & 0x04000000) != 0)) {
-          result.dailyFrequency_ = dailyFrequency_;
         }
       }
 
@@ -15164,17 +15082,11 @@ public final class PatientOuterClass {
           bitField0_ |= 0x01000000;
           onChanged();
         }
-        if (other.getDailyDosage() != 0L) {
-          setDailyDosage(other.getDailyDosage());
-        }
-        if (other.getDailyFrequency() != 0L) {
-          setDailyFrequency(other.getDailyFrequency());
-        }
         if (itemsBuilder_ == null) {
           if (!other.items_.isEmpty()) {
             if (items_.isEmpty()) {
               items_ = other.items_;
-              bitField0_ = (bitField0_ & ~0x08000000);
+              bitField0_ = (bitField0_ & ~0x02000000);
             } else {
               ensureItemsIsMutable();
               items_.addAll(other.items_);
@@ -15187,7 +15099,7 @@ public final class PatientOuterClass {
               itemsBuilder_.dispose();
               itemsBuilder_ = null;
               items_ = other.items_;
-              bitField0_ = (bitField0_ & ~0x08000000);
+              bitField0_ = (bitField0_ & ~0x02000000);
               itemsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getItemsFieldBuilder() : null;
@@ -15360,16 +15272,6 @@ public final class PatientOuterClass {
                 }
                 break;
               } // case 298
-              case 304: {
-                dailyDosage_ = input.readInt64();
-                bitField0_ |= 0x02000000;
-                break;
-              } // case 304
-              case 312: {
-                dailyFrequency_ = input.readInt64();
-                bitField0_ |= 0x04000000;
-                break;
-              } // case 312
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -17591,100 +17493,12 @@ public final class PatientOuterClass {
         return this;
       }
 
-      private long dailyDosage_ ;
-      /**
-       * <pre>
-       * 每日剂数
-       * </pre>
-       *
-       * <code>int64 daily_dosage = 38;</code>
-       * @return The dailyDosage.
-       */
-      @java.lang.Override
-      public long getDailyDosage() {
-        return dailyDosage_;
-      }
-      /**
-       * <pre>
-       * 每日剂数
-       * </pre>
-       *
-       * <code>int64 daily_dosage = 38;</code>
-       * @param value The dailyDosage to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDailyDosage(long value) {
-
-        dailyDosage_ = value;
-        bitField0_ |= 0x02000000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 每日剂数
-       * </pre>
-       *
-       * <code>int64 daily_dosage = 38;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDailyDosage() {
-        bitField0_ = (bitField0_ & ~0x02000000);
-        dailyDosage_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private long dailyFrequency_ ;
-      /**
-       * <pre>
-       * 分几次服用
-       * </pre>
-       *
-       * <code>int64 daily_frequency = 39;</code>
-       * @return The dailyFrequency.
-       */
-      @java.lang.Override
-      public long getDailyFrequency() {
-        return dailyFrequency_;
-      }
-      /**
-       * <pre>
-       * 分几次服用
-       * </pre>
-       *
-       * <code>int64 daily_frequency = 39;</code>
-       * @param value The dailyFrequency to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDailyFrequency(long value) {
-
-        dailyFrequency_ = value;
-        bitField0_ |= 0x04000000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 分几次服用
-       * </pre>
-       *
-       * <code>int64 daily_frequency = 39;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDailyFrequency() {
-        bitField0_ = (bitField0_ & ~0x04000000);
-        dailyFrequency_ = 0L;
-        onChanged();
-        return this;
-      }
-
       private java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.TMedicalRecordOutpatientChinesePrescription> items_ =
         java.util.Collections.emptyList();
       private void ensureItemsIsMutable() {
-        if (!((bitField0_ & 0x08000000) != 0)) {
+        if (!((bitField0_ & 0x02000000) != 0)) {
           items_ = new java.util.ArrayList<data.medical.MedicalRecordOutpatientChinesePrescription.TMedicalRecordOutpatientChinesePrescription>(items_);
-          bitField0_ |= 0x08000000;
+          bitField0_ |= 0x02000000;
          }
       }
 
@@ -17878,7 +17692,7 @@ public final class PatientOuterClass {
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
           items_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x08000000);
+          bitField0_ = (bitField0_ & ~0x02000000);
           onChanged();
         } else {
           itemsBuilder_.clear();
@@ -17983,7 +17797,7 @@ public final class PatientOuterClass {
           itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               data.medical.MedicalRecordOutpatientChinesePrescription.TMedicalRecordOutpatientChinesePrescription, data.medical.MedicalRecordOutpatientChinesePrescription.TMedicalRecordOutpatientChinesePrescription.Builder, data.medical.MedicalRecordOutpatientChinesePrescription.TMedicalRecordOutpatientChinesePrescriptionOrBuilder>(
                   items_,
-                  ((bitField0_ & 0x08000000) != 0),
+                  ((bitField0_ & 0x02000000) != 0),
                   getParentForChildren(),
                   isClean());
           items_ = null;
@@ -18143,7 +17957,7 @@ public final class PatientOuterClass {
       "\022\020\n\010is_first\030\034 \001(\t\022@\n\025chinese_prescripti" +
       "ons\030\032 \003(\0132!.zeus.patient.ChinesePrescrip" +
       "tion\0225\n\010inspects\030\033 \003(\0132#.data.medical.TM" +
-      "edicalRecordInspect\"\316\006\n\023ChinesePrescript" +
+      "edicalRecordInspect\"\237\006\n\023ChinesePrescript" +
       "ion\022\024\n\014outpatientNo\030\001 \001(\t\022!\n\031medical_org" +
       "anization_code\030\002 \001(\t\022\031\n\021outpatient_numbe" +
       "r\030\003 \001(\t\022\033\n\023prescription_number\030\004 \001(\t\022\031\n\021" +
@@ -18161,25 +17975,24 @@ public final class PatientOuterClass {
       "_doctor\030  \001(\t\022#\n\033prescription_formula_do" +
       "ctor\030! \001(\t\022!\n\031prescription_check_doctor\030" +
       "\" \001(\t\022!\n\031prescription_grant_doctor\030# \001(\t" +
-      "\022\031\n\021prescription_note\030$ \001(\t\022\024\n\014daily_dos" +
-      "age\030& \001(\003\022\027\n\017daily_frequency\030\' \001(\003\022H\n\005it" +
-      "ems\030% \003(\01329.data.medical.TMedicalRecordO" +
-      "utpatientChinesePrescription2\370\003\n\016Patient" +
-      "Service\022l\n\013PatientList\022 .zeus.patient.Pa" +
-      "tientListRequest\032!.zeus.patient.PatientL" +
-      "istResponse\"\030\202\323\344\223\002\022\022\020/v1/patient/list\022\266\001" +
-      "\n\033OutpatientMedicalRecordList\0220.zeus.pat" +
-      "ient.OutpatientMedicalRecordListRequest\032" +
-      "1.zeus.patient.OutpatientMedicalRecordLi" +
-      "stResponse\"2\202\323\344\223\002,\022*/v1/outpatient/medic" +
-      "al_record/{patient_id}\022\276\001\n\033OutpatientMed" +
-      "icalRecordInfo\0220.zeus.patient.Outpatient" +
-      "MedicalRecordInfoRequest\032%.zeus.patient." +
-      "OutpatientMedicalRecord\"F\202\323\344\223\002@\022>/v1/out" +
-      "patient/medical_record/{patient_id}/{med" +
-      "ical_record_id}BQ\n\014zeus.patientB\021Patient" +
-      "OuterClassZ.gitlab.yzygs.com/physician/i" +
-      "dl/go/zeus/patientb\006proto3"
+      "\022\031\n\021prescription_note\030$ \001(\t\022H\n\005items\030% \003" +
+      "(\01329.data.medical.TMedicalRecordOutpatie" +
+      "ntChinesePrescription2\370\003\n\016PatientService" +
+      "\022l\n\013PatientList\022 .zeus.patient.PatientLi" +
+      "stRequest\032!.zeus.patient.PatientListResp" +
+      "onse\"\030\202\323\344\223\002\022\022\020/v1/patient/list\022\266\001\n\033Outpa" +
+      "tientMedicalRecordList\0220.zeus.patient.Ou" +
+      "tpatientMedicalRecordListRequest\0321.zeus." +
+      "patient.OutpatientMedicalRecordListRespo" +
+      "nse\"2\202\323\344\223\002,\022*/v1/outpatient/medical_reco" +
+      "rd/{patient_id}\022\276\001\n\033OutpatientMedicalRec" +
+      "ordInfo\0220.zeus.patient.OutpatientMedical" +
+      "RecordInfoRequest\032%.zeus.patient.Outpati" +
+      "entMedicalRecord\"F\202\323\344\223\002@\022>/v1/outpatient" +
+      "/medical_record/{patient_id}/{medical_re" +
+      "cord_id}BQ\n\014zeus.patientB\021PatientOuterCl" +
+      "assZ.gitlab.yzygs.com/physician/idl/go/z" +
+      "eus/patientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -18235,7 +18048,7 @@ public final class PatientOuterClass {
     internal_static_zeus_patient_ChinesePrescription_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_ChinesePrescription_descriptor,
-        new java.lang.String[] { "OutpatientNo", "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "TmcDiseaseCode", "TmcSymptomsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "DailyDosage", "DailyFrequency", "Items", });
+        new java.lang.String[] { "OutpatientNo", "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "TmcDiseaseCode", "TmcSymptomsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "Items", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

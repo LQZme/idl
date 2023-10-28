@@ -21375,16 +21375,6 @@
 					"title": "年龄(岁)",
 					"type": "string"
 				},
-				"daily_dosage": {
-					"format": "int64",
-					"title": "每日剂数",
-					"type": "string"
-				},
-				"daily_frequency": {
-					"format": "int64",
-					"title": "分几次服用",
-					"type": "string"
-				},
 				"items": {
 					"items": {
 						"$ref": "#/definitions/medicalTMedicalRecordOutpatientChinesePrescription",

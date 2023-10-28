@@ -1058,10 +1058,6 @@ func (m *ChinesePrescription) validate(all bool) error {
 
 	// no validation rules for PrescriptionNote
 
-	// no validation rules for DailyDosage
-
-	// no validation rules for DailyFrequency
-
 	for idx, item := range m.GetItems() {
 		_, _ = idx, item
 
