@@ -6276,6 +6276,38 @@
 				]
 			}
 		},
+		"/v1/patient": {
+			"get": {
+				"operationId": "PatientService_List",
+				"parameters": [
+					{
+						"description": "搜索条件，姓名/手机号",
+						"in": "query",
+						"name": "filter",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/patientListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "患者列表",
+				"tags": [
+					"PatientService"
+				]
+			}
+		},
 		"/v1/patient/image/info": {
 			"post": {
 				"operationId": "PatientImageService_CreateTPatientImage",
@@ -21452,6 +21484,19 @@
 			},
 			"type": "object"
 		},
+		"patientListResponse": {
+			"properties": {
+				"patients": {
+					"items": {
+						"$ref": "#/definitions/patientPatient",
+						"type": "object"
+					},
+					"title": "患者列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"patientOutpatientMedicalRecord": {
 			"properties": {
 				"age": {
@@ -21493,6 +21538,10 @@
 					},
 					"title": "检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等",
 					"type": "array"
+				},
+				"is_first": {
+					"title": "诊疗标识",
+					"type": "string"
 				},
 				"medical_record_id": {
 					"title": "病历id",

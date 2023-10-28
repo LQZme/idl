@@ -6900,6 +6900,26 @@ public final class PatientOuterClass {
 
     /**
      * <pre>
+     * 诊疗标识
+     * </pre>
+     *
+     * <code>string is_first = 28;</code>
+     * @return The isFirst.
+     */
+    java.lang.String getIsFirst();
+    /**
+     * <pre>
+     * 诊疗标识
+     * </pre>
+     *
+     * <code>string is_first = 28;</code>
+     * @return The bytes for isFirst.
+     */
+    com.google.protobuf.ByteString
+        getIsFirstBytes();
+
+    /**
+     * <pre>
      *中药处方
      * </pre>
      *
@@ -7024,6 +7044,7 @@ public final class PatientOuterClass {
       treatment_ = "";
       westernDiagnosis_ = "";
       outpatientNo_ = "";
+      isFirst_ = "";
       chinesePrescriptions_ = java.util.Collections.emptyList();
       inspects_ = java.util.Collections.emptyList();
     }
@@ -8223,6 +8244,53 @@ public final class PatientOuterClass {
       }
     }
 
+    public static final int IS_FIRST_FIELD_NUMBER = 28;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object isFirst_ = "";
+    /**
+     * <pre>
+     * 诊疗标识
+     * </pre>
+     *
+     * <code>string is_first = 28;</code>
+     * @return The isFirst.
+     */
+    @java.lang.Override
+    public java.lang.String getIsFirst() {
+      java.lang.Object ref = isFirst_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        isFirst_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 诊疗标识
+     * </pre>
+     *
+     * <code>string is_first = 28;</code>
+     * @return The bytes for isFirst.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getIsFirstBytes() {
+      java.lang.Object ref = isFirst_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        isFirst_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     public static final int CHINESE_PRESCRIPTIONS_FIELD_NUMBER = 26;
     @SuppressWarnings("serial")
     private java.util.List<zeus.patient.PatientOuterClass.ChinesePrescription> chinesePrescriptions_;
@@ -8440,6 +8508,9 @@ public final class PatientOuterClass {
       for (int i = 0; i < inspects_.size(); i++) {
         output.writeMessage(27, inspects_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(isFirst_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 28, isFirst_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -8532,6 +8603,9 @@ public final class PatientOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(27, inspects_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(isFirst_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(28, isFirst_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -8597,6 +8671,8 @@ public final class PatientOuterClass {
           .equals(other.getWesternDiagnosis())) return false;
       if (!getOutpatientNo()
           .equals(other.getOutpatientNo())) return false;
+      if (!getIsFirst()
+          .equals(other.getIsFirst())) return false;
       if (!getChinesePrescriptionsList()
           .equals(other.getChinesePrescriptionsList())) return false;
       if (!getInspectsList()
@@ -8662,6 +8738,8 @@ public final class PatientOuterClass {
       hash = (53 * hash) + getWesternDiagnosis().hashCode();
       hash = (37 * hash) + OUTPATIENTNO_FIELD_NUMBER;
       hash = (53 * hash) + getOutpatientNo().hashCode();
+      hash = (37 * hash) + IS_FIRST_FIELD_NUMBER;
+      hash = (53 * hash) + getIsFirst().hashCode();
       if (getChinesePrescriptionsCount() > 0) {
         hash = (37 * hash) + CHINESE_PRESCRIPTIONS_FIELD_NUMBER;
         hash = (53 * hash) + getChinesePrescriptionsList().hashCode();
@@ -8826,20 +8904,21 @@ public final class PatientOuterClass {
         treatment_ = "";
         westernDiagnosis_ = "";
         outpatientNo_ = "";
+        isFirst_ = "";
         if (chinesePrescriptionsBuilder_ == null) {
           chinesePrescriptions_ = java.util.Collections.emptyList();
         } else {
           chinesePrescriptions_ = null;
           chinesePrescriptionsBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x02000000);
+        bitField0_ = (bitField0_ & ~0x04000000);
         if (inspectsBuilder_ == null) {
           inspects_ = java.util.Collections.emptyList();
         } else {
           inspects_ = null;
           inspectsBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x04000000);
+        bitField0_ = (bitField0_ & ~0x08000000);
         return this;
       }
 
@@ -8874,18 +8953,18 @@ public final class PatientOuterClass {
 
       private void buildPartialRepeatedFields(zeus.patient.PatientOuterClass.OutpatientMedicalRecord result) {
         if (chinesePrescriptionsBuilder_ == null) {
-          if (((bitField0_ & 0x02000000) != 0)) {
+          if (((bitField0_ & 0x04000000) != 0)) {
             chinesePrescriptions_ = java.util.Collections.unmodifiableList(chinesePrescriptions_);
-            bitField0_ = (bitField0_ & ~0x02000000);
+            bitField0_ = (bitField0_ & ~0x04000000);
           }
           result.chinesePrescriptions_ = chinesePrescriptions_;
         } else {
           result.chinesePrescriptions_ = chinesePrescriptionsBuilder_.build();
         }
         if (inspectsBuilder_ == null) {
-          if (((bitField0_ & 0x04000000) != 0)) {
+          if (((bitField0_ & 0x08000000) != 0)) {
             inspects_ = java.util.Collections.unmodifiableList(inspects_);
-            bitField0_ = (bitField0_ & ~0x04000000);
+            bitField0_ = (bitField0_ & ~0x08000000);
           }
           result.inspects_ = inspects_;
         } else {
@@ -8969,6 +9048,9 @@ public final class PatientOuterClass {
         }
         if (((from_bitField0_ & 0x01000000) != 0)) {
           result.outpatientNo_ = outpatientNo_;
+        }
+        if (((from_bitField0_ & 0x02000000) != 0)) {
+          result.isFirst_ = isFirst_;
         }
       }
 
@@ -9141,11 +9223,16 @@ public final class PatientOuterClass {
           bitField0_ |= 0x01000000;
           onChanged();
         }
+        if (!other.getIsFirst().isEmpty()) {
+          isFirst_ = other.isFirst_;
+          bitField0_ |= 0x02000000;
+          onChanged();
+        }
         if (chinesePrescriptionsBuilder_ == null) {
           if (!other.chinesePrescriptions_.isEmpty()) {
             if (chinesePrescriptions_.isEmpty()) {
               chinesePrescriptions_ = other.chinesePrescriptions_;
-              bitField0_ = (bitField0_ & ~0x02000000);
+              bitField0_ = (bitField0_ & ~0x04000000);
             } else {
               ensureChinesePrescriptionsIsMutable();
               chinesePrescriptions_.addAll(other.chinesePrescriptions_);
@@ -9158,7 +9245,7 @@ public final class PatientOuterClass {
               chinesePrescriptionsBuilder_.dispose();
               chinesePrescriptionsBuilder_ = null;
               chinesePrescriptions_ = other.chinesePrescriptions_;
-              bitField0_ = (bitField0_ & ~0x02000000);
+              bitField0_ = (bitField0_ & ~0x04000000);
               chinesePrescriptionsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getChinesePrescriptionsFieldBuilder() : null;
@@ -9171,7 +9258,7 @@ public final class PatientOuterClass {
           if (!other.inspects_.isEmpty()) {
             if (inspects_.isEmpty()) {
               inspects_ = other.inspects_;
-              bitField0_ = (bitField0_ & ~0x04000000);
+              bitField0_ = (bitField0_ & ~0x08000000);
             } else {
               ensureInspectsIsMutable();
               inspects_.addAll(other.inspects_);
@@ -9184,7 +9271,7 @@ public final class PatientOuterClass {
               inspectsBuilder_.dispose();
               inspectsBuilder_ = null;
               inspects_ = other.inspects_;
-              bitField0_ = (bitField0_ & ~0x04000000);
+              bitField0_ = (bitField0_ & ~0x08000000);
               inspectsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getInspectsFieldBuilder() : null;
@@ -9370,6 +9457,11 @@ public final class PatientOuterClass {
                 }
                 break;
               } // case 218
+              case 226: {
+                isFirst_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x02000000;
+                break;
+              } // case 226
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11687,12 +11779,104 @@ public final class PatientOuterClass {
         return this;
       }
 
+      private java.lang.Object isFirst_ = "";
+      /**
+       * <pre>
+       * 诊疗标识
+       * </pre>
+       *
+       * <code>string is_first = 28;</code>
+       * @return The isFirst.
+       */
+      public java.lang.String getIsFirst() {
+        java.lang.Object ref = isFirst_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          isFirst_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 诊疗标识
+       * </pre>
+       *
+       * <code>string is_first = 28;</code>
+       * @return The bytes for isFirst.
+       */
+      public com.google.protobuf.ByteString
+          getIsFirstBytes() {
+        java.lang.Object ref = isFirst_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          isFirst_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 诊疗标识
+       * </pre>
+       *
+       * <code>string is_first = 28;</code>
+       * @param value The isFirst to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsFirst(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        isFirst_ = value;
+        bitField0_ |= 0x02000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 诊疗标识
+       * </pre>
+       *
+       * <code>string is_first = 28;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsFirst() {
+        isFirst_ = getDefaultInstance().getIsFirst();
+        bitField0_ = (bitField0_ & ~0x02000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 诊疗标识
+       * </pre>
+       *
+       * <code>string is_first = 28;</code>
+       * @param value The bytes for isFirst to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsFirstBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        isFirst_ = value;
+        bitField0_ |= 0x02000000;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<zeus.patient.PatientOuterClass.ChinesePrescription> chinesePrescriptions_ =
         java.util.Collections.emptyList();
       private void ensureChinesePrescriptionsIsMutable() {
-        if (!((bitField0_ & 0x02000000) != 0)) {
+        if (!((bitField0_ & 0x04000000) != 0)) {
           chinesePrescriptions_ = new java.util.ArrayList<zeus.patient.PatientOuterClass.ChinesePrescription>(chinesePrescriptions_);
-          bitField0_ |= 0x02000000;
+          bitField0_ |= 0x04000000;
          }
       }
 
@@ -11886,7 +12070,7 @@ public final class PatientOuterClass {
       public Builder clearChinesePrescriptions() {
         if (chinesePrescriptionsBuilder_ == null) {
           chinesePrescriptions_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x02000000);
+          bitField0_ = (bitField0_ & ~0x04000000);
           onChanged();
         } else {
           chinesePrescriptionsBuilder_.clear();
@@ -11991,7 +12175,7 @@ public final class PatientOuterClass {
           chinesePrescriptionsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               zeus.patient.PatientOuterClass.ChinesePrescription, zeus.patient.PatientOuterClass.ChinesePrescription.Builder, zeus.patient.PatientOuterClass.ChinesePrescriptionOrBuilder>(
                   chinesePrescriptions_,
-                  ((bitField0_ & 0x02000000) != 0),
+                  ((bitField0_ & 0x04000000) != 0),
                   getParentForChildren(),
                   isClean());
           chinesePrescriptions_ = null;
@@ -12002,9 +12186,9 @@ public final class PatientOuterClass {
       private java.util.List<data.medical.MedicalRecordInspect.TMedicalRecordInspect> inspects_ =
         java.util.Collections.emptyList();
       private void ensureInspectsIsMutable() {
-        if (!((bitField0_ & 0x04000000) != 0)) {
+        if (!((bitField0_ & 0x08000000) != 0)) {
           inspects_ = new java.util.ArrayList<data.medical.MedicalRecordInspect.TMedicalRecordInspect>(inspects_);
-          bitField0_ |= 0x04000000;
+          bitField0_ |= 0x08000000;
          }
       }
 
@@ -12198,7 +12382,7 @@ public final class PatientOuterClass {
       public Builder clearInspects() {
         if (inspectsBuilder_ == null) {
           inspects_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x04000000);
+          bitField0_ = (bitField0_ & ~0x08000000);
           onChanged();
         } else {
           inspectsBuilder_.clear();
@@ -12303,7 +12487,7 @@ public final class PatientOuterClass {
           inspectsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder>(
                   inspects_,
-                  ((bitField0_ & 0x04000000) != 0),
+                  ((bitField0_ & 0x08000000) != 0),
                   getParentForChildren(),
                   isClean());
           inspects_ = null;
@@ -17753,7 +17937,7 @@ public final class PatientOuterClass {
       "\0132%.zeus.patient.OutpatientMedicalRecord" +
       "\022\r\n\005total\030\002 \001(\003\"S\n\"OutpatientMedicalReco" +
       "rdInfoRequest\022\022\n\npatient_id\030\001 \001(\t\022\031\n\021med" +
-      "ical_record_id\030\002 \001(\003\"\212\006\n\027OutpatientMedic" +
+      "ical_record_id\030\002 \001(\003\"\234\006\n\027OutpatientMedic" +
       "alRecord\022\031\n\021medical_record_id\030\001 \001(\t\022\022\n\np" +
       "atient_id\030\002 \001(\t\022\025\n\routpatient_id\030\003 \001(\t\022\014" +
       "\n\004name\030\004 \001(\t\022\013\n\003age\030\005 \001(\t\022\013\n\003sex\030\006 \001(\t\022\020" +
@@ -17770,45 +17954,45 @@ public final class PatientOuterClass {
       "(\t\022\031\n\021chinese_diagnosis\030\025 \001(\t\022\025\n\rsyndrom" +
       "e_type\030\026 \001(\t\022\021\n\ttreatment\030\027 \001(\t\022\031\n\021weste" +
       "rn_diagnosis\030\030 \001(\t\022\024\n\014outpatientNo\030\031 \001(\t" +
-      "\022@\n\025chinese_prescriptions\030\032 \003(\0132!.zeus.p" +
-      "atient.ChinesePrescription\0225\n\010inspects\030\033" +
-      " \003(\0132#.data.medical.TMedicalRecordInspec" +
-      "t\"\237\006\n\023ChinesePrescription\022\024\n\014outpatientN" +
-      "o\030\001 \001(\t\022!\n\031medical_organization_code\030\002 \001" +
-      "(\t\022\031\n\021outpatient_number\030\003 \001(\t\022\033\n\023prescri" +
-      "ption_number\030\004 \001(\t\022\031\n\021prescription_type\030" +
-      "\005 \001(\t\022 \n\030prescription_create_date\030\006 \001(\t\022" +
-      "\031\n\021prescription_days\030\007 \001(\005\022$\n\034prescripti" +
-      "on_department_name\030\010 \001(\t\022\"\n\032prescription" +
-      "_department_id\030\t \001(\005\022\024\n\014patient_name\030\n \001" +
-      "(\t\022\022\n\npatient_id\030\013 \001(\t\022\013\n\003sex\030\014 \001(\t\022\020\n\010a" +
-      "ge_year\030\r \001(\t\022\027\n\017tmcDisease_code\030\020 \001(\t\022\030" +
-      "\n\020tmcSymptoms_code\030\021 \001(\t\022\033\n\023tmc_decoctio" +
-      "n_count\030\033 \001(\t\022\034\n\024tmc_decoction_method\030\034 " +
-      "\001(\t\022\026\n\016tmc_use_method\030\035 \001(\t\022\016\n\006method\030\036 " +
-      "\001(\t\022!\n\031prescription_drugs_doctor\030\037 \001(\t\022#" +
-      "\n\033prescription_examine_doctor\030  \001(\t\022#\n\033p" +
-      "rescription_formula_doctor\030! \001(\t\022!\n\031pres" +
-      "cription_check_doctor\030\" \001(\t\022!\n\031prescript" +
-      "ion_grant_doctor\030# \001(\t\022\031\n\021prescription_n" +
-      "ote\030$ \001(\t\022H\n\005items\030% \003(\01329.data.medical." +
-      "TMedicalRecordOutpatientChinesePrescript" +
-      "ion2\370\003\n\016PatientService\022l\n\013PatientList\022 ." +
-      "zeus.patient.PatientListRequest\032!.zeus.p" +
-      "atient.PatientListResponse\"\030\202\323\344\223\002\022\022\020/v1/" +
-      "patient/list\022\266\001\n\033OutpatientMedicalRecord" +
-      "List\0220.zeus.patient.OutpatientMedicalRec" +
-      "ordListRequest\0321.zeus.patient.Outpatient" +
-      "MedicalRecordListResponse\"2\202\323\344\223\002,\022*/v1/o" +
-      "utpatient/medical_record/{patient_id}\022\276\001" +
-      "\n\033OutpatientMedicalRecordInfo\0220.zeus.pat" +
-      "ient.OutpatientMedicalRecordInfoRequest\032" +
-      "%.zeus.patient.OutpatientMedicalRecord\"F" +
-      "\202\323\344\223\002@\022>/v1/outpatient/medical_record/{p" +
-      "atient_id}/{medical_record_id}BQ\n\014zeus.p" +
-      "atientB\021PatientOuterClassZ.gitlab.yzygs." +
-      "com/physician/idl/go/zeus/patientb\006proto" +
-      "3"
+      "\022\020\n\010is_first\030\034 \001(\t\022@\n\025chinese_prescripti" +
+      "ons\030\032 \003(\0132!.zeus.patient.ChinesePrescrip" +
+      "tion\0225\n\010inspects\030\033 \003(\0132#.data.medical.TM" +
+      "edicalRecordInspect\"\237\006\n\023ChinesePrescript" +
+      "ion\022\024\n\014outpatientNo\030\001 \001(\t\022!\n\031medical_org" +
+      "anization_code\030\002 \001(\t\022\031\n\021outpatient_numbe" +
+      "r\030\003 \001(\t\022\033\n\023prescription_number\030\004 \001(\t\022\031\n\021" +
+      "prescription_type\030\005 \001(\t\022 \n\030prescription_" +
+      "create_date\030\006 \001(\t\022\031\n\021prescription_days\030\007" +
+      " \001(\005\022$\n\034prescription_department_name\030\010 \001" +
+      "(\t\022\"\n\032prescription_department_id\030\t \001(\005\022\024" +
+      "\n\014patient_name\030\n \001(\t\022\022\n\npatient_id\030\013 \001(\t" +
+      "\022\013\n\003sex\030\014 \001(\t\022\020\n\010age_year\030\r \001(\t\022\027\n\017tmcDi" +
+      "sease_code\030\020 \001(\t\022\030\n\020tmcSymptoms_code\030\021 \001" +
+      "(\t\022\033\n\023tmc_decoction_count\030\033 \001(\t\022\034\n\024tmc_d" +
+      "ecoction_method\030\034 \001(\t\022\026\n\016tmc_use_method\030" +
+      "\035 \001(\t\022\016\n\006method\030\036 \001(\t\022!\n\031prescription_dr" +
+      "ugs_doctor\030\037 \001(\t\022#\n\033prescription_examine" +
+      "_doctor\030  \001(\t\022#\n\033prescription_formula_do" +
+      "ctor\030! \001(\t\022!\n\031prescription_check_doctor\030" +
+      "\" \001(\t\022!\n\031prescription_grant_doctor\030# \001(\t" +
+      "\022\031\n\021prescription_note\030$ \001(\t\022H\n\005items\030% \003" +
+      "(\01329.data.medical.TMedicalRecordOutpatie" +
+      "ntChinesePrescription2\370\003\n\016PatientService" +
+      "\022l\n\013PatientList\022 .zeus.patient.PatientLi" +
+      "stRequest\032!.zeus.patient.PatientListResp" +
+      "onse\"\030\202\323\344\223\002\022\022\020/v1/patient/list\022\266\001\n\033Outpa" +
+      "tientMedicalRecordList\0220.zeus.patient.Ou" +
+      "tpatientMedicalRecordListRequest\0321.zeus." +
+      "patient.OutpatientMedicalRecordListRespo" +
+      "nse\"2\202\323\344\223\002,\022*/v1/outpatient/medical_reco" +
+      "rd/{patient_id}\022\276\001\n\033OutpatientMedicalRec" +
+      "ordInfo\0220.zeus.patient.OutpatientMedical" +
+      "RecordInfoRequest\032%.zeus.patient.Outpati" +
+      "entMedicalRecord\"F\202\323\344\223\002@\022>/v1/outpatient" +
+      "/medical_record/{patient_id}/{medical_re" +
+      "cord_id}BQ\n\014zeus.patientB\021PatientOuterCl" +
+      "assZ.gitlab.yzygs.com/physician/idl/go/z" +
+      "eus/patientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -17858,7 +18042,7 @@ public final class PatientOuterClass {
     internal_static_zeus_patient_OutpatientMedicalRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_OutpatientMedicalRecord_descriptor,
-        new java.lang.String[] { "MedicalRecordId", "PatientId", "OutpatientId", "Name", "Age", "Sex", "Birthday", "VisitingInstitutionName", "VisitingInstitutionCode", "VisitingDepartmentName", "VisitingDepartmentCode", "VisitingDoctorName", "VisitingDoctorCode", "VisitingTime", "ChiefComplaint", "PresentIllnessHistory", "PastHistory", "PhysicalExamination", "AuxiliaryExamination", "FourDiagnosis", "ChineseDiagnosis", "SyndromeType", "Treatment", "WesternDiagnosis", "OutpatientNo", "ChinesePrescriptions", "Inspects", });
+        new java.lang.String[] { "MedicalRecordId", "PatientId", "OutpatientId", "Name", "Age", "Sex", "Birthday", "VisitingInstitutionName", "VisitingInstitutionCode", "VisitingDepartmentName", "VisitingDepartmentCode", "VisitingDoctorName", "VisitingDoctorCode", "VisitingTime", "ChiefComplaint", "PresentIllnessHistory", "PastHistory", "PhysicalExamination", "AuxiliaryExamination", "FourDiagnosis", "ChineseDiagnosis", "SyndromeType", "Treatment", "WesternDiagnosis", "OutpatientNo", "IsFirst", "ChinesePrescriptions", "Inspects", });
     internal_static_zeus_patient_ChinesePrescription_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_zeus_patient_ChinesePrescription_fieldAccessorTable = new

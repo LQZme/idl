@@ -836,6 +836,8 @@ func (m *OutpatientMedicalRecord) validate(all bool) error {
 
 	// no validation rules for OutpatientNo
 
+	// no validation rules for IsFirst
+
 	for idx, item := range m.GetChinesePrescriptions() {
 		_, _ = idx, item
 
