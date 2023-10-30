@@ -180,6 +180,9 @@ public final class QiboConsultationServiceGrpc {
     }
 
     /**
+     * <pre>
+     * 诊断
+     * </pre>
      */
     public void diagnosis(apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest request,
         io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.DiagnosisResponse> responseObserver) {
@@ -250,6 +253,9 @@ public final class QiboConsultationServiceGrpc {
     }
 
     /**
+     * <pre>
+     * 诊断
+     * </pre>
      */
     public void diagnosis(apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest request,
         io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.DiagnosisResponse> responseObserver) {
@@ -293,6 +299,9 @@ public final class QiboConsultationServiceGrpc {
     }
 
     /**
+     * <pre>
+     * 诊断
+     * </pre>
      */
     public apollo.qibo_consultation.QiboConsultationClass.DiagnosisResponse diagnosis(apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -337,6 +346,9 @@ public final class QiboConsultationServiceGrpc {
     }
 
     /**
+     * <pre>
+     * 诊断
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.qibo_consultation.QiboConsultationClass.DiagnosisResponse> diagnosis(
         apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest request) {

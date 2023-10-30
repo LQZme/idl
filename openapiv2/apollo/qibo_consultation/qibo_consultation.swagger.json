@@ -81,7 +81,8 @@
       }
     },
     "/v1/qibo/diagnosis": {
-      "get": {
+      "post": {
+        "summary": "诊断",
         "operationId": "QiboConsultationService_Diagnosis",
         "responses": {
           "200": {
@@ -99,25 +100,12 @@
         },
         "parameters": [
           {
-            "name": "sex",
-            "description": "0男1女",
-            "in": "query",
-            "required": false,
-            "type": "string",
-            "format": "int64"
-          },
-          {
-            "name": "age",
-            "in": "query",
-            "required": false,
-            "type": "string",
-            "format": "int64"
-          },
-          {
-            "name": "content",
-            "in": "query",
-            "required": false,
-            "type": "string"
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationConsultationRequest"
+            }
           }
         ],
         "tags": [

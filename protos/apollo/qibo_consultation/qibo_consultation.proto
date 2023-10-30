@@ -21,9 +21,11 @@ service QiboConsultationService {
       get: "/v1/qibo/consultation/main_suit"
     };
   };
+  // 诊断
   rpc Diagnosis(ConsultationRequest) returns(DiagnosisResponse) {
     option (google.api.http) = {
-      get: "/v1/qibo/diagnosis"
+      post: "/v1/qibo/diagnosis"
+      body: "*"
     };
   }
 }

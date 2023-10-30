@@ -10520,7 +10520,7 @@ public final class QiboConsultationClass {
       "ation.DiagnosisItem\022=\n\014prescription\030\004 \003(" +
       "\0132\'.apollo.qibo_consultation.DiagnosisIt" +
       "em\022=\n\014disease_name\030\005 \003(\0132\'.apollo.qibo_c" +
-      "onsultation.DiagnosisItem2\276\003\n\027QiboConsul" +
+      "onsultation.DiagnosisItem2\301\003\n\027QiboConsul" +
       "tationService\022\217\001\n\014Consultation\022-.apollo." +
       "qibo_consultation.ConsultationRequest\032.." +
       "apollo.qibo_consultation.ConsultationRes" +
@@ -10528,13 +10528,13 @@ public final class QiboConsultationClass {
       "\212\001\n\010MainSuit\022).apollo.qibo_consultation." +
       "MainSuitRequest\032*.apollo.qibo_consultati" +
       "on.MainSuitResponse\"\'\202\323\344\223\002!\022\037/v1/qibo/co" +
-      "nsultation/main_suit\022\203\001\n\tDiagnosis\022-.apo" +
+      "nsultation/main_suit\022\206\001\n\tDiagnosis\022-.apo" +
       "llo.qibo_consultation.ConsultationReques" +
       "t\032+.apollo.qibo_consultation.DiagnosisRe" +
-      "sponse\"\032\202\323\344\223\002\024\022\022/v1/qibo/diagnosisBm\n\030ap" +
-      "ollo.qibo_consultationB\025QiboConsultation" +
-      "ClassZ:gitlab.yzygs.com/physician/idl/go" +
-      "/apollo/qibo_consultationb\006proto3"
+      "sponse\"\035\202\323\344\223\002\027\"\022/v1/qibo/diagnosis:\001*Bm\n" +
+      "\030apollo.qibo_consultationB\025QiboConsultat" +
+      "ionClassZ:gitlab.yzygs.com/physician/idl" +
+      "/go/apollo/qibo_consultationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
