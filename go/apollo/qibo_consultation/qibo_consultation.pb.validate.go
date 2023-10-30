@@ -1036,6 +1036,214 @@ var _ interface {
 	ErrorName() string
 } = DiagnosisItemValidationError{}
 
+// Validate checks the field values on DiagnosisResponseItem with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *DiagnosisResponseItem) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on DiagnosisResponseItem with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// DiagnosisResponseItemMultiError, or nil if none found.
+func (m *DiagnosisResponseItem) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *DiagnosisResponseItem) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MedicalRecord
+
+	// no validation rules for Usage
+
+	for idx, item := range m.GetSymptom() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, DiagnosisResponseItemValidationError{
+						field:  fmt.Sprintf("Symptom[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, DiagnosisResponseItemValidationError{
+						field:  fmt.Sprintf("Symptom[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return DiagnosisResponseItemValidationError{
+					field:  fmt.Sprintf("Symptom[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetPrescription() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, DiagnosisResponseItemValidationError{
+						field:  fmt.Sprintf("Prescription[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, DiagnosisResponseItemValidationError{
+						field:  fmt.Sprintf("Prescription[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return DiagnosisResponseItemValidationError{
+					field:  fmt.Sprintf("Prescription[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetDiseaseName() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, DiagnosisResponseItemValidationError{
+						field:  fmt.Sprintf("DiseaseName[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, DiagnosisResponseItemValidationError{
+						field:  fmt.Sprintf("DiseaseName[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return DiagnosisResponseItemValidationError{
+					field:  fmt.Sprintf("DiseaseName[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return DiagnosisResponseItemMultiError(errors)
+	}
+
+	return nil
+}
+
+// DiagnosisResponseItemMultiError is an error wrapping multiple validation
+// errors returned by DiagnosisResponseItem.ValidateAll() if the designated
+// constraints aren't met.
+type DiagnosisResponseItemMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m DiagnosisResponseItemMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m DiagnosisResponseItemMultiError) AllErrors() []error { return m }
+
+// DiagnosisResponseItemValidationError is the validation error returned by
+// DiagnosisResponseItem.Validate if the designated constraints aren't met.
+type DiagnosisResponseItemValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e DiagnosisResponseItemValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e DiagnosisResponseItemValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e DiagnosisResponseItemValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e DiagnosisResponseItemValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e DiagnosisResponseItemValidationError) ErrorName() string {
+	return "DiagnosisResponseItemValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e DiagnosisResponseItemValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sDiagnosisResponseItem.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = DiagnosisResponseItemValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = DiagnosisResponseItemValidationError{}
+
 // Validate checks the field values on DiagnosisResponse with the rules defined
 // in the proto definition for this message. If any rules are violated, the
 // first error encountered is returned, or nil if there are no violations.
@@ -1058,11 +1266,7 @@ func (m *DiagnosisResponse) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for MedicalRecord
-
-	// no validation rules for Usage
-
-	for idx, item := range m.GetSymptom() {
+	for idx, item := range m.GetItems() {
 		_, _ = idx, item
 
 		if all {
@@ -1070,7 +1274,7 @@ func (m *DiagnosisResponse) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, DiagnosisResponseValidationError{
-						field:  fmt.Sprintf("Symptom[%v]", idx),
+						field:  fmt.Sprintf("Items[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1078,7 +1282,7 @@ func (m *DiagnosisResponse) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, DiagnosisResponseValidationError{
-						field:  fmt.Sprintf("Symptom[%v]", idx),
+						field:  fmt.Sprintf("Items[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1087,75 +1291,7 @@ func (m *DiagnosisResponse) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return DiagnosisResponseValidationError{
-					field:  fmt.Sprintf("Symptom[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	for idx, item := range m.GetPrescription() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, DiagnosisResponseValidationError{
-						field:  fmt.Sprintf("Prescription[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, DiagnosisResponseValidationError{
-						field:  fmt.Sprintf("Prescription[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return DiagnosisResponseValidationError{
-					field:  fmt.Sprintf("Prescription[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	for idx, item := range m.GetDiseaseName() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, DiagnosisResponseValidationError{
-						field:  fmt.Sprintf("DiseaseName[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, DiagnosisResponseValidationError{
-						field:  fmt.Sprintf("DiseaseName[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return DiagnosisResponseValidationError{
-					field:  fmt.Sprintf("DiseaseName[%v]", idx),
+					field:  fmt.Sprintf("Items[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}

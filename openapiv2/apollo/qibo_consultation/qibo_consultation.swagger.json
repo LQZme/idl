@@ -201,6 +201,18 @@
     "qibo_consultationDiagnosisResponse": {
       "type": "object",
       "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationDiagnosisResponseItem"
+          }
+        }
+      }
+    },
+    "qibo_consultationDiagnosisResponseItem": {
+      "type": "object",
+      "properties": {
         "medical_record": {
           "type": "string",
           "title": "医案原文"
