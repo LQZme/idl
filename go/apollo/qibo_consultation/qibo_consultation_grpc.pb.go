@@ -25,6 +25,7 @@ type QiboConsultationServiceClient interface {
 	// 问诊
 	Consultation(ctx context.Context, in *ConsultationRequest, opts ...grpc.CallOption) (*ConsultationResponse, error)
 	MainSuit(ctx context.Context, in *MainSuitRequest, opts ...grpc.CallOption) (*MainSuitResponse, error)
+	// 诊断
 	Diagnosis(ctx context.Context, in *ConsultationRequest, opts ...grpc.CallOption) (*DiagnosisResponse, error)
 }
 
@@ -70,6 +71,7 @@ type QiboConsultationServiceServer interface {
 	// 问诊
 	Consultation(context.Context, *ConsultationRequest) (*ConsultationResponse, error)
 	MainSuit(context.Context, *MainSuitRequest) (*MainSuitResponse, error)
+	// 诊断
 	Diagnosis(context.Context, *ConsultationRequest) (*DiagnosisResponse, error)
 	mustEmbedUnimplementedQiboConsultationServiceServer()
 }
