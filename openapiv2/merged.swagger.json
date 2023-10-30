@@ -6661,6 +6661,51 @@
 				]
 			}
 		},
+		"/v1/qibo/diagnosis": {
+			"get": {
+				"operationId": "QiboConsultationService_Diagnosis",
+				"parameters": [
+					{
+						"description": "0男1女",
+						"format": "int64",
+						"in": "query",
+						"name": "sex",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "age",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "content",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/qibo_consultationDiagnosisResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"QiboConsultationService"
+				]
+			}
+		},
 		"/v1/region/{parent_id}": {
 			"get": {
 				"operationId": "RegionService_List",
@@ -22080,6 +22125,65 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_consultationDiagnosisItem": {
+			"properties": {
+				"id": {
+					"title": "编码",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"units": {
+					"title": "单位",
+					"type": "string"
+				},
+				"value": {
+					"format": "float",
+					"title": "药品数值",
+					"type": "number"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_consultationDiagnosisResponse": {
+			"properties": {
+				"disease_name": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationDiagnosisItem",
+						"type": "object"
+					},
+					"title": "西医病名",
+					"type": "array"
+				},
+				"medical_record": {
+					"title": "医案原文",
+					"type": "string"
+				},
+				"prescription": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationDiagnosisItem",
+						"type": "object"
+					},
+					"title": "方药",
+					"type": "array"
+				},
+				"symptom": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationDiagnosisItem",
+						"type": "object"
+					},
+					"title": "症型",
+					"type": "array"
+				},
+				"usage": {
+					"title": "使用方法",
+					"type": "string"
 				}
 			},
 			"type": "object"

@@ -80,6 +80,37 @@ public final class QiboConsultationServiceGrpc {
     return getMainSuitMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest,
+      apollo.qibo_consultation.QiboConsultationClass.DiagnosisResponse> getDiagnosisMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "Diagnosis",
+      requestType = apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest.class,
+      responseType = apollo.qibo_consultation.QiboConsultationClass.DiagnosisResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest,
+      apollo.qibo_consultation.QiboConsultationClass.DiagnosisResponse> getDiagnosisMethod() {
+    io.grpc.MethodDescriptor<apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest, apollo.qibo_consultation.QiboConsultationClass.DiagnosisResponse> getDiagnosisMethod;
+    if ((getDiagnosisMethod = QiboConsultationServiceGrpc.getDiagnosisMethod) == null) {
+      synchronized (QiboConsultationServiceGrpc.class) {
+        if ((getDiagnosisMethod = QiboConsultationServiceGrpc.getDiagnosisMethod) == null) {
+          QiboConsultationServiceGrpc.getDiagnosisMethod = getDiagnosisMethod =
+              io.grpc.MethodDescriptor.<apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest, apollo.qibo_consultation.QiboConsultationClass.DiagnosisResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Diagnosis"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.qibo_consultation.QiboConsultationClass.DiagnosisResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new QiboConsultationServiceMethodDescriptorSupplier("Diagnosis"))
+              .build();
+        }
+      }
+    }
+    return getDiagnosisMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -148,6 +179,13 @@ public final class QiboConsultationServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getMainSuitMethod(), responseObserver);
     }
 
+    /**
+     */
+    public void diagnosis(apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest request,
+        io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.DiagnosisResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDiagnosisMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -164,6 +202,13 @@ public final class QiboConsultationServiceGrpc {
                 apollo.qibo_consultation.QiboConsultationClass.MainSuitRequest,
                 apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse>(
                   this, METHODID_MAIN_SUIT)))
+          .addMethod(
+            getDiagnosisMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest,
+                apollo.qibo_consultation.QiboConsultationClass.DiagnosisResponse>(
+                  this, METHODID_DIAGNOSIS)))
           .build();
     }
   }
@@ -203,6 +248,14 @@ public final class QiboConsultationServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getMainSuitMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     */
+    public void diagnosis(apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest request,
+        io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.DiagnosisResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getDiagnosisMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -237,6 +290,13 @@ public final class QiboConsultationServiceGrpc {
     public apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse mainSuit(apollo.qibo_consultation.QiboConsultationClass.MainSuitRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getMainSuitMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public apollo.qibo_consultation.QiboConsultationClass.DiagnosisResponse diagnosis(apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getDiagnosisMethod(), getCallOptions(), request);
     }
   }
 
@@ -275,10 +335,19 @@ public final class QiboConsultationServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getMainSuitMethod(), getCallOptions()), request);
     }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.qibo_consultation.QiboConsultationClass.DiagnosisResponse> diagnosis(
+        apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getDiagnosisMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CONSULTATION = 0;
   private static final int METHODID_MAIN_SUIT = 1;
+  private static final int METHODID_DIAGNOSIS = 2;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -304,6 +373,10 @@ public final class QiboConsultationServiceGrpc {
         case METHODID_MAIN_SUIT:
           serviceImpl.mainSuit((apollo.qibo_consultation.QiboConsultationClass.MainSuitRequest) request,
               (io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse>) responseObserver);
+          break;
+        case METHODID_DIAGNOSIS:
+          serviceImpl.diagnosis((apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.DiagnosisResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -368,6 +441,7 @@ public final class QiboConsultationServiceGrpc {
               .setSchemaDescriptor(new QiboConsultationServiceFileDescriptorSupplier())
               .addMethod(getConsultationMethod())
               .addMethod(getMainSuitMethod())
+              .addMethod(getDiagnosisMethod())
               .build();
         }
       }
