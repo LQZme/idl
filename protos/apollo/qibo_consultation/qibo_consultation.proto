@@ -80,10 +80,14 @@ message DiagnosisItem {
   string units = 4; // 单位
 }
 
-message DiagnosisResponse {
+message DiagnosisResponseItem {
   string medical_record = 1; // 医案原文
   string usage = 2; // 使用方法
   repeated DiagnosisItem symptom = 3; // 症型
   repeated DiagnosisItem prescription = 4; // 方药
   repeated DiagnosisItem disease_name = 5; // 西医病名
+}
+
+message DiagnosisResponse {
+  repeated DiagnosisResponseItem items = 1;
 }
