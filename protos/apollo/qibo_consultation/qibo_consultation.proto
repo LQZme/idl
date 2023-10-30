@@ -21,6 +21,11 @@ service QiboConsultationService {
       get: "/v1/qibo/consultation/main_suit"
     };
   };
+  rpc Diagnosis(ConsultationRequest) returns(DiagnosisResponse) {
+    option (google.api.http) = {
+      get: "/v1/qibo/diagnosis"
+    };
+  }
 }
 
 message MainSuitRequest{
@@ -64,4 +69,19 @@ message item {
   int64 operation = 5;//操作状态，1代表正在进行，0代表已经完成
   repeated item subject_to = 6;
   repeated item content = 7;
+}
+
+message DiagnosisItem {
+  string id = 1; // 编码
+  string name = 2; // 名称
+  float value = 3; // 药品数值
+  string units = 4; // 单位
+}
+
+message DiagnosisResponse {
+  string medical_record = 1; // 医案原文
+  string usage = 2; // 使用方法
+  repeated DiagnosisItem symptom = 3; // 症型
+  repeated DiagnosisItem prescription = 4; // 方药
+  repeated DiagnosisItem disease_name = 5; // 西医病名
 }
