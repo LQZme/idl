@@ -3598,8 +3598,32 @@
 						"required": true,
 						"schema": {
 							"properties": {
+								"alg_constitution": {
+									"items": {
+										"$ref": "#/definitions/infrared_v2_algorithmConstitution",
+										"type": "object"
+									},
+									"title": "ai体质信息集合，不支持修改",
+									"type": "array"
+								},
+								"alg_positive_list": {
+									"items": {
+										"$ref": "#/definitions/western_algorithmPositiveListItem",
+										"type": "object"
+									},
+									"title": "ai结果提示,不支持修改",
+									"type": "array"
+								},
+								"alg_sympton_list": {
+									"items": {
+										"$ref": "#/definitions/infrared_v2_algorithmSyndrome",
+										"type": "object"
+									},
+									"title": "ai证候实体,不支持修改",
+									"type": "array"
+								},
 								"check_list": {
-									"description": "检查所见",
+									"description": "检查所见(不支持修改)",
 									"items": {
 										"$ref": "#/definitions/western_algorithmCheckListItem",
 										"type": "object"
@@ -3612,7 +3636,7 @@
 										"$ref": "#/definitions/infrared_v2_algorithmConstitution",
 										"type": "object"
 									},
-									"title": "体质信息集合",
+									"title": "体质信息集合(可以修改)",
 									"type": "array"
 								},
 								"doctor_id": {
@@ -3624,7 +3648,7 @@
 									"type": "string"
 								},
 								"hb_temps": {
-									"description": "脏腑区域温度数组",
+									"description": "脏腑区域温度数组(不支持修改)",
 									"items": {
 										"$ref": "#/definitions/infrared_v2_algorithmHbTemps",
 										"type": "object"
@@ -3663,7 +3687,7 @@
 										"$ref": "#/definitions/western_algorithmPositiveListItem",
 										"type": "object"
 									},
-									"title": "结果提示",
+									"title": "结果提示(可以修改)",
 									"type": "array"
 								},
 								"ren_du_temperature": {
@@ -3671,7 +3695,7 @@
 										"$ref": "#/definitions/infrared_v2_algorithmHbTemps",
 										"type": "object"
 									},
-									"title": "任督脉温度数据",
+									"title": "任督脉温度数据(不支持修改)",
 									"type": "array"
 								},
 								"report_id": {
@@ -3679,7 +3703,7 @@
 									"type": "string"
 								},
 								"report_recommendations": {
-									"title": "报告建议，由医生手动编辑",
+									"title": "报告建议，由医生手动编辑(可以修改)",
 									"type": "string"
 								},
 								"report_time": {
@@ -3687,7 +3711,7 @@
 									"type": "string"
 								},
 								"sympton_list": {
-									"description": "证候实体",
+									"description": "证候实体(可以修改)",
 									"items": {
 										"$ref": "#/definitions/infrared_v2_algorithmSyndrome",
 										"type": "object"
@@ -6662,29 +6686,16 @@
 			}
 		},
 		"/v1/qibo/diagnosis": {
-			"get": {
+			"post": {
 				"operationId": "QiboConsultationService_Diagnosis",
 				"parameters": [
 					{
-						"description": "0男1女",
-						"format": "int64",
-						"in": "query",
-						"name": "sex",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "age",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"in": "query",
-						"name": "content",
-						"required": false,
-						"type": "string"
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/qibo_consultationConsultationRequest"
+						}
 					}
 				],
 				"responses": {
@@ -6701,6 +6712,7 @@
 						}
 					}
 				},
+				"summary": "诊断",
 				"tags": [
 					"QiboConsultationService"
 				]
@@ -14057,12 +14069,36 @@
 		},
 		"medicalInfraredMedicalReport": {
 			"properties": {
+				"alg_constitution": {
+					"items": {
+						"$ref": "#/definitions/infrared_v2_algorithmConstitution",
+						"type": "object"
+					},
+					"title": "ai体质信息集合，不支持修改",
+					"type": "array"
+				},
+				"alg_positive_list": {
+					"items": {
+						"$ref": "#/definitions/western_algorithmPositiveListItem",
+						"type": "object"
+					},
+					"title": "ai结果提示,不支持修改",
+					"type": "array"
+				},
+				"alg_sympton_list": {
+					"items": {
+						"$ref": "#/definitions/infrared_v2_algorithmSyndrome",
+						"type": "object"
+					},
+					"title": "ai证候实体,不支持修改",
+					"type": "array"
+				},
 				"check_id": {
 					"title": "检查id",
 					"type": "string"
 				},
 				"check_list": {
-					"description": "检查所见",
+					"description": "检查所见(不支持修改)",
 					"items": {
 						"$ref": "#/definitions/western_algorithmCheckListItem",
 						"type": "object"
@@ -14075,7 +14111,7 @@
 						"$ref": "#/definitions/infrared_v2_algorithmConstitution",
 						"type": "object"
 					},
-					"title": "体质信息集合",
+					"title": "体质信息集合(可以修改)",
 					"type": "array"
 				},
 				"doctor_id": {
@@ -14087,7 +14123,7 @@
 					"type": "string"
 				},
 				"hb_temps": {
-					"description": "脏腑区域温度数组",
+					"description": "脏腑区域温度数组(不支持修改)",
 					"items": {
 						"$ref": "#/definitions/infrared_v2_algorithmHbTemps",
 						"type": "object"
@@ -14126,7 +14162,7 @@
 						"$ref": "#/definitions/western_algorithmPositiveListItem",
 						"type": "object"
 					},
-					"title": "结果提示",
+					"title": "结果提示(可以修改)",
 					"type": "array"
 				},
 				"ren_du_temperature": {
@@ -14134,7 +14170,7 @@
 						"$ref": "#/definitions/infrared_v2_algorithmHbTemps",
 						"type": "object"
 					},
-					"title": "任督脉温度数据",
+					"title": "任督脉温度数据(不支持修改)",
 					"type": "array"
 				},
 				"report_id": {
@@ -14142,7 +14178,7 @@
 					"type": "string"
 				},
 				"report_recommendations": {
-					"title": "报告建议，由医生手动编辑",
+					"title": "报告建议，由医生手动编辑(可以修改)",
 					"type": "string"
 				},
 				"report_time": {
@@ -14150,7 +14186,7 @@
 					"type": "string"
 				},
 				"sympton_list": {
-					"description": "证候实体",
+					"description": "证候实体(可以修改)",
 					"items": {
 						"$ref": "#/definitions/infrared_v2_algorithmSyndrome",
 						"type": "object"
@@ -15038,9 +15074,18 @@
 					"title": "主键id",
 					"type": "string"
 				},
+				"message": {
+					"title": "信息",
+					"type": "string"
+				},
 				"responseParam": {
 					"title": "响应参数",
 					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态  1 已提交  2 回调成功  3 回调失败",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -22152,6 +22197,43 @@
 			"type": "object"
 		},
 		"qibo_consultationDiagnosisResponse": {
+			"properties": {
+				"disease_name": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationDiagnosisItem",
+						"type": "object"
+					},
+					"title": "西医病名",
+					"type": "array"
+				},
+				"medical_record": {
+					"title": "医案原文",
+					"type": "string"
+				},
+				"prescription": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationDiagnosisItem",
+						"type": "object"
+					},
+					"title": "方药",
+					"type": "array"
+				},
+				"symptom": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationDiagnosisItem",
+						"type": "object"
+					},
+					"title": "症型",
+					"type": "array"
+				},
+				"usage": {
+					"title": "使用方法",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_consultationDiagnosisResponseItem": {
 			"properties": {
 				"disease_name": {
 					"items": {
