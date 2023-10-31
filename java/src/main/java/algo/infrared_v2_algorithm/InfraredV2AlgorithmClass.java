@@ -15513,16 +15513,16 @@ public final class InfraredV2AlgorithmClass {
      * index0为x轴 1为y轴
      * </pre>
      *
-     * <code>repeated int64 location = 2;</code>
+     * <code>repeated float location = 2;</code>
      * @return A list containing the location.
      */
-    java.util.List<java.lang.Long> getLocationList();
+    java.util.List<java.lang.Float> getLocationList();
     /**
      * <pre>
      * index0为x轴 1为y轴
      * </pre>
      *
-     * <code>repeated int64 location = 2;</code>
+     * <code>repeated float location = 2;</code>
      * @return The count of location.
      */
     int getLocationCount();
@@ -15531,11 +15531,11 @@ public final class InfraredV2AlgorithmClass {
      * index0为x轴 1为y轴
      * </pre>
      *
-     * <code>repeated int64 location = 2;</code>
+     * <code>repeated float location = 2;</code>
      * @param index The index of the element to return.
      * @return The location at the given index.
      */
-    long getLocation(int index);
+    float getLocation(int index);
 
     /**
      * <pre>
@@ -15615,7 +15615,7 @@ public final class InfraredV2AlgorithmClass {
     }
     private PointArrayPoints() {
       name_ = "";
-      location_ = emptyLongList();
+      location_ = emptyFloatList();
       code_ = "";
     }
 
@@ -15688,17 +15688,17 @@ public final class InfraredV2AlgorithmClass {
 
     public static final int LOCATION_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList location_;
+    private com.google.protobuf.Internal.FloatList location_;
     /**
      * <pre>
      * index0为x轴 1为y轴
      * </pre>
      *
-     * <code>repeated int64 location = 2;</code>
+     * <code>repeated float location = 2;</code>
      * @return A list containing the location.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Long>
+    public java.util.List<java.lang.Float>
         getLocationList() {
       return location_;
     }
@@ -15707,7 +15707,7 @@ public final class InfraredV2AlgorithmClass {
      * index0为x轴 1为y轴
      * </pre>
      *
-     * <code>repeated int64 location = 2;</code>
+     * <code>repeated float location = 2;</code>
      * @return The count of location.
      */
     public int getLocationCount() {
@@ -15718,12 +15718,12 @@ public final class InfraredV2AlgorithmClass {
      * index0为x轴 1为y轴
      * </pre>
      *
-     * <code>repeated int64 location = 2;</code>
+     * <code>repeated float location = 2;</code>
      * @param index The index of the element to return.
      * @return The location at the given index.
      */
-    public long getLocation(int index) {
-      return location_.getLong(index);
+    public float getLocation(int index) {
+      return location_.getFloat(index);
     }
     private int locationMemoizedSerializedSize = -1;
 
@@ -15871,7 +15871,7 @@ public final class InfraredV2AlgorithmClass {
         output.writeUInt32NoTag(locationMemoizedSerializedSize);
       }
       for (int i = 0; i < location_.size(); i++) {
-        output.writeInt64NoTag(location_.getLong(i));
+        output.writeFloatNoTag(location_.getFloat(i));
       }
       if (java.lang.Double.doubleToRawLongBits(temp_) != 0) {
         output.writeDouble(3, temp_);
@@ -15908,10 +15908,7 @@ public final class InfraredV2AlgorithmClass {
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < location_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeInt64SizeNoTag(location_.getLong(i));
-        }
+        dataSize = 4 * getLocationList().size();
         size += dataSize;
         if (!getLocationList().isEmpty()) {
           size += 1;
@@ -16154,7 +16151,7 @@ public final class InfraredV2AlgorithmClass {
         super.clear();
         bitField0_ = 0;
         name_ = "";
-        location_ = emptyLongList();
+        location_ = emptyFloatList();
         temp_ = 0D;
         deltat_ = 0D;
         code_ = "";
@@ -16343,18 +16340,18 @@ public final class InfraredV2AlgorithmClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 16: {
-                long v = input.readInt64();
+              case 21: {
+                float v = input.readFloat();
                 ensureLocationIsMutable();
-                location_.addLong(v);
+                location_.addFloat(v);
                 break;
-              } // case 16
+              } // case 21
               case 18: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureLocationIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  location_.addLong(input.readInt64());
+                  location_.addFloat(input.readFloat());
                 }
                 input.popLimit(limit);
                 break;
@@ -16503,7 +16500,7 @@ public final class InfraredV2AlgorithmClass {
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList location_ = emptyLongList();
+      private com.google.protobuf.Internal.FloatList location_ = emptyFloatList();
       private void ensureLocationIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
           location_ = mutableCopy(location_);
@@ -16515,10 +16512,10 @@ public final class InfraredV2AlgorithmClass {
        * index0为x轴 1为y轴
        * </pre>
        *
-       * <code>repeated int64 location = 2;</code>
+       * <code>repeated float location = 2;</code>
        * @return A list containing the location.
        */
-      public java.util.List<java.lang.Long>
+      public java.util.List<java.lang.Float>
           getLocationList() {
         return ((bitField0_ & 0x00000002) != 0) ?
                  java.util.Collections.unmodifiableList(location_) : location_;
@@ -16528,7 +16525,7 @@ public final class InfraredV2AlgorithmClass {
        * index0为x轴 1为y轴
        * </pre>
        *
-       * <code>repeated int64 location = 2;</code>
+       * <code>repeated float location = 2;</code>
        * @return The count of location.
        */
       public int getLocationCount() {
@@ -16539,28 +16536,28 @@ public final class InfraredV2AlgorithmClass {
        * index0为x轴 1为y轴
        * </pre>
        *
-       * <code>repeated int64 location = 2;</code>
+       * <code>repeated float location = 2;</code>
        * @param index The index of the element to return.
        * @return The location at the given index.
        */
-      public long getLocation(int index) {
-        return location_.getLong(index);
+      public float getLocation(int index) {
+        return location_.getFloat(index);
       }
       /**
        * <pre>
        * index0为x轴 1为y轴
        * </pre>
        *
-       * <code>repeated int64 location = 2;</code>
+       * <code>repeated float location = 2;</code>
        * @param index The index to set the value at.
        * @param value The location to set.
        * @return This builder for chaining.
        */
       public Builder setLocation(
-          int index, long value) {
+          int index, float value) {
 
         ensureLocationIsMutable();
-        location_.setLong(index, value);
+        location_.setFloat(index, value);
         onChanged();
         return this;
       }
@@ -16569,14 +16566,14 @@ public final class InfraredV2AlgorithmClass {
        * index0为x轴 1为y轴
        * </pre>
        *
-       * <code>repeated int64 location = 2;</code>
+       * <code>repeated float location = 2;</code>
        * @param value The location to add.
        * @return This builder for chaining.
        */
-      public Builder addLocation(long value) {
+      public Builder addLocation(float value) {
 
         ensureLocationIsMutable();
-        location_.addLong(value);
+        location_.addFloat(value);
         onChanged();
         return this;
       }
@@ -16585,12 +16582,12 @@ public final class InfraredV2AlgorithmClass {
        * index0为x轴 1为y轴
        * </pre>
        *
-       * <code>repeated int64 location = 2;</code>
+       * <code>repeated float location = 2;</code>
        * @param values The location to add.
        * @return This builder for chaining.
        */
       public Builder addAllLocation(
-          java.lang.Iterable<? extends java.lang.Long> values) {
+          java.lang.Iterable<? extends java.lang.Float> values) {
         ensureLocationIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, location_);
@@ -16602,11 +16599,11 @@ public final class InfraredV2AlgorithmClass {
        * index0为x轴 1为y轴
        * </pre>
        *
-       * <code>repeated int64 location = 2;</code>
+       * <code>repeated float location = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearLocation() {
-        location_ = emptyLongList();
+        location_ = emptyFloatList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -18184,7 +18181,7 @@ public final class InfraredV2AlgorithmClass {
       "PointArray\022\020\n\010img_type\030\001 \001(\t\0227\n\006points\030\002" +
       " \003(\0132\'.infrared_v2_algorithm.PointArrayP" +
       "oints\"\262\001\n\020PointArrayPoints\022\014\n\004name\030\001 \001(\t" +
-      "\022\020\n\010location\030\002 \003(\003\022\014\n\004temp\030\003 \001(\001\022\016\n\006delt" +
+      "\022\020\n\010location\030\002 \003(\002\022\014\n\004temp\030\003 \001(\001\022\016\n\006delt" +
       "at\030\004 \001(\001\022\014\n\004code\030\005 \001(\t\022\016\n\006status\030\006 \001(\003\022\021" +
       "\n\tdeviation\030\007 \001(\001\022\022\n\ndifference\030\010 \001(\001\022\033\n" +
       "\023current_temperature\030\t \001(\001\"\216\001\n\014JingluoAr" +
