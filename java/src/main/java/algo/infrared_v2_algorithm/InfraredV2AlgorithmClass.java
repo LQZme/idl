@@ -988,53 +988,41 @@ public final class InfraredV2AlgorithmClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string request_id = 1;</code>
-     * @return The requestId.
-     */
-    java.lang.String getRequestId();
-    /**
-     * <code>string request_id = 1;</code>
-     * @return The bytes for requestId.
-     */
-    com.google.protobuf.ByteString
-        getRequestIdBytes();
-
-    /**
-     * <code>string check_id = 2;</code>
+     * <code>string check_id = 1;</code>
      * @return The checkId.
      */
     java.lang.String getCheckId();
     /**
-     * <code>string check_id = 2;</code>
+     * <code>string check_id = 1;</code>
      * @return The bytes for checkId.
      */
     com.google.protobuf.ByteString
         getCheckIdBytes();
 
     /**
-     * <code>string algo_version = 3;</code>
+     * <code>string algo_version = 2;</code>
      * @return The algoVersion.
      */
     java.lang.String getAlgoVersion();
     /**
-     * <code>string algo_version = 3;</code>
+     * <code>string algo_version = 2;</code>
      * @return The bytes for algoVersion.
      */
     com.google.protobuf.ByteString
         getAlgoVersionBytes();
 
     /**
-     * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 4;</code>
+     * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 3;</code>
      * @return Whether the result field is set.
      */
     boolean hasResult();
     /**
-     * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 4;</code>
+     * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 3;</code>
      * @return The result.
      */
     infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResult getResult();
     /**
-     * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 4;</code>
+     * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 3;</code>
      */
     infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResultOrBuilder getResultOrBuilder();
 
@@ -1043,7 +1031,7 @@ public final class InfraredV2AlgorithmClass {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
      */
     java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray> 
         getMaskArrayList();
@@ -1052,7 +1040,7 @@ public final class InfraredV2AlgorithmClass {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
      */
     infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray getMaskArray(int index);
     /**
@@ -1060,7 +1048,7 @@ public final class InfraredV2AlgorithmClass {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
      */
     int getMaskArrayCount();
     /**
@@ -1068,7 +1056,7 @@ public final class InfraredV2AlgorithmClass {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
      */
     java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArrayOrBuilder> 
         getMaskArrayOrBuilderList();
@@ -1077,7 +1065,7 @@ public final class InfraredV2AlgorithmClass {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
      */
     infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArrayOrBuilder getMaskArrayOrBuilder(
         int index);
@@ -1087,7 +1075,7 @@ public final class InfraredV2AlgorithmClass {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
      */
     java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray> 
         getPointArrayList();
@@ -1096,7 +1084,7 @@ public final class InfraredV2AlgorithmClass {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
      */
     infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray getPointArray(int index);
     /**
@@ -1104,7 +1092,7 @@ public final class InfraredV2AlgorithmClass {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
      */
     int getPointArrayCount();
     /**
@@ -1112,7 +1100,7 @@ public final class InfraredV2AlgorithmClass {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
      */
     java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArrayOrBuilder> 
         getPointArrayOrBuilderList();
@@ -1121,7 +1109,7 @@ public final class InfraredV2AlgorithmClass {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
      */
     infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArrayOrBuilder getPointArrayOrBuilder(
         int index);
@@ -1131,7 +1119,7 @@ public final class InfraredV2AlgorithmClass {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
      */
     java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray> 
         getJingluoArrayList();
@@ -1140,7 +1128,7 @@ public final class InfraredV2AlgorithmClass {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
      */
     infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray getJingluoArray(int index);
     /**
@@ -1148,7 +1136,7 @@ public final class InfraredV2AlgorithmClass {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
      */
     int getJingluoArrayCount();
     /**
@@ -1156,7 +1144,7 @@ public final class InfraredV2AlgorithmClass {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
      */
     java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArrayOrBuilder> 
         getJingluoArrayOrBuilderList();
@@ -1165,7 +1153,7 @@ public final class InfraredV2AlgorithmClass {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
      */
     infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArrayOrBuilder getJingluoArrayOrBuilder(
         int index);
@@ -1175,7 +1163,7 @@ public final class InfraredV2AlgorithmClass {
      * 错误信息
      * </pre>
      *
-     * <code>string error = 8;</code>
+     * <code>string error = 7;</code>
      * @return The error.
      */
     java.lang.String getError();
@@ -1184,7 +1172,7 @@ public final class InfraredV2AlgorithmClass {
      * 错误信息
      * </pre>
      *
-     * <code>string error = 8;</code>
+     * <code>string error = 7;</code>
      * @return The bytes for error.
      */
     com.google.protobuf.ByteString
@@ -1203,7 +1191,6 @@ public final class InfraredV2AlgorithmClass {
       super(builder);
     }
     private InfraredV2AlgorithmData() {
-      requestId_ = "";
       checkId_ = "";
       algoVersion_ = "";
       maskArray_ = java.util.Collections.emptyList();
@@ -1232,50 +1219,11 @@ public final class InfraredV2AlgorithmClass {
               infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData.class, infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData.Builder.class);
     }
 
-    public static final int REQUEST_ID_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object requestId_ = "";
-    /**
-     * <code>string request_id = 1;</code>
-     * @return The requestId.
-     */
-    @java.lang.Override
-    public java.lang.String getRequestId() {
-      java.lang.Object ref = requestId_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        requestId_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string request_id = 1;</code>
-     * @return The bytes for requestId.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getRequestIdBytes() {
-      java.lang.Object ref = requestId_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        requestId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int CHECK_ID_FIELD_NUMBER = 2;
+    public static final int CHECK_ID_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object checkId_ = "";
     /**
-     * <code>string check_id = 2;</code>
+     * <code>string check_id = 1;</code>
      * @return The checkId.
      */
     @java.lang.Override
@@ -1292,7 +1240,7 @@ public final class InfraredV2AlgorithmClass {
       }
     }
     /**
-     * <code>string check_id = 2;</code>
+     * <code>string check_id = 1;</code>
      * @return The bytes for checkId.
      */
     @java.lang.Override
@@ -1310,11 +1258,11 @@ public final class InfraredV2AlgorithmClass {
       }
     }
 
-    public static final int ALGO_VERSION_FIELD_NUMBER = 3;
+    public static final int ALGO_VERSION_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object algoVersion_ = "";
     /**
-     * <code>string algo_version = 3;</code>
+     * <code>string algo_version = 2;</code>
      * @return The algoVersion.
      */
     @java.lang.Override
@@ -1331,7 +1279,7 @@ public final class InfraredV2AlgorithmClass {
       }
     }
     /**
-     * <code>string algo_version = 3;</code>
+     * <code>string algo_version = 2;</code>
      * @return The bytes for algoVersion.
      */
     @java.lang.Override
@@ -1349,10 +1297,10 @@ public final class InfraredV2AlgorithmClass {
       }
     }
 
-    public static final int RESULT_FIELD_NUMBER = 4;
+    public static final int RESULT_FIELD_NUMBER = 3;
     private infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResult result_;
     /**
-     * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 4;</code>
+     * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 3;</code>
      * @return Whether the result field is set.
      */
     @java.lang.Override
@@ -1360,7 +1308,7 @@ public final class InfraredV2AlgorithmClass {
       return result_ != null;
     }
     /**
-     * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 4;</code>
+     * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 3;</code>
      * @return The result.
      */
     @java.lang.Override
@@ -1368,14 +1316,14 @@ public final class InfraredV2AlgorithmClass {
       return result_ == null ? infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResult.getDefaultInstance() : result_;
     }
     /**
-     * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 4;</code>
+     * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 3;</code>
      */
     @java.lang.Override
     public infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResultOrBuilder getResultOrBuilder() {
       return result_ == null ? infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResult.getDefaultInstance() : result_;
     }
 
-    public static final int MASK_ARRAY_FIELD_NUMBER = 5;
+    public static final int MASK_ARRAY_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray> maskArray_;
     /**
@@ -1383,7 +1331,7 @@ public final class InfraredV2AlgorithmClass {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
      */
     @java.lang.Override
     public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray> getMaskArrayList() {
@@ -1394,7 +1342,7 @@ public final class InfraredV2AlgorithmClass {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArrayOrBuilder> 
@@ -1406,7 +1354,7 @@ public final class InfraredV2AlgorithmClass {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
      */
     @java.lang.Override
     public int getMaskArrayCount() {
@@ -1417,7 +1365,7 @@ public final class InfraredV2AlgorithmClass {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
      */
     @java.lang.Override
     public infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray getMaskArray(int index) {
@@ -1428,7 +1376,7 @@ public final class InfraredV2AlgorithmClass {
      * 标注信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
      */
     @java.lang.Override
     public infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArrayOrBuilder getMaskArrayOrBuilder(
@@ -1436,7 +1384,7 @@ public final class InfraredV2AlgorithmClass {
       return maskArray_.get(index);
     }
 
-    public static final int POINT_ARRAY_FIELD_NUMBER = 6;
+    public static final int POINT_ARRAY_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray> pointArray_;
     /**
@@ -1444,7 +1392,7 @@ public final class InfraredV2AlgorithmClass {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
      */
     @java.lang.Override
     public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray> getPointArrayList() {
@@ -1455,7 +1403,7 @@ public final class InfraredV2AlgorithmClass {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArrayOrBuilder> 
@@ -1467,7 +1415,7 @@ public final class InfraredV2AlgorithmClass {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
      */
     @java.lang.Override
     public int getPointArrayCount() {
@@ -1478,7 +1426,7 @@ public final class InfraredV2AlgorithmClass {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
      */
     @java.lang.Override
     public infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray getPointArray(int index) {
@@ -1489,7 +1437,7 @@ public final class InfraredV2AlgorithmClass {
      * 穴位信息集合
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
      */
     @java.lang.Override
     public infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArrayOrBuilder getPointArrayOrBuilder(
@@ -1497,7 +1445,7 @@ public final class InfraredV2AlgorithmClass {
       return pointArray_.get(index);
     }
 
-    public static final int JINGLUO_ARRAY_FIELD_NUMBER = 7;
+    public static final int JINGLUO_ARRAY_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray> jingluoArray_;
     /**
@@ -1505,7 +1453,7 @@ public final class InfraredV2AlgorithmClass {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
      */
     @java.lang.Override
     public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray> getJingluoArrayList() {
@@ -1516,7 +1464,7 @@ public final class InfraredV2AlgorithmClass {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
      */
     @java.lang.Override
     public java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArrayOrBuilder> 
@@ -1528,7 +1476,7 @@ public final class InfraredV2AlgorithmClass {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
      */
     @java.lang.Override
     public int getJingluoArrayCount() {
@@ -1539,7 +1487,7 @@ public final class InfraredV2AlgorithmClass {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
      */
     @java.lang.Override
     public infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray getJingluoArray(int index) {
@@ -1550,7 +1498,7 @@ public final class InfraredV2AlgorithmClass {
      * 经络数组
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+     * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
      */
     @java.lang.Override
     public infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArrayOrBuilder getJingluoArrayOrBuilder(
@@ -1558,7 +1506,7 @@ public final class InfraredV2AlgorithmClass {
       return jingluoArray_.get(index);
     }
 
-    public static final int ERROR_FIELD_NUMBER = 8;
+    public static final int ERROR_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private volatile java.lang.Object error_ = "";
     /**
@@ -1566,7 +1514,7 @@ public final class InfraredV2AlgorithmClass {
      * 错误信息
      * </pre>
      *
-     * <code>string error = 8;</code>
+     * <code>string error = 7;</code>
      * @return The error.
      */
     @java.lang.Override
@@ -1587,7 +1535,7 @@ public final class InfraredV2AlgorithmClass {
      * 错误信息
      * </pre>
      *
-     * <code>string error = 8;</code>
+     * <code>string error = 7;</code>
      * @return The bytes for error.
      */
     @java.lang.Override
@@ -1619,29 +1567,26 @@ public final class InfraredV2AlgorithmClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(requestId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, requestId_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, checkId_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(algoVersion_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, algoVersion_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, algoVersion_);
       }
       if (result_ != null) {
-        output.writeMessage(4, getResult());
+        output.writeMessage(3, getResult());
       }
       for (int i = 0; i < maskArray_.size(); i++) {
-        output.writeMessage(5, maskArray_.get(i));
+        output.writeMessage(4, maskArray_.get(i));
       }
       for (int i = 0; i < pointArray_.size(); i++) {
-        output.writeMessage(6, pointArray_.get(i));
+        output.writeMessage(5, pointArray_.get(i));
       }
       for (int i = 0; i < jingluoArray_.size(); i++) {
-        output.writeMessage(7, jingluoArray_.get(i));
+        output.writeMessage(6, jingluoArray_.get(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(error_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, error_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, error_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1652,33 +1597,30 @@ public final class InfraredV2AlgorithmClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(requestId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, requestId_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, checkId_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(algoVersion_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, algoVersion_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, algoVersion_);
       }
       if (result_ != null) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getResult());
+          .computeMessageSize(3, getResult());
       }
       for (int i = 0; i < maskArray_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, maskArray_.get(i));
+          .computeMessageSize(4, maskArray_.get(i));
       }
       for (int i = 0; i < pointArray_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, pointArray_.get(i));
+          .computeMessageSize(5, pointArray_.get(i));
       }
       for (int i = 0; i < jingluoArray_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(7, jingluoArray_.get(i));
+          .computeMessageSize(6, jingluoArray_.get(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(error_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, error_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, error_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1695,8 +1637,6 @@ public final class InfraredV2AlgorithmClass {
       }
       infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData other = (infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData) obj;
 
-      if (!getRequestId()
-          .equals(other.getRequestId())) return false;
       if (!getCheckId()
           .equals(other.getCheckId())) return false;
       if (!getAlgoVersion()
@@ -1725,8 +1665,6 @@ public final class InfraredV2AlgorithmClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + REQUEST_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getRequestId().hashCode();
       hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCheckId().hashCode();
       hash = (37 * hash) + ALGO_VERSION_FIELD_NUMBER;
@@ -1880,7 +1818,6 @@ public final class InfraredV2AlgorithmClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        requestId_ = "";
         checkId_ = "";
         algoVersion_ = "";
         result_ = null;
@@ -1894,21 +1831,21 @@ public final class InfraredV2AlgorithmClass {
           maskArray_ = null;
           maskArrayBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         if (pointArrayBuilder_ == null) {
           pointArray_ = java.util.Collections.emptyList();
         } else {
           pointArray_ = null;
           pointArrayBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000010);
         if (jingluoArrayBuilder_ == null) {
           jingluoArray_ = java.util.Collections.emptyList();
         } else {
           jingluoArray_ = null;
           jingluoArrayBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000020);
         error_ = "";
         return this;
       }
@@ -1944,27 +1881,27 @@ public final class InfraredV2AlgorithmClass {
 
       private void buildPartialRepeatedFields(infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData result) {
         if (maskArrayBuilder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0)) {
+          if (((bitField0_ & 0x00000008) != 0)) {
             maskArray_ = java.util.Collections.unmodifiableList(maskArray_);
-            bitField0_ = (bitField0_ & ~0x00000010);
+            bitField0_ = (bitField0_ & ~0x00000008);
           }
           result.maskArray_ = maskArray_;
         } else {
           result.maskArray_ = maskArrayBuilder_.build();
         }
         if (pointArrayBuilder_ == null) {
-          if (((bitField0_ & 0x00000020) != 0)) {
+          if (((bitField0_ & 0x00000010) != 0)) {
             pointArray_ = java.util.Collections.unmodifiableList(pointArray_);
-            bitField0_ = (bitField0_ & ~0x00000020);
+            bitField0_ = (bitField0_ & ~0x00000010);
           }
           result.pointArray_ = pointArray_;
         } else {
           result.pointArray_ = pointArrayBuilder_.build();
         }
         if (jingluoArrayBuilder_ == null) {
-          if (((bitField0_ & 0x00000040) != 0)) {
+          if (((bitField0_ & 0x00000020) != 0)) {
             jingluoArray_ = java.util.Collections.unmodifiableList(jingluoArray_);
-            bitField0_ = (bitField0_ & ~0x00000040);
+            bitField0_ = (bitField0_ & ~0x00000020);
           }
           result.jingluoArray_ = jingluoArray_;
         } else {
@@ -1975,20 +1912,17 @@ public final class InfraredV2AlgorithmClass {
       private void buildPartial0(infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.requestId_ = requestId_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.checkId_ = checkId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.algoVersion_ = algoVersion_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.result_ = resultBuilder_ == null
               ? result_
               : resultBuilder_.build();
         }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
+        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.error_ = error_;
         }
       }
@@ -2037,19 +1971,14 @@ public final class InfraredV2AlgorithmClass {
 
       public Builder mergeFrom(infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData other) {
         if (other == infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmData.getDefaultInstance()) return this;
-        if (!other.getRequestId().isEmpty()) {
-          requestId_ = other.requestId_;
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
         if (!other.getCheckId().isEmpty()) {
           checkId_ = other.checkId_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         if (!other.getAlgoVersion().isEmpty()) {
           algoVersion_ = other.algoVersion_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         if (other.hasResult()) {
@@ -2059,7 +1988,7 @@ public final class InfraredV2AlgorithmClass {
           if (!other.maskArray_.isEmpty()) {
             if (maskArray_.isEmpty()) {
               maskArray_ = other.maskArray_;
-              bitField0_ = (bitField0_ & ~0x00000010);
+              bitField0_ = (bitField0_ & ~0x00000008);
             } else {
               ensureMaskArrayIsMutable();
               maskArray_.addAll(other.maskArray_);
@@ -2072,7 +2001,7 @@ public final class InfraredV2AlgorithmClass {
               maskArrayBuilder_.dispose();
               maskArrayBuilder_ = null;
               maskArray_ = other.maskArray_;
-              bitField0_ = (bitField0_ & ~0x00000010);
+              bitField0_ = (bitField0_ & ~0x00000008);
               maskArrayBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getMaskArrayFieldBuilder() : null;
@@ -2085,7 +2014,7 @@ public final class InfraredV2AlgorithmClass {
           if (!other.pointArray_.isEmpty()) {
             if (pointArray_.isEmpty()) {
               pointArray_ = other.pointArray_;
-              bitField0_ = (bitField0_ & ~0x00000020);
+              bitField0_ = (bitField0_ & ~0x00000010);
             } else {
               ensurePointArrayIsMutable();
               pointArray_.addAll(other.pointArray_);
@@ -2098,7 +2027,7 @@ public final class InfraredV2AlgorithmClass {
               pointArrayBuilder_.dispose();
               pointArrayBuilder_ = null;
               pointArray_ = other.pointArray_;
-              bitField0_ = (bitField0_ & ~0x00000020);
+              bitField0_ = (bitField0_ & ~0x00000010);
               pointArrayBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getPointArrayFieldBuilder() : null;
@@ -2111,7 +2040,7 @@ public final class InfraredV2AlgorithmClass {
           if (!other.jingluoArray_.isEmpty()) {
             if (jingluoArray_.isEmpty()) {
               jingluoArray_ = other.jingluoArray_;
-              bitField0_ = (bitField0_ & ~0x00000040);
+              bitField0_ = (bitField0_ & ~0x00000020);
             } else {
               ensureJingluoArrayIsMutable();
               jingluoArray_.addAll(other.jingluoArray_);
@@ -2124,7 +2053,7 @@ public final class InfraredV2AlgorithmClass {
               jingluoArrayBuilder_.dispose();
               jingluoArrayBuilder_ = null;
               jingluoArray_ = other.jingluoArray_;
-              bitField0_ = (bitField0_ & ~0x00000040);
+              bitField0_ = (bitField0_ & ~0x00000020);
               jingluoArrayBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getJingluoArrayFieldBuilder() : null;
@@ -2135,7 +2064,7 @@ public final class InfraredV2AlgorithmClass {
         }
         if (!other.getError().isEmpty()) {
           error_ = other.error_;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -2165,28 +2094,23 @@ public final class InfraredV2AlgorithmClass {
                 done = true;
                 break;
               case 10: {
-                requestId_ = input.readStringRequireUtf8();
+                checkId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
-                checkId_ = input.readStringRequireUtf8();
+                algoVersion_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
-                algoVersion_ = input.readStringRequireUtf8();
+                input.readMessage(
+                    getResultFieldBuilder().getBuilder(),
+                    extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 34: {
-                input.readMessage(
-                    getResultFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 34
-              case 42: {
                 infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray m =
                     input.readMessage(
                         infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray.parser(),
@@ -2198,8 +2122,8 @@ public final class InfraredV2AlgorithmClass {
                   maskArrayBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
-              case 50: {
+              } // case 34
+              case 42: {
                 infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray m =
                     input.readMessage(
                         infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray.parser(),
@@ -2211,8 +2135,8 @@ public final class InfraredV2AlgorithmClass {
                   pointArrayBuilder_.addMessage(m);
                 }
                 break;
-              } // case 50
-              case 58: {
+              } // case 42
+              case 50: {
                 infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray m =
                     input.readMessage(
                         infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray.parser(),
@@ -2224,12 +2148,12 @@ public final class InfraredV2AlgorithmClass {
                   jingluoArrayBuilder_.addMessage(m);
                 }
                 break;
-              } // case 58
-              case 66: {
+              } // case 50
+              case 58: {
                 error_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000040;
                 break;
-              } // case 66
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2247,81 +2171,9 @@ public final class InfraredV2AlgorithmClass {
       }
       private int bitField0_;
 
-      private java.lang.Object requestId_ = "";
-      /**
-       * <code>string request_id = 1;</code>
-       * @return The requestId.
-       */
-      public java.lang.String getRequestId() {
-        java.lang.Object ref = requestId_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          requestId_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string request_id = 1;</code>
-       * @return The bytes for requestId.
-       */
-      public com.google.protobuf.ByteString
-          getRequestIdBytes() {
-        java.lang.Object ref = requestId_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          requestId_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string request_id = 1;</code>
-       * @param value The requestId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRequestId(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        requestId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string request_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRequestId() {
-        requestId_ = getDefaultInstance().getRequestId();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string request_id = 1;</code>
-       * @param value The bytes for requestId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRequestIdBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        requestId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
       private java.lang.Object checkId_ = "";
       /**
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 1;</code>
        * @return The checkId.
        */
       public java.lang.String getCheckId() {
@@ -2337,7 +2189,7 @@ public final class InfraredV2AlgorithmClass {
         }
       }
       /**
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 1;</code>
        * @return The bytes for checkId.
        */
       public com.google.protobuf.ByteString
@@ -2354,7 +2206,7 @@ public final class InfraredV2AlgorithmClass {
         }
       }
       /**
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 1;</code>
        * @param value The checkId to set.
        * @return This builder for chaining.
        */
@@ -2362,22 +2214,22 @@ public final class InfraredV2AlgorithmClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         checkId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckId() {
         checkId_ = getDefaultInstance().getCheckId();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
       /**
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 1;</code>
        * @param value The bytes for checkId to set.
        * @return This builder for chaining.
        */
@@ -2386,14 +2238,14 @@ public final class InfraredV2AlgorithmClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         checkId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
 
       private java.lang.Object algoVersion_ = "";
       /**
-       * <code>string algo_version = 3;</code>
+       * <code>string algo_version = 2;</code>
        * @return The algoVersion.
        */
       public java.lang.String getAlgoVersion() {
@@ -2409,7 +2261,7 @@ public final class InfraredV2AlgorithmClass {
         }
       }
       /**
-       * <code>string algo_version = 3;</code>
+       * <code>string algo_version = 2;</code>
        * @return The bytes for algoVersion.
        */
       public com.google.protobuf.ByteString
@@ -2426,7 +2278,7 @@ public final class InfraredV2AlgorithmClass {
         }
       }
       /**
-       * <code>string algo_version = 3;</code>
+       * <code>string algo_version = 2;</code>
        * @param value The algoVersion to set.
        * @return This builder for chaining.
        */
@@ -2434,22 +2286,22 @@ public final class InfraredV2AlgorithmClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         algoVersion_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string algo_version = 3;</code>
+       * <code>string algo_version = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearAlgoVersion() {
         algoVersion_ = getDefaultInstance().getAlgoVersion();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
       /**
-       * <code>string algo_version = 3;</code>
+       * <code>string algo_version = 2;</code>
        * @param value The bytes for algoVersion to set.
        * @return This builder for chaining.
        */
@@ -2458,7 +2310,7 @@ public final class InfraredV2AlgorithmClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         algoVersion_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -2467,14 +2319,14 @@ public final class InfraredV2AlgorithmClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResult, infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResult.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResultOrBuilder> resultBuilder_;
       /**
-       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 4;</code>
+       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 3;</code>
        * @return Whether the result field is set.
        */
       public boolean hasResult() {
-        return ((bitField0_ & 0x00000008) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 4;</code>
+       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 3;</code>
        * @return The result.
        */
       public infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResult getResult() {
@@ -2485,7 +2337,7 @@ public final class InfraredV2AlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 4;</code>
+       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 3;</code>
        */
       public Builder setResult(infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResult value) {
         if (resultBuilder_ == null) {
@@ -2496,12 +2348,12 @@ public final class InfraredV2AlgorithmClass {
         } else {
           resultBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 4;</code>
+       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 3;</code>
        */
       public Builder setResult(
           infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResult.Builder builderForValue) {
@@ -2510,16 +2362,16 @@ public final class InfraredV2AlgorithmClass {
         } else {
           resultBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 4;</code>
+       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 3;</code>
        */
       public Builder mergeResult(infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResult value) {
         if (resultBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             result_ != null &&
             result_ != infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResult.getDefaultInstance()) {
             getResultBuilder().mergeFrom(value);
@@ -2529,15 +2381,15 @@ public final class InfraredV2AlgorithmClass {
         } else {
           resultBuilder_.mergeFrom(value);
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 4;</code>
+       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 3;</code>
        */
       public Builder clearResult() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         result_ = null;
         if (resultBuilder_ != null) {
           resultBuilder_.dispose();
@@ -2547,15 +2399,15 @@ public final class InfraredV2AlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 4;</code>
+       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 3;</code>
        */
       public infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResult.Builder getResultBuilder() {
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return getResultFieldBuilder().getBuilder();
       }
       /**
-       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 4;</code>
+       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 3;</code>
        */
       public infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResultOrBuilder getResultOrBuilder() {
         if (resultBuilder_ != null) {
@@ -2566,7 +2418,7 @@ public final class InfraredV2AlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 4;</code>
+       * <code>.infrared_v2_algorithm.InfraredV2AlgorithmResult result = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResult, infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResult.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.InfraredV2AlgorithmResultOrBuilder> 
@@ -2585,9 +2437,9 @@ public final class InfraredV2AlgorithmClass {
       private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray> maskArray_ =
         java.util.Collections.emptyList();
       private void ensureMaskArrayIsMutable() {
-        if (!((bitField0_ & 0x00000010) != 0)) {
+        if (!((bitField0_ & 0x00000008) != 0)) {
           maskArray_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray>(maskArray_);
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000008;
          }
       }
 
@@ -2599,7 +2451,7 @@ public final class InfraredV2AlgorithmClass {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
        */
       public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray> getMaskArrayList() {
         if (maskArrayBuilder_ == null) {
@@ -2613,7 +2465,7 @@ public final class InfraredV2AlgorithmClass {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
        */
       public int getMaskArrayCount() {
         if (maskArrayBuilder_ == null) {
@@ -2627,7 +2479,7 @@ public final class InfraredV2AlgorithmClass {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
        */
       public infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray getMaskArray(int index) {
         if (maskArrayBuilder_ == null) {
@@ -2641,7 +2493,7 @@ public final class InfraredV2AlgorithmClass {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
        */
       public Builder setMaskArray(
           int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray value) {
@@ -2662,7 +2514,7 @@ public final class InfraredV2AlgorithmClass {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
        */
       public Builder setMaskArray(
           int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray.Builder builderForValue) {
@@ -2680,7 +2532,7 @@ public final class InfraredV2AlgorithmClass {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
        */
       public Builder addMaskArray(infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray value) {
         if (maskArrayBuilder_ == null) {
@@ -2700,7 +2552,7 @@ public final class InfraredV2AlgorithmClass {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
        */
       public Builder addMaskArray(
           int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray value) {
@@ -2721,7 +2573,7 @@ public final class InfraredV2AlgorithmClass {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
        */
       public Builder addMaskArray(
           infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray.Builder builderForValue) {
@@ -2739,7 +2591,7 @@ public final class InfraredV2AlgorithmClass {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
        */
       public Builder addMaskArray(
           int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray.Builder builderForValue) {
@@ -2757,7 +2609,7 @@ public final class InfraredV2AlgorithmClass {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
        */
       public Builder addAllMaskArray(
           java.lang.Iterable<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray> values) {
@@ -2776,12 +2628,12 @@ public final class InfraredV2AlgorithmClass {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
        */
       public Builder clearMaskArray() {
         if (maskArrayBuilder_ == null) {
           maskArray_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000010);
+          bitField0_ = (bitField0_ & ~0x00000008);
           onChanged();
         } else {
           maskArrayBuilder_.clear();
@@ -2793,7 +2645,7 @@ public final class InfraredV2AlgorithmClass {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
        */
       public Builder removeMaskArray(int index) {
         if (maskArrayBuilder_ == null) {
@@ -2810,7 +2662,7 @@ public final class InfraredV2AlgorithmClass {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
        */
       public infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray.Builder getMaskArrayBuilder(
           int index) {
@@ -2821,7 +2673,7 @@ public final class InfraredV2AlgorithmClass {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
        */
       public infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArrayOrBuilder getMaskArrayOrBuilder(
           int index) {
@@ -2835,7 +2687,7 @@ public final class InfraredV2AlgorithmClass {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
        */
       public java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArrayOrBuilder> 
            getMaskArrayOrBuilderList() {
@@ -2850,7 +2702,7 @@ public final class InfraredV2AlgorithmClass {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
        */
       public infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray.Builder addMaskArrayBuilder() {
         return getMaskArrayFieldBuilder().addBuilder(
@@ -2861,7 +2713,7 @@ public final class InfraredV2AlgorithmClass {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
        */
       public infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray.Builder addMaskArrayBuilder(
           int index) {
@@ -2873,7 +2725,7 @@ public final class InfraredV2AlgorithmClass {
        * 标注信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 5;</code>
+       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 4;</code>
        */
       public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray.Builder> 
            getMaskArrayBuilderList() {
@@ -2886,7 +2738,7 @@ public final class InfraredV2AlgorithmClass {
           maskArrayBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray, infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArray.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.MaskArrayOrBuilder>(
                   maskArray_,
-                  ((bitField0_ & 0x00000010) != 0),
+                  ((bitField0_ & 0x00000008) != 0),
                   getParentForChildren(),
                   isClean());
           maskArray_ = null;
@@ -2897,9 +2749,9 @@ public final class InfraredV2AlgorithmClass {
       private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray> pointArray_ =
         java.util.Collections.emptyList();
       private void ensurePointArrayIsMutable() {
-        if (!((bitField0_ & 0x00000020) != 0)) {
+        if (!((bitField0_ & 0x00000010) != 0)) {
           pointArray_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray>(pointArray_);
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000010;
          }
       }
 
@@ -2911,7 +2763,7 @@ public final class InfraredV2AlgorithmClass {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
        */
       public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray> getPointArrayList() {
         if (pointArrayBuilder_ == null) {
@@ -2925,7 +2777,7 @@ public final class InfraredV2AlgorithmClass {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
        */
       public int getPointArrayCount() {
         if (pointArrayBuilder_ == null) {
@@ -2939,7 +2791,7 @@ public final class InfraredV2AlgorithmClass {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
        */
       public infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray getPointArray(int index) {
         if (pointArrayBuilder_ == null) {
@@ -2953,7 +2805,7 @@ public final class InfraredV2AlgorithmClass {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
        */
       public Builder setPointArray(
           int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray value) {
@@ -2974,7 +2826,7 @@ public final class InfraredV2AlgorithmClass {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
        */
       public Builder setPointArray(
           int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray.Builder builderForValue) {
@@ -2992,7 +2844,7 @@ public final class InfraredV2AlgorithmClass {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
        */
       public Builder addPointArray(infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray value) {
         if (pointArrayBuilder_ == null) {
@@ -3012,7 +2864,7 @@ public final class InfraredV2AlgorithmClass {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
        */
       public Builder addPointArray(
           int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray value) {
@@ -3033,7 +2885,7 @@ public final class InfraredV2AlgorithmClass {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
        */
       public Builder addPointArray(
           infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray.Builder builderForValue) {
@@ -3051,7 +2903,7 @@ public final class InfraredV2AlgorithmClass {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
        */
       public Builder addPointArray(
           int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray.Builder builderForValue) {
@@ -3069,7 +2921,7 @@ public final class InfraredV2AlgorithmClass {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
        */
       public Builder addAllPointArray(
           java.lang.Iterable<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray> values) {
@@ -3088,12 +2940,12 @@ public final class InfraredV2AlgorithmClass {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
        */
       public Builder clearPointArray() {
         if (pointArrayBuilder_ == null) {
           pointArray_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000020);
+          bitField0_ = (bitField0_ & ~0x00000010);
           onChanged();
         } else {
           pointArrayBuilder_.clear();
@@ -3105,7 +2957,7 @@ public final class InfraredV2AlgorithmClass {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
        */
       public Builder removePointArray(int index) {
         if (pointArrayBuilder_ == null) {
@@ -3122,7 +2974,7 @@ public final class InfraredV2AlgorithmClass {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
        */
       public infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray.Builder getPointArrayBuilder(
           int index) {
@@ -3133,7 +2985,7 @@ public final class InfraredV2AlgorithmClass {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
        */
       public infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArrayOrBuilder getPointArrayOrBuilder(
           int index) {
@@ -3147,7 +2999,7 @@ public final class InfraredV2AlgorithmClass {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
        */
       public java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArrayOrBuilder> 
            getPointArrayOrBuilderList() {
@@ -3162,7 +3014,7 @@ public final class InfraredV2AlgorithmClass {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
        */
       public infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray.Builder addPointArrayBuilder() {
         return getPointArrayFieldBuilder().addBuilder(
@@ -3173,7 +3025,7 @@ public final class InfraredV2AlgorithmClass {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
        */
       public infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray.Builder addPointArrayBuilder(
           int index) {
@@ -3185,7 +3037,7 @@ public final class InfraredV2AlgorithmClass {
        * 穴位信息集合
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 6;</code>
+       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 5;</code>
        */
       public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray.Builder> 
            getPointArrayBuilderList() {
@@ -3198,7 +3050,7 @@ public final class InfraredV2AlgorithmClass {
           pointArrayBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray, infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArray.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.PointArrayOrBuilder>(
                   pointArray_,
-                  ((bitField0_ & 0x00000020) != 0),
+                  ((bitField0_ & 0x00000010) != 0),
                   getParentForChildren(),
                   isClean());
           pointArray_ = null;
@@ -3209,9 +3061,9 @@ public final class InfraredV2AlgorithmClass {
       private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray> jingluoArray_ =
         java.util.Collections.emptyList();
       private void ensureJingluoArrayIsMutable() {
-        if (!((bitField0_ & 0x00000040) != 0)) {
+        if (!((bitField0_ & 0x00000020) != 0)) {
           jingluoArray_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray>(jingluoArray_);
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000020;
          }
       }
 
@@ -3223,7 +3075,7 @@ public final class InfraredV2AlgorithmClass {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
        */
       public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray> getJingluoArrayList() {
         if (jingluoArrayBuilder_ == null) {
@@ -3237,7 +3089,7 @@ public final class InfraredV2AlgorithmClass {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
        */
       public int getJingluoArrayCount() {
         if (jingluoArrayBuilder_ == null) {
@@ -3251,7 +3103,7 @@ public final class InfraredV2AlgorithmClass {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
        */
       public infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray getJingluoArray(int index) {
         if (jingluoArrayBuilder_ == null) {
@@ -3265,7 +3117,7 @@ public final class InfraredV2AlgorithmClass {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
        */
       public Builder setJingluoArray(
           int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray value) {
@@ -3286,7 +3138,7 @@ public final class InfraredV2AlgorithmClass {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
        */
       public Builder setJingluoArray(
           int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray.Builder builderForValue) {
@@ -3304,7 +3156,7 @@ public final class InfraredV2AlgorithmClass {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
        */
       public Builder addJingluoArray(infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray value) {
         if (jingluoArrayBuilder_ == null) {
@@ -3324,7 +3176,7 @@ public final class InfraredV2AlgorithmClass {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
        */
       public Builder addJingluoArray(
           int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray value) {
@@ -3345,7 +3197,7 @@ public final class InfraredV2AlgorithmClass {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
        */
       public Builder addJingluoArray(
           infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray.Builder builderForValue) {
@@ -3363,7 +3215,7 @@ public final class InfraredV2AlgorithmClass {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
        */
       public Builder addJingluoArray(
           int index, infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray.Builder builderForValue) {
@@ -3381,7 +3233,7 @@ public final class InfraredV2AlgorithmClass {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
        */
       public Builder addAllJingluoArray(
           java.lang.Iterable<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray> values) {
@@ -3400,12 +3252,12 @@ public final class InfraredV2AlgorithmClass {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
        */
       public Builder clearJingluoArray() {
         if (jingluoArrayBuilder_ == null) {
           jingluoArray_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000040);
+          bitField0_ = (bitField0_ & ~0x00000020);
           onChanged();
         } else {
           jingluoArrayBuilder_.clear();
@@ -3417,7 +3269,7 @@ public final class InfraredV2AlgorithmClass {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
        */
       public Builder removeJingluoArray(int index) {
         if (jingluoArrayBuilder_ == null) {
@@ -3434,7 +3286,7 @@ public final class InfraredV2AlgorithmClass {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
        */
       public infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray.Builder getJingluoArrayBuilder(
           int index) {
@@ -3445,7 +3297,7 @@ public final class InfraredV2AlgorithmClass {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
        */
       public infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArrayOrBuilder getJingluoArrayOrBuilder(
           int index) {
@@ -3459,7 +3311,7 @@ public final class InfraredV2AlgorithmClass {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
        */
       public java.util.List<? extends infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArrayOrBuilder> 
            getJingluoArrayOrBuilderList() {
@@ -3474,7 +3326,7 @@ public final class InfraredV2AlgorithmClass {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
        */
       public infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray.Builder addJingluoArrayBuilder() {
         return getJingluoArrayFieldBuilder().addBuilder(
@@ -3485,7 +3337,7 @@ public final class InfraredV2AlgorithmClass {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
        */
       public infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray.Builder addJingluoArrayBuilder(
           int index) {
@@ -3497,7 +3349,7 @@ public final class InfraredV2AlgorithmClass {
        * 经络数组
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 7;</code>
+       * <code>repeated .infrared_v2_algorithm.JingluoArray jingluo_array = 6;</code>
        */
       public java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray.Builder> 
            getJingluoArrayBuilderList() {
@@ -3510,7 +3362,7 @@ public final class InfraredV2AlgorithmClass {
           jingluoArrayBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray, infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArray.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.JingluoArrayOrBuilder>(
                   jingluoArray_,
-                  ((bitField0_ & 0x00000040) != 0),
+                  ((bitField0_ & 0x00000020) != 0),
                   getParentForChildren(),
                   isClean());
           jingluoArray_ = null;
@@ -3524,7 +3376,7 @@ public final class InfraredV2AlgorithmClass {
        * 错误信息
        * </pre>
        *
-       * <code>string error = 8;</code>
+       * <code>string error = 7;</code>
        * @return The error.
        */
       public java.lang.String getError() {
@@ -3544,7 +3396,7 @@ public final class InfraredV2AlgorithmClass {
        * 错误信息
        * </pre>
        *
-       * <code>string error = 8;</code>
+       * <code>string error = 7;</code>
        * @return The bytes for error.
        */
       public com.google.protobuf.ByteString
@@ -3565,7 +3417,7 @@ public final class InfraredV2AlgorithmClass {
        * 错误信息
        * </pre>
        *
-       * <code>string error = 8;</code>
+       * <code>string error = 7;</code>
        * @param value The error to set.
        * @return This builder for chaining.
        */
@@ -3573,7 +3425,7 @@ public final class InfraredV2AlgorithmClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         error_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -3582,12 +3434,12 @@ public final class InfraredV2AlgorithmClass {
        * 错误信息
        * </pre>
        *
-       * <code>string error = 8;</code>
+       * <code>string error = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearError() {
         error_ = getDefaultInstance().getError();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -3596,7 +3448,7 @@ public final class InfraredV2AlgorithmClass {
        * 错误信息
        * </pre>
        *
-       * <code>string error = 8;</code>
+       * <code>string error = 7;</code>
        * @param value The bytes for error to set.
        * @return This builder for chaining.
        */
@@ -3605,7 +3457,7 @@ public final class InfraredV2AlgorithmClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         error_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -18142,56 +17994,55 @@ public final class InfraredV2AlgorithmClass {
       "\205\001\n\033InfraredV2AlgorithmResponse\022\014\n\004code\030" +
       "\001 \001(\003\022\013\n\003msg\030\002 \001(\t\022\r\n\005msgId\030\003 \001(\t\022<\n\004dat" +
       "a\030\004 \001(\0132..infrared_v2_algorithm.Infrared" +
-      "V2AlgorithmData\"\320\002\n\027InfraredV2AlgorithmD" +
-      "ata\022\022\n\nrequest_id\030\001 \001(\t\022\020\n\010check_id\030\002 \001(" +
-      "\t\022\024\n\014algo_version\030\003 \001(\t\022@\n\006result\030\004 \001(\0132" +
-      "0.infrared_v2_algorithm.InfraredV2Algori" +
-      "thmResult\0224\n\nmask_array\030\005 \003(\0132 .infrared" +
-      "_v2_algorithm.MaskArray\0226\n\013point_array\030\006" +
-      " \003(\0132!.infrared_v2_algorithm.PointArray\022" +
-      ":\n\rjingluo_array\030\007 \003(\0132#.infrared_v2_alg" +
-      "orithm.JingluoArray\022\r\n\005error\030\010 \001(\t\"\203\002\n\031I" +
-      "nfraredV2AlgorithmResult\0229\n\014constitution" +
-      "\030\001 \003(\0132#.infrared_v2_algorithm.Constitut" +
-      "ion\0221\n\010syndrome\030\002 \003(\0132\037.infrared_v2_algo" +
-      "rithm.Syndrome\022\027\n\017syndrome_status\030\003 \003(\t\022" +
-      "\027\n\017yin_yang_status\030\004 \003(\t\022\024\n\014status_score" +
-      "\030\005 \001(\001\0220\n\010hb_temps\030\006 \003(\0132\036.infrared_v2_a" +
-      "lgorithm.HbTemps\"<\n\014Constitution\022\014\n\004name" +
-      "\030\001 \001(\t\022\017\n\007GB_code\030\002 \001(\t\022\r\n\005score\030\003 \001(\001\"z" +
-      "\n\010Syndrome\022\014\n\004name\030\001 \001(\t\022\017\n\007GB_Code\030\002 \001(" +
-      "\t\022\026\n\016severity_score\030\003 \001(\001\0227\n\007content\030\004 \003" +
-      "(\0132&.infrared_v2_algorithm.SyndromeConte" +
-      "nt\"\205\001\n\017SyndromeContent\022\020\n\010img_type\030\001 \001(\t" +
-      "\022\021\n\tmask_code\030\002 \001(\t\022@\n\010location\030\003 \001(\0132.." +
-      "infrared_v2_algorithm.SyndromeContentLoc" +
-      "ation\022\013\n\003res\030\004 \001(\t\"]\n\027SyndromeContentLoc" +
-      "ation\022\024\n\014region_label\030\001 \001(\t\022\023\n\013region_na" +
-      "me\030\002 \001(\t\022\027\n\017region_location\030\003 \003(\t\"I\n\007HbT" +
-      "emps\022\014\n\004name\030\001 \001(\t\0220\n\004temp\030\002 \001(\0132\".infra" +
-      "red_v2_algorithm.HbTempsTemp\"C\n\013HbTempsT" +
-      "emp\022\013\n\003max\030\001 \001(\001\022\013\n\003min\030\002 \001(\001\022\013\n\003avg\030\003 \001" +
-      "(\001\022\r\n\005delta\030\004 \001(\001\"|\n\tMaskArray\022\020\n\010img_ty" +
-      "pe\030\001 \001(\t\022\021\n\tmask_code\030\002 \001(\t\022\020\n\010mask_img\030" +
-      "\003 \001(\t\0228\n\007regions\030\004 \003(\0132\'.infrared_v2_alg" +
-      "orithm.MaskArrayRegions\"\202\001\n\020MaskArrayReg" +
-      "ions\022\024\n\014label_number\030\001 \001(\003\022\022\n\nlabel_name" +
-      "\030\002 \001(\t\022\013\n\003max\030\003 \001(\001\022\013\n\003min\030\004 \001(\001\022\013\n\003avg\030" +
-      "\005 \001(\001\022\016\n\006deltat\030\006 \001(\001\022\r\n\005ratio\030\007 \001(\001\"W\n\n" +
-      "PointArray\022\020\n\010img_type\030\001 \001(\t\0227\n\006points\030\002" +
-      " \003(\0132\'.infrared_v2_algorithm.PointArrayP" +
-      "oints\"\262\001\n\020PointArrayPoints\022\014\n\004name\030\001 \001(\t" +
-      "\022\020\n\010location\030\002 \003(\002\022\014\n\004temp\030\003 \001(\001\022\016\n\006delt" +
-      "at\030\004 \001(\001\022\014\n\004code\030\005 \001(\t\022\016\n\006status\030\006 \001(\003\022\021" +
-      "\n\tdeviation\030\007 \001(\001\022\022\n\ndifference\030\010 \001(\001\022\033\n" +
-      "\023current_temperature\030\t \001(\001\"\216\001\n\014JingluoAr" +
-      "ray\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\026\n\016jingl" +
-      "uo_status\030\003 \001(\003\022\031\n\021jingluo_deviation\030\004 \001" +
-      "(\001\022\025\n\rcircle_status\030\005 \001(\003\022\030\n\020circle_devi" +
-      "ation\030\006 \001(\001Bo\n\025infrared_v2_algorithmB\030In" +
-      "fraredV2AlgorithmClassZ<gitlab.yzygs.com" +
-      "/physician/idl/go/algo/infrared_v2_algor" +
-      "ithmb\006proto3"
+      "V2AlgorithmData\"\274\002\n\027InfraredV2AlgorithmD" +
+      "ata\022\020\n\010check_id\030\001 \001(\t\022\024\n\014algo_version\030\002 " +
+      "\001(\t\022@\n\006result\030\003 \001(\01320.infrared_v2_algori" +
+      "thm.InfraredV2AlgorithmResult\0224\n\nmask_ar" +
+      "ray\030\004 \003(\0132 .infrared_v2_algorithm.MaskAr" +
+      "ray\0226\n\013point_array\030\005 \003(\0132!.infrared_v2_a" +
+      "lgorithm.PointArray\022:\n\rjingluo_array\030\006 \003" +
+      "(\0132#.infrared_v2_algorithm.JingluoArray\022" +
+      "\r\n\005error\030\007 \001(\t\"\203\002\n\031InfraredV2AlgorithmRe" +
+      "sult\0229\n\014constitution\030\001 \003(\0132#.infrared_v2" +
+      "_algorithm.Constitution\0221\n\010syndrome\030\002 \003(" +
+      "\0132\037.infrared_v2_algorithm.Syndrome\022\027\n\017sy" +
+      "ndrome_status\030\003 \003(\t\022\027\n\017yin_yang_status\030\004" +
+      " \003(\t\022\024\n\014status_score\030\005 \001(\001\0220\n\010hb_temps\030\006" +
+      " \003(\0132\036.infrared_v2_algorithm.HbTemps\"<\n\014" +
+      "Constitution\022\014\n\004name\030\001 \001(\t\022\017\n\007GB_code\030\002 " +
+      "\001(\t\022\r\n\005score\030\003 \001(\001\"z\n\010Syndrome\022\014\n\004name\030\001" +
+      " \001(\t\022\017\n\007GB_Code\030\002 \001(\t\022\026\n\016severity_score\030" +
+      "\003 \001(\001\0227\n\007content\030\004 \003(\0132&.infrared_v2_alg" +
+      "orithm.SyndromeContent\"\205\001\n\017SyndromeConte" +
+      "nt\022\020\n\010img_type\030\001 \001(\t\022\021\n\tmask_code\030\002 \001(\t\022" +
+      "@\n\010location\030\003 \001(\0132..infrared_v2_algorith" +
+      "m.SyndromeContentLocation\022\013\n\003res\030\004 \001(\t\"]" +
+      "\n\027SyndromeContentLocation\022\024\n\014region_labe" +
+      "l\030\001 \001(\t\022\023\n\013region_name\030\002 \001(\t\022\027\n\017region_l" +
+      "ocation\030\003 \003(\t\"I\n\007HbTemps\022\014\n\004name\030\001 \001(\t\0220" +
+      "\n\004temp\030\002 \001(\0132\".infrared_v2_algorithm.HbT" +
+      "empsTemp\"C\n\013HbTempsTemp\022\013\n\003max\030\001 \001(\001\022\013\n\003" +
+      "min\030\002 \001(\001\022\013\n\003avg\030\003 \001(\001\022\r\n\005delta\030\004 \001(\001\"|\n" +
+      "\tMaskArray\022\020\n\010img_type\030\001 \001(\t\022\021\n\tmask_cod" +
+      "e\030\002 \001(\t\022\020\n\010mask_img\030\003 \001(\t\0228\n\007regions\030\004 \003" +
+      "(\0132\'.infrared_v2_algorithm.MaskArrayRegi" +
+      "ons\"\202\001\n\020MaskArrayRegions\022\024\n\014label_number" +
+      "\030\001 \001(\003\022\022\n\nlabel_name\030\002 \001(\t\022\013\n\003max\030\003 \001(\001\022" +
+      "\013\n\003min\030\004 \001(\001\022\013\n\003avg\030\005 \001(\001\022\016\n\006deltat\030\006 \001(" +
+      "\001\022\r\n\005ratio\030\007 \001(\001\"W\n\nPointArray\022\020\n\010img_ty" +
+      "pe\030\001 \001(\t\0227\n\006points\030\002 \003(\0132\'.infrared_v2_a" +
+      "lgorithm.PointArrayPoints\"\262\001\n\020PointArray" +
+      "Points\022\014\n\004name\030\001 \001(\t\022\020\n\010location\030\002 \003(\002\022\014" +
+      "\n\004temp\030\003 \001(\001\022\016\n\006deltat\030\004 \001(\001\022\014\n\004code\030\005 \001" +
+      "(\t\022\016\n\006status\030\006 \001(\003\022\021\n\tdeviation\030\007 \001(\001\022\022\n" +
+      "\ndifference\030\010 \001(\001\022\033\n\023current_temperature" +
+      "\030\t \001(\001\"\216\001\n\014JingluoArray\022\014\n\004name\030\001 \001(\t\022\014\n" +
+      "\004code\030\002 \001(\t\022\026\n\016jingluo_status\030\003 \001(\003\022\031\n\021j" +
+      "ingluo_deviation\030\004 \001(\001\022\025\n\rcircle_status\030" +
+      "\005 \001(\003\022\030\n\020circle_deviation\030\006 \001(\001Bo\n\025infra" +
+      "red_v2_algorithmB\030InfraredV2AlgorithmCla" +
+      "ssZ<gitlab.yzygs.com/physician/idl/go/al" +
+      "go/infrared_v2_algorithmb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -18208,7 +18059,7 @@ public final class InfraredV2AlgorithmClass {
     internal_static_infrared_v2_algorithm_InfraredV2AlgorithmData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_infrared_v2_algorithm_InfraredV2AlgorithmData_descriptor,
-        new java.lang.String[] { "RequestId", "CheckId", "AlgoVersion", "Result", "MaskArray", "PointArray", "JingluoArray", "Error", });
+        new java.lang.String[] { "CheckId", "AlgoVersion", "Result", "MaskArray", "PointArray", "JingluoArray", "Error", });
     internal_static_infrared_v2_algorithm_InfraredV2AlgorithmResult_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_infrared_v2_algorithm_InfraredV2AlgorithmResult_fieldAccessorTable = new

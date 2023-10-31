@@ -386,8 +386,6 @@ func (m *Data) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for RequestId
-
 	// no validation rules for CheckId
 
 	// no validation rules for AlgoVersion
