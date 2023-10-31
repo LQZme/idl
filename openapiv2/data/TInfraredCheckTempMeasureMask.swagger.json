@@ -331,9 +331,10 @@
                   "type": "string",
                   "title": "分类"
                 },
-                "show": {
+                "is_show": {
                   "type": "string",
-                  "format": "int64"
+                  "format": "int64",
+                  "title": "是否展示 1显示，2隐藏"
                 }
               }
             }
@@ -459,9 +460,10 @@
           "type": "string",
           "title": "分类"
         },
-        "show": {
+        "is_show": {
           "type": "string",
-          "format": "int64"
+          "format": "int64",
+          "title": "是否展示 1显示，2隐藏"
         }
       }
     },

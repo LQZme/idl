@@ -5976,10 +5976,14 @@ public final class TInfraredCheckTempMeasureMaskClass {
         getTypeBytes();
 
     /**
-     * <code>int64 show = 25;</code>
-     * @return The show.
+     * <pre>
+     *是否展示 1显示，2隐藏
+     * </pre>
+     *
+     * <code>int64 is_show = 25;</code>
+     * @return The isShow.
      */
-    long getShow();
+    long getIsShow();
   }
   /**
    * Protobuf type {@code data.medical.TemperatureMeasurementToolsItem}
@@ -7065,15 +7069,19 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
     }
 
-    public static final int SHOW_FIELD_NUMBER = 25;
-    private long show_ = 0L;
+    public static final int IS_SHOW_FIELD_NUMBER = 25;
+    private long isShow_ = 0L;
     /**
-     * <code>int64 show = 25;</code>
-     * @return The show.
+     * <pre>
+     *是否展示 1显示，2隐藏
+     * </pre>
+     *
+     * <code>int64 is_show = 25;</code>
+     * @return The isShow.
      */
     @java.lang.Override
-    public long getShow() {
-      return show_;
+    public long getIsShow() {
+      return isShow_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -7162,8 +7170,8 @@ public final class TInfraredCheckTempMeasureMaskClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 24, type_);
       }
-      if (show_ != 0L) {
-        output.writeInt64(25, show_);
+      if (isShow_ != 0L) {
+        output.writeInt64(25, isShow_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -7249,9 +7257,9 @@ public final class TInfraredCheckTempMeasureMaskClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(24, type_);
       }
-      if (show_ != 0L) {
+      if (isShow_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(25, show_);
+          .computeInt64Size(25, isShow_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -7316,8 +7324,8 @@ public final class TInfraredCheckTempMeasureMaskClass {
           .equals(other.getPositionType())) return false;
       if (!getType()
           .equals(other.getType())) return false;
-      if (getShow()
-          != other.getShow()) return false;
+      if (getIsShow()
+          != other.getIsShow()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7380,9 +7388,9 @@ public final class TInfraredCheckTempMeasureMaskClass {
       hash = (53 * hash) + getPositionType().hashCode();
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getType().hashCode();
-      hash = (37 * hash) + SHOW_FIELD_NUMBER;
+      hash = (37 * hash) + IS_SHOW_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getShow());
+          getIsShow());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7538,7 +7546,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
         number_ = "";
         positionType_ = "";
         type_ = "";
-        show_ = 0L;
+        isShow_ = 0L;
         return this;
       }
 
@@ -7645,7 +7653,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
           result.type_ = type_;
         }
         if (((from_bitField0_ & 0x01000000) != 0)) {
-          result.show_ = show_;
+          result.isShow_ = isShow_;
         }
       }
 
@@ -7807,8 +7815,8 @@ public final class TInfraredCheckTempMeasureMaskClass {
           bitField0_ |= 0x00800000;
           onChanged();
         }
-        if (other.getShow() != 0L) {
-          setShow(other.getShow());
+        if (other.getIsShow() != 0L) {
+          setIsShow(other.getIsShow());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -7957,7 +7965,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
                 break;
               } // case 194
               case 200: {
-                show_ = input.readInt64();
+                isShow_ = input.readInt64();
                 bitField0_ |= 0x01000000;
                 break;
               } // case 200
@@ -10030,34 +10038,46 @@ public final class TInfraredCheckTempMeasureMaskClass {
         return this;
       }
 
-      private long show_ ;
+      private long isShow_ ;
       /**
-       * <code>int64 show = 25;</code>
-       * @return The show.
+       * <pre>
+       *是否展示 1显示，2隐藏
+       * </pre>
+       *
+       * <code>int64 is_show = 25;</code>
+       * @return The isShow.
        */
       @java.lang.Override
-      public long getShow() {
-        return show_;
+      public long getIsShow() {
+        return isShow_;
       }
       /**
-       * <code>int64 show = 25;</code>
-       * @param value The show to set.
+       * <pre>
+       *是否展示 1显示，2隐藏
+       * </pre>
+       *
+       * <code>int64 is_show = 25;</code>
+       * @param value The isShow to set.
        * @return This builder for chaining.
        */
-      public Builder setShow(long value) {
+      public Builder setIsShow(long value) {
 
-        show_ = value;
+        isShow_ = value;
         bitField0_ |= 0x01000000;
         onChanged();
         return this;
       }
       /**
-       * <code>int64 show = 25;</code>
+       * <pre>
+       *是否展示 1显示，2隐藏
+       * </pre>
+       *
+       * <code>int64 is_show = 25;</code>
        * @return This builder for chaining.
        */
-      public Builder clearShow() {
+      public Builder clearIsShow() {
         bitField0_ = (bitField0_ & ~0x01000000);
-        show_ = 0L;
+        isShow_ = 0L;
         onChanged();
         return this;
       }
@@ -10184,7 +10204,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       "olsItem\">\n\rDeleteRequest\022\n\n\002id\030\001 \001(\003\022\020\n\010" +
       "check_id\030\002 \001(\t\022\017\n\007user_id\030\003 \001(\t\"5\n\020Delet" +
       "eAllRequest\022\020\n\010check_id\030\002 \001(\t\022\017\n\007user_id" +
-      "\030\003 \001(\t\"\232\004\n\037TemperatureMeasurementToolsIt" +
+      "\030\003 \001(\t\"\235\004\n\037TemperatureMeasurementToolsIt" +
       "em\022\n\n\002id\030\001 \001(\003\022\020\n\010check_id\030\002 \001(\t\022\017\n\007user" +
       "_id\030\003 \001(\t\022\020\n\010position\030\004 \001(\t\022\023\n\013region_ty" +
       "pe\030\005 \001(\003\022\023\n\013region_name\030\006 \001(\t\022\026\n\016region_" +
@@ -10197,31 +10217,31 @@ public final class TInfraredCheckTempMeasureMaskClass {
       "gion_point_x\030\022 \001(\t\022\034\n\024right_region_point" +
       "_y\030\023 \001(\t\022\016\n\006point1\030\024 \001(\t\022\016\n\006point2\030\025 \001(\t" +
       "\022\016\n\006number\030\026 \001(\t\022\025\n\rposition_type\030\027 \001(\t\022" +
-      "\014\n\004type\030\030 \001(\t\022\014\n\004show\030\031 \001(\0032\315\006\n#Infrared" +
-      "CheckTempMeasureMaskService\022\220\001\n\004List\022\031.d" +
-      "ata.medical.ListRequest\032\032.data.medical.L" +
-      "istResponse\"Q\202\323\344\223\002K\022I/v1/data/infrared_c" +
-      "heck_temp_measure_mask/check/{check_id}/" +
-      "user/{user_id}\022\223\001\n\006Create\022\033.data.medical" +
-      ".createRequest\032\026.google.protobuf.Empty\"T" +
-      "\202\323\344\223\002N\"I/v1/data/infrared_check_temp_mea" +
-      "sure_mask/check/{check_id}/user/{user_id" +
-      "}:\001*\022\306\001\n\006Update\022-.data.medical.Temperatu" +
-      "reMeasurementToolsItem\032-.data.medical.Te" +
-      "mperatureMeasurementToolsItem\"^\202\323\344\223\002X\032S/" +
-      "v1/data/infrared_check_temp_measure_mask" +
-      "/check/{check_id}/user/{user_id}/item/{i" +
-      "d}:\001*\022\232\001\n\006Delete\022\033.data.medical.DeleteRe" +
-      "quest\032\026.google.protobuf.Empty\"[\202\323\344\223\002U*S/" +
-      "v1/data/infrared_check_temp_measure_mask" +
-      "/check/{check_id}/user/{user_id}/item/{i" +
-      "d}\022\226\001\n\tDeleteAll\022\036.data.medical.DeleteAl" +
-      "lRequest\032\026.google.protobuf.Empty\"Q\202\323\344\223\002K" +
-      "*I/v1/data/infrared_check_temp_measure_m" +
-      "ask/check/{check_id}/user/{user_id}BZ\n\014d" +
-      "ata.medicalB\"TInfraredCheckTempMeasureMa" +
-      "skClassZ&gitlab.yzygs.com/physician/idl/" +
-      "go/datab\006proto3"
+      "\014\n\004type\030\030 \001(\t\022\017\n\007is_show\030\031 \001(\0032\315\006\n#Infra" +
+      "redCheckTempMeasureMaskService\022\220\001\n\004List\022" +
+      "\031.data.medical.ListRequest\032\032.data.medica" +
+      "l.ListResponse\"Q\202\323\344\223\002K\022I/v1/data/infrare" +
+      "d_check_temp_measure_mask/check/{check_i" +
+      "d}/user/{user_id}\022\223\001\n\006Create\022\033.data.medi" +
+      "cal.createRequest\032\026.google.protobuf.Empt" +
+      "y\"T\202\323\344\223\002N\"I/v1/data/infrared_check_temp_" +
+      "measure_mask/check/{check_id}/user/{user" +
+      "_id}:\001*\022\306\001\n\006Update\022-.data.medical.Temper" +
+      "atureMeasurementToolsItem\032-.data.medical" +
+      ".TemperatureMeasurementToolsItem\"^\202\323\344\223\002X" +
+      "\032S/v1/data/infrared_check_temp_measure_m" +
+      "ask/check/{check_id}/user/{user_id}/item" +
+      "/{id}:\001*\022\232\001\n\006Delete\022\033.data.medical.Delet" +
+      "eRequest\032\026.google.protobuf.Empty\"[\202\323\344\223\002U" +
+      "*S/v1/data/infrared_check_temp_measure_m" +
+      "ask/check/{check_id}/user/{user_id}/item" +
+      "/{id}\022\226\001\n\tDeleteAll\022\036.data.medical.Delet" +
+      "eAllRequest\032\026.google.protobuf.Empty\"Q\202\323\344" +
+      "\223\002K*I/v1/data/infrared_check_temp_measur" +
+      "e_mask/check/{check_id}/user/{user_id}BZ" +
+      "\n\014data.medicalB\"TInfraredCheckTempMeasur" +
+      "eMaskClassZ&gitlab.yzygs.com/physician/i" +
+      "dl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10270,7 +10290,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
     internal_static_data_medical_TemperatureMeasurementToolsItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TemperatureMeasurementToolsItem_descriptor,
-        new java.lang.String[] { "Id", "CheckId", "UserId", "Position", "RegionType", "RegionName", "RegionPointX", "RegionPointY", "RegionPointRadius", "RegionPointLength", "Status", "TempMax", "TempMin", "TempAvg", "UpdateTime", "UserName", "PositionName", "RightRegionPointX", "RightRegionPointY", "Point1", "Point2", "Number", "PositionType", "Type", "Show", });
+        new java.lang.String[] { "Id", "CheckId", "UserId", "Position", "RegionType", "RegionName", "RegionPointX", "RegionPointY", "RegionPointRadius", "RegionPointLength", "Status", "TempMax", "TempMin", "TempAvg", "UpdateTime", "UserName", "PositionName", "RightRegionPointX", "RightRegionPointY", "Point1", "Point2", "Number", "PositionType", "Type", "IsShow", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
