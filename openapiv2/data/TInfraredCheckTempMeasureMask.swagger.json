@@ -331,9 +331,9 @@
                   "type": "string",
                   "title": "分类"
                 },
-                "is_show": {
-                  "type": "string",
-                  "format": "int64",
+                "is_flag": {
+                  "type": "integer",
+                  "format": "int32",
                   "title": "是否展示 1显示，2隐藏"
                 }
               }
@@ -460,9 +460,9 @@
           "type": "string",
           "title": "分类"
         },
-        "is_show": {
-          "type": "string",
-          "format": "int64",
+        "is_flag": {
+          "type": "integer",
+          "format": "int32",
           "title": "是否展示 1显示，2隐藏"
         }
       }

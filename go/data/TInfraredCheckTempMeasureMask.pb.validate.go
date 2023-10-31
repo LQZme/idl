@@ -829,7 +829,7 @@ func (m *TemperatureMeasurementToolsItem) validate(all bool) error {
 
 	// no validation rules for Type
 
-	// no validation rules for IsShow
+	// no validation rules for IsFlag
 
 	if len(errors) > 0 {
 		return TemperatureMeasurementToolsItemMultiError(errors)

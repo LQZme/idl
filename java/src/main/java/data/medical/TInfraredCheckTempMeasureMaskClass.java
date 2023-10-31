@@ -5980,10 +5980,10 @@ public final class TInfraredCheckTempMeasureMaskClass {
      *是否展示 1显示，2隐藏
      * </pre>
      *
-     * <code>int64 is_show = 25;</code>
-     * @return The isShow.
+     * <code>int32 is_flag = 25;</code>
+     * @return The isFlag.
      */
-    long getIsShow();
+    int getIsFlag();
   }
   /**
    * Protobuf type {@code data.medical.TemperatureMeasurementToolsItem}
@@ -7069,19 +7069,19 @@ public final class TInfraredCheckTempMeasureMaskClass {
       }
     }
 
-    public static final int IS_SHOW_FIELD_NUMBER = 25;
-    private long isShow_ = 0L;
+    public static final int IS_FLAG_FIELD_NUMBER = 25;
+    private int isFlag_ = 0;
     /**
      * <pre>
      *是否展示 1显示，2隐藏
      * </pre>
      *
-     * <code>int64 is_show = 25;</code>
-     * @return The isShow.
+     * <code>int32 is_flag = 25;</code>
+     * @return The isFlag.
      */
     @java.lang.Override
-    public long getIsShow() {
-      return isShow_;
+    public int getIsFlag() {
+      return isFlag_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -7170,8 +7170,8 @@ public final class TInfraredCheckTempMeasureMaskClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 24, type_);
       }
-      if (isShow_ != 0L) {
-        output.writeInt64(25, isShow_);
+      if (isFlag_ != 0) {
+        output.writeInt32(25, isFlag_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -7257,9 +7257,9 @@ public final class TInfraredCheckTempMeasureMaskClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(24, type_);
       }
-      if (isShow_ != 0L) {
+      if (isFlag_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(25, isShow_);
+          .computeInt32Size(25, isFlag_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -7324,8 +7324,8 @@ public final class TInfraredCheckTempMeasureMaskClass {
           .equals(other.getPositionType())) return false;
       if (!getType()
           .equals(other.getType())) return false;
-      if (getIsShow()
-          != other.getIsShow()) return false;
+      if (getIsFlag()
+          != other.getIsFlag()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7388,9 +7388,8 @@ public final class TInfraredCheckTempMeasureMaskClass {
       hash = (53 * hash) + getPositionType().hashCode();
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getType().hashCode();
-      hash = (37 * hash) + IS_SHOW_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getIsShow());
+      hash = (37 * hash) + IS_FLAG_FIELD_NUMBER;
+      hash = (53 * hash) + getIsFlag();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7546,7 +7545,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
         number_ = "";
         positionType_ = "";
         type_ = "";
-        isShow_ = 0L;
+        isFlag_ = 0;
         return this;
       }
 
@@ -7653,7 +7652,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
           result.type_ = type_;
         }
         if (((from_bitField0_ & 0x01000000) != 0)) {
-          result.isShow_ = isShow_;
+          result.isFlag_ = isFlag_;
         }
       }
 
@@ -7815,8 +7814,8 @@ public final class TInfraredCheckTempMeasureMaskClass {
           bitField0_ |= 0x00800000;
           onChanged();
         }
-        if (other.getIsShow() != 0L) {
-          setIsShow(other.getIsShow());
+        if (other.getIsFlag() != 0) {
+          setIsFlag(other.getIsFlag());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -7965,7 +7964,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
                 break;
               } // case 194
               case 200: {
-                isShow_ = input.readInt64();
+                isFlag_ = input.readInt32();
                 bitField0_ |= 0x01000000;
                 break;
               } // case 200
@@ -10038,31 +10037,31 @@ public final class TInfraredCheckTempMeasureMaskClass {
         return this;
       }
 
-      private long isShow_ ;
+      private int isFlag_ ;
       /**
        * <pre>
        *是否展示 1显示，2隐藏
        * </pre>
        *
-       * <code>int64 is_show = 25;</code>
-       * @return The isShow.
+       * <code>int32 is_flag = 25;</code>
+       * @return The isFlag.
        */
       @java.lang.Override
-      public long getIsShow() {
-        return isShow_;
+      public int getIsFlag() {
+        return isFlag_;
       }
       /**
        * <pre>
        *是否展示 1显示，2隐藏
        * </pre>
        *
-       * <code>int64 is_show = 25;</code>
-       * @param value The isShow to set.
+       * <code>int32 is_flag = 25;</code>
+       * @param value The isFlag to set.
        * @return This builder for chaining.
        */
-      public Builder setIsShow(long value) {
+      public Builder setIsFlag(int value) {
 
-        isShow_ = value;
+        isFlag_ = value;
         bitField0_ |= 0x01000000;
         onChanged();
         return this;
@@ -10072,12 +10071,12 @@ public final class TInfraredCheckTempMeasureMaskClass {
        *是否展示 1显示，2隐藏
        * </pre>
        *
-       * <code>int64 is_show = 25;</code>
+       * <code>int32 is_flag = 25;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsShow() {
+      public Builder clearIsFlag() {
         bitField0_ = (bitField0_ & ~0x01000000);
-        isShow_ = 0L;
+        isFlag_ = 0;
         onChanged();
         return this;
       }
@@ -10217,7 +10216,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
       "gion_point_x\030\022 \001(\t\022\034\n\024right_region_point" +
       "_y\030\023 \001(\t\022\016\n\006point1\030\024 \001(\t\022\016\n\006point2\030\025 \001(\t" +
       "\022\016\n\006number\030\026 \001(\t\022\025\n\rposition_type\030\027 \001(\t\022" +
-      "\014\n\004type\030\030 \001(\t\022\017\n\007is_show\030\031 \001(\0032\315\006\n#Infra" +
+      "\014\n\004type\030\030 \001(\t\022\017\n\007is_flag\030\031 \001(\0052\315\006\n#Infra" +
       "redCheckTempMeasureMaskService\022\220\001\n\004List\022" +
       "\031.data.medical.ListRequest\032\032.data.medica" +
       "l.ListResponse\"Q\202\323\344\223\002K\022I/v1/data/infrare" +
@@ -10290,7 +10289,7 @@ public final class TInfraredCheckTempMeasureMaskClass {
     internal_static_data_medical_TemperatureMeasurementToolsItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TemperatureMeasurementToolsItem_descriptor,
-        new java.lang.String[] { "Id", "CheckId", "UserId", "Position", "RegionType", "RegionName", "RegionPointX", "RegionPointY", "RegionPointRadius", "RegionPointLength", "Status", "TempMax", "TempMin", "TempAvg", "UpdateTime", "UserName", "PositionName", "RightRegionPointX", "RightRegionPointY", "Point1", "Point2", "Number", "PositionType", "Type", "IsShow", });
+        new java.lang.String[] { "Id", "CheckId", "UserId", "Position", "RegionType", "RegionName", "RegionPointX", "RegionPointY", "RegionPointRadius", "RegionPointLength", "Status", "TempMax", "TempMin", "TempAvg", "UpdateTime", "UserName", "PositionName", "RightRegionPointX", "RightRegionPointY", "Point1", "Point2", "Number", "PositionType", "Type", "IsFlag", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
