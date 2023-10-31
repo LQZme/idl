@@ -330,6 +330,10 @@
                 "type": {
                   "type": "string",
                   "title": "分类"
+                },
+                "show": {
+                  "type": "string",
+                  "format": "int64"
                 }
               }
             }
@@ -454,6 +458,10 @@
         "type": {
           "type": "string",
           "title": "分类"
+        },
+        "show": {
+          "type": "string",
+          "format": "int64"
         }
       }
     },
