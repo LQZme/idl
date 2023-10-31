@@ -3289,30 +3289,10 @@ public final class WesternAlgorithmClass {
 
     /**
      * <pre>
-     *请求ID,不可重复
-     * </pre>
-     *
-     * <code>string request_id = 1;</code>
-     * @return The requestId.
-     */
-    java.lang.String getRequestId();
-    /**
-     * <pre>
-     *请求ID,不可重复
-     * </pre>
-     *
-     * <code>string request_id = 1;</code>
-     * @return The bytes for requestId.
-     */
-    com.google.protobuf.ByteString
-        getRequestIdBytes();
-
-    /**
-     * <pre>
      *检查记录ID
      * </pre>
      *
-     * <code>string check_id = 2;</code>
+     * <code>string check_id = 1;</code>
      * @return The checkId.
      */
     java.lang.String getCheckId();
@@ -3321,7 +3301,7 @@ public final class WesternAlgorithmClass {
      *检查记录ID
      * </pre>
      *
-     * <code>string check_id = 2;</code>
+     * <code>string check_id = 1;</code>
      * @return The bytes for checkId.
      */
     com.google.protobuf.ByteString
@@ -3332,7 +3312,7 @@ public final class WesternAlgorithmClass {
      *算法版本
      * </pre>
      *
-     * <code>string algo_version = 3;</code>
+     * <code>string algo_version = 2;</code>
      * @return The algoVersion.
      */
     java.lang.String getAlgoVersion();
@@ -3341,7 +3321,7 @@ public final class WesternAlgorithmClass {
      *算法版本
      * </pre>
      *
-     * <code>string algo_version = 3;</code>
+     * <code>string algo_version = 2;</code>
      * @return The bytes for algoVersion.
      */
     com.google.protobuf.ByteString
@@ -3352,7 +3332,7 @@ public final class WesternAlgorithmClass {
      *检查项目集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+     * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
      */
     java.util.List<western_algorithm.WesternAlgorithmClass.CheckListItem> 
         getCheckListList();
@@ -3361,7 +3341,7 @@ public final class WesternAlgorithmClass {
      *检查项目集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+     * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
      */
     western_algorithm.WesternAlgorithmClass.CheckListItem getCheckList(int index);
     /**
@@ -3369,7 +3349,7 @@ public final class WesternAlgorithmClass {
      *检查项目集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+     * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
      */
     int getCheckListCount();
     /**
@@ -3377,7 +3357,7 @@ public final class WesternAlgorithmClass {
      *检查项目集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+     * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
      */
     java.util.List<? extends western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder> 
         getCheckListOrBuilderList();
@@ -3386,7 +3366,7 @@ public final class WesternAlgorithmClass {
      *检查项目集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+     * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
      */
     western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder getCheckListOrBuilder(
         int index);
@@ -3396,7 +3376,7 @@ public final class WesternAlgorithmClass {
      *阳性结果集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+     * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
      */
     java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> 
         getPositiveListList();
@@ -3405,7 +3385,7 @@ public final class WesternAlgorithmClass {
      *阳性结果集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+     * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
      */
     western_algorithm.WesternAlgorithmClass.PositiveListItem getPositiveList(int index);
     /**
@@ -3413,7 +3393,7 @@ public final class WesternAlgorithmClass {
      *阳性结果集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+     * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
      */
     int getPositiveListCount();
     /**
@@ -3421,7 +3401,7 @@ public final class WesternAlgorithmClass {
      *阳性结果集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+     * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
      */
     java.util.List<? extends western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder> 
         getPositiveListOrBuilderList();
@@ -3430,7 +3410,7 @@ public final class WesternAlgorithmClass {
      *阳性结果集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+     * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
      */
     western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder getPositiveListOrBuilder(
         int index);
@@ -3440,7 +3420,7 @@ public final class WesternAlgorithmClass {
      *亚健康状态集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
      */
     java.util.List<western_algorithm.WesternAlgorithmClass.SubHealthListItem> 
         getSubHealthListList();
@@ -3449,7 +3429,7 @@ public final class WesternAlgorithmClass {
      *亚健康状态集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
      */
     western_algorithm.WesternAlgorithmClass.SubHealthListItem getSubHealthList(int index);
     /**
@@ -3457,7 +3437,7 @@ public final class WesternAlgorithmClass {
      *亚健康状态集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
      */
     int getSubHealthListCount();
     /**
@@ -3465,7 +3445,7 @@ public final class WesternAlgorithmClass {
      *亚健康状态集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
      */
     java.util.List<? extends western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder> 
         getSubHealthListOrBuilderList();
@@ -3474,7 +3454,7 @@ public final class WesternAlgorithmClass {
      *亚健康状态集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
      */
     western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder getSubHealthListOrBuilder(
         int index);
@@ -3484,7 +3464,7 @@ public final class WesternAlgorithmClass {
      * 错误信息
      * </pre>
      *
-     * <code>string error = 7;</code>
+     * <code>string error = 6;</code>
      * @return The error.
      */
     java.lang.String getError();
@@ -3493,7 +3473,7 @@ public final class WesternAlgorithmClass {
      * 错误信息
      * </pre>
      *
-     * <code>string error = 7;</code>
+     * <code>string error = 6;</code>
      * @return The bytes for error.
      */
     com.google.protobuf.ByteString
@@ -3516,7 +3496,6 @@ public final class WesternAlgorithmClass {
       super(builder);
     }
     private Data() {
-      requestId_ = "";
       checkId_ = "";
       algoVersion_ = "";
       checkList_ = java.util.Collections.emptyList();
@@ -3545,54 +3524,7 @@ public final class WesternAlgorithmClass {
               western_algorithm.WesternAlgorithmClass.Data.class, western_algorithm.WesternAlgorithmClass.Data.Builder.class);
     }
 
-    public static final int REQUEST_ID_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object requestId_ = "";
-    /**
-     * <pre>
-     *请求ID,不可重复
-     * </pre>
-     *
-     * <code>string request_id = 1;</code>
-     * @return The requestId.
-     */
-    @java.lang.Override
-    public java.lang.String getRequestId() {
-      java.lang.Object ref = requestId_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        requestId_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *请求ID,不可重复
-     * </pre>
-     *
-     * <code>string request_id = 1;</code>
-     * @return The bytes for requestId.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getRequestIdBytes() {
-      java.lang.Object ref = requestId_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        requestId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int CHECK_ID_FIELD_NUMBER = 2;
+    public static final int CHECK_ID_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object checkId_ = "";
     /**
@@ -3600,7 +3532,7 @@ public final class WesternAlgorithmClass {
      *检查记录ID
      * </pre>
      *
-     * <code>string check_id = 2;</code>
+     * <code>string check_id = 1;</code>
      * @return The checkId.
      */
     @java.lang.Override
@@ -3621,7 +3553,7 @@ public final class WesternAlgorithmClass {
      *检查记录ID
      * </pre>
      *
-     * <code>string check_id = 2;</code>
+     * <code>string check_id = 1;</code>
      * @return The bytes for checkId.
      */
     @java.lang.Override
@@ -3639,7 +3571,7 @@ public final class WesternAlgorithmClass {
       }
     }
 
-    public static final int ALGO_VERSION_FIELD_NUMBER = 3;
+    public static final int ALGO_VERSION_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object algoVersion_ = "";
     /**
@@ -3647,7 +3579,7 @@ public final class WesternAlgorithmClass {
      *算法版本
      * </pre>
      *
-     * <code>string algo_version = 3;</code>
+     * <code>string algo_version = 2;</code>
      * @return The algoVersion.
      */
     @java.lang.Override
@@ -3668,7 +3600,7 @@ public final class WesternAlgorithmClass {
      *算法版本
      * </pre>
      *
-     * <code>string algo_version = 3;</code>
+     * <code>string algo_version = 2;</code>
      * @return The bytes for algoVersion.
      */
     @java.lang.Override
@@ -3686,7 +3618,7 @@ public final class WesternAlgorithmClass {
       }
     }
 
-    public static final int CHECKLIST_FIELD_NUMBER = 4;
+    public static final int CHECKLIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<western_algorithm.WesternAlgorithmClass.CheckListItem> checkList_;
     /**
@@ -3694,7 +3626,7 @@ public final class WesternAlgorithmClass {
      *检查项目集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+     * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
      */
     @java.lang.Override
     public java.util.List<western_algorithm.WesternAlgorithmClass.CheckListItem> getCheckListList() {
@@ -3705,7 +3637,7 @@ public final class WesternAlgorithmClass {
      *检查项目集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+     * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder> 
@@ -3717,7 +3649,7 @@ public final class WesternAlgorithmClass {
      *检查项目集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+     * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
      */
     @java.lang.Override
     public int getCheckListCount() {
@@ -3728,7 +3660,7 @@ public final class WesternAlgorithmClass {
      *检查项目集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+     * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
      */
     @java.lang.Override
     public western_algorithm.WesternAlgorithmClass.CheckListItem getCheckList(int index) {
@@ -3739,7 +3671,7 @@ public final class WesternAlgorithmClass {
      *检查项目集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+     * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
      */
     @java.lang.Override
     public western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder getCheckListOrBuilder(
@@ -3747,7 +3679,7 @@ public final class WesternAlgorithmClass {
       return checkList_.get(index);
     }
 
-    public static final int POSITIVELIST_FIELD_NUMBER = 5;
+    public static final int POSITIVELIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> positiveList_;
     /**
@@ -3755,7 +3687,7 @@ public final class WesternAlgorithmClass {
      *阳性结果集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+     * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
      */
     @java.lang.Override
     public java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> getPositiveListList() {
@@ -3766,7 +3698,7 @@ public final class WesternAlgorithmClass {
      *阳性结果集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+     * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder> 
@@ -3778,7 +3710,7 @@ public final class WesternAlgorithmClass {
      *阳性结果集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+     * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
      */
     @java.lang.Override
     public int getPositiveListCount() {
@@ -3789,7 +3721,7 @@ public final class WesternAlgorithmClass {
      *阳性结果集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+     * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
      */
     @java.lang.Override
     public western_algorithm.WesternAlgorithmClass.PositiveListItem getPositiveList(int index) {
@@ -3800,7 +3732,7 @@ public final class WesternAlgorithmClass {
      *阳性结果集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+     * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
      */
     @java.lang.Override
     public western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder getPositiveListOrBuilder(
@@ -3808,7 +3740,7 @@ public final class WesternAlgorithmClass {
       return positiveList_.get(index);
     }
 
-    public static final int SUBHEALTHLIST_FIELD_NUMBER = 6;
+    public static final int SUBHEALTHLIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<western_algorithm.WesternAlgorithmClass.SubHealthListItem> subHealthList_;
     /**
@@ -3816,7 +3748,7 @@ public final class WesternAlgorithmClass {
      *亚健康状态集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
      */
     @java.lang.Override
     public java.util.List<western_algorithm.WesternAlgorithmClass.SubHealthListItem> getSubHealthListList() {
@@ -3827,7 +3759,7 @@ public final class WesternAlgorithmClass {
      *亚健康状态集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder> 
@@ -3839,7 +3771,7 @@ public final class WesternAlgorithmClass {
      *亚健康状态集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
      */
     @java.lang.Override
     public int getSubHealthListCount() {
@@ -3850,7 +3782,7 @@ public final class WesternAlgorithmClass {
      *亚健康状态集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
      */
     @java.lang.Override
     public western_algorithm.WesternAlgorithmClass.SubHealthListItem getSubHealthList(int index) {
@@ -3861,7 +3793,7 @@ public final class WesternAlgorithmClass {
      *亚健康状态集合
      * </pre>
      *
-     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+     * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
      */
     @java.lang.Override
     public western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder getSubHealthListOrBuilder(
@@ -3869,7 +3801,7 @@ public final class WesternAlgorithmClass {
       return subHealthList_.get(index);
     }
 
-    public static final int ERROR_FIELD_NUMBER = 7;
+    public static final int ERROR_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private volatile java.lang.Object error_ = "";
     /**
@@ -3877,7 +3809,7 @@ public final class WesternAlgorithmClass {
      * 错误信息
      * </pre>
      *
-     * <code>string error = 7;</code>
+     * <code>string error = 6;</code>
      * @return The error.
      */
     @java.lang.Override
@@ -3898,7 +3830,7 @@ public final class WesternAlgorithmClass {
      * 错误信息
      * </pre>
      *
-     * <code>string error = 7;</code>
+     * <code>string error = 6;</code>
      * @return The bytes for error.
      */
     @java.lang.Override
@@ -3930,26 +3862,23 @@ public final class WesternAlgorithmClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(requestId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, requestId_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, checkId_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(algoVersion_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, algoVersion_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, algoVersion_);
       }
       for (int i = 0; i < checkList_.size(); i++) {
-        output.writeMessage(4, checkList_.get(i));
+        output.writeMessage(3, checkList_.get(i));
       }
       for (int i = 0; i < positiveList_.size(); i++) {
-        output.writeMessage(5, positiveList_.get(i));
+        output.writeMessage(4, positiveList_.get(i));
       }
       for (int i = 0; i < subHealthList_.size(); i++) {
-        output.writeMessage(6, subHealthList_.get(i));
+        output.writeMessage(5, subHealthList_.get(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(error_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, error_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, error_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -3960,29 +3889,26 @@ public final class WesternAlgorithmClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(requestId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, requestId_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, checkId_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(algoVersion_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, algoVersion_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, algoVersion_);
       }
       for (int i = 0; i < checkList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, checkList_.get(i));
+          .computeMessageSize(3, checkList_.get(i));
       }
       for (int i = 0; i < positiveList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, positiveList_.get(i));
+          .computeMessageSize(4, positiveList_.get(i));
       }
       for (int i = 0; i < subHealthList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, subHealthList_.get(i));
+          .computeMessageSize(5, subHealthList_.get(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(error_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, error_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, error_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3999,8 +3925,6 @@ public final class WesternAlgorithmClass {
       }
       western_algorithm.WesternAlgorithmClass.Data other = (western_algorithm.WesternAlgorithmClass.Data) obj;
 
-      if (!getRequestId()
-          .equals(other.getRequestId())) return false;
       if (!getCheckId()
           .equals(other.getCheckId())) return false;
       if (!getAlgoVersion()
@@ -4024,8 +3948,6 @@ public final class WesternAlgorithmClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + REQUEST_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getRequestId().hashCode();
       hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCheckId().hashCode();
       hash = (37 * hash) + ALGO_VERSION_FIELD_NUMBER;
@@ -4179,7 +4101,6 @@ public final class WesternAlgorithmClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        requestId_ = "";
         checkId_ = "";
         algoVersion_ = "";
         if (checkListBuilder_ == null) {
@@ -4188,21 +4109,21 @@ public final class WesternAlgorithmClass {
           checkList_ = null;
           checkListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         if (positiveListBuilder_ == null) {
           positiveList_ = java.util.Collections.emptyList();
         } else {
           positiveList_ = null;
           positiveListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         if (subHealthListBuilder_ == null) {
           subHealthList_ = java.util.Collections.emptyList();
         } else {
           subHealthList_ = null;
           subHealthListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000010);
         error_ = "";
         return this;
       }
@@ -4238,27 +4159,27 @@ public final class WesternAlgorithmClass {
 
       private void buildPartialRepeatedFields(western_algorithm.WesternAlgorithmClass.Data result) {
         if (checkListBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             checkList_ = java.util.Collections.unmodifiableList(checkList_);
-            bitField0_ = (bitField0_ & ~0x00000008);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.checkList_ = checkList_;
         } else {
           result.checkList_ = checkListBuilder_.build();
         }
         if (positiveListBuilder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0)) {
+          if (((bitField0_ & 0x00000008) != 0)) {
             positiveList_ = java.util.Collections.unmodifiableList(positiveList_);
-            bitField0_ = (bitField0_ & ~0x00000010);
+            bitField0_ = (bitField0_ & ~0x00000008);
           }
           result.positiveList_ = positiveList_;
         } else {
           result.positiveList_ = positiveListBuilder_.build();
         }
         if (subHealthListBuilder_ == null) {
-          if (((bitField0_ & 0x00000020) != 0)) {
+          if (((bitField0_ & 0x00000010) != 0)) {
             subHealthList_ = java.util.Collections.unmodifiableList(subHealthList_);
-            bitField0_ = (bitField0_ & ~0x00000020);
+            bitField0_ = (bitField0_ & ~0x00000010);
           }
           result.subHealthList_ = subHealthList_;
         } else {
@@ -4269,15 +4190,12 @@ public final class WesternAlgorithmClass {
       private void buildPartial0(western_algorithm.WesternAlgorithmClass.Data result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.requestId_ = requestId_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.checkId_ = checkId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.algoVersion_ = algoVersion_;
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.error_ = error_;
         }
       }
@@ -4326,26 +4244,21 @@ public final class WesternAlgorithmClass {
 
       public Builder mergeFrom(western_algorithm.WesternAlgorithmClass.Data other) {
         if (other == western_algorithm.WesternAlgorithmClass.Data.getDefaultInstance()) return this;
-        if (!other.getRequestId().isEmpty()) {
-          requestId_ = other.requestId_;
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
         if (!other.getCheckId().isEmpty()) {
           checkId_ = other.checkId_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         if (!other.getAlgoVersion().isEmpty()) {
           algoVersion_ = other.algoVersion_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         if (checkListBuilder_ == null) {
           if (!other.checkList_.isEmpty()) {
             if (checkList_.isEmpty()) {
               checkList_ = other.checkList_;
-              bitField0_ = (bitField0_ & ~0x00000008);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureCheckListIsMutable();
               checkList_.addAll(other.checkList_);
@@ -4358,7 +4271,7 @@ public final class WesternAlgorithmClass {
               checkListBuilder_.dispose();
               checkListBuilder_ = null;
               checkList_ = other.checkList_;
-              bitField0_ = (bitField0_ & ~0x00000008);
+              bitField0_ = (bitField0_ & ~0x00000004);
               checkListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getCheckListFieldBuilder() : null;
@@ -4371,7 +4284,7 @@ public final class WesternAlgorithmClass {
           if (!other.positiveList_.isEmpty()) {
             if (positiveList_.isEmpty()) {
               positiveList_ = other.positiveList_;
-              bitField0_ = (bitField0_ & ~0x00000010);
+              bitField0_ = (bitField0_ & ~0x00000008);
             } else {
               ensurePositiveListIsMutable();
               positiveList_.addAll(other.positiveList_);
@@ -4384,7 +4297,7 @@ public final class WesternAlgorithmClass {
               positiveListBuilder_.dispose();
               positiveListBuilder_ = null;
               positiveList_ = other.positiveList_;
-              bitField0_ = (bitField0_ & ~0x00000010);
+              bitField0_ = (bitField0_ & ~0x00000008);
               positiveListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getPositiveListFieldBuilder() : null;
@@ -4397,7 +4310,7 @@ public final class WesternAlgorithmClass {
           if (!other.subHealthList_.isEmpty()) {
             if (subHealthList_.isEmpty()) {
               subHealthList_ = other.subHealthList_;
-              bitField0_ = (bitField0_ & ~0x00000020);
+              bitField0_ = (bitField0_ & ~0x00000010);
             } else {
               ensureSubHealthListIsMutable();
               subHealthList_.addAll(other.subHealthList_);
@@ -4410,7 +4323,7 @@ public final class WesternAlgorithmClass {
               subHealthListBuilder_.dispose();
               subHealthListBuilder_ = null;
               subHealthList_ = other.subHealthList_;
-              bitField0_ = (bitField0_ & ~0x00000020);
+              bitField0_ = (bitField0_ & ~0x00000010);
               subHealthListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getSubHealthListFieldBuilder() : null;
@@ -4421,7 +4334,7 @@ public final class WesternAlgorithmClass {
         }
         if (!other.getError().isEmpty()) {
           error_ = other.error_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -4451,21 +4364,16 @@ public final class WesternAlgorithmClass {
                 done = true;
                 break;
               case 10: {
-                requestId_ = input.readStringRequireUtf8();
+                checkId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
-                checkId_ = input.readStringRequireUtf8();
+                algoVersion_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
-                algoVersion_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 26
-              case 34: {
                 western_algorithm.WesternAlgorithmClass.CheckListItem m =
                     input.readMessage(
                         western_algorithm.WesternAlgorithmClass.CheckListItem.parser(),
@@ -4477,8 +4385,8 @@ public final class WesternAlgorithmClass {
                   checkListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
-              case 42: {
+              } // case 26
+              case 34: {
                 western_algorithm.WesternAlgorithmClass.PositiveListItem m =
                     input.readMessage(
                         western_algorithm.WesternAlgorithmClass.PositiveListItem.parser(),
@@ -4490,8 +4398,8 @@ public final class WesternAlgorithmClass {
                   positiveListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
-              case 50: {
+              } // case 34
+              case 42: {
                 western_algorithm.WesternAlgorithmClass.SubHealthListItem m =
                     input.readMessage(
                         western_algorithm.WesternAlgorithmClass.SubHealthListItem.parser(),
@@ -4503,12 +4411,12 @@ public final class WesternAlgorithmClass {
                   subHealthListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 50
-              case 58: {
+              } // case 42
+              case 50: {
                 error_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000020;
                 break;
-              } // case 58
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4526,105 +4434,13 @@ public final class WesternAlgorithmClass {
       }
       private int bitField0_;
 
-      private java.lang.Object requestId_ = "";
-      /**
-       * <pre>
-       *请求ID,不可重复
-       * </pre>
-       *
-       * <code>string request_id = 1;</code>
-       * @return The requestId.
-       */
-      public java.lang.String getRequestId() {
-        java.lang.Object ref = requestId_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          requestId_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       *请求ID,不可重复
-       * </pre>
-       *
-       * <code>string request_id = 1;</code>
-       * @return The bytes for requestId.
-       */
-      public com.google.protobuf.ByteString
-          getRequestIdBytes() {
-        java.lang.Object ref = requestId_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          requestId_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *请求ID,不可重复
-       * </pre>
-       *
-       * <code>string request_id = 1;</code>
-       * @param value The requestId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRequestId(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        requestId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *请求ID,不可重复
-       * </pre>
-       *
-       * <code>string request_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRequestId() {
-        requestId_ = getDefaultInstance().getRequestId();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *请求ID,不可重复
-       * </pre>
-       *
-       * <code>string request_id = 1;</code>
-       * @param value The bytes for requestId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRequestIdBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        requestId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
       private java.lang.Object checkId_ = "";
       /**
        * <pre>
        *检查记录ID
        * </pre>
        *
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 1;</code>
        * @return The checkId.
        */
       public java.lang.String getCheckId() {
@@ -4644,7 +4460,7 @@ public final class WesternAlgorithmClass {
        *检查记录ID
        * </pre>
        *
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 1;</code>
        * @return The bytes for checkId.
        */
       public com.google.protobuf.ByteString
@@ -4665,7 +4481,7 @@ public final class WesternAlgorithmClass {
        *检查记录ID
        * </pre>
        *
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 1;</code>
        * @param value The checkId to set.
        * @return This builder for chaining.
        */
@@ -4673,7 +4489,7 @@ public final class WesternAlgorithmClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         checkId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -4682,12 +4498,12 @@ public final class WesternAlgorithmClass {
        *检查记录ID
        * </pre>
        *
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckId() {
         checkId_ = getDefaultInstance().getCheckId();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
@@ -4696,7 +4512,7 @@ public final class WesternAlgorithmClass {
        *检查记录ID
        * </pre>
        *
-       * <code>string check_id = 2;</code>
+       * <code>string check_id = 1;</code>
        * @param value The bytes for checkId to set.
        * @return This builder for chaining.
        */
@@ -4705,7 +4521,7 @@ public final class WesternAlgorithmClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         checkId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -4716,7 +4532,7 @@ public final class WesternAlgorithmClass {
        *算法版本
        * </pre>
        *
-       * <code>string algo_version = 3;</code>
+       * <code>string algo_version = 2;</code>
        * @return The algoVersion.
        */
       public java.lang.String getAlgoVersion() {
@@ -4736,7 +4552,7 @@ public final class WesternAlgorithmClass {
        *算法版本
        * </pre>
        *
-       * <code>string algo_version = 3;</code>
+       * <code>string algo_version = 2;</code>
        * @return The bytes for algoVersion.
        */
       public com.google.protobuf.ByteString
@@ -4757,7 +4573,7 @@ public final class WesternAlgorithmClass {
        *算法版本
        * </pre>
        *
-       * <code>string algo_version = 3;</code>
+       * <code>string algo_version = 2;</code>
        * @param value The algoVersion to set.
        * @return This builder for chaining.
        */
@@ -4765,7 +4581,7 @@ public final class WesternAlgorithmClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         algoVersion_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -4774,12 +4590,12 @@ public final class WesternAlgorithmClass {
        *算法版本
        * </pre>
        *
-       * <code>string algo_version = 3;</code>
+       * <code>string algo_version = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearAlgoVersion() {
         algoVersion_ = getDefaultInstance().getAlgoVersion();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -4788,7 +4604,7 @@ public final class WesternAlgorithmClass {
        *算法版本
        * </pre>
        *
-       * <code>string algo_version = 3;</code>
+       * <code>string algo_version = 2;</code>
        * @param value The bytes for algoVersion to set.
        * @return This builder for chaining.
        */
@@ -4797,7 +4613,7 @@ public final class WesternAlgorithmClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         algoVersion_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -4805,9 +4621,9 @@ public final class WesternAlgorithmClass {
       private java.util.List<western_algorithm.WesternAlgorithmClass.CheckListItem> checkList_ =
         java.util.Collections.emptyList();
       private void ensureCheckListIsMutable() {
-        if (!((bitField0_ & 0x00000008) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           checkList_ = new java.util.ArrayList<western_algorithm.WesternAlgorithmClass.CheckListItem>(checkList_);
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -4819,7 +4635,7 @@ public final class WesternAlgorithmClass {
        *检查项目集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+       * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
        */
       public java.util.List<western_algorithm.WesternAlgorithmClass.CheckListItem> getCheckListList() {
         if (checkListBuilder_ == null) {
@@ -4833,7 +4649,7 @@ public final class WesternAlgorithmClass {
        *检查项目集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+       * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
        */
       public int getCheckListCount() {
         if (checkListBuilder_ == null) {
@@ -4847,7 +4663,7 @@ public final class WesternAlgorithmClass {
        *检查项目集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+       * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
        */
       public western_algorithm.WesternAlgorithmClass.CheckListItem getCheckList(int index) {
         if (checkListBuilder_ == null) {
@@ -4861,7 +4677,7 @@ public final class WesternAlgorithmClass {
        *检查项目集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+       * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
        */
       public Builder setCheckList(
           int index, western_algorithm.WesternAlgorithmClass.CheckListItem value) {
@@ -4882,7 +4698,7 @@ public final class WesternAlgorithmClass {
        *检查项目集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+       * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
        */
       public Builder setCheckList(
           int index, western_algorithm.WesternAlgorithmClass.CheckListItem.Builder builderForValue) {
@@ -4900,7 +4716,7 @@ public final class WesternAlgorithmClass {
        *检查项目集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+       * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
        */
       public Builder addCheckList(western_algorithm.WesternAlgorithmClass.CheckListItem value) {
         if (checkListBuilder_ == null) {
@@ -4920,7 +4736,7 @@ public final class WesternAlgorithmClass {
        *检查项目集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+       * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
        */
       public Builder addCheckList(
           int index, western_algorithm.WesternAlgorithmClass.CheckListItem value) {
@@ -4941,7 +4757,7 @@ public final class WesternAlgorithmClass {
        *检查项目集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+       * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
        */
       public Builder addCheckList(
           western_algorithm.WesternAlgorithmClass.CheckListItem.Builder builderForValue) {
@@ -4959,7 +4775,7 @@ public final class WesternAlgorithmClass {
        *检查项目集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+       * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
        */
       public Builder addCheckList(
           int index, western_algorithm.WesternAlgorithmClass.CheckListItem.Builder builderForValue) {
@@ -4977,7 +4793,7 @@ public final class WesternAlgorithmClass {
        *检查项目集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+       * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
        */
       public Builder addAllCheckList(
           java.lang.Iterable<? extends western_algorithm.WesternAlgorithmClass.CheckListItem> values) {
@@ -4996,12 +4812,12 @@ public final class WesternAlgorithmClass {
        *检查项目集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+       * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
        */
       public Builder clearCheckList() {
         if (checkListBuilder_ == null) {
           checkList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000008);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           checkListBuilder_.clear();
@@ -5013,7 +4829,7 @@ public final class WesternAlgorithmClass {
        *检查项目集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+       * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
        */
       public Builder removeCheckList(int index) {
         if (checkListBuilder_ == null) {
@@ -5030,7 +4846,7 @@ public final class WesternAlgorithmClass {
        *检查项目集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+       * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
        */
       public western_algorithm.WesternAlgorithmClass.CheckListItem.Builder getCheckListBuilder(
           int index) {
@@ -5041,7 +4857,7 @@ public final class WesternAlgorithmClass {
        *检查项目集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+       * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
        */
       public western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder getCheckListOrBuilder(
           int index) {
@@ -5055,7 +4871,7 @@ public final class WesternAlgorithmClass {
        *检查项目集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+       * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
        */
       public java.util.List<? extends western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder> 
            getCheckListOrBuilderList() {
@@ -5070,7 +4886,7 @@ public final class WesternAlgorithmClass {
        *检查项目集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+       * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
        */
       public western_algorithm.WesternAlgorithmClass.CheckListItem.Builder addCheckListBuilder() {
         return getCheckListFieldBuilder().addBuilder(
@@ -5081,7 +4897,7 @@ public final class WesternAlgorithmClass {
        *检查项目集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+       * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
        */
       public western_algorithm.WesternAlgorithmClass.CheckListItem.Builder addCheckListBuilder(
           int index) {
@@ -5093,7 +4909,7 @@ public final class WesternAlgorithmClass {
        *检查项目集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.CheckListItem checkList = 4;</code>
+       * <code>repeated .western_algorithm.CheckListItem checkList = 3;</code>
        */
       public java.util.List<western_algorithm.WesternAlgorithmClass.CheckListItem.Builder> 
            getCheckListBuilderList() {
@@ -5106,7 +4922,7 @@ public final class WesternAlgorithmClass {
           checkListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               western_algorithm.WesternAlgorithmClass.CheckListItem, western_algorithm.WesternAlgorithmClass.CheckListItem.Builder, western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder>(
                   checkList_,
-                  ((bitField0_ & 0x00000008) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           checkList_ = null;
@@ -5117,9 +4933,9 @@ public final class WesternAlgorithmClass {
       private java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> positiveList_ =
         java.util.Collections.emptyList();
       private void ensurePositiveListIsMutable() {
-        if (!((bitField0_ & 0x00000010) != 0)) {
+        if (!((bitField0_ & 0x00000008) != 0)) {
           positiveList_ = new java.util.ArrayList<western_algorithm.WesternAlgorithmClass.PositiveListItem>(positiveList_);
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000008;
          }
       }
 
@@ -5131,7 +4947,7 @@ public final class WesternAlgorithmClass {
        *阳性结果集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
        */
       public java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> getPositiveListList() {
         if (positiveListBuilder_ == null) {
@@ -5145,7 +4961,7 @@ public final class WesternAlgorithmClass {
        *阳性结果集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
        */
       public int getPositiveListCount() {
         if (positiveListBuilder_ == null) {
@@ -5159,7 +4975,7 @@ public final class WesternAlgorithmClass {
        *阳性结果集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
        */
       public western_algorithm.WesternAlgorithmClass.PositiveListItem getPositiveList(int index) {
         if (positiveListBuilder_ == null) {
@@ -5173,7 +4989,7 @@ public final class WesternAlgorithmClass {
        *阳性结果集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
        */
       public Builder setPositiveList(
           int index, western_algorithm.WesternAlgorithmClass.PositiveListItem value) {
@@ -5194,7 +5010,7 @@ public final class WesternAlgorithmClass {
        *阳性结果集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
        */
       public Builder setPositiveList(
           int index, western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder builderForValue) {
@@ -5212,7 +5028,7 @@ public final class WesternAlgorithmClass {
        *阳性结果集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
        */
       public Builder addPositiveList(western_algorithm.WesternAlgorithmClass.PositiveListItem value) {
         if (positiveListBuilder_ == null) {
@@ -5232,7 +5048,7 @@ public final class WesternAlgorithmClass {
        *阳性结果集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
        */
       public Builder addPositiveList(
           int index, western_algorithm.WesternAlgorithmClass.PositiveListItem value) {
@@ -5253,7 +5069,7 @@ public final class WesternAlgorithmClass {
        *阳性结果集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
        */
       public Builder addPositiveList(
           western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder builderForValue) {
@@ -5271,7 +5087,7 @@ public final class WesternAlgorithmClass {
        *阳性结果集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
        */
       public Builder addPositiveList(
           int index, western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder builderForValue) {
@@ -5289,7 +5105,7 @@ public final class WesternAlgorithmClass {
        *阳性结果集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
        */
       public Builder addAllPositiveList(
           java.lang.Iterable<? extends western_algorithm.WesternAlgorithmClass.PositiveListItem> values) {
@@ -5308,12 +5124,12 @@ public final class WesternAlgorithmClass {
        *阳性结果集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
        */
       public Builder clearPositiveList() {
         if (positiveListBuilder_ == null) {
           positiveList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000010);
+          bitField0_ = (bitField0_ & ~0x00000008);
           onChanged();
         } else {
           positiveListBuilder_.clear();
@@ -5325,7 +5141,7 @@ public final class WesternAlgorithmClass {
        *阳性结果集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
        */
       public Builder removePositiveList(int index) {
         if (positiveListBuilder_ == null) {
@@ -5342,7 +5158,7 @@ public final class WesternAlgorithmClass {
        *阳性结果集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
        */
       public western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder getPositiveListBuilder(
           int index) {
@@ -5353,7 +5169,7 @@ public final class WesternAlgorithmClass {
        *阳性结果集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
        */
       public western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder getPositiveListOrBuilder(
           int index) {
@@ -5367,7 +5183,7 @@ public final class WesternAlgorithmClass {
        *阳性结果集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
        */
       public java.util.List<? extends western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder> 
            getPositiveListOrBuilderList() {
@@ -5382,7 +5198,7 @@ public final class WesternAlgorithmClass {
        *阳性结果集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
        */
       public western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder addPositiveListBuilder() {
         return getPositiveListFieldBuilder().addBuilder(
@@ -5393,7 +5209,7 @@ public final class WesternAlgorithmClass {
        *阳性结果集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
        */
       public western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder addPositiveListBuilder(
           int index) {
@@ -5405,7 +5221,7 @@ public final class WesternAlgorithmClass {
        *阳性结果集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.PositiveListItem positiveList = 5;</code>
+       * <code>repeated .western_algorithm.PositiveListItem positiveList = 4;</code>
        */
       public java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder> 
            getPositiveListBuilderList() {
@@ -5418,7 +5234,7 @@ public final class WesternAlgorithmClass {
           positiveListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               western_algorithm.WesternAlgorithmClass.PositiveListItem, western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder, western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder>(
                   positiveList_,
-                  ((bitField0_ & 0x00000010) != 0),
+                  ((bitField0_ & 0x00000008) != 0),
                   getParentForChildren(),
                   isClean());
           positiveList_ = null;
@@ -5429,9 +5245,9 @@ public final class WesternAlgorithmClass {
       private java.util.List<western_algorithm.WesternAlgorithmClass.SubHealthListItem> subHealthList_ =
         java.util.Collections.emptyList();
       private void ensureSubHealthListIsMutable() {
-        if (!((bitField0_ & 0x00000020) != 0)) {
+        if (!((bitField0_ & 0x00000010) != 0)) {
           subHealthList_ = new java.util.ArrayList<western_algorithm.WesternAlgorithmClass.SubHealthListItem>(subHealthList_);
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000010;
          }
       }
 
@@ -5443,7 +5259,7 @@ public final class WesternAlgorithmClass {
        *亚健康状态集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
        */
       public java.util.List<western_algorithm.WesternAlgorithmClass.SubHealthListItem> getSubHealthListList() {
         if (subHealthListBuilder_ == null) {
@@ -5457,7 +5273,7 @@ public final class WesternAlgorithmClass {
        *亚健康状态集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
        */
       public int getSubHealthListCount() {
         if (subHealthListBuilder_ == null) {
@@ -5471,7 +5287,7 @@ public final class WesternAlgorithmClass {
        *亚健康状态集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
        */
       public western_algorithm.WesternAlgorithmClass.SubHealthListItem getSubHealthList(int index) {
         if (subHealthListBuilder_ == null) {
@@ -5485,7 +5301,7 @@ public final class WesternAlgorithmClass {
        *亚健康状态集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
        */
       public Builder setSubHealthList(
           int index, western_algorithm.WesternAlgorithmClass.SubHealthListItem value) {
@@ -5506,7 +5322,7 @@ public final class WesternAlgorithmClass {
        *亚健康状态集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
        */
       public Builder setSubHealthList(
           int index, western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder builderForValue) {
@@ -5524,7 +5340,7 @@ public final class WesternAlgorithmClass {
        *亚健康状态集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
        */
       public Builder addSubHealthList(western_algorithm.WesternAlgorithmClass.SubHealthListItem value) {
         if (subHealthListBuilder_ == null) {
@@ -5544,7 +5360,7 @@ public final class WesternAlgorithmClass {
        *亚健康状态集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
        */
       public Builder addSubHealthList(
           int index, western_algorithm.WesternAlgorithmClass.SubHealthListItem value) {
@@ -5565,7 +5381,7 @@ public final class WesternAlgorithmClass {
        *亚健康状态集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
        */
       public Builder addSubHealthList(
           western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder builderForValue) {
@@ -5583,7 +5399,7 @@ public final class WesternAlgorithmClass {
        *亚健康状态集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
        */
       public Builder addSubHealthList(
           int index, western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder builderForValue) {
@@ -5601,7 +5417,7 @@ public final class WesternAlgorithmClass {
        *亚健康状态集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
        */
       public Builder addAllSubHealthList(
           java.lang.Iterable<? extends western_algorithm.WesternAlgorithmClass.SubHealthListItem> values) {
@@ -5620,12 +5436,12 @@ public final class WesternAlgorithmClass {
        *亚健康状态集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
        */
       public Builder clearSubHealthList() {
         if (subHealthListBuilder_ == null) {
           subHealthList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000020);
+          bitField0_ = (bitField0_ & ~0x00000010);
           onChanged();
         } else {
           subHealthListBuilder_.clear();
@@ -5637,7 +5453,7 @@ public final class WesternAlgorithmClass {
        *亚健康状态集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
        */
       public Builder removeSubHealthList(int index) {
         if (subHealthListBuilder_ == null) {
@@ -5654,7 +5470,7 @@ public final class WesternAlgorithmClass {
        *亚健康状态集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
        */
       public western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder getSubHealthListBuilder(
           int index) {
@@ -5665,7 +5481,7 @@ public final class WesternAlgorithmClass {
        *亚健康状态集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
        */
       public western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder getSubHealthListOrBuilder(
           int index) {
@@ -5679,7 +5495,7 @@ public final class WesternAlgorithmClass {
        *亚健康状态集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
        */
       public java.util.List<? extends western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder> 
            getSubHealthListOrBuilderList() {
@@ -5694,7 +5510,7 @@ public final class WesternAlgorithmClass {
        *亚健康状态集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
        */
       public western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder addSubHealthListBuilder() {
         return getSubHealthListFieldBuilder().addBuilder(
@@ -5705,7 +5521,7 @@ public final class WesternAlgorithmClass {
        *亚健康状态集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
        */
       public western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder addSubHealthListBuilder(
           int index) {
@@ -5717,7 +5533,7 @@ public final class WesternAlgorithmClass {
        *亚健康状态集合
        * </pre>
        *
-       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 6;</code>
+       * <code>repeated .western_algorithm.SubHealthListItem subHealthList = 5;</code>
        */
       public java.util.List<western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder> 
            getSubHealthListBuilderList() {
@@ -5730,7 +5546,7 @@ public final class WesternAlgorithmClass {
           subHealthListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               western_algorithm.WesternAlgorithmClass.SubHealthListItem, western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder, western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder>(
                   subHealthList_,
-                  ((bitField0_ & 0x00000020) != 0),
+                  ((bitField0_ & 0x00000010) != 0),
                   getParentForChildren(),
                   isClean());
           subHealthList_ = null;
@@ -5744,7 +5560,7 @@ public final class WesternAlgorithmClass {
        * 错误信息
        * </pre>
        *
-       * <code>string error = 7;</code>
+       * <code>string error = 6;</code>
        * @return The error.
        */
       public java.lang.String getError() {
@@ -5764,7 +5580,7 @@ public final class WesternAlgorithmClass {
        * 错误信息
        * </pre>
        *
-       * <code>string error = 7;</code>
+       * <code>string error = 6;</code>
        * @return The bytes for error.
        */
       public com.google.protobuf.ByteString
@@ -5785,7 +5601,7 @@ public final class WesternAlgorithmClass {
        * 错误信息
        * </pre>
        *
-       * <code>string error = 7;</code>
+       * <code>string error = 6;</code>
        * @param value The error to set.
        * @return This builder for chaining.
        */
@@ -5793,7 +5609,7 @@ public final class WesternAlgorithmClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         error_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -5802,12 +5618,12 @@ public final class WesternAlgorithmClass {
        * 错误信息
        * </pre>
        *
-       * <code>string error = 7;</code>
+       * <code>string error = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearError() {
         error_ = getDefaultInstance().getError();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -5816,7 +5632,7 @@ public final class WesternAlgorithmClass {
        * 错误信息
        * </pre>
        *
-       * <code>string error = 7;</code>
+       * <code>string error = 6;</code>
        * @param value The bytes for error to set.
        * @return This builder for chaining.
        */
@@ -5825,7 +5641,7 @@ public final class WesternAlgorithmClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         error_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -7004,19 +6820,18 @@ public final class WesternAlgorithmClass {
       "e\030\003 \001(\001\022\017\n\007explain\030\004 \001(\t\022\r\n\005order\030\005 \001(\003\"" +
       "_\n\021SubHealthListItem\022\014\n\004name\030\001 \001(\t\022\r\n\005le" +
       "vel\030\002 \001(\t\022\r\n\005score\030\003 \001(\001\022\017\n\007explain\030\004 \001(" +
-      "\t\022\r\n\005order\030\005 \001(\003\"\376\001\n\004Data\022\022\n\nrequest_id\030" +
-      "\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\024\n\014algo_version\030" +
-      "\003 \001(\t\0223\n\tcheckList\030\004 \003(\0132 .western_algor" +
-      "ithm.CheckListItem\0229\n\014positiveList\030\005 \003(\013" +
-      "2#.western_algorithm.PositiveListItem\022;\n" +
-      "\rsubHealthList\030\006 \003(\0132$.western_algorithm" +
-      ".SubHealthListItem\022\r\n\005error\030\007 \001(\t\"k\n\030Wes" +
-      "ternAlgorithmResponse\022\014\n\004code\030\001 \001(\003\022\013\n\003m" +
-      "sg\030\002 \001(\t\022\r\n\005msgId\030\003 \001(\t\022%\n\004data\030\004 \001(\0132\027." +
-      "western_algorithm.DataBd\n\021western_algori" +
-      "thmB\025WesternAlgorithmClassZ8gitlab.yzygs" +
-      ".com/physician/idl/go/algo/western_algor" +
-      "ithmb\006proto3"
+      "\t\022\r\n\005order\030\005 \001(\003\"\352\001\n\004Data\022\020\n\010check_id\030\001 " +
+      "\001(\t\022\024\n\014algo_version\030\002 \001(\t\0223\n\tcheckList\030\003" +
+      " \003(\0132 .western_algorithm.CheckListItem\0229" +
+      "\n\014positiveList\030\004 \003(\0132#.western_algorithm" +
+      ".PositiveListItem\022;\n\rsubHealthList\030\005 \003(\013" +
+      "2$.western_algorithm.SubHealthListItem\022\r" +
+      "\n\005error\030\006 \001(\t\"k\n\030WesternAlgorithmRespons" +
+      "e\022\014\n\004code\030\001 \001(\003\022\013\n\003msg\030\002 \001(\t\022\r\n\005msgId\030\003 " +
+      "\001(\t\022%\n\004data\030\004 \001(\0132\027.western_algorithm.Da" +
+      "taBd\n\021western_algorithmB\025WesternAlgorith" +
+      "mClassZ8gitlab.yzygs.com/physician/idl/g" +
+      "o/algo/western_algorithmb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -7045,7 +6860,7 @@ public final class WesternAlgorithmClass {
     internal_static_western_algorithm_Data_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_western_algorithm_Data_descriptor,
-        new java.lang.String[] { "RequestId", "CheckId", "AlgoVersion", "CheckList", "PositiveList", "SubHealthList", "Error", });
+        new java.lang.String[] { "CheckId", "AlgoVersion", "CheckList", "PositiveList", "SubHealthList", "Error", });
     internal_static_western_algorithm_WesternAlgorithmResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_western_algorithm_WesternAlgorithmResponse_fieldAccessorTable = new
