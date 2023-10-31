@@ -102,6 +102,5 @@ message TemperatureMeasurementToolsItem{
   string number = 22;//数量
   string position_type = 23;//体位类型
   string type  =24;//分类
-  int64 is_show = 25;//是否展示 1显示，2隐藏
 }
 
