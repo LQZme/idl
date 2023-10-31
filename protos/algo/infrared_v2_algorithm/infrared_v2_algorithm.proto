@@ -137,7 +137,7 @@ message PointArrayPoints {
   // 	穴位编码
   string name = 1;
   // index0为x轴 1为y轴
-  repeated int64 location = 2;
+  repeated float location = 2;
   // 穴位温度
   double temp = 3;
   double deltat = 4;
