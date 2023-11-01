@@ -24,7 +24,7 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type InfraredCheckTempMeasureMaskServiceClient interface {
 	// 获取列表
-	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
+	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*CreateRequest, error)
 	// 创建
 	Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新
@@ -43,8 +43,8 @@ func NewInfraredCheckTempMeasureMaskServiceClient(cc grpc.ClientConnInterface) I
 	return &infraredCheckTempMeasureMaskServiceClient{cc}
 }
 
-func (c *infraredCheckTempMeasureMaskServiceClient) List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
-	out := new(ListResponse)
+func (c *infraredCheckTempMeasureMaskServiceClient) List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*CreateRequest, error) {
+	out := new(CreateRequest)
 	err := c.cc.Invoke(ctx, "/data.medical.InfraredCheckTempMeasureMaskService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -93,7 +93,7 @@ func (c *infraredCheckTempMeasureMaskServiceClient) DeleteAll(ctx context.Contex
 // for forward compatibility
 type InfraredCheckTempMeasureMaskServiceServer interface {
 	// 获取列表
-	List(context.Context, *ListRequest) (*ListResponse, error)
+	List(context.Context, *ListRequest) (*CreateRequest, error)
 	// 创建
 	Create(context.Context, *CreateRequest) (*emptypb.Empty, error)
 	// 更新
@@ -109,7 +109,7 @@ type InfraredCheckTempMeasureMaskServiceServer interface {
 type UnimplementedInfraredCheckTempMeasureMaskServiceServer struct {
 }
 
-func (UnimplementedInfraredCheckTempMeasureMaskServiceServer) List(context.Context, *ListRequest) (*ListResponse, error) {
+func (UnimplementedInfraredCheckTempMeasureMaskServiceServer) List(context.Context, *ListRequest) (*CreateRequest, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
 func (UnimplementedInfraredCheckTempMeasureMaskServiceServer) Create(context.Context, *CreateRequest) (*emptypb.Empty, error) {

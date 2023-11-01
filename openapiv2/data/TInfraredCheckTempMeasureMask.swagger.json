@@ -24,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/medicalListResponse"
+              "$ref": "#/definitions/medicalcreateRequest"
             }
           },
           "default": {
@@ -342,18 +342,6 @@
     }
   },
   "definitions": {
-    "medicalListResponse": {
-      "type": "object",
-      "properties": {
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/medicalTemperatureMeasurementToolsItem"
-          }
-        }
-      }
-    },
     "medicalTemperatureMeasurementToolsItem": {
       "type": "object",
       "properties": {
@@ -471,6 +459,24 @@
           "items": {
             "type": "object",
             "$ref": "#/definitions/medicalTemperatureMeasurementToolsItem"
+          }
+        }
+      }
+    },
+    "medicalcreateRequest": {
+      "type": "object",
+      "properties": {
+        "check_id": {
+          "type": "string"
+        },
+        "user_id": {
+          "type": "string"
+        },
+        "item": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalcreatePosition"
           }
         }
       }

@@ -19,28 +19,28 @@ public final class InfraredCheckTempMeasureMaskServiceGrpc {
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<data.medical.TInfraredCheckTempMeasureMaskClass.ListRequest,
-      data.medical.TInfraredCheckTempMeasureMaskClass.ListResponse> getListMethod;
+      data.medical.TInfraredCheckTempMeasureMaskClass.createRequest> getListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "List",
       requestType = data.medical.TInfraredCheckTempMeasureMaskClass.ListRequest.class,
-      responseType = data.medical.TInfraredCheckTempMeasureMaskClass.ListResponse.class,
+      responseType = data.medical.TInfraredCheckTempMeasureMaskClass.createRequest.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<data.medical.TInfraredCheckTempMeasureMaskClass.ListRequest,
-      data.medical.TInfraredCheckTempMeasureMaskClass.ListResponse> getListMethod() {
-    io.grpc.MethodDescriptor<data.medical.TInfraredCheckTempMeasureMaskClass.ListRequest, data.medical.TInfraredCheckTempMeasureMaskClass.ListResponse> getListMethod;
+      data.medical.TInfraredCheckTempMeasureMaskClass.createRequest> getListMethod() {
+    io.grpc.MethodDescriptor<data.medical.TInfraredCheckTempMeasureMaskClass.ListRequest, data.medical.TInfraredCheckTempMeasureMaskClass.createRequest> getListMethod;
     if ((getListMethod = InfraredCheckTempMeasureMaskServiceGrpc.getListMethod) == null) {
       synchronized (InfraredCheckTempMeasureMaskServiceGrpc.class) {
         if ((getListMethod = InfraredCheckTempMeasureMaskServiceGrpc.getListMethod) == null) {
           InfraredCheckTempMeasureMaskServiceGrpc.getListMethod = getListMethod =
-              io.grpc.MethodDescriptor.<data.medical.TInfraredCheckTempMeasureMaskClass.ListRequest, data.medical.TInfraredCheckTempMeasureMaskClass.ListResponse>newBuilder()
+              io.grpc.MethodDescriptor.<data.medical.TInfraredCheckTempMeasureMaskClass.ListRequest, data.medical.TInfraredCheckTempMeasureMaskClass.createRequest>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "List"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   data.medical.TInfraredCheckTempMeasureMaskClass.ListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.TInfraredCheckTempMeasureMaskClass.ListResponse.getDefaultInstance()))
+                  data.medical.TInfraredCheckTempMeasureMaskClass.createRequest.getDefaultInstance()))
               .setSchemaDescriptor(new InfraredCheckTempMeasureMaskServiceMethodDescriptorSupplier("List"))
               .build();
         }
@@ -230,7 +230,7 @@ public final class InfraredCheckTempMeasureMaskServiceGrpc {
      * </pre>
      */
     public void list(data.medical.TInfraredCheckTempMeasureMaskClass.ListRequest request,
-        io.grpc.stub.StreamObserver<data.medical.TInfraredCheckTempMeasureMaskClass.ListResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<data.medical.TInfraredCheckTempMeasureMaskClass.createRequest> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListMethod(), responseObserver);
     }
 
@@ -281,7 +281,7 @@ public final class InfraredCheckTempMeasureMaskServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 data.medical.TInfraredCheckTempMeasureMaskClass.ListRequest,
-                data.medical.TInfraredCheckTempMeasureMaskClass.ListResponse>(
+                data.medical.TInfraredCheckTempMeasureMaskClass.createRequest>(
                   this, METHODID_LIST)))
           .addMethod(
             getCreateMethod(),
@@ -338,7 +338,7 @@ public final class InfraredCheckTempMeasureMaskServiceGrpc {
      * </pre>
      */
     public void list(data.medical.TInfraredCheckTempMeasureMaskClass.ListRequest request,
-        io.grpc.stub.StreamObserver<data.medical.TInfraredCheckTempMeasureMaskClass.ListResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<data.medical.TInfraredCheckTempMeasureMaskClass.createRequest> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
     }
@@ -410,7 +410,7 @@ public final class InfraredCheckTempMeasureMaskServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public data.medical.TInfraredCheckTempMeasureMaskClass.ListResponse list(data.medical.TInfraredCheckTempMeasureMaskClass.ListRequest request) {
+    public data.medical.TInfraredCheckTempMeasureMaskClass.createRequest list(data.medical.TInfraredCheckTempMeasureMaskClass.ListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListMethod(), getCallOptions(), request);
     }
@@ -478,7 +478,7 @@ public final class InfraredCheckTempMeasureMaskServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<data.medical.TInfraredCheckTempMeasureMaskClass.ListResponse> list(
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.TInfraredCheckTempMeasureMaskClass.createRequest> list(
         data.medical.TInfraredCheckTempMeasureMaskClass.ListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request);
@@ -554,7 +554,7 @@ public final class InfraredCheckTempMeasureMaskServiceGrpc {
       switch (methodId) {
         case METHODID_LIST:
           serviceImpl.list((data.medical.TInfraredCheckTempMeasureMaskClass.ListRequest) request,
-              (io.grpc.stub.StreamObserver<data.medical.TInfraredCheckTempMeasureMaskClass.ListResponse>) responseObserver);
+              (io.grpc.stub.StreamObserver<data.medical.TInfraredCheckTempMeasureMaskClass.createRequest>) responseObserver);
           break;
         case METHODID_CREATE:
           serviceImpl.create((data.medical.TInfraredCheckTempMeasureMaskClass.createRequest) request,
