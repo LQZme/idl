@@ -21158,6 +21158,24 @@
 			},
 			"type": "object"
 		},
+		"medicalcreateRequest": {
+			"properties": {
+				"check_id": {
+					"type": "string"
+				},
+				"item": {
+					"items": {
+						"$ref": "#/definitions/medicalcreatePosition",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"user_id": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"medicalinspectSubResponse": {
 			"properties": {
 				"inspect": {
