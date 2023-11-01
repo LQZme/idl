@@ -21,6 +21,7 @@ message PositiveListItem {
   double score = 3;//综合计算值
   string explain = 4;//疾病解释
   int64 order = 5;//排序字段
+  int64 manual = 6;//是否手动编辑 -1没有  1有
 }
 
 //亚健康状态集合
