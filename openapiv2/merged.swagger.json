@@ -21158,6 +21158,24 @@
 			},
 			"type": "object"
 		},
+		"medicalcreateRequest": {
+			"properties": {
+				"check_id": {
+					"type": "string"
+				},
+				"item": {
+					"items": {
+						"$ref": "#/definitions/medicalcreatePosition",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"user_id": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"medicalinspectSubResponse": {
 			"properties": {
 				"inspect": {
@@ -22197,6 +22215,43 @@
 			"type": "object"
 		},
 		"qibo_consultationDiagnosisResponse": {
+			"properties": {
+				"disease_name": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationDiagnosisItem",
+						"type": "object"
+					},
+					"title": "西医病名",
+					"type": "array"
+				},
+				"medical_record": {
+					"title": "医案原文",
+					"type": "string"
+				},
+				"prescription": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationDiagnosisItem",
+						"type": "object"
+					},
+					"title": "方药",
+					"type": "array"
+				},
+				"symptom": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationDiagnosisItem",
+						"type": "object"
+					},
+					"title": "症型",
+					"type": "array"
+				},
+				"usage": {
+					"title": "使用方法",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_consultationDiagnosisResponseItem": {
 			"properties": {
 				"disease_name": {
 					"items": {

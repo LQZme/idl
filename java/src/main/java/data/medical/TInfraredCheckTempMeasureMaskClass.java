@@ -10124,31 +10124,31 @@ public final class TInfraredCheckTempMeasureMaskClass {
       "gion_point_x\030\022 \001(\t\022\034\n\024right_region_point" +
       "_y\030\023 \001(\t\022\016\n\006point1\030\024 \001(\t\022\016\n\006point2\030\025 \001(\t" +
       "\022\016\n\006number\030\026 \001(\t\022\025\n\rposition_type\030\027 \001(\t\022" +
-      "\014\n\004type\030\030 \001(\t2\315\006\n#InfraredCheckTempMeasu" +
-      "reMaskService\022\220\001\n\004List\022\031.data.medical.Li" +
-      "stRequest\032\032.data.medical.ListResponse\"Q\202" +
-      "\323\344\223\002K\022I/v1/data/infrared_check_temp_meas" +
-      "ure_mask/check/{check_id}/user/{user_id}" +
-      "\022\223\001\n\006Create\022\033.data.medical.createRequest" +
-      "\032\026.google.protobuf.Empty\"T\202\323\344\223\002N\"I/v1/da" +
-      "ta/infrared_check_temp_measure_mask/chec" +
-      "k/{check_id}/user/{user_id}:\001*\022\306\001\n\006Updat" +
-      "e\022-.data.medical.TemperatureMeasurementT" +
-      "oolsItem\032-.data.medical.TemperatureMeasu" +
-      "rementToolsItem\"^\202\323\344\223\002X\032S/v1/data/infrar" +
-      "ed_check_temp_measure_mask/check/{check_" +
-      "id}/user/{user_id}/item/{id}:\001*\022\232\001\n\006Dele" +
-      "te\022\033.data.medical.DeleteRequest\032\026.google" +
-      ".protobuf.Empty\"[\202\323\344\223\002U*S/v1/data/infrar" +
-      "ed_check_temp_measure_mask/check/{check_" +
-      "id}/user/{user_id}/item/{id}\022\226\001\n\tDeleteA" +
-      "ll\022\036.data.medical.DeleteAllRequest\032\026.goo" +
-      "gle.protobuf.Empty\"Q\202\323\344\223\002K*I/v1/data/inf" +
-      "rared_check_temp_measure_mask/check/{che" +
-      "ck_id}/user/{user_id}BZ\n\014data.medicalB\"T" +
-      "InfraredCheckTempMeasureMaskClassZ&gitla" +
-      "b.yzygs.com/physician/idl/go/datab\006proto" +
-      "3"
+      "\014\n\004type\030\030 \001(\t2\316\006\n#InfraredCheckTempMeasu" +
+      "reMaskService\022\221\001\n\004List\022\031.data.medical.Li" +
+      "stRequest\032\033.data.medical.createRequest\"Q" +
+      "\202\323\344\223\002K\022I/v1/data/infrared_check_temp_mea" +
+      "sure_mask/check/{check_id}/user/{user_id" +
+      "}\022\223\001\n\006Create\022\033.data.medical.createReques" +
+      "t\032\026.google.protobuf.Empty\"T\202\323\344\223\002N\"I/v1/d" +
+      "ata/infrared_check_temp_measure_mask/che" +
+      "ck/{check_id}/user/{user_id}:\001*\022\306\001\n\006Upda" +
+      "te\022-.data.medical.TemperatureMeasurement" +
+      "ToolsItem\032-.data.medical.TemperatureMeas" +
+      "urementToolsItem\"^\202\323\344\223\002X\032S/v1/data/infra" +
+      "red_check_temp_measure_mask/check/{check" +
+      "_id}/user/{user_id}/item/{id}:\001*\022\232\001\n\006Del" +
+      "ete\022\033.data.medical.DeleteRequest\032\026.googl" +
+      "e.protobuf.Empty\"[\202\323\344\223\002U*S/v1/data/infra" +
+      "red_check_temp_measure_mask/check/{check" +
+      "_id}/user/{user_id}/item/{id}\022\226\001\n\tDelete" +
+      "All\022\036.data.medical.DeleteAllRequest\032\026.go" +
+      "ogle.protobuf.Empty\"Q\202\323\344\223\002K*I/v1/data/in" +
+      "frared_check_temp_measure_mask/check/{ch" +
+      "eck_id}/user/{user_id}BZ\n\014data.medicalB\"" +
+      "TInfraredCheckTempMeasureMaskClassZ&gitl" +
+      "ab.yzygs.com/physician/idl/go/datab\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

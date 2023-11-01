@@ -812,6 +812,11 @@
           "type": "string",
           "format": "int64",
           "title": "排序字段"
+        },
+        "manual": {
+          "type": "string",
+          "format": "int64",
+          "title": "是否手动编辑 -1没有  1有"
         }
       },
       "title": "阳性结果集合"

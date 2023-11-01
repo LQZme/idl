@@ -15,18 +15,17 @@ message InfraredV2AlgorithmResponse {
 }
 
 message InfraredV2AlgorithmData {
-  string request_id = 1;
-  string check_id = 2;
-  string algo_version = 3;
-  InfraredV2AlgorithmResult result = 4;
+  string check_id = 1;
+  string algo_version = 2;
+  InfraredV2AlgorithmResult result = 3;
   // 标注信息集合
-  repeated MaskArray mask_array = 5;
+  repeated MaskArray mask_array = 4;
   // 穴位信息集合
-  repeated PointArray point_array = 6;
+  repeated PointArray point_array = 5;
   // 经络数组
-  repeated JingluoArray jingluo_array = 7;
+  repeated JingluoArray jingluo_array = 6;
   // 错误信息
-  string error = 8;
+  string error = 7;
 
 }
 
@@ -137,7 +136,7 @@ message PointArrayPoints {
   // 	穴位编码
   string name = 1;
   // index0为x轴 1为y轴
-  repeated int64 location = 2;
+  repeated float location = 2;
   // 穴位温度
   double temp = 3;
   double deltat = 4;

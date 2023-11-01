@@ -175,6 +175,8 @@ func (m *PositiveListItem) validate(all bool) error {
 
 	// no validation rules for Order
 
+	// no validation rules for Manual
+
 	if len(errors) > 0 {
 		return PositiveListItemMultiError(errors)
 	}
@@ -385,8 +387,6 @@ func (m *Data) validate(all bool) error {
 	}
 
 	var errors []error
-
-	// no validation rules for RequestId
 
 	// no validation rules for CheckId
 

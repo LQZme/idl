@@ -11,7 +11,7 @@ import "google/api/annotations.proto";
 // 红外测温工具
 service InfraredCheckTempMeasureMaskService {
   // 获取列表
-  rpc List(ListRequest) returns(ListResponse) {
+  rpc List(ListRequest) returns(createRequest) {
     option (google.api.http) = {
       get: "/v1/data/infrared_check_temp_measure_mask/check/{check_id}/user/{user_id}"
     };
