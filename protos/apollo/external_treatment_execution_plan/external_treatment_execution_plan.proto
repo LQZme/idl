@@ -93,6 +93,7 @@ message CreateRequest {
   string outpatient_no = 2; // 门诊流水号
   repeated int64 implement_ids = 3; // 该订单下的项目列表
   string order_no = 4; // 订单编号（his）
+  string mechanism_code = 5; // 机构code
 }
 
 message GetRequest {

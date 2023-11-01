@@ -328,6 +328,8 @@ func (m *CreateRequest) validate(all bool) error {
 
 	// no validation rules for OrderNo
 
+	// no validation rules for MechanismCode
+
 	if len(errors) > 0 {
 		return CreateRequestMultiError(errors)
 	}
