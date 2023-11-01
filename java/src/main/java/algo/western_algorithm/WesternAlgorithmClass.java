@@ -1064,6 +1064,16 @@ public final class WesternAlgorithmClass {
      * @return The order.
      */
     long getOrder();
+
+    /**
+     * <pre>
+     *是否手动编辑 -1没有  1有
+     * </pre>
+     *
+     * <code>int64 manual = 6;</code>
+     * @return The manual.
+     */
+    long getManual();
   }
   /**
    * <pre>
@@ -1278,6 +1288,21 @@ public final class WesternAlgorithmClass {
       return order_;
     }
 
+    public static final int MANUAL_FIELD_NUMBER = 6;
+    private long manual_ = 0L;
+    /**
+     * <pre>
+     *是否手动编辑 -1没有  1有
+     * </pre>
+     *
+     * <code>int64 manual = 6;</code>
+     * @return The manual.
+     */
+    @java.lang.Override
+    public long getManual() {
+      return manual_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1307,6 +1332,9 @@ public final class WesternAlgorithmClass {
       if (order_ != 0L) {
         output.writeInt64(5, order_);
       }
+      if (manual_ != 0L) {
+        output.writeInt64(6, manual_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1332,6 +1360,10 @@ public final class WesternAlgorithmClass {
       if (order_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(5, order_);
+      }
+      if (manual_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(6, manual_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1359,6 +1391,8 @@ public final class WesternAlgorithmClass {
           .equals(other.getExplain())) return false;
       if (getOrder()
           != other.getOrder()) return false;
+      if (getManual()
+          != other.getManual()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1382,6 +1416,9 @@ public final class WesternAlgorithmClass {
       hash = (37 * hash) + ORDER_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getOrder());
+      hash = (37 * hash) + MANUAL_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getManual());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1522,6 +1559,7 @@ public final class WesternAlgorithmClass {
         score_ = 0D;
         explain_ = "";
         order_ = 0L;
+        manual_ = 0L;
         return this;
       }
 
@@ -1569,6 +1607,9 @@ public final class WesternAlgorithmClass {
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.order_ = order_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.manual_ = manual_;
         }
       }
 
@@ -1637,6 +1678,9 @@ public final class WesternAlgorithmClass {
         if (other.getOrder() != 0L) {
           setOrder(other.getOrder());
         }
+        if (other.getManual() != 0L) {
+          setManual(other.getManual());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1688,6 +1732,11 @@ public final class WesternAlgorithmClass {
                 bitField0_ |= 0x00000010;
                 break;
               } // case 40
+              case 48: {
+                manual_ = input.readInt64();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2065,6 +2114,50 @@ public final class WesternAlgorithmClass {
       public Builder clearOrder() {
         bitField0_ = (bitField0_ & ~0x00000010);
         order_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long manual_ ;
+      /**
+       * <pre>
+       *是否手动编辑 -1没有  1有
+       * </pre>
+       *
+       * <code>int64 manual = 6;</code>
+       * @return The manual.
+       */
+      @java.lang.Override
+      public long getManual() {
+        return manual_;
+      }
+      /**
+       * <pre>
+       *是否手动编辑 -1没有  1有
+       * </pre>
+       *
+       * <code>int64 manual = 6;</code>
+       * @param value The manual to set.
+       * @return This builder for chaining.
+       */
+      public Builder setManual(long value) {
+
+        manual_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *是否手动编辑 -1没有  1有
+       * </pre>
+       *
+       * <code>int64 manual = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearManual() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        manual_ = 0L;
         onChanged();
         return this;
       }
@@ -6815,23 +6908,24 @@ public final class WesternAlgorithmClass {
       "\n.algo/western_algorithm/western_algorit" +
       "hm.proto\022\021western_algorithm\"J\n\rCheckList" +
       "Item\022\014\n\004name\030\001 \001(\t\022\r\n\005level\030\002 \001(\t\022\r\n\005sco" +
-      "re\030\003 \001(\001\022\r\n\005order\030\004 \001(\003\"^\n\020PositiveListI" +
+      "re\030\003 \001(\001\022\r\n\005order\030\004 \001(\003\"n\n\020PositiveListI" +
       "tem\022\014\n\004name\030\001 \001(\t\022\r\n\005level\030\002 \001(\t\022\r\n\005scor" +
-      "e\030\003 \001(\001\022\017\n\007explain\030\004 \001(\t\022\r\n\005order\030\005 \001(\003\"" +
-      "_\n\021SubHealthListItem\022\014\n\004name\030\001 \001(\t\022\r\n\005le" +
-      "vel\030\002 \001(\t\022\r\n\005score\030\003 \001(\001\022\017\n\007explain\030\004 \001(" +
-      "\t\022\r\n\005order\030\005 \001(\003\"\352\001\n\004Data\022\020\n\010check_id\030\001 " +
-      "\001(\t\022\024\n\014algo_version\030\002 \001(\t\0223\n\tcheckList\030\003" +
-      " \003(\0132 .western_algorithm.CheckListItem\0229" +
-      "\n\014positiveList\030\004 \003(\0132#.western_algorithm" +
-      ".PositiveListItem\022;\n\rsubHealthList\030\005 \003(\013" +
-      "2$.western_algorithm.SubHealthListItem\022\r" +
-      "\n\005error\030\006 \001(\t\"k\n\030WesternAlgorithmRespons" +
-      "e\022\014\n\004code\030\001 \001(\003\022\013\n\003msg\030\002 \001(\t\022\r\n\005msgId\030\003 " +
-      "\001(\t\022%\n\004data\030\004 \001(\0132\027.western_algorithm.Da" +
-      "taBd\n\021western_algorithmB\025WesternAlgorith" +
-      "mClassZ8gitlab.yzygs.com/physician/idl/g" +
-      "o/algo/western_algorithmb\006proto3"
+      "e\030\003 \001(\001\022\017\n\007explain\030\004 \001(\t\022\r\n\005order\030\005 \001(\003\022" +
+      "\016\n\006manual\030\006 \001(\003\"_\n\021SubHealthListItem\022\014\n\004" +
+      "name\030\001 \001(\t\022\r\n\005level\030\002 \001(\t\022\r\n\005score\030\003 \001(\001" +
+      "\022\017\n\007explain\030\004 \001(\t\022\r\n\005order\030\005 \001(\003\"\352\001\n\004Dat" +
+      "a\022\020\n\010check_id\030\001 \001(\t\022\024\n\014algo_version\030\002 \001(" +
+      "\t\0223\n\tcheckList\030\003 \003(\0132 .western_algorithm" +
+      ".CheckListItem\0229\n\014positiveList\030\004 \003(\0132#.w" +
+      "estern_algorithm.PositiveListItem\022;\n\rsub" +
+      "HealthList\030\005 \003(\0132$.western_algorithm.Sub" +
+      "HealthListItem\022\r\n\005error\030\006 \001(\t\"k\n\030Western" +
+      "AlgorithmResponse\022\014\n\004code\030\001 \001(\003\022\013\n\003msg\030\002" +
+      " \001(\t\022\r\n\005msgId\030\003 \001(\t\022%\n\004data\030\004 \001(\0132\027.west" +
+      "ern_algorithm.DataBd\n\021western_algorithmB" +
+      "\025WesternAlgorithmClassZ8gitlab.yzygs.com" +
+      "/physician/idl/go/algo/western_algorithm" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6848,7 +6942,7 @@ public final class WesternAlgorithmClass {
     internal_static_western_algorithm_PositiveListItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_western_algorithm_PositiveListItem_descriptor,
-        new java.lang.String[] { "Name", "Level", "Score", "Explain", "Order", });
+        new java.lang.String[] { "Name", "Level", "Score", "Explain", "Order", "Manual", });
     internal_static_western_algorithm_SubHealthListItem_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_western_algorithm_SubHealthListItem_fieldAccessorTable = new
