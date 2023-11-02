@@ -65,18 +65,15 @@ func local_request_MedicalRecordService_CreateMedicalRecord_0(ctx context.Contex
 
 }
 
-var (
-	filter_MedicalRecordService_GetMedicalRecordList_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
-)
-
 func request_MedicalRecordService_GetMedicalRecordList_0(ctx context.Context, marshaler runtime.Marshaler, client MedicalRecordServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq GetMedicalRecordListRequest
 	var metadata runtime.ServerMetadata
 
-	if err := req.ParseForm(); err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	newReader, berr := utilities.IOReaderFactory(req.Body)
+	if berr != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
 	}
-	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_MedicalRecordService_GetMedicalRecordList_0); err != nil {
+	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -89,10 +86,11 @@ func local_request_MedicalRecordService_GetMedicalRecordList_0(ctx context.Conte
 	var protoReq GetMedicalRecordListRequest
 	var metadata runtime.ServerMetadata
 
-	if err := req.ParseForm(); err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	newReader, berr := utilities.IOReaderFactory(req.Body)
+	if berr != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
 	}
-	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_MedicalRecordService_GetMedicalRecordList_0); err != nil {
+	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
@@ -252,7 +250,7 @@ func RegisterMedicalRecordServiceHandlerServer(ctx context.Context, mux *runtime
 
 	})
 
-	mux.Handle("GET", pattern_MedicalRecordService_GetMedicalRecordList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_MedicalRecordService_GetMedicalRecordList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -260,7 +258,7 @@ func RegisterMedicalRecordServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.medical_record.MedicalRecordService/GetMedicalRecordList", runtime.WithHTTPPathPattern("/v1/medical_record"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.medical_record.MedicalRecordService/GetMedicalRecordList", runtime.WithHTTPPathPattern("/apollo.medical_record.MedicalRecordService/GetMedicalRecordList"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -415,13 +413,13 @@ func RegisterMedicalRecordServiceHandlerClient(ctx context.Context, mux *runtime
 
 	})
 
-	mux.Handle("GET", pattern_MedicalRecordService_GetMedicalRecordList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_MedicalRecordService_GetMedicalRecordList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.medical_record.MedicalRecordService/GetMedicalRecordList", runtime.WithHTTPPathPattern("/v1/medical_record"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.medical_record.MedicalRecordService/GetMedicalRecordList", runtime.WithHTTPPathPattern("/apollo.medical_record.MedicalRecordService/GetMedicalRecordList"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -509,7 +507,7 @@ func RegisterMedicalRecordServiceHandlerClient(ctx context.Context, mux *runtime
 var (
 	pattern_MedicalRecordService_CreateMedicalRecord_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.medical_record.MedicalRecordService", "CreateMedicalRecord"}, ""))
 
-	pattern_MedicalRecordService_GetMedicalRecordList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "medical_record"}, ""))
+	pattern_MedicalRecordService_GetMedicalRecordList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.medical_record.MedicalRecordService", "GetMedicalRecordList"}, ""))
 
 	pattern_MedicalRecordService_UpdateMedicalRecord_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.medical_record.MedicalRecordService", "UpdateMedicalRecord"}, ""))
 
