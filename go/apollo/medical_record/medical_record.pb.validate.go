@@ -293,6 +293,8 @@ func (m *GetMedicalRecordListRequest) validate(all bool) error {
 
 	// no validation rules for EndTime
 
+	// no validation rules for MechanismCode
+
 	if len(errors) > 0 {
 		return GetMedicalRecordListRequestMultiError(errors)
 	}

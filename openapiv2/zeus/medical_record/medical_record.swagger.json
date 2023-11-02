@@ -17,6 +17,79 @@
   ],
   "paths": {
     "/v1/medical_record": {
+      "get": {
+        "summary": "病历列表",
+        "operationId": "MedicalRecordService_GetMedicalRecordList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medical_recordGetMedicalRecordListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "filter",
+            "description": "名字/手机号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "description": "状态, 1待诊 2接诊中 3已完成",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "start_time",
+            "description": "开始时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "end_time",
+            "description": "结束时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MedicalRecordService"
+        ]
+      },
       "post": {
         "summary": "新建病历",
         "operationId": "MedicalRecordService_CreateMedicalRecord",
@@ -397,6 +470,24 @@
         }
       },
       "title": "项目材料表"
+    },
+    "medical_recordGetMedicalRecordListResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medical_recordMedicalRecord"
+          },
+          "title": "病历列表"
+        }
+      }
     },
     "medical_recordGetMedicalRecordResponse": {
       "type": "object",

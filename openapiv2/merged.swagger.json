@@ -1073,7 +1073,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medicalListResponse"
+							"$ref": "#/definitions/medicalcreateRequest"
 						}
 					},
 					"default": {
@@ -3710,6 +3710,11 @@
 									"title": "首次报告时间",
 									"type": "string"
 								},
+								"status": {
+									"format": "int64",
+									"title": "报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）",
+									"type": "string"
+								},
 								"sympton_list": {
 									"description": "证候实体(可以修改)",
 									"items": {
@@ -5494,6 +5499,79 @@
 			}
 		},
 		"/v1/medical_record": {
+			"get": {
+				"operationId": "MedicalRecordService_GetMedicalRecordList",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "名字/手机号",
+						"in": "query",
+						"name": "filter",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "状态, 1待诊 2接诊中 3已完成",
+						"format": "int64",
+						"in": "query",
+						"name": "status",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "开始时间",
+						"in": "query",
+						"name": "start_time",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "结束时间",
+						"in": "query",
+						"name": "end_time",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medical_recordGetMedicalRecordListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "病历列表",
+				"tags": [
+					"MedicalRecordService"
+				]
+			},
 			"post": {
 				"operationId": "MedicalRecordService_CreateMedicalRecord",
 				"parameters": [
@@ -9254,6 +9332,10 @@
 					},
 					"title": "该订单下的项目列表",
 					"type": "array"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
 				},
 				"order_no": {
 					"title": "订单编号（his）",
@@ -14185,6 +14267,11 @@
 					"title": "首次报告时间",
 					"type": "string"
 				},
+				"status": {
+					"format": "int64",
+					"title": "报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）",
+					"type": "string"
+				},
 				"sympton_list": {
 					"description": "证候实体(可以修改)",
 					"items": {
@@ -14456,18 +14543,6 @@
 						"type": "object"
 					},
 					"title": "list",
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"medicalListResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/medicalTemperatureMeasurementToolsItem",
-						"type": "object"
-					},
 					"type": "array"
 				}
 			},
@@ -22216,37 +22291,12 @@
 		},
 		"qibo_consultationDiagnosisResponse": {
 			"properties": {
-				"disease_name": {
+				"items": {
 					"items": {
-						"$ref": "#/definitions/qibo_consultationDiagnosisItem",
+						"$ref": "#/definitions/qibo_consultationDiagnosisResponseItem",
 						"type": "object"
 					},
-					"title": "西医病名",
 					"type": "array"
-				},
-				"medical_record": {
-					"title": "医案原文",
-					"type": "string"
-				},
-				"prescription": {
-					"items": {
-						"$ref": "#/definitions/qibo_consultationDiagnosisItem",
-						"type": "object"
-					},
-					"title": "方药",
-					"type": "array"
-				},
-				"symptom": {
-					"items": {
-						"$ref": "#/definitions/qibo_consultationDiagnosisItem",
-						"type": "object"
-					},
-					"title": "症型",
-					"type": "array"
-				},
-				"usage": {
-					"title": "使用方法",
-					"type": "string"
 				}
 			},
 			"type": "object"
@@ -22752,6 +22802,11 @@
 				},
 				"level": {
 					"title": "温度高低",
+					"type": "string"
+				},
+				"manual": {
+					"format": "int64",
+					"title": "是否手动编辑 -1没有  1有",
 					"type": "string"
 				},
 				"name": {
