@@ -6967,24 +6967,24 @@ public final class PatientOuterClass {
      *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
      * </pre>
      *
-     * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+     * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
      */
-    java.util.List<data.medical.MedicalRecordInspect.TMedicalRecordInspect> 
+    java.util.List<zeus.patient.PatientOuterClass.MedicalRecordInspect> 
         getInspectsList();
     /**
      * <pre>
      *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
      * </pre>
      *
-     * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+     * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
      */
-    data.medical.MedicalRecordInspect.TMedicalRecordInspect getInspects(int index);
+    zeus.patient.PatientOuterClass.MedicalRecordInspect getInspects(int index);
     /**
      * <pre>
      *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
      * </pre>
      *
-     * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+     * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
      */
     int getInspectsCount();
     /**
@@ -6992,18 +6992,18 @@ public final class PatientOuterClass {
      *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
      * </pre>
      *
-     * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+     * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
      */
-    java.util.List<? extends data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder> 
+    java.util.List<? extends zeus.patient.PatientOuterClass.MedicalRecordInspectOrBuilder> 
         getInspectsOrBuilderList();
     /**
      * <pre>
      *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
      * </pre>
      *
-     * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+     * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
      */
-    data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getInspectsOrBuilder(
+    zeus.patient.PatientOuterClass.MedicalRecordInspectOrBuilder getInspectsOrBuilder(
         int index);
   }
   /**
@@ -8354,16 +8354,16 @@ public final class PatientOuterClass {
 
     public static final int INSPECTS_FIELD_NUMBER = 27;
     @SuppressWarnings("serial")
-    private java.util.List<data.medical.MedicalRecordInspect.TMedicalRecordInspect> inspects_;
+    private java.util.List<zeus.patient.PatientOuterClass.MedicalRecordInspect> inspects_;
     /**
      * <pre>
      *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
      * </pre>
      *
-     * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+     * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
      */
     @java.lang.Override
-    public java.util.List<data.medical.MedicalRecordInspect.TMedicalRecordInspect> getInspectsList() {
+    public java.util.List<zeus.patient.PatientOuterClass.MedicalRecordInspect> getInspectsList() {
       return inspects_;
     }
     /**
@@ -8371,10 +8371,10 @@ public final class PatientOuterClass {
      *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
      * </pre>
      *
-     * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+     * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder> 
+    public java.util.List<? extends zeus.patient.PatientOuterClass.MedicalRecordInspectOrBuilder> 
         getInspectsOrBuilderList() {
       return inspects_;
     }
@@ -8383,7 +8383,7 @@ public final class PatientOuterClass {
      *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
      * </pre>
      *
-     * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+     * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
      */
     @java.lang.Override
     public int getInspectsCount() {
@@ -8394,10 +8394,10 @@ public final class PatientOuterClass {
      *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
      * </pre>
      *
-     * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+     * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
      */
     @java.lang.Override
-    public data.medical.MedicalRecordInspect.TMedicalRecordInspect getInspects(int index) {
+    public zeus.patient.PatientOuterClass.MedicalRecordInspect getInspects(int index) {
       return inspects_.get(index);
     }
     /**
@@ -8405,10 +8405,10 @@ public final class PatientOuterClass {
      *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
      * </pre>
      *
-     * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+     * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
      */
     @java.lang.Override
-    public data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getInspectsOrBuilder(
+    public zeus.patient.PatientOuterClass.MedicalRecordInspectOrBuilder getInspectsOrBuilder(
         int index) {
       return inspects_.get(index);
     }
@@ -9445,9 +9445,9 @@ public final class PatientOuterClass {
                 break;
               } // case 210
               case 218: {
-                data.medical.MedicalRecordInspect.TMedicalRecordInspect m =
+                zeus.patient.PatientOuterClass.MedicalRecordInspect m =
                     input.readMessage(
-                        data.medical.MedicalRecordInspect.TMedicalRecordInspect.parser(),
+                        zeus.patient.PatientOuterClass.MedicalRecordInspect.parser(),
                         extensionRegistry);
                 if (inspectsBuilder_ == null) {
                   ensureInspectsIsMutable();
@@ -12183,26 +12183,26 @@ public final class PatientOuterClass {
         return chinesePrescriptionsBuilder_;
       }
 
-      private java.util.List<data.medical.MedicalRecordInspect.TMedicalRecordInspect> inspects_ =
+      private java.util.List<zeus.patient.PatientOuterClass.MedicalRecordInspect> inspects_ =
         java.util.Collections.emptyList();
       private void ensureInspectsIsMutable() {
         if (!((bitField0_ & 0x08000000) != 0)) {
-          inspects_ = new java.util.ArrayList<data.medical.MedicalRecordInspect.TMedicalRecordInspect>(inspects_);
+          inspects_ = new java.util.ArrayList<zeus.patient.PatientOuterClass.MedicalRecordInspect>(inspects_);
           bitField0_ |= 0x08000000;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder> inspectsBuilder_;
+          zeus.patient.PatientOuterClass.MedicalRecordInspect, zeus.patient.PatientOuterClass.MedicalRecordInspect.Builder, zeus.patient.PatientOuterClass.MedicalRecordInspectOrBuilder> inspectsBuilder_;
 
       /**
        * <pre>
        *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
        * </pre>
        *
-       * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+       * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
        */
-      public java.util.List<data.medical.MedicalRecordInspect.TMedicalRecordInspect> getInspectsList() {
+      public java.util.List<zeus.patient.PatientOuterClass.MedicalRecordInspect> getInspectsList() {
         if (inspectsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(inspects_);
         } else {
@@ -12214,7 +12214,7 @@ public final class PatientOuterClass {
        *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
        * </pre>
        *
-       * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+       * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
        */
       public int getInspectsCount() {
         if (inspectsBuilder_ == null) {
@@ -12228,9 +12228,9 @@ public final class PatientOuterClass {
        *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
        * </pre>
        *
-       * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+       * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
        */
-      public data.medical.MedicalRecordInspect.TMedicalRecordInspect getInspects(int index) {
+      public zeus.patient.PatientOuterClass.MedicalRecordInspect getInspects(int index) {
         if (inspectsBuilder_ == null) {
           return inspects_.get(index);
         } else {
@@ -12242,10 +12242,10 @@ public final class PatientOuterClass {
        *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
        * </pre>
        *
-       * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+       * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
        */
       public Builder setInspects(
-          int index, data.medical.MedicalRecordInspect.TMedicalRecordInspect value) {
+          int index, zeus.patient.PatientOuterClass.MedicalRecordInspect value) {
         if (inspectsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -12263,10 +12263,10 @@ public final class PatientOuterClass {
        *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
        * </pre>
        *
-       * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+       * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
        */
       public Builder setInspects(
-          int index, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder builderForValue) {
+          int index, zeus.patient.PatientOuterClass.MedicalRecordInspect.Builder builderForValue) {
         if (inspectsBuilder_ == null) {
           ensureInspectsIsMutable();
           inspects_.set(index, builderForValue.build());
@@ -12281,9 +12281,9 @@ public final class PatientOuterClass {
        *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
        * </pre>
        *
-       * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+       * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
        */
-      public Builder addInspects(data.medical.MedicalRecordInspect.TMedicalRecordInspect value) {
+      public Builder addInspects(zeus.patient.PatientOuterClass.MedicalRecordInspect value) {
         if (inspectsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -12301,10 +12301,10 @@ public final class PatientOuterClass {
        *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
        * </pre>
        *
-       * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+       * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
        */
       public Builder addInspects(
-          int index, data.medical.MedicalRecordInspect.TMedicalRecordInspect value) {
+          int index, zeus.patient.PatientOuterClass.MedicalRecordInspect value) {
         if (inspectsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -12322,10 +12322,10 @@ public final class PatientOuterClass {
        *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
        * </pre>
        *
-       * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+       * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
        */
       public Builder addInspects(
-          data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder builderForValue) {
+          zeus.patient.PatientOuterClass.MedicalRecordInspect.Builder builderForValue) {
         if (inspectsBuilder_ == null) {
           ensureInspectsIsMutable();
           inspects_.add(builderForValue.build());
@@ -12340,10 +12340,10 @@ public final class PatientOuterClass {
        *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
        * </pre>
        *
-       * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+       * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
        */
       public Builder addInspects(
-          int index, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder builderForValue) {
+          int index, zeus.patient.PatientOuterClass.MedicalRecordInspect.Builder builderForValue) {
         if (inspectsBuilder_ == null) {
           ensureInspectsIsMutable();
           inspects_.add(index, builderForValue.build());
@@ -12358,10 +12358,10 @@ public final class PatientOuterClass {
        *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
        * </pre>
        *
-       * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+       * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
        */
       public Builder addAllInspects(
-          java.lang.Iterable<? extends data.medical.MedicalRecordInspect.TMedicalRecordInspect> values) {
+          java.lang.Iterable<? extends zeus.patient.PatientOuterClass.MedicalRecordInspect> values) {
         if (inspectsBuilder_ == null) {
           ensureInspectsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -12377,7 +12377,7 @@ public final class PatientOuterClass {
        *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
        * </pre>
        *
-       * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+       * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
        */
       public Builder clearInspects() {
         if (inspectsBuilder_ == null) {
@@ -12394,7 +12394,7 @@ public final class PatientOuterClass {
        *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
        * </pre>
        *
-       * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+       * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
        */
       public Builder removeInspects(int index) {
         if (inspectsBuilder_ == null) {
@@ -12411,9 +12411,9 @@ public final class PatientOuterClass {
        *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
        * </pre>
        *
-       * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+       * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
        */
-      public data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder getInspectsBuilder(
+      public zeus.patient.PatientOuterClass.MedicalRecordInspect.Builder getInspectsBuilder(
           int index) {
         return getInspectsFieldBuilder().getBuilder(index);
       }
@@ -12422,9 +12422,9 @@ public final class PatientOuterClass {
        *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
        * </pre>
        *
-       * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+       * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
        */
-      public data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getInspectsOrBuilder(
+      public zeus.patient.PatientOuterClass.MedicalRecordInspectOrBuilder getInspectsOrBuilder(
           int index) {
         if (inspectsBuilder_ == null) {
           return inspects_.get(index);  } else {
@@ -12436,9 +12436,9 @@ public final class PatientOuterClass {
        *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
        * </pre>
        *
-       * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+       * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
        */
-      public java.util.List<? extends data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder> 
+      public java.util.List<? extends zeus.patient.PatientOuterClass.MedicalRecordInspectOrBuilder> 
            getInspectsOrBuilderList() {
         if (inspectsBuilder_ != null) {
           return inspectsBuilder_.getMessageOrBuilderList();
@@ -12451,41 +12451,41 @@ public final class PatientOuterClass {
        *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
        * </pre>
        *
-       * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+       * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
        */
-      public data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder addInspectsBuilder() {
+      public zeus.patient.PatientOuterClass.MedicalRecordInspect.Builder addInspectsBuilder() {
         return getInspectsFieldBuilder().addBuilder(
-            data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance());
+            zeus.patient.PatientOuterClass.MedicalRecordInspect.getDefaultInstance());
       }
       /**
        * <pre>
        *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
        * </pre>
        *
-       * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+       * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
        */
-      public data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder addInspectsBuilder(
+      public zeus.patient.PatientOuterClass.MedicalRecordInspect.Builder addInspectsBuilder(
           int index) {
         return getInspectsFieldBuilder().addBuilder(
-            index, data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance());
+            index, zeus.patient.PatientOuterClass.MedicalRecordInspect.getDefaultInstance());
       }
       /**
        * <pre>
        *检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等
        * </pre>
        *
-       * <code>repeated .data.medical.TMedicalRecordInspect inspects = 27;</code>
+       * <code>repeated .zeus.patient.MedicalRecordInspect inspects = 27;</code>
        */
-      public java.util.List<data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder> 
+      public java.util.List<zeus.patient.PatientOuterClass.MedicalRecordInspect.Builder> 
            getInspectsBuilderList() {
         return getInspectsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder> 
+          zeus.patient.PatientOuterClass.MedicalRecordInspect, zeus.patient.PatientOuterClass.MedicalRecordInspect.Builder, zeus.patient.PatientOuterClass.MedicalRecordInspectOrBuilder> 
           getInspectsFieldBuilder() {
         if (inspectsBuilder_ == null) {
           inspectsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder>(
+              zeus.patient.PatientOuterClass.MedicalRecordInspect, zeus.patient.PatientOuterClass.MedicalRecordInspect.Builder, zeus.patient.PatientOuterClass.MedicalRecordInspectOrBuilder>(
                   inspects_,
                   ((bitField0_ & 0x08000000) != 0),
                   getParentForChildren(),
@@ -17868,6 +17868,699 @@ public final class PatientOuterClass {
 
   }
 
+  public interface MedicalRecordInspectOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.patient.MedicalRecordInspect)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>.data.medical.TMedicalRecordInspect inspect_info = 1;</code>
+     * @return Whether the inspectInfo field is set.
+     */
+    boolean hasInspectInfo();
+    /**
+     * <code>.data.medical.TMedicalRecordInspect inspect_info = 1;</code>
+     * @return The inspectInfo.
+     */
+    data.medical.MedicalRecordInspect.TMedicalRecordInspect getInspectInfo();
+    /**
+     * <code>.data.medical.TMedicalRecordInspect inspect_info = 1;</code>
+     */
+    data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getInspectInfoOrBuilder();
+
+    /**
+     * <pre>
+     * 检查状态
+     * </pre>
+     *
+     * <code>int64 status = 2;</code>
+     * @return The status.
+     */
+    long getStatus();
+  }
+  /**
+   * Protobuf type {@code zeus.patient.MedicalRecordInspect}
+   */
+  public static final class MedicalRecordInspect extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.patient.MedicalRecordInspect)
+      MedicalRecordInspectOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use MedicalRecordInspect.newBuilder() to construct.
+    private MedicalRecordInspect(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private MedicalRecordInspect() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new MedicalRecordInspect();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.patient.PatientOuterClass.internal_static_zeus_patient_MedicalRecordInspect_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.patient.PatientOuterClass.internal_static_zeus_patient_MedicalRecordInspect_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.patient.PatientOuterClass.MedicalRecordInspect.class, zeus.patient.PatientOuterClass.MedicalRecordInspect.Builder.class);
+    }
+
+    public static final int INSPECT_INFO_FIELD_NUMBER = 1;
+    private data.medical.MedicalRecordInspect.TMedicalRecordInspect inspectInfo_;
+    /**
+     * <code>.data.medical.TMedicalRecordInspect inspect_info = 1;</code>
+     * @return Whether the inspectInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasInspectInfo() {
+      return inspectInfo_ != null;
+    }
+    /**
+     * <code>.data.medical.TMedicalRecordInspect inspect_info = 1;</code>
+     * @return The inspectInfo.
+     */
+    @java.lang.Override
+    public data.medical.MedicalRecordInspect.TMedicalRecordInspect getInspectInfo() {
+      return inspectInfo_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : inspectInfo_;
+    }
+    /**
+     * <code>.data.medical.TMedicalRecordInspect inspect_info = 1;</code>
+     */
+    @java.lang.Override
+    public data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getInspectInfoOrBuilder() {
+      return inspectInfo_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : inspectInfo_;
+    }
+
+    public static final int STATUS_FIELD_NUMBER = 2;
+    private long status_ = 0L;
+    /**
+     * <pre>
+     * 检查状态
+     * </pre>
+     *
+     * <code>int64 status = 2;</code>
+     * @return The status.
+     */
+    @java.lang.Override
+    public long getStatus() {
+      return status_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (inspectInfo_ != null) {
+        output.writeMessage(1, getInspectInfo());
+      }
+      if (status_ != 0L) {
+        output.writeInt64(2, status_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (inspectInfo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getInspectInfo());
+      }
+      if (status_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, status_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.patient.PatientOuterClass.MedicalRecordInspect)) {
+        return super.equals(obj);
+      }
+      zeus.patient.PatientOuterClass.MedicalRecordInspect other = (zeus.patient.PatientOuterClass.MedicalRecordInspect) obj;
+
+      if (hasInspectInfo() != other.hasInspectInfo()) return false;
+      if (hasInspectInfo()) {
+        if (!getInspectInfo()
+            .equals(other.getInspectInfo())) return false;
+      }
+      if (getStatus()
+          != other.getStatus()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasInspectInfo()) {
+        hash = (37 * hash) + INSPECT_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getInspectInfo().hashCode();
+      }
+      hash = (37 * hash) + STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getStatus());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.patient.PatientOuterClass.MedicalRecordInspect parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.patient.PatientOuterClass.MedicalRecordInspect parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.patient.PatientOuterClass.MedicalRecordInspect parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.patient.PatientOuterClass.MedicalRecordInspect parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.patient.PatientOuterClass.MedicalRecordInspect parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.patient.PatientOuterClass.MedicalRecordInspect parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.patient.PatientOuterClass.MedicalRecordInspect parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.patient.PatientOuterClass.MedicalRecordInspect parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.patient.PatientOuterClass.MedicalRecordInspect parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.patient.PatientOuterClass.MedicalRecordInspect parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.patient.PatientOuterClass.MedicalRecordInspect parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.patient.PatientOuterClass.MedicalRecordInspect parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.patient.PatientOuterClass.MedicalRecordInspect prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code zeus.patient.MedicalRecordInspect}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.patient.MedicalRecordInspect)
+        zeus.patient.PatientOuterClass.MedicalRecordInspectOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.patient.PatientOuterClass.internal_static_zeus_patient_MedicalRecordInspect_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.patient.PatientOuterClass.internal_static_zeus_patient_MedicalRecordInspect_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.patient.PatientOuterClass.MedicalRecordInspect.class, zeus.patient.PatientOuterClass.MedicalRecordInspect.Builder.class);
+      }
+
+      // Construct using zeus.patient.PatientOuterClass.MedicalRecordInspect.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        inspectInfo_ = null;
+        if (inspectInfoBuilder_ != null) {
+          inspectInfoBuilder_.dispose();
+          inspectInfoBuilder_ = null;
+        }
+        status_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.patient.PatientOuterClass.internal_static_zeus_patient_MedicalRecordInspect_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.patient.PatientOuterClass.MedicalRecordInspect getDefaultInstanceForType() {
+        return zeus.patient.PatientOuterClass.MedicalRecordInspect.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.patient.PatientOuterClass.MedicalRecordInspect build() {
+        zeus.patient.PatientOuterClass.MedicalRecordInspect result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.patient.PatientOuterClass.MedicalRecordInspect buildPartial() {
+        zeus.patient.PatientOuterClass.MedicalRecordInspect result = new zeus.patient.PatientOuterClass.MedicalRecordInspect(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(zeus.patient.PatientOuterClass.MedicalRecordInspect result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.inspectInfo_ = inspectInfoBuilder_ == null
+              ? inspectInfo_
+              : inspectInfoBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.status_ = status_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.patient.PatientOuterClass.MedicalRecordInspect) {
+          return mergeFrom((zeus.patient.PatientOuterClass.MedicalRecordInspect)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.patient.PatientOuterClass.MedicalRecordInspect other) {
+        if (other == zeus.patient.PatientOuterClass.MedicalRecordInspect.getDefaultInstance()) return this;
+        if (other.hasInspectInfo()) {
+          mergeInspectInfo(other.getInspectInfo());
+        }
+        if (other.getStatus() != 0L) {
+          setStatus(other.getStatus());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                input.readMessage(
+                    getInspectInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 16: {
+                status_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private data.medical.MedicalRecordInspect.TMedicalRecordInspect inspectInfo_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder> inspectInfoBuilder_;
+      /**
+       * <code>.data.medical.TMedicalRecordInspect inspect_info = 1;</code>
+       * @return Whether the inspectInfo field is set.
+       */
+      public boolean hasInspectInfo() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordInspect inspect_info = 1;</code>
+       * @return The inspectInfo.
+       */
+      public data.medical.MedicalRecordInspect.TMedicalRecordInspect getInspectInfo() {
+        if (inspectInfoBuilder_ == null) {
+          return inspectInfo_ == null ? data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : inspectInfo_;
+        } else {
+          return inspectInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordInspect inspect_info = 1;</code>
+       */
+      public Builder setInspectInfo(data.medical.MedicalRecordInspect.TMedicalRecordInspect value) {
+        if (inspectInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          inspectInfo_ = value;
+        } else {
+          inspectInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordInspect inspect_info = 1;</code>
+       */
+      public Builder setInspectInfo(
+          data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder builderForValue) {
+        if (inspectInfoBuilder_ == null) {
+          inspectInfo_ = builderForValue.build();
+        } else {
+          inspectInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordInspect inspect_info = 1;</code>
+       */
+      public Builder mergeInspectInfo(data.medical.MedicalRecordInspect.TMedicalRecordInspect value) {
+        if (inspectInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            inspectInfo_ != null &&
+            inspectInfo_ != data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance()) {
+            getInspectInfoBuilder().mergeFrom(value);
+          } else {
+            inspectInfo_ = value;
+          }
+        } else {
+          inspectInfoBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordInspect inspect_info = 1;</code>
+       */
+      public Builder clearInspectInfo() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        inspectInfo_ = null;
+        if (inspectInfoBuilder_ != null) {
+          inspectInfoBuilder_.dispose();
+          inspectInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordInspect inspect_info = 1;</code>
+       */
+      public data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder getInspectInfoBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return getInspectInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordInspect inspect_info = 1;</code>
+       */
+      public data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder getInspectInfoOrBuilder() {
+        if (inspectInfoBuilder_ != null) {
+          return inspectInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return inspectInfo_ == null ?
+              data.medical.MedicalRecordInspect.TMedicalRecordInspect.getDefaultInstance() : inspectInfo_;
+        }
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordInspect inspect_info = 1;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder> 
+          getInspectInfoFieldBuilder() {
+        if (inspectInfoBuilder_ == null) {
+          inspectInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              data.medical.MedicalRecordInspect.TMedicalRecordInspect, data.medical.MedicalRecordInspect.TMedicalRecordInspect.Builder, data.medical.MedicalRecordInspect.TMedicalRecordInspectOrBuilder>(
+                  getInspectInfo(),
+                  getParentForChildren(),
+                  isClean());
+          inspectInfo_ = null;
+        }
+        return inspectInfoBuilder_;
+      }
+
+      private long status_ ;
+      /**
+       * <pre>
+       * 检查状态
+       * </pre>
+       *
+       * <code>int64 status = 2;</code>
+       * @return The status.
+       */
+      @java.lang.Override
+      public long getStatus() {
+        return status_;
+      }
+      /**
+       * <pre>
+       * 检查状态
+       * </pre>
+       *
+       * <code>int64 status = 2;</code>
+       * @param value The status to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStatus(long value) {
+
+        status_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查状态
+       * </pre>
+       *
+       * <code>int64 status = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStatus() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        status_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.patient.MedicalRecordInspect)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.patient.MedicalRecordInspect)
+    private static final zeus.patient.PatientOuterClass.MedicalRecordInspect DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.patient.PatientOuterClass.MedicalRecordInspect();
+    }
+
+    public static zeus.patient.PatientOuterClass.MedicalRecordInspect getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<MedicalRecordInspect>
+        PARSER = new com.google.protobuf.AbstractParser<MedicalRecordInspect>() {
+      @java.lang.Override
+      public MedicalRecordInspect parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<MedicalRecordInspect> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<MedicalRecordInspect> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.patient.PatientOuterClass.MedicalRecordInspect getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_zeus_patient_PatientListRequest_descriptor;
   private static final 
@@ -17908,6 +18601,11 @@ public final class PatientOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_zeus_patient_ChinesePrescription_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_patient_MedicalRecordInspect_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_patient_MedicalRecordInspect_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -17937,7 +18635,7 @@ public final class PatientOuterClass {
       "\0132%.zeus.patient.OutpatientMedicalRecord" +
       "\022\r\n\005total\030\002 \001(\003\"S\n\"OutpatientMedicalReco" +
       "rdInfoRequest\022\022\n\npatient_id\030\001 \001(\t\022\031\n\021med" +
-      "ical_record_id\030\002 \001(\003\"\234\006\n\027OutpatientMedic" +
+      "ical_record_id\030\002 \001(\003\"\233\006\n\027OutpatientMedic" +
       "alRecord\022\031\n\021medical_record_id\030\001 \001(\t\022\022\n\np" +
       "atient_id\030\002 \001(\t\022\025\n\routpatient_id\030\003 \001(\t\022\014" +
       "\n\004name\030\004 \001(\t\022\013\n\003age\030\005 \001(\t\022\013\n\003sex\030\006 \001(\t\022\020" +
@@ -17956,43 +18654,45 @@ public final class PatientOuterClass {
       "rn_diagnosis\030\030 \001(\t\022\024\n\014outpatientNo\030\031 \001(\t" +
       "\022\020\n\010is_first\030\034 \001(\t\022@\n\025chinese_prescripti" +
       "ons\030\032 \003(\0132!.zeus.patient.ChinesePrescrip" +
-      "tion\0225\n\010inspects\030\033 \003(\0132#.data.medical.TM" +
-      "edicalRecordInspect\"\237\006\n\023ChinesePrescript" +
-      "ion\022\024\n\014outpatientNo\030\001 \001(\t\022!\n\031medical_org" +
-      "anization_code\030\002 \001(\t\022\031\n\021outpatient_numbe" +
-      "r\030\003 \001(\t\022\033\n\023prescription_number\030\004 \001(\t\022\031\n\021" +
-      "prescription_type\030\005 \001(\t\022 \n\030prescription_" +
-      "create_date\030\006 \001(\t\022\031\n\021prescription_days\030\007" +
-      " \001(\005\022$\n\034prescription_department_name\030\010 \001" +
-      "(\t\022\"\n\032prescription_department_id\030\t \001(\005\022\024" +
-      "\n\014patient_name\030\n \001(\t\022\022\n\npatient_id\030\013 \001(\t" +
-      "\022\013\n\003sex\030\014 \001(\t\022\020\n\010age_year\030\r \001(\t\022\027\n\017tmcDi" +
-      "sease_code\030\020 \001(\t\022\030\n\020tmcSymptoms_code\030\021 \001" +
-      "(\t\022\033\n\023tmc_decoction_count\030\033 \001(\t\022\034\n\024tmc_d" +
-      "ecoction_method\030\034 \001(\t\022\026\n\016tmc_use_method\030" +
-      "\035 \001(\t\022\016\n\006method\030\036 \001(\t\022!\n\031prescription_dr" +
-      "ugs_doctor\030\037 \001(\t\022#\n\033prescription_examine" +
-      "_doctor\030  \001(\t\022#\n\033prescription_formula_do" +
-      "ctor\030! \001(\t\022!\n\031prescription_check_doctor\030" +
-      "\" \001(\t\022!\n\031prescription_grant_doctor\030# \001(\t" +
-      "\022\031\n\021prescription_note\030$ \001(\t\022H\n\005items\030% \003" +
-      "(\01329.data.medical.TMedicalRecordOutpatie" +
-      "ntChinesePrescription2\370\003\n\016PatientService" +
-      "\022l\n\013PatientList\022 .zeus.patient.PatientLi" +
-      "stRequest\032!.zeus.patient.PatientListResp" +
-      "onse\"\030\202\323\344\223\002\022\022\020/v1/patient/list\022\266\001\n\033Outpa" +
-      "tientMedicalRecordList\0220.zeus.patient.Ou" +
-      "tpatientMedicalRecordListRequest\0321.zeus." +
-      "patient.OutpatientMedicalRecordListRespo" +
-      "nse\"2\202\323\344\223\002,\022*/v1/outpatient/medical_reco" +
-      "rd/{patient_id}\022\276\001\n\033OutpatientMedicalRec" +
-      "ordInfo\0220.zeus.patient.OutpatientMedical" +
-      "RecordInfoRequest\032%.zeus.patient.Outpati" +
-      "entMedicalRecord\"F\202\323\344\223\002@\022>/v1/outpatient" +
-      "/medical_record/{patient_id}/{medical_re" +
-      "cord_id}BQ\n\014zeus.patientB\021PatientOuterCl" +
-      "assZ.gitlab.yzygs.com/physician/idl/go/z" +
-      "eus/patientb\006proto3"
+      "tion\0224\n\010inspects\030\033 \003(\0132\".zeus.patient.Me" +
+      "dicalRecordInspect\"\237\006\n\023ChinesePrescripti" +
+      "on\022\024\n\014outpatientNo\030\001 \001(\t\022!\n\031medical_orga" +
+      "nization_code\030\002 \001(\t\022\031\n\021outpatient_number" +
+      "\030\003 \001(\t\022\033\n\023prescription_number\030\004 \001(\t\022\031\n\021p" +
+      "rescription_type\030\005 \001(\t\022 \n\030prescription_c" +
+      "reate_date\030\006 \001(\t\022\031\n\021prescription_days\030\007 " +
+      "\001(\005\022$\n\034prescription_department_name\030\010 \001(" +
+      "\t\022\"\n\032prescription_department_id\030\t \001(\005\022\024\n" +
+      "\014patient_name\030\n \001(\t\022\022\n\npatient_id\030\013 \001(\t\022" +
+      "\013\n\003sex\030\014 \001(\t\022\020\n\010age_year\030\r \001(\t\022\027\n\017tmcDis" +
+      "ease_code\030\020 \001(\t\022\030\n\020tmcSymptoms_code\030\021 \001(" +
+      "\t\022\033\n\023tmc_decoction_count\030\033 \001(\t\022\034\n\024tmc_de" +
+      "coction_method\030\034 \001(\t\022\026\n\016tmc_use_method\030\035" +
+      " \001(\t\022\016\n\006method\030\036 \001(\t\022!\n\031prescription_dru" +
+      "gs_doctor\030\037 \001(\t\022#\n\033prescription_examine_" +
+      "doctor\030  \001(\t\022#\n\033prescription_formula_doc" +
+      "tor\030! \001(\t\022!\n\031prescription_check_doctor\030\"" +
+      " \001(\t\022!\n\031prescription_grant_doctor\030# \001(\t\022" +
+      "\031\n\021prescription_note\030$ \001(\t\022H\n\005items\030% \003(" +
+      "\01329.data.medical.TMedicalRecordOutpatien" +
+      "tChinesePrescription\"a\n\024MedicalRecordIns" +
+      "pect\0229\n\014inspect_info\030\001 \001(\0132#.data.medica" +
+      "l.TMedicalRecordInspect\022\016\n\006status\030\002 \001(\0032" +
+      "\370\003\n\016PatientService\022l\n\013PatientList\022 .zeus" +
+      ".patient.PatientListRequest\032!.zeus.patie" +
+      "nt.PatientListResponse\"\030\202\323\344\223\002\022\022\020/v1/pati" +
+      "ent/list\022\266\001\n\033OutpatientMedicalRecordList" +
+      "\0220.zeus.patient.OutpatientMedicalRecordL" +
+      "istRequest\0321.zeus.patient.OutpatientMedi" +
+      "calRecordListResponse\"2\202\323\344\223\002,\022*/v1/outpa" +
+      "tient/medical_record/{patient_id}\022\276\001\n\033Ou" +
+      "tpatientMedicalRecordInfo\0220.zeus.patient" +
+      ".OutpatientMedicalRecordInfoRequest\032%.ze" +
+      "us.patient.OutpatientMedicalRecord\"F\202\323\344\223" +
+      "\002@\022>/v1/outpatient/medical_record/{patie" +
+      "nt_id}/{medical_record_id}BQ\n\014zeus.patie" +
+      "ntB\021PatientOuterClassZ.gitlab.yzygs.com/" +
+      "physician/idl/go/zeus/patientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -18049,6 +18749,12 @@ public final class PatientOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_ChinesePrescription_descriptor,
         new java.lang.String[] { "OutpatientNo", "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "TmcDiseaseCode", "TmcSymptomsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "Items", });
+    internal_static_zeus_patient_MedicalRecordInspect_descriptor =
+      getDescriptor().getMessageTypes().get(8);
+    internal_static_zeus_patient_MedicalRecordInspect_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_patient_MedicalRecordInspect_descriptor,
+        new java.lang.String[] { "InspectInfo", "Status", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

@@ -21680,6 +21680,19 @@
 			},
 			"type": "object"
 		},
+		"patientMedicalRecordInspect": {
+			"properties": {
+				"inspect_info": {
+					"$ref": "#/definitions/medicalTMedicalRecordInspect"
+				},
+				"status": {
+					"format": "int64",
+					"title": "检查状态",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"patientOutpatientMedicalRecord": {
 			"properties": {
 				"age": {
@@ -21716,7 +21729,7 @@
 				},
 				"inspects": {
 					"items": {
-						"$ref": "#/definitions/medicalTMedicalRecordInspect",
+						"$ref": "#/definitions/patientMedicalRecordInspect",
 						"type": "object"
 					},
 					"title": "检查 根据 inspectType/inspectProjectCode 区分红外/舌面/外治等",
