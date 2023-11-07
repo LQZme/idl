@@ -79,7 +79,7 @@ message SyndromeContentLocation {
   // 区域名称
   string region_name = 2;
   // index0为x轴 1为y轴
-  repeated string region_location = 3;
+  repeated double region_location = 3;
 }
 
 message HbTemps {
@@ -139,15 +139,14 @@ message PointArrayPoints {
   repeated float location = 2;
   // 穴位温度
   double temp = 3;
-  double deltat = 4;
-  string code = 5;
-  int64 status = 6;
+  string code = 4;
+  int64 status = 5;
   // 偏离值
-  double deviation = 7;
+  double deviation = 6;
   // 差值
-  double difference = 8;
+  double difference = 7;
   // 当前穴位温度
-  double current_temperature = 9;
+  double current_temperature = 8;
 }
 
 
@@ -157,9 +156,9 @@ message JingluoArray {
   // 经络状态
   int64 jingluo_status = 3;
   // 经络偏离值
-  double jingluo_deviation = 4;
+  int64 jingluo_deviation = 4;
   // 经络偏离值
   int64 circle_status = 5;
   // 	经络循环偏离值
-  double circle_deviation = 6;
+  int64 circle_deviation = 6;
 }
