@@ -34,6 +34,12 @@ service MedicalRecordService {
       get: "/v1/medical_record/{id}"
     };
   }
+  // 病历列表
+  rpc GetMedicalRecordList(apollo.medical_record.GetMedicalRecordListRequest) returns(apollo.medical_record.GetMedicalRecordListResponse) {
+    option (google.api.http) = {
+      get: "/v1/medical_record"
+    };
+  };
 }
 
 message CreateMedicalRecordRequest {
