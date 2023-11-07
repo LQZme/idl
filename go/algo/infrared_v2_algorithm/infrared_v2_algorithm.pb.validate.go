@@ -1753,8 +1753,6 @@ func (m *PointArrayPoints) validate(all bool) error {
 
 	// no validation rules for Temp
 
-	// no validation rules for Deltat
-
 	// no validation rules for Code
 
 	// no validation rules for Status
