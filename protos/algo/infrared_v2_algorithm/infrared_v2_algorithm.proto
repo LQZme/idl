@@ -54,7 +54,7 @@ message Constitution {
 
 message Syndrome {
   string name = 1;
-  string GB_Code = 2;
+  string GB_code = 2;
   // 体质得分
   double severity_score = 3;
   repeated SyndromeContent content = 4;

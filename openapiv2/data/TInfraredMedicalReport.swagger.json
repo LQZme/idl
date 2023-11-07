@@ -308,7 +308,7 @@
         "name": {
           "type": "string"
         },
-        "GB_Code": {
+        "GB_code": {
           "type": "string"
         },
         "severity_score": {

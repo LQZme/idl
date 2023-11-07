@@ -6840,12 +6840,12 @@ public final class InfraredV2AlgorithmClass {
         getNameBytes();
 
     /**
-     * <code>string GB_Code = 2;</code>
+     * <code>string GB_code = 2;</code>
      * @return The gBCode.
      */
     java.lang.String getGBCode();
     /**
-     * <code>string GB_Code = 2;</code>
+     * <code>string GB_code = 2;</code>
      * @return The bytes for gBCode.
      */
     com.google.protobuf.ByteString
@@ -6966,7 +6966,7 @@ public final class InfraredV2AlgorithmClass {
     @SuppressWarnings("serial")
     private volatile java.lang.Object gBCode_ = "";
     /**
-     * <code>string GB_Code = 2;</code>
+     * <code>string GB_code = 2;</code>
      * @return The gBCode.
      */
     @java.lang.Override
@@ -6983,7 +6983,7 @@ public final class InfraredV2AlgorithmClass {
       }
     }
     /**
-     * <code>string GB_Code = 2;</code>
+     * <code>string GB_code = 2;</code>
      * @return The bytes for gBCode.
      */
     @java.lang.Override
@@ -7578,7 +7578,7 @@ public final class InfraredV2AlgorithmClass {
 
       private java.lang.Object gBCode_ = "";
       /**
-       * <code>string GB_Code = 2;</code>
+       * <code>string GB_code = 2;</code>
        * @return The gBCode.
        */
       public java.lang.String getGBCode() {
@@ -7594,7 +7594,7 @@ public final class InfraredV2AlgorithmClass {
         }
       }
       /**
-       * <code>string GB_Code = 2;</code>
+       * <code>string GB_code = 2;</code>
        * @return The bytes for gBCode.
        */
       public com.google.protobuf.ByteString
@@ -7611,7 +7611,7 @@ public final class InfraredV2AlgorithmClass {
         }
       }
       /**
-       * <code>string GB_Code = 2;</code>
+       * <code>string GB_code = 2;</code>
        * @param value The gBCode to set.
        * @return This builder for chaining.
        */
@@ -7624,7 +7624,7 @@ public final class InfraredV2AlgorithmClass {
         return this;
       }
       /**
-       * <code>string GB_Code = 2;</code>
+       * <code>string GB_code = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearGBCode() {
@@ -7634,7 +7634,7 @@ public final class InfraredV2AlgorithmClass {
         return this;
       }
       /**
-       * <code>string GB_Code = 2;</code>
+       * <code>string GB_code = 2;</code>
        * @param value The bytes for gBCode to set.
        * @return This builder for chaining.
        */
@@ -17894,7 +17894,7 @@ public final class InfraredV2AlgorithmClass {
       " \003(\0132\036.infrared_v2_algorithm.HbTemps\"<\n\014" +
       "Constitution\022\014\n\004name\030\001 \001(\t\022\017\n\007GB_code\030\002 " +
       "\001(\t\022\r\n\005score\030\003 \001(\001\"z\n\010Syndrome\022\014\n\004name\030\001" +
-      " \001(\t\022\017\n\007GB_Code\030\002 \001(\t\022\026\n\016severity_score\030" +
+      " \001(\t\022\017\n\007GB_code\030\002 \001(\t\022\026\n\016severity_score\030" +
       "\003 \001(\001\0227\n\007content\030\004 \003(\0132&.infrared_v2_alg" +
       "orithm.SyndromeContent\"\205\001\n\017SyndromeConte" +
       "nt\022\020\n\010img_type\030\001 \001(\t\022\021\n\tmask_code\030\002 \001(\t\022" +
