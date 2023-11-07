@@ -359,7 +359,8 @@
         "region_location": {
           "type": "array",
           "items": {
-            "type": "string"
+            "type": "number",
+            "format": "double"
           },
           "title": "index0为x轴 1为y轴"
         }
