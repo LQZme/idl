@@ -1194,147 +1194,34 @@ func (m *MedicalRecordInspect) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Id
-
-	// no validation rules for MedicalOrganizationCode
-
-	// no validation rules for PatientId
-
-	// no validation rules for GroupId
-
-	// no validation rules for OutpatientNumber
-
-	// no validation rules for InpatientNumber
-
-	// no validation rules for PatientType
-
-	// no validation rules for PatientName
-
-	// no validation rules for Sex
-
-	// no validation rules for AgeYear
-
-	// no validation rules for AgeMonth
-
-	// no validation rules for Phone
-
-	// no validation rules for MedicalDepartmentName
-
-	// no validation rules for MedicalDepartmentId
-
-	// no validation rules for HospitalAreaName
-
-	// no validation rules for WardNumber
-
-	// no validation rules for BedNumber
-
-	// no validation rules for ElectronicNumber
-
-	// no validation rules for InspectInstitutionName
-
-	// no validation rules for InspectMedicalDepartmentName
-
-	// no validation rules for DiseaseCoding
-
-	// no validation rules for DiagnosisInstitutionName
-
-	// no validation rules for DiagnosisDate
-
-	// no validation rules for Appeal
-
-	// no validation rules for SymptomStartDate
-
-	// no validation rules for SymptomEndDate
-
-	// no validation rules for CheckMark
-
-	// no validation rules for OperationCode
-
-	// no validation rules for OperationName
-
-	// no validation rules for OperationPositionCode
-
-	// no validation rules for InterventionalMaterialsName
-
-	// no validation rules for OperationCount
-
-	// no validation rules for OperationDate
-
-	// no validation rules for NarcotismCode
-
-	// no validation rules for NarcotismMarkCode
-
-	// no validation rules for NarcotismDoctorName
-
-	// no validation rules for Specimen
-
-	// no validation rules for SpecimenCode
-
-	// no validation rules for SpecimenStatus
-
-	// no validation rules for SpecimenLiquidName
-
-	// no validation rules for SpecimenDate
-
-	// no validation rules for AcceptSpecimenDate
-
-	// no validation rules for InspectMethodName
-
-	// no validation rules for InspectType
-
-	// no validation rules for InspectProjectCode
-
-	// no validation rules for InspectResultCode
-
-	// no validation rules for InspectResult
-
-	// no validation rules for InspectResultUnit
-
-	// no validation rules for InspectTechnicianName
-
-	// no validation rules for InspectDoctorName
-
-	// no validation rules for InspectDate
-
-	// no validation rules for InspectReportNumber
-
-	// no validation rules for InspectReportInstitutionName
-
-	// no validation rules for InspectReportDepartmentName
-
-	// no validation rules for InspectReportObjectiveResult
-
-	// no validation rules for InspectReportSubjectivityResult
-
-	// no validation rules for InspectReportNote
-
-	// no validation rules for InspectReportDate
-
-	// no validation rules for ReportDoctorName
-
-	// no validation rules for ExamineDoctorName
-
-	// no validation rules for SymptomDescribe
-
-	// no validation rules for OperationMethod
-
-	// no validation rules for NarcotismResult
-
-	// no validation rules for Description
-
-	// no validation rules for CreateTime
-
-	// no validation rules for UpdateTime
-
-	// no validation rules for QuantityUnit
-
-	// no validation rules for Remark
-
-	// no validation rules for DiseaseAbstract
-
-	// no validation rules for Objective
-
-	// no validation rules for OutpatientNo
+	if all {
+		switch v := interface{}(m.GetInspectInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, MedicalRecordInspectValidationError{
+					field:  "InspectInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, MedicalRecordInspectValidationError{
+					field:  "InspectInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetInspectInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return MedicalRecordInspectValidationError{
+				field:  "InspectInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
 
 	// no validation rules for Status
 
