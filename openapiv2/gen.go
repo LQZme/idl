@@ -23,7 +23,7 @@ func main() {
 			Title:   "素问智慧中医API文档",
 		},
 		Host:        "i-js.yzygs.com",
-		BasePath:    "/api-gateway",
+		BasePath:    "/",
 		Schemes:     []string{"http"},
 		Consumes:    []string{"application/json"},
 		Produces:    []string{"application/json"},
