@@ -190,6 +190,8 @@ func (m *UpdatePlanAllocationRequest) validate(all bool) error {
 
 	// no validation rules for Duration
 
+	// no validation rules for Updater
+
 	if len(errors) > 0 {
 		return UpdatePlanAllocationRequestMultiError(errors)
 	}
