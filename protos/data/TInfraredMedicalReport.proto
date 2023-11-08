@@ -68,7 +68,7 @@ message InfraredMedicalReport{
   repeated infrared_v2_algorithm.HbTemps ren_du_temperature = 16;//任督脉温度数据(不支持修改)
 
   //红外检查中医提示
-  repeated infrared_v2_algorithm.Syndrome sympton_list = 17;//证候实体(可以修改)
+  repeated Syndrome sympton_list = 17;//证候实体(可以修改)
   repeated infrared_v2_algorithm.Syndrome alg_sympton_list = 20;//ai证候实体,不支持修改
 
   repeated infrared_v2_algorithm.Constitution constitution = 18;//体质信息集合(可以修改)
@@ -76,4 +76,11 @@ message InfraredMedicalReport{
   // 报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）
   int64 status = 22;
 
+}
+
+message Syndrome {
+  string name = 1;//证候名称
+  string code = 2;//证候编码
+  string performance = 3;//证候表现
+  string notice = 4;//证候风险提示
 }

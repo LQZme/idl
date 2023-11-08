@@ -50,10 +50,6 @@ message ListRequest{
   string position_name = 4  ;//  string 体位名称
 }
 
-message ListResponse{
-  repeated TemperatureMeasurementToolsItem items = 1;
-}
-
 message createRequest{
   string check_id = 1;
   string user_id = 2;
@@ -61,8 +57,8 @@ message createRequest{
 }
 
 message createPosition{
-  string positionName = 1;
-  string positionType = 2;
+  string position_name = 1;
+  string position_type = 2;
   repeated TemperatureMeasurementToolsItem tables = 3;
 }
 

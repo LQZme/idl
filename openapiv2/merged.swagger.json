@@ -6,7 +6,7 @@
 		"license": {}
 	},
 	"host": "i-js.yzygs.com",
-	"basePath": "/api-gateway",
+	"basePath": "/",
 	"schemes": [
 		"http"
 	],
@@ -8046,6 +8046,27 @@
 			},
 			"type": "object"
 		},
+		"datamedicalSyndrome": {
+			"properties": {
+				"code": {
+					"title": "证候编码",
+					"type": "string"
+				},
+				"name": {
+					"title": "证候名称",
+					"type": "string"
+				},
+				"notice": {
+					"title": "证候风险提示",
+					"type": "string"
+				},
+				"performance": {
+					"title": "证候表现",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"deviceBindDeviceRequest": {
 			"properties": {
 				"clinicCode": {
@@ -11053,6 +11074,22 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"mechanismListMechanismResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planMechanismInfo",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
 				}
 			},
 			"type": "object"

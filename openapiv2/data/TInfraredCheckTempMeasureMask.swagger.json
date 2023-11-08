@@ -448,10 +448,10 @@
     "medicalcreatePosition": {
       "type": "object",
       "properties": {
-        "positionName": {
+        "position_name": {
           "type": "string"
         },
-        "positionType": {
+        "position_type": {
           "type": "string"
         },
         "tables": {
