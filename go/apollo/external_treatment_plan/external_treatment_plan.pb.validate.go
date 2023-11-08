@@ -1501,6 +1501,10 @@ func (m *ExternalTreat) validate(all bool) error {
 
 	// no validation rules for TherapeuticMethod
 
+	// no validation rules for Updater
+
+	// no validation rules for UpdateTime
+
 	if len(errors) > 0 {
 		return ExternalTreatMultiError(errors)
 	}
