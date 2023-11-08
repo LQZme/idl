@@ -1963,14 +1963,13 @@ public final class MechanismOuterClass {
       "\003 \001(\003\022\014\n\004code\030\004 \001(\t\022\014\n\004name\030\005 \001(\t\"d\n\025Lis" +
       "tMechanismResponse\022\r\n\005total\030\001 \001(\003\022<\n\005ite" +
       "ms\030\002 \003(\0132-.apollo.external_treatment_pla" +
-      "n.MechanismInfo2\262\001\n\020MechanismService\022\235\001\n" +
-      "\rListMechanism\022$.hera.mechanism.ListMech" +
-      "anismRequest\032%.hera.mechanism.ListMechan" +
-      "ismResponse\"?\202\323\344\223\0029\0227/v1/global/external" +
-      "_treatment_plan_allocation/mechanismBW\n\016" +
-      "hera.mechanismB\023MechanismOuterClassZ0git" +
-      "lab.yzygs.com/physician/idl/go/hera/mech" +
-      "anismb\006proto3"
+      "n.MechanismInfo2\216\001\n\020MechanismService\022z\n\r" +
+      "ListMechanism\022$.hera.mechanism.ListMecha" +
+      "nismRequest\032%.hera.mechanism.ListMechani" +
+      "smResponse\"\034\202\323\344\223\002\026\022\024/v1/global/mechanism" +
+      "BW\n\016hera.mechanismB\023MechanismOuterClassZ" +
+      "0gitlab.yzygs.com/physician/idl/go/hera/" +
+      "mechanismb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

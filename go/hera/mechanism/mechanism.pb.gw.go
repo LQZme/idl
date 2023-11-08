@@ -81,7 +81,7 @@ func RegisterMechanismServiceHandlerServer(ctx context.Context, mux *runtime.Ser
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.mechanism.MechanismService/ListMechanism", runtime.WithHTTPPathPattern("/v1/global/external_treatment_plan_allocation/mechanism"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hera.mechanism.MechanismService/ListMechanism", runtime.WithHTTPPathPattern("/v1/global/mechanism"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -145,7 +145,7 @@ func RegisterMechanismServiceHandlerClient(ctx context.Context, mux *runtime.Ser
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.mechanism.MechanismService/ListMechanism", runtime.WithHTTPPathPattern("/v1/global/external_treatment_plan_allocation/mechanism"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hera.mechanism.MechanismService/ListMechanism", runtime.WithHTTPPathPattern("/v1/global/mechanism"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -165,7 +165,7 @@ func RegisterMechanismServiceHandlerClient(ctx context.Context, mux *runtime.Ser
 }
 
 var (
-	pattern_MechanismService_ListMechanism_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "global", "external_treatment_plan_allocation", "mechanism"}, ""))
+	pattern_MechanismService_ListMechanism_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "global", "mechanism"}, ""))
 )
 
 var (
