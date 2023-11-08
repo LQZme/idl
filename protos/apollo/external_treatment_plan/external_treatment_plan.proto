@@ -180,6 +180,8 @@ message ExternalTreat {
   string mechanism_code = 20; // 机构code
   int64 attribute = 21; // 项目属性， 1官方 2机构自定义 3知识库
   string therapeutic_method = 22; // 治法
+  string updater = 25; // 更新人
+  string update_time = 26; // 更新时间
 }
 
 // 古法经络按摩步骤表

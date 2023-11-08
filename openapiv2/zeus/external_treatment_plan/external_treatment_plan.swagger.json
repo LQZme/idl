@@ -627,6 +627,14 @@
         "therapeutic_method": {
           "type": "string",
           "title": "治法"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
         }
       },
       "title": "外治方案表"
