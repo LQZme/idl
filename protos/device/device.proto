@@ -10,7 +10,7 @@ import "google/protobuf/wrappers.proto";
 
 // 设备管理
 service DeviceService {
-  // 设备列表
+  // 设备列表1
   rpc QueryDeviceList(DeviceInfoQueryDto) returns (DeviceInfoListVoPageResponse){
     option (google.api.http) = {
       post: "/device-manage/list"
@@ -18,7 +18,7 @@ service DeviceService {
     };
   };
 
-  // 设备数量统计
+  // 设备数量统计1
   rpc QueryDeviceCount(QueryDeviceCountRequest) returns (DeviceCountVoResponse){
     option (google.api.http) = {
       get: "/device-manage/count"
@@ -32,14 +32,14 @@ service DeviceService {
     };
   };
 
-  // 通过sn码与时间标识获取时间段内服务次数
+  // 通过sn码与时间标识获取时间段内服务次数1
   rpc QueryServiceNumByTimeRange(QueryDeviceServiceNumRequest) returns (DeviceServiceNumVoResponse){
     option (google.api.http) = {
       get: "/device-manage/service-count"
     };
   };
 
-  // 获取设备的使用情况记录信息
+  // 获取设备的使用情况记录信息1
   rpc QueryDeviceLog(DeviceLogQueryDtoRequest) returns (DeviceLogVoPageResponse){
     option (google.api.http) = {
       post: "/device-manage/usage-history"
@@ -94,7 +94,7 @@ service DeviceService {
     };
   }
 
-  // 解除绑定
+  // 解除绑定1
   rpc Unbind(UnBindRequest) returns (UnBindResponse){
     option (google.api.http) = {
       post: "/device-manage/unbind"
