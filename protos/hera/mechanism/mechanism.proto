@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+package hera.mechanism;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/hera/mechanism";
+option java_package = "hera.mechanism";
+option java_outer_classname = "MechanismOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+import "apollo/external_treatment_plan/external_treatment_plan.proto";
+
+service MechanismService {
+  // 获取机构列表
+  rpc ListMechanism(ListMechanismRequest) returns(ListMechanismResponse) {
+    option (google.api.http) = {
+      get: "/v1/global/external_treatment_plan_allocation/mechanism"
+    };
+  };
+}
+
+message ListMechanismRequest {
+  string namespace = 1;
+  int64 page = 2;
+  int64 page_size = 3;
+  string code = 4; // 机构编码
+  string name = 5; // 机构名称
+}
+
+message ListMechanismResponse {
+  int64 total = 1;
+  repeated apollo.external_treatment_plan.MechanismInfo items = 2;
+}
