@@ -203,7 +203,7 @@
                   "type": "array",
                   "items": {
                     "type": "object",
-                    "$ref": "#/definitions/infrared_v2_algorithmSyndrome"
+                    "$ref": "#/definitions/datamedicalSyndrome"
                   },
                   "description": "证候实体(可以修改)",
                   "title": "红外检查中医提示"
@@ -249,6 +249,27 @@
     }
   },
   "definitions": {
+    "datamedicalSyndrome": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "证候名称"
+        },
+        "code": {
+          "type": "string",
+          "title": "证候编码"
+        },
+        "performance": {
+          "type": "string",
+          "title": "证候表现"
+        },
+        "notice": {
+          "type": "string",
+          "title": "证候风险提示"
+        }
+      }
+    },
     "infrared_v2_algorithmConstitution": {
       "type": "object",
       "properties": {
@@ -710,7 +731,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/infrared_v2_algorithmSyndrome"
+            "$ref": "#/definitions/datamedicalSyndrome"
           },
           "description": "证候实体(可以修改)",
           "title": "红外检查中医提示"

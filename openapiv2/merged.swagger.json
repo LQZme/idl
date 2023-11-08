@@ -6,7 +6,7 @@
 		"license": {}
 	},
 	"host": "i-js.yzygs.com",
-	"basePath": "/api-gateway",
+	"basePath": "/",
 	"schemes": [
 		"http"
 	],
@@ -8041,6 +8041,27 @@
 				"total": {
 					"format": "int64",
 					"title": "total",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"datamedicalSyndrome": {
+			"properties": {
+				"code": {
+					"title": "证候编码",
+					"type": "string"
+				},
+				"name": {
+					"title": "证候名称",
+					"type": "string"
+				},
+				"notice": {
+					"title": "证候风险提示",
+					"type": "string"
+				},
+				"performance": {
+					"title": "证候表现",
 					"type": "string"
 				}
 			},
