@@ -67,9 +67,13 @@ func (m *ExternalTreatmentPlanAllocation) validate(all bool) error {
 
 	// no validation rules for Duration
 
-	// no validation rules for Operator
+	// no validation rules for Updater
 
-	// no validation rules for OperationTime
+	// no validation rules for UpdateTime
+
+	// no validation rules for Creator
+
+	// no validation rules for CreateTime
 
 	// no validation rules for Status
 

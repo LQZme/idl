@@ -322,13 +322,21 @@
           "format": "int64",
           "title": "时长(分钟)"
         },
-        "operator": {
+        "updater": {
           "type": "string",
-          "title": "操作人"
+          "title": "更新人"
         },
-        "operation_time": {
+        "update_time": {
           "type": "string",
-          "title": "操作时间"
+          "title": "更新时间"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
         },
         "status": {
           "type": "string",

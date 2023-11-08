@@ -10147,6 +10147,14 @@
 					"title": "项目属性， 1官方 2机构自定义",
 					"type": "string"
 				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
 				"duration": {
 					"format": "int64",
 					"title": "时长(分钟)",
@@ -10162,14 +10170,6 @@
 				},
 				"mechanism_name": {
 					"title": "机构名称",
-					"type": "string"
-				},
-				"operation_time": {
-					"title": "操作时间",
-					"type": "string"
-				},
-				"operator": {
-					"title": "操作人",
 					"type": "string"
 				},
 				"plan_code": {
@@ -10188,6 +10188,14 @@
 				"type": {
 					"format": "int64",
 					"title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "更新人",
 					"type": "string"
 				}
 			},
