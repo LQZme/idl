@@ -32,7 +32,7 @@ service DeviceService {
     };
   };
 
-  // 通过sn码与时间标识获取时间段内服务次数1
+  // 通过sn码与时间标识获取时间段内服务次数
   rpc QueryServiceNumByTimeRange(QueryDeviceServiceNumRequest) returns (DeviceServiceNumVoResponse){
     option (google.api.http) = {
       get: "/device-manage/service-count"
