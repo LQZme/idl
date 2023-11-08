@@ -175,6 +175,10 @@ func (m *CreateMedicalRecordRequest) validate(all bool) error {
 
 	// no validation rules for OutpatientId
 
+	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismName
+
 	if len(errors) > 0 {
 		return CreateMedicalRecordRequestMultiError(errors)
 	}
@@ -288,6 +292,8 @@ func (m *GetMedicalRecordListRequest) validate(all bool) error {
 	// no validation rules for StartTime
 
 	// no validation rules for EndTime
+
+	// no validation rules for MechanismCode
 
 	if len(errors) > 0 {
 		return GetMedicalRecordListRequestMultiError(errors)

@@ -195,8 +195,6 @@ func (m *InfraredV2AlgorithmData) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for RequestId
-
 	// no validation rules for CheckId
 
 	// no validation rules for AlgoVersion
@@ -749,7 +747,7 @@ func (m *Syndrome) validate(all bool) error {
 
 	// no validation rules for Name
 
-	// no validation rules for GB_Code
+	// no validation rules for GBCode
 
 	// no validation rules for SeverityScore
 
@@ -1754,8 +1752,6 @@ func (m *PointArrayPoints) validate(all bool) error {
 	// no validation rules for Name
 
 	// no validation rules for Temp
-
-	// no validation rules for Deltat
 
 	// no validation rules for Code
 

@@ -229,6 +229,10 @@
         "order_no": {
           "type": "string",
           "title": "订单编号（his）"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
         }
       }
     },

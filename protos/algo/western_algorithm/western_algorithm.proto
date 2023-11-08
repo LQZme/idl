@@ -21,6 +21,7 @@ message PositiveListItem {
   double score = 3;//综合计算值
   string explain = 4;//疾病解释
   int64 order = 5;//排序字段
+  int64 manual = 6;//是否手动编辑 -1没有  1有
 }
 
 //亚健康状态集合
@@ -34,14 +35,13 @@ message SubHealthListItem {
 
 //西医算法data
 message Data {
-  string request_id = 1;//请求ID,不可重复
-  string check_id = 2;//检查记录ID
-  string algo_version = 3;//算法版本
-  repeated CheckListItem checkList = 4;//检查项目集合
-  repeated PositiveListItem positiveList = 5;//阳性结果集合
-  repeated SubHealthListItem subHealthList = 6;//亚健康状态集合
+  string check_id = 1;//检查记录ID
+  string algo_version = 2;//算法版本
+  repeated CheckListItem checkList = 3;//检查项目集合
+  repeated PositiveListItem positiveList = 4;//阳性结果集合
+  repeated SubHealthListItem subHealthList = 5;//亚健康状态集合
   // 错误信息
-  string error = 7;
+  string error = 6;
 
 }
 

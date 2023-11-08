@@ -2577,6 +2577,16 @@ public final class InfraredMedicalReportClass {
      */
     infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder getAlgConstitutionOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     * 报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）
+     * </pre>
+     *
+     * <code>int64 status = 22;</code>
+     * @return The status.
+     */
+    long getStatus();
   }
   /**
    * <pre>
@@ -3648,6 +3658,21 @@ public final class InfraredMedicalReportClass {
       return algConstitution_.get(index);
     }
 
+    public static final int STATUS_FIELD_NUMBER = 22;
+    private long status_ = 0L;
+    /**
+     * <pre>
+     * 报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）
+     * </pre>
+     *
+     * <code>int64 status = 22;</code>
+     * @return The status.
+     */
+    @java.lang.Override
+    public long getStatus() {
+      return status_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3724,6 +3749,9 @@ public final class InfraredMedicalReportClass {
       }
       for (int i = 0; i < algConstitution_.size(); i++) {
         output.writeMessage(21, algConstitution_.get(i));
+      }
+      if (status_ != 0L) {
+        output.writeInt64(22, status_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -3809,6 +3837,10 @@ public final class InfraredMedicalReportClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(21, algConstitution_.get(i));
       }
+      if (status_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(22, status_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -3866,6 +3898,8 @@ public final class InfraredMedicalReportClass {
           .equals(other.getConstitutionList())) return false;
       if (!getAlgConstitutionList()
           .equals(other.getAlgConstitutionList())) return false;
+      if (getStatus()
+          != other.getStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3940,6 +3974,9 @@ public final class InfraredMedicalReportClass {
         hash = (37 * hash) + ALG_CONSTITUTION_FIELD_NUMBER;
         hash = (53 * hash) + getAlgConstitutionList().hashCode();
       }
+      hash = (37 * hash) + STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getStatus());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4150,6 +4187,7 @@ public final class InfraredMedicalReportClass {
           algConstitutionBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00100000);
+        status_ = 0L;
         return this;
       }
 
@@ -4303,6 +4341,9 @@ public final class InfraredMedicalReportClass {
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
           result.patientSex_ = patientSex_;
+        }
+        if (((from_bitField0_ & 0x00200000) != 0)) {
+          result.status_ = status_;
         }
       }
 
@@ -4638,6 +4679,9 @@ public final class InfraredMedicalReportClass {
             }
           }
         }
+        if (other.getStatus() != 0L) {
+          setStatus(other.getStatus());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -4841,6 +4885,11 @@ public final class InfraredMedicalReportClass {
                 }
                 break;
               } // case 170
+              case 176: {
+                status_ = input.readInt64();
+                bitField0_ |= 0x00200000;
+                break;
+              } // case 176
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -8613,6 +8662,50 @@ public final class InfraredMedicalReportClass {
         }
         return algConstitutionBuilder_;
       }
+
+      private long status_ ;
+      /**
+       * <pre>
+       * 报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）
+       * </pre>
+       *
+       * <code>int64 status = 22;</code>
+       * @return The status.
+       */
+      @java.lang.Override
+      public long getStatus() {
+        return status_;
+      }
+      /**
+       * <pre>
+       * 报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）
+       * </pre>
+       *
+       * <code>int64 status = 22;</code>
+       * @param value The status to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStatus(long value) {
+
+        status_ = value;
+        bitField0_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）
+       * </pre>
+       *
+       * <code>int64 status = 22;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStatus() {
+        bitField0_ = (bitField0_ & ~0x00200000);
+        status_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -8711,7 +8804,7 @@ public final class InfraredMedicalReportClass {
       "a.medical.InfraredMedicalReport\0221\n\014check" +
       "_record\030\002 \001(\0132\033.data.medical.CheckRecord" +
       "Vo\0227\n\ncheck_info\030\003 \003(\0132#.data.medical.In" +
-      "fraredCheckResponse\"\237\006\n\025InfraredMedicalR" +
+      "fraredCheckResponse\"\257\006\n\025InfraredMedicalR" +
       "eport\022\n\n\002id\030\001 \001(\003\022\021\n\treport_id\030\002 \001(\t\022\020\n\010" +
       "check_id\030\003 \001(\t\022\023\n\013report_time\030\004 \001(\t\022\021\n\td" +
       "octor_id\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001(\t\022\030\n\020l" +
@@ -8731,19 +8824,20 @@ public final class InfraredMedicalReportClass {
       "_algorithm.Syndrome\0229\n\014constitution\030\022 \003(" +
       "\0132#.infrared_v2_algorithm.Constitution\022=" +
       "\n\020alg_constitution\030\025 \003(\0132#.infrared_v2_a" +
-      "lgorithm.Constitution2\216\003\n\034InfraredMedica" +
-      "lReportService\022j\n\003Get\022\030.data.medical.Get" +
-      "Request\032\031.data.medical.GetResponse\".\202\323\344\223" +
-      "\002(\022&/v1/infrared/medical/report/{check_i" +
-      "d}\022z\n\006Create\022#.data.medical.InfraredMedi" +
-      "calReport\032#.data.medical.InfraredMedical" +
-      "Report\"&\202\323\344\223\002 \"\033/v1/infrared/medical/rep" +
-      "ort:\001*\022\205\001\n\006Update\022#.data.medical.Infrare" +
-      "dMedicalReport\032#.data.medical.InfraredMe" +
-      "dicalReport\"1\202\323\344\223\002+\"&/v1/infrared/medica" +
-      "l/report/{check_id}:\001*BR\n\014data.medicalB\032" +
-      "InfraredMedicalReportClassZ&gitlab.yzygs" +
-      ".com/physician/idl/go/datab\006proto3"
+      "lgorithm.Constitution\022\016\n\006status\030\026 \001(\0032\216\003" +
+      "\n\034InfraredMedicalReportService\022j\n\003Get\022\030." +
+      "data.medical.GetRequest\032\031.data.medical.G" +
+      "etResponse\".\202\323\344\223\002(\022&/v1/infrared/medical" +
+      "/report/{check_id}\022z\n\006Create\022#.data.medi" +
+      "cal.InfraredMedicalReport\032#.data.medical" +
+      ".InfraredMedicalReport\"&\202\323\344\223\002 \"\033/v1/infr" +
+      "ared/medical/report:\001*\022\205\001\n\006Update\022#.data" +
+      ".medical.InfraredMedicalReport\032#.data.me" +
+      "dical.InfraredMedicalReport\"1\202\323\344\223\002+\"&/v1" +
+      "/infrared/medical/report/{check_id}:\001*BR" +
+      "\n\014data.medicalB\032InfraredMedicalReportCla" +
+      "ssZ&gitlab.yzygs.com/physician/idl/go/da" +
+      "tab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -8770,7 +8864,7 @@ public final class InfraredMedicalReportClass {
     internal_static_data_medical_InfraredMedicalReport_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_InfraredMedicalReport_descriptor,
-        new java.lang.String[] { "Id", "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", });
+        new java.lang.String[] { "Id", "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

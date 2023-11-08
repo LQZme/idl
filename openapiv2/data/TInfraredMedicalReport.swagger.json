@@ -231,6 +231,11 @@
                     "$ref": "#/definitions/infrared_v2_algorithmConstitution"
                   },
                   "title": "ai体质信息集合，不支持修改"
+                },
+                "status": {
+                  "type": "string",
+                  "format": "int64",
+                  "title": "报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）"
                 }
               },
               "title": "报告主体"
@@ -303,7 +308,7 @@
         "name": {
           "type": "string"
         },
-        "GB_Code": {
+        "GB_code": {
           "type": "string"
         },
         "severity_score": {
@@ -354,7 +359,8 @@
         "region_location": {
           "type": "array",
           "items": {
-            "type": "string"
+            "type": "number",
+            "format": "double"
           },
           "title": "index0为x轴 1为y轴"
         }
@@ -732,6 +738,11 @@
             "$ref": "#/definitions/infrared_v2_algorithmConstitution"
           },
           "title": "ai体质信息集合，不支持修改"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）"
         }
       },
       "title": "报告主体"
@@ -812,6 +823,11 @@
           "type": "string",
           "format": "int64",
           "title": "排序字段"
+        },
+        "manual": {
+          "type": "string",
+          "format": "int64",
+          "title": "是否手动编辑 -1没有  1有"
         }
       },
       "title": "阳性结果集合"

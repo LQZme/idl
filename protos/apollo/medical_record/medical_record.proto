@@ -12,11 +12,7 @@ service MedicalRecordService {
   // 新建病历
   rpc CreateMedicalRecord(CreateMedicalRecordRequest) returns (MedicalRecord) {};
   // 病历列表
-  rpc GetMedicalRecordList(GetMedicalRecordListRequest) returns(GetMedicalRecordListResponse) {
-    option (google.api.http) = {
-      get: "/v1/medical_record"
-    };
-  };
+  rpc GetMedicalRecordList(GetMedicalRecordListRequest) returns(GetMedicalRecordListResponse) {};
   // 更新病历
   rpc UpdateMedicalRecord(MedicalRecord) returns(MedicalRecord) {};
   // 删除病历
@@ -41,6 +37,8 @@ message CreateMedicalRecordRequest {
   string doctor = 5; // 医生
   string patient_id = 6; // 患者id
   string outpatient_id = 8; //门诊号
+  string mechanism_code = 9; // 机构code
+  string mechanism_name = 10; //机构名称
 }
 
 message GetMedicalRecordListRequest {
@@ -50,6 +48,7 @@ message GetMedicalRecordListRequest {
   int64 status = 7; // 状态, 1待诊 2接诊中 3已完成
   string start_time = 5; // 开始时间
   string end_time = 6; // 结束时间
+  string mechanism_code = 8; // 机构code
 }
 
 message GetMedicalRecordListResponse {

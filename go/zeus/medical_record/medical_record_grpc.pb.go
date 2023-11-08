@@ -29,6 +29,8 @@ type MedicalRecordServiceClient interface {
 	UpdateMedicalRecord(ctx context.Context, in *UpdateMedicalRecordRequest, opts ...grpc.CallOption) (*UpdateMedicalRecordResponse, error)
 	// 获取病历详情
 	GetMedicalRecord(ctx context.Context, in *medical_record.GetMedicalRecordRequest, opts ...grpc.CallOption) (*GetMedicalRecordResponse, error)
+	// 病历列表
+	GetMedicalRecordList(ctx context.Context, in *medical_record.GetMedicalRecordListRequest, opts ...grpc.CallOption) (*medical_record.GetMedicalRecordListResponse, error)
 }
 
 type medicalRecordServiceClient struct {
@@ -66,6 +68,15 @@ func (c *medicalRecordServiceClient) GetMedicalRecord(ctx context.Context, in *m
 	return out, nil
 }
 
+func (c *medicalRecordServiceClient) GetMedicalRecordList(ctx context.Context, in *medical_record.GetMedicalRecordListRequest, opts ...grpc.CallOption) (*medical_record.GetMedicalRecordListResponse, error) {
+	out := new(medical_record.GetMedicalRecordListResponse)
+	err := c.cc.Invoke(ctx, "/zeus.medical_record.MedicalRecordService/GetMedicalRecordList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MedicalRecordServiceServer is the server API for MedicalRecordService service.
 // All implementations must embed UnimplementedMedicalRecordServiceServer
 // for forward compatibility
@@ -76,6 +87,8 @@ type MedicalRecordServiceServer interface {
 	UpdateMedicalRecord(context.Context, *UpdateMedicalRecordRequest) (*UpdateMedicalRecordResponse, error)
 	// 获取病历详情
 	GetMedicalRecord(context.Context, *medical_record.GetMedicalRecordRequest) (*GetMedicalRecordResponse, error)
+	// 病历列表
+	GetMedicalRecordList(context.Context, *medical_record.GetMedicalRecordListRequest) (*medical_record.GetMedicalRecordListResponse, error)
 	mustEmbedUnimplementedMedicalRecordServiceServer()
 }
 
@@ -91,6 +104,9 @@ func (UnimplementedMedicalRecordServiceServer) UpdateMedicalRecord(context.Conte
 }
 func (UnimplementedMedicalRecordServiceServer) GetMedicalRecord(context.Context, *medical_record.GetMedicalRecordRequest) (*GetMedicalRecordResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetMedicalRecord not implemented")
+}
+func (UnimplementedMedicalRecordServiceServer) GetMedicalRecordList(context.Context, *medical_record.GetMedicalRecordListRequest) (*medical_record.GetMedicalRecordListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetMedicalRecordList not implemented")
 }
 func (UnimplementedMedicalRecordServiceServer) mustEmbedUnimplementedMedicalRecordServiceServer() {}
 
@@ -159,6 +175,24 @@ func _MedicalRecordService_GetMedicalRecord_Handler(srv interface{}, ctx context
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MedicalRecordService_GetMedicalRecordList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(medical_record.GetMedicalRecordListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MedicalRecordServiceServer).GetMedicalRecordList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.medical_record.MedicalRecordService/GetMedicalRecordList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MedicalRecordServiceServer).GetMedicalRecordList(ctx, req.(*medical_record.GetMedicalRecordListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MedicalRecordService_ServiceDesc is the grpc.ServiceDesc for MedicalRecordService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -177,6 +211,10 @@ var MedicalRecordService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetMedicalRecord",
 			Handler:    _MedicalRecordService_GetMedicalRecord_Handler,
+		},
+		{
+			MethodName: "GetMedicalRecordList",
+			Handler:    _MedicalRecordService_GetMedicalRecordList_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
