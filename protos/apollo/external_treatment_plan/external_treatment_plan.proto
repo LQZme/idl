@@ -93,6 +93,7 @@ message ExternalTreatmentPlanAllocation {
 message UpdatePlanAllocationRequest {
   string plan_code = 1; // 项目编码
   int64 duration = 2; // 时长(分钟)
+  string updater = 3; // 更新人
 }
 
 message CreatePlanAllocationRequest {
