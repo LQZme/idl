@@ -3422,6 +3422,65 @@
 				]
 			}
 		},
+		"/v1/global/mechanism": {
+			"get": {
+				"operationId": "MechanismService_ListMechanism",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "namespace",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构名称",
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mechanismListMechanismResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取机构列表",
+				"tags": [
+					"MechanismService"
+				]
+			}
+		},
 		"/v1/infrared/check": {
 			"post": {
 				"operationId": "InfraredCheckService_CreateTInfraredCheck",

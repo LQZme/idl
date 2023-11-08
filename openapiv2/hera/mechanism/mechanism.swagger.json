@@ -16,7 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/global/external_treatment_plan_allocation/mechanism": {
+    "/v1/global/mechanism": {
       "get": {
         "summary": "获取机构列表",
         "operationId": "MechanismService_ListMechanism",
