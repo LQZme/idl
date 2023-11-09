@@ -137,3 +137,17 @@ message GranularPrescriptionInfo {
   string add_or_subtract = 3; // 随证加减
   repeated Data data = 4; // 药材信息
 }
+
+message ClassicalPrescriptionRecommend {
+  int64 id = 1;
+  string gb_code =2; //症型编码
+  string gb_name =3; //症型名称
+  string recipe_name =4; //方剂名称
+  string recipe_component = 5; //方剂成分
+}
+
+message RecipeComponent {
+  string name = 1;
+  float num = 2;
+  string unit =3;
+}
