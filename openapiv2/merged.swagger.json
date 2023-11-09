@@ -1901,37 +1901,6 @@
 			}
 		},
 		"/v1/external_treatment_execution_plan/record/{id}": {
-			"get": {
-				"operationId": "ExternalTreatmentExecutionPlanService_PrintSituation",
-				"parameters": [
-					{
-						"description": "外治订单项目执行记录id",
-						"format": "int64",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/external_treatment_execution_planPrintSituationResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取打印时项目执行情况",
-				"tags": [
-					"ExternalTreatmentExecutionPlanService"
-				]
-			},
 			"put": {
 				"operationId": "ExternalTreatmentExecutionPlanService_Exec",
 				"parameters": [
@@ -1952,6 +1921,14 @@
 								"operation": {
 									"format": "int64",
 									"title": "操作选项， 1执行 -1取消 -2撤回 3开始 4结束",
+									"type": "string"
+								},
+								"physiotherapist": {
+									"title": "理疗师",
+									"type": "string"
+								},
+								"treatment_room": {
+									"title": "治疗室",
 									"type": "string"
 								}
 							},

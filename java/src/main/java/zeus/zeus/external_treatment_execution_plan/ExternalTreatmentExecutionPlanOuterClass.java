@@ -1829,7 +1829,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "dRequest\022\016\n\006status\030\001 \001(\003\022\026\n\016mechanism_co" +
       "de\030\002 \001(\t\022\024\n\014patient_name\030\003 \001(\t\022\021\n\tplan_n" +
       "ame\030\004 \001(\t\022\014\n\004mine\030\005 \001(\003\022\014\n\004page\030\006 \001(\003\022\021\n" +
-      "\tpage_size\030\007 \001(\0032\355\004\n%ExternalTreatmentEx" +
+      "\tpage_size\030\007 \001(\0032\203\006\n%ExternalTreatmentEx" +
       "ecutionPlanService\022\244\001\n\004List\0225.apollo.ext" +
       "ernal_treatment_execution_plan.ListReque" +
       "st\0326.apollo.external_treatment_execution" +
@@ -1845,11 +1845,14 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "pollo.external_treatment_execution_plan." +
       "ListExecRecordResponse\"8\202\323\344\223\0022\0220/v1/exte" +
       "rnal_treatment_execution_plan/all_record" +
-      "B\234\001\n&zeus.external_treatment_execution_p" +
-      "lanB(ExternalTreatmentExecutionPlanOuter" +
-      "ClassZHgitlab.yzygs.com/physician/idl/go" +
-      "/zeus/external_treatment_execution_planb" +
-      "\006proto3"
+      "\022\223\001\n\004Exec\0225.apollo.external_treatment_ex" +
+      "ecution_plan.ExecRequest\032\026.google.protob" +
+      "uf.Empty\"<\202\323\344\223\0026\0321/v1/external_treatment" +
+      "_execution_plan/record/{id}:\001*B\234\001\n&zeus." +
+      "external_treatment_execution_planB(Exter" +
+      "nalTreatmentExecutionPlanOuterClassZHgit" +
+      "lab.yzygs.com/physician/idl/go/zeus/exte" +
+      "rnal_treatment_execution_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -1318,6 +1318,10 @@ func (m *ExecRequest) validate(all bool) error {
 
 	// no validation rules for Operation
 
+	// no validation rules for Physiotherapist
+
+	// no validation rules for TreatmentRoom
+
 	if len(errors) > 0 {
 		return ExecRequestMultiError(errors)
 	}

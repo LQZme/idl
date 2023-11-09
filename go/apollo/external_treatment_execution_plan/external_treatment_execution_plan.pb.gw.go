@@ -197,23 +197,6 @@ func request_ExternalTreatmentExecutionPlanService_Exec_0(ctx context.Context, m
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	var (
-		val string
-		ok  bool
-		err error
-		_   = err
-	)
-
-	val, ok = pathParams["id"]
-	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
-	}
-
-	protoReq.Id, err = runtime.Int64(val)
-	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
-	}
-
 	msg, err := client.Exec(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
@@ -229,23 +212,6 @@ func local_request_ExternalTreatmentExecutionPlanService_Exec_0(ctx context.Cont
 	}
 	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
-
-	var (
-		val string
-		ok  bool
-		err error
-		_   = err
-	)
-
-	val, ok = pathParams["id"]
-	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
-	}
-
-	protoReq.Id, err = runtime.Int64(val)
-	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
 	}
 
 	msg, err := server.Exec(ctx, &protoReq)
@@ -497,7 +463,7 @@ func RegisterExternalTreatmentExecutionPlanServiceHandlerServer(ctx context.Cont
 
 	})
 
-	mux.Handle("PUT", pattern_ExternalTreatmentExecutionPlanService_Exec_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ExternalTreatmentExecutionPlanService_Exec_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -505,7 +471,7 @@ func RegisterExternalTreatmentExecutionPlanServiceHandlerServer(ctx context.Cont
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/Exec", runtime.WithHTTPPathPattern("/v1/external_treatment_execution_plan/record/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/Exec", runtime.WithHTTPPathPattern("/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/Exec"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -726,13 +692,13 @@ func RegisterExternalTreatmentExecutionPlanServiceHandlerClient(ctx context.Cont
 
 	})
 
-	mux.Handle("PUT", pattern_ExternalTreatmentExecutionPlanService_Exec_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ExternalTreatmentExecutionPlanService_Exec_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/Exec", runtime.WithHTTPPathPattern("/v1/external_treatment_execution_plan/record/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/Exec", runtime.WithHTTPPathPattern("/apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/Exec"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -826,7 +792,7 @@ var (
 
 	pattern_ExternalTreatmentExecutionPlanService_ListExecRecord_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService", "ListExecRecord"}, ""))
 
-	pattern_ExternalTreatmentExecutionPlanService_Exec_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 1, 0, 4, 1, 5, 3}, []string{"v1", "external_treatment_execution_plan", "record", "id"}, ""))
+	pattern_ExternalTreatmentExecutionPlanService_Exec_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService", "Exec"}, ""))
 
 	pattern_ExternalTreatmentExecutionPlanService_PrintSituation_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 1, 0, 4, 1, 5, 3}, []string{"v1", "external_treatment_execution_plan", "record", "id"}, ""))
 
