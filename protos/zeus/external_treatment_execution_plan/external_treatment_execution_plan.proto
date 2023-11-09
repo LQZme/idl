@@ -28,6 +28,13 @@ service ExternalTreatmentExecutionPlanService {
       get: "/v1/external_treatment_execution_plan/all_record"
     };
   };
+  // 执行某项目
+  rpc Exec(apollo.external_treatment_execution_plan.ExecRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/external_treatment_execution_plan/record/{id}"
+      body: "*"
+    };
+  };
 }
 
 message ListOrderExecRecordRequest {
