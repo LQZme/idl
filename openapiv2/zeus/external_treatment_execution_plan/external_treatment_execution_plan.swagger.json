@@ -205,6 +205,63 @@
           "ExternalTreatmentExecutionPlanService"
         ]
       }
+    },
+    "/v1/external_treatment_execution_plan/record/{id}": {
+      "put": {
+        "summary": "执行某项目",
+        "operationId": "ExternalTreatmentExecutionPlanService_Exec",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "description": "外治订单项目执行记录id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "operation": {
+                  "type": "string",
+                  "format": "int64",
+                  "title": "操作选项， 1执行 -1取消 -2撤回 3开始 4结束"
+                },
+                "physiotherapist": {
+                  "type": "string",
+                  "title": "理疗师"
+                },
+                "treatment_room": {
+                  "type": "string",
+                  "title": "治疗室"
+                }
+              }
+            }
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentExecutionPlanService"
+        ]
+      }
     }
   },
   "definitions": {

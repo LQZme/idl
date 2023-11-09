@@ -29,12 +29,7 @@ service ExternalTreatmentExecutionPlanService {
   // 获取各项目执行情况列表
   rpc ListExecRecord(ListExecRecordRequest) returns (ListExecRecordResponse) {};
   // 执行某项目
-  rpc Exec(ExecRequest) returns(google.protobuf.Empty) {
-    option (google.api.http) = {
-      put: "/v1/external_treatment_execution_plan/record/{id}"
-      body: "*"
-    };
-  };
+  rpc Exec(ExecRequest) returns(google.protobuf.Empty) {};
   // 获取打印时项目执行情况
   rpc PrintSituation(PrintSituationRequest) returns(PrintSituationResponse) {
     option (google.api.http) = {
@@ -148,6 +143,8 @@ message ListExecRecordResponse {
 message ExecRequest {
   int64 id = 1; // 外治订单项目执行记录id
   int64 operation = 2; // 操作选项， 1执行 -1取消 -2撤回 3开始 4结束
+  string physiotherapist = 3; // 理疗师
+  string treatment_room = 4; // 治疗室
 }
 
 message PrintSituationRequest {
