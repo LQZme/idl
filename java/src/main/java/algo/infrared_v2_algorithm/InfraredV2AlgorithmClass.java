@@ -9180,20 +9180,10 @@ public final class InfraredV2AlgorithmClass {
      * 区域字典编码
      * </pre>
      *
-     * <code>string region_label = 1;</code>
+     * <code>int64 region_label = 1;</code>
      * @return The regionLabel.
      */
-    java.lang.String getRegionLabel();
-    /**
-     * <pre>
-     * 区域字典编码
-     * </pre>
-     *
-     * <code>string region_label = 1;</code>
-     * @return The bytes for regionLabel.
-     */
-    com.google.protobuf.ByteString
-        getRegionLabelBytes();
+    long getRegionLabel();
 
     /**
      * <pre>
@@ -9257,7 +9247,6 @@ public final class InfraredV2AlgorithmClass {
       super(builder);
     }
     private SyndromeContentLocation() {
-      regionLabel_ = "";
       regionName_ = "";
       regionLocation_ = emptyDoubleList();
     }
@@ -9283,50 +9272,18 @@ public final class InfraredV2AlgorithmClass {
     }
 
     public static final int REGION_LABEL_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object regionLabel_ = "";
+    private long regionLabel_ = 0L;
     /**
      * <pre>
      * 区域字典编码
      * </pre>
      *
-     * <code>string region_label = 1;</code>
+     * <code>int64 region_label = 1;</code>
      * @return The regionLabel.
      */
     @java.lang.Override
-    public java.lang.String getRegionLabel() {
-      java.lang.Object ref = regionLabel_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        regionLabel_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 区域字典编码
-     * </pre>
-     *
-     * <code>string region_label = 1;</code>
-     * @return The bytes for regionLabel.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getRegionLabelBytes() {
-      java.lang.Object ref = regionLabel_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        regionLabel_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getRegionLabel() {
+      return regionLabel_;
     }
 
     public static final int REGION_NAME_FIELD_NUMBER = 2;
@@ -9432,8 +9389,8 @@ public final class InfraredV2AlgorithmClass {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionLabel_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, regionLabel_);
+      if (regionLabel_ != 0L) {
+        output.writeInt64(1, regionLabel_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, regionName_);
@@ -9454,8 +9411,9 @@ public final class InfraredV2AlgorithmClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionLabel_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, regionLabel_);
+      if (regionLabel_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, regionLabel_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(regionName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, regionName_);
@@ -9486,8 +9444,8 @@ public final class InfraredV2AlgorithmClass {
       }
       infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeContentLocation other = (infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeContentLocation) obj;
 
-      if (!getRegionLabel()
-          .equals(other.getRegionLabel())) return false;
+      if (getRegionLabel()
+          != other.getRegionLabel()) return false;
       if (!getRegionName()
           .equals(other.getRegionName())) return false;
       if (!getRegionLocationList()
@@ -9504,7 +9462,8 @@ public final class InfraredV2AlgorithmClass {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + REGION_LABEL_FIELD_NUMBER;
-      hash = (53 * hash) + getRegionLabel().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getRegionLabel());
       hash = (37 * hash) + REGION_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getRegionName().hashCode();
       if (getRegionLocationCount() > 0) {
@@ -9642,7 +9601,7 @@ public final class InfraredV2AlgorithmClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        regionLabel_ = "";
+        regionLabel_ = 0L;
         regionName_ = "";
         regionLocation_ = emptyDoubleList();
         return this;
@@ -9739,10 +9698,8 @@ public final class InfraredV2AlgorithmClass {
 
       public Builder mergeFrom(infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeContentLocation other) {
         if (other == infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeContentLocation.getDefaultInstance()) return this;
-        if (!other.getRegionLabel().isEmpty()) {
-          regionLabel_ = other.regionLabel_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getRegionLabel() != 0L) {
+          setRegionLabel(other.getRegionLabel());
         }
         if (!other.getRegionName().isEmpty()) {
           regionName_ = other.regionName_;
@@ -9785,11 +9742,11 @@ public final class InfraredV2AlgorithmClass {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                regionLabel_ = input.readStringRequireUtf8();
+              case 8: {
+                regionLabel_ = input.readInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
+              } // case 8
               case 18: {
                 regionName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
@@ -9828,60 +9785,30 @@ public final class InfraredV2AlgorithmClass {
       }
       private int bitField0_;
 
-      private java.lang.Object regionLabel_ = "";
+      private long regionLabel_ ;
       /**
        * <pre>
        * 区域字典编码
        * </pre>
        *
-       * <code>string region_label = 1;</code>
+       * <code>int64 region_label = 1;</code>
        * @return The regionLabel.
        */
-      public java.lang.String getRegionLabel() {
-        java.lang.Object ref = regionLabel_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          regionLabel_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getRegionLabel() {
+        return regionLabel_;
       }
       /**
        * <pre>
        * 区域字典编码
        * </pre>
        *
-       * <code>string region_label = 1;</code>
-       * @return The bytes for regionLabel.
-       */
-      public com.google.protobuf.ByteString
-          getRegionLabelBytes() {
-        java.lang.Object ref = regionLabel_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          regionLabel_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 区域字典编码
-       * </pre>
-       *
-       * <code>string region_label = 1;</code>
+       * <code>int64 region_label = 1;</code>
        * @param value The regionLabel to set.
        * @return This builder for chaining.
        */
-      public Builder setRegionLabel(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setRegionLabel(long value) {
+
         regionLabel_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
@@ -9892,30 +9819,12 @@ public final class InfraredV2AlgorithmClass {
        * 区域字典编码
        * </pre>
        *
-       * <code>string region_label = 1;</code>
+       * <code>int64 region_label = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearRegionLabel() {
-        regionLabel_ = getDefaultInstance().getRegionLabel();
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 区域字典编码
-       * </pre>
-       *
-       * <code>string region_label = 1;</code>
-       * @param value The bytes for regionLabel to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRegionLabelBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        regionLabel_ = value;
-        bitField0_ |= 0x00000001;
+        regionLabel_ = 0L;
         onChanged();
         return this;
       }
@@ -17901,7 +17810,7 @@ public final class InfraredV2AlgorithmClass {
       "@\n\010location\030\003 \001(\0132..infrared_v2_algorith" +
       "m.SyndromeContentLocation\022\013\n\003res\030\004 \001(\t\"]" +
       "\n\027SyndromeContentLocation\022\024\n\014region_labe" +
-      "l\030\001 \001(\t\022\023\n\013region_name\030\002 \001(\t\022\027\n\017region_l" +
+      "l\030\001 \001(\003\022\023\n\013region_name\030\002 \001(\t\022\027\n\017region_l" +
       "ocation\030\003 \003(\001\"I\n\007HbTemps\022\014\n\004name\030\001 \001(\t\0220" +
       "\n\004temp\030\002 \001(\0132\".infrared_v2_algorithm.HbT" +
       "empsTemp\"C\n\013HbTempsTemp\022\013\n\003max\030\001 \001(\001\022\013\n\003" +

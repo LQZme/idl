@@ -371,6 +371,7 @@
       "properties": {
         "region_label": {
           "type": "string",
+          "format": "int64",
           "title": "区域字典编码"
         },
         "region_name": {
