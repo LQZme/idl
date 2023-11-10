@@ -47,7 +47,7 @@ message TPatientImage {
   //系统创建时间 非采集时间 不用传
   string createTime = 6;
   //检查id
-  string check_id = 7;
+  string checkId = 7;
 }
 
 
@@ -88,7 +88,7 @@ message QueryTPatientImageRequest {
   int32 pageNum = 7;
   //条数
   int32 pageSize =8;
-
+  //检查id
   string checkId = 9;
 }
 
