@@ -70,12 +70,11 @@ message SyndromeContent {
   SyndromeContentLocation location = 3;
   string res = 4;
 
-
 }
 
 message SyndromeContentLocation {
   // 区域字典编码
-  string region_label = 1;
+  int64 region_label = 1;
   // 区域名称
   string region_name = 2;
   // index0为x轴 1为y轴

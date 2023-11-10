@@ -19668,6 +19668,1993 @@ public final class AssistedConsultationOuterClass {
 
   }
 
+  public interface ClassicalPrescriptionRecommendOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.assisted_consultation.ClassicalPrescriptionRecommend)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
+     * <pre>
+     *症型编码
+     * </pre>
+     *
+     * <code>string gb_code = 2;</code>
+     * @return The gbCode.
+     */
+    java.lang.String getGbCode();
+    /**
+     * <pre>
+     *症型编码
+     * </pre>
+     *
+     * <code>string gb_code = 2;</code>
+     * @return The bytes for gbCode.
+     */
+    com.google.protobuf.ByteString
+        getGbCodeBytes();
+
+    /**
+     * <pre>
+     *症型名称
+     * </pre>
+     *
+     * <code>string gb_name = 3;</code>
+     * @return The gbName.
+     */
+    java.lang.String getGbName();
+    /**
+     * <pre>
+     *症型名称
+     * </pre>
+     *
+     * <code>string gb_name = 3;</code>
+     * @return The bytes for gbName.
+     */
+    com.google.protobuf.ByteString
+        getGbNameBytes();
+
+    /**
+     * <pre>
+     *方剂名称
+     * </pre>
+     *
+     * <code>string recipe_name = 4;</code>
+     * @return The recipeName.
+     */
+    java.lang.String getRecipeName();
+    /**
+     * <pre>
+     *方剂名称
+     * </pre>
+     *
+     * <code>string recipe_name = 4;</code>
+     * @return The bytes for recipeName.
+     */
+    com.google.protobuf.ByteString
+        getRecipeNameBytes();
+
+    /**
+     * <pre>
+     *方剂成分
+     * </pre>
+     *
+     * <code>string recipe_component = 5;</code>
+     * @return The recipeComponent.
+     */
+    java.lang.String getRecipeComponent();
+    /**
+     * <pre>
+     *方剂成分
+     * </pre>
+     *
+     * <code>string recipe_component = 5;</code>
+     * @return The bytes for recipeComponent.
+     */
+    com.google.protobuf.ByteString
+        getRecipeComponentBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.assisted_consultation.ClassicalPrescriptionRecommend}
+   */
+  public static final class ClassicalPrescriptionRecommend extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.assisted_consultation.ClassicalPrescriptionRecommend)
+      ClassicalPrescriptionRecommendOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ClassicalPrescriptionRecommend.newBuilder() to construct.
+    private ClassicalPrescriptionRecommend(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ClassicalPrescriptionRecommend() {
+      gbCode_ = "";
+      gbName_ = "";
+      recipeName_ = "";
+      recipeComponent_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ClassicalPrescriptionRecommend();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_ClassicalPrescriptionRecommend_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_ClassicalPrescriptionRecommend_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend.class, apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    public static final int GB_CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object gbCode_ = "";
+    /**
+     * <pre>
+     *症型编码
+     * </pre>
+     *
+     * <code>string gb_code = 2;</code>
+     * @return The gbCode.
+     */
+    @java.lang.Override
+    public java.lang.String getGbCode() {
+      java.lang.Object ref = gbCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        gbCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *症型编码
+     * </pre>
+     *
+     * <code>string gb_code = 2;</code>
+     * @return The bytes for gbCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getGbCodeBytes() {
+      java.lang.Object ref = gbCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        gbCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int GB_NAME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object gbName_ = "";
+    /**
+     * <pre>
+     *症型名称
+     * </pre>
+     *
+     * <code>string gb_name = 3;</code>
+     * @return The gbName.
+     */
+    @java.lang.Override
+    public java.lang.String getGbName() {
+      java.lang.Object ref = gbName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        gbName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *症型名称
+     * </pre>
+     *
+     * <code>string gb_name = 3;</code>
+     * @return The bytes for gbName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getGbNameBytes() {
+      java.lang.Object ref = gbName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        gbName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int RECIPE_NAME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object recipeName_ = "";
+    /**
+     * <pre>
+     *方剂名称
+     * </pre>
+     *
+     * <code>string recipe_name = 4;</code>
+     * @return The recipeName.
+     */
+    @java.lang.Override
+    public java.lang.String getRecipeName() {
+      java.lang.Object ref = recipeName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        recipeName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *方剂名称
+     * </pre>
+     *
+     * <code>string recipe_name = 4;</code>
+     * @return The bytes for recipeName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRecipeNameBytes() {
+      java.lang.Object ref = recipeName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        recipeName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int RECIPE_COMPONENT_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object recipeComponent_ = "";
+    /**
+     * <pre>
+     *方剂成分
+     * </pre>
+     *
+     * <code>string recipe_component = 5;</code>
+     * @return The recipeComponent.
+     */
+    @java.lang.Override
+    public java.lang.String getRecipeComponent() {
+      java.lang.Object ref = recipeComponent_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        recipeComponent_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *方剂成分
+     * </pre>
+     *
+     * <code>string recipe_component = 5;</code>
+     * @return The bytes for recipeComponent.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRecipeComponentBytes() {
+      java.lang.Object ref = recipeComponent_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        recipeComponent_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gbCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, gbCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gbName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, gbName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(recipeName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, recipeName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(recipeComponent_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, recipeComponent_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gbCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, gbCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gbName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, gbName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(recipeName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, recipeName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(recipeComponent_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, recipeComponent_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend)) {
+        return super.equals(obj);
+      }
+      apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend other = (apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend) obj;
+
+      if (getId()
+          != other.getId()) return false;
+      if (!getGbCode()
+          .equals(other.getGbCode())) return false;
+      if (!getGbName()
+          .equals(other.getGbName())) return false;
+      if (!getRecipeName()
+          .equals(other.getRecipeName())) return false;
+      if (!getRecipeComponent()
+          .equals(other.getRecipeComponent())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
+      hash = (37 * hash) + GB_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getGbCode().hashCode();
+      hash = (37 * hash) + GB_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getGbName().hashCode();
+      hash = (37 * hash) + RECIPE_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getRecipeName().hashCode();
+      hash = (37 * hash) + RECIPE_COMPONENT_FIELD_NUMBER;
+      hash = (53 * hash) + getRecipeComponent().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.assisted_consultation.ClassicalPrescriptionRecommend}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.assisted_consultation.ClassicalPrescriptionRecommend)
+        apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommendOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_ClassicalPrescriptionRecommend_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_ClassicalPrescriptionRecommend_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend.class, apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend.Builder.class);
+      }
+
+      // Construct using apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = 0L;
+        gbCode_ = "";
+        gbName_ = "";
+        recipeName_ = "";
+        recipeComponent_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_ClassicalPrescriptionRecommend_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend getDefaultInstanceForType() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend build() {
+        apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend buildPartial() {
+        apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend result = new apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.gbCode_ = gbCode_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.gbName_ = gbName_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.recipeName_ = recipeName_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.recipeComponent_ = recipeComponent_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend) {
+          return mergeFrom((apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend other) {
+        if (other == apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
+        if (!other.getGbCode().isEmpty()) {
+          gbCode_ = other.gbCode_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getGbName().isEmpty()) {
+          gbName_ = other.gbName_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getRecipeName().isEmpty()) {
+          recipeName_ = other.recipeName_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.getRecipeComponent().isEmpty()) {
+          recipeComponent_ = other.recipeComponent_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                id_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                gbCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                gbName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                recipeName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
+                recipeComponent_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object gbCode_ = "";
+      /**
+       * <pre>
+       *症型编码
+       * </pre>
+       *
+       * <code>string gb_code = 2;</code>
+       * @return The gbCode.
+       */
+      public java.lang.String getGbCode() {
+        java.lang.Object ref = gbCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          gbCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *症型编码
+       * </pre>
+       *
+       * <code>string gb_code = 2;</code>
+       * @return The bytes for gbCode.
+       */
+      public com.google.protobuf.ByteString
+          getGbCodeBytes() {
+        java.lang.Object ref = gbCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          gbCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *症型编码
+       * </pre>
+       *
+       * <code>string gb_code = 2;</code>
+       * @param value The gbCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGbCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        gbCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *症型编码
+       * </pre>
+       *
+       * <code>string gb_code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGbCode() {
+        gbCode_ = getDefaultInstance().getGbCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *症型编码
+       * </pre>
+       *
+       * <code>string gb_code = 2;</code>
+       * @param value The bytes for gbCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGbCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        gbCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object gbName_ = "";
+      /**
+       * <pre>
+       *症型名称
+       * </pre>
+       *
+       * <code>string gb_name = 3;</code>
+       * @return The gbName.
+       */
+      public java.lang.String getGbName() {
+        java.lang.Object ref = gbName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          gbName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *症型名称
+       * </pre>
+       *
+       * <code>string gb_name = 3;</code>
+       * @return The bytes for gbName.
+       */
+      public com.google.protobuf.ByteString
+          getGbNameBytes() {
+        java.lang.Object ref = gbName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          gbName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *症型名称
+       * </pre>
+       *
+       * <code>string gb_name = 3;</code>
+       * @param value The gbName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGbName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        gbName_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *症型名称
+       * </pre>
+       *
+       * <code>string gb_name = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGbName() {
+        gbName_ = getDefaultInstance().getGbName();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *症型名称
+       * </pre>
+       *
+       * <code>string gb_name = 3;</code>
+       * @param value The bytes for gbName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGbNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        gbName_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object recipeName_ = "";
+      /**
+       * <pre>
+       *方剂名称
+       * </pre>
+       *
+       * <code>string recipe_name = 4;</code>
+       * @return The recipeName.
+       */
+      public java.lang.String getRecipeName() {
+        java.lang.Object ref = recipeName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          recipeName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *方剂名称
+       * </pre>
+       *
+       * <code>string recipe_name = 4;</code>
+       * @return The bytes for recipeName.
+       */
+      public com.google.protobuf.ByteString
+          getRecipeNameBytes() {
+        java.lang.Object ref = recipeName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          recipeName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *方剂名称
+       * </pre>
+       *
+       * <code>string recipe_name = 4;</code>
+       * @param value The recipeName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRecipeName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        recipeName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *方剂名称
+       * </pre>
+       *
+       * <code>string recipe_name = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRecipeName() {
+        recipeName_ = getDefaultInstance().getRecipeName();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *方剂名称
+       * </pre>
+       *
+       * <code>string recipe_name = 4;</code>
+       * @param value The bytes for recipeName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRecipeNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        recipeName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object recipeComponent_ = "";
+      /**
+       * <pre>
+       *方剂成分
+       * </pre>
+       *
+       * <code>string recipe_component = 5;</code>
+       * @return The recipeComponent.
+       */
+      public java.lang.String getRecipeComponent() {
+        java.lang.Object ref = recipeComponent_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          recipeComponent_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *方剂成分
+       * </pre>
+       *
+       * <code>string recipe_component = 5;</code>
+       * @return The bytes for recipeComponent.
+       */
+      public com.google.protobuf.ByteString
+          getRecipeComponentBytes() {
+        java.lang.Object ref = recipeComponent_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          recipeComponent_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *方剂成分
+       * </pre>
+       *
+       * <code>string recipe_component = 5;</code>
+       * @param value The recipeComponent to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRecipeComponent(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        recipeComponent_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *方剂成分
+       * </pre>
+       *
+       * <code>string recipe_component = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRecipeComponent() {
+        recipeComponent_ = getDefaultInstance().getRecipeComponent();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *方剂成分
+       * </pre>
+       *
+       * <code>string recipe_component = 5;</code>
+       * @param value The bytes for recipeComponent to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRecipeComponentBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        recipeComponent_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.assisted_consultation.ClassicalPrescriptionRecommend)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.assisted_consultation.ClassicalPrescriptionRecommend)
+    private static final apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend();
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ClassicalPrescriptionRecommend>
+        PARSER = new com.google.protobuf.AbstractParser<ClassicalPrescriptionRecommend>() {
+      @java.lang.Override
+      public ClassicalPrescriptionRecommend parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ClassicalPrescriptionRecommend> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ClassicalPrescriptionRecommend> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.assisted_consultation.AssistedConsultationOuterClass.ClassicalPrescriptionRecommend getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface RecipeComponentOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.assisted_consultation.RecipeComponent)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string name = 1;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <code>string name = 1;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+
+    /**
+     * <code>float num = 2;</code>
+     * @return The num.
+     */
+    float getNum();
+
+    /**
+     * <code>string unit = 3;</code>
+     * @return The unit.
+     */
+    java.lang.String getUnit();
+    /**
+     * <code>string unit = 3;</code>
+     * @return The bytes for unit.
+     */
+    com.google.protobuf.ByteString
+        getUnitBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.assisted_consultation.RecipeComponent}
+   */
+  public static final class RecipeComponent extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.assisted_consultation.RecipeComponent)
+      RecipeComponentOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use RecipeComponent.newBuilder() to construct.
+    private RecipeComponent(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private RecipeComponent() {
+      name_ = "";
+      unit_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new RecipeComponent();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_RecipeComponent_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_RecipeComponent_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent.class, apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent.Builder.class);
+    }
+
+    public static final int NAME_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <code>string name = 1;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string name = 1;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int NUM_FIELD_NUMBER = 2;
+    private float num_ = 0F;
+    /**
+     * <code>float num = 2;</code>
+     * @return The num.
+     */
+    @java.lang.Override
+    public float getNum() {
+      return num_;
+    }
+
+    public static final int UNIT_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object unit_ = "";
+    /**
+     * <code>string unit = 3;</code>
+     * @return The unit.
+     */
+    @java.lang.Override
+    public java.lang.String getUnit() {
+      java.lang.Object ref = unit_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        unit_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string unit = 3;</code>
+     * @return The bytes for unit.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUnitBytes() {
+      java.lang.Object ref = unit_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        unit_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
+      }
+      if (java.lang.Float.floatToRawIntBits(num_) != 0) {
+        output.writeFloat(2, num_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, unit_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
+      }
+      if (java.lang.Float.floatToRawIntBits(num_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(2, num_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, unit_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent)) {
+        return super.equals(obj);
+      }
+      apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent other = (apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent) obj;
+
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (java.lang.Float.floatToIntBits(getNum())
+          != java.lang.Float.floatToIntBits(
+              other.getNum())) return false;
+      if (!getUnit()
+          .equals(other.getUnit())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + NUM_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getNum());
+      hash = (37 * hash) + UNIT_FIELD_NUMBER;
+      hash = (53 * hash) + getUnit().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.assisted_consultation.RecipeComponent}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.assisted_consultation.RecipeComponent)
+        apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponentOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_RecipeComponent_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_RecipeComponent_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent.class, apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent.Builder.class);
+      }
+
+      // Construct using apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        name_ = "";
+        num_ = 0F;
+        unit_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_RecipeComponent_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent getDefaultInstanceForType() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent build() {
+        apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent buildPartial() {
+        apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent result = new apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.num_ = num_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.unit_ = unit_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent) {
+          return mergeFrom((apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent other) {
+        if (other == apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent.getDefaultInstance()) return this;
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (other.getNum() != 0F) {
+          setNum(other.getNum());
+        }
+        if (!other.getUnit().isEmpty()) {
+          unit_ = other.unit_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 21: {
+                num_ = input.readFloat();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 21
+              case 26: {
+                unit_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object name_ = "";
+      /**
+       * <code>string name = 1;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string name = 1;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string name = 1;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 1;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private float num_ ;
+      /**
+       * <code>float num = 2;</code>
+       * @return The num.
+       */
+      @java.lang.Override
+      public float getNum() {
+        return num_;
+      }
+      /**
+       * <code>float num = 2;</code>
+       * @param value The num to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNum(float value) {
+
+        num_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>float num = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNum() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        num_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object unit_ = "";
+      /**
+       * <code>string unit = 3;</code>
+       * @return The unit.
+       */
+      public java.lang.String getUnit() {
+        java.lang.Object ref = unit_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          unit_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string unit = 3;</code>
+       * @return The bytes for unit.
+       */
+      public com.google.protobuf.ByteString
+          getUnitBytes() {
+        java.lang.Object ref = unit_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          unit_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string unit = 3;</code>
+       * @param value The unit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUnit(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        unit_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string unit = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUnit() {
+        unit_ = getDefaultInstance().getUnit();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string unit = 3;</code>
+       * @param value The bytes for unit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUnitBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        unit_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.assisted_consultation.RecipeComponent)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.assisted_consultation.RecipeComponent)
+    private static final apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent();
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<RecipeComponent>
+        PARSER = new com.google.protobuf.AbstractParser<RecipeComponent>() {
+      @java.lang.Override
+      public RecipeComponent parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<RecipeComponent> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<RecipeComponent> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.assisted_consultation.AssistedConsultationOuterClass.RecipeComponent getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_descriptor;
   private static final 
@@ -19743,6 +21730,16 @@ public final class AssistedConsultationOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_assisted_consultation_GranularPrescriptionInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_assisted_consultation_ClassicalPrescriptionRecommend_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_assisted_consultation_ClassicalPrescriptionRecommend_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_assisted_consultation_RecipeComponent_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_assisted_consultation_RecipeComponent_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -19818,30 +21815,35 @@ public final class AssistedConsultationOuterClass {
       "nit\030\003 \001(\t\022\020\n\010quantity\030\004 \001(\003\"\177\n\030GranularP" +
       "rescriptionInfo\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(" +
       "\t\022\027\n\017add_or_subtract\030\003 \001(\t\0220\n\004data\030\004 \003(\013" +
-      "2\".apollo.assisted_consultation.Data2\205\006\n" +
-      "\033AssistedConsultationService\022\206\001\n\016GetDise" +
-      "aseList\022\026.google.protobuf.Empty\0321.apollo" +
-      ".assisted_consultation.DiseaseListRespon" +
-      "se\")\202\323\344\223\002#\022!/v1/assisted_consultation/di" +
-      "sease\022\244\001\n\023GetConsultationList\022%.apollo.a" +
-      "ssisted_consultation.Disease\0326.apollo.as" +
-      "sisted_consultation.ConsultationListResp" +
-      "onse\".\202\323\344\223\002(\022&/v1/assisted_consultation/" +
-      "consultation\022}\n\016GetDiseaseInfo\0223.apollo." +
-      "assisted_consultation.GetDiseaseInfoRequ" +
-      "est\0324.apollo.assisted_consultation.GetDi" +
-      "seaseInfoResponse\"\000\022\220\001\n\020GetTreatmentPlan" +
-      "\0224.apollo.assisted_consultation.GetDisea" +
-      "seInfoResponse\032D.apollo.assisted_consult" +
-      "ation.GetDiseaseInfoAndTreatmentPlanResp" +
-      "onse\"\000\022\243\001\n\031MultipleDiagnosticMerging\022>.a" +
-      "pollo.assisted_consultation.MultipleDiag" +
-      "nosticMergingRequest\032D.apollo.assisted_c" +
-      "onsultation.GetDiseaseInfoAndTreatmentPl" +
-      "anResponse\"\000B~\n\034apollo.assisted_consulta" +
-      "tionB\036AssistedConsultationOuterClassZ>gi" +
-      "tlab.yzygs.com/physician/idl/go/apollo/a" +
-      "ssisted_consultationb\006proto3"
+      "2\".apollo.assisted_consultation.Data\"}\n\036" +
+      "ClassicalPrescriptionRecommend\022\n\n\002id\030\001 \001" +
+      "(\003\022\017\n\007gb_code\030\002 \001(\t\022\017\n\007gb_name\030\003 \001(\t\022\023\n\013" +
+      "recipe_name\030\004 \001(\t\022\030\n\020recipe_component\030\005 " +
+      "\001(\t\":\n\017RecipeComponent\022\014\n\004name\030\001 \001(\t\022\013\n\003" +
+      "num\030\002 \001(\002\022\014\n\004unit\030\003 \001(\t2\205\006\n\033AssistedCons" +
+      "ultationService\022\206\001\n\016GetDiseaseList\022\026.goo" +
+      "gle.protobuf.Empty\0321.apollo.assisted_con" +
+      "sultation.DiseaseListResponse\")\202\323\344\223\002#\022!/" +
+      "v1/assisted_consultation/disease\022\244\001\n\023Get" +
+      "ConsultationList\022%.apollo.assisted_consu" +
+      "ltation.Disease\0326.apollo.assisted_consul" +
+      "tation.ConsultationListResponse\".\202\323\344\223\002(\022" +
+      "&/v1/assisted_consultation/consultation\022" +
+      "}\n\016GetDiseaseInfo\0223.apollo.assisted_cons" +
+      "ultation.GetDiseaseInfoRequest\0324.apollo." +
+      "assisted_consultation.GetDiseaseInfoResp" +
+      "onse\"\000\022\220\001\n\020GetTreatmentPlan\0224.apollo.ass" +
+      "isted_consultation.GetDiseaseInfoRespons" +
+      "e\032D.apollo.assisted_consultation.GetDise" +
+      "aseInfoAndTreatmentPlanResponse\"\000\022\243\001\n\031Mu" +
+      "ltipleDiagnosticMerging\022>.apollo.assiste" +
+      "d_consultation.MultipleDiagnosticMerging" +
+      "Request\032D.apollo.assisted_consultation.G" +
+      "etDiseaseInfoAndTreatmentPlanResponse\"\000B" +
+      "~\n\034apollo.assisted_consultationB\036Assiste" +
+      "dConsultationOuterClassZ>gitlab.yzygs.co" +
+      "m/physician/idl/go/apollo/assisted_consu" +
+      "ltationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -19941,6 +21943,18 @@ public final class AssistedConsultationOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_GranularPrescriptionInfo_descriptor,
         new java.lang.String[] { "Id", "Name", "AddOrSubtract", "Data", });
+    internal_static_apollo_assisted_consultation_ClassicalPrescriptionRecommend_descriptor =
+      getDescriptor().getMessageTypes().get(14);
+    internal_static_apollo_assisted_consultation_ClassicalPrescriptionRecommend_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_assisted_consultation_ClassicalPrescriptionRecommend_descriptor,
+        new java.lang.String[] { "Id", "GbCode", "GbName", "RecipeName", "RecipeComponent", });
+    internal_static_apollo_assisted_consultation_RecipeComponent_descriptor =
+      getDescriptor().getMessageTypes().get(15);
+    internal_static_apollo_assisted_consultation_RecipeComponent_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_assisted_consultation_RecipeComponent_descriptor,
+        new java.lang.String[] { "Name", "Num", "Unit", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

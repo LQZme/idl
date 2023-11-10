@@ -12,6 +12,7 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
+	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -29,6 +30,8 @@ type ExternalTreatmentExecutionPlanServiceClient interface {
 	ListExecRecord(ctx context.Context, in *ListOrderExecRecordRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ListExecRecordResponse, error)
 	// 获取该机构所有已开始的执行列表
 	ListAllExecRecord(ctx context.Context, in *ListAllRecordRequest, opts ...grpc.CallOption) (*external_treatment_execution_plan.ListExecRecordResponse, error)
+	// 执行某项目
+	Exec(ctx context.Context, in *external_treatment_execution_plan.ExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type externalTreatmentExecutionPlanServiceClient struct {
@@ -66,6 +69,15 @@ func (c *externalTreatmentExecutionPlanServiceClient) ListAllExecRecord(ctx cont
 	return out, nil
 }
 
+func (c *externalTreatmentExecutionPlanServiceClient) Exec(ctx context.Context, in *external_treatment_execution_plan.ExecRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/Exec", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ExternalTreatmentExecutionPlanServiceServer is the server API for ExternalTreatmentExecutionPlanService service.
 // All implementations must embed UnimplementedExternalTreatmentExecutionPlanServiceServer
 // for forward compatibility
@@ -76,6 +88,8 @@ type ExternalTreatmentExecutionPlanServiceServer interface {
 	ListExecRecord(context.Context, *ListOrderExecRecordRequest) (*external_treatment_execution_plan.ListExecRecordResponse, error)
 	// 获取该机构所有已开始的执行列表
 	ListAllExecRecord(context.Context, *ListAllRecordRequest) (*external_treatment_execution_plan.ListExecRecordResponse, error)
+	// 执行某项目
+	Exec(context.Context, *external_treatment_execution_plan.ExecRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedExternalTreatmentExecutionPlanServiceServer()
 }
 
@@ -91,6 +105,9 @@ func (UnimplementedExternalTreatmentExecutionPlanServiceServer) ListExecRecord(c
 }
 func (UnimplementedExternalTreatmentExecutionPlanServiceServer) ListAllExecRecord(context.Context, *ListAllRecordRequest) (*external_treatment_execution_plan.ListExecRecordResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ListAllExecRecord not implemented")
+}
+func (UnimplementedExternalTreatmentExecutionPlanServiceServer) Exec(context.Context, *external_treatment_execution_plan.ExecRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Exec not implemented")
 }
 func (UnimplementedExternalTreatmentExecutionPlanServiceServer) mustEmbedUnimplementedExternalTreatmentExecutionPlanServiceServer() {
 }
@@ -160,6 +177,24 @@ func _ExternalTreatmentExecutionPlanService_ListAllExecRecord_Handler(srv interf
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExternalTreatmentExecutionPlanService_Exec_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(external_treatment_execution_plan.ExecRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatmentExecutionPlanServiceServer).Exec(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.external_treatment_execution_plan.ExternalTreatmentExecutionPlanService/Exec",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatmentExecutionPlanServiceServer).Exec(ctx, req.(*external_treatment_execution_plan.ExecRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ExternalTreatmentExecutionPlanService_ServiceDesc is the grpc.ServiceDesc for ExternalTreatmentExecutionPlanService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -178,6 +213,10 @@ var ExternalTreatmentExecutionPlanService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ListAllExecRecord",
 			Handler:    _ExternalTreatmentExecutionPlanService_ListAllExecRecord_Handler,
+		},
+		{
+			MethodName: "Exec",
+			Handler:    _ExternalTreatmentExecutionPlanService_Exec_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

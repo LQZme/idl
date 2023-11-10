@@ -1875,3 +1875,222 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = GranularPrescriptionInfoValidationError{}
+
+// Validate checks the field values on ClassicalPrescriptionRecommend with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ClassicalPrescriptionRecommend) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ClassicalPrescriptionRecommend with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// ClassicalPrescriptionRecommendMultiError, or nil if none found.
+func (m *ClassicalPrescriptionRecommend) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ClassicalPrescriptionRecommend) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for GbCode
+
+	// no validation rules for GbName
+
+	// no validation rules for RecipeName
+
+	// no validation rules for RecipeComponent
+
+	if len(errors) > 0 {
+		return ClassicalPrescriptionRecommendMultiError(errors)
+	}
+
+	return nil
+}
+
+// ClassicalPrescriptionRecommendMultiError is an error wrapping multiple
+// validation errors returned by ClassicalPrescriptionRecommend.ValidateAll()
+// if the designated constraints aren't met.
+type ClassicalPrescriptionRecommendMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ClassicalPrescriptionRecommendMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ClassicalPrescriptionRecommendMultiError) AllErrors() []error { return m }
+
+// ClassicalPrescriptionRecommendValidationError is the validation error
+// returned by ClassicalPrescriptionRecommend.Validate if the designated
+// constraints aren't met.
+type ClassicalPrescriptionRecommendValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ClassicalPrescriptionRecommendValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ClassicalPrescriptionRecommendValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ClassicalPrescriptionRecommendValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ClassicalPrescriptionRecommendValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ClassicalPrescriptionRecommendValidationError) ErrorName() string {
+	return "ClassicalPrescriptionRecommendValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ClassicalPrescriptionRecommendValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sClassicalPrescriptionRecommend.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ClassicalPrescriptionRecommendValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ClassicalPrescriptionRecommendValidationError{}
+
+// Validate checks the field values on RecipeComponent with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *RecipeComponent) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RecipeComponent with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// RecipeComponentMultiError, or nil if none found.
+func (m *RecipeComponent) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RecipeComponent) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for Num
+
+	// no validation rules for Unit
+
+	if len(errors) > 0 {
+		return RecipeComponentMultiError(errors)
+	}
+
+	return nil
+}
+
+// RecipeComponentMultiError is an error wrapping multiple validation errors
+// returned by RecipeComponent.ValidateAll() if the designated constraints
+// aren't met.
+type RecipeComponentMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RecipeComponentMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RecipeComponentMultiError) AllErrors() []error { return m }
+
+// RecipeComponentValidationError is the validation error returned by
+// RecipeComponent.Validate if the designated constraints aren't met.
+type RecipeComponentValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RecipeComponentValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RecipeComponentValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RecipeComponentValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RecipeComponentValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RecipeComponentValidationError) ErrorName() string { return "RecipeComponentValidationError" }
+
+// Error satisfies the builtin error interface
+func (e RecipeComponentValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRecipeComponent.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RecipeComponentValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RecipeComponentValidationError{}

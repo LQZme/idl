@@ -14591,6 +14591,46 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
      * @return The operation.
      */
     long getOperation();
+
+    /**
+     * <pre>
+     * 理疗师
+     * </pre>
+     *
+     * <code>string physiotherapist = 3;</code>
+     * @return The physiotherapist.
+     */
+    java.lang.String getPhysiotherapist();
+    /**
+     * <pre>
+     * 理疗师
+     * </pre>
+     *
+     * <code>string physiotherapist = 3;</code>
+     * @return The bytes for physiotherapist.
+     */
+    com.google.protobuf.ByteString
+        getPhysiotherapistBytes();
+
+    /**
+     * <pre>
+     * 治疗室
+     * </pre>
+     *
+     * <code>string treatment_room = 4;</code>
+     * @return The treatmentRoom.
+     */
+    java.lang.String getTreatmentRoom();
+    /**
+     * <pre>
+     * 治疗室
+     * </pre>
+     *
+     * <code>string treatment_room = 4;</code>
+     * @return The bytes for treatmentRoom.
+     */
+    com.google.protobuf.ByteString
+        getTreatmentRoomBytes();
   }
   /**
    * Protobuf type {@code apollo.external_treatment_execution_plan.ExecRequest}
@@ -14605,6 +14645,8 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       super(builder);
     }
     private ExecRequest() {
+      physiotherapist_ = "";
+      treatmentRoom_ = "";
     }
 
     @java.lang.Override
@@ -14657,6 +14699,100 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       return operation_;
     }
 
+    public static final int PHYSIOTHERAPIST_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object physiotherapist_ = "";
+    /**
+     * <pre>
+     * 理疗师
+     * </pre>
+     *
+     * <code>string physiotherapist = 3;</code>
+     * @return The physiotherapist.
+     */
+    @java.lang.Override
+    public java.lang.String getPhysiotherapist() {
+      java.lang.Object ref = physiotherapist_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        physiotherapist_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 理疗师
+     * </pre>
+     *
+     * <code>string physiotherapist = 3;</code>
+     * @return The bytes for physiotherapist.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhysiotherapistBytes() {
+      java.lang.Object ref = physiotherapist_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        physiotherapist_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TREATMENT_ROOM_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object treatmentRoom_ = "";
+    /**
+     * <pre>
+     * 治疗室
+     * </pre>
+     *
+     * <code>string treatment_room = 4;</code>
+     * @return The treatmentRoom.
+     */
+    @java.lang.Override
+    public java.lang.String getTreatmentRoom() {
+      java.lang.Object ref = treatmentRoom_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        treatmentRoom_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 治疗室
+     * </pre>
+     *
+     * <code>string treatment_room = 4;</code>
+     * @return The bytes for treatmentRoom.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTreatmentRoomBytes() {
+      java.lang.Object ref = treatmentRoom_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        treatmentRoom_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -14677,6 +14813,12 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       if (operation_ != 0L) {
         output.writeInt64(2, operation_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physiotherapist_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, physiotherapist_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(treatmentRoom_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, treatmentRoom_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -14693,6 +14835,12 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       if (operation_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(2, operation_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(physiotherapist_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, physiotherapist_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(treatmentRoom_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, treatmentRoom_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -14713,6 +14861,10 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
           != other.getId()) return false;
       if (getOperation()
           != other.getOperation()) return false;
+      if (!getPhysiotherapist()
+          .equals(other.getPhysiotherapist())) return false;
+      if (!getTreatmentRoom()
+          .equals(other.getTreatmentRoom())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -14730,6 +14882,10 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       hash = (37 * hash) + OPERATION_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getOperation());
+      hash = (37 * hash) + PHYSIOTHERAPIST_FIELD_NUMBER;
+      hash = (53 * hash) + getPhysiotherapist().hashCode();
+      hash = (37 * hash) + TREATMENT_ROOM_FIELD_NUMBER;
+      hash = (53 * hash) + getTreatmentRoom().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -14863,6 +15019,8 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         bitField0_ = 0;
         id_ = 0L;
         operation_ = 0L;
+        physiotherapist_ = "";
+        treatmentRoom_ = "";
         return this;
       }
 
@@ -14901,6 +15059,12 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.operation_ = operation_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.physiotherapist_ = physiotherapist_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.treatmentRoom_ = treatmentRoom_;
         }
       }
 
@@ -14954,6 +15118,16 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         if (other.getOperation() != 0L) {
           setOperation(other.getOperation());
         }
+        if (!other.getPhysiotherapist().isEmpty()) {
+          physiotherapist_ = other.physiotherapist_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getTreatmentRoom().isEmpty()) {
+          treatmentRoom_ = other.treatmentRoom_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -14990,6 +15164,16 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
+              case 26: {
+                physiotherapist_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                treatmentRoom_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -15091,6 +15275,190 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       public Builder clearOperation() {
         bitField0_ = (bitField0_ & ~0x00000002);
         operation_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object physiotherapist_ = "";
+      /**
+       * <pre>
+       * 理疗师
+       * </pre>
+       *
+       * <code>string physiotherapist = 3;</code>
+       * @return The physiotherapist.
+       */
+      public java.lang.String getPhysiotherapist() {
+        java.lang.Object ref = physiotherapist_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          physiotherapist_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 理疗师
+       * </pre>
+       *
+       * <code>string physiotherapist = 3;</code>
+       * @return The bytes for physiotherapist.
+       */
+      public com.google.protobuf.ByteString
+          getPhysiotherapistBytes() {
+        java.lang.Object ref = physiotherapist_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          physiotherapist_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 理疗师
+       * </pre>
+       *
+       * <code>string physiotherapist = 3;</code>
+       * @param value The physiotherapist to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhysiotherapist(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        physiotherapist_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 理疗师
+       * </pre>
+       *
+       * <code>string physiotherapist = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhysiotherapist() {
+        physiotherapist_ = getDefaultInstance().getPhysiotherapist();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 理疗师
+       * </pre>
+       *
+       * <code>string physiotherapist = 3;</code>
+       * @param value The bytes for physiotherapist to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhysiotherapistBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        physiotherapist_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object treatmentRoom_ = "";
+      /**
+       * <pre>
+       * 治疗室
+       * </pre>
+       *
+       * <code>string treatment_room = 4;</code>
+       * @return The treatmentRoom.
+       */
+      public java.lang.String getTreatmentRoom() {
+        java.lang.Object ref = treatmentRoom_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          treatmentRoom_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 治疗室
+       * </pre>
+       *
+       * <code>string treatment_room = 4;</code>
+       * @return The bytes for treatmentRoom.
+       */
+      public com.google.protobuf.ByteString
+          getTreatmentRoomBytes() {
+        java.lang.Object ref = treatmentRoom_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          treatmentRoom_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 治疗室
+       * </pre>
+       *
+       * <code>string treatment_room = 4;</code>
+       * @param value The treatmentRoom to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTreatmentRoom(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        treatmentRoom_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 治疗室
+       * </pre>
+       *
+       * <code>string treatment_room = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTreatmentRoom() {
+        treatmentRoom_ = getDefaultInstance().getTreatmentRoom();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 治疗室
+       * </pre>
+       *
+       * <code>string treatment_room = 4;</code>
+       * @param value The bytes for treatmentRoom to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTreatmentRoomBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        treatmentRoom_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -28131,85 +28499,85 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "\003\"\204\001\n\026ListExecRecordResponse\022[\n\007records\030" +
       "\001 \003(\0132J.apollo.external_treatment_execut" +
       "ion_plan.ExternalTreatmentOrderExecRecor" +
-      "d\022\r\n\005total\030\002 \001(\003\",\n\013ExecRequest\022\n\n\002id\030\001 " +
-      "\001(\003\022\021\n\toperation\030\002 \001(\003\"#\n\025PrintSituation" +
-      "Request\022\n\n\002id\030\001 \001(\003\"y\n\026PrintSituationRes" +
-      "ponse\022_\n\010projects\030\001 \003(\0132M.apollo.externa" +
-      "l_treatment_execution_plan.ExternalTreat" +
-      "mentOrderProjectDetail\"\"\n\024GetExecRecordR" +
-      "equest\022\n\n\002id\030\001 \001(\003\"\245\010\n\025GetExecRecordResp" +
-      "onse\022\n\n\002id\030\001 \001(\003\022\020\n\010order_id\030\n \001(\003\022\021\n\tpl" +
-      "an_code\030\013 \001(\t\022\021\n\tplan_name\030\002 \001(\t\022\026\n\016trea" +
-      "tment_room\030\003 \001(\t\022\016\n\006doctor\030\004 \001(\t\022\027\n\017phys" +
-      "iotherapist\030\005 \001(\t\022\020\n\010duration\030\006 \001(\003\022\016\n\006s" +
-      "tatus\030\010 \001(\003\022\023\n\013create_time\030\t \001(\t\022\021\n\texec" +
-      "_time\030\017 \001(\t\022\022\n\nstart_time\030\014 \001(\t\022\020\n\010end_t" +
-      "ime\030\r \001(\t\022\026\n\016mechanism_code\030\020 \001(\t\022\024\n\014pat" +
-      "ient_name\030\021 \001(\t\022\014\n\004desc\030\022 \001(\t\022\024\n\014disease" +
-      "_code\030\027 \001(\t\022\017\n\007disease\030\023 \001(\t\022\"\n\032dialecti" +
-      "cal_classification\030\016 \001(\t\022\025\n\rmain_acupoin" +
-      "t\030\024 \001(\t\022\031\n\021matching_acupoint\030\025 \001(\t\022\020\n\010ph" +
-      "ysique\030\026 \001(\t\022\020\n\010syndrome\030\035 \001(\t\022\030\n\020classi" +
-      "c_original\030\030 \001(\t\022\014\n\004type\030\031 \001(\003\022\020\n\010pictur" +
-      "es\030\032 \001(\t\022\016\n\006remark\030\033 \001(\t\022\032\n\022therapeutic_" +
-      "method\030\034 \001(\t\022E\n\tacupoints\030\' \003(\01322.apollo" +
-      ".external_treatment_execution_plan.Acupo" +
-      "int\022\016\n\006gender\030( \001(\003\022\013\n\003age\030) \001(\003\022\r\n\005phon" +
-      "e\030* \001(\t\022I\n\rmassage_steps\030+ \003(\01322.apollo." +
-      "external_treatment_plan.MassageStepReque" +
-      "st\022A\n\tpot_steps\030, \003(\0132..apollo.external_" +
-      "treatment_plan.PotStepRequest\022J\n\021moxibus" +
-      "tion_steps\030- \003(\0132/.apollo.external_treat" +
-      "ment_plan.MoxibustionStep\022D\n\016physical_st" +
-      "eps\030. \003(\0132,.apollo.external_treatment_pl" +
-      "an.PhysicalStep\022A\n\tpat_steps\030/ \003(\0132..apo" +
-      "llo.external_treatment_plan.PatStepReque" +
-      "st\"8\n\010Acupoint\022\025\n\racupoint_code\030\001 \001(\t\022\025\n" +
-      "\racupoint_name\030\002 \001(\t\"\275\001\n\021OrderCompensati" +
-      "on\022\n\n\002id\030\001 \001(\003\022\022\n\npatient_id\030\002 \001(\t\022\025\n\rou" +
-      "tpatient_no\030\003 \001(\t\022\025\n\rimplement_ids\030\004 \001(\t" +
-      "\022\020\n\010order_no\030\005 \001(\t\022\016\n\006status\030\006 \001(\003\022\016\n\006re" +
-      "sult\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t\022\023\n\013updat" +
-      "e_time\030\t \001(\t2\353\n\n%ExternalTreatmentExecut" +
-      "ionPlanService\022\265\001\n\006Create\0227.apollo.exter" +
-      "nal_treatment_execution_plan.CreateReque" +
-      "st\032@.apollo.external_treatment_execution" +
-      "_plan.ExternalTreatmentOrder\"0\202\323\344\223\002*\"%/v" +
-      "1/external_treatment_execution_plan:\001*\022\246" +
-      "\001\n\003Get\0224.apollo.external_treatment_execu" +
-      "tion_plan.GetRequest\0325.apollo.external_t" +
-      "reatment_execution_plan.OrderDetail\"2\202\323\344" +
-      "\223\002,\022*/v1/external_treatment_execution_pl" +
-      "an/{id}\022w\n\004List\0225.apollo.external_treatm" +
-      "ent_execution_plan.ListRequest\0326.apollo." +
-      "external_treatment_execution_plan.ListRe" +
-      "sponse\"\000\022\225\001\n\016ListExecRecord\022?.apollo.ext" +
-      "ernal_treatment_execution_plan.ListExecR" +
-      "ecordRequest\032@.apollo.external_treatment" +
-      "_execution_plan.ListExecRecordResponse\"\000" +
-      "\022\223\001\n\004Exec\0225.apollo.external_treatment_ex" +
-      "ecution_plan.ExecRequest\032\026.google.protob" +
-      "uf.Empty\"<\202\323\344\223\0026\0321/v1/external_treatment" +
-      "_execution_plan/record/{id}:\001*\022\316\001\n\016Print" +
-      "Situation\022?.apollo.external_treatment_ex" +
-      "ecution_plan.PrintSituationRequest\032@.apo" +
-      "llo.external_treatment_execution_plan.Pr" +
-      "intSituationResponse\"9\202\323\344\223\0023\0221/v1/extern" +
-      "al_treatment_execution_plan/record/{id}\022" +
-      "\322\001\n\rGetExecRecord\022>.apollo.external_trea" +
-      "tment_execution_plan.GetExecRecordReques" +
-      "t\032?.apollo.external_treatment_execution_" +
-      "plan.GetExecRecordResponse\"@\202\323\344\223\002:\0228/v1/" +
-      "external_treatment_execution_plan/record" +
-      "/detail/{id}\022\223\001\n\025SaveOrderCompensation\022;" +
-      ".apollo.external_treatment_execution_pla" +
-      "n.OrderCompensation\032;.apollo.external_tr" +
-      "eatment_execution_plan.OrderCompensation" +
-      "\"\000B\240\001\n(apollo.external_treatment_executi" +
-      "on_planB(ExternalTreatmentExecutionPlanO" +
-      "uterClassZJgitlab.yzygs.com/physician/id" +
-      "l/go/apollo/external_treatment_execution" +
-      "_planb\006proto3"
+      "d\022\r\n\005total\030\002 \001(\003\"]\n\013ExecRequest\022\n\n\002id\030\001 " +
+      "\001(\003\022\021\n\toperation\030\002 \001(\003\022\027\n\017physiotherapis" +
+      "t\030\003 \001(\t\022\026\n\016treatment_room\030\004 \001(\t\"#\n\025Print" +
+      "SituationRequest\022\n\n\002id\030\001 \001(\003\"y\n\026PrintSit" +
+      "uationResponse\022_\n\010projects\030\001 \003(\0132M.apoll" +
+      "o.external_treatment_execution_plan.Exte" +
+      "rnalTreatmentOrderProjectDetail\"\"\n\024GetEx" +
+      "ecRecordRequest\022\n\n\002id\030\001 \001(\003\"\245\010\n\025GetExecR" +
+      "ecordResponse\022\n\n\002id\030\001 \001(\003\022\020\n\010order_id\030\n " +
+      "\001(\003\022\021\n\tplan_code\030\013 \001(\t\022\021\n\tplan_name\030\002 \001(" +
+      "\t\022\026\n\016treatment_room\030\003 \001(\t\022\016\n\006doctor\030\004 \001(" +
+      "\t\022\027\n\017physiotherapist\030\005 \001(\t\022\020\n\010duration\030\006" +
+      " \001(\003\022\016\n\006status\030\010 \001(\003\022\023\n\013create_time\030\t \001(" +
+      "\t\022\021\n\texec_time\030\017 \001(\t\022\022\n\nstart_time\030\014 \001(\t" +
+      "\022\020\n\010end_time\030\r \001(\t\022\026\n\016mechanism_code\030\020 \001" +
+      "(\t\022\024\n\014patient_name\030\021 \001(\t\022\014\n\004desc\030\022 \001(\t\022\024" +
+      "\n\014disease_code\030\027 \001(\t\022\017\n\007disease\030\023 \001(\t\022\"\n" +
+      "\032dialectical_classification\030\016 \001(\t\022\025\n\rmai" +
+      "n_acupoint\030\024 \001(\t\022\031\n\021matching_acupoint\030\025 " +
+      "\001(\t\022\020\n\010physique\030\026 \001(\t\022\020\n\010syndrome\030\035 \001(\t\022" +
+      "\030\n\020classic_original\030\030 \001(\t\022\014\n\004type\030\031 \001(\003\022" +
+      "\020\n\010pictures\030\032 \001(\t\022\016\n\006remark\030\033 \001(\t\022\032\n\022the" +
+      "rapeutic_method\030\034 \001(\t\022E\n\tacupoints\030\' \003(\013" +
+      "22.apollo.external_treatment_execution_p" +
+      "lan.Acupoint\022\016\n\006gender\030( \001(\003\022\013\n\003age\030) \001(" +
+      "\003\022\r\n\005phone\030* \001(\t\022I\n\rmassage_steps\030+ \003(\0132" +
+      "2.apollo.external_treatment_plan.Massage" +
+      "StepRequest\022A\n\tpot_steps\030, \003(\0132..apollo." +
+      "external_treatment_plan.PotStepRequest\022J" +
+      "\n\021moxibustion_steps\030- \003(\0132/.apollo.exter" +
+      "nal_treatment_plan.MoxibustionStep\022D\n\016ph" +
+      "ysical_steps\030. \003(\0132,.apollo.external_tre" +
+      "atment_plan.PhysicalStep\022A\n\tpat_steps\030/ " +
+      "\003(\0132..apollo.external_treatment_plan.Pat" +
+      "StepRequest\"8\n\010Acupoint\022\025\n\racupoint_code" +
+      "\030\001 \001(\t\022\025\n\racupoint_name\030\002 \001(\t\"\275\001\n\021OrderC" +
+      "ompensation\022\n\n\002id\030\001 \001(\003\022\022\n\npatient_id\030\002 " +
+      "\001(\t\022\025\n\routpatient_no\030\003 \001(\t\022\025\n\rimplement_" +
+      "ids\030\004 \001(\t\022\020\n\010order_no\030\005 \001(\t\022\016\n\006status\030\006 " +
+      "\001(\003\022\016\n\006result\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t" +
+      "\022\023\n\013update_time\030\t \001(\t2\256\n\n%ExternalTreatm" +
+      "entExecutionPlanService\022\265\001\n\006Create\0227.apo" +
+      "llo.external_treatment_execution_plan.Cr" +
+      "eateRequest\032@.apollo.external_treatment_" +
+      "execution_plan.ExternalTreatmentOrder\"0\202" +
+      "\323\344\223\002*\"%/v1/external_treatment_execution_" +
+      "plan:\001*\022\246\001\n\003Get\0224.apollo.external_treatm" +
+      "ent_execution_plan.GetRequest\0325.apollo.e" +
+      "xternal_treatment_execution_plan.OrderDe" +
+      "tail\"2\202\323\344\223\002,\022*/v1/external_treatment_exe" +
+      "cution_plan/{id}\022w\n\004List\0225.apollo.extern" +
+      "al_treatment_execution_plan.ListRequest\032" +
+      "6.apollo.external_treatment_execution_pl" +
+      "an.ListResponse\"\000\022\225\001\n\016ListExecRecord\022?.a" +
+      "pollo.external_treatment_execution_plan." +
+      "ListExecRecordRequest\032@.apollo.external_" +
+      "treatment_execution_plan.ListExecRecordR" +
+      "esponse\"\000\022W\n\004Exec\0225.apollo.external_trea" +
+      "tment_execution_plan.ExecRequest\032\026.googl" +
+      "e.protobuf.Empty\"\000\022\316\001\n\016PrintSituation\022?." +
+      "apollo.external_treatment_execution_plan" +
+      ".PrintSituationRequest\032@.apollo.external" +
+      "_treatment_execution_plan.PrintSituation" +
+      "Response\"9\202\323\344\223\0023\0221/v1/external_treatment" +
+      "_execution_plan/record/{id}\022\322\001\n\rGetExecR" +
+      "ecord\022>.apollo.external_treatment_execut" +
+      "ion_plan.GetExecRecordRequest\032?.apollo.e" +
+      "xternal_treatment_execution_plan.GetExec" +
+      "RecordResponse\"@\202\323\344\223\002:\0228/v1/external_tre" +
+      "atment_execution_plan/record/detail/{id}" +
+      "\022\223\001\n\025SaveOrderCompensation\022;.apollo.exte" +
+      "rnal_treatment_execution_plan.OrderCompe" +
+      "nsation\032;.apollo.external_treatment_exec" +
+      "ution_plan.OrderCompensation\"\000B\240\001\n(apoll" +
+      "o.external_treatment_execution_planB(Ext" +
+      "ernalTreatmentExecutionPlanOuterClassZJg" +
+      "itlab.yzygs.com/physician/idl/go/apollo/" +
+      "external_treatment_execution_planb\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -28283,7 +28651,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     internal_static_apollo_external_treatment_execution_plan_ExecRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_execution_plan_ExecRequest_descriptor,
-        new java.lang.String[] { "Id", "Operation", });
+        new java.lang.String[] { "Id", "Operation", "Physiotherapist", "TreatmentRoom", });
     internal_static_apollo_external_treatment_execution_plan_PrintSituationRequest_descriptor =
       getDescriptor().getMessageTypes().get(11);
     internal_static_apollo_external_treatment_execution_plan_PrintSituationRequest_fieldAccessorTable = new
