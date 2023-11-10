@@ -59,6 +59,8 @@ func (m *ListOrderExecRecordRequest) validate(all bool) error {
 
 	// no validation rules for Id
 
+	// no validation rules for Position
+
 	if len(errors) > 0 {
 		return ListOrderExecRecordRequestMultiError(errors)
 	}
