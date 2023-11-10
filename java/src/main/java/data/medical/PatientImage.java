@@ -133,7 +133,7 @@ public final class PatientImage {
      *检查id
      * </pre>
      *
-     * <code>string check_id = 7;</code>
+     * <code>string checkId = 7;</code>
      * @return The checkId.
      */
     java.lang.String getCheckId();
@@ -142,7 +142,7 @@ public final class PatientImage {
      *检查id
      * </pre>
      *
-     * <code>string check_id = 7;</code>
+     * <code>string checkId = 7;</code>
      * @return The bytes for checkId.
      */
     com.google.protobuf.ByteString
@@ -439,7 +439,7 @@ public final class PatientImage {
       }
     }
 
-    public static final int CHECK_ID_FIELD_NUMBER = 7;
+    public static final int CHECKID_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private volatile java.lang.Object checkId_ = "";
     /**
@@ -447,7 +447,7 @@ public final class PatientImage {
      *检查id
      * </pre>
      *
-     * <code>string check_id = 7;</code>
+     * <code>string checkId = 7;</code>
      * @return The checkId.
      */
     @java.lang.Override
@@ -468,7 +468,7 @@ public final class PatientImage {
      *检查id
      * </pre>
      *
-     * <code>string check_id = 7;</code>
+     * <code>string checkId = 7;</code>
      * @return The bytes for checkId.
      */
     @java.lang.Override
@@ -605,7 +605,7 @@ public final class PatientImage {
       hash = (53 * hash) + getDataJson().hashCode();
       hash = (37 * hash) + CREATETIME_FIELD_NUMBER;
       hash = (53 * hash) + getCreateTime().hashCode();
-      hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
+      hash = (37 * hash) + CHECKID_FIELD_NUMBER;
       hash = (53 * hash) + getCheckId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -1466,7 +1466,7 @@ public final class PatientImage {
        *检查id
        * </pre>
        *
-       * <code>string check_id = 7;</code>
+       * <code>string checkId = 7;</code>
        * @return The checkId.
        */
       public java.lang.String getCheckId() {
@@ -1486,7 +1486,7 @@ public final class PatientImage {
        *检查id
        * </pre>
        *
-       * <code>string check_id = 7;</code>
+       * <code>string checkId = 7;</code>
        * @return The bytes for checkId.
        */
       public com.google.protobuf.ByteString
@@ -1507,7 +1507,7 @@ public final class PatientImage {
        *检查id
        * </pre>
        *
-       * <code>string check_id = 7;</code>
+       * <code>string checkId = 7;</code>
        * @param value The checkId to set.
        * @return This builder for chaining.
        */
@@ -1524,7 +1524,7 @@ public final class PatientImage {
        *检查id
        * </pre>
        *
-       * <code>string check_id = 7;</code>
+       * <code>string checkId = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckId() {
@@ -1538,7 +1538,7 @@ public final class PatientImage {
        *检查id
        * </pre>
        *
-       * <code>string check_id = 7;</code>
+       * <code>string checkId = 7;</code>
        * @param value The bytes for checkId to set.
        * @return This builder for chaining.
        */
@@ -3938,11 +3938,19 @@ public final class PatientImage {
     int getPageSize();
 
     /**
+     * <pre>
+     *检查id
+     * </pre>
+     *
      * <code>string checkId = 9;</code>
      * @return The checkId.
      */
     java.lang.String getCheckId();
     /**
+     * <pre>
+     *检查id
+     * </pre>
+     *
      * <code>string checkId = 9;</code>
      * @return The bytes for checkId.
      */
@@ -4274,6 +4282,10 @@ public final class PatientImage {
     @SuppressWarnings("serial")
     private volatile java.lang.Object checkId_ = "";
     /**
+     * <pre>
+     *检查id
+     * </pre>
+     *
      * <code>string checkId = 9;</code>
      * @return The checkId.
      */
@@ -4291,6 +4303,10 @@ public final class PatientImage {
       }
     }
     /**
+     * <pre>
+     *检查id
+     * </pre>
+     *
      * <code>string checkId = 9;</code>
      * @return The bytes for checkId.
      */
@@ -5419,6 +5435,10 @@ public final class PatientImage {
 
       private java.lang.Object checkId_ = "";
       /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
        * <code>string checkId = 9;</code>
        * @return The checkId.
        */
@@ -5435,6 +5455,10 @@ public final class PatientImage {
         }
       }
       /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
        * <code>string checkId = 9;</code>
        * @return The bytes for checkId.
        */
@@ -5452,6 +5476,10 @@ public final class PatientImage {
         }
       }
       /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
        * <code>string checkId = 9;</code>
        * @param value The checkId to set.
        * @return This builder for chaining.
@@ -5465,6 +5493,10 @@ public final class PatientImage {
         return this;
       }
       /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
        * <code>string checkId = 9;</code>
        * @return This builder for chaining.
        */
@@ -5475,6 +5507,10 @@ public final class PatientImage {
         return this;
       }
       /**
+       * <pre>
+       *检查id
+       * </pre>
+       *
        * <code>string checkId = 9;</code>
        * @param value The bytes for checkId to set.
        * @return This builder for chaining.
@@ -6564,37 +6600,37 @@ public final class PatientImage {
   static {
     java.lang.String[] descriptorData = {
       "\n\030data/TPatientImage.proto\022\014data.medical" +
-      "\032\034google/api/annotations.proto\"\216\001\n\rTPati" +
+      "\032\034google/api/annotations.proto\"\215\001\n\rTPati" +
       "entImage\022\n\n\002id\030\001 \001(\003\022\016\n\006mobile\030\002 \001(\t\022\023\n\013" +
       "hardwareNum\030\003 \001(\t\022\024\n\014doctorMobile\030\004 \001(\t\022" +
-      "\020\n\010dataJson\030\005 \001(\t\022\022\n\ncreateTime\030\006 \001(\t\022\020\n" +
-      "\010check_id\030\007 \001(\t\"%\n\027GetTPatientImageReque" +
-      "st\022\n\n\002id\030\001 \001(\t\")\n\026patientImageSubRequest" +
-      "\022\017\n\007thirdId\030\001 \001(\t\"\'\n\027patientImageSubResp" +
-      "onse\022\014\n\004data\030\001 \001(\t\"-\n\033CreateTPatientImag" +
-      "eResponse\022\016\n\006result\030\001 \001(\005\"\272\001\n\031QueryTPati" +
-      "entImageRequest\022\n\n\002id\030\001 \001(\003\022\016\n\006mobile\030\002 " +
-      "\001(\t\022\023\n\013hardwareNum\030\003 \001(\t\022\024\n\014doctorMobile" +
-      "\030\004 \001(\t\022\021\n\tstartTime\030\005 \001(\t\022\017\n\007endTime\030\006 \001" +
-      "(\t\022\017\n\007pageNum\030\007 \001(\005\022\020\n\010pageSize\030\010 \001(\005\022\017\n" +
-      "\007checkId\030\t \001(\t\"U\n\030ListPatientImageRespon" +
-      "se\022*\n\005items\030\001 \003(\0132\033.data.medical.TPatien" +
-      "tImage\022\r\n\005count\030\002 \001(\0032\377\003\n\023PatientImageSe" +
-      "rvice\022v\n\020GetTPatientImage\022%.data.medical" +
-      ".GetTPatientImageRequest\032\033.data.medical." +
-      "TPatientImage\"\036\202\323\344\223\002\030\022\026/v1/patient/image" +
-      "/{id}\022\200\001\n\023CreateTPatientImage\022\033.data.med" +
-      "ical.TPatientImage\032).data.medical.Create" +
-      "TPatientImageResponse\"!\202\323\344\223\002\033\"\026/v1/patie" +
-      "nt/image/info:\001*\022\210\001\n\022QueryTPatientImage\022" +
-      "\'.data.medical.QueryTPatientImageRequest" +
-      "\032&.data.medical.ListPatientImageResponse" +
-      "\"!\202\323\344\223\002\033\"\026/v1/patient/image/list:\001*\022b\n\017s" +
-      "ubPatientImage\022$.data.medical.patientIma" +
-      "geSubRequest\032%.data.medical.patientImage" +
-      "SubResponse\"\0000\001BD\n\014data.medicalB\014Patient" +
-      "ImageZ&gitlab.yzygs.com/physician/idl/go" +
-      "/datab\006proto3"
+      "\020\n\010dataJson\030\005 \001(\t\022\022\n\ncreateTime\030\006 \001(\t\022\017\n" +
+      "\007checkId\030\007 \001(\t\"%\n\027GetTPatientImageReques" +
+      "t\022\n\n\002id\030\001 \001(\t\")\n\026patientImageSubRequest\022" +
+      "\017\n\007thirdId\030\001 \001(\t\"\'\n\027patientImageSubRespo" +
+      "nse\022\014\n\004data\030\001 \001(\t\"-\n\033CreateTPatientImage" +
+      "Response\022\016\n\006result\030\001 \001(\005\"\272\001\n\031QueryTPatie" +
+      "ntImageRequest\022\n\n\002id\030\001 \001(\003\022\016\n\006mobile\030\002 \001" +
+      "(\t\022\023\n\013hardwareNum\030\003 \001(\t\022\024\n\014doctorMobile\030" +
+      "\004 \001(\t\022\021\n\tstartTime\030\005 \001(\t\022\017\n\007endTime\030\006 \001(" +
+      "\t\022\017\n\007pageNum\030\007 \001(\005\022\020\n\010pageSize\030\010 \001(\005\022\017\n\007" +
+      "checkId\030\t \001(\t\"U\n\030ListPatientImageRespons" +
+      "e\022*\n\005items\030\001 \003(\0132\033.data.medical.TPatient" +
+      "Image\022\r\n\005count\030\002 \001(\0032\377\003\n\023PatientImageSer" +
+      "vice\022v\n\020GetTPatientImage\022%.data.medical." +
+      "GetTPatientImageRequest\032\033.data.medical.T" +
+      "PatientImage\"\036\202\323\344\223\002\030\022\026/v1/patient/image/" +
+      "{id}\022\200\001\n\023CreateTPatientImage\022\033.data.medi" +
+      "cal.TPatientImage\032).data.medical.CreateT" +
+      "PatientImageResponse\"!\202\323\344\223\002\033\"\026/v1/patien" +
+      "t/image/info:\001*\022\210\001\n\022QueryTPatientImage\022\'" +
+      ".data.medical.QueryTPatientImageRequest\032" +
+      "&.data.medical.ListPatientImageResponse\"" +
+      "!\202\323\344\223\002\033\"\026/v1/patient/image/list:\001*\022b\n\017su" +
+      "bPatientImage\022$.data.medical.patientImag" +
+      "eSubRequest\032%.data.medical.patientImageS" +
+      "ubResponse\"\0000\001BD\n\014data.medicalB\014PatientI" +
+      "mageZ&gitlab.yzygs.com/physician/idl/go/" +
+      "datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

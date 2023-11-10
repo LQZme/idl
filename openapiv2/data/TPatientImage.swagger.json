@@ -182,7 +182,8 @@
           "title": "条数"
         },
         "checkId": {
-          "type": "string"
+          "type": "string",
+          "title": "检查id"
         }
       }
     },
@@ -214,7 +215,7 @@
           "type": "string",
           "title": "系统创建时间 非采集时间 不用传"
         },
-        "check_id": {
+        "checkId": {
           "type": "string",
           "title": "检查id"
         }
