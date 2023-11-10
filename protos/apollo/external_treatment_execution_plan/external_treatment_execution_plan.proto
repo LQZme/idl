@@ -133,6 +133,7 @@ message ListExecRecordRequest {
   int64 source = 7; // 来源 1订单管理 2外治屏
   int64 page = 8;
   int64 page_size = 9;
+  int64 position = 10; // 外治订单详情列表位置，1执行列表 2历史列表
 }
 
 message ListExecRecordResponse {

@@ -39,6 +39,7 @@ service ExternalTreatmentExecutionPlanService {
 
 message ListOrderExecRecordRequest {
   int64 id = 1; // 订单id
+  int64 position = 2; // 外治订单详情列表位置，1执行列表 2历史列表
 }
 
 message ListAllRecordRequest {
