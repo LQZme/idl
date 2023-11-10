@@ -52,7 +52,7 @@ message TPatientImage {
 
 
 message GetTPatientImageRequest {
-  //主键id
+  //检查id
   string checkId = 1;
 }
 
