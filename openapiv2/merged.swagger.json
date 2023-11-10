@@ -1845,6 +1845,14 @@
 						"name": "id",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "外治订单详情列表位置，1执行列表 2历史列表",
+						"format": "int64",
+						"in": "query",
+						"name": "position",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {

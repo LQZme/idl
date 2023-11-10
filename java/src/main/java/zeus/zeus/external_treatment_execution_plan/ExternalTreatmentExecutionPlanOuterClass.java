@@ -27,6 +27,16 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
      * @return The id.
      */
     long getId();
+
+    /**
+     * <pre>
+     * 外治订单详情列表位置，1执行列表 2历史列表
+     * </pre>
+     *
+     * <code>int64 position = 2;</code>
+     * @return The position.
+     */
+    long getPosition();
   }
   /**
    * Protobuf type {@code zeus.external_treatment_execution_plan.ListOrderExecRecordRequest}
@@ -78,6 +88,21 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       return id_;
     }
 
+    public static final int POSITION_FIELD_NUMBER = 2;
+    private long position_ = 0L;
+    /**
+     * <pre>
+     * 外治订单详情列表位置，1执行列表 2历史列表
+     * </pre>
+     *
+     * <code>int64 position = 2;</code>
+     * @return The position.
+     */
+    @java.lang.Override
+    public long getPosition() {
+      return position_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -95,6 +120,9 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       if (id_ != 0L) {
         output.writeInt64(1, id_);
       }
+      if (position_ != 0L) {
+        output.writeInt64(2, position_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -107,6 +135,10 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       if (id_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, id_);
+      }
+      if (position_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, position_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -125,6 +157,8 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
 
       if (getId()
           != other.getId()) return false;
+      if (getPosition()
+          != other.getPosition()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -139,6 +173,9 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getId());
+      hash = (37 * hash) + POSITION_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPosition());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -271,6 +308,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         super.clear();
         bitField0_ = 0;
         id_ = 0L;
+        position_ = 0L;
         return this;
       }
 
@@ -306,6 +344,9 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.position_ = position_;
         }
       }
 
@@ -356,6 +397,9 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
         if (other.getId() != 0L) {
           setId(other.getId());
         }
+        if (other.getPosition() != 0L) {
+          setPosition(other.getPosition());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -387,6 +431,11 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
+              case 16: {
+                position_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -444,6 +493,50 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       public Builder clearId() {
         bitField0_ = (bitField0_ & ~0x00000001);
         id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long position_ ;
+      /**
+       * <pre>
+       * 外治订单详情列表位置，1执行列表 2历史列表
+       * </pre>
+       *
+       * <code>int64 position = 2;</code>
+       * @return The position.
+       */
+      @java.lang.Override
+      public long getPosition() {
+        return position_;
+      }
+      /**
+       * <pre>
+       * 外治订单详情列表位置，1执行列表 2历史列表
+       * </pre>
+       *
+       * <code>int64 position = 2;</code>
+       * @param value The position to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPosition(long value) {
+
+        position_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 外治订单详情列表位置，1执行列表 2历史列表
+       * </pre>
+       *
+       * <code>int64 position = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPosition() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        position_ = 0L;
         onChanged();
         return this;
       }
@@ -1824,35 +1917,36 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
       "\032\033google/protobuf/empty.proto\032\034google/ap" +
       "i/annotations.proto\032Papollo/external_tre" +
       "atment_execution_plan/external_treatment" +
-      "_execution_plan.proto\"(\n\032ListOrderExecRe" +
-      "cordRequest\022\n\n\002id\030\001 \001(\003\"\226\001\n\024ListAllRecor" +
-      "dRequest\022\016\n\006status\030\001 \001(\003\022\026\n\016mechanism_co" +
-      "de\030\002 \001(\t\022\024\n\014patient_name\030\003 \001(\t\022\021\n\tplan_n" +
-      "ame\030\004 \001(\t\022\014\n\004mine\030\005 \001(\003\022\014\n\004page\030\006 \001(\003\022\021\n" +
-      "\tpage_size\030\007 \001(\0032\203\006\n%ExternalTreatmentEx" +
-      "ecutionPlanService\022\244\001\n\004List\0225.apollo.ext" +
-      "ernal_treatment_execution_plan.ListReque" +
-      "st\0326.apollo.external_treatment_execution" +
-      "_plan.ListResponse\"-\202\323\344\223\002\'\022%/v1/external" +
-      "_treatment_execution_plan\022\314\001\n\016ListExecRe" +
-      "cord\022B.zeus.external_treatment_execution" +
-      "_plan.ListOrderExecRecordRequest\032@.apoll" +
-      "o.external_treatment_execution_plan.List" +
-      "ExecRecordResponse\"4\202\323\344\223\002.\022,/v1/external" +
-      "_treatment_execution_plan/record\022\315\001\n\021Lis" +
-      "tAllExecRecord\022<.zeus.external_treatment" +
-      "_execution_plan.ListAllRecordRequest\032@.a" +
-      "pollo.external_treatment_execution_plan." +
-      "ListExecRecordResponse\"8\202\323\344\223\0022\0220/v1/exte" +
-      "rnal_treatment_execution_plan/all_record" +
-      "\022\223\001\n\004Exec\0225.apollo.external_treatment_ex" +
-      "ecution_plan.ExecRequest\032\026.google.protob" +
-      "uf.Empty\"<\202\323\344\223\0026\0321/v1/external_treatment" +
-      "_execution_plan/record/{id}:\001*B\234\001\n&zeus." +
-      "external_treatment_execution_planB(Exter" +
-      "nalTreatmentExecutionPlanOuterClassZHgit" +
-      "lab.yzygs.com/physician/idl/go/zeus/exte" +
-      "rnal_treatment_execution_planb\006proto3"
+      "_execution_plan.proto\":\n\032ListOrderExecRe" +
+      "cordRequest\022\n\n\002id\030\001 \001(\003\022\020\n\010position\030\002 \001(" +
+      "\003\"\226\001\n\024ListAllRecordRequest\022\016\n\006status\030\001 \001" +
+      "(\003\022\026\n\016mechanism_code\030\002 \001(\t\022\024\n\014patient_na" +
+      "me\030\003 \001(\t\022\021\n\tplan_name\030\004 \001(\t\022\014\n\004mine\030\005 \001(" +
+      "\003\022\014\n\004page\030\006 \001(\003\022\021\n\tpage_size\030\007 \001(\0032\203\006\n%E" +
+      "xternalTreatmentExecutionPlanService\022\244\001\n" +
+      "\004List\0225.apollo.external_treatment_execut" +
+      "ion_plan.ListRequest\0326.apollo.external_t" +
+      "reatment_execution_plan.ListResponse\"-\202\323" +
+      "\344\223\002\'\022%/v1/external_treatment_execution_p" +
+      "lan\022\314\001\n\016ListExecRecord\022B.zeus.external_t" +
+      "reatment_execution_plan.ListOrderExecRec" +
+      "ordRequest\032@.apollo.external_treatment_e" +
+      "xecution_plan.ListExecRecordResponse\"4\202\323" +
+      "\344\223\002.\022,/v1/external_treatment_execution_p" +
+      "lan/record\022\315\001\n\021ListAllExecRecord\022<.zeus." +
+      "external_treatment_execution_plan.ListAl" +
+      "lRecordRequest\032@.apollo.external_treatme" +
+      "nt_execution_plan.ListExecRecordResponse" +
+      "\"8\202\323\344\223\0022\0220/v1/external_treatment_executi" +
+      "on_plan/all_record\022\223\001\n\004Exec\0225.apollo.ext" +
+      "ernal_treatment_execution_plan.ExecReque" +
+      "st\032\026.google.protobuf.Empty\"<\202\323\344\223\0026\0321/v1/" +
+      "external_treatment_execution_plan/record" +
+      "/{id}:\001*B\234\001\n&zeus.external_treatment_exe" +
+      "cution_planB(ExternalTreatmentExecutionP" +
+      "lanOuterClassZHgitlab.yzygs.com/physicia" +
+      "n/idl/go/zeus/external_treatment_executi" +
+      "on_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1866,7 +1960,7 @@ public final class ExternalTreatmentExecutionPlanOuterClass {
     internal_static_zeus_external_treatment_execution_plan_ListOrderExecRecordRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_external_treatment_execution_plan_ListOrderExecRecordRequest_descriptor,
-        new java.lang.String[] { "Id", });
+        new java.lang.String[] { "Id", "Position", });
     internal_static_zeus_external_treatment_execution_plan_ListAllRecordRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_zeus_external_treatment_execution_plan_ListAllRecordRequest_fieldAccessorTable = new

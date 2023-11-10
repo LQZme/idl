@@ -199,6 +199,14 @@
             "required": false,
             "type": "string",
             "format": "int64"
+          },
+          {
+            "name": "position",
+            "description": "外治订单详情列表位置，1执行列表 2历史列表",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
           }
         ],
         "tags": [
