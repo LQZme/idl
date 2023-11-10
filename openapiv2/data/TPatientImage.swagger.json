@@ -82,7 +82,7 @@
         ]
       }
     },
-    "/v1/patient/image/{id}": {
+    "/v1/patient/image/{checkId}": {
       "get": {
         "summary": "通过主键id三方舌面仪算法结果数据",
         "operationId": "PatientImageService_GetTPatientImage",
@@ -102,12 +102,11 @@
         },
         "parameters": [
           {
-            "name": "id",
-            "description": "主键id",
+            "name": "checkId",
+            "description": "检查id",
             "in": "path",
             "required": true,
-            "type": "string",
-            "format": "int64"
+            "type": "string"
           }
         ],
         "tags": [
