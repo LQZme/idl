@@ -12,7 +12,7 @@ service PatientImageService {
   //通过主键id三方舌面仪算法结果数据
   rpc GetTPatientImage(GetTPatientImageRequest) returns (TPatientImage) {
     option (google.api.http) = {
-      get: "/v1/patient/image/{check_id}"
+      get: "/v1/patient/image/{id}"
     };
   };
   //添加三方舌面仪算法结果数据
@@ -47,13 +47,13 @@ message TPatientImage {
   //系统创建时间 非采集时间 不用传
   string createTime = 6;
   //检查id
-  string check_id = 7;
+  string checkId = 7;
 }
 
 
 message GetTPatientImageRequest {
   //主键id
-  string check_id = 1;
+  string id = 1;
 }
 
 message patientImageSubRequest {
@@ -88,6 +88,8 @@ message QueryTPatientImageRequest {
   int32 pageNum = 7;
   //条数
   int32 pageSize =8;
+  //检查id
+  string checkId = 9;
 }
 
 

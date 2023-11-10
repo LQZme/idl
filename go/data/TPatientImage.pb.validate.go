@@ -171,7 +171,7 @@ func (m *GetTPatientImageRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for CheckId
+	// no validation rules for Id
 
 	if len(errors) > 0 {
 		return GetTPatientImageRequestMultiError(errors)
@@ -603,6 +603,8 @@ func (m *QueryTPatientImageRequest) validate(all bool) error {
 	// no validation rules for PageNum
 
 	// no validation rules for PageSize
+
+	// no validation rules for CheckId
 
 	if len(errors) > 0 {
 		return QueryTPatientImageRequestMultiError(errors)
