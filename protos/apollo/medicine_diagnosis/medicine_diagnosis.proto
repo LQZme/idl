@@ -55,10 +55,14 @@ message MedicineDiagnosis {
 
 message ListRequest {
   int64 type = 1; // 诊断类型
+  string name = 2; // 诊断名称
+  int64 page = 3;
+  int64 page_size = 4;
 }
 
 message ListResponse {
   repeated MedicineDiagnosis items = 1;
+  int64 total = 2;
 }
 
 

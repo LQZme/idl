@@ -126,6 +126,7 @@ message TreatmentPlan {
 
 message Data {
   string drug_id = 1; // 药材id
+  string code = 5; // 药材编码
   string name = 2; // 药材名称
   string unit = 3; // 单位
   int64 quantity = 4; // 数量
