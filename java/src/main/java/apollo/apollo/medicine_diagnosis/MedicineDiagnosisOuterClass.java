@@ -2263,6 +2263,38 @@ public final class MedicineDiagnosisOuterClass {
      * @return The type.
      */
     long getType();
+
+    /**
+     * <pre>
+     * 诊断名称
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <pre>
+     * 诊断名称
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+
+    /**
+     * <code>int64 page = 3;</code>
+     * @return The page.
+     */
+    long getPage();
+
+    /**
+     * <code>int64 page_size = 4;</code>
+     * @return The pageSize.
+     */
+    long getPageSize();
   }
   /**
    * Protobuf type {@code apollo.medicine_diagnosis.ListRequest}
@@ -2277,6 +2309,7 @@ public final class MedicineDiagnosisOuterClass {
       super(builder);
     }
     private ListRequest() {
+      name_ = "";
     }
 
     @java.lang.Override
@@ -2314,6 +2347,75 @@ public final class MedicineDiagnosisOuterClass {
       return type_;
     }
 
+    public static final int NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <pre>
+     * 诊断名称
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 诊断名称
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PAGE_FIELD_NUMBER = 3;
+    private long page_ = 0L;
+    /**
+     * <code>int64 page = 3;</code>
+     * @return The page.
+     */
+    @java.lang.Override
+    public long getPage() {
+      return page_;
+    }
+
+    public static final int PAGE_SIZE_FIELD_NUMBER = 4;
+    private long pageSize_ = 0L;
+    /**
+     * <code>int64 page_size = 4;</code>
+     * @return The pageSize.
+     */
+    @java.lang.Override
+    public long getPageSize() {
+      return pageSize_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2331,6 +2433,15 @@ public final class MedicineDiagnosisOuterClass {
       if (type_ != 0L) {
         output.writeInt64(1, type_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
+      }
+      if (page_ != 0L) {
+        output.writeInt64(3, page_);
+      }
+      if (pageSize_ != 0L) {
+        output.writeInt64(4, pageSize_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2343,6 +2454,17 @@ public final class MedicineDiagnosisOuterClass {
       if (type_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, type_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
+      }
+      if (page_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, page_);
+      }
+      if (pageSize_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, pageSize_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2361,6 +2483,12 @@ public final class MedicineDiagnosisOuterClass {
 
       if (getType()
           != other.getType()) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (getPage()
+          != other.getPage()) return false;
+      if (getPageSize()
+          != other.getPageSize()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2375,6 +2503,14 @@ public final class MedicineDiagnosisOuterClass {
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getType());
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + PAGE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPage());
+      hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPageSize());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2507,6 +2643,9 @@ public final class MedicineDiagnosisOuterClass {
         super.clear();
         bitField0_ = 0;
         type_ = 0L;
+        name_ = "";
+        page_ = 0L;
+        pageSize_ = 0L;
         return this;
       }
 
@@ -2542,6 +2681,15 @@ public final class MedicineDiagnosisOuterClass {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.type_ = type_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.page_ = page_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.pageSize_ = pageSize_;
         }
       }
 
@@ -2592,6 +2740,17 @@ public final class MedicineDiagnosisOuterClass {
         if (other.getType() != 0L) {
           setType(other.getType());
         }
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (other.getPage() != 0L) {
+          setPage(other.getPage());
+        }
+        if (other.getPageSize() != 0L) {
+          setPageSize(other.getPageSize());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -2623,6 +2782,21 @@ public final class MedicineDiagnosisOuterClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
+              case 18: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 24: {
+                page_ = input.readInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 32: {
+                pageSize_ = input.readInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2680,6 +2854,162 @@ public final class MedicineDiagnosisOuterClass {
       public Builder clearType() {
         bitField0_ = (bitField0_ & ~0x00000001);
         type_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object name_ = "";
+      /**
+       * <pre>
+       * 诊断名称
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 诊断名称
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 诊断名称
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 诊断名称
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 诊断名称
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private long page_ ;
+      /**
+       * <code>int64 page = 3;</code>
+       * @return The page.
+       */
+      @java.lang.Override
+      public long getPage() {
+        return page_;
+      }
+      /**
+       * <code>int64 page = 3;</code>
+       * @param value The page to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPage(long value) {
+
+        page_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 page = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPage() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        page_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long pageSize_ ;
+      /**
+       * <code>int64 page_size = 4;</code>
+       * @return The pageSize.
+       */
+      @java.lang.Override
+      public long getPageSize() {
+        return pageSize_;
+      }
+      /**
+       * <code>int64 page_size = 4;</code>
+       * @param value The pageSize to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPageSize(long value) {
+
+        pageSize_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 page_size = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPageSize() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        pageSize_ = 0L;
         onChanged();
         return this;
       }
@@ -2774,6 +3104,12 @@ public final class MedicineDiagnosisOuterClass {
      */
     apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.MedicineDiagnosisOrBuilder getItemsOrBuilder(
         int index);
+
+    /**
+     * <code>int64 total = 2;</code>
+     * @return The total.
+     */
+    long getTotal();
   }
   /**
    * Protobuf type {@code apollo.medicine_diagnosis.ListResponse}
@@ -2852,6 +3188,17 @@ public final class MedicineDiagnosisOuterClass {
       return items_.get(index);
     }
 
+    public static final int TOTAL_FIELD_NUMBER = 2;
+    private long total_ = 0L;
+    /**
+     * <code>int64 total = 2;</code>
+     * @return The total.
+     */
+    @java.lang.Override
+    public long getTotal() {
+      return total_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2869,6 +3216,9 @@ public final class MedicineDiagnosisOuterClass {
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(1, items_.get(i));
       }
+      if (total_ != 0L) {
+        output.writeInt64(2, total_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2881,6 +3231,10 @@ public final class MedicineDiagnosisOuterClass {
       for (int i = 0; i < items_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, items_.get(i));
+      }
+      if (total_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, total_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2899,6 +3253,8 @@ public final class MedicineDiagnosisOuterClass {
 
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
+      if (getTotal()
+          != other.getTotal()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2914,6 +3270,9 @@ public final class MedicineDiagnosisOuterClass {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
       }
+      hash = (37 * hash) + TOTAL_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getTotal());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3052,6 +3411,7 @@ public final class MedicineDiagnosisOuterClass {
           itemsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
+        total_ = 0L;
         return this;
       }
 
@@ -3098,6 +3458,9 @@ public final class MedicineDiagnosisOuterClass {
 
       private void buildPartial0(apollo.medicine_diagnosis.MedicineDiagnosisOuterClass.ListResponse result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.total_ = total_;
+        }
       }
 
       @java.lang.Override
@@ -3170,6 +3533,9 @@ public final class MedicineDiagnosisOuterClass {
             }
           }
         }
+        if (other.getTotal() != 0L) {
+          setTotal(other.getTotal());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3209,6 +3575,11 @@ public final class MedicineDiagnosisOuterClass {
                 }
                 break;
               } // case 10
+              case 16: {
+                total_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3464,6 +3835,38 @@ public final class MedicineDiagnosisOuterClass {
           items_ = null;
         }
         return itemsBuilder_;
+      }
+
+      private long total_ ;
+      /**
+       * <code>int64 total = 2;</code>
+       * @return The total.
+       */
+      @java.lang.Override
+      public long getTotal() {
+        return total_;
+      }
+      /**
+       * <code>int64 total = 2;</code>
+       * @param value The total to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotal(long value) {
+
+        total_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 total = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTotal() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        total_ = 0L;
+        onChanged();
+        return this;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -4045,27 +4448,28 @@ public final class MedicineDiagnosisOuterClass {
       "nce_code\030\007 \001(\t\022\036\n\026medical_insurance_name" +
       "\030\010 \001(\t\022\016\n\006status\030\t \001(\003\022\016\n\006remark\030\n \001(\t\022\023" +
       "\n\013create_time\030\013 \001(\t\022\023\n\013update_time\030\014 \001(\t" +
-      "\"\033\n\013ListRequest\022\014\n\004type\030\001 \001(\003\"K\n\014ListRes" +
-      "ponse\022;\n\005items\030\001 \003(\0132,.apollo.medicine_d" +
-      "iagnosis.MedicineDiagnosis\"\033\n\rDeleteRequ" +
-      "est\022\n\n\002id\030\001 \001(\0032\230\004\n\030MedicineDiagnosisSer" +
-      "vice\022w\n\004List\022&.apollo.medicine_diagnosis" +
-      ".ListRequest\032\'.apollo.medicine_diagnosis" +
-      ".ListResponse\"\036\202\323\344\223\002\030\022\026/v1/medicine_diag" +
-      "nosis\022\207\001\n\006Create\022,.apollo.medicine_diagn" +
+      "\"J\n\013ListRequest\022\014\n\004type\030\001 \001(\003\022\014\n\004name\030\002 " +
+      "\001(\t\022\014\n\004page\030\003 \001(\003\022\021\n\tpage_size\030\004 \001(\003\"Z\n\014" +
+      "ListResponse\022;\n\005items\030\001 \003(\0132,.apollo.med" +
+      "icine_diagnosis.MedicineDiagnosis\022\r\n\005tot" +
+      "al\030\002 \001(\003\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\0032\230\004" +
+      "\n\030MedicineDiagnosisService\022w\n\004List\022&.apo" +
+      "llo.medicine_diagnosis.ListRequest\032\'.apo" +
+      "llo.medicine_diagnosis.ListResponse\"\036\202\323\344" +
+      "\223\002\030\022\026/v1/medicine_diagnosis\022\207\001\n\006Create\022," +
+      ".apollo.medicine_diagnosis.MedicineDiagn" +
+      "osis\032,.apollo.medicine_diagnosis.Medicin" +
+      "eDiagnosis\"!\202\323\344\223\002\033\"\026/v1/medicine_diagnos" +
+      "is:\001*\022\207\001\n\006Update\022,.apollo.medicine_diagn" +
       "osis.MedicineDiagnosis\032,.apollo.medicine" +
-      "_diagnosis.MedicineDiagnosis\"!\202\323\344\223\002\033\"\026/v" +
-      "1/medicine_diagnosis:\001*\022\207\001\n\006Update\022,.apo" +
-      "llo.medicine_diagnosis.MedicineDiagnosis" +
-      "\032,.apollo.medicine_diagnosis.MedicineDia" +
-      "gnosis\"!\202\323\344\223\002\033\032\026/v1/medicine_diagnosis:\001" +
-      "*\022o\n\006Delete\022(.apollo.medicine_diagnosis." +
-      "DeleteRequest\032\026.google.protobuf.Empty\"#\202" +
-      "\323\344\223\002\035*\033/v1/medicine_diagnosis/{id}Bu\n\031ap" +
-      "ollo.medicine_diagnosisB\033MedicineDiagnos" +
-      "isOuterClassZ;gitlab.yzygs.com/physician" +
-      "/idl/go/apollo/medicine_diagnosisb\006proto" +
-      "3"
+      "_diagnosis.MedicineDiagnosis\"!\202\323\344\223\002\033\032\026/v" +
+      "1/medicine_diagnosis:\001*\022o\n\006Delete\022(.apol" +
+      "lo.medicine_diagnosis.DeleteRequest\032\026.go" +
+      "ogle.protobuf.Empty\"#\202\323\344\223\002\035*\033/v1/medicin" +
+      "e_diagnosis/{id}Bu\n\031apollo.medicine_diag" +
+      "nosisB\033MedicineDiagnosisOuterClassZ;gitl" +
+      "ab.yzygs.com/physician/idl/go/apollo/med" +
+      "icine_diagnosisb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -4084,13 +4488,13 @@ public final class MedicineDiagnosisOuterClass {
     internal_static_apollo_medicine_diagnosis_ListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_medicine_diagnosis_ListRequest_descriptor,
-        new java.lang.String[] { "Type", });
+        new java.lang.String[] { "Type", "Name", "Page", "PageSize", });
     internal_static_apollo_medicine_diagnosis_ListResponse_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_medicine_diagnosis_ListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_medicine_diagnosis_ListResponse_descriptor,
-        new java.lang.String[] { "Items", });
+        new java.lang.String[] { "Items", "Total", });
     internal_static_apollo_medicine_diagnosis_DeleteRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_medicine_diagnosis_DeleteRequest_fieldAccessorTable = new

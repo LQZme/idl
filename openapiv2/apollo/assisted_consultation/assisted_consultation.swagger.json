@@ -119,6 +119,10 @@
           "type": "string",
           "title": "药材id"
         },
+        "code": {
+          "type": "string",
+          "title": "药材编码"
+        },
         "name": {
           "type": "string",
           "title": "药材名称"

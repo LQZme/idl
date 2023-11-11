@@ -7794,6 +7794,10 @@
 		},
 		"assisted_consultationData": {
 			"properties": {
+				"code": {
+					"title": "药材编码",
+					"type": "string"
+				},
 				"drug_id": {
 					"title": "药材id",
 					"type": "string"

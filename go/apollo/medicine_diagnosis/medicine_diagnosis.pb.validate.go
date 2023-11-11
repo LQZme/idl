@@ -185,6 +185,12 @@ func (m *ListRequest) validate(all bool) error {
 
 	// no validation rules for Type
 
+	// no validation rules for Name
+
+	// no validation rules for Page
+
+	// no validation rules for PageSize
+
 	if len(errors) > 0 {
 		return ListRequestMultiError(errors)
 	}
@@ -317,6 +323,8 @@ func (m *ListResponse) validate(all bool) error {
 		}
 
 	}
+
+	// no validation rules for Total
 
 	if len(errors) > 0 {
 		return ListResponseMultiError(errors)

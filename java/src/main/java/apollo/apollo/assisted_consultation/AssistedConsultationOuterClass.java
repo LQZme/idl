@@ -17199,6 +17199,26 @@ public final class AssistedConsultationOuterClass {
 
     /**
      * <pre>
+     * 药材编码
+     * </pre>
+     *
+     * <code>string code = 5;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <pre>
+     * 药材编码
+     * </pre>
+     *
+     * <code>string code = 5;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
+
+    /**
+     * <pre>
      * 药材名称
      * </pre>
      *
@@ -17261,6 +17281,7 @@ public final class AssistedConsultationOuterClass {
     }
     private Data() {
       drugId_ = "";
+      code_ = "";
       name_ = "";
       unit_ = "";
     }
@@ -17326,6 +17347,53 @@ public final class AssistedConsultationOuterClass {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         drugId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CODE_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <pre>
+     * 药材编码
+     * </pre>
+     *
+     * <code>string code = 5;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 药材编码
+     * </pre>
+     *
+     * <code>string code = 5;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -17467,6 +17535,9 @@ public final class AssistedConsultationOuterClass {
       if (quantity_ != 0L) {
         output.writeInt64(4, quantity_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, code_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -17489,6 +17560,9 @@ public final class AssistedConsultationOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(4, quantity_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, code_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -17506,6 +17580,8 @@ public final class AssistedConsultationOuterClass {
 
       if (!getDrugId()
           .equals(other.getDrugId())) return false;
+      if (!getCode()
+          .equals(other.getCode())) return false;
       if (!getName()
           .equals(other.getName())) return false;
       if (!getUnit()
@@ -17525,6 +17601,8 @@ public final class AssistedConsultationOuterClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + DRUG_ID_FIELD_NUMBER;
       hash = (53 * hash) + getDrugId().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + UNIT_FIELD_NUMBER;
@@ -17664,6 +17742,7 @@ public final class AssistedConsultationOuterClass {
         super.clear();
         bitField0_ = 0;
         drugId_ = "";
+        code_ = "";
         name_ = "";
         unit_ = "";
         quantity_ = 0L;
@@ -17704,12 +17783,15 @@ public final class AssistedConsultationOuterClass {
           result.drugId_ = drugId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.name_ = name_;
+          result.code_ = code_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.unit_ = unit_;
+          result.name_ = name_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.unit_ = unit_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.quantity_ = quantity_;
         }
       }
@@ -17763,14 +17845,19 @@ public final class AssistedConsultationOuterClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
         if (!other.getName().isEmpty()) {
           name_ = other.name_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         if (!other.getUnit().isEmpty()) {
           unit_ = other.unit_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         if (other.getQuantity() != 0L) {
@@ -17809,19 +17896,24 @@ public final class AssistedConsultationOuterClass {
               } // case 10
               case 18: {
                 name_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 18
               case 26: {
                 unit_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 26
               case 32: {
                 quantity_ = input.readInt64();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 32
+              case 42: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -17931,6 +18023,98 @@ public final class AssistedConsultationOuterClass {
         return this;
       }
 
+      private java.lang.Object code_ = "";
+      /**
+       * <pre>
+       * 药材编码
+       * </pre>
+       *
+       * <code>string code = 5;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药材编码
+       * </pre>
+       *
+       * <code>string code = 5;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药材编码
+       * </pre>
+       *
+       * <code>string code = 5;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药材编码
+       * </pre>
+       *
+       * <code>string code = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药材编码
+       * </pre>
+       *
+       * <code>string code = 5;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object name_ = "";
       /**
        * <pre>
@@ -17986,7 +18170,7 @@ public final class AssistedConsultationOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         name_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -18000,7 +18184,7 @@ public final class AssistedConsultationOuterClass {
        */
       public Builder clearName() {
         name_ = getDefaultInstance().getName();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -18018,7 +18202,7 @@ public final class AssistedConsultationOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         name_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -18078,7 +18262,7 @@ public final class AssistedConsultationOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         unit_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -18092,7 +18276,7 @@ public final class AssistedConsultationOuterClass {
        */
       public Builder clearUnit() {
         unit_ = getDefaultInstance().getUnit();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -18110,7 +18294,7 @@ public final class AssistedConsultationOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         unit_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -18140,7 +18324,7 @@ public final class AssistedConsultationOuterClass {
       public Builder setQuantity(long value) {
 
         quantity_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -18153,7 +18337,7 @@ public final class AssistedConsultationOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearQuantity() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         quantity_ = 0L;
         onChanged();
         return this;
@@ -21810,40 +21994,40 @@ public final class AssistedConsultationOuterClass {
       "\005 \001(\t\022\034\n\024cupping_and_scraping\030\006 \001(\t\022\023\n\013m" +
       "oxibustion\030\007 \001(\t\022\031\n\021acupoint_sticking\030\010 " +
       "\001(\t\022\026\n\016energy_chamber\030\t \001(\t\022\026\n\016manual_ma" +
-      "ssage\030\n \001(\t\022\027\n\017reference_files\030\013 \001(\t\"E\n\004" +
-      "Data\022\017\n\007drug_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004u" +
-      "nit\030\003 \001(\t\022\020\n\010quantity\030\004 \001(\003\"\177\n\030GranularP" +
-      "rescriptionInfo\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(" +
-      "\t\022\027\n\017add_or_subtract\030\003 \001(\t\0220\n\004data\030\004 \003(\013" +
-      "2\".apollo.assisted_consultation.Data\"}\n\036" +
-      "ClassicalPrescriptionRecommend\022\n\n\002id\030\001 \001" +
-      "(\003\022\017\n\007gb_code\030\002 \001(\t\022\017\n\007gb_name\030\003 \001(\t\022\023\n\013" +
-      "recipe_name\030\004 \001(\t\022\030\n\020recipe_component\030\005 " +
-      "\001(\t\":\n\017RecipeComponent\022\014\n\004name\030\001 \001(\t\022\013\n\003" +
-      "num\030\002 \001(\002\022\014\n\004unit\030\003 \001(\t2\205\006\n\033AssistedCons" +
-      "ultationService\022\206\001\n\016GetDiseaseList\022\026.goo" +
-      "gle.protobuf.Empty\0321.apollo.assisted_con" +
-      "sultation.DiseaseListResponse\")\202\323\344\223\002#\022!/" +
-      "v1/assisted_consultation/disease\022\244\001\n\023Get" +
-      "ConsultationList\022%.apollo.assisted_consu" +
-      "ltation.Disease\0326.apollo.assisted_consul" +
-      "tation.ConsultationListResponse\".\202\323\344\223\002(\022" +
-      "&/v1/assisted_consultation/consultation\022" +
-      "}\n\016GetDiseaseInfo\0223.apollo.assisted_cons" +
-      "ultation.GetDiseaseInfoRequest\0324.apollo." +
-      "assisted_consultation.GetDiseaseInfoResp" +
-      "onse\"\000\022\220\001\n\020GetTreatmentPlan\0224.apollo.ass" +
-      "isted_consultation.GetDiseaseInfoRespons" +
-      "e\032D.apollo.assisted_consultation.GetDise" +
-      "aseInfoAndTreatmentPlanResponse\"\000\022\243\001\n\031Mu" +
-      "ltipleDiagnosticMerging\022>.apollo.assiste" +
-      "d_consultation.MultipleDiagnosticMerging" +
-      "Request\032D.apollo.assisted_consultation.G" +
-      "etDiseaseInfoAndTreatmentPlanResponse\"\000B" +
-      "~\n\034apollo.assisted_consultationB\036Assiste" +
-      "dConsultationOuterClassZ>gitlab.yzygs.co" +
-      "m/physician/idl/go/apollo/assisted_consu" +
-      "ltationb\006proto3"
+      "ssage\030\n \001(\t\022\027\n\017reference_files\030\013 \001(\t\"S\n\004" +
+      "Data\022\017\n\007drug_id\030\001 \001(\t\022\014\n\004code\030\005 \001(\t\022\014\n\004n" +
+      "ame\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\020\n\010quantity\030\004 \001(" +
+      "\003\"\177\n\030GranularPrescriptionInfo\022\n\n\002id\030\001 \001(" +
+      "\t\022\014\n\004name\030\002 \001(\t\022\027\n\017add_or_subtract\030\003 \001(\t" +
+      "\0220\n\004data\030\004 \003(\0132\".apollo.assisted_consult" +
+      "ation.Data\"}\n\036ClassicalPrescriptionRecom" +
+      "mend\022\n\n\002id\030\001 \001(\003\022\017\n\007gb_code\030\002 \001(\t\022\017\n\007gb_" +
+      "name\030\003 \001(\t\022\023\n\013recipe_name\030\004 \001(\t\022\030\n\020recip" +
+      "e_component\030\005 \001(\t\":\n\017RecipeComponent\022\014\n\004" +
+      "name\030\001 \001(\t\022\013\n\003num\030\002 \001(\002\022\014\n\004unit\030\003 \001(\t2\205\006" +
+      "\n\033AssistedConsultationService\022\206\001\n\016GetDis" +
+      "easeList\022\026.google.protobuf.Empty\0321.apoll" +
+      "o.assisted_consultation.DiseaseListRespo" +
+      "nse\")\202\323\344\223\002#\022!/v1/assisted_consultation/d" +
+      "isease\022\244\001\n\023GetConsultationList\022%.apollo." +
+      "assisted_consultation.Disease\0326.apollo.a" +
+      "ssisted_consultation.ConsultationListRes" +
+      "ponse\".\202\323\344\223\002(\022&/v1/assisted_consultation" +
+      "/consultation\022}\n\016GetDiseaseInfo\0223.apollo" +
+      ".assisted_consultation.GetDiseaseInfoReq" +
+      "uest\0324.apollo.assisted_consultation.GetD" +
+      "iseaseInfoResponse\"\000\022\220\001\n\020GetTreatmentPla" +
+      "n\0224.apollo.assisted_consultation.GetDise" +
+      "aseInfoResponse\032D.apollo.assisted_consul" +
+      "tation.GetDiseaseInfoAndTreatmentPlanRes" +
+      "ponse\"\000\022\243\001\n\031MultipleDiagnosticMerging\022>." +
+      "apollo.assisted_consultation.MultipleDia" +
+      "gnosticMergingRequest\032D.apollo.assisted_" +
+      "consultation.GetDiseaseInfoAndTreatmentP" +
+      "lanResponse\"\000B~\n\034apollo.assisted_consult" +
+      "ationB\036AssistedConsultationOuterClassZ>g" +
+      "itlab.yzygs.com/physician/idl/go/apollo/" +
+      "assisted_consultationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -21936,7 +22120,7 @@ public final class AssistedConsultationOuterClass {
     internal_static_apollo_assisted_consultation_Data_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_Data_descriptor,
-        new java.lang.String[] { "DrugId", "Name", "Unit", "Quantity", });
+        new java.lang.String[] { "DrugId", "Code", "Name", "Unit", "Quantity", });
     internal_static_apollo_assisted_consultation_GranularPrescriptionInfo_descriptor =
       getDescriptor().getMessageTypes().get(13);
     internal_static_apollo_assisted_consultation_GranularPrescriptionInfo_fieldAccessorTable = new

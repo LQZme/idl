@@ -1651,6 +1651,8 @@ func (m *Data) validate(all bool) error {
 
 	// no validation rules for DrugId
 
+	// no validation rules for Code
+
 	// no validation rules for Name
 
 	// no validation rules for Unit
