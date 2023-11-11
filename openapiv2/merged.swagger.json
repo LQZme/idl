@@ -3300,65 +3300,6 @@
 				]
 			}
 		},
-		"/v1/global/external_treatment_plan_allocation/mechanism": {
-			"get": {
-				"operationId": "ExternalTreatmentAllocationService_ListMechanism",
-				"parameters": [
-					{
-						"in": "query",
-						"name": "namespace",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "page",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "page_size",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "机构编码",
-						"in": "query",
-						"name": "code",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "机构名称",
-						"in": "query",
-						"name": "name",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/external_treatment_planListMechanismResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取机构列表",
-				"tags": [
-					"ExternalTreatmentAllocationService"
-				]
-			}
-		},
 		"/v1/global/external_treatment_plan_allocation/{id}": {
 			"put": {
 				"operationId": "ExternalTreatmentAllocationService_ChangeStatus",
@@ -3762,7 +3703,7 @@
 								"sympton_list": {
 									"description": "证候实体(可以修改)",
 									"items": {
-										"$ref": "#/definitions/infrared_v2_algorithmSyndrome",
+										"$ref": "#/definitions/datamedicalSyndrome",
 										"type": "object"
 									},
 									"title": "红外检查中医提示",
@@ -5870,6 +5811,27 @@
 						"name": "type",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "诊断名称",
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -6528,70 +6490,6 @@
 						"description": "检查id",
 						"in": "path",
 						"name": "checkId",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicalTPatientImage"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "通过主键id三方舌面仪算法结果数据",
-				"tags": [
-					"PatientImageService"
-				]
-			}
-		},
-		"/v1/patient/image/{check_id}": {
-			"get": {
-				"operationId": "PatientImageService_GetTPatientImage",
-				"parameters": [
-					{
-						"description": "主键id",
-						"in": "path",
-						"name": "check_id",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicalTPatientImage"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "通过主键id三方舌面仪算法结果数据",
-				"tags": [
-					"PatientImageService"
-				]
-			}
-		},
-		"/v1/patient/image/{id}": {
-			"get": {
-				"operationId": "PatientImageService_GetTPatientImage",
-				"parameters": [
-					{
-						"description": "主键id",
-						"in": "path",
-						"name": "id",
 						"required": true,
 						"type": "string"
 					}
@@ -10372,22 +10270,6 @@
 			"title": "操作列表只返回其一",
 			"type": "object"
 		},
-		"external_treatment_planListMechanismResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/external_treatment_planMechanismInfo",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"total": {
-					"format": "int64",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"external_treatment_planListPlanAllocationResponse": {
 			"properties": {
 				"items": {
@@ -11085,7 +10967,7 @@
 		},
 		"infrared_v2_algorithmSyndrome": {
 			"properties": {
-				"GB_Code": {
+				"GB_code": {
 					"type": "string"
 				},
 				"content": {
@@ -11129,12 +11011,14 @@
 		"infrared_v2_algorithmSyndromeContentLocation": {
 			"properties": {
 				"region_label": {
+					"format": "int64",
 					"title": "区域字典编码",
 					"type": "string"
 				},
 				"region_location": {
 					"items": {
-						"type": "string"
+						"format": "double",
+						"type": "number"
 					},
 					"title": "index0为x轴 1为y轴",
 					"type": "array"
@@ -14440,7 +14324,7 @@
 				"sympton_list": {
 					"description": "证候实体(可以修改)",
 					"items": {
-						"$ref": "#/definitions/infrared_v2_algorithmSyndrome",
+						"$ref": "#/definitions/datamedicalSyndrome",
 						"type": "object"
 					},
 					"title": "红外检查中医提示",
@@ -15169,6 +15053,10 @@
 		},
 		"medicalQueryTPatientImageRequest": {
 			"properties": {
+				"checkId": {
+					"title": "检查id",
+					"type": "string"
+				},
 				"doctorMobile": {
 					"title": "医生手机号",
 					"type": "string"
@@ -17084,7 +16972,7 @@
 		},
 		"medicalTPatientImage": {
 			"properties": {
-				"check_id": {
+				"checkId": {
 					"title": "检查id",
 					"type": "string"
 				},
@@ -21382,10 +21270,10 @@
 		},
 		"medicalcreatePosition": {
 			"properties": {
-				"positionName": {
+				"position_name": {
 					"type": "string"
 				},
-				"positionType": {
+				"position_type": {
 					"type": "string"
 				},
 				"tables": {
@@ -21515,6 +21403,10 @@
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
 				}
 			},
 			"type": "object"
