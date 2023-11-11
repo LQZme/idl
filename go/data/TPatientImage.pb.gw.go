@@ -42,14 +42,14 @@ func request_PatientImageService_GetTPatientImage_0(ctx context.Context, marshal
 		_   = err
 	)
 
-	val, ok = pathParams["id"]
+	val, ok = pathParams["checkId"]
 	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "checkId")
 	}
 
-	protoReq.Id, err = runtime.Int64(val)
+	protoReq.CheckId, err = runtime.String(val)
 	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "checkId", err)
 	}
 
 	msg, err := client.GetTPatientImage(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
@@ -68,14 +68,14 @@ func local_request_PatientImageService_GetTPatientImage_0(ctx context.Context, m
 		_   = err
 	)
 
-	val, ok = pathParams["id"]
+	val, ok = pathParams["checkId"]
 	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "checkId")
 	}
 
-	protoReq.Id, err = runtime.Int64(val)
+	protoReq.CheckId, err = runtime.String(val)
 	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "checkId", err)
 	}
 
 	msg, err := server.GetTPatientImage(ctx, &protoReq)
@@ -190,7 +190,7 @@ func RegisterPatientImageServiceHandlerServer(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.PatientImageService/GetTPatientImage", runtime.WithHTTPPathPattern("/v1/patient/image/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.PatientImageService/GetTPatientImage", runtime.WithHTTPPathPattern("/v1/patient/image/{checkId}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -311,7 +311,7 @@ func RegisterPatientImageServiceHandlerClient(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.PatientImageService/GetTPatientImage", runtime.WithHTTPPathPattern("/v1/patient/image/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.PatientImageService/GetTPatientImage", runtime.WithHTTPPathPattern("/v1/patient/image/{checkId}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -397,7 +397,7 @@ func RegisterPatientImageServiceHandlerClient(ctx context.Context, mux *runtime.
 }
 
 var (
-	pattern_PatientImageService_GetTPatientImage_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 1, 0, 4, 1, 5, 3}, []string{"v1", "patient", "image", "id"}, ""))
+	pattern_PatientImageService_GetTPatientImage_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 1, 0, 4, 1, 5, 3}, []string{"v1", "patient", "image", "checkId"}, ""))
 
 	pattern_PatientImageService_CreateTPatientImage_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "patient", "image", "info"}, ""))
 
