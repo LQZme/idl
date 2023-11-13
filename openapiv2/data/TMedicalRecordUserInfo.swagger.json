@@ -630,6 +630,14 @@
         }
       }
     },
+    "medicalUserInfoSubResponse": {
+      "type": "object",
+      "properties": {
+        "userInfo": {
+          "$ref": "#/definitions/medicalTMedicalRecordUserInfo"
+        }
+      }
+    },
     "protobufAny": {
       "type": "object",
       "properties": {

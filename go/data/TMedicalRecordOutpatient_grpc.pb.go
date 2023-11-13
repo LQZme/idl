@@ -94,7 +94,7 @@ func (c *medicalRecordOutpatientServiceClient) SubOutpatient(ctx context.Context
 }
 
 type MedicalRecordOutpatientService_SubOutpatientClient interface {
-	Recv() (*TMedicalRecordOutpatient, error)
+	Recv() (*OutPatientSubResponse, error)
 	grpc.ClientStream
 }
 
@@ -102,8 +102,8 @@ type medicalRecordOutpatientServiceSubOutpatientClient struct {
 	grpc.ClientStream
 }
 
-func (x *medicalRecordOutpatientServiceSubOutpatientClient) Recv() (*TMedicalRecordOutpatient, error) {
-	m := new(TMedicalRecordOutpatient)
+func (x *medicalRecordOutpatientServiceSubOutpatientClient) Recv() (*OutPatientSubResponse, error) {
+	m := new(OutPatientSubResponse)
 	if err := x.ClientStream.RecvMsg(m); err != nil {
 		return nil, err
 	}
@@ -241,7 +241,7 @@ func _MedicalRecordOutpatientService_SubOutpatient_Handler(srv interface{}, stre
 }
 
 type MedicalRecordOutpatientService_SubOutpatientServer interface {
-	Send(*TMedicalRecordOutpatient) error
+	Send(*OutPatientSubResponse) error
 	grpc.ServerStream
 }
 
@@ -249,7 +249,7 @@ type medicalRecordOutpatientServiceSubOutpatientServer struct {
 	grpc.ServerStream
 }
 
-func (x *medicalRecordOutpatientServiceSubOutpatientServer) Send(m *TMedicalRecordOutpatient) error {
+func (x *medicalRecordOutpatientServiceSubOutpatientServer) Send(m *OutPatientSubResponse) error {
 	return x.ServerStream.SendMsg(m)
 }
 

@@ -142,29 +142,29 @@ public final class MedicalRecordUserInfoServiceGrpc {
     return getQueryTMedicalRecordUserInfoMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.userInfoSubRequest,
-      data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getSubUserInfoMethod;
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.UserInfoSubRequest,
+      data.medical.MedicalRecordUserInfo.UserInfoSubResponse> getSubUserInfoMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "subUserInfo",
-      requestType = data.medical.MedicalRecordUserInfo.userInfoSubRequest.class,
-      responseType = data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.class,
+      requestType = data.medical.MedicalRecordUserInfo.UserInfoSubRequest.class,
+      responseType = data.medical.MedicalRecordUserInfo.UserInfoSubResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.SERVER_STREAMING)
-  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.userInfoSubRequest,
-      data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getSubUserInfoMethod() {
-    io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.userInfoSubRequest, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getSubUserInfoMethod;
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.UserInfoSubRequest,
+      data.medical.MedicalRecordUserInfo.UserInfoSubResponse> getSubUserInfoMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.UserInfoSubRequest, data.medical.MedicalRecordUserInfo.UserInfoSubResponse> getSubUserInfoMethod;
     if ((getSubUserInfoMethod = MedicalRecordUserInfoServiceGrpc.getSubUserInfoMethod) == null) {
       synchronized (MedicalRecordUserInfoServiceGrpc.class) {
         if ((getSubUserInfoMethod = MedicalRecordUserInfoServiceGrpc.getSubUserInfoMethod) == null) {
           MedicalRecordUserInfoServiceGrpc.getSubUserInfoMethod = getSubUserInfoMethod =
-              io.grpc.MethodDescriptor.<data.medical.MedicalRecordUserInfo.userInfoSubRequest, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>newBuilder()
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordUserInfo.UserInfoSubRequest, data.medical.MedicalRecordUserInfo.UserInfoSubResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.SERVER_STREAMING)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "subUserInfo"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.MedicalRecordUserInfo.userInfoSubRequest.getDefaultInstance()))
+                  data.medical.MedicalRecordUserInfo.UserInfoSubRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance()))
+                  data.medical.MedicalRecordUserInfo.UserInfoSubResponse.getDefaultInstance()))
               .setSchemaDescriptor(new MedicalRecordUserInfoServiceMethodDescriptorSupplier("subUserInfo"))
               .build();
         }
@@ -269,8 +269,8 @@ public final class MedicalRecordUserInfoServiceGrpc {
      *患者订阅接口
      * </pre>
      */
-    public void subUserInfo(data.medical.MedicalRecordUserInfo.userInfoSubRequest request,
-        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> responseObserver) {
+    public void subUserInfo(data.medical.MedicalRecordUserInfo.UserInfoSubRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.UserInfoSubResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSubUserInfoMethod(), responseObserver);
     }
 
@@ -308,8 +308,8 @@ public final class MedicalRecordUserInfoServiceGrpc {
             getSubUserInfoMethod(),
             io.grpc.stub.ServerCalls.asyncServerStreamingCall(
               new MethodHandlers<
-                data.medical.MedicalRecordUserInfo.userInfoSubRequest,
-                data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>(
+                data.medical.MedicalRecordUserInfo.UserInfoSubRequest,
+                data.medical.MedicalRecordUserInfo.UserInfoSubResponse>(
                   this, METHODID_SUB_USER_INFO)))
           .build();
     }
@@ -381,8 +381,8 @@ public final class MedicalRecordUserInfoServiceGrpc {
      *患者订阅接口
      * </pre>
      */
-    public void subUserInfo(data.medical.MedicalRecordUserInfo.userInfoSubRequest request,
-        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> responseObserver) {
+    public void subUserInfo(data.medical.MedicalRecordUserInfo.UserInfoSubRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.UserInfoSubResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncServerStreamingCall(
           getChannel().newCall(getSubUserInfoMethod(), getCallOptions()), request, responseObserver);
     }
@@ -450,8 +450,8 @@ public final class MedicalRecordUserInfoServiceGrpc {
      *患者订阅接口
      * </pre>
      */
-    public java.util.Iterator<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> subUserInfo(
-        data.medical.MedicalRecordUserInfo.userInfoSubRequest request) {
+    public java.util.Iterator<data.medical.MedicalRecordUserInfo.UserInfoSubResponse> subUserInfo(
+        data.medical.MedicalRecordUserInfo.UserInfoSubRequest request) {
       return io.grpc.stub.ClientCalls.blockingServerStreamingCall(
           getChannel(), getSubUserInfoMethod(), getCallOptions(), request);
     }
@@ -559,8 +559,8 @@ public final class MedicalRecordUserInfoServiceGrpc {
               (io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse>) responseObserver);
           break;
         case METHODID_SUB_USER_INFO:
-          serviceImpl.subUserInfo((data.medical.MedicalRecordUserInfo.userInfoSubRequest) request,
-              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>) responseObserver);
+          serviceImpl.subUserInfo((data.medical.MedicalRecordUserInfo.UserInfoSubRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.UserInfoSubResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();

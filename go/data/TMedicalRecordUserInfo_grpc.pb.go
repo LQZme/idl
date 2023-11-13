@@ -94,7 +94,7 @@ func (c *medicalRecordUserInfoServiceClient) SubUserInfo(ctx context.Context, in
 }
 
 type MedicalRecordUserInfoService_SubUserInfoClient interface {
-	Recv() (*TMedicalRecordUserInfo, error)
+	Recv() (*UserInfoSubResponse, error)
 	grpc.ClientStream
 }
 
@@ -102,8 +102,8 @@ type medicalRecordUserInfoServiceSubUserInfoClient struct {
 	grpc.ClientStream
 }
 
-func (x *medicalRecordUserInfoServiceSubUserInfoClient) Recv() (*TMedicalRecordUserInfo, error) {
-	m := new(TMedicalRecordUserInfo)
+func (x *medicalRecordUserInfoServiceSubUserInfoClient) Recv() (*UserInfoSubResponse, error) {
+	m := new(UserInfoSubResponse)
 	if err := x.ClientStream.RecvMsg(m); err != nil {
 		return nil, err
 	}
@@ -241,7 +241,7 @@ func _MedicalRecordUserInfoService_SubUserInfo_Handler(srv interface{}, stream g
 }
 
 type MedicalRecordUserInfoService_SubUserInfoServer interface {
-	Send(*TMedicalRecordUserInfo) error
+	Send(*UserInfoSubResponse) error
 	grpc.ServerStream
 }
 
@@ -249,7 +249,7 @@ type medicalRecordUserInfoServiceSubUserInfoServer struct {
 	grpc.ServerStream
 }
 
-func (x *medicalRecordUserInfoServiceSubUserInfoServer) Send(m *TMedicalRecordUserInfo) error {
+func (x *medicalRecordUserInfoServiceSubUserInfoServer) Send(m *UserInfoSubResponse) error {
 	return x.ServerStream.SendMsg(m)
 }
 
