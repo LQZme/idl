@@ -30,8 +30,8 @@ type MedicalRecordUserInfoServiceClient interface {
 	UpdateTMedicalRecordUserInfo(ctx context.Context, in *UpdateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*UpdateTMedicalRecordUserInfoResponse, error)
 	// 分页时间维度查询患者基本信息数据列表
 	QueryTMedicalRecordUserInfo(ctx context.Context, in *QueryTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*ListMedicalRecordUserInfoResponse, error)
-	// 订阅测试接口(后期删除)
-	SubUserInfo(ctx context.Context, opts ...grpc.CallOption) (MedicalRecordUserInfoService_SubUserInfoClient, error)
+	// 患者订阅接口
+	SubUserInfo(ctx context.Context, in *UserInfoSubRequest, opts ...grpc.CallOption) (MedicalRecordUserInfoService_SubUserInfoClient, error)
 }
 
 type medicalRecordUserInfoServiceClient struct {
@@ -78,18 +78,23 @@ func (c *medicalRecordUserInfoServiceClient) QueryTMedicalRecordUserInfo(ctx con
 	return out, nil
 }
 
-func (c *medicalRecordUserInfoServiceClient) SubUserInfo(ctx context.Context, opts ...grpc.CallOption) (MedicalRecordUserInfoService_SubUserInfoClient, error) {
+func (c *medicalRecordUserInfoServiceClient) SubUserInfo(ctx context.Context, in *UserInfoSubRequest, opts ...grpc.CallOption) (MedicalRecordUserInfoService_SubUserInfoClient, error) {
 	stream, err := c.cc.NewStream(ctx, &MedicalRecordUserInfoService_ServiceDesc.Streams[0], "/data.medical.MedicalRecordUserInfoService/subUserInfo", opts...)
 	if err != nil {
 		return nil, err
 	}
 	x := &medicalRecordUserInfoServiceSubUserInfoClient{stream}
+	if err := x.ClientStream.SendMsg(in); err != nil {
+		return nil, err
+	}
+	if err := x.ClientStream.CloseSend(); err != nil {
+		return nil, err
+	}
 	return x, nil
 }
 
 type MedicalRecordUserInfoService_SubUserInfoClient interface {
-	Send(*WeiRequest) error
-	Recv() (*UpdateTMedicalRecordUserInfoResponse, error)
+	Recv() (*TMedicalRecordUserInfo, error)
 	grpc.ClientStream
 }
 
@@ -97,12 +102,8 @@ type medicalRecordUserInfoServiceSubUserInfoClient struct {
 	grpc.ClientStream
 }
 
-func (x *medicalRecordUserInfoServiceSubUserInfoClient) Send(m *WeiRequest) error {
-	return x.ClientStream.SendMsg(m)
-}
-
-func (x *medicalRecordUserInfoServiceSubUserInfoClient) Recv() (*UpdateTMedicalRecordUserInfoResponse, error) {
-	m := new(UpdateTMedicalRecordUserInfoResponse)
+func (x *medicalRecordUserInfoServiceSubUserInfoClient) Recv() (*TMedicalRecordUserInfo, error) {
+	m := new(TMedicalRecordUserInfo)
 	if err := x.ClientStream.RecvMsg(m); err != nil {
 		return nil, err
 	}
@@ -121,8 +122,8 @@ type MedicalRecordUserInfoServiceServer interface {
 	UpdateTMedicalRecordUserInfo(context.Context, *UpdateTMedicalRecordUserInfoRequest) (*UpdateTMedicalRecordUserInfoResponse, error)
 	// 分页时间维度查询患者基本信息数据列表
 	QueryTMedicalRecordUserInfo(context.Context, *QueryTMedicalRecordUserInfoRequest) (*ListMedicalRecordUserInfoResponse, error)
-	// 订阅测试接口(后期删除)
-	SubUserInfo(MedicalRecordUserInfoService_SubUserInfoServer) error
+	// 患者订阅接口
+	SubUserInfo(*UserInfoSubRequest, MedicalRecordUserInfoService_SubUserInfoServer) error
 	mustEmbedUnimplementedMedicalRecordUserInfoServiceServer()
 }
 
@@ -142,7 +143,7 @@ func (UnimplementedMedicalRecordUserInfoServiceServer) UpdateTMedicalRecordUserI
 func (UnimplementedMedicalRecordUserInfoServiceServer) QueryTMedicalRecordUserInfo(context.Context, *QueryTMedicalRecordUserInfoRequest) (*ListMedicalRecordUserInfoResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryTMedicalRecordUserInfo not implemented")
 }
-func (UnimplementedMedicalRecordUserInfoServiceServer) SubUserInfo(MedicalRecordUserInfoService_SubUserInfoServer) error {
+func (UnimplementedMedicalRecordUserInfoServiceServer) SubUserInfo(*UserInfoSubRequest, MedicalRecordUserInfoService_SubUserInfoServer) error {
 	return status.Errorf(codes.Unimplemented, "method SubUserInfo not implemented")
 }
 func (UnimplementedMedicalRecordUserInfoServiceServer) mustEmbedUnimplementedMedicalRecordUserInfoServiceServer() {
@@ -232,12 +233,15 @@ func _MedicalRecordUserInfoService_QueryTMedicalRecordUserInfo_Handler(srv inter
 }
 
 func _MedicalRecordUserInfoService_SubUserInfo_Handler(srv interface{}, stream grpc.ServerStream) error {
-	return srv.(MedicalRecordUserInfoServiceServer).SubUserInfo(&medicalRecordUserInfoServiceSubUserInfoServer{stream})
+	m := new(UserInfoSubRequest)
+	if err := stream.RecvMsg(m); err != nil {
+		return err
+	}
+	return srv.(MedicalRecordUserInfoServiceServer).SubUserInfo(m, &medicalRecordUserInfoServiceSubUserInfoServer{stream})
 }
 
 type MedicalRecordUserInfoService_SubUserInfoServer interface {
-	Send(*UpdateTMedicalRecordUserInfoResponse) error
-	Recv() (*WeiRequest, error)
+	Send(*TMedicalRecordUserInfo) error
 	grpc.ServerStream
 }
 
@@ -245,16 +249,8 @@ type medicalRecordUserInfoServiceSubUserInfoServer struct {
 	grpc.ServerStream
 }
 
-func (x *medicalRecordUserInfoServiceSubUserInfoServer) Send(m *UpdateTMedicalRecordUserInfoResponse) error {
+func (x *medicalRecordUserInfoServiceSubUserInfoServer) Send(m *TMedicalRecordUserInfo) error {
 	return x.ServerStream.SendMsg(m)
-}
-
-func (x *medicalRecordUserInfoServiceSubUserInfoServer) Recv() (*WeiRequest, error) {
-	m := new(WeiRequest)
-	if err := x.ServerStream.RecvMsg(m); err != nil {
-		return nil, err
-	}
-	return m, nil
 }
 
 // MedicalRecordUserInfoService_ServiceDesc is the grpc.ServiceDesc for MedicalRecordUserInfoService service.
@@ -286,7 +282,6 @@ var MedicalRecordUserInfoService_ServiceDesc = grpc.ServiceDesc{
 			StreamName:    "subUserInfo",
 			Handler:       _MedicalRecordUserInfoService_SubUserInfo_Handler,
 			ServerStreams: true,
-			ClientStreams: true,
 		},
 	},
 	Metadata: "data/TMedicalRecordUserInfo.proto",

@@ -30,6 +30,8 @@ type MedicalRecordOutpatientServiceClient interface {
 	UpdateTMedicalRecordOutpatient(ctx context.Context, in *UpdateTMedicalRecordOutpatientRequest, opts ...grpc.CallOption) (*UpdateTMedicalRecordOutpatientResponse, error)
 	// 分页时间维度查询病历数据
 	QueryTMedicalRecordOutpatient(ctx context.Context, in *QueryTMedicalRecordOutpatientRequest, opts ...grpc.CallOption) (*ListMedicalRecordOutpatientResponse, error)
+	// 病历订阅接口
+	SubOutpatient(ctx context.Context, in *OutPatientSubRequest, opts ...grpc.CallOption) (MedicalRecordOutpatientService_SubOutpatientClient, error)
 }
 
 type medicalRecordOutpatientServiceClient struct {
@@ -76,6 +78,38 @@ func (c *medicalRecordOutpatientServiceClient) QueryTMedicalRecordOutpatient(ctx
 	return out, nil
 }
 
+func (c *medicalRecordOutpatientServiceClient) SubOutpatient(ctx context.Context, in *OutPatientSubRequest, opts ...grpc.CallOption) (MedicalRecordOutpatientService_SubOutpatientClient, error) {
+	stream, err := c.cc.NewStream(ctx, &MedicalRecordOutpatientService_ServiceDesc.Streams[0], "/data.medical.MedicalRecordOutpatientService/subOutpatient", opts...)
+	if err != nil {
+		return nil, err
+	}
+	x := &medicalRecordOutpatientServiceSubOutpatientClient{stream}
+	if err := x.ClientStream.SendMsg(in); err != nil {
+		return nil, err
+	}
+	if err := x.ClientStream.CloseSend(); err != nil {
+		return nil, err
+	}
+	return x, nil
+}
+
+type MedicalRecordOutpatientService_SubOutpatientClient interface {
+	Recv() (*TMedicalRecordOutpatient, error)
+	grpc.ClientStream
+}
+
+type medicalRecordOutpatientServiceSubOutpatientClient struct {
+	grpc.ClientStream
+}
+
+func (x *medicalRecordOutpatientServiceSubOutpatientClient) Recv() (*TMedicalRecordOutpatient, error) {
+	m := new(TMedicalRecordOutpatient)
+	if err := x.ClientStream.RecvMsg(m); err != nil {
+		return nil, err
+	}
+	return m, nil
+}
+
 // MedicalRecordOutpatientServiceServer is the server API for MedicalRecordOutpatientService service.
 // All implementations must embed UnimplementedMedicalRecordOutpatientServiceServer
 // for forward compatibility
@@ -88,6 +122,8 @@ type MedicalRecordOutpatientServiceServer interface {
 	UpdateTMedicalRecordOutpatient(context.Context, *UpdateTMedicalRecordOutpatientRequest) (*UpdateTMedicalRecordOutpatientResponse, error)
 	// 分页时间维度查询病历数据
 	QueryTMedicalRecordOutpatient(context.Context, *QueryTMedicalRecordOutpatientRequest) (*ListMedicalRecordOutpatientResponse, error)
+	// 病历订阅接口
+	SubOutpatient(*OutPatientSubRequest, MedicalRecordOutpatientService_SubOutpatientServer) error
 	mustEmbedUnimplementedMedicalRecordOutpatientServiceServer()
 }
 
@@ -106,6 +142,9 @@ func (UnimplementedMedicalRecordOutpatientServiceServer) UpdateTMedicalRecordOut
 }
 func (UnimplementedMedicalRecordOutpatientServiceServer) QueryTMedicalRecordOutpatient(context.Context, *QueryTMedicalRecordOutpatientRequest) (*ListMedicalRecordOutpatientResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryTMedicalRecordOutpatient not implemented")
+}
+func (UnimplementedMedicalRecordOutpatientServiceServer) SubOutpatient(*OutPatientSubRequest, MedicalRecordOutpatientService_SubOutpatientServer) error {
+	return status.Errorf(codes.Unimplemented, "method SubOutpatient not implemented")
 }
 func (UnimplementedMedicalRecordOutpatientServiceServer) mustEmbedUnimplementedMedicalRecordOutpatientServiceServer() {
 }
@@ -193,6 +232,27 @@ func _MedicalRecordOutpatientService_QueryTMedicalRecordOutpatient_Handler(srv i
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MedicalRecordOutpatientService_SubOutpatient_Handler(srv interface{}, stream grpc.ServerStream) error {
+	m := new(OutPatientSubRequest)
+	if err := stream.RecvMsg(m); err != nil {
+		return err
+	}
+	return srv.(MedicalRecordOutpatientServiceServer).SubOutpatient(m, &medicalRecordOutpatientServiceSubOutpatientServer{stream})
+}
+
+type MedicalRecordOutpatientService_SubOutpatientServer interface {
+	Send(*TMedicalRecordOutpatient) error
+	grpc.ServerStream
+}
+
+type medicalRecordOutpatientServiceSubOutpatientServer struct {
+	grpc.ServerStream
+}
+
+func (x *medicalRecordOutpatientServiceSubOutpatientServer) Send(m *TMedicalRecordOutpatient) error {
+	return x.ServerStream.SendMsg(m)
+}
+
 // MedicalRecordOutpatientService_ServiceDesc is the grpc.ServiceDesc for MedicalRecordOutpatientService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -217,6 +277,12 @@ var MedicalRecordOutpatientService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _MedicalRecordOutpatientService_QueryTMedicalRecordOutpatient_Handler,
 		},
 	},
-	Streams:  []grpc.StreamDesc{},
+	Streams: []grpc.StreamDesc{
+		{
+			StreamName:    "subOutpatient",
+			Handler:       _MedicalRecordOutpatientService_SubOutpatient_Handler,
+			ServerStreams: true,
+		},
+	},
 	Metadata: "data/TMedicalRecordOutpatient.proto",
 }

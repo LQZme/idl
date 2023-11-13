@@ -142,6 +142,37 @@ public final class MedicalRecordOutpatientServiceGrpc {
     return getQueryTMedicalRecordOutpatientMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatient.outPatientSubRequest,
+      data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient> getSubOutpatientMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "subOutpatient",
+      requestType = data.medical.MedicalRecordOutpatient.outPatientSubRequest.class,
+      responseType = data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.SERVER_STREAMING)
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatient.outPatientSubRequest,
+      data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient> getSubOutpatientMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatient.outPatientSubRequest, data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient> getSubOutpatientMethod;
+    if ((getSubOutpatientMethod = MedicalRecordOutpatientServiceGrpc.getSubOutpatientMethod) == null) {
+      synchronized (MedicalRecordOutpatientServiceGrpc.class) {
+        if ((getSubOutpatientMethod = MedicalRecordOutpatientServiceGrpc.getSubOutpatientMethod) == null) {
+          MedicalRecordOutpatientServiceGrpc.getSubOutpatientMethod = getSubOutpatientMethod =
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordOutpatient.outPatientSubRequest, data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.SERVER_STREAMING)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "subOutpatient"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordOutpatient.outPatientSubRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicalRecordOutpatientServiceMethodDescriptorSupplier("subOutpatient"))
+              .build();
+        }
+      }
+    }
+    return getSubOutpatientMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -233,6 +264,16 @@ public final class MedicalRecordOutpatientServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryTMedicalRecordOutpatientMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     *病历订阅接口
+     * </pre>
+     */
+    public void subOutpatient(data.medical.MedicalRecordOutpatient.outPatientSubRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSubOutpatientMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -263,6 +304,13 @@ public final class MedicalRecordOutpatientServiceGrpc {
                 data.medical.MedicalRecordOutpatient.QueryTMedicalRecordOutpatientRequest,
                 data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse>(
                   this, METHODID_QUERY_TMEDICAL_RECORD_OUTPATIENT)))
+          .addMethod(
+            getSubOutpatientMethod(),
+            io.grpc.stub.ServerCalls.asyncServerStreamingCall(
+              new MethodHandlers<
+                data.medical.MedicalRecordOutpatient.outPatientSubRequest,
+                data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient>(
+                  this, METHODID_SUB_OUTPATIENT)))
           .build();
     }
   }
@@ -327,6 +375,17 @@ public final class MedicalRecordOutpatientServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getQueryTMedicalRecordOutpatientMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     *病历订阅接口
+     * </pre>
+     */
+    public void subOutpatient(data.medical.MedicalRecordOutpatient.outPatientSubRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncServerStreamingCall(
+          getChannel().newCall(getSubOutpatientMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -384,6 +443,17 @@ public final class MedicalRecordOutpatientServiceGrpc {
     public data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse queryTMedicalRecordOutpatient(data.medical.MedicalRecordOutpatient.QueryTMedicalRecordOutpatientRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getQueryTMedicalRecordOutpatientMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *病历订阅接口
+     * </pre>
+     */
+    public java.util.Iterator<data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient> subOutpatient(
+        data.medical.MedicalRecordOutpatient.outPatientSubRequest request) {
+      return io.grpc.stub.ClientCalls.blockingServerStreamingCall(
+          getChannel(), getSubOutpatientMethod(), getCallOptions(), request);
     }
   }
 
@@ -453,6 +523,7 @@ public final class MedicalRecordOutpatientServiceGrpc {
   private static final int METHODID_CREATE_TMEDICAL_RECORD_OUTPATIENT = 1;
   private static final int METHODID_UPDATE_TMEDICAL_RECORD_OUTPATIENT = 2;
   private static final int METHODID_QUERY_TMEDICAL_RECORD_OUTPATIENT = 3;
+  private static final int METHODID_SUB_OUTPATIENT = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -486,6 +557,10 @@ public final class MedicalRecordOutpatientServiceGrpc {
         case METHODID_QUERY_TMEDICAL_RECORD_OUTPATIENT:
           serviceImpl.queryTMedicalRecordOutpatient((data.medical.MedicalRecordOutpatient.QueryTMedicalRecordOutpatientRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.ListMedicalRecordOutpatientResponse>) responseObserver);
+          break;
+        case METHODID_SUB_OUTPATIENT:
+          serviceImpl.subOutpatient((data.medical.MedicalRecordOutpatient.outPatientSubRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -552,6 +627,7 @@ public final class MedicalRecordOutpatientServiceGrpc {
               .addMethod(getCreateTMedicalRecordOutpatientMethod())
               .addMethod(getUpdateTMedicalRecordOutpatientMethod())
               .addMethod(getQueryTMedicalRecordOutpatientMethod())
+              .addMethod(getSubOutpatientMethod())
               .build();
         }
       }
