@@ -35,6 +35,137 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on UserInfoSubResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *UserInfoSubResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on UserInfoSubResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// UserInfoSubResponseMultiError, or nil if none found.
+func (m *UserInfoSubResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *UserInfoSubResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if all {
+		switch v := interface{}(m.GetUserInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, UserInfoSubResponseValidationError{
+					field:  "UserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, UserInfoSubResponseValidationError{
+					field:  "UserInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetUserInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return UserInfoSubResponseValidationError{
+				field:  "UserInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if len(errors) > 0 {
+		return UserInfoSubResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// UserInfoSubResponseMultiError is an error wrapping multiple validation
+// errors returned by UserInfoSubResponse.ValidateAll() if the designated
+// constraints aren't met.
+type UserInfoSubResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m UserInfoSubResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m UserInfoSubResponseMultiError) AllErrors() []error { return m }
+
+// UserInfoSubResponseValidationError is the validation error returned by
+// UserInfoSubResponse.Validate if the designated constraints aren't met.
+type UserInfoSubResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e UserInfoSubResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e UserInfoSubResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e UserInfoSubResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e UserInfoSubResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e UserInfoSubResponseValidationError) ErrorName() string {
+	return "UserInfoSubResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e UserInfoSubResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sUserInfoSubResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = UserInfoSubResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = UserInfoSubResponseValidationError{}
+
 // Validate checks the field values on TMedicalRecordUserInfo with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -230,8 +361,6 @@ func (m *GetTMedicalRecordUserInfoRequest) validate(all bool) error {
 
 	// no validation rules for Id
 
-	// no validation rules for UserMap
-
 	if len(errors) > 0 {
 		return GetTMedicalRecordUserInfoRequestMultiError(errors)
 	}
@@ -314,45 +443,44 @@ var _ interface {
 	ErrorName() string
 } = GetTMedicalRecordUserInfoRequestValidationError{}
 
-// Validate checks the field values on WeiRequest with the rules defined in the
-// proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *WeiRequest) Validate() error {
+// Validate checks the field values on UserInfoSubRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *UserInfoSubRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on WeiRequest with the rules defined in
-// the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in WeiRequestMultiError, or
-// nil if none found.
-func (m *WeiRequest) ValidateAll() error {
+// ValidateAll checks the field values on UserInfoSubRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// UserInfoSubRequestMultiError, or nil if none found.
+func (m *UserInfoSubRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *WeiRequest) validate(all bool) error {
+func (m *UserInfoSubRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
 
 	var errors []error
 
-	// no validation rules for Id
-
-	// no validation rules for UserWeiMap
+	// no validation rules for ThirdId
 
 	if len(errors) > 0 {
-		return WeiRequestMultiError(errors)
+		return UserInfoSubRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// WeiRequestMultiError is an error wrapping multiple validation errors
-// returned by WeiRequest.ValidateAll() if the designated constraints aren't met.
-type WeiRequestMultiError []error
+// UserInfoSubRequestMultiError is an error wrapping multiple validation errors
+// returned by UserInfoSubRequest.ValidateAll() if the designated constraints
+// aren't met.
+type UserInfoSubRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m WeiRequestMultiError) Error() string {
+func (m UserInfoSubRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -361,11 +489,11 @@ func (m WeiRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m WeiRequestMultiError) AllErrors() []error { return m }
+func (m UserInfoSubRequestMultiError) AllErrors() []error { return m }
 
-// WeiRequestValidationError is the validation error returned by
-// WeiRequest.Validate if the designated constraints aren't met.
-type WeiRequestValidationError struct {
+// UserInfoSubRequestValidationError is the validation error returned by
+// UserInfoSubRequest.Validate if the designated constraints aren't met.
+type UserInfoSubRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -373,22 +501,24 @@ type WeiRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e WeiRequestValidationError) Field() string { return e.field }
+func (e UserInfoSubRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e WeiRequestValidationError) Reason() string { return e.reason }
+func (e UserInfoSubRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e WeiRequestValidationError) Cause() error { return e.cause }
+func (e UserInfoSubRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e WeiRequestValidationError) Key() bool { return e.key }
+func (e UserInfoSubRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e WeiRequestValidationError) ErrorName() string { return "WeiRequestValidationError" }
+func (e UserInfoSubRequestValidationError) ErrorName() string {
+	return "UserInfoSubRequestValidationError"
+}
 
 // Error satisfies the builtin error interface
-func (e WeiRequestValidationError) Error() string {
+func (e UserInfoSubRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -400,14 +530,14 @@ func (e WeiRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sWeiRequest.%s: %s%s",
+		"invalid %sUserInfoSubRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = WeiRequestValidationError{}
+var _ error = UserInfoSubRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -415,7 +545,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = WeiRequestValidationError{}
+} = UserInfoSubRequestValidationError{}
 
 // Validate checks the field values on CreateTMedicalRecordUserInfoRequest with
 // the rules defined in the proto definition for this message. If any rules

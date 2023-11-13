@@ -14,6 +14,1158 @@ public final class MedicalRecordOutpatient {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface OutPatientSubRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.OutPatientSubRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string thirdId = 1;</code>
+     * @return The thirdId.
+     */
+    java.lang.String getThirdId();
+    /**
+     * <code>string thirdId = 1;</code>
+     * @return The bytes for thirdId.
+     */
+    com.google.protobuf.ByteString
+        getThirdIdBytes();
+  }
+  /**
+   * Protobuf type {@code data.medical.OutPatientSubRequest}
+   */
+  public static final class OutPatientSubRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.OutPatientSubRequest)
+      OutPatientSubRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use OutPatientSubRequest.newBuilder() to construct.
+    private OutPatientSubRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private OutPatientSubRequest() {
+      thirdId_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new OutPatientSubRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.MedicalRecordOutpatient.internal_static_data_medical_OutPatientSubRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.MedicalRecordOutpatient.internal_static_data_medical_OutPatientSubRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.MedicalRecordOutpatient.OutPatientSubRequest.class, data.medical.MedicalRecordOutpatient.OutPatientSubRequest.Builder.class);
+    }
+
+    public static final int THIRDID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object thirdId_ = "";
+    /**
+     * <code>string thirdId = 1;</code>
+     * @return The thirdId.
+     */
+    @java.lang.Override
+    public java.lang.String getThirdId() {
+      java.lang.Object ref = thirdId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        thirdId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string thirdId = 1;</code>
+     * @return The bytes for thirdId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getThirdIdBytes() {
+      java.lang.Object ref = thirdId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        thirdId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(thirdId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, thirdId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(thirdId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, thirdId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.MedicalRecordOutpatient.OutPatientSubRequest)) {
+        return super.equals(obj);
+      }
+      data.medical.MedicalRecordOutpatient.OutPatientSubRequest other = (data.medical.MedicalRecordOutpatient.OutPatientSubRequest) obj;
+
+      if (!getThirdId()
+          .equals(other.getThirdId())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + THIRDID_FIELD_NUMBER;
+      hash = (53 * hash) + getThirdId().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.MedicalRecordOutpatient.OutPatientSubRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.OutPatientSubRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.OutPatientSubRequest)
+        data.medical.MedicalRecordOutpatient.OutPatientSubRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.MedicalRecordOutpatient.internal_static_data_medical_OutPatientSubRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.MedicalRecordOutpatient.internal_static_data_medical_OutPatientSubRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.MedicalRecordOutpatient.OutPatientSubRequest.class, data.medical.MedicalRecordOutpatient.OutPatientSubRequest.Builder.class);
+      }
+
+      // Construct using data.medical.MedicalRecordOutpatient.OutPatientSubRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        thirdId_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.MedicalRecordOutpatient.internal_static_data_medical_OutPatientSubRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordOutpatient.OutPatientSubRequest getDefaultInstanceForType() {
+        return data.medical.MedicalRecordOutpatient.OutPatientSubRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordOutpatient.OutPatientSubRequest build() {
+        data.medical.MedicalRecordOutpatient.OutPatientSubRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordOutpatient.OutPatientSubRequest buildPartial() {
+        data.medical.MedicalRecordOutpatient.OutPatientSubRequest result = new data.medical.MedicalRecordOutpatient.OutPatientSubRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(data.medical.MedicalRecordOutpatient.OutPatientSubRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.thirdId_ = thirdId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.MedicalRecordOutpatient.OutPatientSubRequest) {
+          return mergeFrom((data.medical.MedicalRecordOutpatient.OutPatientSubRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.MedicalRecordOutpatient.OutPatientSubRequest other) {
+        if (other == data.medical.MedicalRecordOutpatient.OutPatientSubRequest.getDefaultInstance()) return this;
+        if (!other.getThirdId().isEmpty()) {
+          thirdId_ = other.thirdId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                thirdId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object thirdId_ = "";
+      /**
+       * <code>string thirdId = 1;</code>
+       * @return The thirdId.
+       */
+      public java.lang.String getThirdId() {
+        java.lang.Object ref = thirdId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          thirdId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string thirdId = 1;</code>
+       * @return The bytes for thirdId.
+       */
+      public com.google.protobuf.ByteString
+          getThirdIdBytes() {
+        java.lang.Object ref = thirdId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          thirdId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string thirdId = 1;</code>
+       * @param value The thirdId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setThirdId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        thirdId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string thirdId = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearThirdId() {
+        thirdId_ = getDefaultInstance().getThirdId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string thirdId = 1;</code>
+       * @param value The bytes for thirdId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setThirdIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        thirdId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.OutPatientSubRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.OutPatientSubRequest)
+    private static final data.medical.MedicalRecordOutpatient.OutPatientSubRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.MedicalRecordOutpatient.OutPatientSubRequest();
+    }
+
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<OutPatientSubRequest>
+        PARSER = new com.google.protobuf.AbstractParser<OutPatientSubRequest>() {
+      @java.lang.Override
+      public OutPatientSubRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<OutPatientSubRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<OutPatientSubRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.MedicalRecordOutpatient.OutPatientSubRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface OutPatientSubResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.OutPatientSubResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>.data.medical.TMedicalRecordOutpatient patient = 1;</code>
+     * @return Whether the patient field is set.
+     */
+    boolean hasPatient();
+    /**
+     * <code>.data.medical.TMedicalRecordOutpatient patient = 1;</code>
+     * @return The patient.
+     */
+    data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient getPatient();
+    /**
+     * <code>.data.medical.TMedicalRecordOutpatient patient = 1;</code>
+     */
+    data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatientOrBuilder getPatientOrBuilder();
+  }
+  /**
+   * Protobuf type {@code data.medical.OutPatientSubResponse}
+   */
+  public static final class OutPatientSubResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.OutPatientSubResponse)
+      OutPatientSubResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use OutPatientSubResponse.newBuilder() to construct.
+    private OutPatientSubResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private OutPatientSubResponse() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new OutPatientSubResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.MedicalRecordOutpatient.internal_static_data_medical_OutPatientSubResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.MedicalRecordOutpatient.internal_static_data_medical_OutPatientSubResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.MedicalRecordOutpatient.OutPatientSubResponse.class, data.medical.MedicalRecordOutpatient.OutPatientSubResponse.Builder.class);
+    }
+
+    public static final int PATIENT_FIELD_NUMBER = 1;
+    private data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient patient_;
+    /**
+     * <code>.data.medical.TMedicalRecordOutpatient patient = 1;</code>
+     * @return Whether the patient field is set.
+     */
+    @java.lang.Override
+    public boolean hasPatient() {
+      return patient_ != null;
+    }
+    /**
+     * <code>.data.medical.TMedicalRecordOutpatient patient = 1;</code>
+     * @return The patient.
+     */
+    @java.lang.Override
+    public data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient getPatient() {
+      return patient_ == null ? data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient.getDefaultInstance() : patient_;
+    }
+    /**
+     * <code>.data.medical.TMedicalRecordOutpatient patient = 1;</code>
+     */
+    @java.lang.Override
+    public data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatientOrBuilder getPatientOrBuilder() {
+      return patient_ == null ? data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient.getDefaultInstance() : patient_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (patient_ != null) {
+        output.writeMessage(1, getPatient());
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (patient_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getPatient());
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.MedicalRecordOutpatient.OutPatientSubResponse)) {
+        return super.equals(obj);
+      }
+      data.medical.MedicalRecordOutpatient.OutPatientSubResponse other = (data.medical.MedicalRecordOutpatient.OutPatientSubResponse) obj;
+
+      if (hasPatient() != other.hasPatient()) return false;
+      if (hasPatient()) {
+        if (!getPatient()
+            .equals(other.getPatient())) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasPatient()) {
+        hash = (37 * hash) + PATIENT_FIELD_NUMBER;
+        hash = (53 * hash) + getPatient().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.MedicalRecordOutpatient.OutPatientSubResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.OutPatientSubResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.OutPatientSubResponse)
+        data.medical.MedicalRecordOutpatient.OutPatientSubResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.MedicalRecordOutpatient.internal_static_data_medical_OutPatientSubResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.MedicalRecordOutpatient.internal_static_data_medical_OutPatientSubResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.MedicalRecordOutpatient.OutPatientSubResponse.class, data.medical.MedicalRecordOutpatient.OutPatientSubResponse.Builder.class);
+      }
+
+      // Construct using data.medical.MedicalRecordOutpatient.OutPatientSubResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        patient_ = null;
+        if (patientBuilder_ != null) {
+          patientBuilder_.dispose();
+          patientBuilder_ = null;
+        }
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.MedicalRecordOutpatient.internal_static_data_medical_OutPatientSubResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordOutpatient.OutPatientSubResponse getDefaultInstanceForType() {
+        return data.medical.MedicalRecordOutpatient.OutPatientSubResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordOutpatient.OutPatientSubResponse build() {
+        data.medical.MedicalRecordOutpatient.OutPatientSubResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordOutpatient.OutPatientSubResponse buildPartial() {
+        data.medical.MedicalRecordOutpatient.OutPatientSubResponse result = new data.medical.MedicalRecordOutpatient.OutPatientSubResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(data.medical.MedicalRecordOutpatient.OutPatientSubResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.patient_ = patientBuilder_ == null
+              ? patient_
+              : patientBuilder_.build();
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.MedicalRecordOutpatient.OutPatientSubResponse) {
+          return mergeFrom((data.medical.MedicalRecordOutpatient.OutPatientSubResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.MedicalRecordOutpatient.OutPatientSubResponse other) {
+        if (other == data.medical.MedicalRecordOutpatient.OutPatientSubResponse.getDefaultInstance()) return this;
+        if (other.hasPatient()) {
+          mergePatient(other.getPatient());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                input.readMessage(
+                    getPatientFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient patient_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient, data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient.Builder, data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatientOrBuilder> patientBuilder_;
+      /**
+       * <code>.data.medical.TMedicalRecordOutpatient patient = 1;</code>
+       * @return Whether the patient field is set.
+       */
+      public boolean hasPatient() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordOutpatient patient = 1;</code>
+       * @return The patient.
+       */
+      public data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient getPatient() {
+        if (patientBuilder_ == null) {
+          return patient_ == null ? data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient.getDefaultInstance() : patient_;
+        } else {
+          return patientBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordOutpatient patient = 1;</code>
+       */
+      public Builder setPatient(data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient value) {
+        if (patientBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          patient_ = value;
+        } else {
+          patientBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordOutpatient patient = 1;</code>
+       */
+      public Builder setPatient(
+          data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient.Builder builderForValue) {
+        if (patientBuilder_ == null) {
+          patient_ = builderForValue.build();
+        } else {
+          patientBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordOutpatient patient = 1;</code>
+       */
+      public Builder mergePatient(data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient value) {
+        if (patientBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            patient_ != null &&
+            patient_ != data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient.getDefaultInstance()) {
+            getPatientBuilder().mergeFrom(value);
+          } else {
+            patient_ = value;
+          }
+        } else {
+          patientBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordOutpatient patient = 1;</code>
+       */
+      public Builder clearPatient() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        patient_ = null;
+        if (patientBuilder_ != null) {
+          patientBuilder_.dispose();
+          patientBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordOutpatient patient = 1;</code>
+       */
+      public data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient.Builder getPatientBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return getPatientFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordOutpatient patient = 1;</code>
+       */
+      public data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatientOrBuilder getPatientOrBuilder() {
+        if (patientBuilder_ != null) {
+          return patientBuilder_.getMessageOrBuilder();
+        } else {
+          return patient_ == null ?
+              data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient.getDefaultInstance() : patient_;
+        }
+      }
+      /**
+       * <code>.data.medical.TMedicalRecordOutpatient patient = 1;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient, data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient.Builder, data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatientOrBuilder> 
+          getPatientFieldBuilder() {
+        if (patientBuilder_ == null) {
+          patientBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient, data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient.Builder, data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatientOrBuilder>(
+                  getPatient(),
+                  getParentForChildren(),
+                  isClean());
+          patient_ = null;
+        }
+        return patientBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.OutPatientSubResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.OutPatientSubResponse)
+    private static final data.medical.MedicalRecordOutpatient.OutPatientSubResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.MedicalRecordOutpatient.OutPatientSubResponse();
+    }
+
+    public static data.medical.MedicalRecordOutpatient.OutPatientSubResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<OutPatientSubResponse>
+        PARSER = new com.google.protobuf.AbstractParser<OutPatientSubResponse>() {
+      @java.lang.Override
+      public OutPatientSubResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<OutPatientSubResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<OutPatientSubResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.MedicalRecordOutpatient.OutPatientSubResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface TMedicalRecordOutpatientOrBuilder extends
       // @@protoc_insertion_point(interface_extends:data.medical.TMedicalRecordOutpatient)
       com.google.protobuf.MessageOrBuilder {
@@ -35059,6 +36211,16 @@ public final class MedicalRecordOutpatient {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_OutPatientSubRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_OutPatientSubRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_OutPatientSubResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_OutPatientSubResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_TMedicalRecordOutpatient_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -35109,203 +36271,220 @@ public final class MedicalRecordOutpatient {
     java.lang.String[] descriptorData = {
       "\n#data/TMedicalRecordOutpatient.proto\022\014d" +
       "ata.medical\032\034google/api/annotations.prot" +
-      "o\"\265\013\n\030TMedicalRecordOutpatient\022\n\n\002id\030\001 \001" +
-      "(\003\022\030\n\020outpatientNumber\030\002 \001(\t\022\035\n\025medicalD" +
-      "epartmentName\030\003 \001(\t\022\033\n\023medicalDepartment" +
-      "Id\030\004 \001(\t\022\023\n\013patientName\030\005 \001(\t\022\021\n\tpatient" +
-      "Id\030\006 \001(\t\022\013\n\003sex\030\007 \001(\t\022\020\n\010birthday\030\010 \001(\t\022" +
-      "\017\n\007ageYear\030\t \001(\t\022\020\n\010ageMonth\030\n \001(\t\022\022\n\nis" +
-      "Allergic\030\013 \001(\005\022\025\n\rdiagnosisDate\030\014 \001(\t\022\017\n" +
-      "\007isFirst\030\r \001(\005\022\033\n\023receptionDoctorName\030\016 " +
-      "\001(\t\022\031\n\021receptionDoctorId\030\017 \001(\t\022\027\n\017recept" +
-      "ionStatus\030\020 \001(\005\022\016\n\006appeal\030\021 \001(\t\022\037\n\027medic" +
-      "alOrganizationCode\030\022 \001(\t\022 \n\030auxiliaryIns" +
-      "pectionItems\030\023 \001(\t\022 \n\030firstWesternMedici" +
-      "neCode\030\024 \001(\t\022 \n\030firstWesternMedicineName" +
-      "\030\025 \001(\t\022\033\n\023firstTmcDiseaseCode\030\026 \001(\t\022\033\n\023f" +
-      "irstTmcDiseaseName\030\027 \001(\t\022\034\n\024firstTmcSymp" +
-      "tomsCode\030\030 \001(\t\022\034\n\024firstTmcSymptomsName\030\031" +
-      " \001(\t\022\020\n\010evidence\030\032 \001(\t\022\016\n\006method\030\033 \001(\t\022\031" +
-      "\n\021projectAdviceCode\030\034 \001(\t\022\034\n\024projectAdvi" +
-      "ceContent\030\035 \001(\t\022\033\n\023projectAdviceRemark\030\036" +
-      " \001(\t\022\034\n\024adviceDepartmentName\030\037 \001(\t\022 \n\030ad" +
-      "viceDepartmentUserName\030  \001(\t\022\034\n\024adviceDe" +
-      "partmentDate\030! \001(\t\022\'\n\037adviceDepartmentEx" +
-      "amineUserName\030\" \001(\t\022#\n\033adviceDepartmentE" +
-      "xamineDate\030# \001(\t\022\035\n\025executeDepartmentNam" +
-      "e\030$ \001(\t\022(\n executeDepartmentExamineUserN" +
-      "ame\030% \001(\t\022$\n\034executeDepartmentExamineDat" +
-      "e\030& \001(\t\022\024\n\014adviceStatus\030\' \001(\t\022\035\n\025cancelA" +
-      "dviceSignature\030( \001(\t\022\030\n\020cancelAdviceDate" +
-      "\030) \001(\t\022\030\n\020electronicNumber\030* \001(\t\022\027\n\017resp" +
-      "onsibleName\030+ \001(\t\022\027\n\017allergicContent\030, \001" +
-      "(\t\022\026\n\016medicalHistory\030- \001(\t\022\023\n\013pastHistor" +
-      "y\030. \001(\t\022\033\n\023physicalExamination\030/ \001(\t\022\024\n\014" +
-      "observations\0300 \001(\t\022!\n\031auxiliaryInspectio" +
-      "nResult\0301 \001(\t\022\r\n\005phone\0302 \001(\t\022\022\n\ncreateTi" +
-      "me\0303 \001(\t\022\022\n\nupdateTime\0304 \001(\t\022\024\n\014outpatie" +
-      "ntId\0305 \001(\t\022\037\n\027medicalOrganizationName\0306 " +
-      "\001(\t\022\024\n\014outpatientNo\0307 \001(\t\"C\n\"GetTMedical" +
-      "RecordOutpatientRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tp" +
-      "atientId\030\002 \001(\t\"\216\013\n%CreateTMedicalRecordO" +
-      "utpatientRequest\022\030\n\020outpatientNumber\030\001 \001" +
-      "(\t\022\035\n\025medicalDepartmentName\030\002 \001(\t\022\033\n\023med" +
-      "icalDepartmentId\030\003 \001(\t\022\023\n\013patientName\030\004 " +
-      "\001(\t\022\021\n\tpatientId\030\005 \001(\t\022\013\n\003sex\030\006 \001(\t\022\020\n\010b" +
-      "irthday\030\007 \001(\t\022\017\n\007ageYear\030\010 \001(\t\022\020\n\010ageMon" +
-      "th\030\t \001(\t\022\022\n\nisAllergic\030\n \001(\005\022\025\n\rdiagnosi" +
-      "sDate\030\013 \001(\t\022\017\n\007isFirst\030\014 \001(\005\022\033\n\023receptio" +
-      "nDoctorName\030\r \001(\t\022\031\n\021receptionDoctorId\030\016" +
-      " \001(\t\022\027\n\017receptionStatus\030\017 \001(\005\022\016\n\006appeal\030" +
-      "\020 \001(\t\022\037\n\027medicalOrganizationCode\030\021 \001(\t\022 " +
-      "\n\030auxiliaryInspectionItems\030\022 \001(\t\022 \n\030firs" +
-      "tWesternMedicineCode\030\023 \001(\t\022 \n\030firstWeste" +
-      "rnMedicineName\030\024 \001(\t\022\033\n\023firstTmcDiseaseC" +
-      "ode\030\025 \001(\t\022\033\n\023firstTmcDiseaseName\030\026 \001(\t\022\034" +
-      "\n\024firstTmcSymptomsCode\030\027 \001(\t\022\034\n\024firstTmc" +
-      "SymptomsName\030\030 \001(\t\022\020\n\010evidence\030\031 \001(\t\022\016\n\006" +
-      "method\030\032 \001(\t\022\031\n\021projectAdviceCode\030\033 \001(\t\022" +
-      "\034\n\024projectAdviceContent\030\034 \001(\t\022\033\n\023project" +
-      "AdviceRemark\030\035 \001(\t\022\034\n\024adviceDepartmentNa" +
-      "me\030\036 \001(\t\022 \n\030adviceDepartmentUserName\030\037 \001" +
-      "(\t\022\034\n\024adviceDepartmentDate\030  \001(\t\022\'\n\037advi" +
-      "ceDepartmentExamineUserName\030! \001(\t\022#\n\033adv" +
-      "iceDepartmentExamineDate\030\" \001(\t\022\035\n\025execut" +
-      "eDepartmentName\030# \001(\t\022(\n executeDepartme" +
-      "ntExamineUserName\030$ \001(\t\022$\n\034executeDepart" +
-      "mentExamineDate\030% \001(\t\022\024\n\014adviceStatus\030& " +
-      "\001(\t\022\035\n\025cancelAdviceSignature\030\' \001(\t\022\030\n\020ca" +
-      "ncelAdviceDate\030( \001(\t\022\030\n\020electronicNumber" +
-      "\030) \001(\t\022\027\n\017responsibleName\030* \001(\t\022\027\n\017aller" +
-      "gicContent\030+ \001(\t\022\026\n\016medicalHistory\030, \001(\t" +
-      "\022\023\n\013pastHistory\030- \001(\t\022\033\n\023physicalExamina" +
-      "tion\030. \001(\t\022\024\n\014observations\030/ \001(\t\022!\n\031auxi" +
-      "liaryInspectionResult\0300 \001(\t\022\r\n\005phone\0301 \001" +
-      "(\t\022\024\n\014outpatientId\0302 \001(\t\022\037\n\027medicalOrgan" +
-      "izationName\0303 \001(\t\022\024\n\014outpatientNo\0304 \001(\t\"" +
-      "8\n&CreateTMedicalRecordOutpatientRespons" +
-      "e\022\016\n\006result\030\001 \001(\005\"\232\013\n%UpdateTMedicalReco" +
-      "rdOutpatientRequest\022\n\n\002id\030\001 \001(\003\022\030\n\020outpa" +
-      "tientNumber\030\002 \001(\t\022\035\n\025medicalDepartmentNa" +
-      "me\030\003 \001(\t\022\033\n\023medicalDepartmentId\030\004 \001(\t\022\023\n" +
-      "\013patientName\030\005 \001(\t\022\021\n\tpatientId\030\006 \001(\t\022\013\n" +
-      "\003sex\030\007 \001(\t\022\020\n\010birthday\030\010 \001(\t\022\017\n\007ageYear\030" +
-      "\t \001(\t\022\020\n\010ageMonth\030\n \001(\t\022\022\n\nisAllergic\030\013 " +
-      "\001(\005\022\025\n\rdiagnosisDate\030\014 \001(\t\022\017\n\007isFirst\030\r " +
-      "\001(\005\022\033\n\023receptionDoctorName\030\016 \001(\t\022\031\n\021rece" +
-      "ptionDoctorId\030\017 \001(\t\022\027\n\017receptionStatus\030\020" +
-      " \001(\005\022\016\n\006appeal\030\021 \001(\t\022\037\n\027medicalOrganizat" +
-      "ionCode\030\022 \001(\t\022 \n\030auxiliaryInspectionItem" +
-      "s\030\023 \001(\t\022 \n\030firstWesternMedicineCode\030\024 \001(" +
-      "\t\022 \n\030firstWesternMedicineName\030\025 \001(\t\022\033\n\023f" +
-      "irstTmcDiseaseCode\030\026 \001(\t\022\033\n\023firstTmcDise" +
-      "aseName\030\027 \001(\t\022\034\n\024firstTmcSymptomsCode\030\030 " +
-      "\001(\t\022\034\n\024firstTmcSymptomsName\030\031 \001(\t\022\020\n\010evi" +
-      "dence\030\032 \001(\t\022\016\n\006method\030\033 \001(\t\022\031\n\021projectAd" +
-      "viceCode\030\034 \001(\t\022\034\n\024projectAdviceContent\030\035" +
-      " \001(\t\022\033\n\023projectAdviceRemark\030\036 \001(\t\022\034\n\024adv" +
-      "iceDepartmentName\030\037 \001(\t\022 \n\030adviceDepartm" +
-      "entUserName\030  \001(\t\022\034\n\024adviceDepartmentDat" +
-      "e\030! \001(\t\022\'\n\037adviceDepartmentExamineUserNa" +
-      "me\030\" \001(\t\022#\n\033adviceDepartmentExamineDate\030" +
-      "# \001(\t\022\035\n\025executeDepartmentName\030$ \001(\t\022(\n " +
-      "executeDepartmentExamineUserName\030% \001(\t\022$" +
-      "\n\034executeDepartmentExamineDate\030& \001(\t\022\024\n\014" +
-      "adviceStatus\030\' \001(\t\022\035\n\025cancelAdviceSignat" +
-      "ure\030( \001(\t\022\030\n\020cancelAdviceDate\030) \001(\t\022\030\n\020e" +
-      "lectronicNumber\030* \001(\t\022\027\n\017responsibleName" +
-      "\030+ \001(\t\022\027\n\017allergicContent\030, \001(\t\022\026\n\016medic" +
-      "alHistory\030- \001(\t\022\023\n\013pastHistory\030. \001(\t\022\033\n\023" +
-      "physicalExamination\030/ \001(\t\022\024\n\014observation" +
-      "s\0300 \001(\t\022!\n\031auxiliaryInspectionResult\0301 \001" +
-      "(\t\022\r\n\005phone\0302 \001(\t\022\024\n\014outpatientId\0303 \001(\t\022" +
-      "\037\n\027medicalOrganizationName\0304 \001(\t\022\024\n\014outp" +
-      "atientNo\0305 \001(\t\"8\n&UpdateTMedicalRecordOu" +
-      "tpatientResponse\022\016\n\006result\030\001 \001(\005\"\351\002\n$Que" +
-      "ryTMedicalRecordOutpatientRequest\022\n\n\002id\030" +
-      "\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tstartTime\030\003 " +
-      "\001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n" +
-      "\010pageSize\030\006 \001(\005\022\037\n\027medicalOrganizationCo" +
-      "de\030\007 \001(\t\022\033\n\023medicalDepartmentId\030\010 \001(\t\022\027\n" +
-      "\017receptionStatus\030\t \001(\005\022\023\n\013patientName\030\n " +
-      "\001(\t\022\r\n\005phone\030\013 \001(\t\022\032\n\022diagnosisStartTime" +
-      "\030\014 \001(\t\022\030\n\020diagnosisEndTime\030\r \001(\t\022\024\n\014outp" +
-      "atientNo\030\016 \001(\t\022\024\n\014OutpatientId\030\017 \001(\t\"k\n#" +
-      "ListMedicalRecordOutpatientResponse\0225\n\005i" +
-      "tems\030\001 \003(\0132&.data.medical.TMedicalRecord" +
-      "Outpatient\022\r\n\005count\030\002 \001(\0032\374\005\n\036MedicalRec" +
-      "ordOutpatientService\022\244\001\n\033GetTMedicalReco" +
-      "rdOutpatient\0220.data.medical.GetTMedicalR" +
-      "ecordOutpatientRequest\032&.data.medical.TM" +
-      "edicalRecordOutpatient\"+\202\323\344\223\002%\022#/v1/medi" +
-      "cal/record/out_patient/{id}\022\273\001\n\036CreateTM" +
-      "edicalRecordOutpatient\0223.data.medical.Cr" +
-      "eateTMedicalRecordOutpatientRequest\0324.da" +
-      "ta.medical.CreateTMedicalRecordOutpatien" +
-      "tResponse\".\202\323\344\223\002(\"#/v1/medical/record/ou" +
-      "t_patient/info:\001*\022\273\001\n\036UpdateTMedicalReco" +
-      "rdOutpatient\0223.data.medical.UpdateTMedic" +
-      "alRecordOutpatientRequest\0324.data.medical" +
-      ".UpdateTMedicalRecordOutpatientResponse\"" +
-      ".\202\323\344\223\002(\032#/v1/medical/record/out_patient/" +
-      "info:\001*\022\266\001\n\035QueryTMedicalRecordOutpatien" +
-      "t\0222.data.medical.QueryTMedicalRecordOutp" +
-      "atientRequest\0321.data.medical.ListMedical" +
-      "RecordOutpatientResponse\".\202\323\344\223\002(\"#/v1/me" +
-      "dical/record/out_patient/list:\001*BO\n\014data" +
-      ".medicalB\027MedicalRecordOutpatientZ&gitla" +
-      "b.yzygs.com/physician/idl/go/datab\006proto" +
-      "3"
+      "o\"\'\n\024OutPatientSubRequest\022\017\n\007thirdId\030\001 \001" +
+      "(\t\"P\n\025OutPatientSubResponse\0227\n\007patient\030\001" +
+      " \001(\0132&.data.medical.TMedicalRecordOutpat" +
+      "ient\"\265\013\n\030TMedicalRecordOutpatient\022\n\n\002id\030" +
+      "\001 \001(\003\022\030\n\020outpatientNumber\030\002 \001(\t\022\035\n\025medic" +
+      "alDepartmentName\030\003 \001(\t\022\033\n\023medicalDepartm" +
+      "entId\030\004 \001(\t\022\023\n\013patientName\030\005 \001(\t\022\021\n\tpati" +
+      "entId\030\006 \001(\t\022\013\n\003sex\030\007 \001(\t\022\020\n\010birthday\030\010 \001" +
+      "(\t\022\017\n\007ageYear\030\t \001(\t\022\020\n\010ageMonth\030\n \001(\t\022\022\n" +
+      "\nisAllergic\030\013 \001(\005\022\025\n\rdiagnosisDate\030\014 \001(\t" +
+      "\022\017\n\007isFirst\030\r \001(\005\022\033\n\023receptionDoctorName" +
+      "\030\016 \001(\t\022\031\n\021receptionDoctorId\030\017 \001(\t\022\027\n\017rec" +
+      "eptionStatus\030\020 \001(\005\022\016\n\006appeal\030\021 \001(\t\022\037\n\027me" +
+      "dicalOrganizationCode\030\022 \001(\t\022 \n\030auxiliary" +
+      "InspectionItems\030\023 \001(\t\022 \n\030firstWesternMed" +
+      "icineCode\030\024 \001(\t\022 \n\030firstWesternMedicineN" +
+      "ame\030\025 \001(\t\022\033\n\023firstTmcDiseaseCode\030\026 \001(\t\022\033" +
+      "\n\023firstTmcDiseaseName\030\027 \001(\t\022\034\n\024firstTmcS" +
+      "ymptomsCode\030\030 \001(\t\022\034\n\024firstTmcSymptomsNam" +
+      "e\030\031 \001(\t\022\020\n\010evidence\030\032 \001(\t\022\016\n\006method\030\033 \001(" +
+      "\t\022\031\n\021projectAdviceCode\030\034 \001(\t\022\034\n\024projectA" +
+      "dviceContent\030\035 \001(\t\022\033\n\023projectAdviceRemar" +
+      "k\030\036 \001(\t\022\034\n\024adviceDepartmentName\030\037 \001(\t\022 \n" +
+      "\030adviceDepartmentUserName\030  \001(\t\022\034\n\024advic" +
+      "eDepartmentDate\030! \001(\t\022\'\n\037adviceDepartmen" +
+      "tExamineUserName\030\" \001(\t\022#\n\033adviceDepartme" +
+      "ntExamineDate\030# \001(\t\022\035\n\025executeDepartment" +
+      "Name\030$ \001(\t\022(\n executeDepartmentExamineUs" +
+      "erName\030% \001(\t\022$\n\034executeDepartmentExamine" +
+      "Date\030& \001(\t\022\024\n\014adviceStatus\030\' \001(\t\022\035\n\025canc" +
+      "elAdviceSignature\030( \001(\t\022\030\n\020cancelAdviceD" +
+      "ate\030) \001(\t\022\030\n\020electronicNumber\030* \001(\t\022\027\n\017r" +
+      "esponsibleName\030+ \001(\t\022\027\n\017allergicContent\030" +
+      ", \001(\t\022\026\n\016medicalHistory\030- \001(\t\022\023\n\013pastHis" +
+      "tory\030. \001(\t\022\033\n\023physicalExamination\030/ \001(\t\022" +
+      "\024\n\014observations\0300 \001(\t\022!\n\031auxiliaryInspec" +
+      "tionResult\0301 \001(\t\022\r\n\005phone\0302 \001(\t\022\022\n\ncreat" +
+      "eTime\0303 \001(\t\022\022\n\nupdateTime\0304 \001(\t\022\024\n\014outpa" +
+      "tientId\0305 \001(\t\022\037\n\027medicalOrganizationName" +
+      "\0306 \001(\t\022\024\n\014outpatientNo\0307 \001(\t\"C\n\"GetTMedi" +
+      "calRecordOutpatientRequest\022\n\n\002id\030\001 \001(\003\022\021" +
+      "\n\tpatientId\030\002 \001(\t\"\216\013\n%CreateTMedicalReco" +
+      "rdOutpatientRequest\022\030\n\020outpatientNumber\030" +
+      "\001 \001(\t\022\035\n\025medicalDepartmentName\030\002 \001(\t\022\033\n\023" +
+      "medicalDepartmentId\030\003 \001(\t\022\023\n\013patientName" +
+      "\030\004 \001(\t\022\021\n\tpatientId\030\005 \001(\t\022\013\n\003sex\030\006 \001(\t\022\020" +
+      "\n\010birthday\030\007 \001(\t\022\017\n\007ageYear\030\010 \001(\t\022\020\n\010age" +
+      "Month\030\t \001(\t\022\022\n\nisAllergic\030\n \001(\005\022\025\n\rdiagn" +
+      "osisDate\030\013 \001(\t\022\017\n\007isFirst\030\014 \001(\005\022\033\n\023recep" +
+      "tionDoctorName\030\r \001(\t\022\031\n\021receptionDoctorI" +
+      "d\030\016 \001(\t\022\027\n\017receptionStatus\030\017 \001(\005\022\016\n\006appe" +
+      "al\030\020 \001(\t\022\037\n\027medicalOrganizationCode\030\021 \001(" +
+      "\t\022 \n\030auxiliaryInspectionItems\030\022 \001(\t\022 \n\030f" +
+      "irstWesternMedicineCode\030\023 \001(\t\022 \n\030firstWe" +
+      "sternMedicineName\030\024 \001(\t\022\033\n\023firstTmcDisea" +
+      "seCode\030\025 \001(\t\022\033\n\023firstTmcDiseaseName\030\026 \001(" +
+      "\t\022\034\n\024firstTmcSymptomsCode\030\027 \001(\t\022\034\n\024first" +
+      "TmcSymptomsName\030\030 \001(\t\022\020\n\010evidence\030\031 \001(\t\022" +
+      "\016\n\006method\030\032 \001(\t\022\031\n\021projectAdviceCode\030\033 \001" +
+      "(\t\022\034\n\024projectAdviceContent\030\034 \001(\t\022\033\n\023proj" +
+      "ectAdviceRemark\030\035 \001(\t\022\034\n\024adviceDepartmen" +
+      "tName\030\036 \001(\t\022 \n\030adviceDepartmentUserName\030" +
+      "\037 \001(\t\022\034\n\024adviceDepartmentDate\030  \001(\t\022\'\n\037a" +
+      "dviceDepartmentExamineUserName\030! \001(\t\022#\n\033" +
+      "adviceDepartmentExamineDate\030\" \001(\t\022\035\n\025exe" +
+      "cuteDepartmentName\030# \001(\t\022(\n executeDepar" +
+      "tmentExamineUserName\030$ \001(\t\022$\n\034executeDep" +
+      "artmentExamineDate\030% \001(\t\022\024\n\014adviceStatus" +
+      "\030& \001(\t\022\035\n\025cancelAdviceSignature\030\' \001(\t\022\030\n" +
+      "\020cancelAdviceDate\030( \001(\t\022\030\n\020electronicNum" +
+      "ber\030) \001(\t\022\027\n\017responsibleName\030* \001(\t\022\027\n\017al" +
+      "lergicContent\030+ \001(\t\022\026\n\016medicalHistory\030, " +
+      "\001(\t\022\023\n\013pastHistory\030- \001(\t\022\033\n\023physicalExam" +
+      "ination\030. \001(\t\022\024\n\014observations\030/ \001(\t\022!\n\031a" +
+      "uxiliaryInspectionResult\0300 \001(\t\022\r\n\005phone\030" +
+      "1 \001(\t\022\024\n\014outpatientId\0302 \001(\t\022\037\n\027medicalOr" +
+      "ganizationName\0303 \001(\t\022\024\n\014outpatientNo\0304 \001" +
+      "(\t\"8\n&CreateTMedicalRecordOutpatientResp" +
+      "onse\022\016\n\006result\030\001 \001(\005\"\232\013\n%UpdateTMedicalR" +
+      "ecordOutpatientRequest\022\n\n\002id\030\001 \001(\003\022\030\n\020ou" +
+      "tpatientNumber\030\002 \001(\t\022\035\n\025medicalDepartmen" +
+      "tName\030\003 \001(\t\022\033\n\023medicalDepartmentId\030\004 \001(\t" +
+      "\022\023\n\013patientName\030\005 \001(\t\022\021\n\tpatientId\030\006 \001(\t" +
+      "\022\013\n\003sex\030\007 \001(\t\022\020\n\010birthday\030\010 \001(\t\022\017\n\007ageYe" +
+      "ar\030\t \001(\t\022\020\n\010ageMonth\030\n \001(\t\022\022\n\nisAllergic" +
+      "\030\013 \001(\005\022\025\n\rdiagnosisDate\030\014 \001(\t\022\017\n\007isFirst" +
+      "\030\r \001(\005\022\033\n\023receptionDoctorName\030\016 \001(\t\022\031\n\021r" +
+      "eceptionDoctorId\030\017 \001(\t\022\027\n\017receptionStatu" +
+      "s\030\020 \001(\005\022\016\n\006appeal\030\021 \001(\t\022\037\n\027medicalOrgani" +
+      "zationCode\030\022 \001(\t\022 \n\030auxiliaryInspectionI" +
+      "tems\030\023 \001(\t\022 \n\030firstWesternMedicineCode\030\024" +
+      " \001(\t\022 \n\030firstWesternMedicineName\030\025 \001(\t\022\033" +
+      "\n\023firstTmcDiseaseCode\030\026 \001(\t\022\033\n\023firstTmcD" +
+      "iseaseName\030\027 \001(\t\022\034\n\024firstTmcSymptomsCode" +
+      "\030\030 \001(\t\022\034\n\024firstTmcSymptomsName\030\031 \001(\t\022\020\n\010" +
+      "evidence\030\032 \001(\t\022\016\n\006method\030\033 \001(\t\022\031\n\021projec" +
+      "tAdviceCode\030\034 \001(\t\022\034\n\024projectAdviceConten" +
+      "t\030\035 \001(\t\022\033\n\023projectAdviceRemark\030\036 \001(\t\022\034\n\024" +
+      "adviceDepartmentName\030\037 \001(\t\022 \n\030adviceDepa" +
+      "rtmentUserName\030  \001(\t\022\034\n\024adviceDepartment" +
+      "Date\030! \001(\t\022\'\n\037adviceDepartmentExamineUse" +
+      "rName\030\" \001(\t\022#\n\033adviceDepartmentExamineDa" +
+      "te\030# \001(\t\022\035\n\025executeDepartmentName\030$ \001(\t\022" +
+      "(\n executeDepartmentExamineUserName\030% \001(" +
+      "\t\022$\n\034executeDepartmentExamineDate\030& \001(\t\022" +
+      "\024\n\014adviceStatus\030\' \001(\t\022\035\n\025cancelAdviceSig" +
+      "nature\030( \001(\t\022\030\n\020cancelAdviceDate\030) \001(\t\022\030" +
+      "\n\020electronicNumber\030* \001(\t\022\027\n\017responsibleN" +
+      "ame\030+ \001(\t\022\027\n\017allergicContent\030, \001(\t\022\026\n\016me" +
+      "dicalHistory\030- \001(\t\022\023\n\013pastHistory\030. \001(\t\022" +
+      "\033\n\023physicalExamination\030/ \001(\t\022\024\n\014observat" +
+      "ions\0300 \001(\t\022!\n\031auxiliaryInspectionResult\030" +
+      "1 \001(\t\022\r\n\005phone\0302 \001(\t\022\024\n\014outpatientId\0303 \001" +
+      "(\t\022\037\n\027medicalOrganizationName\0304 \001(\t\022\024\n\014o" +
+      "utpatientNo\0305 \001(\t\"8\n&UpdateTMedicalRecor" +
+      "dOutpatientResponse\022\016\n\006result\030\001 \001(\005\"\351\002\n$" +
+      "QueryTMedicalRecordOutpatientRequest\022\n\n\002" +
+      "id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tstartTime" +
+      "\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005" +
+      "\022\020\n\010pageSize\030\006 \001(\005\022\037\n\027medicalOrganizatio" +
+      "nCode\030\007 \001(\t\022\033\n\023medicalDepartmentId\030\010 \001(\t" +
+      "\022\027\n\017receptionStatus\030\t \001(\005\022\023\n\013patientName" +
+      "\030\n \001(\t\022\r\n\005phone\030\013 \001(\t\022\032\n\022diagnosisStartT" +
+      "ime\030\014 \001(\t\022\030\n\020diagnosisEndTime\030\r \001(\t\022\024\n\014o" +
+      "utpatientNo\030\016 \001(\t\022\024\n\014OutpatientId\030\017 \001(\t\"" +
+      "k\n#ListMedicalRecordOutpatientResponse\0225" +
+      "\n\005items\030\001 \003(\0132&.data.medical.TMedicalRec" +
+      "ordOutpatient\022\r\n\005count\030\002 \001(\0032\332\006\n\036Medical" +
+      "RecordOutpatientService\022\244\001\n\033GetTMedicalR" +
+      "ecordOutpatient\0220.data.medical.GetTMedic" +
+      "alRecordOutpatientRequest\032&.data.medical" +
+      ".TMedicalRecordOutpatient\"+\202\323\344\223\002%\022#/v1/m" +
+      "edical/record/out_patient/{id}\022\273\001\n\036Creat" +
+      "eTMedicalRecordOutpatient\0223.data.medical" +
+      ".CreateTMedicalRecordOutpatientRequest\0324" +
+      ".data.medical.CreateTMedicalRecordOutpat" +
+      "ientResponse\".\202\323\344\223\002(\"#/v1/medical/record" +
+      "/out_patient/info:\001*\022\273\001\n\036UpdateTMedicalR" +
+      "ecordOutpatient\0223.data.medical.UpdateTMe" +
+      "dicalRecordOutpatientRequest\0324.data.medi" +
+      "cal.UpdateTMedicalRecordOutpatientRespon" +
+      "se\".\202\323\344\223\002(\032#/v1/medical/record/out_patie" +
+      "nt/info:\001*\022\266\001\n\035QueryTMedicalRecordOutpat" +
+      "ient\0222.data.medical.QueryTMedicalRecordO" +
+      "utpatientRequest\0321.data.medical.ListMedi" +
+      "calRecordOutpatientResponse\".\202\323\344\223\002(\"#/v1" +
+      "/medical/record/out_patient/list:\001*\022\\\n\rs" +
+      "ubOutpatient\022\".data.medical.OutPatientSu" +
+      "bRequest\032#.data.medical.OutPatientSubRes" +
+      "ponse\"\0000\001BO\n\014data.medicalB\027MedicalRecord" +
+      "OutpatientZ&gitlab.yzygs.com/physician/i" +
+      "dl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.api.AnnotationsProto.getDescriptor(),
         });
-    internal_static_data_medical_TMedicalRecordOutpatient_descriptor =
+    internal_static_data_medical_OutPatientSubRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_data_medical_OutPatientSubRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_OutPatientSubRequest_descriptor,
+        new java.lang.String[] { "ThirdId", });
+    internal_static_data_medical_OutPatientSubResponse_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_data_medical_OutPatientSubResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_OutPatientSubResponse_descriptor,
+        new java.lang.String[] { "Patient", });
+    internal_static_data_medical_TMedicalRecordOutpatient_descriptor =
+      getDescriptor().getMessageTypes().get(2);
     internal_static_data_medical_TMedicalRecordOutpatient_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TMedicalRecordOutpatient_descriptor,
         new java.lang.String[] { "Id", "OutpatientNumber", "MedicalDepartmentName", "MedicalDepartmentId", "PatientName", "PatientId", "Sex", "Birthday", "AgeYear", "AgeMonth", "IsAllergic", "DiagnosisDate", "IsFirst", "ReceptionDoctorName", "ReceptionDoctorId", "ReceptionStatus", "Appeal", "MedicalOrganizationCode", "AuxiliaryInspectionItems", "FirstWesternMedicineCode", "FirstWesternMedicineName", "FirstTmcDiseaseCode", "FirstTmcDiseaseName", "FirstTmcSymptomsCode", "FirstTmcSymptomsName", "Evidence", "Method", "ProjectAdviceCode", "ProjectAdviceContent", "ProjectAdviceRemark", "AdviceDepartmentName", "AdviceDepartmentUserName", "AdviceDepartmentDate", "AdviceDepartmentExamineUserName", "AdviceDepartmentExamineDate", "ExecuteDepartmentName", "ExecuteDepartmentExamineUserName", "ExecuteDepartmentExamineDate", "AdviceStatus", "CancelAdviceSignature", "CancelAdviceDate", "ElectronicNumber", "ResponsibleName", "AllergicContent", "MedicalHistory", "PastHistory", "PhysicalExamination", "Observations", "AuxiliaryInspectionResult", "Phone", "CreateTime", "UpdateTime", "OutpatientId", "MedicalOrganizationName", "OutpatientNo", });
     internal_static_data_medical_GetTMedicalRecordOutpatientRequest_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_data_medical_GetTMedicalRecordOutpatientRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetTMedicalRecordOutpatientRequest_descriptor,
         new java.lang.String[] { "Id", "PatientId", });
     internal_static_data_medical_CreateTMedicalRecordOutpatientRequest_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_data_medical_CreateTMedicalRecordOutpatientRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTMedicalRecordOutpatientRequest_descriptor,
         new java.lang.String[] { "OutpatientNumber", "MedicalDepartmentName", "MedicalDepartmentId", "PatientName", "PatientId", "Sex", "Birthday", "AgeYear", "AgeMonth", "IsAllergic", "DiagnosisDate", "IsFirst", "ReceptionDoctorName", "ReceptionDoctorId", "ReceptionStatus", "Appeal", "MedicalOrganizationCode", "AuxiliaryInspectionItems", "FirstWesternMedicineCode", "FirstWesternMedicineName", "FirstTmcDiseaseCode", "FirstTmcDiseaseName", "FirstTmcSymptomsCode", "FirstTmcSymptomsName", "Evidence", "Method", "ProjectAdviceCode", "ProjectAdviceContent", "ProjectAdviceRemark", "AdviceDepartmentName", "AdviceDepartmentUserName", "AdviceDepartmentDate", "AdviceDepartmentExamineUserName", "AdviceDepartmentExamineDate", "ExecuteDepartmentName", "ExecuteDepartmentExamineUserName", "ExecuteDepartmentExamineDate", "AdviceStatus", "CancelAdviceSignature", "CancelAdviceDate", "ElectronicNumber", "ResponsibleName", "AllergicContent", "MedicalHistory", "PastHistory", "PhysicalExamination", "Observations", "AuxiliaryInspectionResult", "Phone", "OutpatientId", "MedicalOrganizationName", "OutpatientNo", });
     internal_static_data_medical_CreateTMedicalRecordOutpatientResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_data_medical_CreateTMedicalRecordOutpatientResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTMedicalRecordOutpatientResponse_descriptor,
         new java.lang.String[] { "Result", });
     internal_static_data_medical_UpdateTMedicalRecordOutpatientRequest_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_data_medical_UpdateTMedicalRecordOutpatientRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTMedicalRecordOutpatientRequest_descriptor,
         new java.lang.String[] { "Id", "OutpatientNumber", "MedicalDepartmentName", "MedicalDepartmentId", "PatientName", "PatientId", "Sex", "Birthday", "AgeYear", "AgeMonth", "IsAllergic", "DiagnosisDate", "IsFirst", "ReceptionDoctorName", "ReceptionDoctorId", "ReceptionStatus", "Appeal", "MedicalOrganizationCode", "AuxiliaryInspectionItems", "FirstWesternMedicineCode", "FirstWesternMedicineName", "FirstTmcDiseaseCode", "FirstTmcDiseaseName", "FirstTmcSymptomsCode", "FirstTmcSymptomsName", "Evidence", "Method", "ProjectAdviceCode", "ProjectAdviceContent", "ProjectAdviceRemark", "AdviceDepartmentName", "AdviceDepartmentUserName", "AdviceDepartmentDate", "AdviceDepartmentExamineUserName", "AdviceDepartmentExamineDate", "ExecuteDepartmentName", "ExecuteDepartmentExamineUserName", "ExecuteDepartmentExamineDate", "AdviceStatus", "CancelAdviceSignature", "CancelAdviceDate", "ElectronicNumber", "ResponsibleName", "AllergicContent", "MedicalHistory", "PastHistory", "PhysicalExamination", "Observations", "AuxiliaryInspectionResult", "Phone", "OutpatientId", "MedicalOrganizationName", "OutpatientNo", });
     internal_static_data_medical_UpdateTMedicalRecordOutpatientResponse_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_UpdateTMedicalRecordOutpatientResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTMedicalRecordOutpatientResponse_descriptor,
         new java.lang.String[] { "Result", });
     internal_static_data_medical_QueryTMedicalRecordOutpatientRequest_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_data_medical_QueryTMedicalRecordOutpatientRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_QueryTMedicalRecordOutpatientRequest_descriptor,
         new java.lang.String[] { "Id", "PatientId", "StartTime", "EndTime", "PageNum", "PageSize", "MedicalOrganizationCode", "MedicalDepartmentId", "ReceptionStatus", "PatientName", "Phone", "DiagnosisStartTime", "DiagnosisEndTime", "OutpatientNo", "OutpatientId", });
     internal_static_data_medical_ListMedicalRecordOutpatientResponse_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_data_medical_ListMedicalRecordOutpatientResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListMedicalRecordOutpatientResponse_descriptor,

@@ -106,13 +106,6 @@
             "required": true,
             "type": "string",
             "format": "int64"
-          },
-          {
-            "name": "userMap[string]",
-            "description": "测试map 后期删除\n\nThis is a request variable of the map type. The query format is \"map_name[key]=value\", e.g. If the map name is Age, the key type is string, and the value type is integer, the query parameter is expressed as Age[\"bob\"]=18",
-            "in": "query",
-            "required": false,
-            "type": "string"
           }
         ],
         "tags": [
@@ -634,6 +627,14 @@
           "type": "integer",
           "format": "int32",
           "title": "更新结果"
+        }
+      }
+    },
+    "medicalUserInfoSubResponse": {
+      "type": "object",
+      "properties": {
+        "userInfo": {
+          "$ref": "#/definitions/medicalTMedicalRecordUserInfo"
         }
       }
     },

@@ -14614,6 +14614,14 @@
 			},
 			"type": "object"
 		},
+		"medicalOutPatientSubResponse": {
+			"properties": {
+				"patient": {
+					"$ref": "#/definitions/medicalTMedicalRecordOutpatient"
+				}
+			},
+			"type": "object"
+		},
 		"medicalQueryTAlgoRecordRequest": {
 			"properties": {
 				"checkId": {
@@ -20980,6 +20988,14 @@
 					"format": "int32",
 					"title": "更新结果",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"medicalUserInfoSubResponse": {
+			"properties": {
+				"userInfo": {
+					"$ref": "#/definitions/medicalTMedicalRecordUserInfo"
 				}
 			},
 			"type": "object"
