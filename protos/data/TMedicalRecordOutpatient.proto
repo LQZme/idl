@@ -38,11 +38,14 @@ service MedicalRecordOutpatientService {
   };
 
   //病历订阅接口
-  rpc subOutpatient (outPatientSubRequest) returns (stream TMedicalRecordOutpatient) {};
+  rpc subOutpatient (OutPatientSubRequest) returns (stream OutPatientSubResponse) {};
 }
 
-message outPatientSubRequest {
+message OutPatientSubRequest {
   string thirdId = 1;
+}
+message OutPatientSubResponse{
+  TMedicalRecordOutpatient patient = 1;
 }
 
 message TMedicalRecordOutpatient {

@@ -37,8 +37,13 @@ service MedicalRecordUserInfoService {
     };
   };
   //患者订阅接口
-  rpc subUserInfo (userInfoSubRequest) returns (stream TMedicalRecordUserInfo) {};
+  rpc subUserInfo (UserInfoSubRequest) returns (stream UserInfoSubResponse) {};
 }
+
+message UserInfoSubResponse{
+  TMedicalRecordUserInfo userInfo = 1;
+}
+
 
 message TMedicalRecordUserInfo {
   //主键
@@ -118,7 +123,7 @@ message GetTMedicalRecordUserInfoRequest {
 
 }
 
-message userInfoSubRequest {
+message UserInfoSubRequest {
   string thirdId = 1;
 }
 
