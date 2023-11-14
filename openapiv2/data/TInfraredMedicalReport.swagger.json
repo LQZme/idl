@@ -244,6 +244,14 @@
                 "clinic_name": {
                   "type": "string",
                   "title": "机构name"
+                },
+                "application_time": {
+                  "type": "string",
+                  "title": "申请时间"
+                },
+                "check_time": {
+                  "type": "string",
+                  "title": "检查时间"
                 }
               },
               "title": "报告主体"
@@ -781,6 +789,14 @@
         "clinic_name": {
           "type": "string",
           "title": "机构name"
+        },
+        "application_time": {
+          "type": "string",
+          "title": "申请时间"
+        },
+        "check_time": {
+          "type": "string",
+          "title": "检查时间"
         }
       },
       "title": "报告主体"

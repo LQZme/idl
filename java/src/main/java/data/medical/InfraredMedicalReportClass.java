@@ -2627,6 +2627,46 @@ public final class InfraredMedicalReportClass {
      */
     com.google.protobuf.ByteString
         getClinicNameBytes();
+
+    /**
+     * <pre>
+     *申请时间
+     * </pre>
+     *
+     * <code>string application_time = 25;</code>
+     * @return The applicationTime.
+     */
+    java.lang.String getApplicationTime();
+    /**
+     * <pre>
+     *申请时间
+     * </pre>
+     *
+     * <code>string application_time = 25;</code>
+     * @return The bytes for applicationTime.
+     */
+    com.google.protobuf.ByteString
+        getApplicationTimeBytes();
+
+    /**
+     * <pre>
+     *检查时间
+     * </pre>
+     *
+     * <code>string check_time = 26;</code>
+     * @return The checkTime.
+     */
+    java.lang.String getCheckTime();
+    /**
+     * <pre>
+     *检查时间
+     * </pre>
+     *
+     * <code>string check_time = 26;</code>
+     * @return The bytes for checkTime.
+     */
+    com.google.protobuf.ByteString
+        getCheckTimeBytes();
   }
   /**
    * <pre>
@@ -2665,6 +2705,8 @@ public final class InfraredMedicalReportClass {
       algConstitution_ = java.util.Collections.emptyList();
       clinicCode_ = "";
       clinicName_ = "";
+      applicationTime_ = "";
+      checkTime_ = "";
     }
 
     @java.lang.Override
@@ -3809,6 +3851,100 @@ public final class InfraredMedicalReportClass {
       }
     }
 
+    public static final int APPLICATION_TIME_FIELD_NUMBER = 25;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object applicationTime_ = "";
+    /**
+     * <pre>
+     *申请时间
+     * </pre>
+     *
+     * <code>string application_time = 25;</code>
+     * @return The applicationTime.
+     */
+    @java.lang.Override
+    public java.lang.String getApplicationTime() {
+      java.lang.Object ref = applicationTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        applicationTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *申请时间
+     * </pre>
+     *
+     * <code>string application_time = 25;</code>
+     * @return The bytes for applicationTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getApplicationTimeBytes() {
+      java.lang.Object ref = applicationTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        applicationTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CHECK_TIME_FIELD_NUMBER = 26;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkTime_ = "";
+    /**
+     * <pre>
+     *检查时间
+     * </pre>
+     *
+     * <code>string check_time = 26;</code>
+     * @return The checkTime.
+     */
+    @java.lang.Override
+    public java.lang.String getCheckTime() {
+      java.lang.Object ref = checkTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *检查时间
+     * </pre>
+     *
+     * <code>string check_time = 26;</code>
+     * @return The bytes for checkTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckTimeBytes() {
+      java.lang.Object ref = checkTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3894,6 +4030,12 @@ public final class InfraredMedicalReportClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 24, clinicName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applicationTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 25, applicationTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 26, checkTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -3989,6 +4131,12 @@ public final class InfraredMedicalReportClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(clinicName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(24, clinicName_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applicationTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(25, applicationTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(26, checkTime_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -4052,6 +4200,10 @@ public final class InfraredMedicalReportClass {
           .equals(other.getClinicCode())) return false;
       if (!getClinicName()
           .equals(other.getClinicName())) return false;
+      if (!getApplicationTime()
+          .equals(other.getApplicationTime())) return false;
+      if (!getCheckTime()
+          .equals(other.getCheckTime())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4133,6 +4285,10 @@ public final class InfraredMedicalReportClass {
       hash = (53 * hash) + getClinicCode().hashCode();
       hash = (37 * hash) + CLINIC_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getClinicName().hashCode();
+      hash = (37 * hash) + APPLICATION_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getApplicationTime().hashCode();
+      hash = (37 * hash) + CHECK_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckTime().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4346,6 +4502,8 @@ public final class InfraredMedicalReportClass {
         status_ = 0L;
         clinicCode_ = "";
         clinicName_ = "";
+        applicationTime_ = "";
+        checkTime_ = "";
         return this;
       }
 
@@ -4508,6 +4666,12 @@ public final class InfraredMedicalReportClass {
         }
         if (((from_bitField0_ & 0x00800000) != 0)) {
           result.clinicName_ = clinicName_;
+        }
+        if (((from_bitField0_ & 0x01000000) != 0)) {
+          result.applicationTime_ = applicationTime_;
+        }
+        if (((from_bitField0_ & 0x02000000) != 0)) {
+          result.checkTime_ = checkTime_;
         }
       }
 
@@ -4856,6 +5020,16 @@ public final class InfraredMedicalReportClass {
           bitField0_ |= 0x00800000;
           onChanged();
         }
+        if (!other.getApplicationTime().isEmpty()) {
+          applicationTime_ = other.applicationTime_;
+          bitField0_ |= 0x01000000;
+          onChanged();
+        }
+        if (!other.getCheckTime().isEmpty()) {
+          checkTime_ = other.checkTime_;
+          bitField0_ |= 0x02000000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5074,6 +5248,16 @@ public final class InfraredMedicalReportClass {
                 bitField0_ |= 0x00800000;
                 break;
               } // case 194
+              case 202: {
+                applicationTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x01000000;
+                break;
+              } // case 202
+              case 210: {
+                checkTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x02000000;
+                break;
+              } // case 210
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -9074,6 +9258,190 @@ public final class InfraredMedicalReportClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object applicationTime_ = "";
+      /**
+       * <pre>
+       *申请时间
+       * </pre>
+       *
+       * <code>string application_time = 25;</code>
+       * @return The applicationTime.
+       */
+      public java.lang.String getApplicationTime() {
+        java.lang.Object ref = applicationTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          applicationTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *申请时间
+       * </pre>
+       *
+       * <code>string application_time = 25;</code>
+       * @return The bytes for applicationTime.
+       */
+      public com.google.protobuf.ByteString
+          getApplicationTimeBytes() {
+        java.lang.Object ref = applicationTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          applicationTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *申请时间
+       * </pre>
+       *
+       * <code>string application_time = 25;</code>
+       * @param value The applicationTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setApplicationTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        applicationTime_ = value;
+        bitField0_ |= 0x01000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *申请时间
+       * </pre>
+       *
+       * <code>string application_time = 25;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearApplicationTime() {
+        applicationTime_ = getDefaultInstance().getApplicationTime();
+        bitField0_ = (bitField0_ & ~0x01000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *申请时间
+       * </pre>
+       *
+       * <code>string application_time = 25;</code>
+       * @param value The bytes for applicationTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setApplicationTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        applicationTime_ = value;
+        bitField0_ |= 0x01000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object checkTime_ = "";
+      /**
+       * <pre>
+       *检查时间
+       * </pre>
+       *
+       * <code>string check_time = 26;</code>
+       * @return The checkTime.
+       */
+      public java.lang.String getCheckTime() {
+        java.lang.Object ref = checkTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查时间
+       * </pre>
+       *
+       * <code>string check_time = 26;</code>
+       * @return The bytes for checkTime.
+       */
+      public com.google.protobuf.ByteString
+          getCheckTimeBytes() {
+        java.lang.Object ref = checkTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查时间
+       * </pre>
+       *
+       * <code>string check_time = 26;</code>
+       * @param value The checkTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkTime_ = value;
+        bitField0_ |= 0x02000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查时间
+       * </pre>
+       *
+       * <code>string check_time = 26;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckTime() {
+        checkTime_ = getDefaultInstance().getCheckTime();
+        bitField0_ = (bitField0_ & ~0x02000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查时间
+       * </pre>
+       *
+       * <code>string check_time = 26;</code>
+       * @param value The bytes for checkTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkTime_ = value;
+        bitField0_ |= 0x02000000;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -10317,7 +10685,7 @@ public final class InfraredMedicalReportClass {
       "a.medical.InfraredMedicalReport\0221\n\014check" +
       "_record\030\002 \001(\0132\033.data.medical.CheckRecord" +
       "Vo\0227\n\ncheck_info\030\003 \003(\0132#.data.medical.In" +
-      "fraredCheckResponse\"\320\006\n\025InfraredMedicalR" +
+      "fraredCheckResponse\"\376\006\n\025InfraredMedicalR" +
       "eport\022\n\n\002id\030\001 \001(\003\022\021\n\treport_id\030\002 \001(\t\022\020\n\010" +
       "check_id\030\003 \001(\t\022\023\n\013report_time\030\004 \001(\t\022\021\n\td" +
       "octor_id\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001(\t\022\030\n\020l" +
@@ -10338,21 +10706,23 @@ public final class InfraredMedicalReportClass {
       "red_v2_algorithm.Constitution\022=\n\020alg_con" +
       "stitution\030\025 \003(\0132#.infrared_v2_algorithm." +
       "Constitution\022\016\n\006status\030\026 \001(\003\022\023\n\013clinic_c" +
-      "ode\030\027 \001(\t\022\023\n\013clinic_name\030\030 \001(\t\"K\n\010Syndro" +
-      "me\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013perfor" +
-      "mance\030\003 \001(\t\022\016\n\006notice\030\004 \001(\t2\216\003\n\034Infrared" +
-      "MedicalReportService\022j\n\003Get\022\030.data.medic" +
-      "al.GetRequest\032\031.data.medical.GetResponse" +
-      "\".\202\323\344\223\002(\022&/v1/infrared/medical/report/{c" +
-      "heck_id}\022z\n\006Create\022#.data.medical.Infrar" +
-      "edMedicalReport\032#.data.medical.InfraredM" +
-      "edicalReport\"&\202\323\344\223\002 \"\033/v1/infrared/medic" +
-      "al/report:\001*\022\205\001\n\006Update\022#.data.medical.I" +
-      "nfraredMedicalReport\032#.data.medical.Infr" +
-      "aredMedicalReport\"1\202\323\344\223\002+\"&/v1/infrared/" +
-      "medical/report/{check_id}:\001*BR\n\014data.med" +
-      "icalB\032InfraredMedicalReportClassZ&gitlab" +
-      ".yzygs.com/physician/idl/go/datab\006proto3"
+      "ode\030\027 \001(\t\022\023\n\013clinic_name\030\030 \001(\t\022\030\n\020applic" +
+      "ation_time\030\031 \001(\t\022\022\n\ncheck_time\030\032 \001(\t\"K\n\010" +
+      "Syndrome\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013" +
+      "performance\030\003 \001(\t\022\016\n\006notice\030\004 \001(\t2\216\003\n\034In" +
+      "fraredMedicalReportService\022j\n\003Get\022\030.data" +
+      ".medical.GetRequest\032\031.data.medical.GetRe" +
+      "sponse\".\202\323\344\223\002(\022&/v1/infrared/medical/rep" +
+      "ort/{check_id}\022z\n\006Create\022#.data.medical." +
+      "InfraredMedicalReport\032#.data.medical.Inf" +
+      "raredMedicalReport\"&\202\323\344\223\002 \"\033/v1/infrared" +
+      "/medical/report:\001*\022\205\001\n\006Update\022#.data.med" +
+      "ical.InfraredMedicalReport\032#.data.medica" +
+      "l.InfraredMedicalReport\"1\202\323\344\223\002+\"&/v1/inf" +
+      "rared/medical/report/{check_id}:\001*BR\n\014da" +
+      "ta.medicalB\032InfraredMedicalReportClassZ&" +
+      "gitlab.yzygs.com/physician/idl/go/datab\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10379,7 +10749,7 @@ public final class InfraredMedicalReportClass {
     internal_static_data_medical_InfraredMedicalReport_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_InfraredMedicalReport_descriptor,
-        new java.lang.String[] { "Id", "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", "ClinicCode", "ClinicName", });
+        new java.lang.String[] { "Id", "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", "ClinicCode", "ClinicName", "ApplicationTime", "CheckTime", });
     internal_static_data_medical_Syndrome_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_data_medical_Syndrome_fieldAccessorTable = new
