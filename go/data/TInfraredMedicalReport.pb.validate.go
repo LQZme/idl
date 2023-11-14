@@ -681,6 +681,14 @@ func (m *InfraredMedicalReport) validate(all bool) error {
 
 	// no validation rules for Status
 
+	// no validation rules for ClinicCode
+
+	// no validation rules for ClinicName
+
+	// no validation rules for ApplicationTime
+
+	// no validation rules for CheckTime
+
 	if len(errors) > 0 {
 		return InfraredMedicalReportMultiError(errors)
 	}

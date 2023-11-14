@@ -75,7 +75,10 @@ message InfraredMedicalReport{
   repeated infrared_v2_algorithm.Constitution alg_constitution = 21;//ai体质信息集合，不支持修改
   // 报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）
   int64 status = 22;
-
+  string clinic_code = 23;//机构code
+  string clinic_name = 24;//机构name
+  string application_time = 25;//申请时间
+  string check_time = 26;//检查时间
 }
 
 message Syndrome {

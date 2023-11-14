@@ -236,6 +236,22 @@
                   "type": "string",
                   "format": "int64",
                   "title": "报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）"
+                },
+                "clinic_code": {
+                  "type": "string",
+                  "title": "机构code"
+                },
+                "clinic_name": {
+                  "type": "string",
+                  "title": "机构name"
+                },
+                "application_time": {
+                  "type": "string",
+                  "title": "申请时间"
+                },
+                "check_time": {
+                  "type": "string",
+                  "title": "检查时间"
                 }
               },
               "title": "报告主体"
@@ -765,6 +781,22 @@
           "type": "string",
           "format": "int64",
           "title": "报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）"
+        },
+        "clinic_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "clinic_name": {
+          "type": "string",
+          "title": "机构name"
+        },
+        "application_time": {
+          "type": "string",
+          "title": "申请时间"
+        },
+        "check_time": {
+          "type": "string",
+          "title": "检查时间"
         }
       },
       "title": "报告主体"
