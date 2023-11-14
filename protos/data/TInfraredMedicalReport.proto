@@ -77,6 +77,8 @@ message InfraredMedicalReport{
   int64 status = 22;
   string clinic_code = 23;//机构code
   string clinic_name = 24;//机构name
+  string application_time = 25;//申请时间
+  string check_time = 26;//检查时间
 }
 
 message Syndrome {
