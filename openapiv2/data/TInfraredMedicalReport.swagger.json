@@ -252,6 +252,14 @@
                 "check_time": {
                   "type": "string",
                   "title": "检查时间"
+                },
+                "sub_health_list": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "$ref": "#/definitions/western_algorithmSubHealthListItem"
+                  },
+                  "title": "亚健康数据"
                 }
               },
               "title": "报告主体"
@@ -797,6 +805,14 @@
         "check_time": {
           "type": "string",
           "title": "检查时间"
+        },
+        "sub_health_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/western_algorithmSubHealthListItem"
+          },
+          "title": "亚健康数据"
         }
       },
       "title": "报告主体"
@@ -885,6 +901,34 @@
         }
       },
       "title": "阳性结果集合"
+    },
+    "western_algorithmSubHealthListItem": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "level": {
+          "type": "string",
+          "title": "温度高低"
+        },
+        "score": {
+          "type": "number",
+          "format": "double",
+          "title": "综合计算值"
+        },
+        "explain": {
+          "type": "string",
+          "title": "疾病解释"
+        },
+        "order": {
+          "type": "string",
+          "format": "int64",
+          "title": "排序字段"
+        }
+      },
+      "title": "亚健康状态集合"
     }
   }
 }
