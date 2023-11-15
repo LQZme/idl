@@ -2667,6 +2667,50 @@ public final class InfraredMedicalReportClass {
      */
     com.google.protobuf.ByteString
         getCheckTimeBytes();
+
+    /**
+     * <pre>
+     *亚健康数据
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+     */
+    java.util.List<western_algorithm.WesternAlgorithmClass.SubHealthListItem> 
+        getSubHealthListList();
+    /**
+     * <pre>
+     *亚健康数据
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+     */
+    western_algorithm.WesternAlgorithmClass.SubHealthListItem getSubHealthList(int index);
+    /**
+     * <pre>
+     *亚健康数据
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+     */
+    int getSubHealthListCount();
+    /**
+     * <pre>
+     *亚健康数据
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+     */
+    java.util.List<? extends western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder> 
+        getSubHealthListOrBuilderList();
+    /**
+     * <pre>
+     *亚健康数据
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+     */
+    western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder getSubHealthListOrBuilder(
+        int index);
   }
   /**
    * <pre>
@@ -2707,6 +2751,7 @@ public final class InfraredMedicalReportClass {
       clinicName_ = "";
       applicationTime_ = "";
       checkTime_ = "";
+      subHealthList_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -3945,6 +3990,67 @@ public final class InfraredMedicalReportClass {
       }
     }
 
+    public static final int SUB_HEALTH_LIST_FIELD_NUMBER = 27;
+    @SuppressWarnings("serial")
+    private java.util.List<western_algorithm.WesternAlgorithmClass.SubHealthListItem> subHealthList_;
+    /**
+     * <pre>
+     *亚健康数据
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+     */
+    @java.lang.Override
+    public java.util.List<western_algorithm.WesternAlgorithmClass.SubHealthListItem> getSubHealthListList() {
+      return subHealthList_;
+    }
+    /**
+     * <pre>
+     *亚健康数据
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder> 
+        getSubHealthListOrBuilderList() {
+      return subHealthList_;
+    }
+    /**
+     * <pre>
+     *亚健康数据
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+     */
+    @java.lang.Override
+    public int getSubHealthListCount() {
+      return subHealthList_.size();
+    }
+    /**
+     * <pre>
+     *亚健康数据
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+     */
+    @java.lang.Override
+    public western_algorithm.WesternAlgorithmClass.SubHealthListItem getSubHealthList(int index) {
+      return subHealthList_.get(index);
+    }
+    /**
+     * <pre>
+     *亚健康数据
+     * </pre>
+     *
+     * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+     */
+    @java.lang.Override
+    public western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder getSubHealthListOrBuilder(
+        int index) {
+      return subHealthList_.get(index);
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -4036,6 +4142,9 @@ public final class InfraredMedicalReportClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 26, checkTime_);
+      }
+      for (int i = 0; i < subHealthList_.size(); i++) {
+        output.writeMessage(27, subHealthList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -4137,6 +4246,10 @@ public final class InfraredMedicalReportClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(26, checkTime_);
       }
+      for (int i = 0; i < subHealthList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(27, subHealthList_.get(i));
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -4204,6 +4317,8 @@ public final class InfraredMedicalReportClass {
           .equals(other.getApplicationTime())) return false;
       if (!getCheckTime()
           .equals(other.getCheckTime())) return false;
+      if (!getSubHealthListList()
+          .equals(other.getSubHealthListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4289,6 +4404,10 @@ public final class InfraredMedicalReportClass {
       hash = (53 * hash) + getApplicationTime().hashCode();
       hash = (37 * hash) + CHECK_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getCheckTime().hashCode();
+      if (getSubHealthListCount() > 0) {
+        hash = (37 * hash) + SUB_HEALTH_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getSubHealthListList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4504,6 +4623,13 @@ public final class InfraredMedicalReportClass {
         clinicName_ = "";
         applicationTime_ = "";
         checkTime_ = "";
+        if (subHealthListBuilder_ == null) {
+          subHealthList_ = java.util.Collections.emptyList();
+        } else {
+          subHealthList_ = null;
+          subHealthListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x04000000);
         return this;
       }
 
@@ -4617,6 +4743,15 @@ public final class InfraredMedicalReportClass {
           result.algConstitution_ = algConstitution_;
         } else {
           result.algConstitution_ = algConstitutionBuilder_.build();
+        }
+        if (subHealthListBuilder_ == null) {
+          if (((bitField0_ & 0x04000000) != 0)) {
+            subHealthList_ = java.util.Collections.unmodifiableList(subHealthList_);
+            bitField0_ = (bitField0_ & ~0x04000000);
+          }
+          result.subHealthList_ = subHealthList_;
+        } else {
+          result.subHealthList_ = subHealthListBuilder_.build();
         }
       }
 
@@ -5030,6 +5165,32 @@ public final class InfraredMedicalReportClass {
           bitField0_ |= 0x02000000;
           onChanged();
         }
+        if (subHealthListBuilder_ == null) {
+          if (!other.subHealthList_.isEmpty()) {
+            if (subHealthList_.isEmpty()) {
+              subHealthList_ = other.subHealthList_;
+              bitField0_ = (bitField0_ & ~0x04000000);
+            } else {
+              ensureSubHealthListIsMutable();
+              subHealthList_.addAll(other.subHealthList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.subHealthList_.isEmpty()) {
+            if (subHealthListBuilder_.isEmpty()) {
+              subHealthListBuilder_.dispose();
+              subHealthListBuilder_ = null;
+              subHealthList_ = other.subHealthList_;
+              bitField0_ = (bitField0_ & ~0x04000000);
+              subHealthListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getSubHealthListFieldBuilder() : null;
+            } else {
+              subHealthListBuilder_.addAllMessages(other.subHealthList_);
+            }
+          }
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5258,6 +5419,19 @@ public final class InfraredMedicalReportClass {
                 bitField0_ |= 0x02000000;
                 break;
               } // case 210
+              case 218: {
+                western_algorithm.WesternAlgorithmClass.SubHealthListItem m =
+                    input.readMessage(
+                        western_algorithm.WesternAlgorithmClass.SubHealthListItem.parser(),
+                        extensionRegistry);
+                if (subHealthListBuilder_ == null) {
+                  ensureSubHealthListIsMutable();
+                  subHealthList_.add(m);
+                } else {
+                  subHealthListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 218
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -9442,6 +9616,318 @@ public final class InfraredMedicalReportClass {
         onChanged();
         return this;
       }
+
+      private java.util.List<western_algorithm.WesternAlgorithmClass.SubHealthListItem> subHealthList_ =
+        java.util.Collections.emptyList();
+      private void ensureSubHealthListIsMutable() {
+        if (!((bitField0_ & 0x04000000) != 0)) {
+          subHealthList_ = new java.util.ArrayList<western_algorithm.WesternAlgorithmClass.SubHealthListItem>(subHealthList_);
+          bitField0_ |= 0x04000000;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          western_algorithm.WesternAlgorithmClass.SubHealthListItem, western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder, western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder> subHealthListBuilder_;
+
+      /**
+       * <pre>
+       *亚健康数据
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+       */
+      public java.util.List<western_algorithm.WesternAlgorithmClass.SubHealthListItem> getSubHealthListList() {
+        if (subHealthListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(subHealthList_);
+        } else {
+          return subHealthListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       *亚健康数据
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+       */
+      public int getSubHealthListCount() {
+        if (subHealthListBuilder_ == null) {
+          return subHealthList_.size();
+        } else {
+          return subHealthListBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *亚健康数据
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+       */
+      public western_algorithm.WesternAlgorithmClass.SubHealthListItem getSubHealthList(int index) {
+        if (subHealthListBuilder_ == null) {
+          return subHealthList_.get(index);
+        } else {
+          return subHealthListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *亚健康数据
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+       */
+      public Builder setSubHealthList(
+          int index, western_algorithm.WesternAlgorithmClass.SubHealthListItem value) {
+        if (subHealthListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureSubHealthListIsMutable();
+          subHealthList_.set(index, value);
+          onChanged();
+        } else {
+          subHealthListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *亚健康数据
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+       */
+      public Builder setSubHealthList(
+          int index, western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder builderForValue) {
+        if (subHealthListBuilder_ == null) {
+          ensureSubHealthListIsMutable();
+          subHealthList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          subHealthListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *亚健康数据
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+       */
+      public Builder addSubHealthList(western_algorithm.WesternAlgorithmClass.SubHealthListItem value) {
+        if (subHealthListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureSubHealthListIsMutable();
+          subHealthList_.add(value);
+          onChanged();
+        } else {
+          subHealthListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *亚健康数据
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+       */
+      public Builder addSubHealthList(
+          int index, western_algorithm.WesternAlgorithmClass.SubHealthListItem value) {
+        if (subHealthListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureSubHealthListIsMutable();
+          subHealthList_.add(index, value);
+          onChanged();
+        } else {
+          subHealthListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *亚健康数据
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+       */
+      public Builder addSubHealthList(
+          western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder builderForValue) {
+        if (subHealthListBuilder_ == null) {
+          ensureSubHealthListIsMutable();
+          subHealthList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          subHealthListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *亚健康数据
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+       */
+      public Builder addSubHealthList(
+          int index, western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder builderForValue) {
+        if (subHealthListBuilder_ == null) {
+          ensureSubHealthListIsMutable();
+          subHealthList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          subHealthListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *亚健康数据
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+       */
+      public Builder addAllSubHealthList(
+          java.lang.Iterable<? extends western_algorithm.WesternAlgorithmClass.SubHealthListItem> values) {
+        if (subHealthListBuilder_ == null) {
+          ensureSubHealthListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, subHealthList_);
+          onChanged();
+        } else {
+          subHealthListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *亚健康数据
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+       */
+      public Builder clearSubHealthList() {
+        if (subHealthListBuilder_ == null) {
+          subHealthList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x04000000);
+          onChanged();
+        } else {
+          subHealthListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *亚健康数据
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+       */
+      public Builder removeSubHealthList(int index) {
+        if (subHealthListBuilder_ == null) {
+          ensureSubHealthListIsMutable();
+          subHealthList_.remove(index);
+          onChanged();
+        } else {
+          subHealthListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *亚健康数据
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+       */
+      public western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder getSubHealthListBuilder(
+          int index) {
+        return getSubHealthListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *亚健康数据
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+       */
+      public western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder getSubHealthListOrBuilder(
+          int index) {
+        if (subHealthListBuilder_ == null) {
+          return subHealthList_.get(index);  } else {
+          return subHealthListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       *亚健康数据
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+       */
+      public java.util.List<? extends western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder> 
+           getSubHealthListOrBuilderList() {
+        if (subHealthListBuilder_ != null) {
+          return subHealthListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(subHealthList_);
+        }
+      }
+      /**
+       * <pre>
+       *亚健康数据
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+       */
+      public western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder addSubHealthListBuilder() {
+        return getSubHealthListFieldBuilder().addBuilder(
+            western_algorithm.WesternAlgorithmClass.SubHealthListItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *亚健康数据
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+       */
+      public western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder addSubHealthListBuilder(
+          int index) {
+        return getSubHealthListFieldBuilder().addBuilder(
+            index, western_algorithm.WesternAlgorithmClass.SubHealthListItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *亚健康数据
+       * </pre>
+       *
+       * <code>repeated .western_algorithm.SubHealthListItem sub_health_list = 27;</code>
+       */
+      public java.util.List<western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder> 
+           getSubHealthListBuilderList() {
+        return getSubHealthListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          western_algorithm.WesternAlgorithmClass.SubHealthListItem, western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder, western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder> 
+          getSubHealthListFieldBuilder() {
+        if (subHealthListBuilder_ == null) {
+          subHealthListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              western_algorithm.WesternAlgorithmClass.SubHealthListItem, western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder, western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder>(
+                  subHealthList_,
+                  ((bitField0_ & 0x04000000) != 0),
+                  getParentForChildren(),
+                  isClean());
+          subHealthList_ = null;
+        }
+        return subHealthListBuilder_;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -10685,7 +11171,7 @@ public final class InfraredMedicalReportClass {
       "a.medical.InfraredMedicalReport\0221\n\014check" +
       "_record\030\002 \001(\0132\033.data.medical.CheckRecord" +
       "Vo\0227\n\ncheck_info\030\003 \003(\0132#.data.medical.In" +
-      "fraredCheckResponse\"\376\006\n\025InfraredMedicalR" +
+      "fraredCheckResponse\"\275\007\n\025InfraredMedicalR" +
       "eport\022\n\n\002id\030\001 \001(\003\022\021\n\treport_id\030\002 \001(\t\022\020\n\010" +
       "check_id\030\003 \001(\t\022\023\n\013report_time\030\004 \001(\t\022\021\n\td" +
       "octor_id\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001(\t\022\030\n\020l" +
@@ -10707,22 +11193,23 @@ public final class InfraredMedicalReportClass {
       "stitution\030\025 \003(\0132#.infrared_v2_algorithm." +
       "Constitution\022\016\n\006status\030\026 \001(\003\022\023\n\013clinic_c" +
       "ode\030\027 \001(\t\022\023\n\013clinic_name\030\030 \001(\t\022\030\n\020applic" +
-      "ation_time\030\031 \001(\t\022\022\n\ncheck_time\030\032 \001(\t\"K\n\010" +
-      "Syndrome\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013" +
-      "performance\030\003 \001(\t\022\016\n\006notice\030\004 \001(\t2\216\003\n\034In" +
-      "fraredMedicalReportService\022j\n\003Get\022\030.data" +
-      ".medical.GetRequest\032\031.data.medical.GetRe" +
-      "sponse\".\202\323\344\223\002(\022&/v1/infrared/medical/rep" +
-      "ort/{check_id}\022z\n\006Create\022#.data.medical." +
-      "InfraredMedicalReport\032#.data.medical.Inf" +
-      "raredMedicalReport\"&\202\323\344\223\002 \"\033/v1/infrared" +
-      "/medical/report:\001*\022\205\001\n\006Update\022#.data.med" +
-      "ical.InfraredMedicalReport\032#.data.medica" +
-      "l.InfraredMedicalReport\"1\202\323\344\223\002+\"&/v1/inf" +
-      "rared/medical/report/{check_id}:\001*BR\n\014da" +
-      "ta.medicalB\032InfraredMedicalReportClassZ&" +
-      "gitlab.yzygs.com/physician/idl/go/datab\006" +
-      "proto3"
+      "ation_time\030\031 \001(\t\022\022\n\ncheck_time\030\032 \001(\t\022=\n\017" +
+      "sub_health_list\030\033 \003(\0132$.western_algorith" +
+      "m.SubHealthListItem\"K\n\010Syndrome\022\014\n\004name\030" +
+      "\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013performance\030\003 \001(\t" +
+      "\022\016\n\006notice\030\004 \001(\t2\216\003\n\034InfraredMedicalRepo" +
+      "rtService\022j\n\003Get\022\030.data.medical.GetReque" +
+      "st\032\031.data.medical.GetResponse\".\202\323\344\223\002(\022&/" +
+      "v1/infrared/medical/report/{check_id}\022z\n" +
+      "\006Create\022#.data.medical.InfraredMedicalRe" +
+      "port\032#.data.medical.InfraredMedicalRepor" +
+      "t\"&\202\323\344\223\002 \"\033/v1/infrared/medical/report:\001" +
+      "*\022\205\001\n\006Update\022#.data.medical.InfraredMedi" +
+      "calReport\032#.data.medical.InfraredMedical" +
+      "Report\"1\202\323\344\223\002+\"&/v1/infrared/medical/rep" +
+      "ort/{check_id}:\001*BR\n\014data.medicalB\032Infra" +
+      "redMedicalReportClassZ&gitlab.yzygs.com/" +
+      "physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10749,7 +11236,7 @@ public final class InfraredMedicalReportClass {
     internal_static_data_medical_InfraredMedicalReport_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_InfraredMedicalReport_descriptor,
-        new java.lang.String[] { "Id", "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", "ClinicCode", "ClinicName", "ApplicationTime", "CheckTime", });
+        new java.lang.String[] { "Id", "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", "ClinicCode", "ClinicName", "ApplicationTime", "CheckTime", "SubHealthList", });
     internal_static_data_medical_Syndrome_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_data_medical_Syndrome_fieldAccessorTable = new

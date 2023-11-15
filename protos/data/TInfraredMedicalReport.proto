@@ -79,6 +79,8 @@ message InfraredMedicalReport{
   string clinic_name = 24;//机构name
   string application_time = 25;//申请时间
   string check_time = 26;//检查时间
+
+  repeated western_algorithm.SubHealthListItem sub_health_list = 27;//亚健康数据
 }
 
 message Syndrome {
