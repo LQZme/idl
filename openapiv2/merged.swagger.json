@@ -1677,6 +1677,70 @@
 				]
 			}
 		},
+		"/v1/external_treatment": {
+			"post": {
+				"operationId": "ExternalTreatmentPlanService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"ExternalTreatmentPlanService"
+				]
+			},
+			"put": {
+				"operationId": "ExternalTreatmentPlanService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
+				"tags": [
+					"ExternalTreatmentPlanService"
+				]
+			}
+		},
 		"/v1/external_treatment_execution_plan": {
 			"get": {
 				"operationId": "ExternalTreatmentExecutionPlanService_List",

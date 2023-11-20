@@ -22,7 +22,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/external_treatment_plan": {
+    "/v1/external_treatment": {
       "post": {
         "summary": "创建",
         "operationId": "ExternalTreatmentPlanService_Create",
