@@ -36,9 +36,14 @@ service MedicalRecordUserInfoService {
       body: "*"
     };
   };
-  //订阅测试接口(后期删除)
-  rpc subUserInfo (stream weiRequest) returns (stream UpdateTMedicalRecordUserInfoResponse) {};
+  //患者订阅接口
+  rpc subUserInfo (UserInfoSubRequest) returns (stream UserInfoSubResponse) {};
 }
+
+message UserInfoSubResponse{
+  TMedicalRecordUserInfo userInfo = 1;
+}
+
 
 message TMedicalRecordUserInfo {
   //主键
@@ -115,14 +120,11 @@ message TMedicalRecordUserInfo {
 message GetTMedicalRecordUserInfoRequest {
   //主键id
   int64 id = 1;
-  //测试map 后期删除
-  map<string,string> userMap = 2;
+
 }
 
-//没用 测试request后期删除
-message weiRequest {
-  int64 id = 1;
-  map<string,string> userWeiMap = 2;
+message UserInfoSubRequest {
+  string thirdId = 1;
 }
 
 message CreateTMedicalRecordUserInfoRequest {

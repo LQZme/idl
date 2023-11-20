@@ -36,6 +36,16 @@ service MedicalRecordOutpatientService {
       body: "*"
     };
   };
+
+  //病历订阅接口
+  rpc subOutpatient (OutPatientSubRequest) returns (stream OutPatientSubResponse) {};
+}
+
+message OutPatientSubRequest {
+  string thirdId = 1;
+}
+message OutPatientSubResponse{
+  TMedicalRecordOutpatient patient = 1;
 }
 
 message TMedicalRecordOutpatient {

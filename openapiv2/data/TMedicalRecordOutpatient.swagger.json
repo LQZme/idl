@@ -396,6 +396,14 @@
         }
       }
     },
+    "medicalOutPatientSubResponse": {
+      "type": "object",
+      "properties": {
+        "patient": {
+          "$ref": "#/definitions/medicalTMedicalRecordOutpatient"
+        }
+      }
+    },
     "medicalQueryTMedicalRecordOutpatientRequest": {
       "type": "object",
       "properties": {

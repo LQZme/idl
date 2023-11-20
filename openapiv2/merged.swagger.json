@@ -14614,6 +14614,14 @@
 			},
 			"type": "object"
 		},
+		"medicalOutPatientSubResponse": {
+			"properties": {
+				"patient": {
+					"$ref": "#/definitions/medicalTMedicalRecordOutpatient"
+				}
+			},
+			"type": "object"
+		},
 		"medicalQueryTAlgoRecordRequest": {
 			"properties": {
 				"checkId": {
@@ -20984,6 +20992,14 @@
 			},
 			"type": "object"
 		},
+		"medicalUserInfoSubResponse": {
+			"properties": {
+				"userInfo": {
+					"$ref": "#/definitions/medicalTMedicalRecordUserInfo"
+				}
+			},
+			"type": "object"
+		},
 		"medical_recordGetMedicalRecordListResponse": {
 			"properties": {
 				"items": {
@@ -22895,6 +22911,34 @@
 				}
 			},
 			"title": "阳性结果集合",
+			"type": "object"
+		},
+		"western_algorithmSubHealthListItem": {
+			"properties": {
+				"explain": {
+					"title": "疾病解释",
+					"type": "string"
+				},
+				"level": {
+					"title": "温度高低",
+					"type": "string"
+				},
+				"name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"order": {
+					"format": "int64",
+					"title": "排序字段",
+					"type": "string"
+				},
+				"score": {
+					"format": "double",
+					"title": "综合计算值",
+					"type": "number"
+				}
+			},
+			"title": "亚健康状态集合",
 			"type": "object"
 		},
 		"zeus_userDepartment": {
