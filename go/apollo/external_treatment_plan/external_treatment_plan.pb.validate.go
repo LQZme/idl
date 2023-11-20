@@ -1583,6 +1583,326 @@ var _ interface {
 	ErrorName() string
 } = ExternalTreatValidationError{}
 
+// Validate checks the field values on ExternalTreatmentPlan with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ExternalTreatmentPlan) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ExternalTreatmentPlan with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ExternalTreatmentPlanMultiError, or nil if none found.
+func (m *ExternalTreatmentPlan) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ExternalTreatmentPlan) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Code
+
+	// no validation rules for Name
+
+	// no validation rules for Desc
+
+	// no validation rules for DiseaseCode
+
+	// no validation rules for Disease
+
+	// no validation rules for DialecticalClassification
+
+	// no validation rules for DialecticalClassificationCode
+
+	// no validation rules for MainAcupoint
+
+	// no validation rules for MatchingAcupoint
+
+	// no validation rules for Physique
+
+	// no validation rules for Syndrome
+
+	// no validation rules for TotalDuration
+
+	// no validation rules for ClassicOriginal
+
+	// no validation rules for Type
+
+	// no validation rules for Creator
+
+	// no validation rules for CreateTime
+
+	// no validation rules for Status
+
+	// no validation rules for Pictures
+
+	// no validation rules for Remark
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for Attribute
+
+	// no validation rules for TherapeuticMethod
+
+	// no validation rules for Updater
+
+	// no validation rules for UpdateTime
+
+	for idx, item := range m.GetMassageSteps() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ExternalTreatmentPlanValidationError{
+						field:  fmt.Sprintf("MassageSteps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ExternalTreatmentPlanValidationError{
+						field:  fmt.Sprintf("MassageSteps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ExternalTreatmentPlanValidationError{
+					field:  fmt.Sprintf("MassageSteps[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetPotSteps() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ExternalTreatmentPlanValidationError{
+						field:  fmt.Sprintf("PotSteps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ExternalTreatmentPlanValidationError{
+						field:  fmt.Sprintf("PotSteps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ExternalTreatmentPlanValidationError{
+					field:  fmt.Sprintf("PotSteps[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetMoxibustionSteps() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ExternalTreatmentPlanValidationError{
+						field:  fmt.Sprintf("MoxibustionSteps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ExternalTreatmentPlanValidationError{
+						field:  fmt.Sprintf("MoxibustionSteps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ExternalTreatmentPlanValidationError{
+					field:  fmt.Sprintf("MoxibustionSteps[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetPhysicalSteps() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ExternalTreatmentPlanValidationError{
+						field:  fmt.Sprintf("PhysicalSteps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ExternalTreatmentPlanValidationError{
+						field:  fmt.Sprintf("PhysicalSteps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ExternalTreatmentPlanValidationError{
+					field:  fmt.Sprintf("PhysicalSteps[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetPatSteps() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ExternalTreatmentPlanValidationError{
+						field:  fmt.Sprintf("PatSteps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ExternalTreatmentPlanValidationError{
+						field:  fmt.Sprintf("PatSteps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ExternalTreatmentPlanValidationError{
+					field:  fmt.Sprintf("PatSteps[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return ExternalTreatmentPlanMultiError(errors)
+	}
+
+	return nil
+}
+
+// ExternalTreatmentPlanMultiError is an error wrapping multiple validation
+// errors returned by ExternalTreatmentPlan.ValidateAll() if the designated
+// constraints aren't met.
+type ExternalTreatmentPlanMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ExternalTreatmentPlanMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ExternalTreatmentPlanMultiError) AllErrors() []error { return m }
+
+// ExternalTreatmentPlanValidationError is the validation error returned by
+// ExternalTreatmentPlan.Validate if the designated constraints aren't met.
+type ExternalTreatmentPlanValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ExternalTreatmentPlanValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ExternalTreatmentPlanValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ExternalTreatmentPlanValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ExternalTreatmentPlanValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ExternalTreatmentPlanValidationError) ErrorName() string {
+	return "ExternalTreatmentPlanValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ExternalTreatmentPlanValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sExternalTreatmentPlan.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ExternalTreatmentPlanValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ExternalTreatmentPlanValidationError{}
+
 // Validate checks the field values on MassageStep with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
