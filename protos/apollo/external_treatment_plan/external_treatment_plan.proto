@@ -44,7 +44,20 @@ service ExternalTreatmentPlanService {
       body: "*"
     };
   };
-
+  // 创建
+  rpc Create(ExternalTreatmentPlan) returns(ExternalTreatmentPlan) {
+    option (google.api.http) = {
+      post: "/v1/external_treatment_plan"
+      body: "*"
+    };
+  };
+  // 更新
+  rpc Update(ExternalTreatmentPlan) returns(ExternalTreatmentPlan) {
+    option (google.api.http) = {
+      put: "/v1/external_treatment_plan"
+      body: "*"
+    };
+  };
 }
 
 // 外治方案配置
@@ -182,6 +195,38 @@ message ExternalTreat {
   string therapeutic_method = 22; // 治法
   string updater = 25; // 更新人
   string update_time = 26; // 更新时间
+}
+
+message ExternalTreatmentPlan {
+  string code = 2; // 编码
+  string name = 3; // 项目名称
+  string desc = 4; // 项目介绍(方法)
+  string disease_code = 23; // 病症编码
+  string disease = 13; // 病名
+  string dialectical_classification = 14; // 辩证分型
+  string dialectical_classification_code = 24; // 辩证分型编码
+  string main_acupoint = 15; // 主穴
+  string matching_acupoint = 16; // 配穴
+  string physique = 17; // 体质
+  string syndrome = 18; // 证候
+  int64 total_duration = 6; // 总时长（分钟）
+  string classic_original = 7; // 经典原文
+  int64 type = 8; // 项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义
+  string creator = 9; // 创建人
+  string create_time = 10; // 创建时间
+  int64 status = 11; // 状态， 1启用 -1停用
+  string pictures = 12; // 配图
+  string remark = 19; // 备注
+  string mechanism_code = 20; // 机构code
+  int64 attribute = 21; // 项目属性， 1官方 2机构自定义 3知识库
+  string therapeutic_method = 22; // 治法
+  string updater = 25; // 更新人
+  string update_time = 26; // 更新时间
+  repeated MassageStepRequest massage_steps = 27; // 古法经络按摩操作列表
+  repeated PotStepRequest pot_steps = 28; // 纳米国瓷能量罐操作列表
+  repeated MoxibustionStep moxibustion_steps = 29; // 智能红外光灸操作列表
+  repeated PhysicalStep physical_steps = 30; // 九象特色体质调理操作列表
+  repeated PatStepRequest pat_steps = 31; // 自然拍打法操作列表
 }
 
 // 古法经络按摩步骤表
