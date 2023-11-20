@@ -47,14 +47,14 @@ service ExternalTreatmentPlanService {
   // 创建
   rpc Create(ExternalTreatmentPlan) returns(ExternalTreatmentPlan) {
     option (google.api.http) = {
-      post: "/v1/external_treatment_plan"
+      post: "/v1/external_treatment"
       body: "*"
     };
   };
   // 更新
   rpc Update(ExternalTreatmentPlan) returns(ExternalTreatmentPlan) {
     option (google.api.http) = {
-      put: "/v1/external_treatment_plan"
+      put: "/v1/external_treatment"
       body: "*"
     };
   };

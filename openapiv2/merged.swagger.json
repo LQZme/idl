@@ -1677,6 +1677,70 @@
 				]
 			}
 		},
+		"/v1/external_treatment": {
+			"post": {
+				"operationId": "ExternalTreatmentPlanService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"ExternalTreatmentPlanService"
+				]
+			},
+			"put": {
+				"operationId": "ExternalTreatmentPlanService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
+				"tags": [
+					"ExternalTreatmentPlanService"
+				]
+			}
+		},
 		"/v1/external_treatment_execution_plan": {
 			"get": {
 				"operationId": "ExternalTreatmentExecutionPlanService_List",
@@ -3607,6 +3671,10 @@
 									"title": "ai证候实体,不支持修改",
 									"type": "array"
 								},
+								"application_time": {
+									"title": "申请时间",
+									"type": "string"
+								},
 								"check_list": {
 									"description": "检查所见(不支持修改)",
 									"items": {
@@ -3615,6 +3683,18 @@
 									},
 									"title": "病理生理状态检查与提示",
 									"type": "array"
+								},
+								"check_time": {
+									"title": "检查时间",
+									"type": "string"
+								},
+								"clinic_code": {
+									"title": "机构code",
+									"type": "string"
+								},
+								"clinic_name": {
+									"title": "机构name",
+									"type": "string"
 								},
 								"constitution": {
 									"items": {
@@ -3699,6 +3779,14 @@
 									"format": "int64",
 									"title": "报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）",
 									"type": "string"
+								},
+								"sub_health_list": {
+									"items": {
+										"$ref": "#/definitions/western_algorithmSubHealthListItem",
+										"type": "object"
+									},
+									"title": "亚健康数据",
+									"type": "array"
 								},
 								"sympton_list": {
 									"description": "证候实体(可以修改)",
@@ -5420,13 +5508,6 @@
 						"in": "path",
 						"name": "id",
 						"required": true,
-						"type": "string"
-					},
-					{
-						"description": "测试map 后期删除\n\nThis is a request variable of the map type. The query format is \"map_name[key]=value\", e.g. If the map name is Age, the key type is string, and the value type is integer, the query parameter is expressed as Age[\"bob\"]=18",
-						"in": "query",
-						"name": "userMap[string]",
-						"required": false,
 						"type": "string"
 					}
 				],
@@ -14369,6 +14450,10 @@
 					"title": "ai证候实体,不支持修改",
 					"type": "array"
 				},
+				"application_time": {
+					"title": "申请时间",
+					"type": "string"
+				},
 				"check_id": {
 					"title": "检查id",
 					"type": "string"
@@ -14381,6 +14466,18 @@
 					},
 					"title": "病理生理状态检查与提示",
 					"type": "array"
+				},
+				"check_time": {
+					"title": "检查时间",
+					"type": "string"
+				},
+				"clinic_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"clinic_name": {
+					"title": "机构name",
+					"type": "string"
 				},
 				"constitution": {
 					"items": {
@@ -14465,6 +14562,14 @@
 					"format": "int64",
 					"title": "报告状态， 1. 报告待编制（新创建的报告） 2. 报告已发布（首次更新之后，报告已发布，不允许修改某些发布内容）",
 					"type": "string"
+				},
+				"sub_health_list": {
+					"items": {
+						"$ref": "#/definitions/western_algorithmSubHealthListItem",
+						"type": "object"
+					},
+					"title": "亚健康数据",
+					"type": "array"
 				},
 				"sympton_list": {
 					"description": "证候实体(可以修改)",
