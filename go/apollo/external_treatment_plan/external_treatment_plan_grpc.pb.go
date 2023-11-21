@@ -23,26 +23,10 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExternalTreatmentPlanServiceClient interface {
-	// 创建/更新古法经络按摩外治方案
-	CreateUpdateMassagePlan(ctx context.Context, in *MassageTreat, opts ...grpc.CallOption) (*MassageTreat, error)
-	// 创建/更新纳米国瓷能量罐外治方案
-	CreateUpdatePotPlan(ctx context.Context, in *PotTreat, opts ...grpc.CallOption) (*PotTreat, error)
-	// 创建/更新智能红外光灸外治方案
-	CreateUpdateMoxibustionPlan(ctx context.Context, in *MoxibustionTreat, opts ...grpc.CallOption) (*MoxibustionTreat, error)
-	// 创建/更新九象特色体质调理外治方案
-	CreateUpdatePhysicalPlan(ctx context.Context, in *PhysicalTreat, opts ...grpc.CallOption) (*PhysicalTreat, error)
-	// 创建/更新自然拍打法外治方案
-	CreateUpdatePatPlan(ctx context.Context, in *PatTreat, opts ...grpc.CallOption) (*PatTreat, error)
-	// 创建/更新自定义/30病30症方案
-	CreateUpdate(ctx context.Context, in *ExternalTreat, opts ...grpc.CallOption) (*ExternalTreat, error)
-	// 获取方案详情
-	Get(ctx context.Context, in *GetPlanRequest, opts ...grpc.CallOption) (*GetPlanResponse, error)
 	// 根据方案编码获取方案详情
-	GetByCode(ctx context.Context, in *GetPlanByCodeRequest, opts ...grpc.CallOption) (*GetPlanResponse, error)
+	GetByCode(ctx context.Context, in *GetPlanByCodeRequest, opts ...grpc.CallOption) (*ExternalTreatmentPlan, error)
 	// 获取方案列表
 	List(ctx context.Context, in *ListPlanRequest, opts ...grpc.CallOption) (*ListPlanResponse, error)
-	// 删除外治方案
-	DeletePlan(ctx context.Context, in *DeletePlanRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 启用、停用
 	ChangeStatus(ctx context.Context, in *ChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 创建
@@ -59,71 +43,8 @@ func NewExternalTreatmentPlanServiceClient(cc grpc.ClientConnInterface) External
 	return &externalTreatmentPlanServiceClient{cc}
 }
 
-func (c *externalTreatmentPlanServiceClient) CreateUpdateMassagePlan(ctx context.Context, in *MassageTreat, opts ...grpc.CallOption) (*MassageTreat, error) {
-	out := new(MassageTreat)
-	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdateMassagePlan", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *externalTreatmentPlanServiceClient) CreateUpdatePotPlan(ctx context.Context, in *PotTreat, opts ...grpc.CallOption) (*PotTreat, error) {
-	out := new(PotTreat)
-	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdatePotPlan", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *externalTreatmentPlanServiceClient) CreateUpdateMoxibustionPlan(ctx context.Context, in *MoxibustionTreat, opts ...grpc.CallOption) (*MoxibustionTreat, error) {
-	out := new(MoxibustionTreat)
-	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdateMoxibustionPlan", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *externalTreatmentPlanServiceClient) CreateUpdatePhysicalPlan(ctx context.Context, in *PhysicalTreat, opts ...grpc.CallOption) (*PhysicalTreat, error) {
-	out := new(PhysicalTreat)
-	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdatePhysicalPlan", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *externalTreatmentPlanServiceClient) CreateUpdatePatPlan(ctx context.Context, in *PatTreat, opts ...grpc.CallOption) (*PatTreat, error) {
-	out := new(PatTreat)
-	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdatePatPlan", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *externalTreatmentPlanServiceClient) CreateUpdate(ctx context.Context, in *ExternalTreat, opts ...grpc.CallOption) (*ExternalTreat, error) {
-	out := new(ExternalTreat)
-	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdate", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *externalTreatmentPlanServiceClient) Get(ctx context.Context, in *GetPlanRequest, opts ...grpc.CallOption) (*GetPlanResponse, error) {
-	out := new(GetPlanResponse)
-	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/Get", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *externalTreatmentPlanServiceClient) GetByCode(ctx context.Context, in *GetPlanByCodeRequest, opts ...grpc.CallOption) (*GetPlanResponse, error) {
-	out := new(GetPlanResponse)
+func (c *externalTreatmentPlanServiceClient) GetByCode(ctx context.Context, in *GetPlanByCodeRequest, opts ...grpc.CallOption) (*ExternalTreatmentPlan, error) {
+	out := new(ExternalTreatmentPlan)
 	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/GetByCode", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -134,15 +55,6 @@ func (c *externalTreatmentPlanServiceClient) GetByCode(ctx context.Context, in *
 func (c *externalTreatmentPlanServiceClient) List(ctx context.Context, in *ListPlanRequest, opts ...grpc.CallOption) (*ListPlanResponse, error) {
 	out := new(ListPlanResponse)
 	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/List", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *externalTreatmentPlanServiceClient) DeletePlan(ctx context.Context, in *DeletePlanRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/DeletePlan", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -180,26 +92,10 @@ func (c *externalTreatmentPlanServiceClient) Update(ctx context.Context, in *Ext
 // All implementations must embed UnimplementedExternalTreatmentPlanServiceServer
 // for forward compatibility
 type ExternalTreatmentPlanServiceServer interface {
-	// 创建/更新古法经络按摩外治方案
-	CreateUpdateMassagePlan(context.Context, *MassageTreat) (*MassageTreat, error)
-	// 创建/更新纳米国瓷能量罐外治方案
-	CreateUpdatePotPlan(context.Context, *PotTreat) (*PotTreat, error)
-	// 创建/更新智能红外光灸外治方案
-	CreateUpdateMoxibustionPlan(context.Context, *MoxibustionTreat) (*MoxibustionTreat, error)
-	// 创建/更新九象特色体质调理外治方案
-	CreateUpdatePhysicalPlan(context.Context, *PhysicalTreat) (*PhysicalTreat, error)
-	// 创建/更新自然拍打法外治方案
-	CreateUpdatePatPlan(context.Context, *PatTreat) (*PatTreat, error)
-	// 创建/更新自定义/30病30症方案
-	CreateUpdate(context.Context, *ExternalTreat) (*ExternalTreat, error)
-	// 获取方案详情
-	Get(context.Context, *GetPlanRequest) (*GetPlanResponse, error)
 	// 根据方案编码获取方案详情
-	GetByCode(context.Context, *GetPlanByCodeRequest) (*GetPlanResponse, error)
+	GetByCode(context.Context, *GetPlanByCodeRequest) (*ExternalTreatmentPlan, error)
 	// 获取方案列表
 	List(context.Context, *ListPlanRequest) (*ListPlanResponse, error)
-	// 删除外治方案
-	DeletePlan(context.Context, *DeletePlanRequest) (*emptypb.Empty, error)
 	// 启用、停用
 	ChangeStatus(context.Context, *ChangeStatusRequest) (*emptypb.Empty, error)
 	// 创建
@@ -213,35 +109,11 @@ type ExternalTreatmentPlanServiceServer interface {
 type UnimplementedExternalTreatmentPlanServiceServer struct {
 }
 
-func (UnimplementedExternalTreatmentPlanServiceServer) CreateUpdateMassagePlan(context.Context, *MassageTreat) (*MassageTreat, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdateMassagePlan not implemented")
-}
-func (UnimplementedExternalTreatmentPlanServiceServer) CreateUpdatePotPlan(context.Context, *PotTreat) (*PotTreat, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdatePotPlan not implemented")
-}
-func (UnimplementedExternalTreatmentPlanServiceServer) CreateUpdateMoxibustionPlan(context.Context, *MoxibustionTreat) (*MoxibustionTreat, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdateMoxibustionPlan not implemented")
-}
-func (UnimplementedExternalTreatmentPlanServiceServer) CreateUpdatePhysicalPlan(context.Context, *PhysicalTreat) (*PhysicalTreat, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdatePhysicalPlan not implemented")
-}
-func (UnimplementedExternalTreatmentPlanServiceServer) CreateUpdatePatPlan(context.Context, *PatTreat) (*PatTreat, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdatePatPlan not implemented")
-}
-func (UnimplementedExternalTreatmentPlanServiceServer) CreateUpdate(context.Context, *ExternalTreat) (*ExternalTreat, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
-}
-func (UnimplementedExternalTreatmentPlanServiceServer) Get(context.Context, *GetPlanRequest) (*GetPlanResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
-}
-func (UnimplementedExternalTreatmentPlanServiceServer) GetByCode(context.Context, *GetPlanByCodeRequest) (*GetPlanResponse, error) {
+func (UnimplementedExternalTreatmentPlanServiceServer) GetByCode(context.Context, *GetPlanByCodeRequest) (*ExternalTreatmentPlan, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetByCode not implemented")
 }
 func (UnimplementedExternalTreatmentPlanServiceServer) List(context.Context, *ListPlanRequest) (*ListPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
-}
-func (UnimplementedExternalTreatmentPlanServiceServer) DeletePlan(context.Context, *DeletePlanRequest) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method DeletePlan not implemented")
 }
 func (UnimplementedExternalTreatmentPlanServiceServer) ChangeStatus(context.Context, *ChangeStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
@@ -264,132 +136,6 @@ type UnsafeExternalTreatmentPlanServiceServer interface {
 
 func RegisterExternalTreatmentPlanServiceServer(s grpc.ServiceRegistrar, srv ExternalTreatmentPlanServiceServer) {
 	s.RegisterService(&ExternalTreatmentPlanService_ServiceDesc, srv)
-}
-
-func _ExternalTreatmentPlanService_CreateUpdateMassagePlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(MassageTreat)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdateMassagePlan(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdateMassagePlan",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdateMassagePlan(ctx, req.(*MassageTreat))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _ExternalTreatmentPlanService_CreateUpdatePotPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(PotTreat)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdatePotPlan(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdatePotPlan",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdatePotPlan(ctx, req.(*PotTreat))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _ExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(MoxibustionTreat)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdateMoxibustionPlan(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdateMoxibustionPlan",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdateMoxibustionPlan(ctx, req.(*MoxibustionTreat))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _ExternalTreatmentPlanService_CreateUpdatePhysicalPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(PhysicalTreat)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdatePhysicalPlan(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdatePhysicalPlan",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdatePhysicalPlan(ctx, req.(*PhysicalTreat))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _ExternalTreatmentPlanService_CreateUpdatePatPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(PatTreat)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdatePatPlan(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdatePatPlan",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdatePatPlan(ctx, req.(*PatTreat))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _ExternalTreatmentPlanService_CreateUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ExternalTreat)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdate(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanService/CreateUpdate",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentPlanServiceServer).CreateUpdate(ctx, req.(*ExternalTreat))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _ExternalTreatmentPlanService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(GetPlanRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(ExternalTreatmentPlanServiceServer).Get(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanService/Get",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentPlanServiceServer).Get(ctx, req.(*GetPlanRequest))
-	}
-	return interceptor(ctx, in, info, handler)
 }
 
 func _ExternalTreatmentPlanService_GetByCode_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
@@ -424,24 +170,6 @@ func _ExternalTreatmentPlanService_List_Handler(srv interface{}, ctx context.Con
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(ExternalTreatmentPlanServiceServer).List(ctx, req.(*ListPlanRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _ExternalTreatmentPlanService_DeletePlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(DeletePlanRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(ExternalTreatmentPlanServiceServer).DeletePlan(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanService/DeletePlan",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentPlanServiceServer).DeletePlan(ctx, req.(*DeletePlanRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -508,44 +236,12 @@ var ExternalTreatmentPlanService_ServiceDesc = grpc.ServiceDesc{
 	HandlerType: (*ExternalTreatmentPlanServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
-			MethodName: "CreateUpdateMassagePlan",
-			Handler:    _ExternalTreatmentPlanService_CreateUpdateMassagePlan_Handler,
-		},
-		{
-			MethodName: "CreateUpdatePotPlan",
-			Handler:    _ExternalTreatmentPlanService_CreateUpdatePotPlan_Handler,
-		},
-		{
-			MethodName: "CreateUpdateMoxibustionPlan",
-			Handler:    _ExternalTreatmentPlanService_CreateUpdateMoxibustionPlan_Handler,
-		},
-		{
-			MethodName: "CreateUpdatePhysicalPlan",
-			Handler:    _ExternalTreatmentPlanService_CreateUpdatePhysicalPlan_Handler,
-		},
-		{
-			MethodName: "CreateUpdatePatPlan",
-			Handler:    _ExternalTreatmentPlanService_CreateUpdatePatPlan_Handler,
-		},
-		{
-			MethodName: "CreateUpdate",
-			Handler:    _ExternalTreatmentPlanService_CreateUpdate_Handler,
-		},
-		{
-			MethodName: "Get",
-			Handler:    _ExternalTreatmentPlanService_Get_Handler,
-		},
-		{
 			MethodName: "GetByCode",
 			Handler:    _ExternalTreatmentPlanService_GetByCode_Handler,
 		},
 		{
 			MethodName: "List",
 			Handler:    _ExternalTreatmentPlanService_List_Handler,
-		},
-		{
-			MethodName: "DeletePlan",
-			Handler:    _ExternalTreatmentPlanService_DeletePlan_Handler,
 		},
 		{
 			MethodName: "ChangeStatus",

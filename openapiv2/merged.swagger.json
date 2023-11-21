@@ -2209,236 +2209,9 @@
 				"tags": [
 					"ExternalTreatmentPlanService"
 				]
-			},
-			"post": {
-				"operationId": "ExternalTreatmentPlanService_CreateUpdate",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/external_treatment_planExternalTreat"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/external_treatment_planExternalTreat"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建/更新自定义/30病30症方案",
-				"tags": [
-					"ExternalTreatmentPlanService"
-				]
-			}
-		},
-		"/v1/external_treatment_plan/massage": {
-			"post": {
-				"operationId": "ExternalTreatmentPlanService_CreateUpdateMassagePlan",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/external_treatment_planMassageTreat"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/external_treatment_planMassageTreat"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建/更新古法经络按摩外治方案",
-				"tags": [
-					"ExternalTreatmentPlanService"
-				]
-			}
-		},
-		"/v1/external_treatment_plan/moxibustion": {
-			"post": {
-				"operationId": "ExternalTreatmentPlanService_CreateUpdateMoxibustionPlan",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/external_treatment_planMoxibustionTreat"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/external_treatment_planMoxibustionTreat"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建/更新智能红外光灸外治方案",
-				"tags": [
-					"ExternalTreatmentPlanService"
-				]
-			}
-		},
-		"/v1/external_treatment_plan/pat": {
-			"post": {
-				"operationId": "ExternalTreatmentPlanService_CreateUpdatePatPlan",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/external_treatment_planPatTreat"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/external_treatment_planPatTreat"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建/更新自然拍打法外治方案",
-				"tags": [
-					"ExternalTreatmentPlanService"
-				]
-			}
-		},
-		"/v1/external_treatment_plan/physical": {
-			"post": {
-				"operationId": "ExternalTreatmentPlanService_CreateUpdatePhysicalPlan",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/external_treatment_planPhysicalTreat"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/external_treatment_planPhysicalTreat"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建/更新九象特色体质调理外治方案",
-				"tags": [
-					"ExternalTreatmentPlanService"
-				]
-			}
-		},
-		"/v1/external_treatment_plan/pot": {
-			"post": {
-				"operationId": "ExternalTreatmentPlanService_CreateUpdatePotPlan",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/external_treatment_planPotTreat"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/external_treatment_planPotTreat"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建/更新纳米国瓷能量罐外治方案",
-				"tags": [
-					"ExternalTreatmentPlanService"
-				]
 			}
 		},
 		"/v1/external_treatment_plan/{id}": {
-			"delete": {
-				"operationId": "ExternalTreatmentPlanService_DeletePlan",
-				"parameters": [
-					{
-						"format": "int64",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "删除外治方案",
-				"tags": [
-					"ExternalTreatmentPlanService"
-				]
-			},
 			"put": {
 				"operationId": "ExternalTreatmentPlanService_ChangeStatus",
 				"parameters": [
@@ -2502,7 +2275,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/external_treatment_planGetPlanResponse"
+							"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
 						}
 					},
 					"default": {
@@ -10518,7 +10291,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_planExternalTreat",
+						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
 						"type": "object"
 					},
 					"title": "方案列表",
