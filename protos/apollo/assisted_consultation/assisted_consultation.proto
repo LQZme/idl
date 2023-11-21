@@ -107,7 +107,7 @@ message DiseaseInfoAndTreatmentPlan {
   string therapeutic_principle = 9; // 治则
   string reference_files = 10; // 参考文献
   repeated TreatmentPlan treatment_plans = 11; // 治疗方案列表
-  repeated apollo.external_treatment_plan.ExternalTreat external_treats = 12; // 外治方案列表
+  repeated apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 12; // 外治方案列表
 }
 
 message TreatmentPlan {
