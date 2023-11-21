@@ -73,5 +73,5 @@ message UploadImageResp {
 }
 
 message CreatePlanAllocationRequest {
-  repeated int64 plan_ids = 1;
+  repeated string plan_codes = 1;
 }
