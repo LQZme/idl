@@ -43,21 +43,29 @@ public final class ExternalTreatmentPlanOuterClass {
         int index);
 
     /**
-     * <code>repeated int64 plan_ids = 2;</code>
-     * @return A list containing the planIds.
+     * <code>repeated string plan_codes = 2;</code>
+     * @return A list containing the planCodes.
      */
-    java.util.List<java.lang.Long> getPlanIdsList();
+    java.util.List<java.lang.String>
+        getPlanCodesList();
     /**
-     * <code>repeated int64 plan_ids = 2;</code>
-     * @return The count of planIds.
+     * <code>repeated string plan_codes = 2;</code>
+     * @return The count of planCodes.
      */
-    int getPlanIdsCount();
+    int getPlanCodesCount();
     /**
-     * <code>repeated int64 plan_ids = 2;</code>
+     * <code>repeated string plan_codes = 2;</code>
      * @param index The index of the element to return.
-     * @return The planIds at the given index.
+     * @return The planCodes at the given index.
      */
-    long getPlanIds(int index);
+    java.lang.String getPlanCodes(int index);
+    /**
+     * <code>repeated string plan_codes = 2;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the planCodes at the given index.
+     */
+    com.google.protobuf.ByteString
+        getPlanCodesBytes(int index);
   }
   /**
    * Protobuf type {@code hera.external_treatment_plan.CreatePlanAllocationRequest}
@@ -73,7 +81,8 @@ public final class ExternalTreatmentPlanOuterClass {
     }
     private CreatePlanAllocationRequest() {
       mechanisms_ = java.util.Collections.emptyList();
-      planIds_ = emptyLongList();
+      planCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
     @java.lang.Override
@@ -137,34 +146,42 @@ public final class ExternalTreatmentPlanOuterClass {
       return mechanisms_.get(index);
     }
 
-    public static final int PLAN_IDS_FIELD_NUMBER = 2;
+    public static final int PLAN_CODES_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList planIds_;
+    private com.google.protobuf.LazyStringArrayList planCodes_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
-     * <code>repeated int64 plan_ids = 2;</code>
-     * @return A list containing the planIds.
+     * <code>repeated string plan_codes = 2;</code>
+     * @return A list containing the planCodes.
      */
-    @java.lang.Override
-    public java.util.List<java.lang.Long>
-        getPlanIdsList() {
-      return planIds_;
+    public com.google.protobuf.ProtocolStringList
+        getPlanCodesList() {
+      return planCodes_;
     }
     /**
-     * <code>repeated int64 plan_ids = 2;</code>
-     * @return The count of planIds.
+     * <code>repeated string plan_codes = 2;</code>
+     * @return The count of planCodes.
      */
-    public int getPlanIdsCount() {
-      return planIds_.size();
+    public int getPlanCodesCount() {
+      return planCodes_.size();
     }
     /**
-     * <code>repeated int64 plan_ids = 2;</code>
+     * <code>repeated string plan_codes = 2;</code>
      * @param index The index of the element to return.
-     * @return The planIds at the given index.
+     * @return The planCodes at the given index.
      */
-    public long getPlanIds(int index) {
-      return planIds_.getLong(index);
+    public java.lang.String getPlanCodes(int index) {
+      return planCodes_.get(index);
     }
-    private int planIdsMemoizedSerializedSize = -1;
+    /**
+     * <code>repeated string plan_codes = 2;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the planCodes at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getPlanCodesBytes(int index) {
+      return planCodes_.getByteString(index);
+    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -180,16 +197,11 @@ public final class ExternalTreatmentPlanOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      getSerializedSize();
       for (int i = 0; i < mechanisms_.size(); i++) {
         output.writeMessage(1, mechanisms_.get(i));
       }
-      if (getPlanIdsList().size() > 0) {
-        output.writeUInt32NoTag(18);
-        output.writeUInt32NoTag(planIdsMemoizedSerializedSize);
-      }
-      for (int i = 0; i < planIds_.size(); i++) {
-        output.writeInt64NoTag(planIds_.getLong(i));
+      for (int i = 0; i < planCodes_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, planCodes_.getRaw(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -206,17 +218,11 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < planIds_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeInt64SizeNoTag(planIds_.getLong(i));
+        for (int i = 0; i < planCodes_.size(); i++) {
+          dataSize += computeStringSizeNoTag(planCodes_.getRaw(i));
         }
         size += dataSize;
-        if (!getPlanIdsList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        planIdsMemoizedSerializedSize = dataSize;
+        size += 1 * getPlanCodesList().size();
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -235,8 +241,8 @@ public final class ExternalTreatmentPlanOuterClass {
 
       if (!getMechanismsList()
           .equals(other.getMechanismsList())) return false;
-      if (!getPlanIdsList()
-          .equals(other.getPlanIdsList())) return false;
+      if (!getPlanCodesList()
+          .equals(other.getPlanCodesList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -252,9 +258,9 @@ public final class ExternalTreatmentPlanOuterClass {
         hash = (37 * hash) + MECHANISMS_FIELD_NUMBER;
         hash = (53 * hash) + getMechanismsList().hashCode();
       }
-      if (getPlanIdsCount() > 0) {
-        hash = (37 * hash) + PLAN_IDS_FIELD_NUMBER;
-        hash = (53 * hash) + getPlanIdsList().hashCode();
+      if (getPlanCodesCount() > 0) {
+        hash = (37 * hash) + PLAN_CODES_FIELD_NUMBER;
+        hash = (53 * hash) + getPlanCodesList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -394,7 +400,8 @@ public final class ExternalTreatmentPlanOuterClass {
           mechanismsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
-        planIds_ = emptyLongList();
+        planCodes_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         return this;
       }
 
@@ -437,15 +444,14 @@ public final class ExternalTreatmentPlanOuterClass {
         } else {
           result.mechanisms_ = mechanismsBuilder_.build();
         }
-        if (((bitField0_ & 0x00000002) != 0)) {
-          planIds_.makeImmutable();
-          bitField0_ = (bitField0_ & ~0x00000002);
-        }
-        result.planIds_ = planIds_;
       }
 
       private void buildPartial0(hera.external_treatment_plan.ExternalTreatmentPlanOuterClass.CreatePlanAllocationRequest result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          planCodes_.makeImmutable();
+          result.planCodes_ = planCodes_;
+        }
       }
 
       @java.lang.Override
@@ -518,13 +524,13 @@ public final class ExternalTreatmentPlanOuterClass {
             }
           }
         }
-        if (!other.planIds_.isEmpty()) {
-          if (planIds_.isEmpty()) {
-            planIds_ = other.planIds_;
-            bitField0_ = (bitField0_ & ~0x00000002);
+        if (!other.planCodes_.isEmpty()) {
+          if (planCodes_.isEmpty()) {
+            planCodes_ = other.planCodes_;
+            bitField0_ |= 0x00000002;
           } else {
-            ensurePlanIdsIsMutable();
-            planIds_.addAll(other.planIds_);
+            ensurePlanCodesIsMutable();
+            planCodes_.addAll(other.planCodes_);
           }
           onChanged();
         }
@@ -567,20 +573,10 @@ public final class ExternalTreatmentPlanOuterClass {
                 }
                 break;
               } // case 10
-              case 16: {
-                long v = input.readInt64();
-                ensurePlanIdsIsMutable();
-                planIds_.addLong(v);
-                break;
-              } // case 16
               case 18: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensurePlanIdsIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  planIds_.addLong(input.readInt64());
-                }
-                input.popLimit(limit);
+                java.lang.String s = input.readStringRequireUtf8();
+                ensurePlanCodesIsMutable();
+                planCodes_.add(s);
                 break;
               } // case 18
               default: {
@@ -840,83 +836,113 @@ public final class ExternalTreatmentPlanOuterClass {
         return mechanismsBuilder_;
       }
 
-      private com.google.protobuf.Internal.LongList planIds_ = emptyLongList();
-      private void ensurePlanIdsIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
-          planIds_ = mutableCopy(planIds_);
-          bitField0_ |= 0x00000002;
+      private com.google.protobuf.LazyStringArrayList planCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensurePlanCodesIsMutable() {
+        if (!planCodes_.isModifiable()) {
+          planCodes_ = new com.google.protobuf.LazyStringArrayList(planCodes_);
         }
+        bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated int64 plan_ids = 2;</code>
-       * @return A list containing the planIds.
+       * <code>repeated string plan_codes = 2;</code>
+       * @return A list containing the planCodes.
        */
-      public java.util.List<java.lang.Long>
-          getPlanIdsList() {
-        return ((bitField0_ & 0x00000002) != 0) ?
-                 java.util.Collections.unmodifiableList(planIds_) : planIds_;
+      public com.google.protobuf.ProtocolStringList
+          getPlanCodesList() {
+        planCodes_.makeImmutable();
+        return planCodes_;
       }
       /**
-       * <code>repeated int64 plan_ids = 2;</code>
-       * @return The count of planIds.
+       * <code>repeated string plan_codes = 2;</code>
+       * @return The count of planCodes.
        */
-      public int getPlanIdsCount() {
-        return planIds_.size();
+      public int getPlanCodesCount() {
+        return planCodes_.size();
       }
       /**
-       * <code>repeated int64 plan_ids = 2;</code>
+       * <code>repeated string plan_codes = 2;</code>
        * @param index The index of the element to return.
-       * @return The planIds at the given index.
+       * @return The planCodes at the given index.
        */
-      public long getPlanIds(int index) {
-        return planIds_.getLong(index);
+      public java.lang.String getPlanCodes(int index) {
+        return planCodes_.get(index);
       }
       /**
-       * <code>repeated int64 plan_ids = 2;</code>
+       * <code>repeated string plan_codes = 2;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the planCodes at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getPlanCodesBytes(int index) {
+        return planCodes_.getByteString(index);
+      }
+      /**
+       * <code>repeated string plan_codes = 2;</code>
        * @param index The index to set the value at.
-       * @param value The planIds to set.
+       * @param value The planCodes to set.
        * @return This builder for chaining.
        */
-      public Builder setPlanIds(
-          int index, long value) {
-
-        ensurePlanIdsIsMutable();
-        planIds_.setLong(index, value);
+      public Builder setPlanCodes(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensurePlanCodesIsMutable();
+        planCodes_.set(index, value);
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated int64 plan_ids = 2;</code>
-       * @param value The planIds to add.
+       * <code>repeated string plan_codes = 2;</code>
+       * @param value The planCodes to add.
        * @return This builder for chaining.
        */
-      public Builder addPlanIds(long value) {
-
-        ensurePlanIdsIsMutable();
-        planIds_.addLong(value);
+      public Builder addPlanCodes(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensurePlanCodesIsMutable();
+        planCodes_.add(value);
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated int64 plan_ids = 2;</code>
-       * @param values The planIds to add.
+       * <code>repeated string plan_codes = 2;</code>
+       * @param values The planCodes to add.
        * @return This builder for chaining.
        */
-      public Builder addAllPlanIds(
-          java.lang.Iterable<? extends java.lang.Long> values) {
-        ensurePlanIdsIsMutable();
+      public Builder addAllPlanCodes(
+          java.lang.Iterable<java.lang.String> values) {
+        ensurePlanCodesIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, planIds_);
+            values, planCodes_);
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated int64 plan_ids = 2;</code>
+       * <code>repeated string plan_codes = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPlanIds() {
-        planIds_ = emptyLongList();
-        bitField0_ = (bitField0_ & ~0x00000002);
+      public Builder clearPlanCodes() {
+        planCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000002);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string plan_codes = 2;</code>
+       * @param value The bytes of the planCodes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addPlanCodesBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensurePlanCodesIsMutable();
+        planCodes_.add(value);
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1003,49 +1029,49 @@ public final class ExternalTreatmentPlanOuterClass {
       "tment_plan\032\033google/protobuf/empty.proto\032" +
       "\034google/api/annotations.proto\032<apollo/ex" +
       "ternal_treatment_plan/external_treatment" +
-      "_plan.proto\"r\n\033CreatePlanAllocationReque" +
+      "_plan.proto\"t\n\033CreatePlanAllocationReque" +
       "st\022A\n\nmechanisms\030\001 \003(\0132-.apollo.external" +
-      "_treatment_plan.MechanismInfo\022\020\n\010plan_id" +
-      "s\030\002 \003(\0032\327\006\n\"GlobalExternalTreatmentPlanS" +
-      "ervice\022\260\001\n\tGetByCode\0224.apollo.external_t" +
-      "reatment_plan.GetPlanByCodeRequest\0325.apo" +
-      "llo.external_treatment_plan.ExternalTrea" +
-      "tmentPlan\"6\202\323\344\223\0020\022./v1/global/external_t" +
-      "reatment_plan/{plan_code}\022\225\001\n\004List\022/.apo" +
-      "llo.external_treatment_plan.ListPlanRequ" +
-      "est\0320.apollo.external_treatment_plan.Lis" +
-      "tPlanResponse\"*\202\323\344\223\002$\022\"/v1/global/extern" +
-      "al_treatment_plan\022\225\001\n\014ChangeStatus\0227.apo" +
-      "llo.external_treatment_plan.ChangePlanSt" +
-      "atusRequest\032\026.google.protobuf.Empty\"4\202\323\344" +
-      "\223\002.\032)/v1/global/external_treatment_plan/" +
-      "{code}:\001*\022\245\001\n\006Create\0225.apollo.external_t" +
-      "reatment_plan.ExternalTreatmentPlan\0325.ap" +
-      "ollo.external_treatment_plan.ExternalTre" +
-      "atmentPlan\"-\202\323\344\223\002\'\"\"/v1/global/external_" +
-      "treatment_plan:\001*\022\245\001\n\006Update\0225.apollo.ex" +
-      "ternal_treatment_plan.ExternalTreatmentP" +
-      "lan\0325.apollo.external_treatment_plan.Ext" +
-      "ernalTreatmentPlan\"-\202\323\344\223\002\'\032\"/v1/global/e" +
-      "xternal_treatment_plan:\001*2\265\004\n\"ExternalTr" +
-      "eatmentAllocationService\022\272\001\n\006Create\0229.he" +
-      "ra.external_treatment_plan.CreatePlanAll" +
-      "ocationRequest\032;.apollo.external_treatme" +
-      "nt_plan.CreatePlanAllocationRequest\"8\202\323\344" +
-      "\223\0022\"-/v1/global/external_treatment_plan_" +
-      "allocation:\001*\022\264\001\n\004List\0229.apollo.external" +
-      "_treatment_plan.ListPlanAllocationReques" +
-      "t\032:.apollo.external_treatment_plan.ListP" +
-      "lanAllocationResponse\"5\202\323\344\223\002/\022-/v1/globa" +
-      "l/external_treatment_plan_allocation\022\232\001\n" +
-      "\014ChangeStatus\0223.apollo.external_treatmen" +
-      "t_plan.ChangeStatusRequest\032\026.google.prot" +
-      "obuf.Empty\"=\202\323\344\223\0027\0322/v1/global/external_" +
-      "treatment_plan_allocation/{id}:\001*B\177\n\034her" +
-      "a.external_treatment_planB\037ExternalTreat" +
-      "mentPlanOuterClassZ>gitlab.yzygs.com/phy" +
-      "sician/idl/go/hera/external_treatment_pl" +
-      "anb\006proto3"
+      "_treatment_plan.MechanismInfo\022\022\n\nplan_co" +
+      "des\030\002 \003(\t2\327\006\n\"GlobalExternalTreatmentPla" +
+      "nService\022\260\001\n\tGetByCode\0224.apollo.external" +
+      "_treatment_plan.GetPlanByCodeRequest\0325.a" +
+      "pollo.external_treatment_plan.ExternalTr" +
+      "eatmentPlan\"6\202\323\344\223\0020\022./v1/global/external" +
+      "_treatment_plan/{plan_code}\022\225\001\n\004List\022/.a" +
+      "pollo.external_treatment_plan.ListPlanRe" +
+      "quest\0320.apollo.external_treatment_plan.L" +
+      "istPlanResponse\"*\202\323\344\223\002$\022\"/v1/global/exte" +
+      "rnal_treatment_plan\022\225\001\n\014ChangeStatus\0227.a" +
+      "pollo.external_treatment_plan.ChangePlan" +
+      "StatusRequest\032\026.google.protobuf.Empty\"4\202" +
+      "\323\344\223\002.\032)/v1/global/external_treatment_pla" +
+      "n/{code}:\001*\022\245\001\n\006Create\0225.apollo.external" +
+      "_treatment_plan.ExternalTreatmentPlan\0325." +
+      "apollo.external_treatment_plan.ExternalT" +
+      "reatmentPlan\"-\202\323\344\223\002\'\"\"/v1/global/externa" +
+      "l_treatment_plan:\001*\022\245\001\n\006Update\0225.apollo." +
+      "external_treatment_plan.ExternalTreatmen" +
+      "tPlan\0325.apollo.external_treatment_plan.E" +
+      "xternalTreatmentPlan\"-\202\323\344\223\002\'\032\"/v1/global" +
+      "/external_treatment_plan:\001*2\265\004\n\"External" +
+      "TreatmentAllocationService\022\272\001\n\006Create\0229." +
+      "hera.external_treatment_plan.CreatePlanA" +
+      "llocationRequest\032;.apollo.external_treat" +
+      "ment_plan.CreatePlanAllocationRequest\"8\202" +
+      "\323\344\223\0022\"-/v1/global/external_treatment_pla" +
+      "n_allocation:\001*\022\264\001\n\004List\0229.apollo.extern" +
+      "al_treatment_plan.ListPlanAllocationRequ" +
+      "est\032:.apollo.external_treatment_plan.Lis" +
+      "tPlanAllocationResponse\"5\202\323\344\223\002/\022-/v1/glo" +
+      "bal/external_treatment_plan_allocation\022\232" +
+      "\001\n\014ChangeStatus\0223.apollo.external_treatm" +
+      "ent_plan.ChangeStatusRequest\032\026.google.pr" +
+      "otobuf.Empty\"=\202\323\344\223\0027\0322/v1/global/externa" +
+      "l_treatment_plan_allocation/{id}:\001*B\177\n\034h" +
+      "era.external_treatment_planB\037ExternalTre" +
+      "atmentPlanOuterClassZ>gitlab.yzygs.com/p" +
+      "hysician/idl/go/hera/external_treatment_" +
+      "planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1059,7 +1085,7 @@ public final class ExternalTreatmentPlanOuterClass {
     internal_static_hera_external_treatment_plan_CreatePlanAllocationRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hera_external_treatment_plan_CreatePlanAllocationRequest_descriptor,
-        new java.lang.String[] { "Mechanisms", "PlanIds", });
+        new java.lang.String[] { "Mechanisms", "PlanCodes", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

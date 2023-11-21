@@ -22495,9 +22495,8 @@
 		},
 		"zeusexternal_treatment_planCreatePlanAllocationRequest": {
 			"properties": {
-				"plan_ids": {
+				"plan_codes": {
 					"items": {
-						"format": "int64",
 						"type": "string"
 					},
 					"type": "array"

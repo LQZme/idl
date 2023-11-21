@@ -429,11 +429,10 @@
     "zeusexternal_treatment_planCreatePlanAllocationRequest": {
       "type": "object",
       "properties": {
-        "plan_ids": {
+        "plan_codes": {
           "type": "array",
           "items": {
-            "type": "string",
-            "format": "int64"
+            "type": "string"
           }
         }
       }
