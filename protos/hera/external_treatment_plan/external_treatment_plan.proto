@@ -23,7 +23,7 @@ service GlobalExternalTreatmentPlanService {
     };
   };
   // 启用、停用
-  rpc ChangeStatus(apollo.external_treatment_plan.ChangeStatusRequest) returns(google.protobuf.Empty) {
+  rpc ChangeStatus(apollo.external_treatment_plan.ChangePlanStatusRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       put: "/v1/global/external_treatment_plan/{code}"
       body: "*"
