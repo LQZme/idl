@@ -204,7 +204,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planExternalTreat"
+            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
           },
           "title": "外治方案列表"
         }
@@ -320,13 +320,9 @@
         }
       }
     },
-    "external_treatment_planExternalTreat": {
+    "external_treatment_planExternalTreatmentPlan": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
         "code": {
           "type": "string",
           "title": "编码"
@@ -426,9 +422,207 @@
         "update_time": {
           "type": "string",
           "title": "更新时间"
+        },
+        "massage_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planMassageStep"
+          },
+          "title": "古法经络按摩操作列表"
+        },
+        "pot_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planPotStep"
+          },
+          "title": "纳米国瓷能量罐操作列表"
+        },
+        "moxibustion_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planMoxibustionStep"
+          },
+          "title": "智能红外光灸操作列表"
+        },
+        "physical_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planPhysicalStep"
+          },
+          "title": "九象特色体质调理操作列表"
+        },
+        "pat_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planPatStep"
+          },
+          "title": "自然拍打法操作列表"
+        }
+      }
+    },
+    "external_treatment_planMassageStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "key_acupoint": {
+          "type": "string",
+          "title": "重点穴位"
+        },
+        "position": {
+          "type": "string",
+          "title": "体位"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "operation_direction": {
+          "type": "string",
+          "title": "操作方向"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      }
+    },
+    "external_treatment_planMoxibustionStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "part": {
+          "type": "string",
+          "title": "部位"
+        },
+        "operation": {
+          "type": "string",
+          "title": "操作"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
         }
       },
-      "title": "外治方案表"
+      "title": "智能红外光灸步骤表"
+    },
+    "external_treatment_planPatStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "key_acupoint": {
+          "type": "string",
+          "title": "重点穴位"
+        },
+        "position": {
+          "type": "string",
+          "title": "体位"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "operation_direction": {
+          "type": "string",
+          "title": "操作方向"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      }
+    },
+    "external_treatment_planPhysicalStep": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "步骤名称"
+        },
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "九象特色体质调理步骤表"
+    },
+    "external_treatment_planPotStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "acupoint_extraction": {
+          "type": "string",
+          "title": "取穴"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      }
     },
     "protobufAny": {
       "type": "object",

@@ -103,13 +103,13 @@
         ]
       },
       "post": {
-        "summary": "创建/更新自定义/30病30症方案",
-        "operationId": "GlobalExternalTreatmentPlanService_CreateUpdate",
+        "summary": "创建",
+        "operationId": "GlobalExternalTreatmentPlanService_Create",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatment_planExternalTreat"
+              "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
             }
           },
           "default": {
@@ -125,212 +125,47 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/external_treatment_planExternalTreat"
+              "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
             }
-          }
-        ],
-        "tags": [
-          "GlobalExternalTreatmentPlanService"
-        ]
-      }
-    },
-    "/v1/global/external_treatment_plan/massage": {
-      "post": {
-        "summary": "创建/更新古法经络按摩外治方案",
-        "operationId": "GlobalExternalTreatmentPlanService_CreateUpdateMassagePlan",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/external_treatment_planMassageTreat"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/external_treatment_planMassageTreat"
-            }
-          }
-        ],
-        "tags": [
-          "GlobalExternalTreatmentPlanService"
-        ]
-      }
-    },
-    "/v1/global/external_treatment_plan/moxibustion": {
-      "post": {
-        "summary": "创建/更新智能红外光灸外治方案",
-        "operationId": "GlobalExternalTreatmentPlanService_CreateUpdateMoxibustionPlan",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/external_treatment_planMoxibustionTreat"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/external_treatment_planMoxibustionTreat"
-            }
-          }
-        ],
-        "tags": [
-          "GlobalExternalTreatmentPlanService"
-        ]
-      }
-    },
-    "/v1/global/external_treatment_plan/pat": {
-      "post": {
-        "summary": "创建/更新自然拍打法外治方案",
-        "operationId": "GlobalExternalTreatmentPlanService_CreateUpdatePatPlan",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/external_treatment_planPatTreat"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/external_treatment_planPatTreat"
-            }
-          }
-        ],
-        "tags": [
-          "GlobalExternalTreatmentPlanService"
-        ]
-      }
-    },
-    "/v1/global/external_treatment_plan/physical": {
-      "post": {
-        "summary": "创建/更新九象特色体质调理外治方案",
-        "operationId": "GlobalExternalTreatmentPlanService_CreateUpdatePhysicalPlan",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/external_treatment_planPhysicalTreat"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/external_treatment_planPhysicalTreat"
-            }
-          }
-        ],
-        "tags": [
-          "GlobalExternalTreatmentPlanService"
-        ]
-      }
-    },
-    "/v1/global/external_treatment_plan/pot": {
-      "post": {
-        "summary": "创建/更新纳米国瓷能量罐外治方案",
-        "operationId": "GlobalExternalTreatmentPlanService_CreateUpdatePotPlan",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/external_treatment_planPotTreat"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/external_treatment_planPotTreat"
-            }
-          }
-        ],
-        "tags": [
-          "GlobalExternalTreatmentPlanService"
-        ]
-      }
-    },
-    "/v1/global/external_treatment_plan/{id}": {
-      "delete": {
-        "summary": "删除外治方案",
-        "operationId": "GlobalExternalTreatmentPlanService_DeletePlan",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "type": "object",
-              "properties": {}
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "type": "string",
-            "format": "int64"
           }
         ],
         "tags": [
           "GlobalExternalTreatmentPlanService"
         ]
       },
+      "put": {
+        "summary": "更新",
+        "operationId": "GlobalExternalTreatmentPlanService_Update",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+            }
+          }
+        ],
+        "tags": [
+          "GlobalExternalTreatmentPlanService"
+        ]
+      }
+    },
+    "/v1/global/external_treatment_plan/{code}": {
       "put": {
         "summary": "启用、停用",
         "operationId": "GlobalExternalTreatmentPlanService_ChangeStatus",
@@ -351,11 +186,11 @@
         },
         "parameters": [
           {
-            "name": "id",
+            "name": "code",
+            "description": "方案编码",
             "in": "path",
             "required": true,
-            "type": "string",
-            "format": "int64"
+            "type": "string"
           },
           {
             "name": "body",
@@ -386,7 +221,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatment_planGetPlanResponse"
+              "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
             }
           },
           "default": {
@@ -577,8 +412,7 @@
             "name": "id",
             "in": "path",
             "required": true,
-            "type": "string",
-            "format": "int64"
+            "type": "string"
           },
           {
             "name": "body",
@@ -614,116 +448,6 @@
           }
         }
       }
-    },
-    "external_treatment_planExternalTreat": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "code": {
-          "type": "string",
-          "title": "编码"
-        },
-        "name": {
-          "type": "string",
-          "title": "项目名称"
-        },
-        "desc": {
-          "type": "string",
-          "title": "项目介绍(方法)"
-        },
-        "disease_code": {
-          "type": "string",
-          "title": "病症编码"
-        },
-        "disease": {
-          "type": "string",
-          "title": "病名"
-        },
-        "dialectical_classification": {
-          "type": "string",
-          "title": "辩证分型"
-        },
-        "dialectical_classification_code": {
-          "type": "string",
-          "title": "辩证分型编码"
-        },
-        "main_acupoint": {
-          "type": "string",
-          "title": "主穴"
-        },
-        "matching_acupoint": {
-          "type": "string",
-          "title": "配穴"
-        },
-        "physique": {
-          "type": "string",
-          "title": "体质"
-        },
-        "syndrome": {
-          "type": "string",
-          "title": "证候"
-        },
-        "total_duration": {
-          "type": "string",
-          "format": "int64",
-          "title": "总时长（分钟）"
-        },
-        "classic_original": {
-          "type": "string",
-          "title": "经典原文"
-        },
-        "type": {
-          "type": "string",
-          "format": "int64",
-          "title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义"
-        },
-        "creator": {
-          "type": "string",
-          "title": "创建人"
-        },
-        "create_time": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "status": {
-          "type": "string",
-          "format": "int64",
-          "title": "状态， 1启用 -1停用"
-        },
-        "pictures": {
-          "type": "string",
-          "title": "配图"
-        },
-        "remark": {
-          "type": "string",
-          "title": "备注"
-        },
-        "mechanism_code": {
-          "type": "string",
-          "title": "机构code"
-        },
-        "attribute": {
-          "type": "string",
-          "format": "int64",
-          "title": "项目属性， 1官方 2机构自定义 3知识库"
-        },
-        "therapeutic_method": {
-          "type": "string",
-          "title": "治法"
-        },
-        "updater": {
-          "type": "string",
-          "title": "更新人"
-        },
-        "update_time": {
-          "type": "string",
-          "title": "更新时间"
-        }
-      },
-      "title": "外治方案表"
     },
     "external_treatment_planExternalTreatmentPlan": {
       "type": "object",
@@ -832,7 +556,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planMassageStepRequest"
+            "$ref": "#/definitions/external_treatment_planMassageStep"
           },
           "title": "古法经络按摩操作列表"
         },
@@ -840,7 +564,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planPotStepRequest"
+            "$ref": "#/definitions/external_treatment_planPotStep"
           },
           "title": "纳米国瓷能量罐操作列表"
         },
@@ -864,7 +588,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planPatStepRequest"
+            "$ref": "#/definitions/external_treatment_planPatStep"
           },
           "title": "自然拍打法操作列表"
         }
@@ -932,56 +656,6 @@
       },
       "title": "外治方案机构授权表"
     },
-    "external_treatment_planGetPlanResponse": {
-      "type": "object",
-      "properties": {
-        "basis": {
-          "$ref": "#/definitions/external_treatment_planExternalTreat",
-          "title": "基础信息"
-        },
-        "massage_steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planMassageStepRequest"
-          },
-          "title": "古法经络按摩操作列表"
-        },
-        "pot_steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planPotStepRequest"
-          },
-          "title": "纳米国瓷能量罐操作列表"
-        },
-        "moxibustion_steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planMoxibustionStep"
-          },
-          "title": "智能红外光灸操作列表"
-        },
-        "physical_steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planPhysicalStep"
-          },
-          "title": "九象特色体质调理操作列表"
-        },
-        "pat_steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planPatStepRequest"
-          },
-          "title": "自然拍打法操作列表"
-        }
-      },
-      "title": "操作列表只返回其一"
-    },
     "external_treatment_planListPlanAllocationResponse": {
       "type": "object",
       "properties": {
@@ -1018,19 +692,9 @@
         }
       }
     },
-    "external_treatment_planMassageStepRequest": {
+    "external_treatment_planMassageStep": {
       "type": "object",
       "properties": {
-        "external_treat_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "外治方案id"
-        },
-        "no": {
-          "type": "string",
-          "format": "int64",
-          "title": "第几步"
-        },
         "content": {
           "type": "string",
           "title": "步骤内容"
@@ -1069,23 +733,6 @@
         }
       }
     },
-    "external_treatment_planMassageTreat": {
-      "type": "object",
-      "properties": {
-        "basic": {
-          "$ref": "#/definitions/external_treatment_planExternalTreat",
-          "title": "方案基本信息"
-        },
-        "steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planMassageStepRequest"
-          },
-          "title": "古法经络按摩操作步骤"
-        }
-      }
-    },
     "external_treatment_planMechanismInfo": {
       "type": "object",
       "properties": {
@@ -1102,20 +749,6 @@
     "external_treatment_planMoxibustionStep": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "external_treat_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "外治方案id"
-        },
-        "no": {
-          "type": "string",
-          "format": "int64",
-          "title": "第几步"
-        },
         "content": {
           "type": "string",
           "title": "步骤内容"
@@ -1139,36 +772,9 @@
       },
       "title": "智能红外光灸步骤表"
     },
-    "external_treatment_planMoxibustionTreat": {
+    "external_treatment_planPatStep": {
       "type": "object",
       "properties": {
-        "basic": {
-          "$ref": "#/definitions/external_treatment_planExternalTreat",
-          "title": "方案基本信息"
-        },
-        "steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planMoxibustionStep"
-          },
-          "title": "智能红外光灸操作步骤"
-        }
-      }
-    },
-    "external_treatment_planPatStepRequest": {
-      "type": "object",
-      "properties": {
-        "external_treat_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "外治方案id"
-        },
-        "no": {
-          "type": "string",
-          "format": "int64",
-          "title": "第几步"
-        },
         "content": {
           "type": "string",
           "title": "步骤内容"
@@ -1207,40 +813,9 @@
         }
       }
     },
-    "external_treatment_planPatTreat": {
-      "type": "object",
-      "properties": {
-        "basic": {
-          "$ref": "#/definitions/external_treatment_planExternalTreat",
-          "title": "方案基本信息"
-        },
-        "steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planPatStepRequest"
-          },
-          "title": "自然拍打法操作步骤"
-        }
-      }
-    },
     "external_treatment_planPhysicalStep": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "external_treat_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "外治方案id"
-        },
-        "no": {
-          "type": "string",
-          "format": "int64",
-          "title": "第几步"
-        },
         "name": {
           "type": "string",
           "title": "步骤名称"
@@ -1256,36 +831,9 @@
       },
       "title": "九象特色体质调理步骤表"
     },
-    "external_treatment_planPhysicalTreat": {
+    "external_treatment_planPotStep": {
       "type": "object",
       "properties": {
-        "basic": {
-          "$ref": "#/definitions/external_treatment_planExternalTreat",
-          "title": "方案基本信息"
-        },
-        "steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planPhysicalStep"
-          },
-          "title": "九象特色体质调理操作步骤"
-        }
-      }
-    },
-    "external_treatment_planPotStepRequest": {
-      "type": "object",
-      "properties": {
-        "external_treat_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "外治方案id"
-        },
-        "no": {
-          "type": "string",
-          "format": "int64",
-          "title": "第几步"
-        },
         "content": {
           "type": "string",
           "title": "步骤内容"
@@ -1313,23 +861,6 @@
         "pictures": {
           "type": "string",
           "title": "配图"
-        }
-      }
-    },
-    "external_treatment_planPotTreat": {
-      "type": "object",
-      "properties": {
-        "basic": {
-          "$ref": "#/definitions/external_treatment_planExternalTreat",
-          "title": "方案基本信息"
-        },
-        "steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planPotStepRequest"
-          },
-          "title": "纳米国瓷能量罐操作步骤"
         }
       }
     },

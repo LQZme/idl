@@ -1797,32 +1797,6 @@ func (m *GetExecRecordResponse) validate(all bool) error {
 
 	// no validation rules for PatientName
 
-	// no validation rules for Desc
-
-	// no validation rules for DiseaseCode
-
-	// no validation rules for Disease
-
-	// no validation rules for DialecticalClassification
-
-	// no validation rules for MainAcupoint
-
-	// no validation rules for MatchingAcupoint
-
-	// no validation rules for Physique
-
-	// no validation rules for Syndrome
-
-	// no validation rules for ClassicOriginal
-
-	// no validation rules for Type
-
-	// no validation rules for Pictures
-
-	// no validation rules for Remark
-
-	// no validation rules for TherapeuticMethod
-
 	for idx, item := range m.GetAcupoints() {
 		_, _ = idx, item
 
@@ -1863,174 +1837,33 @@ func (m *GetExecRecordResponse) validate(all bool) error {
 
 	// no validation rules for Phone
 
-	for idx, item := range m.GetMassageSteps() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, GetExecRecordResponseValidationError{
-						field:  fmt.Sprintf("MassageSteps[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, GetExecRecordResponseValidationError{
-						field:  fmt.Sprintf("MassageSteps[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return GetExecRecordResponseValidationError{
-					field:  fmt.Sprintf("MassageSteps[%v]", idx),
+	if all {
+		switch v := interface{}(m.GetPlanInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, GetExecRecordResponseValidationError{
+					field:  "PlanInfo",
 					reason: "embedded message failed validation",
 					cause:  err,
-				}
+				})
 			}
-		}
-
-	}
-
-	for idx, item := range m.GetPotSteps() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, GetExecRecordResponseValidationError{
-						field:  fmt.Sprintf("PotSteps[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, GetExecRecordResponseValidationError{
-						field:  fmt.Sprintf("PotSteps[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
-				return GetExecRecordResponseValidationError{
-					field:  fmt.Sprintf("PotSteps[%v]", idx),
+				errors = append(errors, GetExecRecordResponseValidationError{
+					field:  "PlanInfo",
 					reason: "embedded message failed validation",
 					cause:  err,
-				}
+				})
 			}
 		}
-
-	}
-
-	for idx, item := range m.GetMoxibustionSteps() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, GetExecRecordResponseValidationError{
-						field:  fmt.Sprintf("MoxibustionSteps[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, GetExecRecordResponseValidationError{
-						field:  fmt.Sprintf("MoxibustionSteps[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return GetExecRecordResponseValidationError{
-					field:  fmt.Sprintf("MoxibustionSteps[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
+	} else if v, ok := interface{}(m.GetPlanInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return GetExecRecordResponseValidationError{
+				field:  "PlanInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
 			}
 		}
-
-	}
-
-	for idx, item := range m.GetPhysicalSteps() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, GetExecRecordResponseValidationError{
-						field:  fmt.Sprintf("PhysicalSteps[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, GetExecRecordResponseValidationError{
-						field:  fmt.Sprintf("PhysicalSteps[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return GetExecRecordResponseValidationError{
-					field:  fmt.Sprintf("PhysicalSteps[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	for idx, item := range m.GetPatSteps() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, GetExecRecordResponseValidationError{
-						field:  fmt.Sprintf("PatSteps[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, GetExecRecordResponseValidationError{
-						field:  fmt.Sprintf("PatSteps[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return GetExecRecordResponseValidationError{
-					field:  fmt.Sprintf("PatSteps[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
 	}
 
 	if len(errors) > 0 {

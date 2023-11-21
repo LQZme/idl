@@ -22,70 +22,6 @@
     "application/json"
   ],
   "paths": {
-    "/v1/external_treatment": {
-      "post": {
-        "summary": "创建",
-        "operationId": "ExternalTreatmentPlanService_Create",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
-            }
-          }
-        ],
-        "tags": [
-          "ExternalTreatmentPlanService"
-        ]
-      },
-      "put": {
-        "summary": "更新",
-        "operationId": "ExternalTreatmentPlanService_Update",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
-            }
-          }
-        ],
-        "tags": [
-          "ExternalTreatmentPlanService"
-        ]
-      }
-    },
     "/v1/external_treatment_plan": {
       "get": {
         "summary": "获取方案列表",
@@ -168,9 +104,71 @@
         "tags": [
           "ExternalTreatmentPlanService"
         ]
+      },
+      "post": {
+        "summary": "创建",
+        "operationId": "ExternalTreatmentPlanService_Create",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+            }
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentPlanService"
+        ]
+      },
+      "put": {
+        "summary": "更新",
+        "operationId": "ExternalTreatmentPlanService_Update",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+            }
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentPlanService"
+        ]
       }
     },
-    "/v1/external_treatment_plan/{id}": {
+    "/v1/external_treatment_plan/{code}": {
       "put": {
         "summary": "启用、停用",
         "operationId": "ExternalTreatmentPlanService_ChangeStatus",
@@ -191,11 +189,11 @@
         },
         "parameters": [
           {
-            "name": "id",
+            "name": "code",
+            "description": "方案编码",
             "in": "path",
             "required": true,
-            "type": "string",
-            "format": "int64"
+            "type": "string"
           },
           {
             "name": "body",
@@ -274,8 +272,7 @@
             "name": "id",
             "in": "path",
             "required": true,
-            "type": "string",
-            "format": "int64"
+            "type": "string"
           },
           {
             "name": "body",
@@ -419,7 +416,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planMassageStepRequest"
+            "$ref": "#/definitions/external_treatment_planMassageStep"
           },
           "title": "古法经络按摩操作列表"
         },
@@ -427,7 +424,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planPotStepRequest"
+            "$ref": "#/definitions/external_treatment_planPotStep"
           },
           "title": "纳米国瓷能量罐操作列表"
         },
@@ -451,7 +448,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planPatStepRequest"
+            "$ref": "#/definitions/external_treatment_planPatStep"
           },
           "title": "自然拍打法操作列表"
         }
@@ -555,19 +552,9 @@
         }
       }
     },
-    "external_treatment_planMassageStepRequest": {
+    "external_treatment_planMassageStep": {
       "type": "object",
       "properties": {
-        "external_treat_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "外治方案id"
-        },
-        "no": {
-          "type": "string",
-          "format": "int64",
-          "title": "第几步"
-        },
         "content": {
           "type": "string",
           "title": "步骤内容"
@@ -609,20 +596,6 @@
     "external_treatment_planMoxibustionStep": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "external_treat_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "外治方案id"
-        },
-        "no": {
-          "type": "string",
-          "format": "int64",
-          "title": "第几步"
-        },
         "content": {
           "type": "string",
           "title": "步骤内容"
@@ -646,19 +619,9 @@
       },
       "title": "智能红外光灸步骤表"
     },
-    "external_treatment_planPatStepRequest": {
+    "external_treatment_planPatStep": {
       "type": "object",
       "properties": {
-        "external_treat_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "外治方案id"
-        },
-        "no": {
-          "type": "string",
-          "format": "int64",
-          "title": "第几步"
-        },
         "content": {
           "type": "string",
           "title": "步骤内容"
@@ -700,20 +663,6 @@
     "external_treatment_planPhysicalStep": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "external_treat_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "外治方案id"
-        },
-        "no": {
-          "type": "string",
-          "format": "int64",
-          "title": "第几步"
-        },
         "name": {
           "type": "string",
           "title": "步骤名称"
@@ -729,19 +678,9 @@
       },
       "title": "九象特色体质调理步骤表"
     },
-    "external_treatment_planPotStepRequest": {
+    "external_treatment_planPotStep": {
       "type": "object",
       "properties": {
-        "external_treat_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "外治方案id"
-        },
-        "no": {
-          "type": "string",
-          "format": "int64",
-          "title": "第几步"
-        },
         "content": {
           "type": "string",
           "title": "步骤内容"

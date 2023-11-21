@@ -28,7 +28,7 @@ type ExternalTreatmentPlanServiceClient interface {
 	// 获取方案列表
 	List(ctx context.Context, in *ListPlanRequest, opts ...grpc.CallOption) (*ListPlanResponse, error)
 	// 启用、停用
-	ChangeStatus(ctx context.Context, in *ChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	ChangeStatus(ctx context.Context, in *ChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 创建
 	Create(ctx context.Context, in *ExternalTreatmentPlan, opts ...grpc.CallOption) (*ExternalTreatmentPlan, error)
 	// 更新
@@ -61,7 +61,7 @@ func (c *externalTreatmentPlanServiceClient) List(ctx context.Context, in *ListP
 	return out, nil
 }
 
-func (c *externalTreatmentPlanServiceClient) ChangeStatus(ctx context.Context, in *ChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *externalTreatmentPlanServiceClient) ChangeStatus(ctx context.Context, in *ChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/ChangeStatus", in, out, opts...)
 	if err != nil {
@@ -97,7 +97,7 @@ type ExternalTreatmentPlanServiceServer interface {
 	// 获取方案列表
 	List(context.Context, *ListPlanRequest) (*ListPlanResponse, error)
 	// 启用、停用
-	ChangeStatus(context.Context, *ChangeStatusRequest) (*emptypb.Empty, error)
+	ChangeStatus(context.Context, *ChangePlanStatusRequest) (*emptypb.Empty, error)
 	// 创建
 	Create(context.Context, *ExternalTreatmentPlan) (*ExternalTreatmentPlan, error)
 	// 更新
@@ -115,7 +115,7 @@ func (UnimplementedExternalTreatmentPlanServiceServer) GetByCode(context.Context
 func (UnimplementedExternalTreatmentPlanServiceServer) List(context.Context, *ListPlanRequest) (*ListPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
-func (UnimplementedExternalTreatmentPlanServiceServer) ChangeStatus(context.Context, *ChangeStatusRequest) (*emptypb.Empty, error) {
+func (UnimplementedExternalTreatmentPlanServiceServer) ChangeStatus(context.Context, *ChangePlanStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
 }
 func (UnimplementedExternalTreatmentPlanServiceServer) Create(context.Context, *ExternalTreatmentPlan) (*ExternalTreatmentPlan, error) {
@@ -175,7 +175,7 @@ func _ExternalTreatmentPlanService_List_Handler(srv interface{}, ctx context.Con
 }
 
 func _ExternalTreatmentPlanService_ChangeStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ChangeStatusRequest)
+	in := new(ChangePlanStatusRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -187,7 +187,7 @@ func _ExternalTreatmentPlanService_ChangeStatus_Handler(srv interface{}, ctx con
 		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanService/ChangeStatus",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalTreatmentPlanServiceServer).ChangeStatus(ctx, req.(*ChangeStatusRequest))
+		return srv.(ExternalTreatmentPlanServiceServer).ChangeStatus(ctx, req.(*ChangePlanStatusRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
