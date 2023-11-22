@@ -504,8 +504,11 @@
           "type": "string",
           "title": "体位"
         },
-        "technique": {
-          "type": "string",
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
           "title": "手法"
         },
         "operation_direction": {

@@ -28018,20 +28018,41 @@ public final class ExternalTreatmentPlanOuterClass {
      * 手法
      * </pre>
      *
-     * <code>string technique = 7;</code>
-     * @return The technique.
+     * <code>repeated string techniques = 7;</code>
+     * @return A list containing the techniques.
      */
-    java.lang.String getTechnique();
+    java.util.List<java.lang.String>
+        getTechniquesList();
     /**
      * <pre>
      * 手法
      * </pre>
      *
-     * <code>string technique = 7;</code>
-     * @return The bytes for technique.
+     * <code>repeated string techniques = 7;</code>
+     * @return The count of techniques.
+     */
+    int getTechniquesCount();
+    /**
+     * <pre>
+     * 手法
+     * </pre>
+     *
+     * <code>repeated string techniques = 7;</code>
+     * @param index The index of the element to return.
+     * @return The techniques at the given index.
+     */
+    java.lang.String getTechniques(int index);
+    /**
+     * <pre>
+     * 手法
+     * </pre>
+     *
+     * <code>repeated string techniques = 7;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the techniques at the given index.
      */
     com.google.protobuf.ByteString
-        getTechniqueBytes();
+        getTechniquesBytes(int index);
 
     /**
      * <pre>
@@ -28122,7 +28143,8 @@ public final class ExternalTreatmentPlanOuterClass {
     private FiveSStep() {
       content_ = "";
       position_ = "";
-      technique_ = "";
+      techniques_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
       operationDirection_ = "";
       efficacy_ = "";
       pictures_ = "";
@@ -28242,51 +28264,57 @@ public final class ExternalTreatmentPlanOuterClass {
       }
     }
 
-    public static final int TECHNIQUE_FIELD_NUMBER = 7;
+    public static final int TECHNIQUES_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object technique_ = "";
+    private com.google.protobuf.LazyStringArrayList techniques_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 手法
      * </pre>
      *
-     * <code>string technique = 7;</code>
-     * @return The technique.
+     * <code>repeated string techniques = 7;</code>
+     * @return A list containing the techniques.
      */
-    @java.lang.Override
-    public java.lang.String getTechnique() {
-      java.lang.Object ref = technique_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        technique_ = s;
-        return s;
-      }
+    public com.google.protobuf.ProtocolStringList
+        getTechniquesList() {
+      return techniques_;
     }
     /**
      * <pre>
      * 手法
      * </pre>
      *
-     * <code>string technique = 7;</code>
-     * @return The bytes for technique.
+     * <code>repeated string techniques = 7;</code>
+     * @return The count of techniques.
      */
-    @java.lang.Override
+    public int getTechniquesCount() {
+      return techniques_.size();
+    }
+    /**
+     * <pre>
+     * 手法
+     * </pre>
+     *
+     * <code>repeated string techniques = 7;</code>
+     * @param index The index of the element to return.
+     * @return The techniques at the given index.
+     */
+    public java.lang.String getTechniques(int index) {
+      return techniques_.get(index);
+    }
+    /**
+     * <pre>
+     * 手法
+     * </pre>
+     *
+     * <code>repeated string techniques = 7;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the techniques at the given index.
+     */
     public com.google.protobuf.ByteString
-        getTechniqueBytes() {
-      java.lang.Object ref = technique_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        technique_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+        getTechniquesBytes(int index) {
+      return techniques_.getByteString(index);
     }
 
     public static final int OPERATION_DIRECTION_FIELD_NUMBER = 8;
@@ -28465,8 +28493,8 @@ public final class ExternalTreatmentPlanOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(position_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, position_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(technique_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, technique_);
+      for (int i = 0; i < techniques_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, techniques_.getRaw(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationDirection_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, operationDirection_);
@@ -28495,8 +28523,13 @@ public final class ExternalTreatmentPlanOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(position_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, position_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(technique_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, technique_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < techniques_.size(); i++) {
+          dataSize += computeStringSizeNoTag(techniques_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getTechniquesList().size();
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationDirection_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, operationDirection_);
@@ -28530,8 +28563,8 @@ public final class ExternalTreatmentPlanOuterClass {
           .equals(other.getContent())) return false;
       if (!getPosition()
           .equals(other.getPosition())) return false;
-      if (!getTechnique()
-          .equals(other.getTechnique())) return false;
+      if (!getTechniquesList()
+          .equals(other.getTechniquesList())) return false;
       if (!getOperationDirection()
           .equals(other.getOperationDirection())) return false;
       if (getDuration()
@@ -28555,8 +28588,10 @@ public final class ExternalTreatmentPlanOuterClass {
       hash = (53 * hash) + getContent().hashCode();
       hash = (37 * hash) + POSITION_FIELD_NUMBER;
       hash = (53 * hash) + getPosition().hashCode();
-      hash = (37 * hash) + TECHNIQUE_FIELD_NUMBER;
-      hash = (53 * hash) + getTechnique().hashCode();
+      if (getTechniquesCount() > 0) {
+        hash = (37 * hash) + TECHNIQUES_FIELD_NUMBER;
+        hash = (53 * hash) + getTechniquesList().hashCode();
+      }
       hash = (37 * hash) + OPERATION_DIRECTION_FIELD_NUMBER;
       hash = (53 * hash) + getOperationDirection().hashCode();
       hash = (37 * hash) + DURATION_FIELD_NUMBER;
@@ -28703,7 +28738,8 @@ public final class ExternalTreatmentPlanOuterClass {
         bitField0_ = 0;
         content_ = "";
         position_ = "";
-        technique_ = "";
+        techniques_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         operationDirection_ = "";
         duration_ = 0L;
         efficacy_ = "";
@@ -28748,7 +28784,8 @@ public final class ExternalTreatmentPlanOuterClass {
           result.position_ = position_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.technique_ = technique_;
+          techniques_.makeImmutable();
+          result.techniques_ = techniques_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.operationDirection_ = operationDirection_;
@@ -28818,9 +28855,14 @@ public final class ExternalTreatmentPlanOuterClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getTechnique().isEmpty()) {
-          technique_ = other.technique_;
-          bitField0_ |= 0x00000004;
+        if (!other.techniques_.isEmpty()) {
+          if (techniques_.isEmpty()) {
+            techniques_ = other.techniques_;
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureTechniquesIsMutable();
+            techniques_.addAll(other.techniques_);
+          }
           onChanged();
         }
         if (!other.getOperationDirection().isEmpty()) {
@@ -28878,8 +28920,9 @@ public final class ExternalTreatmentPlanOuterClass {
                 break;
               } // case 50
               case 58: {
-                technique_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureTechniquesIsMutable();
+                techniques_.add(s);
                 break;
               } // case 58
               case 66: {
@@ -29103,61 +29146,78 @@ public final class ExternalTreatmentPlanOuterClass {
         return this;
       }
 
-      private java.lang.Object technique_ = "";
-      /**
-       * <pre>
-       * 手法
-       * </pre>
-       *
-       * <code>string technique = 7;</code>
-       * @return The technique.
-       */
-      public java.lang.String getTechnique() {
-        java.lang.Object ref = technique_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          technique_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.LazyStringArrayList techniques_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureTechniquesIsMutable() {
+        if (!techniques_.isModifiable()) {
+          techniques_ = new com.google.protobuf.LazyStringArrayList(techniques_);
         }
+        bitField0_ |= 0x00000004;
       }
       /**
        * <pre>
        * 手法
        * </pre>
        *
-       * <code>string technique = 7;</code>
-       * @return The bytes for technique.
+       * <code>repeated string techniques = 7;</code>
+       * @return A list containing the techniques.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getTechniquesList() {
+        techniques_.makeImmutable();
+        return techniques_;
+      }
+      /**
+       * <pre>
+       * 手法
+       * </pre>
+       *
+       * <code>repeated string techniques = 7;</code>
+       * @return The count of techniques.
+       */
+      public int getTechniquesCount() {
+        return techniques_.size();
+      }
+      /**
+       * <pre>
+       * 手法
+       * </pre>
+       *
+       * <code>repeated string techniques = 7;</code>
+       * @param index The index of the element to return.
+       * @return The techniques at the given index.
+       */
+      public java.lang.String getTechniques(int index) {
+        return techniques_.get(index);
+      }
+      /**
+       * <pre>
+       * 手法
+       * </pre>
+       *
+       * <code>repeated string techniques = 7;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the techniques at the given index.
        */
       public com.google.protobuf.ByteString
-          getTechniqueBytes() {
-        java.lang.Object ref = technique_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          technique_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+          getTechniquesBytes(int index) {
+        return techniques_.getByteString(index);
       }
       /**
        * <pre>
        * 手法
        * </pre>
        *
-       * <code>string technique = 7;</code>
-       * @param value The technique to set.
+       * <code>repeated string techniques = 7;</code>
+       * @param index The index to set the value at.
+       * @param value The techniques to set.
        * @return This builder for chaining.
        */
-      public Builder setTechnique(
-          java.lang.String value) {
+      public Builder setTechniques(
+          int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        technique_ = value;
+        ensureTechniquesIsMutable();
+        techniques_.set(index, value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -29167,12 +29227,16 @@ public final class ExternalTreatmentPlanOuterClass {
        * 手法
        * </pre>
        *
-       * <code>string technique = 7;</code>
+       * <code>repeated string techniques = 7;</code>
+       * @param value The techniques to add.
        * @return This builder for chaining.
        */
-      public Builder clearTechnique() {
-        technique_ = getDefaultInstance().getTechnique();
-        bitField0_ = (bitField0_ & ~0x00000004);
+      public Builder addTechniques(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureTechniquesIsMutable();
+        techniques_.add(value);
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -29181,15 +29245,49 @@ public final class ExternalTreatmentPlanOuterClass {
        * 手法
        * </pre>
        *
-       * <code>string technique = 7;</code>
-       * @param value The bytes for technique to set.
+       * <code>repeated string techniques = 7;</code>
+       * @param values The techniques to add.
        * @return This builder for chaining.
        */
-      public Builder setTechniqueBytes(
+      public Builder addAllTechniques(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureTechniquesIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, techniques_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手法
+       * </pre>
+       *
+       * <code>repeated string techniques = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTechniques() {
+        techniques_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000004);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手法
+       * </pre>
+       *
+       * <code>repeated string techniques = 7;</code>
+       * @param value The bytes of the techniques to add.
+       * @return This builder for chaining.
+       */
+      public Builder addTechniquesBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        technique_ = value;
+        ensureTechniquesIsMutable();
+        techniques_.add(value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -33652,64 +33750,64 @@ public final class ExternalTreatmentPlanOuterClass {
       "\001(\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010position\030\006 " +
       "\001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operation_dir" +
       "ection\030\010 \001(\t\022\020\n\010duration\030\t \001(\003\022\020\n\010effica" +
-      "cy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\224\001\n\tFiveSStep" +
-      "\022\017\n\007content\030\004 \001(\t\022\020\n\010position\030\006 \001(\t\022\021\n\tt" +
-      "echnique\030\007 \001(\t\022\033\n\023operation_direction\030\010 " +
-      "\001(\t\022\020\n\010duration\030\t \001(\003\022\020\n\010efficacy\030\n \001(\t\022" +
-      "\020\n\010pictures\030\013 \001(\t\"\037\n\021DeletePlanRequest\022\n" +
-      "\n\002id\030\001 \001(\003\"\364\001\n\025ExternalTreatExecPlan\022\n\n\002" +
-      "id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\021\n\t" +
-      "exec_info\030\004 \001(\t\022\026\n\016total_duration\030\005 \001(\003\022" +
-      "\017\n\007disease\030\006 \001(\t\022\017\n\007creator\030\007 \001(\t\022\023\n\013cre" +
-      "ate_time\030\010 \001(\t\022\021\n\tfrequency\030\t \001(\003\022\020\n\010his" +
-      "_code\030\n \001(\t\022,\n$external_treatment_medica" +
-      "l_advice_id\030\013 \001(\003\")\n\024GetPlanByCodeReques" +
-      "t\022\021\n\tplan_code\030\001 \001(\t\"?\n\rMechanismInfo\022\026\n" +
-      "\016mechanism_code\030\001 \001(\t\022\026\n\016mechanism_name\030" +
-      "\002 \001(\t2\256\006\n\034ExternalTreatmentPlanService\022\251" +
-      "\001\n\tGetByCode\0224.apollo.external_treatment" +
-      "_plan.GetPlanByCodeRequest\0325.apollo.exte" +
-      "rnal_treatment_plan.ExternalTreatmentPla" +
-      "n\"/\202\323\344\223\002)\022\'/v1/external_treatment_plan/{" +
-      "plan_code}\022\216\001\n\004List\022/.apollo.external_tr" +
-      "eatment_plan.ListPlanRequest\0320.apollo.ex" +
-      "ternal_treatment_plan.ListPlanResponse\"#" +
-      "\202\323\344\223\002\035\022\033/v1/external_treatment_plan\022\216\001\n\014" +
-      "ChangeStatus\0227.apollo.external_treatment" +
-      "_plan.ChangePlanStatusRequest\032\026.google.p" +
-      "rotobuf.Empty\"-\202\323\344\223\002\'\032\"/v1/external_trea" +
-      "tment_plan/{code}:\001*\022\236\001\n\006Create\0225.apollo" +
-      ".external_treatment_plan.ExternalTreatme" +
-      "ntPlan\0325.apollo.external_treatment_plan." +
-      "ExternalTreatmentPlan\"&\202\323\344\223\002 \"\033/v1/exter" +
-      "nal_treatment_plan:\001*\022\236\001\n\006Update\0225.apoll" +
+      "cy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\225\001\n\tFiveSStep" +
+      "\022\017\n\007content\030\004 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\nt" +
+      "echniques\030\007 \003(\t\022\033\n\023operation_direction\030\010" +
+      " \001(\t\022\020\n\010duration\030\t \001(\003\022\020\n\010efficacy\030\n \001(\t" +
+      "\022\020\n\010pictures\030\013 \001(\t\"\037\n\021DeletePlanRequest\022" +
+      "\n\n\002id\030\001 \001(\003\"\364\001\n\025ExternalTreatExecPlan\022\n\n" +
+      "\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\021\n" +
+      "\texec_info\030\004 \001(\t\022\026\n\016total_duration\030\005 \001(\003" +
+      "\022\017\n\007disease\030\006 \001(\t\022\017\n\007creator\030\007 \001(\t\022\023\n\013cr" +
+      "eate_time\030\010 \001(\t\022\021\n\tfrequency\030\t \001(\003\022\020\n\010hi" +
+      "s_code\030\n \001(\t\022,\n$external_treatment_medic" +
+      "al_advice_id\030\013 \001(\003\")\n\024GetPlanByCodeReque" +
+      "st\022\021\n\tplan_code\030\001 \001(\t\"?\n\rMechanismInfo\022\026" +
+      "\n\016mechanism_code\030\001 \001(\t\022\026\n\016mechanism_name" +
+      "\030\002 \001(\t2\256\006\n\034ExternalTreatmentPlanService\022" +
+      "\251\001\n\tGetByCode\0224.apollo.external_treatmen" +
+      "t_plan.GetPlanByCodeRequest\0325.apollo.ext" +
+      "ernal_treatment_plan.ExternalTreatmentPl" +
+      "an\"/\202\323\344\223\002)\022\'/v1/external_treatment_plan/" +
+      "{plan_code}\022\216\001\n\004List\022/.apollo.external_t" +
+      "reatment_plan.ListPlanRequest\0320.apollo.e" +
+      "xternal_treatment_plan.ListPlanResponse\"" +
+      "#\202\323\344\223\002\035\022\033/v1/external_treatment_plan\022\216\001\n" +
+      "\014ChangeStatus\0227.apollo.external_treatmen" +
+      "t_plan.ChangePlanStatusRequest\032\026.google." +
+      "protobuf.Empty\"-\202\323\344\223\002\'\032\"/v1/external_tre" +
+      "atment_plan/{code}:\001*\022\236\001\n\006Create\0225.apoll" +
       "o.external_treatment_plan.ExternalTreatm" +
       "entPlan\0325.apollo.external_treatment_plan" +
-      ".ExternalTreatmentPlan\"&\202\323\344\223\002 \032\033/v1/exte" +
-      "rnal_treatment_plan:\001*2\265\004\n&ExternalTreat" +
-      "mentPlanAllocationService\022\204\001\n\006Create\022;.a" +
-      "pollo.external_treatment_plan.CreatePlan" +
-      "AllocationRequest\032;.apollo.external_trea" +
-      "tment_plan.CreatePlanAllocationRequest\"\000" +
-      "\022\177\n\004List\0229.apollo.external_treatment_pla" +
-      "n.ListPlanAllocationRequest\032:.apollo.ext" +
-      "ernal_treatment_plan.ListPlanAllocationR" +
-      "esponse\"\000\022\223\001\n\014ChangeStatus\0223.apollo.exte" +
-      "rnal_treatment_plan.ChangeStatusRequest\032" +
-      "\026.google.protobuf.Empty\"6\202\323\344\223\0020\032+/v1/ext" +
-      "ernal_treatment_plan_allocation/{id}:\001*\022" +
-      "m\n\024UpdatePlanAllocation\022;.apollo.externa" +
-      "l_treatment_plan.UpdatePlanAllocationReq" +
-      "uest\032\026.google.protobuf.Empty\"\0002\335\001\n Exter" +
-      "nalTreatmentExecPlanService\022\\\n\013AddExecPl" +
-      "an\0225.apollo.external_treatment_plan.Exte" +
-      "rnalTreatExecPlan\032\026.google.protobuf.Empt" +
-      "y\022[\n\016RemoveExecPlan\0221.apollo.external_tr" +
-      "eatment_plan.DeletePlanRequest\032\026.google." +
-      "protobuf.EmptyB\203\001\n\036apollo.external_treat" +
-      "ment_planB\037ExternalTreatmentPlanOuterCla" +
-      "ssZ@gitlab.yzygs.com/physician/idl/go/ap" +
-      "ollo/external_treatment_planb\006proto3"
+      ".ExternalTreatmentPlan\"&\202\323\344\223\002 \"\033/v1/exte" +
+      "rnal_treatment_plan:\001*\022\236\001\n\006Update\0225.apol" +
+      "lo.external_treatment_plan.ExternalTreat" +
+      "mentPlan\0325.apollo.external_treatment_pla" +
+      "n.ExternalTreatmentPlan\"&\202\323\344\223\002 \032\033/v1/ext" +
+      "ernal_treatment_plan:\001*2\265\004\n&ExternalTrea" +
+      "tmentPlanAllocationService\022\204\001\n\006Create\022;." +
+      "apollo.external_treatment_plan.CreatePla" +
+      "nAllocationRequest\032;.apollo.external_tre" +
+      "atment_plan.CreatePlanAllocationRequest\"" +
+      "\000\022\177\n\004List\0229.apollo.external_treatment_pl" +
+      "an.ListPlanAllocationRequest\032:.apollo.ex" +
+      "ternal_treatment_plan.ListPlanAllocation" +
+      "Response\"\000\022\223\001\n\014ChangeStatus\0223.apollo.ext" +
+      "ernal_treatment_plan.ChangeStatusRequest" +
+      "\032\026.google.protobuf.Empty\"6\202\323\344\223\0020\032+/v1/ex" +
+      "ternal_treatment_plan_allocation/{id}:\001*" +
+      "\022m\n\024UpdatePlanAllocation\022;.apollo.extern" +
+      "al_treatment_plan.UpdatePlanAllocationRe" +
+      "quest\032\026.google.protobuf.Empty\"\0002\335\001\n Exte" +
+      "rnalTreatmentExecPlanService\022\\\n\013AddExecP" +
+      "lan\0225.apollo.external_treatment_plan.Ext" +
+      "ernalTreatExecPlan\032\026.google.protobuf.Emp" +
+      "ty\022[\n\016RemoveExecPlan\0221.apollo.external_t" +
+      "reatment_plan.DeletePlanRequest\032\026.google" +
+      ".protobuf.EmptyB\203\001\n\036apollo.external_trea" +
+      "tment_planB\037ExternalTreatmentPlanOuterCl" +
+      "assZ@gitlab.yzygs.com/physician/idl/go/a" +
+      "pollo/external_treatment_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -33818,7 +33916,7 @@ public final class ExternalTreatmentPlanOuterClass {
     internal_static_apollo_external_treatment_plan_FiveSStep_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_FiveSStep_descriptor,
-        new java.lang.String[] { "Content", "Position", "Technique", "OperationDirection", "Duration", "Efficacy", "Pictures", });
+        new java.lang.String[] { "Content", "Position", "Techniques", "OperationDirection", "Duration", "Efficacy", "Pictures", });
     internal_static_apollo_external_treatment_plan_DeletePlanRequest_descriptor =
       getDescriptor().getMessageTypes().get(17);
     internal_static_apollo_external_treatment_plan_DeletePlanRequest_fieldAccessorTable = new
