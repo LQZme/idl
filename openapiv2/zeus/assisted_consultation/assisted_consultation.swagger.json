@@ -333,7 +333,7 @@
         },
         "desc": {
           "type": "string",
-          "title": "项目介绍(方法)"
+          "title": "项目介绍(方法、服务介绍)"
         },
         "disease_code": {
           "type": "string",
@@ -423,6 +423,18 @@
           "type": "string",
           "title": "更新时间"
         },
+        "service_name": {
+          "type": "string",
+          "title": "服务名称"
+        },
+        "services": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planServiceInfo"
+          },
+          "title": "服务列表"
+        },
         "massage_steps": {
           "type": "array",
           "items": {
@@ -462,8 +474,59 @@
             "$ref": "#/definitions/external_treatment_planPatStep"
           },
           "title": "自然拍打法操作列表"
+        },
+        "life_energy_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planFiveSStep"
+          },
+          "title": "生命能量5S疗法操作列表"
+        },
+        "regulate_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planFiveSStep"
+          },
+          "title": "九象5S特色调理操作列表"
         }
       }
+    },
+    "external_treatment_planFiveSStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "position": {
+          "type": "string",
+          "title": "体位"
+        },
+        "technique": {
+          "type": "string",
+          "title": "手法"
+        },
+        "operation_direction": {
+          "type": "string",
+          "title": "操作方向"
+        },
+        "duration": {
+          "type": "string",
+          "format": "int64",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "生命能量5s疗法和九象5S特色调理"
     },
     "external_treatment_planMassageStep": {
       "type": "object",
@@ -621,6 +684,27 @@
         "pictures": {
           "type": "string",
           "title": "配图"
+        }
+      }
+    },
+    "external_treatment_planServiceInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "服务详情"
+        },
+        "details": {
+          "type": "string",
+          "title": "详情"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
         }
       }
     },
