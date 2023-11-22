@@ -2243,8 +2243,6 @@ func (m *FiveSStep) validate(all bool) error {
 
 	// no validation rules for Position
 
-	// no validation rules for Technique
-
 	// no validation rules for OperationDirection
 
 	// no validation rules for Duration

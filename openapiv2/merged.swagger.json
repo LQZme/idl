@@ -9906,9 +9906,12 @@
 					"title": "体位",
 					"type": "string"
 				},
-				"technique": {
+				"techniques": {
+					"items": {
+						"type": "string"
+					},
 					"title": "手法",
-					"type": "string"
+					"type": "array"
 				}
 			},
 			"title": "生命能量5s疗法和九象5S特色调理",

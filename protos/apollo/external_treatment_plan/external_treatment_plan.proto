@@ -237,7 +237,7 @@ message PatStep {
 message FiveSStep {
   string content = 4; // 步骤内容
   string position = 6; // 体位
-  string technique = 7; // 手法
+  repeated string techniques = 7; // 手法
   string operation_direction = 8; // 操作方向
   int64 duration = 9; // 时长（分钟）
   string efficacy = 10; // 功效
