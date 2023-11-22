@@ -1208,6 +1208,42 @@ func (m *ExternalTreatmentPlan) validate(all bool) error {
 
 	// no validation rules for UpdateTime
 
+	// no validation rules for ServiceName
+
+	for idx, item := range m.GetServices() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ExternalTreatmentPlanValidationError{
+						field:  fmt.Sprintf("Services[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ExternalTreatmentPlanValidationError{
+						field:  fmt.Sprintf("Services[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ExternalTreatmentPlanValidationError{
+					field:  fmt.Sprintf("Services[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
 	for idx, item := range m.GetMassageSteps() {
 		_, _ = idx, item
 
@@ -1378,6 +1414,74 @@ func (m *ExternalTreatmentPlan) validate(all bool) error {
 
 	}
 
+	for idx, item := range m.GetLifeEnergySteps() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ExternalTreatmentPlanValidationError{
+						field:  fmt.Sprintf("LifeEnergySteps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ExternalTreatmentPlanValidationError{
+						field:  fmt.Sprintf("LifeEnergySteps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ExternalTreatmentPlanValidationError{
+					field:  fmt.Sprintf("LifeEnergySteps[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetRegulateSteps() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ExternalTreatmentPlanValidationError{
+						field:  fmt.Sprintf("RegulateSteps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ExternalTreatmentPlanValidationError{
+						field:  fmt.Sprintf("RegulateSteps[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ExternalTreatmentPlanValidationError{
+					field:  fmt.Sprintf("RegulateSteps[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
 	if len(errors) > 0 {
 		return ExternalTreatmentPlanMultiError(errors)
 	}
@@ -1457,6 +1561,113 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ExternalTreatmentPlanValidationError{}
+
+// Validate checks the field values on ServiceInfo with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *ServiceInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ServiceInfo with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in ServiceInfoMultiError, or
+// nil if none found.
+func (m *ServiceInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ServiceInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for Details
+
+	// no validation rules for Pictures
+
+	// no validation rules for Remark
+
+	if len(errors) > 0 {
+		return ServiceInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// ServiceInfoMultiError is an error wrapping multiple validation errors
+// returned by ServiceInfo.ValidateAll() if the designated constraints aren't met.
+type ServiceInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ServiceInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ServiceInfoMultiError) AllErrors() []error { return m }
+
+// ServiceInfoValidationError is the validation error returned by
+// ServiceInfo.Validate if the designated constraints aren't met.
+type ServiceInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ServiceInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ServiceInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ServiceInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ServiceInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ServiceInfoValidationError) ErrorName() string { return "ServiceInfoValidationError" }
+
+// Error satisfies the builtin error interface
+func (e ServiceInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sServiceInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ServiceInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ServiceInfoValidationError{}
 
 // Validate checks the field values on MassageStep with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
@@ -2005,6 +2216,119 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = PatStepValidationError{}
+
+// Validate checks the field values on FiveSStep with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *FiveSStep) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on FiveSStep with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in FiveSStepMultiError, or nil
+// if none found.
+func (m *FiveSStep) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *FiveSStep) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Content
+
+	// no validation rules for Position
+
+	// no validation rules for Technique
+
+	// no validation rules for OperationDirection
+
+	// no validation rules for Duration
+
+	// no validation rules for Efficacy
+
+	// no validation rules for Pictures
+
+	if len(errors) > 0 {
+		return FiveSStepMultiError(errors)
+	}
+
+	return nil
+}
+
+// FiveSStepMultiError is an error wrapping multiple validation errors returned
+// by FiveSStep.ValidateAll() if the designated constraints aren't met.
+type FiveSStepMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m FiveSStepMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m FiveSStepMultiError) AllErrors() []error { return m }
+
+// FiveSStepValidationError is the validation error returned by
+// FiveSStep.Validate if the designated constraints aren't met.
+type FiveSStepValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e FiveSStepValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e FiveSStepValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e FiveSStepValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e FiveSStepValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e FiveSStepValidationError) ErrorName() string { return "FiveSStepValidationError" }
+
+// Error satisfies the builtin error interface
+func (e FiveSStepValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sFiveSStep.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = FiveSStepValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = FiveSStepValidationError{}
 
 // Validate checks the field values on DeletePlanRequest with the rules defined
 // in the proto definition for this message. If any rules are violated, the

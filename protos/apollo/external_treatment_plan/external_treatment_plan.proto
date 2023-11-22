@@ -146,7 +146,7 @@ message ListPlanResponse {
 message ExternalTreatmentPlan {
   string code = 2; // 编码
   string name = 3; // 项目名称
-  string desc = 4; // 项目介绍(方法)
+  string desc = 4; // 项目介绍(方法、服务介绍)
   string disease_code = 23; // 病症编码
   string disease = 13; // 病名
   string dialectical_classification = 14; // 辩证分型
@@ -168,11 +168,22 @@ message ExternalTreatmentPlan {
   string therapeutic_method = 22; // 治法
   string updater = 25; // 更新人
   string update_time = 26; // 更新时间
+  string service_name = 35; // 服务名称
+  repeated ServiceInfo services = 32; // 服务列表
   repeated MassageStep massage_steps = 27; // 古法经络按摩操作列表
   repeated PotStep pot_steps = 28; // 纳米国瓷能量罐操作列表
   repeated MoxibustionStep moxibustion_steps = 29; // 智能红外光灸操作列表
   repeated PhysicalStep physical_steps = 30; // 九象特色体质调理操作列表
   repeated PatStep pat_steps = 31; // 自然拍打法操作列表
+  repeated FiveSStep life_energy_steps = 33; // 生命能量5S疗法操作列表
+  repeated FiveSStep regulate_steps = 34; // 九象5S特色调理操作列表
+}
+
+message ServiceInfo {
+  string name = 1; // 服务详情
+  string details = 2; // 详情
+  string pictures = 3; // 配图
+  string remark = 4; // 备注
 }
 
 message MassageStep {
@@ -216,6 +227,17 @@ message PatStep {
   string key_acupoint = 5; // 重点穴位
   string position = 6; // 体位
   repeated string techniques = 7; // 手法
+  string operation_direction = 8; // 操作方向
+  int64 duration = 9; // 时长（分钟）
+  string efficacy = 10; // 功效
+  string pictures = 11; // 配图
+}
+
+// 生命能量5s疗法和九象5S特色调理
+message FiveSStep {
+  string content = 4; // 步骤内容
+  string position = 6; // 体位
+  string technique = 7; // 手法
   string operation_direction = 8; // 操作方向
   int64 duration = 9; // 时长（分钟）
   string efficacy = 10; // 功效

@@ -9668,7 +9668,7 @@
 					"type": "string"
 				},
 				"desc": {
-					"title": "项目介绍(方法)",
+					"title": "项目介绍(方法、服务介绍)",
 					"type": "string"
 				},
 				"dialectical_classification": {
@@ -9686,6 +9686,14 @@
 				"disease_code": {
 					"title": "病症编码",
 					"type": "string"
+				},
+				"life_energy_steps": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planFiveSStep",
+						"type": "object"
+					},
+					"title": "生命能量5S疗法操作列表",
+					"type": "array"
 				},
 				"main_acupoint": {
 					"title": "主穴",
@@ -9751,9 +9759,29 @@
 					"title": "纳米国瓷能量罐操作列表",
 					"type": "array"
 				},
+				"regulate_steps": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planFiveSStep",
+						"type": "object"
+					},
+					"title": "九象5S特色调理操作列表",
+					"type": "array"
+				},
 				"remark": {
 					"title": "备注",
 					"type": "string"
+				},
+				"service_name": {
+					"title": "服务名称",
+					"type": "string"
+				},
+				"services": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planServiceInfo",
+						"type": "object"
+					},
+					"title": "服务列表",
+					"type": "array"
 				},
 				"status": {
 					"format": "int64",
@@ -9849,6 +9877,41 @@
 				}
 			},
 			"title": "外治方案机构授权表",
+			"type": "object"
+		},
+		"external_treatment_planFiveSStep": {
+			"properties": {
+				"content": {
+					"title": "步骤内容",
+					"type": "string"
+				},
+				"duration": {
+					"format": "int64",
+					"title": "时长（分钟）",
+					"type": "string"
+				},
+				"efficacy": {
+					"title": "功效",
+					"type": "string"
+				},
+				"operation_direction": {
+					"title": "操作方向",
+					"type": "string"
+				},
+				"pictures": {
+					"title": "配图",
+					"type": "string"
+				},
+				"position": {
+					"title": "体位",
+					"type": "string"
+				},
+				"technique": {
+					"title": "手法",
+					"type": "string"
+				}
+			},
+			"title": "生命能量5s疗法和九象5S特色调理",
 			"type": "object"
 		},
 		"external_treatment_planListPlanAllocationResponse": {
@@ -10055,6 +10118,27 @@
 					},
 					"title": "手法",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatment_planServiceInfo": {
+			"properties": {
+				"details": {
+					"title": "详情",
+					"type": "string"
+				},
+				"name": {
+					"title": "服务详情",
+					"type": "string"
+				},
+				"pictures": {
+					"title": "配图",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
 				}
 			},
 			"type": "object"
