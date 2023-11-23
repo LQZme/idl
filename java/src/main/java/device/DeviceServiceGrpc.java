@@ -390,6 +390,68 @@ public final class DeviceServiceGrpc {
     return getUnbindMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<device.Device.CreateDeviceRequest,
+      device.Device.CreateDeviceFlagResponse> getCreateDeviceMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "createDevice",
+      requestType = device.Device.CreateDeviceRequest.class,
+      responseType = device.Device.CreateDeviceFlagResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Device.CreateDeviceRequest,
+      device.Device.CreateDeviceFlagResponse> getCreateDeviceMethod() {
+    io.grpc.MethodDescriptor<device.Device.CreateDeviceRequest, device.Device.CreateDeviceFlagResponse> getCreateDeviceMethod;
+    if ((getCreateDeviceMethod = DeviceServiceGrpc.getCreateDeviceMethod) == null) {
+      synchronized (DeviceServiceGrpc.class) {
+        if ((getCreateDeviceMethod = DeviceServiceGrpc.getCreateDeviceMethod) == null) {
+          DeviceServiceGrpc.getCreateDeviceMethod = getCreateDeviceMethod =
+              io.grpc.MethodDescriptor.<device.Device.CreateDeviceRequest, device.Device.CreateDeviceFlagResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "createDevice"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.CreateDeviceRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.CreateDeviceFlagResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DeviceServiceMethodDescriptorSupplier("createDevice"))
+              .build();
+        }
+      }
+    }
+    return getCreateDeviceMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Device.BatchCreateDeviceRequest,
+      device.Device.BatchCreateDeviceFlagResponse> getBatchCreateDeviceMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "batchCreateDevice",
+      requestType = device.Device.BatchCreateDeviceRequest.class,
+      responseType = device.Device.BatchCreateDeviceFlagResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Device.BatchCreateDeviceRequest,
+      device.Device.BatchCreateDeviceFlagResponse> getBatchCreateDeviceMethod() {
+    io.grpc.MethodDescriptor<device.Device.BatchCreateDeviceRequest, device.Device.BatchCreateDeviceFlagResponse> getBatchCreateDeviceMethod;
+    if ((getBatchCreateDeviceMethod = DeviceServiceGrpc.getBatchCreateDeviceMethod) == null) {
+      synchronized (DeviceServiceGrpc.class) {
+        if ((getBatchCreateDeviceMethod = DeviceServiceGrpc.getBatchCreateDeviceMethod) == null) {
+          DeviceServiceGrpc.getBatchCreateDeviceMethod = getBatchCreateDeviceMethod =
+              io.grpc.MethodDescriptor.<device.Device.BatchCreateDeviceRequest, device.Device.BatchCreateDeviceFlagResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "batchCreateDevice"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.BatchCreateDeviceRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.BatchCreateDeviceFlagResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DeviceServiceMethodDescriptorSupplier("batchCreateDevice"))
+              .build();
+        }
+      }
+    }
+    return getBatchCreateDeviceMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -561,6 +623,26 @@ public final class DeviceServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUnbindMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 创建单个设备
+     * </pre>
+     */
+    public void createDevice(device.Device.CreateDeviceRequest request,
+        io.grpc.stub.StreamObserver<device.Device.CreateDeviceFlagResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateDeviceMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 批量创建设备
+     * </pre>
+     */
+    public void batchCreateDevice(device.Device.BatchCreateDeviceRequest request,
+        io.grpc.stub.StreamObserver<device.Device.BatchCreateDeviceFlagResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getBatchCreateDeviceMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -647,6 +729,20 @@ public final class DeviceServiceGrpc {
                 device.Device.UnBindRequest,
                 device.Device.UnBindResponse>(
                   this, METHODID_UNBIND)))
+          .addMethod(
+            getCreateDeviceMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Device.CreateDeviceRequest,
+                device.Device.CreateDeviceFlagResponse>(
+                  this, METHODID_CREATE_DEVICE)))
+          .addMethod(
+            getBatchCreateDeviceMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Device.BatchCreateDeviceRequest,
+                device.Device.BatchCreateDeviceFlagResponse>(
+                  this, METHODID_BATCH_CREATE_DEVICE)))
           .build();
     }
   }
@@ -799,6 +895,28 @@ public final class DeviceServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUnbindMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 创建单个设备
+     * </pre>
+     */
+    public void createDevice(device.Device.CreateDeviceRequest request,
+        io.grpc.stub.StreamObserver<device.Device.CreateDeviceFlagResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCreateDeviceMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 批量创建设备
+     * </pre>
+     */
+    public void batchCreateDevice(device.Device.BatchCreateDeviceRequest request,
+        io.grpc.stub.StreamObserver<device.Device.BatchCreateDeviceFlagResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getBatchCreateDeviceMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -936,6 +1054,26 @@ public final class DeviceServiceGrpc {
     public device.Device.UnBindResponse unbind(device.Device.UnBindRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUnbindMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 创建单个设备
+     * </pre>
+     */
+    public device.Device.CreateDeviceFlagResponse createDevice(device.Device.CreateDeviceRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCreateDeviceMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 批量创建设备
+     * </pre>
+     */
+    public device.Device.BatchCreateDeviceFlagResponse batchCreateDevice(device.Device.BatchCreateDeviceRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getBatchCreateDeviceMethod(), getCallOptions(), request);
     }
   }
 
@@ -1087,6 +1225,28 @@ public final class DeviceServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUnbindMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 创建单个设备
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Device.CreateDeviceFlagResponse> createDevice(
+        device.Device.CreateDeviceRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCreateDeviceMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 批量创建设备
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Device.BatchCreateDeviceFlagResponse> batchCreateDevice(
+        device.Device.BatchCreateDeviceRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getBatchCreateDeviceMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_QUERY_DEVICE_LIST = 0;
@@ -1101,6 +1261,8 @@ public final class DeviceServiceGrpc {
   private static final int METHODID_HEARTBEAT = 9;
   private static final int METHODID_QUERY_DEVICE_ALL_INFO_BY_SN = 10;
   private static final int METHODID_UNBIND = 11;
+  private static final int METHODID_CREATE_DEVICE = 12;
+  private static final int METHODID_BATCH_CREATE_DEVICE = 13;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1166,6 +1328,14 @@ public final class DeviceServiceGrpc {
         case METHODID_UNBIND:
           serviceImpl.unbind((device.Device.UnBindRequest) request,
               (io.grpc.stub.StreamObserver<device.Device.UnBindResponse>) responseObserver);
+          break;
+        case METHODID_CREATE_DEVICE:
+          serviceImpl.createDevice((device.Device.CreateDeviceRequest) request,
+              (io.grpc.stub.StreamObserver<device.Device.CreateDeviceFlagResponse>) responseObserver);
+          break;
+        case METHODID_BATCH_CREATE_DEVICE:
+          serviceImpl.batchCreateDevice((device.Device.BatchCreateDeviceRequest) request,
+              (io.grpc.stub.StreamObserver<device.Device.BatchCreateDeviceFlagResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -1240,6 +1410,8 @@ public final class DeviceServiceGrpc {
               .addMethod(getHeartbeatMethod())
               .addMethod(getQueryDeviceAllInfoBySnMethod())
               .addMethod(getUnbindMethod())
+              .addMethod(getCreateDeviceMethod())
+              .addMethod(getBatchCreateDeviceMethod())
               .build();
         }
       }

@@ -17,6 +17,39 @@
 		"application/json"
 	],
 	"paths": {
+		"/device-manage/batch-create": {
+			"post": {
+				"operationId": "DeviceService_batchCreateDevice",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceBatchCreateDeviceRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceBatchCreateDeviceFlagResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量创建设备",
+				"tags": [
+					"DeviceService"
+				]
+			}
+		},
 		"/device-manage/bind": {
 			"post": {
 				"operationId": "DeviceService_BindDevice",
@@ -116,6 +149,39 @@
 					}
 				},
 				"summary": "设备数量统计",
+				"tags": [
+					"DeviceService"
+				]
+			}
+		},
+		"/device-manage/create": {
+			"post": {
+				"operationId": "DeviceService_createDevice",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceCreateDeviceRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCreateDeviceFlagResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建单个设备",
 				"tags": [
 					"DeviceService"
 				]
@@ -7762,6 +7828,27 @@
 			},
 			"type": "object"
 		},
+		"deviceBatchCreateDeviceFlagResponse": {
+			"properties": {
+				"flag": {
+					"title": "true 创建成功 false 创建失败",
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"deviceBatchCreateDeviceRequest": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/deviceCreateDeviceRequest",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"deviceBindDeviceRequest": {
 			"properties": {
 				"clinicCode": {
@@ -8130,6 +8217,49 @@
 				"flag": {
 					"title": "创建成功与否",
 					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"deviceCreateDeviceFlagResponse": {
+			"properties": {
+				"flag": {
+					"title": "true 创建成功 false 创建失败",
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"deviceCreateDeviceRequest": {
+			"properties": {
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
+				"hardwareVersion": {
+					"title": "硬件版本",
+					"type": "string"
+				},
+				"model": {
+					"title": "型号",
+					"type": "string"
+				},
+				"productionNo": {
+					"title": "生产编号",
+					"type": "string"
+				},
+				"sn": {
+					"title": "设备编码",
+					"type": "string"
+				},
+				"softwareVersion": {
+					"title": "软件版本",
+					"type": "string"
+				},
+				"type": {
+					"format": "int32",
+					"title": "设备类型 1:检查",
+					"type": "integer"
 				}
 			},
 			"type": "object"

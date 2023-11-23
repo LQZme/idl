@@ -35,6 +35,477 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on BatchCreateDeviceFlagResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *BatchCreateDeviceFlagResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on BatchCreateDeviceFlagResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// BatchCreateDeviceFlagResponseMultiError, or nil if none found.
+func (m *BatchCreateDeviceFlagResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *BatchCreateDeviceFlagResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Flag
+
+	if len(errors) > 0 {
+		return BatchCreateDeviceFlagResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// BatchCreateDeviceFlagResponseMultiError is an error wrapping multiple
+// validation errors returned by BatchCreateDeviceFlagResponse.ValidateAll()
+// if the designated constraints aren't met.
+type BatchCreateDeviceFlagResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m BatchCreateDeviceFlagResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m BatchCreateDeviceFlagResponseMultiError) AllErrors() []error { return m }
+
+// BatchCreateDeviceFlagResponseValidationError is the validation error
+// returned by BatchCreateDeviceFlagResponse.Validate if the designated
+// constraints aren't met.
+type BatchCreateDeviceFlagResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e BatchCreateDeviceFlagResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e BatchCreateDeviceFlagResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e BatchCreateDeviceFlagResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e BatchCreateDeviceFlagResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e BatchCreateDeviceFlagResponseValidationError) ErrorName() string {
+	return "BatchCreateDeviceFlagResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e BatchCreateDeviceFlagResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sBatchCreateDeviceFlagResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = BatchCreateDeviceFlagResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = BatchCreateDeviceFlagResponseValidationError{}
+
+// Validate checks the field values on BatchCreateDeviceRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *BatchCreateDeviceRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on BatchCreateDeviceRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// BatchCreateDeviceRequestMultiError, or nil if none found.
+func (m *BatchCreateDeviceRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *BatchCreateDeviceRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, BatchCreateDeviceRequestValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, BatchCreateDeviceRequestValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return BatchCreateDeviceRequestValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return BatchCreateDeviceRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// BatchCreateDeviceRequestMultiError is an error wrapping multiple validation
+// errors returned by BatchCreateDeviceRequest.ValidateAll() if the designated
+// constraints aren't met.
+type BatchCreateDeviceRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m BatchCreateDeviceRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m BatchCreateDeviceRequestMultiError) AllErrors() []error { return m }
+
+// BatchCreateDeviceRequestValidationError is the validation error returned by
+// BatchCreateDeviceRequest.Validate if the designated constraints aren't met.
+type BatchCreateDeviceRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e BatchCreateDeviceRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e BatchCreateDeviceRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e BatchCreateDeviceRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e BatchCreateDeviceRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e BatchCreateDeviceRequestValidationError) ErrorName() string {
+	return "BatchCreateDeviceRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e BatchCreateDeviceRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sBatchCreateDeviceRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = BatchCreateDeviceRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = BatchCreateDeviceRequestValidationError{}
+
+// Validate checks the field values on CreateDeviceRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CreateDeviceRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CreateDeviceRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CreateDeviceRequestMultiError, or nil if none found.
+func (m *CreateDeviceRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CreateDeviceRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Sn
+
+	// no validation rules for DeviceName
+
+	if m.Model != nil {
+		// no validation rules for Model
+	}
+
+	if m.Type != nil {
+		// no validation rules for Type
+	}
+
+	if m.ProductionNo != nil {
+		// no validation rules for ProductionNo
+	}
+
+	if m.SoftwareVersion != nil {
+		// no validation rules for SoftwareVersion
+	}
+
+	if m.HardwareVersion != nil {
+		// no validation rules for HardwareVersion
+	}
+
+	if len(errors) > 0 {
+		return CreateDeviceRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CreateDeviceRequestMultiError is an error wrapping multiple validation
+// errors returned by CreateDeviceRequest.ValidateAll() if the designated
+// constraints aren't met.
+type CreateDeviceRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CreateDeviceRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CreateDeviceRequestMultiError) AllErrors() []error { return m }
+
+// CreateDeviceRequestValidationError is the validation error returned by
+// CreateDeviceRequest.Validate if the designated constraints aren't met.
+type CreateDeviceRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CreateDeviceRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CreateDeviceRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CreateDeviceRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CreateDeviceRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CreateDeviceRequestValidationError) ErrorName() string {
+	return "CreateDeviceRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CreateDeviceRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCreateDeviceRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CreateDeviceRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CreateDeviceRequestValidationError{}
+
+// Validate checks the field values on CreateDeviceFlagResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CreateDeviceFlagResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CreateDeviceFlagResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CreateDeviceFlagResponseMultiError, or nil if none found.
+func (m *CreateDeviceFlagResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CreateDeviceFlagResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Flag
+
+	if len(errors) > 0 {
+		return CreateDeviceFlagResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// CreateDeviceFlagResponseMultiError is an error wrapping multiple validation
+// errors returned by CreateDeviceFlagResponse.ValidateAll() if the designated
+// constraints aren't met.
+type CreateDeviceFlagResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CreateDeviceFlagResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CreateDeviceFlagResponseMultiError) AllErrors() []error { return m }
+
+// CreateDeviceFlagResponseValidationError is the validation error returned by
+// CreateDeviceFlagResponse.Validate if the designated constraints aren't met.
+type CreateDeviceFlagResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CreateDeviceFlagResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CreateDeviceFlagResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CreateDeviceFlagResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CreateDeviceFlagResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CreateDeviceFlagResponseValidationError) ErrorName() string {
+	return "CreateDeviceFlagResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CreateDeviceFlagResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCreateDeviceFlagResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CreateDeviceFlagResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CreateDeviceFlagResponseValidationError{}
+
 // Validate checks the field values on UnBindRequest with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.

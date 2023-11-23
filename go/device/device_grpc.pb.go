@@ -46,6 +46,10 @@ type DeviceServiceClient interface {
 	QueryDeviceAllInfoBySn(ctx context.Context, in *SnCodesQueryRequest, opts ...grpc.CallOption) (*DeviceInfoListResponse, error)
 	// 解除绑定
 	Unbind(ctx context.Context, in *UnBindRequest, opts ...grpc.CallOption) (*UnBindResponse, error)
+	// 创建单个设备
+	CreateDevice(ctx context.Context, in *CreateDeviceRequest, opts ...grpc.CallOption) (*CreateDeviceFlagResponse, error)
+	// 批量创建设备
+	BatchCreateDevice(ctx context.Context, in *BatchCreateDeviceRequest, opts ...grpc.CallOption) (*BatchCreateDeviceFlagResponse, error)
 }
 
 type deviceServiceClient struct {
@@ -164,6 +168,24 @@ func (c *deviceServiceClient) Unbind(ctx context.Context, in *UnBindRequest, opt
 	return out, nil
 }
 
+func (c *deviceServiceClient) CreateDevice(ctx context.Context, in *CreateDeviceRequest, opts ...grpc.CallOption) (*CreateDeviceFlagResponse, error) {
+	out := new(CreateDeviceFlagResponse)
+	err := c.cc.Invoke(ctx, "/device.DeviceService/createDevice", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *deviceServiceClient) BatchCreateDevice(ctx context.Context, in *BatchCreateDeviceRequest, opts ...grpc.CallOption) (*BatchCreateDeviceFlagResponse, error) {
+	out := new(BatchCreateDeviceFlagResponse)
+	err := c.cc.Invoke(ctx, "/device.DeviceService/batchCreateDevice", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // DeviceServiceServer is the server API for DeviceService service.
 // All implementations must embed UnimplementedDeviceServiceServer
 // for forward compatibility
@@ -192,6 +214,10 @@ type DeviceServiceServer interface {
 	QueryDeviceAllInfoBySn(context.Context, *SnCodesQueryRequest) (*DeviceInfoListResponse, error)
 	// 解除绑定
 	Unbind(context.Context, *UnBindRequest) (*UnBindResponse, error)
+	// 创建单个设备
+	CreateDevice(context.Context, *CreateDeviceRequest) (*CreateDeviceFlagResponse, error)
+	// 批量创建设备
+	BatchCreateDevice(context.Context, *BatchCreateDeviceRequest) (*BatchCreateDeviceFlagResponse, error)
 	mustEmbedUnimplementedDeviceServiceServer()
 }
 
@@ -234,6 +260,12 @@ func (UnimplementedDeviceServiceServer) QueryDeviceAllInfoBySn(context.Context, 
 }
 func (UnimplementedDeviceServiceServer) Unbind(context.Context, *UnBindRequest) (*UnBindResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Unbind not implemented")
+}
+func (UnimplementedDeviceServiceServer) CreateDevice(context.Context, *CreateDeviceRequest) (*CreateDeviceFlagResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateDevice not implemented")
+}
+func (UnimplementedDeviceServiceServer) BatchCreateDevice(context.Context, *BatchCreateDeviceRequest) (*BatchCreateDeviceFlagResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method BatchCreateDevice not implemented")
 }
 func (UnimplementedDeviceServiceServer) mustEmbedUnimplementedDeviceServiceServer() {}
 
@@ -464,6 +496,42 @@ func _DeviceService_Unbind_Handler(srv interface{}, ctx context.Context, dec fun
 	return interceptor(ctx, in, info, handler)
 }
 
+func _DeviceService_CreateDevice_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CreateDeviceRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DeviceServiceServer).CreateDevice(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.DeviceService/createDevice",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DeviceServiceServer).CreateDevice(ctx, req.(*CreateDeviceRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _DeviceService_BatchCreateDevice_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(BatchCreateDeviceRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DeviceServiceServer).BatchCreateDevice(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.DeviceService/batchCreateDevice",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DeviceServiceServer).BatchCreateDevice(ctx, req.(*BatchCreateDeviceRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // DeviceService_ServiceDesc is the grpc.ServiceDesc for DeviceService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -518,6 +586,14 @@ var DeviceService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Unbind",
 			Handler:    _DeviceService_Unbind_Handler,
+		},
+		{
+			MethodName: "createDevice",
+			Handler:    _DeviceService_CreateDevice_Handler,
+		},
+		{
+			MethodName: "batchCreateDevice",
+			Handler:    _DeviceService_BatchCreateDevice_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
