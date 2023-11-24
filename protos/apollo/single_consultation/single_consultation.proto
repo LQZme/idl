@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package apollo.single_consultation;
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/single_consultation";
+option java_package = "apollo.single_consultation";
+option java_outer_classname = "SingleConsultationOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+import "apollo/multiple_symptoms/multiple_symptoms.proto";
+
+service SingleConsultationService {
+  //获取所有病症的树行结构
+  rpc GetDiseaseTree(google.protobuf.Empty) returns (multiple_symptoms.DiseaseTreeResp) {
+    option (google.api.http) = {
+      get: "/v1/single_consultation/tree"
+    };
+  };
+}
