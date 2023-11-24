@@ -117,6 +117,19 @@ service DeviceService {
       body: "*"
     };
   }
+
+  // 校验设备编码是否重复
+  rpc checkSnCodeExist(SnCodesQueryRequest) returns (ExistSnCodesResponse){
+    option (google.api.http) = {
+      post: "/device-manage/check-exist"
+      body: "*"
+    };
+  }
+}
+
+message ExistSnCodesResponse {
+  // 没有重复则返回空，有重复则会返回已,拼接snCode字符
+  optional string snCodeStr = 1;
 }
 
 message BatchCreateDeviceFlagResponse{
