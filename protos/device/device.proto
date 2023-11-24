@@ -101,6 +101,53 @@ service DeviceService {
       body: "*"
     };
   }
+
+  // 创建单个设备
+  rpc createDevice(CreateDeviceRequest) returns (CreateDeviceFlagResponse){
+    option (google.api.http) = {
+      post: "/device-manage/create"
+      body: "*"
+    };
+  }
+
+  // 批量创建设备
+  rpc batchCreateDevice(BatchCreateDeviceRequest) returns (BatchCreateDeviceFlagResponse){
+    option (google.api.http) = {
+      post: "/device-manage/batch-create"
+      body: "*"
+    };
+  }
+}
+
+message BatchCreateDeviceFlagResponse{
+  // true 创建成功 false 创建失败
+  bool flag = 1;
+}
+
+message BatchCreateDeviceRequest{
+  repeated CreateDeviceRequest items = 1;
+}
+
+message CreateDeviceRequest{
+  // 设备编码
+  string sn = 1;
+  // 设备名称
+  string deviceName = 2;
+  // 型号
+  optional string model = 3;
+  // 设备类型 1:检查
+  optional int32 type = 4;
+  // 生产编号
+  optional string productionNo = 5;
+  // 软件版本
+  optional string softwareVersion = 6;
+  // 硬件版本
+  optional string hardwareVersion = 7;
+}
+
+message CreateDeviceFlagResponse{
+  // true 创建成功 false 创建失败
+  bool flag = 1;
 }
 
 message UnBindRequest {
