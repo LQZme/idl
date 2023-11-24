@@ -83,6 +83,39 @@
 				]
 			}
 		},
+		"/device-manage/check-exist": {
+			"post": {
+				"operationId": "DeviceService_checkSnCodeExist",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceSnCodesQueryRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceExistSnCodesResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "校验设备编码是否重复",
+				"tags": [
+					"DeviceService"
+				]
+			}
+		},
 		"/device-manage/clinic-list": {
 			"get": {
 				"operationId": "DeviceService_QueryClinicList",
@@ -8732,6 +8765,15 @@
 				}
 			},
 			"title": "环境信息",
+			"type": "object"
+		},
+		"deviceExistSnCodesResponse": {
+			"properties": {
+				"snCodeStr": {
+					"title": "没有重复则返回空，有重复则会返回已,拼接snCode字符",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"deviceHeartbeatRequest": {
