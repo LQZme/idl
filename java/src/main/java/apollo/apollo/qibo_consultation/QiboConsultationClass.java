@@ -11282,54 +11282,57 @@ public final class QiboConsultationClass {
     java.lang.String[] descriptorData = {
       "\n0apollo/qibo_consultation/qibo_consulta" +
       "tion.proto\022\030apollo.qibo_consultation\032\034go" +
-      "ogle/api/annotations.proto\"\"\n\017MainSuitRe" +
-      "quest\022\017\n\007keyword\030\001 \001(\t\"I\n\020MainSuitRespon" +
-      "se\0225\n\005items\030\001 \003(\0132&.apollo.qibo_consulta" +
-      "tion.MainSuitItem\"*\n\014MainSuitItem\022\014\n\004nam" +
-      "e\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\"\335\001\n\023ConsultationRe" +
-      "quest\0221\n\tmain_suit\030\001 \003(\0132\036.apollo.qibo_c" +
-      "onsultation.item\022.\n\006status\030\002 \003(\0132\036.apoll" +
-      "o.qibo_consultation.item\0228\n\020operation_st" +
-      "atus\030\003 \003(\0132\036.apollo.qibo_consultation.it" +
-      "em\022\013\n\003sex\030\004 \001(\003\022\013\n\003age\030\005 \001(\003\022\017\n\007content\030" +
-      "\006 \001(\t\"E\n\024ConsultationResponse\022-\n\005items\030\001" +
-      " \003(\0132\036.apollo.qibo_consultation.item\"\344\001\n" +
-      "\004item\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\0228\n\020attri" +
-      "bute_select\030\003 \003(\0132\036.apollo.qibo_consulta" +
-      "tion.item\022\020\n\010position\030\004 \001(\003\022\021\n\toperation" +
-      "\030\005 \001(\003\0222\n\nsubject_to\030\006 \003(\0132\036.apollo.qibo" +
-      "_consultation.item\022/\n\007content\030\007 \003(\0132\036.ap" +
-      "ollo.qibo_consultation.item\"G\n\rDiagnosis" +
-      "Item\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005value\030" +
-      "\003 \001(\002\022\r\n\005units\030\004 \001(\t\"\366\001\n\025DiagnosisRespon" +
-      "seItem\022\026\n\016medical_record\030\001 \001(\t\022\r\n\005usage\030" +
-      "\002 \001(\t\0228\n\007symptom\030\003 \003(\0132\'.apollo.qibo_con" +
-      "sultation.DiagnosisItem\022=\n\014prescription\030" +
-      "\004 \003(\0132\'.apollo.qibo_consultation.Diagnos" +
-      "isItem\022=\n\014disease_name\030\005 \003(\0132\'.apollo.qi" +
-      "bo_consultation.DiagnosisItem\"S\n\021Diagnos" +
-      "isResponse\022>\n\005items\030\001 \003(\0132/.apollo.qibo_" +
-      "consultation.DiagnosisResponseItem2\301\003\n\027Q" +
-      "iboConsultationService\022\217\001\n\014Consultation\022" +
-      "-.apollo.qibo_consultation.ConsultationR" +
-      "equest\032..apollo.qibo_consultation.Consul" +
-      "tationResponse\" \202\323\344\223\002\032\"\025/v1/qibo/consult" +
-      "ation:\001*\022\212\001\n\010MainSuit\022).apollo.qibo_cons" +
-      "ultation.MainSuitRequest\032*.apollo.qibo_c" +
-      "onsultation.MainSuitResponse\"\'\202\323\344\223\002!\022\037/v" +
-      "1/qibo/consultation/main_suit\022\206\001\n\tDiagno" +
-      "sis\022-.apollo.qibo_consultation.Consultat" +
-      "ionRequest\032+.apollo.qibo_consultation.Di" +
-      "agnosisResponse\"\035\202\323\344\223\002\027\"\022/v1/qibo/diagno" +
-      "sis:\001*Bm\n\030apollo.qibo_consultationB\025Qibo" +
-      "ConsultationClassZ:gitlab.yzygs.com/phys" +
-      "ician/idl/go/apollo/qibo_consultationb\006p" +
-      "roto3"
+      "ogle/api/annotations.proto\0328apollo/assis" +
+      "ted_consultation/assisted_consultation.p" +
+      "roto\"\"\n\017MainSuitRequest\022\017\n\007keyword\030\001 \001(\t" +
+      "\"I\n\020MainSuitResponse\0225\n\005items\030\001 \003(\0132&.ap" +
+      "ollo.qibo_consultation.MainSuitItem\"*\n\014M" +
+      "ainSuitItem\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\"" +
+      "\335\001\n\023ConsultationRequest\0221\n\tmain_suit\030\001 \003" +
+      "(\0132\036.apollo.qibo_consultation.item\022.\n\006st" +
+      "atus\030\002 \003(\0132\036.apollo.qibo_consultation.it" +
+      "em\0228\n\020operation_status\030\003 \003(\0132\036.apollo.qi" +
+      "bo_consultation.item\022\013\n\003sex\030\004 \001(\003\022\013\n\003age" +
+      "\030\005 \001(\003\022\017\n\007content\030\006 \001(\t\"E\n\024ConsultationR" +
+      "esponse\022-\n\005items\030\001 \003(\0132\036.apollo.qibo_con" +
+      "sultation.item\"\344\001\n\004item\022\n\n\002id\030\001 \001(\t\022\014\n\004n" +
+      "ame\030\002 \001(\t\0228\n\020attribute_select\030\003 \003(\0132\036.ap" +
+      "ollo.qibo_consultation.item\022\020\n\010position\030" +
+      "\004 \001(\003\022\021\n\toperation\030\005 \001(\003\0222\n\nsubject_to\030\006" +
+      " \003(\0132\036.apollo.qibo_consultation.item\022/\n\007" +
+      "content\030\007 \003(\0132\036.apollo.qibo_consultation" +
+      ".item\"G\n\rDiagnosisItem\022\n\n\002id\030\001 \001(\t\022\014\n\004na" +
+      "me\030\002 \001(\t\022\r\n\005value\030\003 \001(\002\022\r\n\005units\030\004 \001(\t\"\366" +
+      "\001\n\025DiagnosisResponseItem\022\026\n\016medical_reco" +
+      "rd\030\001 \001(\t\022\r\n\005usage\030\002 \001(\t\0228\n\007symptom\030\003 \003(\013" +
+      "2\'.apollo.qibo_consultation.DiagnosisIte" +
+      "m\022=\n\014prescription\030\004 \003(\0132\'.apollo.qibo_co" +
+      "nsultation.DiagnosisItem\022=\n\014disease_name" +
+      "\030\005 \003(\0132\'.apollo.qibo_consultation.Diagno" +
+      "sisItem\"S\n\021DiagnosisResponse\022>\n\005items\030\001 " +
+      "\003(\0132/.apollo.qibo_consultation.Diagnosis" +
+      "ResponseItem2\332\003\n\027QiboConsultationService" +
+      "\022\217\001\n\014Consultation\022-.apollo.qibo_consulta" +
+      "tion.ConsultationRequest\032..apollo.qibo_c" +
+      "onsultation.ConsultationResponse\" \202\323\344\223\002\032" +
+      "\"\025/v1/qibo/consultation:\001*\022\212\001\n\010MainSuit\022" +
+      ").apollo.qibo_consultation.MainSuitReque" +
+      "st\032*.apollo.qibo_consultation.MainSuitRe" +
+      "sponse\"\'\202\323\344\223\002!\022\037/v1/qibo/consultation/ma" +
+      "in_suit\022\237\001\n\tDiagnosis\022-.apollo.qibo_cons" +
+      "ultation.ConsultationRequest\032D.apollo.as" +
+      "sisted_consultation.GetDiseaseInfoAndTre" +
+      "atmentPlanResponse\"\035\202\323\344\223\002\027\"\022/v1/qibo/dia" +
+      "gnosis:\001*Bm\n\030apollo.qibo_consultationB\025Q" +
+      "iboConsultationClassZ:gitlab.yzygs.com/p" +
+      "hysician/idl/go/apollo/qibo_consultation" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.api.AnnotationsProto.getDescriptor(),
+          apollo.assisted_consultation.AssistedConsultationOuterClass.getDescriptor(),
         });
     internal_static_apollo_qibo_consultation_MainSuitRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -11391,6 +11394,7 @@ public final class QiboConsultationClass {
     com.google.protobuf.Descriptors.FileDescriptor
         .internalUpdateFileDescriptor(descriptor, registry);
     com.google.api.AnnotationsProto.getDescriptor();
+    apollo.assisted_consultation.AssistedConsultationOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

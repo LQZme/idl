@@ -987,6 +987,9 @@
         "doctor": {
           "type": "string",
           "title": "医生"
+        },
+        "patient_id": {
+          "type": "string"
         }
       }
     }

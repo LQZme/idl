@@ -6,6 +6,7 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/qibo_consultation"
 option java_package = "apollo.qibo_consultation";
 option java_outer_classname = "QiboConsultationClass";
 import "google/api/annotations.proto";
+import "apollo/assisted_consultation/assisted_consultation.proto";
 
 // 岐伯问诊服务
 service QiboConsultationService {
@@ -22,7 +23,7 @@ service QiboConsultationService {
     };
   };
   // 诊断
-  rpc Diagnosis(ConsultationRequest) returns(DiagnosisResponse) {
+  rpc Diagnosis(ConsultationRequest) returns(assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse) {
     option (google.api.http) = {
       post: "/v1/qibo/diagnosis"
       body: "*"
