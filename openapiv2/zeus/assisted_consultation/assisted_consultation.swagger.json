@@ -142,8 +142,8 @@
           "title": "单位"
         },
         "quantity": {
-          "type": "string",
-          "format": "int64",
+          "type": "number",
+          "format": "float",
           "title": "数量"
         }
       }

@@ -7481,9 +7481,9 @@
 					"type": "string"
 				},
 				"quantity": {
-					"format": "int64",
+					"format": "float",
 					"title": "数量",
-					"type": "string"
+					"type": "number"
 				},
 				"unit": {
 					"title": "单位",
@@ -21898,9 +21898,9 @@
 					"type": "string"
 				},
 				"quantity": {
-					"format": "int64",
+					"format": "float",
 					"title": "数量",
-					"type": "string"
+					"type": "number"
 				},
 				"unit": {
 					"title": "单位",
@@ -21976,7 +21976,7 @@
 				},
 				"machining_type": {
 					"format": "int64",
-					"title": "加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备",
+					"title": "加工类型",
 					"type": "string"
 				},
 				"medical_record_id": {
