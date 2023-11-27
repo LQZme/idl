@@ -2506,6 +2506,7 @@
 				"operationId": "ExternalTreatmentPlanAllocationService_ChangeStatus",
 				"parameters": [
 					{
+						"format": "int64",
 						"in": "path",
 						"name": "id",
 						"required": true,
@@ -3040,6 +3041,7 @@
 				"operationId": "ExternalTreatmentAllocationService_ChangeStatus",
 				"parameters": [
 					{
+						"format": "int64",
 						"in": "path",
 						"name": "id",
 						"required": true,
@@ -10416,9 +10418,8 @@
 					},
 					"type": "array"
 				},
-				"plan_ids": {
+				"plan_codes": {
 					"items": {
-						"format": "int64",
 						"type": "string"
 					},
 					"type": "array"
