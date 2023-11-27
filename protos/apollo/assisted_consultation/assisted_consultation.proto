@@ -129,7 +129,7 @@ message Data {
   string code = 5; // 药材编码
   string name = 2; // 药材名称
   string unit = 3; // 单位
-  int64 quantity = 4; // 数量
+  float quantity = 4; // 数量
 }
 
 message GranularPrescriptionInfo {

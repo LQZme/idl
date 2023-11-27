@@ -1084,7 +1084,7 @@ public final class PrescriptionOuterClass {
 
     /**
      * <pre>
-     * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+     * 加工类型
      * </pre>
      *
      * <code>int64 machining_type = 4;</code>
@@ -1322,7 +1322,7 @@ public final class PrescriptionOuterClass {
     private long machiningType_ = 0L;
     /**
      * <pre>
-     * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+     * 加工类型
      * </pre>
      *
      * <code>int64 machining_type = 4;</code>
@@ -2294,7 +2294,7 @@ public final class PrescriptionOuterClass {
       private long machiningType_ ;
       /**
        * <pre>
-       * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+       * 加工类型
        * </pre>
        *
        * <code>int64 machining_type = 4;</code>
@@ -2306,7 +2306,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+       * 加工类型
        * </pre>
        *
        * <code>int64 machining_type = 4;</code>
@@ -2322,7 +2322,7 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+       * 加工类型
        * </pre>
        *
        * <code>int64 machining_type = 4;</code>
@@ -3151,10 +3151,10 @@ public final class PrescriptionOuterClass {
      * 数量
      * </pre>
      *
-     * <code>int64 quantity = 5;</code>
+     * <code>float quantity = 5;</code>
      * @return The quantity.
      */
-    long getQuantity();
+    float getQuantity();
 
     /**
      * <pre>
@@ -3472,17 +3472,17 @@ public final class PrescriptionOuterClass {
     }
 
     public static final int QUANTITY_FIELD_NUMBER = 5;
-    private long quantity_ = 0L;
+    private float quantity_ = 0F;
     /**
      * <pre>
      * 数量
      * </pre>
      *
-     * <code>int64 quantity = 5;</code>
+     * <code>float quantity = 5;</code>
      * @return The quantity.
      */
     @java.lang.Override
-    public long getQuantity() {
+    public float getQuantity() {
       return quantity_;
     }
 
@@ -3527,8 +3527,8 @@ public final class PrescriptionOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, unit_);
       }
-      if (quantity_ != 0L) {
-        output.writeInt64(5, quantity_);
+      if (java.lang.Float.floatToRawIntBits(quantity_) != 0) {
+        output.writeFloat(5, quantity_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(centerDrugId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, centerDrugId_);
@@ -3564,9 +3564,9 @@ public final class PrescriptionOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, unit_);
       }
-      if (quantity_ != 0L) {
+      if (java.lang.Float.floatToRawIntBits(quantity_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(5, quantity_);
+          .computeFloatSize(5, quantity_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(centerDrugId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, centerDrugId_);
@@ -3611,8 +3611,9 @@ public final class PrescriptionOuterClass {
           .equals(other.getCenterDrugName())) return false;
       if (!getUnit()
           .equals(other.getUnit())) return false;
-      if (getQuantity()
-          != other.getQuantity()) return false;
+      if (java.lang.Float.floatToIntBits(getQuantity())
+          != java.lang.Float.floatToIntBits(
+              other.getQuantity())) return false;
       if (getMachiningType()
           != other.getMachiningType()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -3643,7 +3644,7 @@ public final class PrescriptionOuterClass {
       hash = (37 * hash) + UNIT_FIELD_NUMBER;
       hash = (53 * hash) + getUnit().hashCode();
       hash = (37 * hash) + QUANTITY_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getQuantity());
       hash = (37 * hash) + MACHINING_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
@@ -3790,7 +3791,7 @@ public final class PrescriptionOuterClass {
         centerDrugId_ = "";
         centerDrugName_ = "";
         unit_ = "";
-        quantity_ = 0L;
+        quantity_ = 0F;
         machiningType_ = 0L;
         return this;
       }
@@ -3929,7 +3930,7 @@ public final class PrescriptionOuterClass {
           bitField0_ |= 0x00000040;
           onChanged();
         }
-        if (other.getQuantity() != 0L) {
+        if (other.getQuantity() != 0F) {
           setQuantity(other.getQuantity());
         }
         if (other.getMachiningType() != 0L) {
@@ -3981,11 +3982,11 @@ public final class PrescriptionOuterClass {
                 bitField0_ |= 0x00000040;
                 break;
               } // case 34
-              case 40: {
-                quantity_ = input.readInt64();
+              case 45: {
+                quantity_ = input.readFloat();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 40
+              } // case 45
               case 50: {
                 centerDrugId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
@@ -4559,17 +4560,17 @@ public final class PrescriptionOuterClass {
         return this;
       }
 
-      private long quantity_ ;
+      private float quantity_ ;
       /**
        * <pre>
        * 数量
        * </pre>
        *
-       * <code>int64 quantity = 5;</code>
+       * <code>float quantity = 5;</code>
        * @return The quantity.
        */
       @java.lang.Override
-      public long getQuantity() {
+      public float getQuantity() {
         return quantity_;
       }
       /**
@@ -4577,11 +4578,11 @@ public final class PrescriptionOuterClass {
        * 数量
        * </pre>
        *
-       * <code>int64 quantity = 5;</code>
+       * <code>float quantity = 5;</code>
        * @param value The quantity to set.
        * @return This builder for chaining.
        */
-      public Builder setQuantity(long value) {
+      public Builder setQuantity(float value) {
 
         quantity_ = value;
         bitField0_ |= 0x00000080;
@@ -4593,12 +4594,12 @@ public final class PrescriptionOuterClass {
        * 数量
        * </pre>
        *
-       * <code>int64 quantity = 5;</code>
+       * <code>float quantity = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearQuantity() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        quantity_ = 0L;
+        quantity_ = 0F;
         onChanged();
         return this;
       }
@@ -16952,7 +16953,7 @@ public final class PrescriptionOuterClass {
       "prescription_id\030\010 \001(\003\022\023\n\013his_drug_id\030\002 \001" +
       "(\t\022\025\n\rhis_drug_name\030\003 \001(\t\022\026\n\016center_drug" +
       "_id\030\006 \001(\t\022\030\n\020center_drug_name\030\007 \001(\t\022\014\n\004u" +
-      "nit\030\004 \001(\t\022\020\n\010quantity\030\005 \001(\003\022\026\n\016machining" +
+      "nit\030\004 \001(\t\022\020\n\010quantity\030\005 \001(\002\022\026\n\016machining" +
       "_type\030\t \001(\003\"3\n\026GetPrescriptionRequest\022\031\n" +
       "\021medical_record_id\030\001 \001(\003\"v\n\027GetPrescript" +
       "ionResponse\022\031\n\021medical_record_id\030\001 \001(\003\022@" +

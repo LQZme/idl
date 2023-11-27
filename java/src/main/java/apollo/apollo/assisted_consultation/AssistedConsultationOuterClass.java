@@ -17262,10 +17262,10 @@ public final class AssistedConsultationOuterClass {
      * 数量
      * </pre>
      *
-     * <code>int64 quantity = 4;</code>
+     * <code>float quantity = 4;</code>
      * @return The quantity.
      */
-    long getQuantity();
+    float getQuantity();
   }
   /**
    * Protobuf type {@code apollo.assisted_consultation.Data}
@@ -17495,17 +17495,17 @@ public final class AssistedConsultationOuterClass {
     }
 
     public static final int QUANTITY_FIELD_NUMBER = 4;
-    private long quantity_ = 0L;
+    private float quantity_ = 0F;
     /**
      * <pre>
      * 数量
      * </pre>
      *
-     * <code>int64 quantity = 4;</code>
+     * <code>float quantity = 4;</code>
      * @return The quantity.
      */
     @java.lang.Override
-    public long getQuantity() {
+    public float getQuantity() {
       return quantity_;
     }
 
@@ -17532,8 +17532,8 @@ public final class AssistedConsultationOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, unit_);
       }
-      if (quantity_ != 0L) {
-        output.writeInt64(4, quantity_);
+      if (java.lang.Float.floatToRawIntBits(quantity_) != 0) {
+        output.writeFloat(4, quantity_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, code_);
@@ -17556,9 +17556,9 @@ public final class AssistedConsultationOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, unit_);
       }
-      if (quantity_ != 0L) {
+      if (java.lang.Float.floatToRawIntBits(quantity_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(4, quantity_);
+          .computeFloatSize(4, quantity_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, code_);
@@ -17586,8 +17586,9 @@ public final class AssistedConsultationOuterClass {
           .equals(other.getName())) return false;
       if (!getUnit()
           .equals(other.getUnit())) return false;
-      if (getQuantity()
-          != other.getQuantity()) return false;
+      if (java.lang.Float.floatToIntBits(getQuantity())
+          != java.lang.Float.floatToIntBits(
+              other.getQuantity())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -17608,7 +17609,7 @@ public final class AssistedConsultationOuterClass {
       hash = (37 * hash) + UNIT_FIELD_NUMBER;
       hash = (53 * hash) + getUnit().hashCode();
       hash = (37 * hash) + QUANTITY_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getQuantity());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -17745,7 +17746,7 @@ public final class AssistedConsultationOuterClass {
         code_ = "";
         name_ = "";
         unit_ = "";
-        quantity_ = 0L;
+        quantity_ = 0F;
         return this;
       }
 
@@ -17860,7 +17861,7 @@ public final class AssistedConsultationOuterClass {
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (other.getQuantity() != 0L) {
+        if (other.getQuantity() != 0F) {
           setQuantity(other.getQuantity());
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -17904,11 +17905,11 @@ public final class AssistedConsultationOuterClass {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 26
-              case 32: {
-                quantity_ = input.readInt64();
+              case 37: {
+                quantity_ = input.readFloat();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 32
+              } // case 37
               case 42: {
                 code_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
@@ -18299,17 +18300,17 @@ public final class AssistedConsultationOuterClass {
         return this;
       }
 
-      private long quantity_ ;
+      private float quantity_ ;
       /**
        * <pre>
        * 数量
        * </pre>
        *
-       * <code>int64 quantity = 4;</code>
+       * <code>float quantity = 4;</code>
        * @return The quantity.
        */
       @java.lang.Override
-      public long getQuantity() {
+      public float getQuantity() {
         return quantity_;
       }
       /**
@@ -18317,11 +18318,11 @@ public final class AssistedConsultationOuterClass {
        * 数量
        * </pre>
        *
-       * <code>int64 quantity = 4;</code>
+       * <code>float quantity = 4;</code>
        * @param value The quantity to set.
        * @return This builder for chaining.
        */
-      public Builder setQuantity(long value) {
+      public Builder setQuantity(float value) {
 
         quantity_ = value;
         bitField0_ |= 0x00000010;
@@ -18333,12 +18334,12 @@ public final class AssistedConsultationOuterClass {
        * 数量
        * </pre>
        *
-       * <code>int64 quantity = 4;</code>
+       * <code>float quantity = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearQuantity() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        quantity_ = 0L;
+        quantity_ = 0F;
         onChanged();
         return this;
       }
@@ -21997,7 +21998,7 @@ public final class AssistedConsultationOuterClass {
       "anual_massage\030\n \001(\t\022\027\n\017reference_files\030\013" +
       " \001(\t\"S\n\004Data\022\017\n\007drug_id\030\001 \001(\t\022\014\n\004code\030\005 " +
       "\001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\020\n\010quant" +
-      "ity\030\004 \001(\003\"\177\n\030GranularPrescriptionInfo\022\n\n" +
+      "ity\030\004 \001(\002\"\177\n\030GranularPrescriptionInfo\022\n\n" +
       "\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\027\n\017add_or_subtra" +
       "ct\030\003 \001(\t\0220\n\004data\030\004 \003(\0132\".apollo.assisted" +
       "_consultation.Data\"}\n\036ClassicalPrescript" +

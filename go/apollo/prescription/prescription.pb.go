@@ -93,7 +93,7 @@ type PrescriptionBasicAndDrugInfo struct {
 	Id               int64       `protobuf:"varint,10,opt,name=id,proto3" json:"id,omitempty"`
 	MedicalRecordId  int64       `protobuf:"varint,1,opt,name=medical_record_id,json=medicalRecordId,proto3" json:"medical_record_id,omitempty"` // 病历id
 	PrescriptionName string      `protobuf:"bytes,2,opt,name=prescription_name,json=prescriptionName,proto3" json:"prescription_name,omitempty"` // 处方名称
-	MachiningType    int64       `protobuf:"varint,4,opt,name=machining_type,json=machiningType,proto3" json:"machining_type,omitempty"`         // 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+	MachiningType    int64       `protobuf:"varint,4,opt,name=machining_type,json=machiningType,proto3" json:"machining_type,omitempty"`         // 加工类型
 	DosageTotal      int64       `protobuf:"varint,5,opt,name=dosage_total,json=dosageTotal,proto3" json:"dosage_total,omitempty"`               // 总剂数
 	DailyDosage      int64       `protobuf:"varint,6,opt,name=daily_dosage,json=dailyDosage,proto3" json:"daily_dosage,omitempty"`               // 每日剂数
 	DailyFrequency   int64       `protobuf:"varint,7,opt,name=daily_frequency,json=dailyFrequency,proto3" json:"daily_frequency,omitempty"`      // 分几次服用
@@ -210,15 +210,15 @@ type DrugInfo struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Id             int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
-	PrescriptionId int64  `protobuf:"varint,8,opt,name=prescription_id,json=prescriptionId,proto3" json:"prescription_id,omitempty"`  // 处方id
-	HisDrugId      string `protobuf:"bytes,2,opt,name=his_drug_id,json=hisDrugId,proto3" json:"his_drug_id,omitempty"`                // 药材id(his)
-	HisDrugName    string `protobuf:"bytes,3,opt,name=his_drug_name,json=hisDrugName,proto3" json:"his_drug_name,omitempty"`          // 药材名称(his)
-	CenterDrugId   string `protobuf:"bytes,6,opt,name=center_drug_id,json=centerDrugId,proto3" json:"center_drug_id,omitempty"`       // 药材id(算法中台)
-	CenterDrugName string `protobuf:"bytes,7,opt,name=center_drug_name,json=centerDrugName,proto3" json:"center_drug_name,omitempty"` // 药材名称(算法中台)
-	Unit           string `protobuf:"bytes,4,opt,name=unit,proto3" json:"unit,omitempty"`                                             // 单位
-	Quantity       int64  `protobuf:"varint,5,opt,name=quantity,proto3" json:"quantity,omitempty"`                                    // 数量
-	MachiningType  int64  `protobuf:"varint,9,opt,name=machining_type,json=machiningType,proto3" json:"machining_type,omitempty"`     // 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+	Id             int64   `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
+	PrescriptionId int64   `protobuf:"varint,8,opt,name=prescription_id,json=prescriptionId,proto3" json:"prescription_id,omitempty"`  // 处方id
+	HisDrugId      string  `protobuf:"bytes,2,opt,name=his_drug_id,json=hisDrugId,proto3" json:"his_drug_id,omitempty"`                // 药材id(his)
+	HisDrugName    string  `protobuf:"bytes,3,opt,name=his_drug_name,json=hisDrugName,proto3" json:"his_drug_name,omitempty"`          // 药材名称(his)
+	CenterDrugId   string  `protobuf:"bytes,6,opt,name=center_drug_id,json=centerDrugId,proto3" json:"center_drug_id,omitempty"`       // 药材id(算法中台)
+	CenterDrugName string  `protobuf:"bytes,7,opt,name=center_drug_name,json=centerDrugName,proto3" json:"center_drug_name,omitempty"` // 药材名称(算法中台)
+	Unit           string  `protobuf:"bytes,4,opt,name=unit,proto3" json:"unit,omitempty"`                                             // 单位
+	Quantity       float32 `protobuf:"fixed32,5,opt,name=quantity,proto3" json:"quantity,omitempty"`                                   // 数量
+	MachiningType  int64   `protobuf:"varint,9,opt,name=machining_type,json=machiningType,proto3" json:"machining_type,omitempty"`     // 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
 }
 
 func (x *DrugInfo) Reset() {
@@ -302,7 +302,7 @@ func (x *DrugInfo) GetUnit() string {
 	return ""
 }
 
-func (x *DrugInfo) GetQuantity() int64 {
+func (x *DrugInfo) GetQuantity() float32 {
 	if x != nil {
 		return x.Quantity
 	}
@@ -1162,7 +1162,7 @@ var file_apollo_prescription_prescription_proto_rawDesc = []byte{
 	0x6e, 0x61, 0x6d, 0x65, 0x18, 0x07, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0e, 0x63, 0x65, 0x6e, 0x74,
 	0x65, 0x72, 0x44, 0x72, 0x75, 0x67, 0x4e, 0x61, 0x6d, 0x65, 0x12, 0x12, 0x0a, 0x04, 0x75, 0x6e,
 	0x69, 0x74, 0x18, 0x04, 0x20, 0x01, 0x28, 0x09, 0x52, 0x04, 0x75, 0x6e, 0x69, 0x74, 0x12, 0x1a,
-	0x0a, 0x08, 0x71, 0x75, 0x61, 0x6e, 0x74, 0x69, 0x74, 0x79, 0x18, 0x05, 0x20, 0x01, 0x28, 0x03,
+	0x0a, 0x08, 0x71, 0x75, 0x61, 0x6e, 0x74, 0x69, 0x74, 0x79, 0x18, 0x05, 0x20, 0x01, 0x28, 0x02,
 	0x52, 0x08, 0x71, 0x75, 0x61, 0x6e, 0x74, 0x69, 0x74, 0x79, 0x12, 0x25, 0x0a, 0x0e, 0x6d, 0x61,
 	0x63, 0x68, 0x69, 0x6e, 0x69, 0x6e, 0x67, 0x5f, 0x74, 0x79, 0x70, 0x65, 0x18, 0x09, 0x20, 0x01,
 	0x28, 0x03, 0x52, 0x0d, 0x6d, 0x61, 0x63, 0x68, 0x69, 0x6e, 0x69, 0x6e, 0x67, 0x54, 0x79, 0x70,
