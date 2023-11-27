@@ -50,7 +50,7 @@ message PrescriptionBasicAndDrugInfo {
   int64 id = 10;
   int64 medical_record_id = 1; // 病历id
   string prescription_name = 2; // 处方名称
-  int64 machining_type = 4; // 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+  int64 machining_type = 4; // 加工类型
   int64 dosage_total = 5; // 总剂数
   int64 daily_dosage = 6; // 每日剂数
   int64 daily_frequency = 7; // 分几次服用
@@ -68,7 +68,7 @@ message DrugInfo {
   string center_drug_id = 6; // 药材id(算法中台)
   string center_drug_name = 7; // 药材名称(算法中台)
   string unit = 4; // 单位
-  int64 quantity = 5; // 数量
+  float quantity = 5; // 数量
   int64 machining_type = 9; // 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
 }
 
