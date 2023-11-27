@@ -22764,6 +22764,9 @@
 					"title": "名字",
 					"type": "string"
 				},
+				"patient_id": {
+					"type": "string"
+				},
 				"phone": {
 					"title": "手机号",
 					"type": "string"

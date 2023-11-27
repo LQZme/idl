@@ -8,6 +8,7 @@ package qibo_consultation
 
 import (
 	context "context"
+	assisted_consultation "gitlab.yzygs.com/physician/idl/go/apollo/assisted_consultation"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -26,7 +27,7 @@ type QiboConsultationServiceClient interface {
 	Consultation(ctx context.Context, in *ConsultationRequest, opts ...grpc.CallOption) (*ConsultationResponse, error)
 	MainSuit(ctx context.Context, in *MainSuitRequest, opts ...grpc.CallOption) (*MainSuitResponse, error)
 	// 诊断
-	Diagnosis(ctx context.Context, in *ConsultationRequest, opts ...grpc.CallOption) (*DiagnosisResponse, error)
+	Diagnosis(ctx context.Context, in *ConsultationRequest, opts ...grpc.CallOption) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error)
 }
 
 type qiboConsultationServiceClient struct {
@@ -55,8 +56,8 @@ func (c *qiboConsultationServiceClient) MainSuit(ctx context.Context, in *MainSu
 	return out, nil
 }
 
-func (c *qiboConsultationServiceClient) Diagnosis(ctx context.Context, in *ConsultationRequest, opts ...grpc.CallOption) (*DiagnosisResponse, error) {
-	out := new(DiagnosisResponse)
+func (c *qiboConsultationServiceClient) Diagnosis(ctx context.Context, in *ConsultationRequest, opts ...grpc.CallOption) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error) {
+	out := new(assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse)
 	err := c.cc.Invoke(ctx, "/apollo.qibo_consultation.QiboConsultationService/Diagnosis", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -72,7 +73,7 @@ type QiboConsultationServiceServer interface {
 	Consultation(context.Context, *ConsultationRequest) (*ConsultationResponse, error)
 	MainSuit(context.Context, *MainSuitRequest) (*MainSuitResponse, error)
 	// 诊断
-	Diagnosis(context.Context, *ConsultationRequest) (*DiagnosisResponse, error)
+	Diagnosis(context.Context, *ConsultationRequest) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error)
 	mustEmbedUnimplementedQiboConsultationServiceServer()
 }
 
@@ -86,7 +87,7 @@ func (UnimplementedQiboConsultationServiceServer) Consultation(context.Context, 
 func (UnimplementedQiboConsultationServiceServer) MainSuit(context.Context, *MainSuitRequest) (*MainSuitResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MainSuit not implemented")
 }
-func (UnimplementedQiboConsultationServiceServer) Diagnosis(context.Context, *ConsultationRequest) (*DiagnosisResponse, error) {
+func (UnimplementedQiboConsultationServiceServer) Diagnosis(context.Context, *ConsultationRequest) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Diagnosis not implemented")
 }
 func (UnimplementedQiboConsultationServiceServer) mustEmbedUnimplementedQiboConsultationServiceServer() {
