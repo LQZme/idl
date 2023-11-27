@@ -6844,6 +6844,29 @@
 				]
 			}
 		},
+		"/v1/single_consultation/tree": {
+			"get": {
+				"operationId": "SingleConsultationService_GetDiseaseTree",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/multiple_symptomsDiseaseTreeResp"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取所有病症的树行结构",
+				"tags": [
+					"SingleConsultationService"
+				]
+			}
+		},
 		"/v1/symptoms/elem": {
 			"get": {
 				"operationId": "SymptomsElemService_GetSymptomsElem",
