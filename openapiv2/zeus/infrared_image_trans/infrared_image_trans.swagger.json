@@ -1,0 +1,416 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "zeus/infrared_image_trans/infrared_image_trans.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "InfraredImageTransService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/infrared_image_trans/temp_info": {
+      "post": {
+        "summary": "根据图像数据获取矩形or圆形区域的最高温度、最低温度、平均温度",
+        "operationId": "InfraredImageTransService_GetTempInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/infrared_image_transGetTempInfoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/infrared_image_transGetTempInfoRequest"
+            }
+          }
+        ],
+        "tags": [
+          "InfraredImageTransService"
+        ]
+      }
+    },
+    "/v1/infrared_image_trans/trans": {
+      "post": {
+        "summary": "转换检查项的温度、灰度数组",
+        "operationId": "InfraredImageTransService_TransOne",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/infrared_image_transTransOneResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/infrared_image_transTransOneRequest"
+            }
+          }
+        ],
+        "tags": [
+          "InfraredImageTransService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "infrared_image_transGetTempInfoRequest": {
+      "type": "object",
+      "properties": {
+        "check_id": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "item": {
+          "$ref": "#/definitions/medicalInfraredCheckResponse",
+          "title": "检查条目"
+        },
+        "region_type": {
+          "type": "string",
+          "format": "int64",
+          "title": "区域类型 1 点 2 矩形 3 圆形"
+        },
+        "region_point_x": {
+          "type": "string",
+          "format": "int64",
+          "title": "左上角区域点x坐标[点:点/矩形：左上角]"
+        },
+        "region_point_y": {
+          "type": "string",
+          "format": "int64",
+          "title": "左上角区域点y坐标[点:点/矩形：左上角]"
+        },
+        "right_region_point_x": {
+          "type": "string",
+          "format": "int64",
+          "title": "右下角区域点x坐标"
+        },
+        "right_region_point_y": {
+          "type": "string",
+          "format": "int64",
+          "title": "右下角区域点y坐标"
+        },
+        "region_point_radius": {
+          "type": "string",
+          "format": "int64",
+          "title": "区域半径，用于圆形工具"
+        }
+      }
+    },
+    "infrared_image_transGetTempInfoResponse": {
+      "type": "object",
+      "properties": {
+        "temp_max": {
+          "type": "number",
+          "format": "float",
+          "title": "最高温度"
+        },
+        "temp_min": {
+          "type": "number",
+          "format": "float",
+          "title": "最低温度"
+        },
+        "temp_avg": {
+          "type": "number",
+          "format": "float",
+          "title": "平均温度"
+        }
+      }
+    },
+    "infrared_image_transTransOneRequest": {
+      "type": "object",
+      "properties": {
+        "check_id": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "item": {
+          "$ref": "#/definitions/medicalInfraredCheckResponse",
+          "title": "检查条目"
+        }
+      }
+    },
+    "infrared_image_transTransOneResponse": {
+      "type": "object",
+      "properties": {
+        "grayArr": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "title": "图像灰度数组数据"
+        },
+        "tempArr": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "format": "float"
+          },
+          "title": "图像温度数组数据"
+        },
+        "imageData": {
+          "type": "string",
+          "title": "图像灰度转byte数组后base64编码"
+        },
+        "max": {
+          "type": "integer",
+          "format": "int32",
+          "title": "最高温度"
+        },
+        "min": {
+          "type": "integer",
+          "format": "int32",
+          "title": "最低温度"
+        },
+        "imageWidth": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像宽度px"
+        },
+        "imageHeight": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像高度px"
+        },
+        "ribbonRGB": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/infrared_image_transribbonRGBItem"
+          },
+          "title": "条带rgb"
+        },
+        "ribbonHuiDu": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "title": "条带灰度"
+        },
+        "startWin": {
+          "type": "integer",
+          "format": "int32",
+          "title": "起始温度"
+        },
+        "widthWin": {
+          "type": "integer",
+          "format": "int32",
+          "title": "默认温宽"
+        }
+      }
+    },
+    "infrared_image_transribbonRGBItem": {
+      "type": "object",
+      "properties": {
+        "R": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "G": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "B": {
+          "type": "integer",
+          "format": "int32"
+        }
+      }
+    },
+    "medicalEnvironParamRequest": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "format": "int64",
+          "title": "参数类型 0：温度，1：湿度"
+        },
+        "typeText": {
+          "type": "string",
+          "title": "参数类型文本 0：温度，1：湿度"
+        },
+        "paramName": {
+          "type": "string",
+          "title": "参数名称"
+        },
+        "paramValue": {
+          "type": "string",
+          "title": "参数值"
+        },
+        "asDefault": {
+          "type": "boolean",
+          "title": "标记是否作为当前环境默认使用的传感器值"
+        }
+      },
+      "title": "环境信息"
+    },
+    "medicalInfraredCheckResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "id  返回为空"
+        },
+        "msgId": {
+          "type": "string",
+          "title": "消息id"
+        },
+        "temperaturesUrl": {
+          "type": "string",
+          "title": "温度数组文件路径"
+        },
+        "grayscaleUrl": {
+          "type": "string",
+          "title": "灰度数组文件路径"
+        },
+        "imageUrl": {
+          "type": "string",
+          "title": "灰度生成图像"
+        },
+        "imageWidth": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像宽度px"
+        },
+        "imageHeight": {
+          "type": "string",
+          "format": "int64",
+          "title": "图像高度px"
+        },
+        "positionType": {
+          "type": "string",
+          "title": "体位类型"
+        },
+        "positionName": {
+          "type": "string",
+          "title": "体位名称"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "temperatureCoefficient": {
+          "type": "string",
+          "format": "int64",
+          "title": "温度系数"
+        },
+        "uniqueId": {
+          "type": "string",
+          "title": "生成唯一id做幂等"
+        },
+        "acquisitionTime": {
+          "type": "string",
+          "title": "采集时间 非必传，如果不传值默认为请求时间"
+        },
+        "environParams": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalEnvironParamRequest"
+          },
+          "title": "环境参数数据"
+        },
+        "temMax": {
+          "type": "number",
+          "format": "double",
+          "title": "温度最大值"
+        },
+        "temMin": {
+          "type": "number",
+          "format": "double",
+          "title": "温度最大值"
+        },
+        "grayMax": {
+          "type": "integer",
+          "format": "int32",
+          "title": "灰度最大值"
+        },
+        "grayMin": {
+          "type": "integer",
+          "format": "int32",
+          "title": "灰度最大值"
+        },
+        "temAvg": {
+          "type": "number",
+          "format": "double",
+          "title": "温度平均值"
+        },
+        "temPosDev": {
+          "type": "number",
+          "format": "double",
+          "title": "温度 最高温度-平均温度"
+        },
+        "temNegDev": {
+          "type": "number",
+          "format": "double",
+          "title": "温度 平均温度-最低温度"
+        },
+        "temRange": {
+          "type": "number",
+          "format": "double",
+          "title": "温度 最高温度-最低温度"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}
