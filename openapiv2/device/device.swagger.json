@@ -19,7 +19,7 @@
     "/device-manage/batch-create": {
       "post": {
         "summary": "批量创建设备",
-        "operationId": "DeviceService_batchCreateDevice",
+        "operationId": "DeviceService_BatchCreateDevice",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -74,39 +74,6 @@
             "required": true,
             "schema": {
               "$ref": "#/definitions/deviceBindDeviceRequest"
-            }
-          }
-        ],
-        "tags": [
-          "DeviceService"
-        ]
-      }
-    },
-    "/device-manage/check-exist": {
-      "post": {
-        "summary": "校验设备编码是否重复",
-        "operationId": "DeviceService_checkSnCodeExist",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/deviceExistSnCodesResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/deviceSnCodesQueryRequest"
             }
           }
         ],
@@ -189,7 +156,7 @@
     "/device-manage/create": {
       "post": {
         "summary": "创建单个设备",
-        "operationId": "DeviceService_createDevice",
+        "operationId": "DeviceService_CreateDevice",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -1037,15 +1004,6 @@
             "$ref": "#/definitions/deviceDeviceServiceNumVo"
           },
           "title": "数组"
-        }
-      }
-    },
-    "deviceExistSnCodesResponse": {
-      "type": "object",
-      "properties": {
-        "snCodeStr": {
-          "type": "string",
-          "title": "没有重复则返回空，有重复则会返回已,拼接snCode字符"
         }
       }
     },

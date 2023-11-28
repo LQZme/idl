@@ -394,7 +394,7 @@ public final class DeviceServiceGrpc {
       device.Device.CreateDeviceFlagResponse> getCreateDeviceMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "createDevice",
+      fullMethodName = SERVICE_NAME + '/' + "CreateDevice",
       requestType = device.Device.CreateDeviceRequest.class,
       responseType = device.Device.CreateDeviceFlagResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
@@ -407,13 +407,13 @@ public final class DeviceServiceGrpc {
           DeviceServiceGrpc.getCreateDeviceMethod = getCreateDeviceMethod =
               io.grpc.MethodDescriptor.<device.Device.CreateDeviceRequest, device.Device.CreateDeviceFlagResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "createDevice"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateDevice"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   device.Device.CreateDeviceRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   device.Device.CreateDeviceFlagResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new DeviceServiceMethodDescriptorSupplier("createDevice"))
+              .setSchemaDescriptor(new DeviceServiceMethodDescriptorSupplier("CreateDevice"))
               .build();
         }
       }
@@ -425,7 +425,7 @@ public final class DeviceServiceGrpc {
       device.Device.BatchCreateDeviceFlagResponse> getBatchCreateDeviceMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "batchCreateDevice",
+      fullMethodName = SERVICE_NAME + '/' + "BatchCreateDevice",
       requestType = device.Device.BatchCreateDeviceRequest.class,
       responseType = device.Device.BatchCreateDeviceFlagResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
@@ -438,49 +438,18 @@ public final class DeviceServiceGrpc {
           DeviceServiceGrpc.getBatchCreateDeviceMethod = getBatchCreateDeviceMethod =
               io.grpc.MethodDescriptor.<device.Device.BatchCreateDeviceRequest, device.Device.BatchCreateDeviceFlagResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "batchCreateDevice"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "BatchCreateDevice"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   device.Device.BatchCreateDeviceRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   device.Device.BatchCreateDeviceFlagResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new DeviceServiceMethodDescriptorSupplier("batchCreateDevice"))
+              .setSchemaDescriptor(new DeviceServiceMethodDescriptorSupplier("BatchCreateDevice"))
               .build();
         }
       }
     }
     return getBatchCreateDeviceMethod;
-  }
-
-  private static volatile io.grpc.MethodDescriptor<device.Device.SnCodesQueryRequest,
-      device.Device.ExistSnCodesResponse> getCheckSnCodeExistMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "checkSnCodeExist",
-      requestType = device.Device.SnCodesQueryRequest.class,
-      responseType = device.Device.ExistSnCodesResponse.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<device.Device.SnCodesQueryRequest,
-      device.Device.ExistSnCodesResponse> getCheckSnCodeExistMethod() {
-    io.grpc.MethodDescriptor<device.Device.SnCodesQueryRequest, device.Device.ExistSnCodesResponse> getCheckSnCodeExistMethod;
-    if ((getCheckSnCodeExistMethod = DeviceServiceGrpc.getCheckSnCodeExistMethod) == null) {
-      synchronized (DeviceServiceGrpc.class) {
-        if ((getCheckSnCodeExistMethod = DeviceServiceGrpc.getCheckSnCodeExistMethod) == null) {
-          DeviceServiceGrpc.getCheckSnCodeExistMethod = getCheckSnCodeExistMethod =
-              io.grpc.MethodDescriptor.<device.Device.SnCodesQueryRequest, device.Device.ExistSnCodesResponse>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "checkSnCodeExist"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  device.Device.SnCodesQueryRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  device.Device.ExistSnCodesResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new DeviceServiceMethodDescriptorSupplier("checkSnCodeExist"))
-              .build();
-        }
-      }
-    }
-    return getCheckSnCodeExistMethod;
   }
 
   /**
@@ -674,16 +643,6 @@ public final class DeviceServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getBatchCreateDeviceMethod(), responseObserver);
     }
 
-    /**
-     * <pre>
-     * 校验设备编码是否重复
-     * </pre>
-     */
-    public void checkSnCodeExist(device.Device.SnCodesQueryRequest request,
-        io.grpc.stub.StreamObserver<device.Device.ExistSnCodesResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCheckSnCodeExistMethod(), responseObserver);
-    }
-
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -784,13 +743,6 @@ public final class DeviceServiceGrpc {
                 device.Device.BatchCreateDeviceRequest,
                 device.Device.BatchCreateDeviceFlagResponse>(
                   this, METHODID_BATCH_CREATE_DEVICE)))
-          .addMethod(
-            getCheckSnCodeExistMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                device.Device.SnCodesQueryRequest,
-                device.Device.ExistSnCodesResponse>(
-                  this, METHODID_CHECK_SN_CODE_EXIST)))
           .build();
     }
   }
@@ -965,17 +917,6 @@ public final class DeviceServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getBatchCreateDeviceMethod(), getCallOptions()), request, responseObserver);
     }
-
-    /**
-     * <pre>
-     * 校验设备编码是否重复
-     * </pre>
-     */
-    public void checkSnCodeExist(device.Device.SnCodesQueryRequest request,
-        io.grpc.stub.StreamObserver<device.Device.ExistSnCodesResponse> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getCheckSnCodeExistMethod(), getCallOptions()), request, responseObserver);
-    }
   }
 
   /**
@@ -1133,16 +1074,6 @@ public final class DeviceServiceGrpc {
     public device.Device.BatchCreateDeviceFlagResponse batchCreateDevice(device.Device.BatchCreateDeviceRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getBatchCreateDeviceMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
-     * 校验设备编码是否重复
-     * </pre>
-     */
-    public device.Device.ExistSnCodesResponse checkSnCodeExist(device.Device.SnCodesQueryRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getCheckSnCodeExistMethod(), getCallOptions(), request);
     }
   }
 
@@ -1316,17 +1247,6 @@ public final class DeviceServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getBatchCreateDeviceMethod(), getCallOptions()), request);
     }
-
-    /**
-     * <pre>
-     * 校验设备编码是否重复
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<device.Device.ExistSnCodesResponse> checkSnCodeExist(
-        device.Device.SnCodesQueryRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getCheckSnCodeExistMethod(), getCallOptions()), request);
-    }
   }
 
   private static final int METHODID_QUERY_DEVICE_LIST = 0;
@@ -1343,7 +1263,6 @@ public final class DeviceServiceGrpc {
   private static final int METHODID_UNBIND = 11;
   private static final int METHODID_CREATE_DEVICE = 12;
   private static final int METHODID_BATCH_CREATE_DEVICE = 13;
-  private static final int METHODID_CHECK_SN_CODE_EXIST = 14;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1417,10 +1336,6 @@ public final class DeviceServiceGrpc {
         case METHODID_BATCH_CREATE_DEVICE:
           serviceImpl.batchCreateDevice((device.Device.BatchCreateDeviceRequest) request,
               (io.grpc.stub.StreamObserver<device.Device.BatchCreateDeviceFlagResponse>) responseObserver);
-          break;
-        case METHODID_CHECK_SN_CODE_EXIST:
-          serviceImpl.checkSnCodeExist((device.Device.SnCodesQueryRequest) request,
-              (io.grpc.stub.StreamObserver<device.Device.ExistSnCodesResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -1497,7 +1412,6 @@ public final class DeviceServiceGrpc {
               .addMethod(getUnbindMethod())
               .addMethod(getCreateDeviceMethod())
               .addMethod(getBatchCreateDeviceMethod())
-              .addMethod(getCheckSnCodeExistMethod())
               .build();
         }
       }
