@@ -50,8 +50,6 @@ type DeviceServiceClient interface {
 	CreateDevice(ctx context.Context, in *CreateDeviceRequest, opts ...grpc.CallOption) (*CreateDeviceFlagResponse, error)
 	// 批量创建设备
 	BatchCreateDevice(ctx context.Context, in *BatchCreateDeviceRequest, opts ...grpc.CallOption) (*BatchCreateDeviceFlagResponse, error)
-	// 校验设备编码是否重复
-	CheckSnCodeExist(ctx context.Context, in *SnCodesQueryRequest, opts ...grpc.CallOption) (*ExistSnCodesResponse, error)
 }
 
 type deviceServiceClient struct {
@@ -172,7 +170,7 @@ func (c *deviceServiceClient) Unbind(ctx context.Context, in *UnBindRequest, opt
 
 func (c *deviceServiceClient) CreateDevice(ctx context.Context, in *CreateDeviceRequest, opts ...grpc.CallOption) (*CreateDeviceFlagResponse, error) {
 	out := new(CreateDeviceFlagResponse)
-	err := c.cc.Invoke(ctx, "/device.DeviceService/createDevice", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/device.DeviceService/CreateDevice", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -181,16 +179,7 @@ func (c *deviceServiceClient) CreateDevice(ctx context.Context, in *CreateDevice
 
 func (c *deviceServiceClient) BatchCreateDevice(ctx context.Context, in *BatchCreateDeviceRequest, opts ...grpc.CallOption) (*BatchCreateDeviceFlagResponse, error) {
 	out := new(BatchCreateDeviceFlagResponse)
-	err := c.cc.Invoke(ctx, "/device.DeviceService/batchCreateDevice", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *deviceServiceClient) CheckSnCodeExist(ctx context.Context, in *SnCodesQueryRequest, opts ...grpc.CallOption) (*ExistSnCodesResponse, error) {
-	out := new(ExistSnCodesResponse)
-	err := c.cc.Invoke(ctx, "/device.DeviceService/checkSnCodeExist", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/device.DeviceService/BatchCreateDevice", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -229,8 +218,6 @@ type DeviceServiceServer interface {
 	CreateDevice(context.Context, *CreateDeviceRequest) (*CreateDeviceFlagResponse, error)
 	// 批量创建设备
 	BatchCreateDevice(context.Context, *BatchCreateDeviceRequest) (*BatchCreateDeviceFlagResponse, error)
-	// 校验设备编码是否重复
-	CheckSnCodeExist(context.Context, *SnCodesQueryRequest) (*ExistSnCodesResponse, error)
 	mustEmbedUnimplementedDeviceServiceServer()
 }
 
@@ -279,9 +266,6 @@ func (UnimplementedDeviceServiceServer) CreateDevice(context.Context, *CreateDev
 }
 func (UnimplementedDeviceServiceServer) BatchCreateDevice(context.Context, *BatchCreateDeviceRequest) (*BatchCreateDeviceFlagResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method BatchCreateDevice not implemented")
-}
-func (UnimplementedDeviceServiceServer) CheckSnCodeExist(context.Context, *SnCodesQueryRequest) (*ExistSnCodesResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CheckSnCodeExist not implemented")
 }
 func (UnimplementedDeviceServiceServer) mustEmbedUnimplementedDeviceServiceServer() {}
 
@@ -522,7 +506,7 @@ func _DeviceService_CreateDevice_Handler(srv interface{}, ctx context.Context, d
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/device.DeviceService/createDevice",
+		FullMethod: "/device.DeviceService/CreateDevice",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(DeviceServiceServer).CreateDevice(ctx, req.(*CreateDeviceRequest))
@@ -540,28 +524,10 @@ func _DeviceService_BatchCreateDevice_Handler(srv interface{}, ctx context.Conte
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/device.DeviceService/batchCreateDevice",
+		FullMethod: "/device.DeviceService/BatchCreateDevice",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(DeviceServiceServer).BatchCreateDevice(ctx, req.(*BatchCreateDeviceRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _DeviceService_CheckSnCodeExist_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(SnCodesQueryRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(DeviceServiceServer).CheckSnCodeExist(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/device.DeviceService/checkSnCodeExist",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(DeviceServiceServer).CheckSnCodeExist(ctx, req.(*SnCodesQueryRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -622,16 +588,12 @@ var DeviceService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _DeviceService_Unbind_Handler,
 		},
 		{
-			MethodName: "createDevice",
+			MethodName: "CreateDevice",
 			Handler:    _DeviceService_CreateDevice_Handler,
 		},
 		{
-			MethodName: "batchCreateDevice",
+			MethodName: "BatchCreateDevice",
 			Handler:    _DeviceService_BatchCreateDevice_Handler,
-		},
-		{
-			MethodName: "checkSnCodeExist",
-			Handler:    _DeviceService_CheckSnCodeExist_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

@@ -14,635 +14,6 @@ public final class Device {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
-  public interface ExistSnCodesResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:device.ExistSnCodesResponse)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <pre>
-     * 没有重复则返回空，有重复则会返回已,拼接snCode字符
-     * </pre>
-     *
-     * <code>optional string snCodeStr = 1;</code>
-     * @return Whether the snCodeStr field is set.
-     */
-    boolean hasSnCodeStr();
-    /**
-     * <pre>
-     * 没有重复则返回空，有重复则会返回已,拼接snCode字符
-     * </pre>
-     *
-     * <code>optional string snCodeStr = 1;</code>
-     * @return The snCodeStr.
-     */
-    java.lang.String getSnCodeStr();
-    /**
-     * <pre>
-     * 没有重复则返回空，有重复则会返回已,拼接snCode字符
-     * </pre>
-     *
-     * <code>optional string snCodeStr = 1;</code>
-     * @return The bytes for snCodeStr.
-     */
-    com.google.protobuf.ByteString
-        getSnCodeStrBytes();
-  }
-  /**
-   * Protobuf type {@code device.ExistSnCodesResponse}
-   */
-  public static final class ExistSnCodesResponse extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:device.ExistSnCodesResponse)
-      ExistSnCodesResponseOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use ExistSnCodesResponse.newBuilder() to construct.
-    private ExistSnCodesResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private ExistSnCodesResponse() {
-      snCodeStr_ = "";
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new ExistSnCodesResponse();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return device.Device.internal_static_device_ExistSnCodesResponse_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return device.Device.internal_static_device_ExistSnCodesResponse_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              device.Device.ExistSnCodesResponse.class, device.Device.ExistSnCodesResponse.Builder.class);
-    }
-
-    private int bitField0_;
-    public static final int SNCODESTR_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object snCodeStr_ = "";
-    /**
-     * <pre>
-     * 没有重复则返回空，有重复则会返回已,拼接snCode字符
-     * </pre>
-     *
-     * <code>optional string snCodeStr = 1;</code>
-     * @return Whether the snCodeStr field is set.
-     */
-    @java.lang.Override
-    public boolean hasSnCodeStr() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <pre>
-     * 没有重复则返回空，有重复则会返回已,拼接snCode字符
-     * </pre>
-     *
-     * <code>optional string snCodeStr = 1;</code>
-     * @return The snCodeStr.
-     */
-    @java.lang.Override
-    public java.lang.String getSnCodeStr() {
-      java.lang.Object ref = snCodeStr_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        snCodeStr_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 没有重复则返回空，有重复则会返回已,拼接snCode字符
-     * </pre>
-     *
-     * <code>optional string snCodeStr = 1;</code>
-     * @return The bytes for snCodeStr.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getSnCodeStrBytes() {
-      java.lang.Object ref = snCodeStr_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        snCodeStr_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      if (((bitField0_ & 0x00000001) != 0)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, snCodeStr_);
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, snCodeStr_);
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof device.Device.ExistSnCodesResponse)) {
-        return super.equals(obj);
-      }
-      device.Device.ExistSnCodesResponse other = (device.Device.ExistSnCodesResponse) obj;
-
-      if (hasSnCodeStr() != other.hasSnCodeStr()) return false;
-      if (hasSnCodeStr()) {
-        if (!getSnCodeStr()
-            .equals(other.getSnCodeStr())) return false;
-      }
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasSnCodeStr()) {
-        hash = (37 * hash) + SNCODESTR_FIELD_NUMBER;
-        hash = (53 * hash) + getSnCodeStr().hashCode();
-      }
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static device.Device.ExistSnCodesResponse parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static device.Device.ExistSnCodesResponse parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static device.Device.ExistSnCodesResponse parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static device.Device.ExistSnCodesResponse parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static device.Device.ExistSnCodesResponse parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static device.Device.ExistSnCodesResponse parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static device.Device.ExistSnCodesResponse parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static device.Device.ExistSnCodesResponse parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static device.Device.ExistSnCodesResponse parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static device.Device.ExistSnCodesResponse parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static device.Device.ExistSnCodesResponse parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static device.Device.ExistSnCodesResponse parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(device.Device.ExistSnCodesResponse prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code device.ExistSnCodesResponse}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:device.ExistSnCodesResponse)
-        device.Device.ExistSnCodesResponseOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return device.Device.internal_static_device_ExistSnCodesResponse_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return device.Device.internal_static_device_ExistSnCodesResponse_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                device.Device.ExistSnCodesResponse.class, device.Device.ExistSnCodesResponse.Builder.class);
-      }
-
-      // Construct using device.Device.ExistSnCodesResponse.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        snCodeStr_ = "";
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return device.Device.internal_static_device_ExistSnCodesResponse_descriptor;
-      }
-
-      @java.lang.Override
-      public device.Device.ExistSnCodesResponse getDefaultInstanceForType() {
-        return device.Device.ExistSnCodesResponse.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public device.Device.ExistSnCodesResponse build() {
-        device.Device.ExistSnCodesResponse result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public device.Device.ExistSnCodesResponse buildPartial() {
-        device.Device.ExistSnCodesResponse result = new device.Device.ExistSnCodesResponse(this);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartial0(device.Device.ExistSnCodesResponse result) {
-        int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.snCodeStr_ = snCodeStr_;
-          to_bitField0_ |= 0x00000001;
-        }
-        result.bitField0_ |= to_bitField0_;
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof device.Device.ExistSnCodesResponse) {
-          return mergeFrom((device.Device.ExistSnCodesResponse)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(device.Device.ExistSnCodesResponse other) {
-        if (other == device.Device.ExistSnCodesResponse.getDefaultInstance()) return this;
-        if (other.hasSnCodeStr()) {
-          snCodeStr_ = other.snCodeStr_;
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 10: {
-                snCodeStr_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 10
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private java.lang.Object snCodeStr_ = "";
-      /**
-       * <pre>
-       * 没有重复则返回空，有重复则会返回已,拼接snCode字符
-       * </pre>
-       *
-       * <code>optional string snCodeStr = 1;</code>
-       * @return Whether the snCodeStr field is set.
-       */
-      public boolean hasSnCodeStr() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <pre>
-       * 没有重复则返回空，有重复则会返回已,拼接snCode字符
-       * </pre>
-       *
-       * <code>optional string snCodeStr = 1;</code>
-       * @return The snCodeStr.
-       */
-      public java.lang.String getSnCodeStr() {
-        java.lang.Object ref = snCodeStr_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          snCodeStr_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 没有重复则返回空，有重复则会返回已,拼接snCode字符
-       * </pre>
-       *
-       * <code>optional string snCodeStr = 1;</code>
-       * @return The bytes for snCodeStr.
-       */
-      public com.google.protobuf.ByteString
-          getSnCodeStrBytes() {
-        java.lang.Object ref = snCodeStr_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          snCodeStr_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 没有重复则返回空，有重复则会返回已,拼接snCode字符
-       * </pre>
-       *
-       * <code>optional string snCodeStr = 1;</code>
-       * @param value The snCodeStr to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSnCodeStr(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        snCodeStr_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 没有重复则返回空，有重复则会返回已,拼接snCode字符
-       * </pre>
-       *
-       * <code>optional string snCodeStr = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSnCodeStr() {
-        snCodeStr_ = getDefaultInstance().getSnCodeStr();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 没有重复则返回空，有重复则会返回已,拼接snCode字符
-       * </pre>
-       *
-       * <code>optional string snCodeStr = 1;</code>
-       * @param value The bytes for snCodeStr to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSnCodeStrBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        snCodeStr_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
-
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:device.ExistSnCodesResponse)
-    }
-
-    // @@protoc_insertion_point(class_scope:device.ExistSnCodesResponse)
-    private static final device.Device.ExistSnCodesResponse DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new device.Device.ExistSnCodesResponse();
-    }
-
-    public static device.Device.ExistSnCodesResponse getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<ExistSnCodesResponse>
-        PARSER = new com.google.protobuf.AbstractParser<ExistSnCodesResponse>() {
-      @java.lang.Override
-      public ExistSnCodesResponse parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<ExistSnCodesResponse> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<ExistSnCodesResponse> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public device.Device.ExistSnCodesResponse getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
   public interface BatchCreateDeviceFlagResponseOrBuilder extends
       // @@protoc_insertion_point(interface_extends:device.BatchCreateDeviceFlagResponse)
       com.google.protobuf.MessageOrBuilder {
@@ -34882,11 +34253,6 @@ public final class Device {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_device_ExistSnCodesResponse_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_device_ExistSnCodesResponse_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_device_BatchCreateDeviceFlagResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -35067,155 +34433,151 @@ public final class Device {
     java.lang.String[] descriptorData = {
       "\n\023device/device.proto\022\006device\032\034google/ap" +
       "i/annotations.proto\032\036google/protobuf/wra" +
-      "ppers.proto\"<\n\024ExistSnCodesResponse\022\026\n\ts" +
-      "nCodeStr\030\001 \001(\tH\000\210\001\001B\014\n\n_snCodeStr\"-\n\035Bat" +
-      "chCreateDeviceFlagResponse\022\014\n\004flag\030\001 \001(\010" +
-      "\"F\n\030BatchCreateDeviceRequest\022*\n\005items\030\001 " +
-      "\003(\0132\033.device.CreateDeviceRequest\"\377\001\n\023Cre" +
-      "ateDeviceRequest\022\n\n\002sn\030\001 \001(\t\022\022\n\ndeviceNa" +
-      "me\030\002 \001(\t\022\022\n\005model\030\003 \001(\tH\000\210\001\001\022\021\n\004type\030\004 \001" +
-      "(\005H\001\210\001\001\022\031\n\014productionNo\030\005 \001(\tH\002\210\001\001\022\034\n\017so" +
-      "ftwareVersion\030\006 \001(\tH\003\210\001\001\022\034\n\017hardwareVers" +
-      "ion\030\007 \001(\tH\004\210\001\001B\010\n\006_modelB\007\n\005_typeB\017\n\r_pr" +
-      "oductionNoB\022\n\020_softwareVersionB\022\n\020_hardw" +
-      "areVersion\"(\n\030CreateDeviceFlagResponse\022\014" +
-      "\n\004flag\030\001 \001(\010\"\033\n\rUnBindRequest\022\n\n\002sn\030\001 \001(" +
-      "\t\"\036\n\016UnBindResponse\022\014\n\004flag\030\001 \001(\010\"\377\001\n\022De" +
-      "viceInfoQueryDto\022\017\n\002sn\030\001 \001(\tH\000\210\001\001\022\027\n\ndev" +
-      "iceName\030\002 \001(\tH\001\210\001\001\022\033\n\016bindClinicCode\030\003 \001" +
-      "(\tH\002\210\001\001\022\033\n\016activateStatus\030\004 \001(\005H\003\210\001\001\022\031\n\014" +
-      "deviceStatus\030\005 \001(\005H\004\210\001\001\022\017\n\007current\030\006 \001(\005" +
-      "\022\014\n\004size\030\007 \001(\005B\005\n\003_snB\r\n\013_deviceNameB\021\n\017" +
-      "_bindClinicCodeB\021\n\017_activateStatusB\017\n\r_d" +
-      "eviceStatus\"}\n\034DeviceInfoListVoPageRespo" +
-      "nse\022\017\n\007current\030\001 \001(\003\022\014\n\004size\030\002 \001(\003\022\r\n\005to" +
-      "tal\030\003 \001(\003\022/\n\005items\030\004 \003(\0132 .device.Device" +
-      "InfoListVoResponse\"\246\003\n\030DeviceInfoListVoR" +
-      "esponse\022\n\n\002sn\030\001 \001(\t\022\027\n\ndeviceName\030\002 \001(\tH" +
-      "\000\210\001\001\022\022\n\005model\030\003 \001(\tH\001\210\001\001\022\024\n\007typeStr\030\004 \001(" +
-      "\tH\002\210\001\001\022\027\n\nclinicName\030\005 \001(\tH\003\210\001\001\022\036\n\021activ" +
-      "ateStatusStr\030\006 \001(\tH\004\210\001\001\022\031\n\014activateDate\030" +
-      "\007 \001(\tH\005\210\001\001\022\033\n\016lastUploadTime\030\010 \001(\tH\006\210\001\001\022" +
-      "\034\n\017deviceStatusStr\030\t \001(\tH\007\210\001\001\022\031\n\014deviceS" +
-      "tatus\030\013 \001(\005H\010\210\001\001B\r\n\013_deviceNameB\010\n\006_mode" +
-      "lB\n\n\010_typeStrB\r\n\013_clinicNameB\024\n\022_activat" +
-      "eStatusStrB\017\n\r_activateDateB\021\n\017_lastUplo" +
-      "adTimeB\022\n\020_deviceStatusStrB\017\n\r_deviceSta" +
-      "tus\"-\n\027QueryDeviceCountRequest\022\022\n\nclinic" +
-      "Code\030\001 \001(\t\"\333\001\n\025DeviceCountVoResponse\022\025\n\010" +
-      "countNum\030\001 \001(\003H\000\210\001\001\022\026\n\tonLineNum\030\002 \001(\003H\001" +
-      "\210\001\001\022\027\n\noffLineNum\030\003 \001(\003H\002\210\001\001\022\025\n\010unUseNum" +
-      "\030\004 \001(\003H\003\210\001\001\022\032\n\runActivateNum\030\005 \001(\003H\004\210\001\001B" +
-      "\013\n\t_countNumB\014\n\n_onLineNumB\r\n\013_offLineNu" +
-      "mB\013\n\t_unUseNumB\020\n\016_unActivateNum\"$\n\026Quer" +
-      "yDeviceInfoRequest\022\n\n\002sn\030\001 \001(\t\"\253\003\n\024Devic" +
-      "eInfoVoResponse\022\n\n\002sn\030\001 \001(\t\022\017\n\007typeStr\030\002" +
-      " \001(\t\022\031\n\014productionNo\030\003 \001(\tH\000\210\001\001\022\034\n\017softw" +
-      "areVersion\030\004 \001(\tH\001\210\001\001\022\034\n\017hardwareVersion" +
-      "\030\005 \001(\tH\002\210\001\001\022\027\n\nclinicName\030\006 \001(\tH\003\210\001\001\022\031\n\014" +
-      "activateDate\030\007 \001(\tH\004\210\001\001\022\025\n\010bindDate\030\010 \001(" +
-      "\tH\005\210\001\001\022\034\n\017deviceStatusStr\030\t \001(\tH\006\210\001\001\022\024\n\014" +
-      "deviceStatus\030\n \001(\005\022\027\n\nclinicCode\030\013 \001(\tH\007" +
-      "\210\001\001B\017\n\r_productionNoB\022\n\020_softwareVersion" +
-      "B\022\n\020_hardwareVersionB\r\n\013_clinicNameB\017\n\r_" +
-      "activateDateB\013\n\t_bindDateB\022\n\020_deviceStat" +
-      "usStrB\r\n\013_clinicCode\":\n\034QueryDeviceServi" +
-      "ceNumRequest\022\n\n\002sn\030\001 \001(\t\022\016\n\006offset\030\002 \001(\005" +
-      "\"F\n\032DeviceServiceNumVoResponse\022(\n\004item\030\001" +
-      " \003(\0132\032.device.DeviceServiceNumVo\"O\n\022Devi" +
-      "ceServiceNumVo\022\030\n\013useNumCount\030\001 \001(\003H\000\210\001\001" +
-      "\022\017\n\007dateStr\030\002 \001(\tB\016\n\014_useNumCount\"\263\001\n\030De" +
-      "viceLogQueryDtoRequest\022\n\n\002sn\030\001 \001(\t\022\026\n\tev" +
-      "entType\030\002 \001(\005H\000\210\001\001\022\026\n\tstartTime\030\003 \001(\tH\001\210" +
-      "\001\001\022\024\n\007endTime\030\004 \001(\tH\002\210\001\001\022\017\n\007current\030\005 \001(" +
-      "\005\022\014\n\004size\030\006 \001(\005B\014\n\n_eventTypeB\014\n\n_startT" +
-      "imeB\n\n\010_endTime\"\201\001\n\027DeviceLogVoPageRespo" +
-      "nse\022\017\n\007current\030\001 \001(\003\022\014\n\004size\030\002 \001(\003\022\022\n\005to" +
-      "tal\030\003 \001(\003H\000\210\001\001\022)\n\004item\030\004 \003(\0132\033.device.De" +
-      "viceLogVoResponseB\010\n\006_total\"e\n\023DeviceLog" +
-      "VoResponse\022\024\n\014eventTypeStr\030\001 \001(\t\022\026\n\teven" +
-      "tInfo\030\002 \001(\tH\000\210\001\001\022\022\n\ncreateTime\030\003 \001(\tB\014\n\n" +
-      "_eventInfo\"9\n\027DeactivateDeviceRequest\022\n\n" +
-      "\002sn\030\001 \001(\t\022\022\n\nenableFlag\030\002 \001(\010\"(\n\030Deactiv" +
-      "ateDeviceResponse\022\014\n\004flag\030\001 \001(\010\"c\n\021Clini" +
-      "cListRequest\022\027\n\nclinicCode\030\001 \001(\tH\000\210\001\001\022\027\n" +
-      "\nclinicName\030\002 \001(\tH\001\210\001\001B\r\n\013_clinicCodeB\r\n" +
-      "\013_clinicName\"6\n\022ClinicListResponse\022 \n\004it" +
-      "em\030\001 \003(\0132\022.device.ClinicInfo\"4\n\nClinicIn" +
-      "fo\022\022\n\nclinicCode\030\001 \001(\t\022\022\n\nclinicName\030\002 \001" +
-      "(\t\":\n\030UnboundDeviceListRequest\022\n\n\002sn\030\001 \001" +
-      "(\t\022\022\n\ndeviceName\030\002 \001(\t\">\n\031UnboundDeviceL" +
-      "istResponse\022!\n\005items\030\001 \003(\0132\022.device.Devi" +
-      "ceInfo\";\n\nDeviceInfo\022\n\n\002sn\030\001 \001(\t\022\022\n\ndevi" +
-      "ceName\030\002 \001(\t\022\r\n\005model\030\003 \001(\t\"L\n\021BindDevic" +
-      "eRequest\022\022\n\nclinicCode\030\001 \001(\t\022\017\n\007snCodes\030" +
-      "\002 \003(\t\022\022\n\nclinicName\030\003 \001(\t\"\"\n\022BindDeviceR" +
-      "esponse\022\014\n\004flag\030\001 \001(\010\"\221\001\n\020HeartbeatReque" +
-      "st\022\n\n\002sn\030\001 \001(\t\022\027\n\017softwareVersion\030\002 \001(\t\022" +
-      "\034\n\017hardwareVersion\030\003 \001(\tH\000\210\001\001\022\027\n\nclinicC" +
-      "ode\030\004 \001(\tH\001\210\001\001B\022\n\020_hardwareVersionB\r\n\013_c" +
-      "linicCode\"!\n\021HeartbeatResponse\022\014\n\004flag\030\001" +
-      " \001(\010\"&\n\023SnCodesQueryRequest\022\017\n\007snCodes\030\001" +
-      " \003(\t\"C\n\026DeviceInfoListResponse\022)\n\005items\030" +
-      "\001 \003(\0132\032.device.DeviceInfoResponse\"\302\003\n\022De" +
-      "viceInfoResponse\022\n\n\002sn\030\001 \001(\t\022\034\n\017software" +
-      "Version\030\002 \001(\tH\000\210\001\001\022\034\n\017hardwareVersion\030\003 " +
-      "\001(\tH\001\210\001\001\022\027\n\nclinicCode\030\004 \001(\tH\002\210\001\001\022\027\n\ncli" +
-      "nicName\030\005 \001(\tH\003\210\001\001\022\031\n\014deviceStatus\030\006 \001(\005" +
-      "H\004\210\001\001\022\031\n\014activateDate\030\007 \001(\tH\005\210\001\001\022\022\n\005mode" +
-      "l\030\010 \001(\tH\006\210\001\001\022\031\n\014productionNo\030\t \001(\tH\007\210\001\001\022" +
-      "\025\n\010bindDate\030\n \001(\tH\010\210\001\001\022\027\n\ndeviceName\030\013 \001" +
-      "(\tH\t\210\001\001B\022\n\020_softwareVersionB\022\n\020_hardware" +
-      "VersionB\r\n\013_clinicCodeB\r\n\013_clinicNameB\017\n" +
-      "\r_deviceStatusB\017\n\r_activateDateB\010\n\006_mode" +
-      "lB\017\n\r_productionNoB\013\n\t_bindDateB\r\n\013_devi" +
-      "ceName2\200\016\n\rDeviceService\022s\n\017QueryDeviceL" +
-      "ist\022\032.device.DeviceInfoQueryDto\032$.device" +
-      ".DeviceInfoListVoPageResponse\"\036\202\323\344\223\002\030\"\023/" +
-      "device-manage/list:\001*\022p\n\020QueryDeviceCoun" +
-      "t\022\037.device.QueryDeviceCountRequest\032\035.dev" +
-      "ice.DeviceCountVoResponse\"\034\202\323\344\223\002\026\022\024/devi" +
-      "ce-manage/count\022p\n\023QueryDeviceInfoBySn\022\036" +
-      ".device.QueryDeviceInfoRequest\032\034.device." +
-      "DeviceInfoVoResponse\"\033\202\323\344\223\002\025\022\023/device-ma" +
-      "nage/info\022\214\001\n\032QueryServiceNumByTimeRange" +
-      "\022$.device.QueryDeviceServiceNumRequest\032\"" +
-      ".device.DeviceServiceNumVoResponse\"$\202\323\344\223" +
-      "\002\036\022\034/device-manage/service-count\022|\n\016Quer" +
-      "yDeviceLog\022 .device.DeviceLogQueryDtoReq" +
-      "uest\032\037.device.DeviceLogVoPageResponse\"\'\202" +
-      "\323\344\223\002!\"\034/device-manage/usage-history:\001*\022{" +
-      "\n\020DeactivateDevice\022\037.device.DeactivateDe" +
-      "viceRequest\032 .device.DeactivateDeviceRes" +
-      "ponse\"$\202\323\344\223\002\036\"\031/device-manage/deactivate" +
-      ":\001*\022l\n\017QueryClinicList\022\031.device.ClinicLi" +
-      "stRequest\032\032.device.ClinicListResponse\"\"\202" +
-      "\323\344\223\002\034\022\032/device-manage/clinic-list\022\205\001\n\026Qu" +
-      "eryUnboundDeviceList\022 .device.UnboundDev" +
-      "iceListRequest\032!.device.UnboundDeviceLis" +
-      "tResponse\"&\202\323\344\223\002 \"\033/device-manage/unboun" +
-      "d-list:\001*\022c\n\nBindDevice\022\031.device.BindDev" +
-      "iceRequest\032\032.device.BindDeviceResponse\"\036" +
-      "\202\323\344\223\002\030\"\023/device-manage/bind:\001*\022e\n\tHeartb" +
-      "eat\022\030.device.HeartbeatRequest\032\031.device.H" +
-      "eartbeatResponse\"#\202\323\344\223\002\035\"\030/device-manage" +
-      "/heartbeat:\001*\022\200\001\n\026QueryDeviceAllInfoBySn" +
-      "\022\033.device.SnCodesQueryRequest\032\036.device.D" +
-      "eviceInfoListResponse\")\202\323\344\223\002#\"\036/device-m" +
-      "anage/device-all-info:\001*\022Y\n\006Unbind\022\025.dev" +
-      "ice.UnBindRequest\032\026.device.UnBindRespons" +
-      "e\" \202\323\344\223\002\032\"\025/device-manage/unbind:\001*\022o\n\014c" +
-      "reateDevice\022\033.device.CreateDeviceRequest" +
-      "\032 .device.CreateDeviceFlagResponse\" \202\323\344\223" +
-      "\002\032\"\025/device-manage/create:\001*\022\204\001\n\021batchCr" +
-      "eateDevice\022 .device.BatchCreateDeviceReq" +
-      "uest\032%.device.BatchCreateDeviceFlagRespo" +
-      "nse\"&\202\323\344\223\002 \"\033/device-manage/batch-create" +
-      ":\001*\022t\n\020checkSnCodeExist\022\033.device.SnCodes" +
-      "QueryRequest\032\034.device.ExistSnCodesRespon" +
-      "se\"%\202\323\344\223\002\037\"\032/device-manage/check-exist:\001" +
-      "*B:\n\006deviceB\006DeviceZ(gitlab.yzygs.com/ph" +
-      "ysician/idl/go/deviceb\006proto3"
+      "ppers.proto\"-\n\035BatchCreateDeviceFlagResp" +
+      "onse\022\014\n\004flag\030\001 \001(\010\"F\n\030BatchCreateDeviceR" +
+      "equest\022*\n\005items\030\001 \003(\0132\033.device.CreateDev" +
+      "iceRequest\"\377\001\n\023CreateDeviceRequest\022\n\n\002sn" +
+      "\030\001 \001(\t\022\022\n\ndeviceName\030\002 \001(\t\022\022\n\005model\030\003 \001(" +
+      "\tH\000\210\001\001\022\021\n\004type\030\004 \001(\005H\001\210\001\001\022\031\n\014productionN" +
+      "o\030\005 \001(\tH\002\210\001\001\022\034\n\017softwareVersion\030\006 \001(\tH\003\210" +
+      "\001\001\022\034\n\017hardwareVersion\030\007 \001(\tH\004\210\001\001B\010\n\006_mod" +
+      "elB\007\n\005_typeB\017\n\r_productionNoB\022\n\020_softwar" +
+      "eVersionB\022\n\020_hardwareVersion\"(\n\030CreateDe" +
+      "viceFlagResponse\022\014\n\004flag\030\001 \001(\010\"\033\n\rUnBind" +
+      "Request\022\n\n\002sn\030\001 \001(\t\"\036\n\016UnBindResponse\022\014\n" +
+      "\004flag\030\001 \001(\010\"\377\001\n\022DeviceInfoQueryDto\022\017\n\002sn" +
+      "\030\001 \001(\tH\000\210\001\001\022\027\n\ndeviceName\030\002 \001(\tH\001\210\001\001\022\033\n\016" +
+      "bindClinicCode\030\003 \001(\tH\002\210\001\001\022\033\n\016activateSta" +
+      "tus\030\004 \001(\005H\003\210\001\001\022\031\n\014deviceStatus\030\005 \001(\005H\004\210\001" +
+      "\001\022\017\n\007current\030\006 \001(\005\022\014\n\004size\030\007 \001(\005B\005\n\003_snB" +
+      "\r\n\013_deviceNameB\021\n\017_bindClinicCodeB\021\n\017_ac" +
+      "tivateStatusB\017\n\r_deviceStatus\"}\n\034DeviceI" +
+      "nfoListVoPageResponse\022\017\n\007current\030\001 \001(\003\022\014" +
+      "\n\004size\030\002 \001(\003\022\r\n\005total\030\003 \001(\003\022/\n\005items\030\004 \003" +
+      "(\0132 .device.DeviceInfoListVoResponse\"\246\003\n" +
+      "\030DeviceInfoListVoResponse\022\n\n\002sn\030\001 \001(\t\022\027\n" +
+      "\ndeviceName\030\002 \001(\tH\000\210\001\001\022\022\n\005model\030\003 \001(\tH\001\210" +
+      "\001\001\022\024\n\007typeStr\030\004 \001(\tH\002\210\001\001\022\027\n\nclinicName\030\005" +
+      " \001(\tH\003\210\001\001\022\036\n\021activateStatusStr\030\006 \001(\tH\004\210\001" +
+      "\001\022\031\n\014activateDate\030\007 \001(\tH\005\210\001\001\022\033\n\016lastUplo" +
+      "adTime\030\010 \001(\tH\006\210\001\001\022\034\n\017deviceStatusStr\030\t \001" +
+      "(\tH\007\210\001\001\022\031\n\014deviceStatus\030\013 \001(\005H\010\210\001\001B\r\n\013_d" +
+      "eviceNameB\010\n\006_modelB\n\n\010_typeStrB\r\n\013_clin" +
+      "icNameB\024\n\022_activateStatusStrB\017\n\r_activat" +
+      "eDateB\021\n\017_lastUploadTimeB\022\n\020_deviceStatu" +
+      "sStrB\017\n\r_deviceStatus\"-\n\027QueryDeviceCoun" +
+      "tRequest\022\022\n\nclinicCode\030\001 \001(\t\"\333\001\n\025DeviceC" +
+      "ountVoResponse\022\025\n\010countNum\030\001 \001(\003H\000\210\001\001\022\026\n" +
+      "\tonLineNum\030\002 \001(\003H\001\210\001\001\022\027\n\noffLineNum\030\003 \001(" +
+      "\003H\002\210\001\001\022\025\n\010unUseNum\030\004 \001(\003H\003\210\001\001\022\032\n\runActiv" +
+      "ateNum\030\005 \001(\003H\004\210\001\001B\013\n\t_countNumB\014\n\n_onLin" +
+      "eNumB\r\n\013_offLineNumB\013\n\t_unUseNumB\020\n\016_unA" +
+      "ctivateNum\"$\n\026QueryDeviceInfoRequest\022\n\n\002" +
+      "sn\030\001 \001(\t\"\253\003\n\024DeviceInfoVoResponse\022\n\n\002sn\030" +
+      "\001 \001(\t\022\017\n\007typeStr\030\002 \001(\t\022\031\n\014productionNo\030\003" +
+      " \001(\tH\000\210\001\001\022\034\n\017softwareVersion\030\004 \001(\tH\001\210\001\001\022" +
+      "\034\n\017hardwareVersion\030\005 \001(\tH\002\210\001\001\022\027\n\nclinicN" +
+      "ame\030\006 \001(\tH\003\210\001\001\022\031\n\014activateDate\030\007 \001(\tH\004\210\001" +
+      "\001\022\025\n\010bindDate\030\010 \001(\tH\005\210\001\001\022\034\n\017deviceStatus" +
+      "Str\030\t \001(\tH\006\210\001\001\022\024\n\014deviceStatus\030\n \001(\005\022\027\n\n" +
+      "clinicCode\030\013 \001(\tH\007\210\001\001B\017\n\r_productionNoB\022" +
+      "\n\020_softwareVersionB\022\n\020_hardwareVersionB\r" +
+      "\n\013_clinicNameB\017\n\r_activateDateB\013\n\t_bindD" +
+      "ateB\022\n\020_deviceStatusStrB\r\n\013_clinicCode\":" +
+      "\n\034QueryDeviceServiceNumRequest\022\n\n\002sn\030\001 \001" +
+      "(\t\022\016\n\006offset\030\002 \001(\005\"F\n\032DeviceServiceNumVo" +
+      "Response\022(\n\004item\030\001 \003(\0132\032.device.DeviceSe" +
+      "rviceNumVo\"O\n\022DeviceServiceNumVo\022\030\n\013useN" +
+      "umCount\030\001 \001(\003H\000\210\001\001\022\017\n\007dateStr\030\002 \001(\tB\016\n\014_" +
+      "useNumCount\"\263\001\n\030DeviceLogQueryDtoRequest" +
+      "\022\n\n\002sn\030\001 \001(\t\022\026\n\teventType\030\002 \001(\005H\000\210\001\001\022\026\n\t" +
+      "startTime\030\003 \001(\tH\001\210\001\001\022\024\n\007endTime\030\004 \001(\tH\002\210" +
+      "\001\001\022\017\n\007current\030\005 \001(\005\022\014\n\004size\030\006 \001(\005B\014\n\n_ev" +
+      "entTypeB\014\n\n_startTimeB\n\n\010_endTime\"\201\001\n\027De" +
+      "viceLogVoPageResponse\022\017\n\007current\030\001 \001(\003\022\014" +
+      "\n\004size\030\002 \001(\003\022\022\n\005total\030\003 \001(\003H\000\210\001\001\022)\n\004item" +
+      "\030\004 \003(\0132\033.device.DeviceLogVoResponseB\010\n\006_" +
+      "total\"e\n\023DeviceLogVoResponse\022\024\n\014eventTyp" +
+      "eStr\030\001 \001(\t\022\026\n\teventInfo\030\002 \001(\tH\000\210\001\001\022\022\n\ncr" +
+      "eateTime\030\003 \001(\tB\014\n\n_eventInfo\"9\n\027Deactiva" +
+      "teDeviceRequest\022\n\n\002sn\030\001 \001(\t\022\022\n\nenableFla" +
+      "g\030\002 \001(\010\"(\n\030DeactivateDeviceResponse\022\014\n\004f" +
+      "lag\030\001 \001(\010\"c\n\021ClinicListRequest\022\027\n\nclinic" +
+      "Code\030\001 \001(\tH\000\210\001\001\022\027\n\nclinicName\030\002 \001(\tH\001\210\001\001" +
+      "B\r\n\013_clinicCodeB\r\n\013_clinicName\"6\n\022Clinic" +
+      "ListResponse\022 \n\004item\030\001 \003(\0132\022.device.Clin" +
+      "icInfo\"4\n\nClinicInfo\022\022\n\nclinicCode\030\001 \001(\t" +
+      "\022\022\n\nclinicName\030\002 \001(\t\":\n\030UnboundDeviceLis" +
+      "tRequest\022\n\n\002sn\030\001 \001(\t\022\022\n\ndeviceName\030\002 \001(\t" +
+      "\">\n\031UnboundDeviceListResponse\022!\n\005items\030\001" +
+      " \003(\0132\022.device.DeviceInfo\";\n\nDeviceInfo\022\n" +
+      "\n\002sn\030\001 \001(\t\022\022\n\ndeviceName\030\002 \001(\t\022\r\n\005model\030" +
+      "\003 \001(\t\"L\n\021BindDeviceRequest\022\022\n\nclinicCode" +
+      "\030\001 \001(\t\022\017\n\007snCodes\030\002 \003(\t\022\022\n\nclinicName\030\003 " +
+      "\001(\t\"\"\n\022BindDeviceResponse\022\014\n\004flag\030\001 \001(\010\"" +
+      "\221\001\n\020HeartbeatRequest\022\n\n\002sn\030\001 \001(\t\022\027\n\017soft" +
+      "wareVersion\030\002 \001(\t\022\034\n\017hardwareVersion\030\003 \001" +
+      "(\tH\000\210\001\001\022\027\n\nclinicCode\030\004 \001(\tH\001\210\001\001B\022\n\020_har" +
+      "dwareVersionB\r\n\013_clinicCode\"!\n\021Heartbeat" +
+      "Response\022\014\n\004flag\030\001 \001(\010\"&\n\023SnCodesQueryRe" +
+      "quest\022\017\n\007snCodes\030\001 \003(\t\"C\n\026DeviceInfoList" +
+      "Response\022)\n\005items\030\001 \003(\0132\032.device.DeviceI" +
+      "nfoResponse\"\302\003\n\022DeviceInfoResponse\022\n\n\002sn" +
+      "\030\001 \001(\t\022\034\n\017softwareVersion\030\002 \001(\tH\000\210\001\001\022\034\n\017" +
+      "hardwareVersion\030\003 \001(\tH\001\210\001\001\022\027\n\nclinicCode" +
+      "\030\004 \001(\tH\002\210\001\001\022\027\n\nclinicName\030\005 \001(\tH\003\210\001\001\022\031\n\014" +
+      "deviceStatus\030\006 \001(\005H\004\210\001\001\022\031\n\014activateDate\030" +
+      "\007 \001(\tH\005\210\001\001\022\022\n\005model\030\010 \001(\tH\006\210\001\001\022\031\n\014produc" +
+      "tionNo\030\t \001(\tH\007\210\001\001\022\025\n\010bindDate\030\n \001(\tH\010\210\001\001" +
+      "\022\027\n\ndeviceName\030\013 \001(\tH\t\210\001\001B\022\n\020_softwareVe" +
+      "rsionB\022\n\020_hardwareVersionB\r\n\013_clinicCode" +
+      "B\r\n\013_clinicNameB\017\n\r_deviceStatusB\017\n\r_act" +
+      "ivateDateB\010\n\006_modelB\017\n\r_productionNoB\013\n\t" +
+      "_bindDateB\r\n\013_deviceName2\212\r\n\rDeviceServi" +
+      "ce\022s\n\017QueryDeviceList\022\032.device.DeviceInf" +
+      "oQueryDto\032$.device.DeviceInfoListVoPageR" +
+      "esponse\"\036\202\323\344\223\002\030\"\023/device-manage/list:\001*\022" +
+      "p\n\020QueryDeviceCount\022\037.device.QueryDevice" +
+      "CountRequest\032\035.device.DeviceCountVoRespo" +
+      "nse\"\034\202\323\344\223\002\026\022\024/device-manage/count\022p\n\023Que" +
+      "ryDeviceInfoBySn\022\036.device.QueryDeviceInf" +
+      "oRequest\032\034.device.DeviceInfoVoResponse\"\033" +
+      "\202\323\344\223\002\025\022\023/device-manage/info\022\214\001\n\032QuerySer" +
+      "viceNumByTimeRange\022$.device.QueryDeviceS" +
+      "erviceNumRequest\032\".device.DeviceServiceN" +
+      "umVoResponse\"$\202\323\344\223\002\036\022\034/device-manage/ser" +
+      "vice-count\022|\n\016QueryDeviceLog\022 .device.De" +
+      "viceLogQueryDtoRequest\032\037.device.DeviceLo" +
+      "gVoPageResponse\"\'\202\323\344\223\002!\"\034/device-manage/" +
+      "usage-history:\001*\022{\n\020DeactivateDevice\022\037.d" +
+      "evice.DeactivateDeviceRequest\032 .device.D" +
+      "eactivateDeviceResponse\"$\202\323\344\223\002\036\"\031/device" +
+      "-manage/deactivate:\001*\022l\n\017QueryClinicList" +
+      "\022\031.device.ClinicListRequest\032\032.device.Cli" +
+      "nicListResponse\"\"\202\323\344\223\002\034\022\032/device-manage/" +
+      "clinic-list\022\205\001\n\026QueryUnboundDeviceList\022 " +
+      ".device.UnboundDeviceListRequest\032!.devic" +
+      "e.UnboundDeviceListResponse\"&\202\323\344\223\002 \"\033/de" +
+      "vice-manage/unbound-list:\001*\022c\n\nBindDevic" +
+      "e\022\031.device.BindDeviceRequest\032\032.device.Bi" +
+      "ndDeviceResponse\"\036\202\323\344\223\002\030\"\023/device-manage" +
+      "/bind:\001*\022e\n\tHeartbeat\022\030.device.Heartbeat" +
+      "Request\032\031.device.HeartbeatResponse\"#\202\323\344\223" +
+      "\002\035\"\030/device-manage/heartbeat:\001*\022\200\001\n\026Quer" +
+      "yDeviceAllInfoBySn\022\033.device.SnCodesQuery" +
+      "Request\032\036.device.DeviceInfoListResponse\"" +
+      ")\202\323\344\223\002#\"\036/device-manage/device-all-info:" +
+      "\001*\022Y\n\006Unbind\022\025.device.UnBindRequest\032\026.de" +
+      "vice.UnBindResponse\" \202\323\344\223\002\032\"\025/device-man" +
+      "age/unbind:\001*\022o\n\014CreateDevice\022\033.device.C" +
+      "reateDeviceRequest\032 .device.CreateDevice" +
+      "FlagResponse\" \202\323\344\223\002\032\"\025/device-manage/cre" +
+      "ate:\001*\022\204\001\n\021BatchCreateDevice\022 .device.Ba" +
+      "tchCreateDeviceRequest\032%.device.BatchCre" +
+      "ateDeviceFlagResponse\"&\202\323\344\223\002 \"\033/device-m" +
+      "anage/batch-create:\001*B:\n\006deviceB\006DeviceZ" +
+      "(gitlab.yzygs.com/physician/idl/go/devic" +
+      "eb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -35223,212 +34585,206 @@ public final class Device {
           com.google.api.AnnotationsProto.getDescriptor(),
           com.google.protobuf.WrappersProto.getDescriptor(),
         });
-    internal_static_device_ExistSnCodesResponse_descriptor =
-      getDescriptor().getMessageTypes().get(0);
-    internal_static_device_ExistSnCodesResponse_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_device_ExistSnCodesResponse_descriptor,
-        new java.lang.String[] { "SnCodeStr", "SnCodeStr", });
     internal_static_device_BatchCreateDeviceFlagResponse_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(0);
     internal_static_device_BatchCreateDeviceFlagResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_BatchCreateDeviceFlagResponse_descriptor,
         new java.lang.String[] { "Flag", });
     internal_static_device_BatchCreateDeviceRequest_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(1);
     internal_static_device_BatchCreateDeviceRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_BatchCreateDeviceRequest_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_device_CreateDeviceRequest_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(2);
     internal_static_device_CreateDeviceRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CreateDeviceRequest_descriptor,
         new java.lang.String[] { "Sn", "DeviceName", "Model", "Type", "ProductionNo", "SoftwareVersion", "HardwareVersion", "Model", "Type", "ProductionNo", "SoftwareVersion", "HardwareVersion", });
     internal_static_device_CreateDeviceFlagResponse_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_device_CreateDeviceFlagResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CreateDeviceFlagResponse_descriptor,
         new java.lang.String[] { "Flag", });
     internal_static_device_UnBindRequest_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_device_UnBindRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_UnBindRequest_descriptor,
         new java.lang.String[] { "Sn", });
     internal_static_device_UnBindResponse_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_device_UnBindResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_UnBindResponse_descriptor,
         new java.lang.String[] { "Flag", });
     internal_static_device_DeviceInfoQueryDto_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_device_DeviceInfoQueryDto_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceInfoQueryDto_descriptor,
         new java.lang.String[] { "Sn", "DeviceName", "BindClinicCode", "ActivateStatus", "DeviceStatus", "Current", "Size", "Sn", "DeviceName", "BindClinicCode", "ActivateStatus", "DeviceStatus", });
     internal_static_device_DeviceInfoListVoPageResponse_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_device_DeviceInfoListVoPageResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceInfoListVoPageResponse_descriptor,
         new java.lang.String[] { "Current", "Size", "Total", "Items", });
     internal_static_device_DeviceInfoListVoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_device_DeviceInfoListVoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceInfoListVoResponse_descriptor,
         new java.lang.String[] { "Sn", "DeviceName", "Model", "TypeStr", "ClinicName", "ActivateStatusStr", "ActivateDate", "LastUploadTime", "DeviceStatusStr", "DeviceStatus", "DeviceName", "Model", "TypeStr", "ClinicName", "ActivateStatusStr", "ActivateDate", "LastUploadTime", "DeviceStatusStr", "DeviceStatus", });
     internal_static_device_QueryDeviceCountRequest_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_device_QueryDeviceCountRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_QueryDeviceCountRequest_descriptor,
         new java.lang.String[] { "ClinicCode", });
     internal_static_device_DeviceCountVoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_device_DeviceCountVoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceCountVoResponse_descriptor,
         new java.lang.String[] { "CountNum", "OnLineNum", "OffLineNum", "UnUseNum", "UnActivateNum", "CountNum", "OnLineNum", "OffLineNum", "UnUseNum", "UnActivateNum", });
     internal_static_device_QueryDeviceInfoRequest_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_device_QueryDeviceInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_QueryDeviceInfoRequest_descriptor,
         new java.lang.String[] { "Sn", });
     internal_static_device_DeviceInfoVoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_device_DeviceInfoVoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceInfoVoResponse_descriptor,
         new java.lang.String[] { "Sn", "TypeStr", "ProductionNo", "SoftwareVersion", "HardwareVersion", "ClinicName", "ActivateDate", "BindDate", "DeviceStatusStr", "DeviceStatus", "ClinicCode", "ProductionNo", "SoftwareVersion", "HardwareVersion", "ClinicName", "ActivateDate", "BindDate", "DeviceStatusStr", "ClinicCode", });
     internal_static_device_QueryDeviceServiceNumRequest_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_device_QueryDeviceServiceNumRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_QueryDeviceServiceNumRequest_descriptor,
         new java.lang.String[] { "Sn", "Offset", });
     internal_static_device_DeviceServiceNumVoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_device_DeviceServiceNumVoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceServiceNumVoResponse_descriptor,
         new java.lang.String[] { "Item", });
     internal_static_device_DeviceServiceNumVo_descriptor =
-      getDescriptor().getMessageTypes().get(16);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_device_DeviceServiceNumVo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceServiceNumVo_descriptor,
         new java.lang.String[] { "UseNumCount", "DateStr", "UseNumCount", });
     internal_static_device_DeviceLogQueryDtoRequest_descriptor =
-      getDescriptor().getMessageTypes().get(17);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_device_DeviceLogQueryDtoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceLogQueryDtoRequest_descriptor,
         new java.lang.String[] { "Sn", "EventType", "StartTime", "EndTime", "Current", "Size", "EventType", "StartTime", "EndTime", });
     internal_static_device_DeviceLogVoPageResponse_descriptor =
-      getDescriptor().getMessageTypes().get(18);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_device_DeviceLogVoPageResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceLogVoPageResponse_descriptor,
         new java.lang.String[] { "Current", "Size", "Total", "Item", "Total", });
     internal_static_device_DeviceLogVoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(19);
+      getDescriptor().getMessageTypes().get(18);
     internal_static_device_DeviceLogVoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceLogVoResponse_descriptor,
         new java.lang.String[] { "EventTypeStr", "EventInfo", "CreateTime", "EventInfo", });
     internal_static_device_DeactivateDeviceRequest_descriptor =
-      getDescriptor().getMessageTypes().get(20);
+      getDescriptor().getMessageTypes().get(19);
     internal_static_device_DeactivateDeviceRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeactivateDeviceRequest_descriptor,
         new java.lang.String[] { "Sn", "EnableFlag", });
     internal_static_device_DeactivateDeviceResponse_descriptor =
-      getDescriptor().getMessageTypes().get(21);
+      getDescriptor().getMessageTypes().get(20);
     internal_static_device_DeactivateDeviceResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeactivateDeviceResponse_descriptor,
         new java.lang.String[] { "Flag", });
     internal_static_device_ClinicListRequest_descriptor =
-      getDescriptor().getMessageTypes().get(22);
+      getDescriptor().getMessageTypes().get(21);
     internal_static_device_ClinicListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_ClinicListRequest_descriptor,
         new java.lang.String[] { "ClinicCode", "ClinicName", "ClinicCode", "ClinicName", });
     internal_static_device_ClinicListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(23);
+      getDescriptor().getMessageTypes().get(22);
     internal_static_device_ClinicListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_ClinicListResponse_descriptor,
         new java.lang.String[] { "Item", });
     internal_static_device_ClinicInfo_descriptor =
-      getDescriptor().getMessageTypes().get(24);
+      getDescriptor().getMessageTypes().get(23);
     internal_static_device_ClinicInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_ClinicInfo_descriptor,
         new java.lang.String[] { "ClinicCode", "ClinicName", });
     internal_static_device_UnboundDeviceListRequest_descriptor =
-      getDescriptor().getMessageTypes().get(25);
+      getDescriptor().getMessageTypes().get(24);
     internal_static_device_UnboundDeviceListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_UnboundDeviceListRequest_descriptor,
         new java.lang.String[] { "Sn", "DeviceName", });
     internal_static_device_UnboundDeviceListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(26);
+      getDescriptor().getMessageTypes().get(25);
     internal_static_device_UnboundDeviceListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_UnboundDeviceListResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_device_DeviceInfo_descriptor =
-      getDescriptor().getMessageTypes().get(27);
+      getDescriptor().getMessageTypes().get(26);
     internal_static_device_DeviceInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceInfo_descriptor,
         new java.lang.String[] { "Sn", "DeviceName", "Model", });
     internal_static_device_BindDeviceRequest_descriptor =
-      getDescriptor().getMessageTypes().get(28);
+      getDescriptor().getMessageTypes().get(27);
     internal_static_device_BindDeviceRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_BindDeviceRequest_descriptor,
         new java.lang.String[] { "ClinicCode", "SnCodes", "ClinicName", });
     internal_static_device_BindDeviceResponse_descriptor =
-      getDescriptor().getMessageTypes().get(29);
+      getDescriptor().getMessageTypes().get(28);
     internal_static_device_BindDeviceResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_BindDeviceResponse_descriptor,
         new java.lang.String[] { "Flag", });
     internal_static_device_HeartbeatRequest_descriptor =
-      getDescriptor().getMessageTypes().get(30);
+      getDescriptor().getMessageTypes().get(29);
     internal_static_device_HeartbeatRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_HeartbeatRequest_descriptor,
         new java.lang.String[] { "Sn", "SoftwareVersion", "HardwareVersion", "ClinicCode", "HardwareVersion", "ClinicCode", });
     internal_static_device_HeartbeatResponse_descriptor =
-      getDescriptor().getMessageTypes().get(31);
+      getDescriptor().getMessageTypes().get(30);
     internal_static_device_HeartbeatResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_HeartbeatResponse_descriptor,
         new java.lang.String[] { "Flag", });
     internal_static_device_SnCodesQueryRequest_descriptor =
-      getDescriptor().getMessageTypes().get(32);
+      getDescriptor().getMessageTypes().get(31);
     internal_static_device_SnCodesQueryRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_SnCodesQueryRequest_descriptor,
         new java.lang.String[] { "SnCodes", });
     internal_static_device_DeviceInfoListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(33);
+      getDescriptor().getMessageTypes().get(32);
     internal_static_device_DeviceInfoListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceInfoListResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_device_DeviceInfoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(34);
+      getDescriptor().getMessageTypes().get(33);
     internal_static_device_DeviceInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceInfoResponse_descriptor,
