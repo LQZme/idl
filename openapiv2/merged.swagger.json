@@ -6879,6 +6879,41 @@
 				]
 			}
 		},
+		"/v1/single_consultation/treatment_advice": {
+			"get": {
+				"operationId": "SingleConsultationService_GetTreatmentAdvice",
+				"parameters": [
+					{
+						"collectionFormat": "multi",
+						"in": "query",
+						"items": {
+							"type": "string"
+						},
+						"name": "code",
+						"required": false,
+						"type": "array"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/single_consultationTreatmentAdviceResp"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取单纯问诊的内治外服",
+				"tags": [
+					"SingleConsultationService"
+				]
+			}
+		},
 		"/v1/single_consultation/tree": {
 			"get": {
 				"operationId": "SingleConsultationService_GetDiseaseTree",
@@ -7470,6 +7505,24 @@
 				"update_time": {
 					"title": "更新时间",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"apollosingle_consultationDiseaseInfo": {
+			"properties": {
+				"symptom_code": {
+					"type": "string"
+				},
+				"symptom_name": {
+					"type": "string"
+				},
+				"treatment_plan": {
+					"items": {
+						"$ref": "#/definitions/assisted_consultationTreatmentPlan",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -22300,6 +22353,34 @@
 				},
 				"message": {
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"single_consultationExternalTreatmentPlanInfo": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
+						"type": "object"
+					},
+					"title": "方案列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"single_consultationTreatmentAdviceResp": {
+			"properties": {
+				"disease_info": {
+					"items": {
+						"$ref": "#/definitions/apollosingle_consultationDiseaseInfo",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"external_treatment_plan": {
+					"$ref": "#/definitions/single_consultationExternalTreatmentPlanInfo"
 				}
 			},
 			"type": "object"

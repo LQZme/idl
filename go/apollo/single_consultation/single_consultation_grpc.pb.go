@@ -26,6 +26,8 @@ const _ = grpc.SupportPackageIsVersion7
 type SingleConsultationServiceClient interface {
 	// 获取所有病症的树行结构
 	GetDiseaseTree(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*multiple_symptoms.DiseaseTreeResp, error)
+	// 获取单纯问诊的内治外服
+	GetTreatmentAdvice(ctx context.Context, in *TreatmentAdviceParam, opts ...grpc.CallOption) (*TreatmentAdviceResp, error)
 }
 
 type singleConsultationServiceClient struct {
@@ -45,12 +47,23 @@ func (c *singleConsultationServiceClient) GetDiseaseTree(ctx context.Context, in
 	return out, nil
 }
 
+func (c *singleConsultationServiceClient) GetTreatmentAdvice(ctx context.Context, in *TreatmentAdviceParam, opts ...grpc.CallOption) (*TreatmentAdviceResp, error) {
+	out := new(TreatmentAdviceResp)
+	err := c.cc.Invoke(ctx, "/apollo.single_consultation.SingleConsultationService/GetTreatmentAdvice", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // SingleConsultationServiceServer is the server API for SingleConsultationService service.
 // All implementations must embed UnimplementedSingleConsultationServiceServer
 // for forward compatibility
 type SingleConsultationServiceServer interface {
 	// 获取所有病症的树行结构
 	GetDiseaseTree(context.Context, *emptypb.Empty) (*multiple_symptoms.DiseaseTreeResp, error)
+	// 获取单纯问诊的内治外服
+	GetTreatmentAdvice(context.Context, *TreatmentAdviceParam) (*TreatmentAdviceResp, error)
 	mustEmbedUnimplementedSingleConsultationServiceServer()
 }
 
@@ -60,6 +73,9 @@ type UnimplementedSingleConsultationServiceServer struct {
 
 func (UnimplementedSingleConsultationServiceServer) GetDiseaseTree(context.Context, *emptypb.Empty) (*multiple_symptoms.DiseaseTreeResp, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetDiseaseTree not implemented")
+}
+func (UnimplementedSingleConsultationServiceServer) GetTreatmentAdvice(context.Context, *TreatmentAdviceParam) (*TreatmentAdviceResp, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetTreatmentAdvice not implemented")
 }
 func (UnimplementedSingleConsultationServiceServer) mustEmbedUnimplementedSingleConsultationServiceServer() {
 }
@@ -93,6 +109,24 @@ func _SingleConsultationService_GetDiseaseTree_Handler(srv interface{}, ctx cont
 	return interceptor(ctx, in, info, handler)
 }
 
+func _SingleConsultationService_GetTreatmentAdvice_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(TreatmentAdviceParam)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(SingleConsultationServiceServer).GetTreatmentAdvice(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.single_consultation.SingleConsultationService/GetTreatmentAdvice",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(SingleConsultationServiceServer).GetTreatmentAdvice(ctx, req.(*TreatmentAdviceParam))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // SingleConsultationService_ServiceDesc is the grpc.ServiceDesc for SingleConsultationService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -103,6 +137,10 @@ var SingleConsultationService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetDiseaseTree",
 			Handler:    _SingleConsultationService_GetDiseaseTree_Handler,
+		},
+		{
+			MethodName: "GetTreatmentAdvice",
+			Handler:    _SingleConsultationService_GetTreatmentAdvice_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
