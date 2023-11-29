@@ -7,6 +7,8 @@ option java_outer_classname = "SingleConsultationOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "apollo/multiple_symptoms/multiple_symptoms.proto";
+import "apollo/assisted_consultation/assisted_consultation.proto";
+import "apollo/external_treatment_plan/external_treatment_plan.proto";
 
 service SingleConsultationService {
   //获取所有病症的树行结构
@@ -15,4 +17,31 @@ service SingleConsultationService {
       get: "/v1/single_consultation/tree"
     };
   };
+
+  //获取单纯问诊的内治外服
+  rpc GetTreatmentAdvice(TreatmentAdviceParam) returns (TreatmentAdviceResp) {
+    option (google.api.http) = {
+      get: "/v1/single_consultation/treatment_advice"
+    };
+  };
+
+}
+
+message TreatmentAdviceParam {
+  repeated string code = 1;
+}
+
+message TreatmentAdviceResp {
+  repeated DiseaseInfo disease_info =1;
+  ExternalTreatmentPlanInfo external_treatment_plan = 2;
+}
+
+message DiseaseInfo {
+  string symptom_code =1;
+  string symptom_name =2;
+  repeated assisted_consultation.TreatmentPlan treatment_plan = 3;
+}
+
+message ExternalTreatmentPlanInfo {
+  repeated external_treatment_plan.ExternalTreatmentPlan items = 1; // 方案列表
 }

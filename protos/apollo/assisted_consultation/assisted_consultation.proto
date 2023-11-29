@@ -27,7 +27,6 @@ service AssistedConsultationService {
   rpc GetDiseaseInfo(GetDiseaseInfoRequest) returns(GetDiseaseInfoResponse) {};
   // 获取治疗方案
   rpc GetTreatmentPlan(GetDiseaseInfoResponse) returns(GetDiseaseInfoAndTreatmentPlanResponse) {};
-
   // 多诊合参接口
   rpc MultipleDiagnosticMerging(MultipleDiagnosticMergingRequest)returns(GetDiseaseInfoAndTreatmentPlanResponse){};
 }
