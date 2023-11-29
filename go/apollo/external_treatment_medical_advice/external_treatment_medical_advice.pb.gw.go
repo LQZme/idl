@@ -151,6 +151,42 @@ func local_request_ExternalTreatmentMedicalAdviceService_Get_0(ctx context.Conte
 
 }
 
+var (
+	filter_ExternalTreatmentMedicalAdviceService_GetPlans_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+)
+
+func request_ExternalTreatmentMedicalAdviceService_GetPlans_0(ctx context.Context, marshaler runtime.Marshaler, client ExternalTreatmentMedicalAdviceServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq GetPlansRequest
+	var metadata runtime.ServerMetadata
+
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ExternalTreatmentMedicalAdviceService_GetPlans_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+
+	msg, err := client.GetPlans(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	return msg, metadata, err
+
+}
+
+func local_request_ExternalTreatmentMedicalAdviceService_GetPlans_0(ctx context.Context, marshaler runtime.Marshaler, server ExternalTreatmentMedicalAdviceServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq GetPlansRequest
+	var metadata runtime.ServerMetadata
+
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ExternalTreatmentMedicalAdviceService_GetPlans_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+
+	msg, err := server.GetPlans(ctx, &protoReq)
+	return msg, metadata, err
+
+}
+
 // RegisterExternalTreatmentMedicalAdviceServiceHandlerServer registers the http handlers for service ExternalTreatmentMedicalAdviceService to "mux".
 // UnaryRPC     :call ExternalTreatmentMedicalAdviceServiceServer directly.
 // StreamingRPC :currently unsupported pending https://github.com/grpc/grpc-go/issues/906.
@@ -229,6 +265,31 @@ func RegisterExternalTreatmentMedicalAdviceServiceHandlerServer(ctx context.Cont
 		}
 
 		forward_ExternalTreatmentMedicalAdviceService_Get_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
+	mux.Handle("GET", pattern_ExternalTreatmentMedicalAdviceService_GetPlans_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		var stream runtime.ServerTransportStream
+		ctx = grpc.NewContextWithServerTransportStream(ctx, &stream)
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceService/GetPlans", runtime.WithHTTPPathPattern("/v1/external_treatment_medical_advice/plans"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := local_request_ExternalTreatmentMedicalAdviceService_GetPlans_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_ExternalTreatmentMedicalAdviceService_GetPlans_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -339,6 +400,28 @@ func RegisterExternalTreatmentMedicalAdviceServiceHandlerClient(ctx context.Cont
 
 	})
 
+	mux.Handle("GET", pattern_ExternalTreatmentMedicalAdviceService_GetPlans_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceService/GetPlans", runtime.WithHTTPPathPattern("/v1/external_treatment_medical_advice/plans"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := request_ExternalTreatmentMedicalAdviceService_GetPlans_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_ExternalTreatmentMedicalAdviceService_GetPlans_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
 	return nil
 }
 
@@ -348,6 +431,8 @@ var (
 	pattern_ExternalTreatmentMedicalAdviceService_Delete_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "external_treatment_medical_advice", "id"}, ""))
 
 	pattern_ExternalTreatmentMedicalAdviceService_Get_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceService", "Get"}, ""))
+
+	pattern_ExternalTreatmentMedicalAdviceService_GetPlans_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "external_treatment_medical_advice", "plans"}, ""))
 )
 
 var (
@@ -356,4 +441,6 @@ var (
 	forward_ExternalTreatmentMedicalAdviceService_Delete_0 = runtime.ForwardResponseMessage
 
 	forward_ExternalTreatmentMedicalAdviceService_Get_0 = runtime.ForwardResponseMessage
+
+	forward_ExternalTreatmentMedicalAdviceService_GetPlans_0 = runtime.ForwardResponseMessage
 )

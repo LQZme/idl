@@ -35,6 +35,248 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on GetPlansRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *GetPlansRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetPlansRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetPlansRequestMultiError, or nil if none found.
+func (m *GetPlansRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetPlansRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Page
+
+	// no validation rules for PageSize
+
+	// no validation rules for MechanismCode
+
+	if len(errors) > 0 {
+		return GetPlansRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetPlansRequestMultiError is an error wrapping multiple validation errors
+// returned by GetPlansRequest.ValidateAll() if the designated constraints
+// aren't met.
+type GetPlansRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetPlansRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetPlansRequestMultiError) AllErrors() []error { return m }
+
+// GetPlansRequestValidationError is the validation error returned by
+// GetPlansRequest.Validate if the designated constraints aren't met.
+type GetPlansRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetPlansRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetPlansRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetPlansRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetPlansRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetPlansRequestValidationError) ErrorName() string { return "GetPlansRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e GetPlansRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetPlansRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetPlansRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetPlansRequestValidationError{}
+
+// Validate checks the field values on GetPlansResponse with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *GetPlansResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetPlansResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetPlansResponseMultiError, or nil if none found.
+func (m *GetPlansResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetPlansResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Total
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetPlansResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetPlansResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetPlansResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetPlansResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetPlansResponseMultiError is an error wrapping multiple validation errors
+// returned by GetPlansResponse.ValidateAll() if the designated constraints
+// aren't met.
+type GetPlansResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetPlansResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetPlansResponseMultiError) AllErrors() []error { return m }
+
+// GetPlansResponseValidationError is the validation error returned by
+// GetPlansResponse.Validate if the designated constraints aren't met.
+type GetPlansResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetPlansResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetPlansResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetPlansResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetPlansResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetPlansResponseValidationError) ErrorName() string { return "GetPlansResponseValidationError" }
+
+// Error satisfies the builtin error interface
+func (e GetPlansResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetPlansResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetPlansResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetPlansResponseValidationError{}
+
 // Validate checks the field values on CreateUpdateResponse with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -637,6 +879,8 @@ func (m *ExternalTreatmentProject) validate(all bool) error {
 	// no validation rules for Total
 
 	// no validation rules for ExternalTreatExecPlanId
+
+	// no validation rules for PlanInfo
 
 	if len(errors) > 0 {
 		return ExternalTreatmentProjectMultiError(errors)

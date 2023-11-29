@@ -2096,6 +2096,52 @@
 				]
 			}
 		},
+		"/v1/external_treatment_medical_advice/plans": {
+			"get": {
+				"operationId": "ExternalTreatmentMedicalAdviceService_GetPlans",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_medical_adviceGetPlansResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取可执行的方案列表",
+				"tags": [
+					"ExternalTreatmentMedicalAdviceService"
+				]
+			}
+		},
 		"/v1/external_treatment_medical_advice/{id}": {
 			"delete": {
 				"operationId": "ExternalTreatmentMedicalAdviceService_Delete",
@@ -9677,6 +9723,10 @@
 					"title": "项目名称",
 					"type": "string"
 				},
+				"plan_info": {
+					"title": "方案详情",
+					"type": "string"
+				},
 				"project_id": {
 					"title": "项目id",
 					"type": "string"
@@ -9692,6 +9742,22 @@
 				}
 			},
 			"title": "外治项目表",
+			"type": "object"
+		},
+		"external_treatment_medical_adviceGetPlansResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"external_treatment_medical_adviceProjectMaterial": {
