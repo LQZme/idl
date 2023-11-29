@@ -46,6 +46,37 @@ public final class SingleConsultationServiceGrpc {
     return getGetDiseaseTreeMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceParam,
+      apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceResp> getGetTreatmentAdviceMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetTreatmentAdvice",
+      requestType = apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceParam.class,
+      responseType = apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceResp.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceParam,
+      apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceResp> getGetTreatmentAdviceMethod() {
+    io.grpc.MethodDescriptor<apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceParam, apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceResp> getGetTreatmentAdviceMethod;
+    if ((getGetTreatmentAdviceMethod = SingleConsultationServiceGrpc.getGetTreatmentAdviceMethod) == null) {
+      synchronized (SingleConsultationServiceGrpc.class) {
+        if ((getGetTreatmentAdviceMethod = SingleConsultationServiceGrpc.getGetTreatmentAdviceMethod) == null) {
+          SingleConsultationServiceGrpc.getGetTreatmentAdviceMethod = getGetTreatmentAdviceMethod =
+              io.grpc.MethodDescriptor.<apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceParam, apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceResp>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetTreatmentAdvice"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceParam.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceResp.getDefaultInstance()))
+              .setSchemaDescriptor(new SingleConsultationServiceMethodDescriptorSupplier("GetTreatmentAdvice"))
+              .build();
+        }
+      }
+    }
+    return getGetTreatmentAdviceMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -104,6 +135,16 @@ public final class SingleConsultationServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetDiseaseTreeMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     *获取单纯问诊的内治外服
+     * </pre>
+     */
+    public void getTreatmentAdvice(apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceParam request,
+        io.grpc.stub.StreamObserver<apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceResp> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetTreatmentAdviceMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -113,6 +154,13 @@ public final class SingleConsultationServiceGrpc {
                 com.google.protobuf.Empty,
                 apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp>(
                   this, METHODID_GET_DISEASE_TREE)))
+          .addMethod(
+            getGetTreatmentAdviceMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceParam,
+                apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceResp>(
+                  this, METHODID_GET_TREATMENT_ADVICE)))
           .build();
     }
   }
@@ -141,6 +189,17 @@ public final class SingleConsultationServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetDiseaseTreeMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     *获取单纯问诊的内治外服
+     * </pre>
+     */
+    public void getTreatmentAdvice(apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceParam request,
+        io.grpc.stub.StreamObserver<apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceResp> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetTreatmentAdviceMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -165,6 +224,16 @@ public final class SingleConsultationServiceGrpc {
     public apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp getDiseaseTree(com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetDiseaseTreeMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *获取单纯问诊的内治外服
+     * </pre>
+     */
+    public apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceResp getTreatmentAdvice(apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceParam request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetTreatmentAdviceMethod(), getCallOptions(), request);
     }
   }
 
@@ -192,9 +261,21 @@ public final class SingleConsultationServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetDiseaseTreeMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     *获取单纯问诊的内治外服
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceResp> getTreatmentAdvice(
+        apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceParam request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetTreatmentAdviceMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_DISEASE_TREE = 0;
+  private static final int METHODID_GET_TREATMENT_ADVICE = 1;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -216,6 +297,10 @@ public final class SingleConsultationServiceGrpc {
         case METHODID_GET_DISEASE_TREE:
           serviceImpl.getDiseaseTree((com.google.protobuf.Empty) request,
               (io.grpc.stub.StreamObserver<apollo.multiple_symptoms.MultipleSymptomsOuterClass.DiseaseTreeResp>) responseObserver);
+          break;
+        case METHODID_GET_TREATMENT_ADVICE:
+          serviceImpl.getTreatmentAdvice((apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceParam) request,
+              (io.grpc.stub.StreamObserver<apollo.single_consultation.SingleConsultationOuterClass.TreatmentAdviceResp>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -279,6 +364,7 @@ public final class SingleConsultationServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new SingleConsultationServiceFileDescriptorSupplier())
               .addMethod(getGetDiseaseTreeMethod())
+              .addMethod(getGetTreatmentAdviceMethod())
               .build();
         }
       }
