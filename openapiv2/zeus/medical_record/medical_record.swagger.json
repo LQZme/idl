@@ -426,6 +426,10 @@
           "type": "string",
           "format": "int64",
           "title": "外治执行记录id"
+        },
+        "plan_info": {
+          "type": "string",
+          "title": "方案详情"
         }
       },
       "title": "外治项目表"
