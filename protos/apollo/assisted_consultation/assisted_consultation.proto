@@ -29,7 +29,14 @@ service AssistedConsultationService {
   rpc GetTreatmentPlan(GetDiseaseInfoResponse) returns(GetDiseaseInfoAndTreatmentPlanResponse) {};
   // 多诊合参接口
   rpc MultipleDiagnosticMerging(MultipleDiagnosticMergingRequest)returns(GetDiseaseInfoAndTreatmentPlanResponse){};
+  //单纯问诊
+  rpc GetTreatmentAdvice(SingleConsultationCode) returns (SingleConsultation) {}
 }
+
+message SingleConsultationCode {
+  repeated string code = 1;
+}
+
 message MultipleDiagnosticMergingRequest {
   repeated string infrared_symptom_gb_codes = 1;//红外算法证候编码集合
   map<string, float> inquiry_scores = 2;//问诊算法得分集合
