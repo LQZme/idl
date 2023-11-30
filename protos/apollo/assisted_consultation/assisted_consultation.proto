@@ -29,7 +29,14 @@ service AssistedConsultationService {
   rpc GetTreatmentPlan(GetDiseaseInfoResponse) returns(GetDiseaseInfoAndTreatmentPlanResponse) {};
   // 多诊合参接口
   rpc MultipleDiagnosticMerging(MultipleDiagnosticMergingRequest)returns(GetDiseaseInfoAndTreatmentPlanResponse){};
+  //单纯问诊
+  rpc GetSingleConsultationTreatmentAdvice(SingleConsultationCode) returns (SingleConsultationResp) {}
 }
+
+message SingleConsultationCode {
+  repeated string code = 1;
+}
+
 message MultipleDiagnosticMergingRequest {
   repeated string infrared_symptom_gb_codes = 1;//红外算法证候编码集合
   map<string, float> inquiry_scores = 2;//问诊算法得分集合
@@ -79,6 +86,8 @@ message GetDiseaseInfoResponse {
 
 message GetDiseaseInfoAndTreatmentPlanResponse {
   repeated DiseaseInfoAndTreatmentPlan data = 1;
+  int64 single = 2; //1:合参结果；2:单纯问诊结果
+  SingleConsultationResp single_consultation_data =3;
 }
 
 message DiseaseInfo {
@@ -150,4 +159,19 @@ message RecipeComponent {
   string name = 1;
   float num = 2;
   string unit =3;
+}
+
+message SingleConsultationResp {
+  repeated SingleConsultationDiseaseInfo disease_info =1;
+  ExternalTreatmentPlanInfo external_treatment_plan = 2;
+}
+
+message SingleConsultationDiseaseInfo {
+  string symptom_code =1;
+  string symptom_name =2;
+  repeated assisted_consultation.TreatmentPlan treatment_plan = 3;
+}
+
+message ExternalTreatmentPlanInfo {
+  repeated external_treatment_plan.ExternalTreatmentPlan items = 1; // 方案列表
 }

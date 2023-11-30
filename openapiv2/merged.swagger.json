@@ -7793,6 +7793,19 @@
 			},
 			"type": "object"
 		},
+		"assisted_consultationExternalTreatmentPlanInfo": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
+						"type": "object"
+					},
+					"title": "方案列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"assisted_consultationGetDiseaseInfoAndTreatmentPlanResponse": {
 			"properties": {
 				"data": {
@@ -7801,6 +7814,14 @@
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"single": {
+					"format": "int64",
+					"title": "1:合参结果；2:单纯问诊结果",
+					"type": "string"
+				},
+				"single_consultation_data": {
+					"$ref": "#/definitions/assisted_consultationSingleConsultationResp"
 				}
 			},
 			"type": "object"
@@ -7875,6 +7896,54 @@
 				"option_name": {
 					"title": "选项名称",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"assisted_consultationSingleConsultation": {
+			"properties": {
+				"disease_info": {
+					"items": {
+						"$ref": "#/definitions/assisted_consultationSingleConsultationDiseaseInfo",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"external_treatment_plan": {
+					"$ref": "#/definitions/assisted_consultationExternalTreatmentPlanInfo"
+				}
+			},
+			"type": "object"
+		},
+		"assisted_consultationSingleConsultationDiseaseInfo": {
+			"properties": {
+				"symptom_code": {
+					"type": "string"
+				},
+				"symptom_name": {
+					"type": "string"
+				},
+				"treatment_plan": {
+					"items": {
+						"$ref": "#/definitions/assisted_consultationTreatmentPlan",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"assisted_consultationSingleConsultationResp": {
+			"properties": {
+				"disease_info": {
+					"items": {
+						"$ref": "#/definitions/assisted_consultationSingleConsultationDiseaseInfo",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"external_treatment_plan": {
+					"$ref": "#/definitions/assisted_consultationExternalTreatmentPlanInfo"
 				}
 			},
 			"type": "object"
