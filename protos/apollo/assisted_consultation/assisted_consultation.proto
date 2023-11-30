@@ -87,7 +87,7 @@ message GetDiseaseInfoResponse {
 message GetDiseaseInfoAndTreatmentPlanResponse {
   repeated DiseaseInfoAndTreatmentPlan data = 1;
   int64 single = 2; //1:合参结果；2:单纯问诊结果
-  SingleConsultation single_consultation_data =3;
+  SingleConsultationResp single_consultation_data =3;
 }
 
 message DiseaseInfo {
