@@ -163,15 +163,11 @@ message RecipeComponent {
 
 message SingleConsultationResp {
   repeated SingleConsultationDiseaseInfo disease_info =1;
-  ExternalTreatmentPlanInfo external_treatment_plan = 2;
+  repeated external_treatment_plan.ExternalTreatmentPlan items = 2; // 方案列表
 }
 
 message SingleConsultationDiseaseInfo {
   string symptom_code =1;
   string symptom_name =2;
   repeated assisted_consultation.TreatmentPlan treatment_plan = 3;
-}
-
-message ExternalTreatmentPlanInfo {
-  repeated external_treatment_plan.ExternalTreatmentPlan items = 1; // 方案列表
 }
