@@ -7942,8 +7942,13 @@
 					},
 					"type": "array"
 				},
-				"external_treatment_plan": {
-					"$ref": "#/definitions/assisted_consultationExternalTreatmentPlanInfo"
+				"items": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
+						"type": "object"
+					},
+					"title": "方案列表",
+					"type": "array"
 				}
 			},
 			"type": "object"
