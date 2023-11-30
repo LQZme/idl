@@ -12,6 +12,7 @@ build-job:
     - git config --global user.name "${GITLAB_USER_NAME}"
     - git config --global user.email "${GITLAB_USER_EMAIL}"
     - git checkout -B ${CI_COMMIT_REF_NAME}
+    - go install github.com/favadi/protoc-go-inject-tag@latest
     - tree
     - sh build.sh
     - tree
@@ -19,6 +20,7 @@ build-job:
     - cd openapiv2
     - chmod +x gen
     - ./gen
+    -  protoc-go-inject-tag -input="*.pb.go" -remove_tag_comment
     - cd ${CI_PROJECT_DIR}
     - git add .
     - git status
