@@ -14,6 +14,624 @@ public final class AssistedConsultationOuterClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface SingleConsultationCodeOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.assisted_consultation.SingleConsultationCode)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated string code = 1;</code>
+     * @return A list containing the code.
+     */
+    java.util.List<java.lang.String>
+        getCodeList();
+    /**
+     * <code>repeated string code = 1;</code>
+     * @return The count of code.
+     */
+    int getCodeCount();
+    /**
+     * <code>repeated string code = 1;</code>
+     * @param index The index of the element to return.
+     * @return The code at the given index.
+     */
+    java.lang.String getCode(int index);
+    /**
+     * <code>repeated string code = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the code at the given index.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes(int index);
+  }
+  /**
+   * Protobuf type {@code apollo.assisted_consultation.SingleConsultationCode}
+   */
+  public static final class SingleConsultationCode extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.assisted_consultation.SingleConsultationCode)
+      SingleConsultationCodeOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use SingleConsultationCode.newBuilder() to construct.
+    private SingleConsultationCode(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private SingleConsultationCode() {
+      code_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new SingleConsultationCode();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_SingleConsultationCode_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_SingleConsultationCode_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode.class, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode.Builder.class);
+    }
+
+    public static final int CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList code_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <code>repeated string code = 1;</code>
+     * @return A list containing the code.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getCodeList() {
+      return code_;
+    }
+    /**
+     * <code>repeated string code = 1;</code>
+     * @return The count of code.
+     */
+    public int getCodeCount() {
+      return code_.size();
+    }
+    /**
+     * <code>repeated string code = 1;</code>
+     * @param index The index of the element to return.
+     * @return The code at the given index.
+     */
+    public java.lang.String getCode(int index) {
+      return code_.get(index);
+    }
+    /**
+     * <code>repeated string code = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the code at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getCodeBytes(int index) {
+      return code_.getByteString(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < code_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_.getRaw(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      {
+        int dataSize = 0;
+        for (int i = 0; i < code_.size(); i++) {
+          dataSize += computeStringSizeNoTag(code_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getCodeList().size();
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode)) {
+        return super.equals(obj);
+      }
+      apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode other = (apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode) obj;
+
+      if (!getCodeList()
+          .equals(other.getCodeList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getCodeCount() > 0) {
+        hash = (37 * hash) + CODE_FIELD_NUMBER;
+        hash = (53 * hash) + getCodeList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.assisted_consultation.SingleConsultationCode}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.assisted_consultation.SingleConsultationCode)
+        apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCodeOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_SingleConsultationCode_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_SingleConsultationCode_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode.class, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode.Builder.class);
+      }
+
+      // Construct using apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        code_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_SingleConsultationCode_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode getDefaultInstanceForType() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode build() {
+        apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode buildPartial() {
+        apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode result = new apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          code_.makeImmutable();
+          result.code_ = code_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode) {
+          return mergeFrom((apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode other) {
+        if (other == apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode.getDefaultInstance()) return this;
+        if (!other.code_.isEmpty()) {
+          if (code_.isEmpty()) {
+            code_ = other.code_;
+            bitField0_ |= 0x00000001;
+          } else {
+            ensureCodeIsMutable();
+            code_.addAll(other.code_);
+          }
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureCodeIsMutable();
+                code_.add(s);
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private com.google.protobuf.LazyStringArrayList code_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureCodeIsMutable() {
+        if (!code_.isModifiable()) {
+          code_ = new com.google.protobuf.LazyStringArrayList(code_);
+        }
+        bitField0_ |= 0x00000001;
+      }
+      /**
+       * <code>repeated string code = 1;</code>
+       * @return A list containing the code.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getCodeList() {
+        code_.makeImmutable();
+        return code_;
+      }
+      /**
+       * <code>repeated string code = 1;</code>
+       * @return The count of code.
+       */
+      public int getCodeCount() {
+        return code_.size();
+      }
+      /**
+       * <code>repeated string code = 1;</code>
+       * @param index The index of the element to return.
+       * @return The code at the given index.
+       */
+      public java.lang.String getCode(int index) {
+        return code_.get(index);
+      }
+      /**
+       * <code>repeated string code = 1;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the code at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes(int index) {
+        return code_.getByteString(index);
+      }
+      /**
+       * <code>repeated string code = 1;</code>
+       * @param index The index to set the value at.
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureCodeIsMutable();
+        code_.set(index, value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string code = 1;</code>
+       * @param value The code to add.
+       * @return This builder for chaining.
+       */
+      public Builder addCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureCodeIsMutable();
+        code_.add(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string code = 1;</code>
+       * @param values The code to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllCode(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureCodeIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, code_);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000001);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string code = 1;</code>
+       * @param value The bytes of the code to add.
+       * @return This builder for chaining.
+       */
+      public Builder addCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureCodeIsMutable();
+        code_.add(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.assisted_consultation.SingleConsultationCode)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.assisted_consultation.SingleConsultationCode)
+    private static final apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode();
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<SingleConsultationCode>
+        PARSER = new com.google.protobuf.AbstractParser<SingleConsultationCode>() {
+      @java.lang.Override
+      public SingleConsultationCode parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<SingleConsultationCode> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<SingleConsultationCode> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface MultipleDiagnosticMergingRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:apollo.assisted_consultation.MultipleDiagnosticMergingRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -25080,6 +25698,11 @@ public final class AssistedConsultationOuterClass {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_assisted_consultation_SingleConsultationCode_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_assisted_consultation_SingleConsultationCode_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -25193,7 +25816,8 @@ public final class AssistedConsultationOuterClass {
       "ultation\032\033google/protobuf/empty.proto\032\027v" +
       "alidate/validate.proto\032<apollo/external_" +
       "treatment_plan/external_treatment_plan.p" +
-      "roto\032\034google/api/annotations.proto\"\370\001\n M" +
+      "roto\032\034google/api/annotations.proto\"&\n\026Si" +
+      "ngleConsultationCode\022\014\n\004code\030\001 \003(\t\"\370\001\n M" +
       "ultipleDiagnosticMergingRequest\022!\n\031infra" +
       "red_symptom_gb_codes\030\001 \003(\t\022i\n\016inquiry_sc" +
       "ores\030\002 \003(\0132Q.apollo.assisted_consultatio" +
@@ -25273,7 +25897,7 @@ public final class AssistedConsultationOuterClass {
       " \003(\0132+.apollo.assisted_consultation.Trea" +
       "tmentPlan\"a\n\031ExternalTreatmentPlanInfo\022D" +
       "\n\005items\030\001 \003(\01325.apollo.external_treatmen" +
-      "t_plan.ExternalTreatmentPlan2\205\006\n\033Assiste" +
+      "t_plan.ExternalTreatmentPlan2\205\007\n\033Assiste" +
       "dConsultationService\022\206\001\n\016GetDiseaseList\022" +
       "\026.google.protobuf.Empty\0321.apollo.assiste" +
       "d_consultation.DiseaseListResponse\")\202\323\344\223" +
@@ -25293,10 +25917,13 @@ public final class AssistedConsultationOuterClass {
       "sisted_consultation.MultipleDiagnosticMe" +
       "rgingRequest\032D.apollo.assisted_consultat" +
       "ion.GetDiseaseInfoAndTreatmentPlanRespon" +
-      "se\"\000B~\n\034apollo.assisted_consultationB\036As" +
-      "sistedConsultationOuterClassZ>gitlab.yzy" +
-      "gs.com/physician/idl/go/apollo/assisted_" +
-      "consultationb\006proto3"
+      "se\"\000\022~\n\022GetTreatmentAdvice\0224.apollo.assi" +
+      "sted_consultation.SingleConsultationCode" +
+      "\0320.apollo.assisted_consultation.SingleCo" +
+      "nsultation\"\000B~\n\034apollo.assisted_consulta" +
+      "tionB\036AssistedConsultationOuterClassZ>gi" +
+      "tlab.yzygs.com/physician/idl/go/apollo/a" +
+      "ssisted_consultationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -25306,8 +25933,14 @@ public final class AssistedConsultationOuterClass {
           apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
-    internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_descriptor =
+    internal_static_apollo_assisted_consultation_SingleConsultationCode_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_apollo_assisted_consultation_SingleConsultationCode_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_assisted_consultation_SingleConsultationCode_descriptor,
+        new java.lang.String[] { "Code", });
+    internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_descriptor =
+      getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_descriptor,
@@ -25319,109 +25952,109 @@ public final class AssistedConsultationOuterClass {
         internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_InquiryScoresEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
     internal_static_apollo_assisted_consultation_DiseaseListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_assisted_consultation_DiseaseListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_DiseaseListResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_apollo_assisted_consultation_Disease_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_assisted_consultation_Disease_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_Disease_descriptor,
         new java.lang.String[] { "DiseaseName", "DiseaseCode", "DiseaseType", });
     internal_static_apollo_assisted_consultation_ConsultationListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_assisted_consultation_ConsultationListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_ConsultationListResponse_descriptor,
         new java.lang.String[] { "DiseaseName", "DiseaseCode", "DiseaseType", "DiseaseOptionInfo", });
     internal_static_apollo_assisted_consultation_OptionName_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_assisted_consultation_OptionName_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_OptionName_descriptor,
         new java.lang.String[] { "OptionName", "OptionCode", });
     internal_static_apollo_assisted_consultation_DiseaseOptionInfo_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_assisted_consultation_DiseaseOptionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_DiseaseOptionInfo_descriptor,
         new java.lang.String[] { "SymptomClassification", "Question", "QuestionCode", "QuestionType", "OptionNameList", });
     internal_static_apollo_assisted_consultation_GetDiseaseInfoRequest_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_assisted_consultation_GetDiseaseInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_GetDiseaseInfoRequest_descriptor,
         new java.lang.String[] { "DiseaseName", "DiseaseCode", "OptionCodeList", });
     internal_static_apollo_assisted_consultation_GetDiseaseInfoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_apollo_assisted_consultation_GetDiseaseInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_GetDiseaseInfoResponse_descriptor,
         new java.lang.String[] { "Diseases", });
     internal_static_apollo_assisted_consultation_GetDiseaseInfoAndTreatmentPlanResponse_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_assisted_consultation_GetDiseaseInfoAndTreatmentPlanResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_GetDiseaseInfoAndTreatmentPlanResponse_descriptor,
         new java.lang.String[] { "Data", "Single", "SingleConsultationData", });
     internal_static_apollo_assisted_consultation_DiseaseInfo_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_apollo_assisted_consultation_DiseaseInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_DiseaseInfo_descriptor,
         new java.lang.String[] { "DiseaseName", "Syndrome", "ResultScore", "DiseaseCode", "SyndromeCode", "SymptomsExplanation", "EtiologyAndPathogenesis", "ClinicalManifestation", "TherapeuticPrinciple", "ReferenceFiles", });
     internal_static_apollo_assisted_consultation_DiseaseInfoAndTreatmentPlan_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_apollo_assisted_consultation_DiseaseInfoAndTreatmentPlan_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_DiseaseInfoAndTreatmentPlan_descriptor,
         new java.lang.String[] { "DiseaseName", "Syndrome", "ResultScore", "DiseaseCode", "SyndromeCode", "SymptomsExplanation", "EtiologyAndPathogenesis", "ClinicalManifestation", "TherapeuticPrinciple", "ReferenceFiles", "TreatmentPlans", "ExternalTreats", });
     internal_static_apollo_assisted_consultation_TreatmentPlan_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_apollo_assisted_consultation_TreatmentPlan_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_TreatmentPlan_descriptor,
         new java.lang.String[] { "GranularPrescriptionInfo", "TeaSubstitute", "MedicatedFood", "Ointment", "Electroacupuncture", "CuppingAndScraping", "Moxibustion", "AcupointSticking", "EnergyChamber", "ManualMassage", "ReferenceFiles", });
     internal_static_apollo_assisted_consultation_Data_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_apollo_assisted_consultation_Data_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_Data_descriptor,
         new java.lang.String[] { "DrugId", "Code", "Name", "Unit", "Quantity", });
     internal_static_apollo_assisted_consultation_GranularPrescriptionInfo_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_apollo_assisted_consultation_GranularPrescriptionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_GranularPrescriptionInfo_descriptor,
         new java.lang.String[] { "Id", "Name", "AddOrSubtract", "Data", });
     internal_static_apollo_assisted_consultation_ClassicalPrescriptionRecommend_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_apollo_assisted_consultation_ClassicalPrescriptionRecommend_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_ClassicalPrescriptionRecommend_descriptor,
         new java.lang.String[] { "Id", "GbCode", "GbName", "RecipeName", "RecipeComponent", });
     internal_static_apollo_assisted_consultation_RecipeComponent_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_apollo_assisted_consultation_RecipeComponent_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_RecipeComponent_descriptor,
         new java.lang.String[] { "Name", "Num", "Unit", });
     internal_static_apollo_assisted_consultation_SingleConsultation_descriptor =
-      getDescriptor().getMessageTypes().get(16);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_apollo_assisted_consultation_SingleConsultation_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_SingleConsultation_descriptor,
         new java.lang.String[] { "DiseaseInfo", "ExternalTreatmentPlan", });
     internal_static_apollo_assisted_consultation_SingleConsultationDiseaseInfo_descriptor =
-      getDescriptor().getMessageTypes().get(17);
+      getDescriptor().getMessageTypes().get(18);
     internal_static_apollo_assisted_consultation_SingleConsultationDiseaseInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_SingleConsultationDiseaseInfo_descriptor,
         new java.lang.String[] { "SymptomCode", "SymptomName", "TreatmentPlan", });
     internal_static_apollo_assisted_consultation_ExternalTreatmentPlanInfo_descriptor =
-      getDescriptor().getMessageTypes().get(18);
+      getDescriptor().getMessageTypes().get(19);
     internal_static_apollo_assisted_consultation_ExternalTreatmentPlanInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_ExternalTreatmentPlanInfo_descriptor,

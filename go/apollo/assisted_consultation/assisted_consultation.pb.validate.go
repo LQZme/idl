@@ -35,6 +35,108 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on SingleConsultationCode with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *SingleConsultationCode) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SingleConsultationCode with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SingleConsultationCodeMultiError, or nil if none found.
+func (m *SingleConsultationCode) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SingleConsultationCode) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if len(errors) > 0 {
+		return SingleConsultationCodeMultiError(errors)
+	}
+
+	return nil
+}
+
+// SingleConsultationCodeMultiError is an error wrapping multiple validation
+// errors returned by SingleConsultationCode.ValidateAll() if the designated
+// constraints aren't met.
+type SingleConsultationCodeMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SingleConsultationCodeMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SingleConsultationCodeMultiError) AllErrors() []error { return m }
+
+// SingleConsultationCodeValidationError is the validation error returned by
+// SingleConsultationCode.Validate if the designated constraints aren't met.
+type SingleConsultationCodeValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SingleConsultationCodeValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SingleConsultationCodeValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SingleConsultationCodeValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SingleConsultationCodeValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SingleConsultationCodeValidationError) ErrorName() string {
+	return "SingleConsultationCodeValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SingleConsultationCodeValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSingleConsultationCode.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SingleConsultationCodeValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SingleConsultationCodeValidationError{}
+
 // Validate checks the field values on MultipleDiagnosticMergingRequest with
 // the rules defined in the proto definition for this message. If any rules
 // are violated, the first error encountered is returned, or nil if there are
