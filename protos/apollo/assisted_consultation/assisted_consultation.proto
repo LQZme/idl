@@ -79,6 +79,8 @@ message GetDiseaseInfoResponse {
 
 message GetDiseaseInfoAndTreatmentPlanResponse {
   repeated DiseaseInfoAndTreatmentPlan data = 1;
+  int64 single = 2; //1:合参结果；2:单纯问诊结果
+  SingleConsultation single_consultation_data =3;
 }
 
 message DiseaseInfo {
@@ -150,4 +152,19 @@ message RecipeComponent {
   string name = 1;
   float num = 2;
   string unit =3;
+}
+
+message SingleConsultation {
+  repeated SingleConsultationDiseaseInfo disease_info =1;
+  ExternalTreatmentPlanInfo external_treatment_plan = 2;
+}
+
+message SingleConsultationDiseaseInfo {
+  string symptom_code =1;
+  string symptom_name =2;
+  repeated assisted_consultation.TreatmentPlan treatment_plan = 3;
+}
+
+message ExternalTreatmentPlanInfo {
+  repeated external_treatment_plan.ExternalTreatmentPlan items = 1; // 方案列表
 }
