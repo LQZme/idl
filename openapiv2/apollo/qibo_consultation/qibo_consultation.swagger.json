@@ -203,19 +203,6 @@
         }
       }
     },
-    "assisted_consultationExternalTreatmentPlanInfo": {
-      "type": "object",
-      "properties": {
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
-          },
-          "title": "方案列表"
-        }
-      }
-    },
     "assisted_consultationGetDiseaseInfoAndTreatmentPlanResponse": {
       "type": "object",
       "properties": {
@@ -289,8 +276,13 @@
             "$ref": "#/definitions/assisted_consultationSingleConsultationDiseaseInfo"
           }
         },
-        "external_treatment_plan": {
-          "$ref": "#/definitions/assisted_consultationExternalTreatmentPlanInfo"
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+          },
+          "title": "方案列表"
         }
       }
     },
