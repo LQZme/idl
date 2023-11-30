@@ -15,7 +15,7 @@ RUN go env -w GOPROXY="https://goproxy.cn,direct"  \
     && go install google.golang.org/grpc/cmd/protoc-gen-go-grpc@v1.2 \
     && go install github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-grpc-gateway@v2.16.2  \
     && go install github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-openapiv2@v2.16.2 \
-    && go install github.com/envoyproxy/protoc-gen-validate@v1.0.2
+    && go install github.com/envoyproxy/protoc-gen-validate@v1.0.2 \
     && go install github.com/favadi/protoc-go-inject-tag@latest
 
 FROM alpine:3.17
