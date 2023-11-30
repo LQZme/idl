@@ -171,34 +171,34 @@ public final class AssistedConsultationServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode,
-      apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation> getGetTreatmentAdviceMethod;
+      apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp> getGetSingleConsultationTreatmentAdviceMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "GetTreatmentAdvice",
+      fullMethodName = SERVICE_NAME + '/' + "GetSingleConsultationTreatmentAdvice",
       requestType = apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode.class,
-      responseType = apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation.class,
+      responseType = apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode,
-      apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation> getGetTreatmentAdviceMethod() {
-    io.grpc.MethodDescriptor<apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation> getGetTreatmentAdviceMethod;
-    if ((getGetTreatmentAdviceMethod = AssistedConsultationServiceGrpc.getGetTreatmentAdviceMethod) == null) {
+      apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp> getGetSingleConsultationTreatmentAdviceMethod() {
+    io.grpc.MethodDescriptor<apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp> getGetSingleConsultationTreatmentAdviceMethod;
+    if ((getGetSingleConsultationTreatmentAdviceMethod = AssistedConsultationServiceGrpc.getGetSingleConsultationTreatmentAdviceMethod) == null) {
       synchronized (AssistedConsultationServiceGrpc.class) {
-        if ((getGetTreatmentAdviceMethod = AssistedConsultationServiceGrpc.getGetTreatmentAdviceMethod) == null) {
-          AssistedConsultationServiceGrpc.getGetTreatmentAdviceMethod = getGetTreatmentAdviceMethod =
-              io.grpc.MethodDescriptor.<apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation>newBuilder()
+        if ((getGetSingleConsultationTreatmentAdviceMethod = AssistedConsultationServiceGrpc.getGetSingleConsultationTreatmentAdviceMethod) == null) {
+          AssistedConsultationServiceGrpc.getGetSingleConsultationTreatmentAdviceMethod = getGetSingleConsultationTreatmentAdviceMethod =
+              io.grpc.MethodDescriptor.<apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetTreatmentAdvice"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetSingleConsultationTreatmentAdvice"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation.getDefaultInstance()))
-              .setSchemaDescriptor(new AssistedConsultationServiceMethodDescriptorSupplier("GetTreatmentAdvice"))
+                  apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp.getDefaultInstance()))
+              .setSchemaDescriptor(new AssistedConsultationServiceMethodDescriptorSupplier("GetSingleConsultationTreatmentAdvice"))
               .build();
         }
       }
     }
-    return getGetTreatmentAdviceMethod;
+    return getGetSingleConsultationTreatmentAdviceMethod;
   }
 
   /**
@@ -304,9 +304,9 @@ public final class AssistedConsultationServiceGrpc {
      *单纯问诊
      * </pre>
      */
-    public void getTreatmentAdvice(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode request,
-        io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetTreatmentAdviceMethod(), responseObserver);
+    public void getSingleConsultationTreatmentAdvice(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode request,
+        io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetSingleConsultationTreatmentAdviceMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -347,12 +347,12 @@ public final class AssistedConsultationServiceGrpc {
                 apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>(
                   this, METHODID_MULTIPLE_DIAGNOSTIC_MERGING)))
           .addMethod(
-            getGetTreatmentAdviceMethod(),
+            getGetSingleConsultationTreatmentAdviceMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode,
-                apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation>(
-                  this, METHODID_GET_TREATMENT_ADVICE)))
+                apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp>(
+                  this, METHODID_GET_SINGLE_CONSULTATION_TREATMENT_ADVICE)))
           .build();
     }
   }
@@ -431,10 +431,10 @@ public final class AssistedConsultationServiceGrpc {
      *单纯问诊
      * </pre>
      */
-    public void getTreatmentAdvice(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode request,
-        io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation> responseObserver) {
+    public void getSingleConsultationTreatmentAdvice(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode request,
+        io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getGetTreatmentAdviceMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getGetSingleConsultationTreatmentAdviceMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -507,9 +507,9 @@ public final class AssistedConsultationServiceGrpc {
      *单纯问诊
      * </pre>
      */
-    public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation getTreatmentAdvice(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode request) {
+    public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp getSingleConsultationTreatmentAdvice(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getGetTreatmentAdviceMethod(), getCallOptions(), request);
+          getChannel(), getGetSingleConsultationTreatmentAdviceMethod(), getCallOptions(), request);
     }
   }
 
@@ -587,10 +587,10 @@ public final class AssistedConsultationServiceGrpc {
      *单纯问诊
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation> getTreatmentAdvice(
+    public com.google.common.util.concurrent.ListenableFuture<apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp> getSingleConsultationTreatmentAdvice(
         apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getGetTreatmentAdviceMethod(), getCallOptions()), request);
+          getChannel().newCall(getGetSingleConsultationTreatmentAdviceMethod(), getCallOptions()), request);
     }
   }
 
@@ -599,7 +599,7 @@ public final class AssistedConsultationServiceGrpc {
   private static final int METHODID_GET_DISEASE_INFO = 2;
   private static final int METHODID_GET_TREATMENT_PLAN = 3;
   private static final int METHODID_MULTIPLE_DIAGNOSTIC_MERGING = 4;
-  private static final int METHODID_GET_TREATMENT_ADVICE = 5;
+  private static final int METHODID_GET_SINGLE_CONSULTATION_TREATMENT_ADVICE = 5;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -638,9 +638,9 @@ public final class AssistedConsultationServiceGrpc {
           serviceImpl.multipleDiagnosticMerging((apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest) request,
               (io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.GetDiseaseInfoAndTreatmentPlanResponse>) responseObserver);
           break;
-        case METHODID_GET_TREATMENT_ADVICE:
-          serviceImpl.getTreatmentAdvice((apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode) request,
-              (io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation>) responseObserver);
+        case METHODID_GET_SINGLE_CONSULTATION_TREATMENT_ADVICE:
+          serviceImpl.getSingleConsultationTreatmentAdvice((apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationCode) request,
+              (io.grpc.stub.StreamObserver<apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -708,7 +708,7 @@ public final class AssistedConsultationServiceGrpc {
               .addMethod(getGetDiseaseInfoMethod())
               .addMethod(getGetTreatmentPlanMethod())
               .addMethod(getMultipleDiagnosticMergingMethod())
-              .addMethod(getGetTreatmentAdviceMethod())
+              .addMethod(getGetSingleConsultationTreatmentAdviceMethod())
               .build();
         }
       }

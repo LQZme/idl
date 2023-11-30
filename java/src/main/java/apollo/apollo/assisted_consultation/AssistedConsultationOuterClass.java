@@ -9264,19 +9264,19 @@ public final class AssistedConsultationOuterClass {
     long getSingle();
 
     /**
-     * <code>.apollo.assisted_consultation.SingleConsultation single_consultation_data = 3;</code>
+     * <code>.apollo.assisted_consultation.SingleConsultationResp single_consultation_data = 3;</code>
      * @return Whether the singleConsultationData field is set.
      */
     boolean hasSingleConsultationData();
     /**
-     * <code>.apollo.assisted_consultation.SingleConsultation single_consultation_data = 3;</code>
+     * <code>.apollo.assisted_consultation.SingleConsultationResp single_consultation_data = 3;</code>
      * @return The singleConsultationData.
      */
-    apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation getSingleConsultationData();
+    apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp getSingleConsultationData();
     /**
-     * <code>.apollo.assisted_consultation.SingleConsultation single_consultation_data = 3;</code>
+     * <code>.apollo.assisted_consultation.SingleConsultationResp single_consultation_data = 3;</code>
      */
-    apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationOrBuilder getSingleConsultationDataOrBuilder();
+    apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationRespOrBuilder getSingleConsultationDataOrBuilder();
   }
   /**
    * Protobuf type {@code apollo.assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse}
@@ -9371,9 +9371,9 @@ public final class AssistedConsultationOuterClass {
     }
 
     public static final int SINGLE_CONSULTATION_DATA_FIELD_NUMBER = 3;
-    private apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation singleConsultationData_;
+    private apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp singleConsultationData_;
     /**
-     * <code>.apollo.assisted_consultation.SingleConsultation single_consultation_data = 3;</code>
+     * <code>.apollo.assisted_consultation.SingleConsultationResp single_consultation_data = 3;</code>
      * @return Whether the singleConsultationData field is set.
      */
     @java.lang.Override
@@ -9381,19 +9381,19 @@ public final class AssistedConsultationOuterClass {
       return singleConsultationData_ != null;
     }
     /**
-     * <code>.apollo.assisted_consultation.SingleConsultation single_consultation_data = 3;</code>
+     * <code>.apollo.assisted_consultation.SingleConsultationResp single_consultation_data = 3;</code>
      * @return The singleConsultationData.
      */
     @java.lang.Override
-    public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation getSingleConsultationData() {
-      return singleConsultationData_ == null ? apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation.getDefaultInstance() : singleConsultationData_;
+    public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp getSingleConsultationData() {
+      return singleConsultationData_ == null ? apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp.getDefaultInstance() : singleConsultationData_;
     }
     /**
-     * <code>.apollo.assisted_consultation.SingleConsultation single_consultation_data = 3;</code>
+     * <code>.apollo.assisted_consultation.SingleConsultationResp single_consultation_data = 3;</code>
      */
     @java.lang.Override
-    public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationOrBuilder getSingleConsultationDataOrBuilder() {
-      return singleConsultationData_ == null ? apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation.getDefaultInstance() : singleConsultationData_;
+    public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationRespOrBuilder getSingleConsultationDataOrBuilder() {
+      return singleConsultationData_ == null ? apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp.getDefaultInstance() : singleConsultationData_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -10114,31 +10114,31 @@ public final class AssistedConsultationOuterClass {
         return this;
       }
 
-      private apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation singleConsultationData_;
+      private apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp singleConsultationData_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation.Builder, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationOrBuilder> singleConsultationDataBuilder_;
+          apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp.Builder, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationRespOrBuilder> singleConsultationDataBuilder_;
       /**
-       * <code>.apollo.assisted_consultation.SingleConsultation single_consultation_data = 3;</code>
+       * <code>.apollo.assisted_consultation.SingleConsultationResp single_consultation_data = 3;</code>
        * @return Whether the singleConsultationData field is set.
        */
       public boolean hasSingleConsultationData() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.apollo.assisted_consultation.SingleConsultation single_consultation_data = 3;</code>
+       * <code>.apollo.assisted_consultation.SingleConsultationResp single_consultation_data = 3;</code>
        * @return The singleConsultationData.
        */
-      public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation getSingleConsultationData() {
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp getSingleConsultationData() {
         if (singleConsultationDataBuilder_ == null) {
-          return singleConsultationData_ == null ? apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation.getDefaultInstance() : singleConsultationData_;
+          return singleConsultationData_ == null ? apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp.getDefaultInstance() : singleConsultationData_;
         } else {
           return singleConsultationDataBuilder_.getMessage();
         }
       }
       /**
-       * <code>.apollo.assisted_consultation.SingleConsultation single_consultation_data = 3;</code>
+       * <code>.apollo.assisted_consultation.SingleConsultationResp single_consultation_data = 3;</code>
        */
-      public Builder setSingleConsultationData(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation value) {
+      public Builder setSingleConsultationData(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp value) {
         if (singleConsultationDataBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -10152,10 +10152,10 @@ public final class AssistedConsultationOuterClass {
         return this;
       }
       /**
-       * <code>.apollo.assisted_consultation.SingleConsultation single_consultation_data = 3;</code>
+       * <code>.apollo.assisted_consultation.SingleConsultationResp single_consultation_data = 3;</code>
        */
       public Builder setSingleConsultationData(
-          apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation.Builder builderForValue) {
+          apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp.Builder builderForValue) {
         if (singleConsultationDataBuilder_ == null) {
           singleConsultationData_ = builderForValue.build();
         } else {
@@ -10166,13 +10166,13 @@ public final class AssistedConsultationOuterClass {
         return this;
       }
       /**
-       * <code>.apollo.assisted_consultation.SingleConsultation single_consultation_data = 3;</code>
+       * <code>.apollo.assisted_consultation.SingleConsultationResp single_consultation_data = 3;</code>
        */
-      public Builder mergeSingleConsultationData(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation value) {
+      public Builder mergeSingleConsultationData(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp value) {
         if (singleConsultationDataBuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0) &&
             singleConsultationData_ != null &&
-            singleConsultationData_ != apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation.getDefaultInstance()) {
+            singleConsultationData_ != apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp.getDefaultInstance()) {
             getSingleConsultationDataBuilder().mergeFrom(value);
           } else {
             singleConsultationData_ = value;
@@ -10185,7 +10185,7 @@ public final class AssistedConsultationOuterClass {
         return this;
       }
       /**
-       * <code>.apollo.assisted_consultation.SingleConsultation single_consultation_data = 3;</code>
+       * <code>.apollo.assisted_consultation.SingleConsultationResp single_consultation_data = 3;</code>
        */
       public Builder clearSingleConsultationData() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -10198,33 +10198,33 @@ public final class AssistedConsultationOuterClass {
         return this;
       }
       /**
-       * <code>.apollo.assisted_consultation.SingleConsultation single_consultation_data = 3;</code>
+       * <code>.apollo.assisted_consultation.SingleConsultationResp single_consultation_data = 3;</code>
        */
-      public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation.Builder getSingleConsultationDataBuilder() {
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp.Builder getSingleConsultationDataBuilder() {
         bitField0_ |= 0x00000004;
         onChanged();
         return getSingleConsultationDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.apollo.assisted_consultation.SingleConsultation single_consultation_data = 3;</code>
+       * <code>.apollo.assisted_consultation.SingleConsultationResp single_consultation_data = 3;</code>
        */
-      public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationOrBuilder getSingleConsultationDataOrBuilder() {
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationRespOrBuilder getSingleConsultationDataOrBuilder() {
         if (singleConsultationDataBuilder_ != null) {
           return singleConsultationDataBuilder_.getMessageOrBuilder();
         } else {
           return singleConsultationData_ == null ?
-              apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation.getDefaultInstance() : singleConsultationData_;
+              apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp.getDefaultInstance() : singleConsultationData_;
         }
       }
       /**
-       * <code>.apollo.assisted_consultation.SingleConsultation single_consultation_data = 3;</code>
+       * <code>.apollo.assisted_consultation.SingleConsultationResp single_consultation_data = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation.Builder, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationOrBuilder> 
+          apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp.Builder, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationRespOrBuilder> 
           getSingleConsultationDataFieldBuilder() {
         if (singleConsultationDataBuilder_ == null) {
           singleConsultationDataBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation.Builder, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationOrBuilder>(
+              apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp.Builder, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationRespOrBuilder>(
                   getSingleConsultationData(),
                   getParentForChildren(),
                   isClean());
@@ -22747,8 +22747,8 @@ public final class AssistedConsultationOuterClass {
 
   }
 
-  public interface SingleConsultationOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.assisted_consultation.SingleConsultation)
+  public interface SingleConsultationRespOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.assisted_consultation.SingleConsultationResp)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -22791,18 +22791,18 @@ public final class AssistedConsultationOuterClass {
     apollo.assisted_consultation.AssistedConsultationOuterClass.ExternalTreatmentPlanInfoOrBuilder getExternalTreatmentPlanOrBuilder();
   }
   /**
-   * Protobuf type {@code apollo.assisted_consultation.SingleConsultation}
+   * Protobuf type {@code apollo.assisted_consultation.SingleConsultationResp}
    */
-  public static final class SingleConsultation extends
+  public static final class SingleConsultationResp extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.assisted_consultation.SingleConsultation)
-      SingleConsultationOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.assisted_consultation.SingleConsultationResp)
+      SingleConsultationRespOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use SingleConsultation.newBuilder() to construct.
-    private SingleConsultation(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use SingleConsultationResp.newBuilder() to construct.
+    private SingleConsultationResp(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private SingleConsultation() {
+    private SingleConsultationResp() {
       diseaseInfo_ = java.util.Collections.emptyList();
     }
 
@@ -22810,20 +22810,20 @@ public final class AssistedConsultationOuterClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new SingleConsultation();
+      return new SingleConsultationResp();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_SingleConsultation_descriptor;
+      return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_SingleConsultationResp_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_SingleConsultation_fieldAccessorTable
+      return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_SingleConsultationResp_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation.class, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation.Builder.class);
+              apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp.class, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp.Builder.class);
     }
 
     public static final int DISEASE_INFO_FIELD_NUMBER = 1;
@@ -22940,10 +22940,10 @@ public final class AssistedConsultationOuterClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation)) {
+      if (!(obj instanceof apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp)) {
         return super.equals(obj);
       }
-      apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation other = (apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation) obj;
+      apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp other = (apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp) obj;
 
       if (!getDiseaseInfoList()
           .equals(other.getDiseaseInfoList())) return false;
@@ -22976,44 +22976,44 @@ public final class AssistedConsultationOuterClass {
       return hash;
     }
 
-    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation parseFrom(
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation parseFrom(
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation parseFrom(
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation parseFrom(
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation parseFrom(byte[] data)
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation parseFrom(
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation parseFrom(java.io.InputStream input)
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation parseFrom(
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -23021,26 +23021,26 @@ public final class AssistedConsultationOuterClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation parseDelimitedFrom(
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation parseFrom(
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation parseFrom(
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -23053,7 +23053,7 @@ public final class AssistedConsultationOuterClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation prototype) {
+    public static Builder newBuilder(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -23069,26 +23069,26 @@ public final class AssistedConsultationOuterClass {
       return builder;
     }
     /**
-     * Protobuf type {@code apollo.assisted_consultation.SingleConsultation}
+     * Protobuf type {@code apollo.assisted_consultation.SingleConsultationResp}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.assisted_consultation.SingleConsultation)
-        apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.assisted_consultation.SingleConsultationResp)
+        apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationRespOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_SingleConsultation_descriptor;
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_SingleConsultationResp_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_SingleConsultation_fieldAccessorTable
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_SingleConsultationResp_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation.class, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation.Builder.class);
+                apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp.class, apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp.Builder.class);
       }
 
-      // Construct using apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation.newBuilder()
+      // Construct using apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp.newBuilder()
       private Builder() {
 
       }
@@ -23120,17 +23120,17 @@ public final class AssistedConsultationOuterClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_SingleConsultation_descriptor;
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_SingleConsultationResp_descriptor;
       }
 
       @java.lang.Override
-      public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation getDefaultInstanceForType() {
-        return apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation.getDefaultInstance();
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp getDefaultInstanceForType() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation build() {
-        apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation result = buildPartial();
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp build() {
+        apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -23138,15 +23138,15 @@ public final class AssistedConsultationOuterClass {
       }
 
       @java.lang.Override
-      public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation buildPartial() {
-        apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation result = new apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation(this);
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp buildPartial() {
+        apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp result = new apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp(this);
         buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation result) {
+      private void buildPartialRepeatedFields(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp result) {
         if (diseaseInfoBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
             diseaseInfo_ = java.util.Collections.unmodifiableList(diseaseInfo_);
@@ -23158,7 +23158,7 @@ public final class AssistedConsultationOuterClass {
         }
       }
 
-      private void buildPartial0(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation result) {
+      private void buildPartial0(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.externalTreatmentPlan_ = externalTreatmentPlanBuilder_ == null
@@ -23201,16 +23201,16 @@ public final class AssistedConsultationOuterClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation) {
-          return mergeFrom((apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation)other);
+        if (other instanceof apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp) {
+          return mergeFrom((apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation other) {
-        if (other == apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation.getDefaultInstance()) return this;
+      public Builder mergeFrom(apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp other) {
+        if (other == apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp.getDefaultInstance()) return this;
         if (diseaseInfoBuilder_ == null) {
           if (!other.diseaseInfo_.isEmpty()) {
             if (diseaseInfo_.isEmpty()) {
@@ -23674,23 +23674,23 @@ public final class AssistedConsultationOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.assisted_consultation.SingleConsultation)
+      // @@protoc_insertion_point(builder_scope:apollo.assisted_consultation.SingleConsultationResp)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.assisted_consultation.SingleConsultation)
-    private static final apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.assisted_consultation.SingleConsultationResp)
+    private static final apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation();
+      DEFAULT_INSTANCE = new apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp();
     }
 
-    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation getDefaultInstance() {
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<SingleConsultation>
-        PARSER = new com.google.protobuf.AbstractParser<SingleConsultation>() {
+    private static final com.google.protobuf.Parser<SingleConsultationResp>
+        PARSER = new com.google.protobuf.AbstractParser<SingleConsultationResp>() {
       @java.lang.Override
-      public SingleConsultation parsePartialFrom(
+      public SingleConsultationResp parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -23709,17 +23709,17 @@ public final class AssistedConsultationOuterClass {
       }
     };
 
-    public static com.google.protobuf.Parser<SingleConsultation> parser() {
+    public static com.google.protobuf.Parser<SingleConsultationResp> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<SingleConsultation> getParserForType() {
+    public com.google.protobuf.Parser<SingleConsultationResp> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultation getDefaultInstanceForType() {
+    public apollo.assisted_consultation.AssistedConsultationOuterClass.SingleConsultationResp getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -25788,10 +25788,10 @@ public final class AssistedConsultationOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_assisted_consultation_RecipeComponent_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_assisted_consultation_SingleConsultation_descriptor;
+    internal_static_apollo_assisted_consultation_SingleConsultationResp_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_assisted_consultation_SingleConsultation_fieldAccessorTable;
+      internal_static_apollo_assisted_consultation_SingleConsultationResp_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_assisted_consultation_SingleConsultationDiseaseInfo_descriptor;
   private static final 
@@ -25844,86 +25844,87 @@ public final class AssistedConsultationOuterClass {
       "\001(\tB\010\372B\005r\003\320\001\001\022\"\n\020option_code_list\030\003 \003(\tB" +
       "\010\372B\005\222\001\002(\001\"U\n\026GetDiseaseInfoResponse\022;\n\010d" +
       "iseases\030\001 \003(\0132).apollo.assisted_consulta" +
-      "tion.DiseaseInfo\"\325\001\n&GetDiseaseInfoAndTr" +
+      "tion.DiseaseInfo\"\331\001\n&GetDiseaseInfoAndTr" +
       "eatmentPlanResponse\022G\n\004data\030\001 \003(\01329.apol" +
       "lo.assisted_consultation.DiseaseInfoAndT" +
-      "reatmentPlan\022\016\n\006single\030\002 \001(\003\022R\n\030single_c" +
-      "onsultation_data\030\003 \001(\01320.apollo.assisted" +
-      "_consultation.SingleConsultation\"\221\002\n\013Dis" +
-      "easeInfo\022\024\n\014disease_name\030\001 \001(\t\022\020\n\010syndro" +
-      "me\030\002 \001(\t\022\024\n\014result_score\030\003 \001(\002\022\024\n\014diseas" +
-      "e_code\030\004 \001(\t\022\025\n\rsyndrome_code\030\005 \001(\t\022\034\n\024s" +
-      "ymptoms_explanation\030\006 \001(\t\022!\n\031etiology_an" +
-      "d_pathogenesis\030\007 \001(\t\022\036\n\026clinical_manifes" +
-      "tation\030\010 \001(\t\022\035\n\025therapeutic_principle\030\t " +
-      "\001(\t\022\027\n\017reference_files\030\n \001(\t\"\267\003\n\033Disease" +
-      "InfoAndTreatmentPlan\022\024\n\014disease_name\030\001 \001" +
-      "(\t\022\020\n\010syndrome\030\002 \001(\t\022\024\n\014result_score\030\003 \001" +
-      "(\002\022\024\n\014disease_code\030\004 \001(\t\022\025\n\rsyndrome_cod" +
-      "e\030\005 \001(\t\022\034\n\024symptoms_explanation\030\006 \001(\t\022!\n" +
-      "\031etiology_and_pathogenesis\030\007 \001(\t\022\036\n\026clin" +
-      "ical_manifestation\030\010 \001(\t\022\035\n\025therapeutic_" +
-      "principle\030\t \001(\t\022\027\n\017reference_files\030\n \001(\t" +
-      "\022D\n\017treatment_plans\030\013 \003(\0132+.apollo.assis" +
-      "ted_consultation.TreatmentPlan\022N\n\017extern" +
-      "al_treats\030\014 \003(\01325.apollo.external_treatm" +
-      "ent_plan.ExternalTreatmentPlan\"\340\002\n\rTreat" +
-      "mentPlan\022Z\n\032granular_prescription_info\030\001" +
-      " \001(\01326.apollo.assisted_consultation.Gran" +
-      "ularPrescriptionInfo\022\026\n\016tea_substitute\030\002" +
-      " \001(\t\022\026\n\016medicated_food\030\003 \001(\t\022\020\n\010ointment" +
-      "\030\004 \001(\t\022\032\n\022electroacupuncture\030\005 \001(\t\022\034\n\024cu" +
-      "pping_and_scraping\030\006 \001(\t\022\023\n\013moxibustion\030" +
-      "\007 \001(\t\022\031\n\021acupoint_sticking\030\010 \001(\t\022\026\n\016ener" +
-      "gy_chamber\030\t \001(\t\022\026\n\016manual_massage\030\n \001(\t" +
-      "\022\027\n\017reference_files\030\013 \001(\t\"S\n\004Data\022\017\n\007dru" +
-      "g_id\030\001 \001(\t\022\014\n\004code\030\005 \001(\t\022\014\n\004name\030\002 \001(\t\022\014" +
-      "\n\004unit\030\003 \001(\t\022\020\n\010quantity\030\004 \001(\002\"\177\n\030Granul" +
-      "arPrescriptionInfo\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002" +
-      " \001(\t\022\027\n\017add_or_subtract\030\003 \001(\t\0220\n\004data\030\004 " +
-      "\003(\0132\".apollo.assisted_consultation.Data\"" +
-      "}\n\036ClassicalPrescriptionRecommend\022\n\n\002id\030" +
-      "\001 \001(\003\022\017\n\007gb_code\030\002 \001(\t\022\017\n\007gb_name\030\003 \001(\t\022" +
-      "\023\n\013recipe_name\030\004 \001(\t\022\030\n\020recipe_component" +
-      "\030\005 \001(\t\":\n\017RecipeComponent\022\014\n\004name\030\001 \001(\t\022" +
-      "\013\n\003num\030\002 \001(\002\022\014\n\004unit\030\003 \001(\t\"\301\001\n\022SingleCon" +
-      "sultation\022Q\n\014disease_info\030\001 \003(\0132;.apollo" +
-      ".assisted_consultation.SingleConsultatio" +
-      "nDiseaseInfo\022X\n\027external_treatment_plan\030" +
-      "\002 \001(\01327.apollo.assisted_consultation.Ext" +
-      "ernalTreatmentPlanInfo\"\220\001\n\035SingleConsult" +
-      "ationDiseaseInfo\022\024\n\014symptom_code\030\001 \001(\t\022\024" +
-      "\n\014symptom_name\030\002 \001(\t\022C\n\016treatment_plan\030\003" +
-      " \003(\0132+.apollo.assisted_consultation.Trea" +
-      "tmentPlan\"a\n\031ExternalTreatmentPlanInfo\022D" +
-      "\n\005items\030\001 \003(\01325.apollo.external_treatmen" +
-      "t_plan.ExternalTreatmentPlan2\205\007\n\033Assiste" +
-      "dConsultationService\022\206\001\n\016GetDiseaseList\022" +
-      "\026.google.protobuf.Empty\0321.apollo.assiste" +
-      "d_consultation.DiseaseListResponse\")\202\323\344\223" +
-      "\002#\022!/v1/assisted_consultation/disease\022\244\001" +
-      "\n\023GetConsultationList\022%.apollo.assisted_" +
-      "consultation.Disease\0326.apollo.assisted_c" +
-      "onsultation.ConsultationListResponse\".\202\323" +
-      "\344\223\002(\022&/v1/assisted_consultation/consulta" +
-      "tion\022}\n\016GetDiseaseInfo\0223.apollo.assisted" +
-      "_consultation.GetDiseaseInfoRequest\0324.ap" +
-      "ollo.assisted_consultation.GetDiseaseInf" +
-      "oResponse\"\000\022\220\001\n\020GetTreatmentPlan\0224.apoll" +
-      "o.assisted_consultation.GetDiseaseInfoRe" +
-      "sponse\032D.apollo.assisted_consultation.Ge" +
-      "tDiseaseInfoAndTreatmentPlanResponse\"\000\022\243" +
-      "\001\n\031MultipleDiagnosticMerging\022>.apollo.as" +
-      "sisted_consultation.MultipleDiagnosticMe" +
-      "rgingRequest\032D.apollo.assisted_consultat" +
-      "ion.GetDiseaseInfoAndTreatmentPlanRespon" +
-      "se\"\000\022~\n\022GetTreatmentAdvice\0224.apollo.assi" +
-      "sted_consultation.SingleConsultationCode" +
-      "\0320.apollo.assisted_consultation.SingleCo" +
-      "nsultation\"\000B~\n\034apollo.assisted_consulta" +
-      "tionB\036AssistedConsultationOuterClassZ>gi" +
-      "tlab.yzygs.com/physician/idl/go/apollo/a" +
-      "ssisted_consultationb\006proto3"
+      "reatmentPlan\022\016\n\006single\030\002 \001(\003\022V\n\030single_c" +
+      "onsultation_data\030\003 \001(\01324.apollo.assisted" +
+      "_consultation.SingleConsultationResp\"\221\002\n" +
+      "\013DiseaseInfo\022\024\n\014disease_name\030\001 \001(\t\022\020\n\010sy" +
+      "ndrome\030\002 \001(\t\022\024\n\014result_score\030\003 \001(\002\022\024\n\014di" +
+      "sease_code\030\004 \001(\t\022\025\n\rsyndrome_code\030\005 \001(\t\022" +
+      "\034\n\024symptoms_explanation\030\006 \001(\t\022!\n\031etiolog" +
+      "y_and_pathogenesis\030\007 \001(\t\022\036\n\026clinical_man" +
+      "ifestation\030\010 \001(\t\022\035\n\025therapeutic_principl" +
+      "e\030\t \001(\t\022\027\n\017reference_files\030\n \001(\t\"\267\003\n\033Dis" +
+      "easeInfoAndTreatmentPlan\022\024\n\014disease_name" +
+      "\030\001 \001(\t\022\020\n\010syndrome\030\002 \001(\t\022\024\n\014result_score" +
+      "\030\003 \001(\002\022\024\n\014disease_code\030\004 \001(\t\022\025\n\rsyndrome" +
+      "_code\030\005 \001(\t\022\034\n\024symptoms_explanation\030\006 \001(" +
+      "\t\022!\n\031etiology_and_pathogenesis\030\007 \001(\t\022\036\n\026" +
+      "clinical_manifestation\030\010 \001(\t\022\035\n\025therapeu" +
+      "tic_principle\030\t \001(\t\022\027\n\017reference_files\030\n" +
+      " \001(\t\022D\n\017treatment_plans\030\013 \003(\0132+.apollo.a" +
+      "ssisted_consultation.TreatmentPlan\022N\n\017ex" +
+      "ternal_treats\030\014 \003(\01325.apollo.external_tr" +
+      "eatment_plan.ExternalTreatmentPlan\"\340\002\n\rT" +
+      "reatmentPlan\022Z\n\032granular_prescription_in" +
+      "fo\030\001 \001(\01326.apollo.assisted_consultation." +
+      "GranularPrescriptionInfo\022\026\n\016tea_substitu" +
+      "te\030\002 \001(\t\022\026\n\016medicated_food\030\003 \001(\t\022\020\n\010oint" +
+      "ment\030\004 \001(\t\022\032\n\022electroacupuncture\030\005 \001(\t\022\034" +
+      "\n\024cupping_and_scraping\030\006 \001(\t\022\023\n\013moxibust" +
+      "ion\030\007 \001(\t\022\031\n\021acupoint_sticking\030\010 \001(\t\022\026\n\016" +
+      "energy_chamber\030\t \001(\t\022\026\n\016manual_massage\030\n" +
+      " \001(\t\022\027\n\017reference_files\030\013 \001(\t\"S\n\004Data\022\017\n" +
+      "\007drug_id\030\001 \001(\t\022\014\n\004code\030\005 \001(\t\022\014\n\004name\030\002 \001" +
+      "(\t\022\014\n\004unit\030\003 \001(\t\022\020\n\010quantity\030\004 \001(\002\"\177\n\030Gr" +
+      "anularPrescriptionInfo\022\n\n\002id\030\001 \001(\t\022\014\n\004na" +
+      "me\030\002 \001(\t\022\027\n\017add_or_subtract\030\003 \001(\t\0220\n\004dat" +
+      "a\030\004 \003(\0132\".apollo.assisted_consultation.D" +
+      "ata\"}\n\036ClassicalPrescriptionRecommend\022\n\n" +
+      "\002id\030\001 \001(\003\022\017\n\007gb_code\030\002 \001(\t\022\017\n\007gb_name\030\003 " +
+      "\001(\t\022\023\n\013recipe_name\030\004 \001(\t\022\030\n\020recipe_compo" +
+      "nent\030\005 \001(\t\":\n\017RecipeComponent\022\014\n\004name\030\001 " +
+      "\001(\t\022\013\n\003num\030\002 \001(\002\022\014\n\004unit\030\003 \001(\t\"\305\001\n\026Singl" +
+      "eConsultationResp\022Q\n\014disease_info\030\001 \003(\0132" +
+      ";.apollo.assisted_consultation.SingleCon" +
+      "sultationDiseaseInfo\022X\n\027external_treatme" +
+      "nt_plan\030\002 \001(\01327.apollo.assisted_consulta" +
+      "tion.ExternalTreatmentPlanInfo\"\220\001\n\035Singl" +
+      "eConsultationDiseaseInfo\022\024\n\014symptom_code" +
+      "\030\001 \001(\t\022\024\n\014symptom_name\030\002 \001(\t\022C\n\016treatmen" +
+      "t_plan\030\003 \003(\0132+.apollo.assisted_consultat" +
+      "ion.TreatmentPlan\"a\n\031ExternalTreatmentPl" +
+      "anInfo\022D\n\005items\030\001 \003(\01325.apollo.external_" +
+      "treatment_plan.ExternalTreatmentPlan2\234\007\n" +
+      "\033AssistedConsultationService\022\206\001\n\016GetDise" +
+      "aseList\022\026.google.protobuf.Empty\0321.apollo" +
+      ".assisted_consultation.DiseaseListRespon" +
+      "se\")\202\323\344\223\002#\022!/v1/assisted_consultation/di" +
+      "sease\022\244\001\n\023GetConsultationList\022%.apollo.a" +
+      "ssisted_consultation.Disease\0326.apollo.as" +
+      "sisted_consultation.ConsultationListResp" +
+      "onse\".\202\323\344\223\002(\022&/v1/assisted_consultation/" +
+      "consultation\022}\n\016GetDiseaseInfo\0223.apollo." +
+      "assisted_consultation.GetDiseaseInfoRequ" +
+      "est\0324.apollo.assisted_consultation.GetDi" +
+      "seaseInfoResponse\"\000\022\220\001\n\020GetTreatmentPlan" +
+      "\0224.apollo.assisted_consultation.GetDisea" +
+      "seInfoResponse\032D.apollo.assisted_consult" +
+      "ation.GetDiseaseInfoAndTreatmentPlanResp" +
+      "onse\"\000\022\243\001\n\031MultipleDiagnosticMerging\022>.a" +
+      "pollo.assisted_consultation.MultipleDiag" +
+      "nosticMergingRequest\032D.apollo.assisted_c" +
+      "onsultation.GetDiseaseInfoAndTreatmentPl" +
+      "anResponse\"\000\022\224\001\n$GetSingleConsultationTr" +
+      "eatmentAdvice\0224.apollo.assisted_consulta" +
+      "tion.SingleConsultationCode\0324.apollo.ass" +
+      "isted_consultation.SingleConsultationRes" +
+      "p\"\000B~\n\034apollo.assisted_consultationB\036Ass" +
+      "istedConsultationOuterClassZ>gitlab.yzyg" +
+      "s.com/physician/idl/go/apollo/assisted_c" +
+      "onsultationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -26041,11 +26042,11 @@ public final class AssistedConsultationOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_RecipeComponent_descriptor,
         new java.lang.String[] { "Name", "Num", "Unit", });
-    internal_static_apollo_assisted_consultation_SingleConsultation_descriptor =
+    internal_static_apollo_assisted_consultation_SingleConsultationResp_descriptor =
       getDescriptor().getMessageTypes().get(17);
-    internal_static_apollo_assisted_consultation_SingleConsultation_fieldAccessorTable = new
+    internal_static_apollo_assisted_consultation_SingleConsultationResp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_assisted_consultation_SingleConsultation_descriptor,
+        internal_static_apollo_assisted_consultation_SingleConsultationResp_descriptor,
         new java.lang.String[] { "DiseaseInfo", "ExternalTreatmentPlan", });
     internal_static_apollo_assisted_consultation_SingleConsultationDiseaseInfo_descriptor =
       getDescriptor().getMessageTypes().get(18);

@@ -7821,7 +7821,7 @@
 					"type": "string"
 				},
 				"single_consultation_data": {
-					"$ref": "#/definitions/assisted_consultationSingleConsultation"
+					"$ref": "#/definitions/assisted_consultationSingleConsultationResp"
 				}
 			},
 			"type": "object"
@@ -7929,6 +7929,21 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"assisted_consultationSingleConsultationResp": {
+			"properties": {
+				"disease_info": {
+					"items": {
+						"$ref": "#/definitions/assisted_consultationSingleConsultationDiseaseInfo",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"external_treatment_plan": {
+					"$ref": "#/definitions/assisted_consultationExternalTreatmentPlanInfo"
 				}
 			},
 			"type": "object"

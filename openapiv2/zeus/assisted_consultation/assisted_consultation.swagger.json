@@ -239,7 +239,7 @@
           "title": "1:合参结果；2:单纯问诊结果"
         },
         "single_consultation_data": {
-          "$ref": "#/definitions/assisted_consultationSingleConsultation"
+          "$ref": "#/definitions/assisted_consultationSingleConsultationResp"
         }
       }
     },
@@ -292,21 +292,6 @@
         }
       }
     },
-    "assisted_consultationSingleConsultation": {
-      "type": "object",
-      "properties": {
-        "disease_info": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/assisted_consultationSingleConsultationDiseaseInfo"
-          }
-        },
-        "external_treatment_plan": {
-          "$ref": "#/definitions/assisted_consultationExternalTreatmentPlanInfo"
-        }
-      }
-    },
     "assisted_consultationSingleConsultationDiseaseInfo": {
       "type": "object",
       "properties": {
@@ -322,6 +307,21 @@
             "type": "object",
             "$ref": "#/definitions/assisted_consultationTreatmentPlan"
           }
+        }
+      }
+    },
+    "assisted_consultationSingleConsultationResp": {
+      "type": "object",
+      "properties": {
+        "disease_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationSingleConsultationDiseaseInfo"
+          }
+        },
+        "external_treatment_plan": {
+          "$ref": "#/definitions/assisted_consultationExternalTreatmentPlanInfo"
         }
       }
     },

@@ -34,7 +34,7 @@ type AssistedConsultationServiceClient interface {
 	// 多诊合参接口
 	MultipleDiagnosticMerging(ctx context.Context, in *MultipleDiagnosticMergingRequest, opts ...grpc.CallOption) (*GetDiseaseInfoAndTreatmentPlanResponse, error)
 	// 单纯问诊
-	GetTreatmentAdvice(ctx context.Context, in *SingleConsultationCode, opts ...grpc.CallOption) (*SingleConsultation, error)
+	GetSingleConsultationTreatmentAdvice(ctx context.Context, in *SingleConsultationCode, opts ...grpc.CallOption) (*SingleConsultationResp, error)
 }
 
 type assistedConsultationServiceClient struct {
@@ -90,9 +90,9 @@ func (c *assistedConsultationServiceClient) MultipleDiagnosticMerging(ctx contex
 	return out, nil
 }
 
-func (c *assistedConsultationServiceClient) GetTreatmentAdvice(ctx context.Context, in *SingleConsultationCode, opts ...grpc.CallOption) (*SingleConsultation, error) {
-	out := new(SingleConsultation)
-	err := c.cc.Invoke(ctx, "/apollo.assisted_consultation.AssistedConsultationService/GetTreatmentAdvice", in, out, opts...)
+func (c *assistedConsultationServiceClient) GetSingleConsultationTreatmentAdvice(ctx context.Context, in *SingleConsultationCode, opts ...grpc.CallOption) (*SingleConsultationResp, error) {
+	out := new(SingleConsultationResp)
+	err := c.cc.Invoke(ctx, "/apollo.assisted_consultation.AssistedConsultationService/GetSingleConsultationTreatmentAdvice", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -114,7 +114,7 @@ type AssistedConsultationServiceServer interface {
 	// 多诊合参接口
 	MultipleDiagnosticMerging(context.Context, *MultipleDiagnosticMergingRequest) (*GetDiseaseInfoAndTreatmentPlanResponse, error)
 	// 单纯问诊
-	GetTreatmentAdvice(context.Context, *SingleConsultationCode) (*SingleConsultation, error)
+	GetSingleConsultationTreatmentAdvice(context.Context, *SingleConsultationCode) (*SingleConsultationResp, error)
 	mustEmbedUnimplementedAssistedConsultationServiceServer()
 }
 
@@ -137,8 +137,8 @@ func (UnimplementedAssistedConsultationServiceServer) GetTreatmentPlan(context.C
 func (UnimplementedAssistedConsultationServiceServer) MultipleDiagnosticMerging(context.Context, *MultipleDiagnosticMergingRequest) (*GetDiseaseInfoAndTreatmentPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MultipleDiagnosticMerging not implemented")
 }
-func (UnimplementedAssistedConsultationServiceServer) GetTreatmentAdvice(context.Context, *SingleConsultationCode) (*SingleConsultation, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method GetTreatmentAdvice not implemented")
+func (UnimplementedAssistedConsultationServiceServer) GetSingleConsultationTreatmentAdvice(context.Context, *SingleConsultationCode) (*SingleConsultationResp, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetSingleConsultationTreatmentAdvice not implemented")
 }
 func (UnimplementedAssistedConsultationServiceServer) mustEmbedUnimplementedAssistedConsultationServiceServer() {
 }
@@ -244,20 +244,20 @@ func _AssistedConsultationService_MultipleDiagnosticMerging_Handler(srv interfac
 	return interceptor(ctx, in, info, handler)
 }
 
-func _AssistedConsultationService_GetTreatmentAdvice_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _AssistedConsultationService_GetSingleConsultationTreatmentAdvice_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(SingleConsultationCode)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(AssistedConsultationServiceServer).GetTreatmentAdvice(ctx, in)
+		return srv.(AssistedConsultationServiceServer).GetSingleConsultationTreatmentAdvice(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.assisted_consultation.AssistedConsultationService/GetTreatmentAdvice",
+		FullMethod: "/apollo.assisted_consultation.AssistedConsultationService/GetSingleConsultationTreatmentAdvice",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(AssistedConsultationServiceServer).GetTreatmentAdvice(ctx, req.(*SingleConsultationCode))
+		return srv.(AssistedConsultationServiceServer).GetSingleConsultationTreatmentAdvice(ctx, req.(*SingleConsultationCode))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -290,8 +290,8 @@ var AssistedConsultationService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _AssistedConsultationService_MultipleDiagnosticMerging_Handler,
 		},
 		{
-			MethodName: "GetTreatmentAdvice",
-			Handler:    _AssistedConsultationService_GetTreatmentAdvice_Handler,
+			MethodName: "GetSingleConsultationTreatmentAdvice",
+			Handler:    _AssistedConsultationService_GetSingleConsultationTreatmentAdvice_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

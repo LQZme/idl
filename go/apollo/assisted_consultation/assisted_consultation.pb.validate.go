@@ -2230,22 +2230,22 @@ var _ interface {
 	ErrorName() string
 } = RecipeComponentValidationError{}
 
-// Validate checks the field values on SingleConsultation with the rules
+// Validate checks the field values on SingleConsultationResp with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
-func (m *SingleConsultation) Validate() error {
+func (m *SingleConsultationResp) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on SingleConsultation with the rules
+// ValidateAll checks the field values on SingleConsultationResp with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// SingleConsultationMultiError, or nil if none found.
-func (m *SingleConsultation) ValidateAll() error {
+// SingleConsultationRespMultiError, or nil if none found.
+func (m *SingleConsultationResp) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *SingleConsultation) validate(all bool) error {
+func (m *SingleConsultationResp) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -2259,7 +2259,7 @@ func (m *SingleConsultation) validate(all bool) error {
 			switch v := interface{}(item).(type) {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, SingleConsultationValidationError{
+					errors = append(errors, SingleConsultationRespValidationError{
 						field:  fmt.Sprintf("DiseaseInfo[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -2267,7 +2267,7 @@ func (m *SingleConsultation) validate(all bool) error {
 				}
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
-					errors = append(errors, SingleConsultationValidationError{
+					errors = append(errors, SingleConsultationRespValidationError{
 						field:  fmt.Sprintf("DiseaseInfo[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -2276,7 +2276,7 @@ func (m *SingleConsultation) validate(all bool) error {
 			}
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				return SingleConsultationValidationError{
+				return SingleConsultationRespValidationError{
 					field:  fmt.Sprintf("DiseaseInfo[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -2290,7 +2290,7 @@ func (m *SingleConsultation) validate(all bool) error {
 		switch v := interface{}(m.GetExternalTreatmentPlan()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, SingleConsultationValidationError{
+				errors = append(errors, SingleConsultationRespValidationError{
 					field:  "ExternalTreatmentPlan",
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -2298,7 +2298,7 @@ func (m *SingleConsultation) validate(all bool) error {
 			}
 		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
-				errors = append(errors, SingleConsultationValidationError{
+				errors = append(errors, SingleConsultationRespValidationError{
 					field:  "ExternalTreatmentPlan",
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -2307,7 +2307,7 @@ func (m *SingleConsultation) validate(all bool) error {
 		}
 	} else if v, ok := interface{}(m.GetExternalTreatmentPlan()).(interface{ Validate() error }); ok {
 		if err := v.Validate(); err != nil {
-			return SingleConsultationValidationError{
+			return SingleConsultationRespValidationError{
 				field:  "ExternalTreatmentPlan",
 				reason: "embedded message failed validation",
 				cause:  err,
@@ -2316,19 +2316,19 @@ func (m *SingleConsultation) validate(all bool) error {
 	}
 
 	if len(errors) > 0 {
-		return SingleConsultationMultiError(errors)
+		return SingleConsultationRespMultiError(errors)
 	}
 
 	return nil
 }
 
-// SingleConsultationMultiError is an error wrapping multiple validation errors
-// returned by SingleConsultation.ValidateAll() if the designated constraints
-// aren't met.
-type SingleConsultationMultiError []error
+// SingleConsultationRespMultiError is an error wrapping multiple validation
+// errors returned by SingleConsultationResp.ValidateAll() if the designated
+// constraints aren't met.
+type SingleConsultationRespMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m SingleConsultationMultiError) Error() string {
+func (m SingleConsultationRespMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -2337,11 +2337,11 @@ func (m SingleConsultationMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m SingleConsultationMultiError) AllErrors() []error { return m }
+func (m SingleConsultationRespMultiError) AllErrors() []error { return m }
 
-// SingleConsultationValidationError is the validation error returned by
-// SingleConsultation.Validate if the designated constraints aren't met.
-type SingleConsultationValidationError struct {
+// SingleConsultationRespValidationError is the validation error returned by
+// SingleConsultationResp.Validate if the designated constraints aren't met.
+type SingleConsultationRespValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -2349,24 +2349,24 @@ type SingleConsultationValidationError struct {
 }
 
 // Field function returns field value.
-func (e SingleConsultationValidationError) Field() string { return e.field }
+func (e SingleConsultationRespValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e SingleConsultationValidationError) Reason() string { return e.reason }
+func (e SingleConsultationRespValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e SingleConsultationValidationError) Cause() error { return e.cause }
+func (e SingleConsultationRespValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e SingleConsultationValidationError) Key() bool { return e.key }
+func (e SingleConsultationRespValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e SingleConsultationValidationError) ErrorName() string {
-	return "SingleConsultationValidationError"
+func (e SingleConsultationRespValidationError) ErrorName() string {
+	return "SingleConsultationRespValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e SingleConsultationValidationError) Error() string {
+func (e SingleConsultationRespValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -2378,14 +2378,14 @@ func (e SingleConsultationValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sSingleConsultation.%s: %s%s",
+		"invalid %sSingleConsultationResp.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = SingleConsultationValidationError{}
+var _ error = SingleConsultationRespValidationError{}
 
 var _ interface {
 	Field() string
@@ -2393,7 +2393,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = SingleConsultationValidationError{}
+} = SingleConsultationRespValidationError{}
 
 // Validate checks the field values on SingleConsultationDiseaseInfo with the
 // rules defined in the proto definition for this message. If any rules are
