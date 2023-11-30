@@ -19,6 +19,7 @@ build-job:
     - cd openapiv2
     - chmod +x gen
     - ./gen
+    - ls
     -  protoc-go-inject-tag -input="./*/*.pb.go" -remove_tag_comment
     - cd ${CI_PROJECT_DIR}
     - git add .
