@@ -30,7 +30,7 @@ service AssistedConsultationService {
   // 多诊合参接口
   rpc MultipleDiagnosticMerging(MultipleDiagnosticMergingRequest)returns(GetDiseaseInfoAndTreatmentPlanResponse){};
   //单纯问诊
-  rpc GetTreatmentAdvice(SingleConsultationCode) returns (SingleConsultation) {}
+  rpc GetSingleConsultationTreatmentAdvice(SingleConsultationCode) returns (SingleConsultationResp) {}
 }
 
 message SingleConsultationCode {
@@ -161,7 +161,7 @@ message RecipeComponent {
   string unit =3;
 }
 
-message SingleConsultation {
+message SingleConsultationResp {
   repeated SingleConsultationDiseaseInfo disease_info =1;
   ExternalTreatmentPlanInfo external_treatment_plan = 2;
 }
