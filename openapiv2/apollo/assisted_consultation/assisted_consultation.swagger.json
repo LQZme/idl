@@ -405,7 +405,7 @@
             "$ref": "#/definitions/assisted_consultationSingleConsultationDiseaseInfo"
           }
         },
-        "items": {
+        "external_treatment": {
           "type": "array",
           "items": {
             "type": "object",

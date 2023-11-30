@@ -7942,7 +7942,7 @@
 					},
 					"type": "array"
 				},
-				"items": {
+				"external_treatment": {
 					"items": {
 						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
 						"type": "object"
