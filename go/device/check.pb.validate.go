@@ -476,6 +476,8 @@ func (m *InfraredDataRequest) validate(all bool) error {
 
 	// no validation rules for ImageHeight
 
+	// no validation rules for PositionType
+
 	for idx, item := range m.GetEnvironParams() {
 		_, _ = idx, item
 
@@ -518,10 +520,6 @@ func (m *InfraredDataRequest) validate(all bool) error {
 
 	if m.MsgId != nil {
 		// no validation rules for MsgId
-	}
-
-	if m.PositionType != nil {
-		// no validation rules for PositionType
 	}
 
 	if m.AcquisitionTime != nil {
