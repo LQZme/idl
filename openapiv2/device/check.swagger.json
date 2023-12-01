@@ -697,26 +697,26 @@
             "type": "integer",
             "format": "int32"
           },
-          "title": "@gotags: binding:\"required\"\n图像温度数组不能为空,List\u003cint64\u003e"
+          "title": "图像温度数组不能为空,List\u003cint64\u003e"
         },
         "temperatureCoefficient": {
           "type": "integer",
           "format": "int32",
-          "title": "@gotags: binding:\"required\"\n温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100"
+          "title": "温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100"
         },
         "imageWidth": {
           "type": "integer",
           "format": "int32",
-          "title": "@gotags: binding:\"required\"\n图像宽度，不能为空，单位为像素"
+          "title": "图像宽度，不能为空，单位为像素"
         },
         "imageHeight": {
           "type": "integer",
           "format": "int32",
-          "title": "@gotags: binding:\"required\"\n图像高度，不能为空，单位为像素"
+          "title": "图像高度，不能为空，单位为像素"
         },
         "positionType": {
           "type": "string",
-          "title": "@gotags: binding:\"required\"\n体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位"
+          "title": "体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位"
         },
         "acquisitionTime": {
           "type": "string",
@@ -732,7 +732,7 @@
         },
         "sn": {
           "type": "string",
-          "title": "@gotags: binding:\"required\"\n设备sn号"
+          "title": "设备sn号"
         },
         "checkId": {
           "type": "string",
@@ -740,7 +740,7 @@
         },
         "temperaturesRaw": {
           "type": "string",
-          "title": "@gotags: binding:\"required\"\nzip且base64编码之后的温度数组，结构为{\"temp_array\":[[]]}json字符串"
+          "title": "zip且base64编码之后的温度数组，结构为{\"temp_array\":[[]]}json字符串"
         }
       },
       "title": "红外图像上传参数"
