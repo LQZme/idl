@@ -356,33 +356,33 @@ type InfraredDataRequest struct {
 
 	// 消息id，不能为空
 	MsgId *string `protobuf:"bytes,1,opt,name=msgId,proto3,oneof" json:"msgId,omitempty"`
-	// @gotags: binding:"required"
+	 
 	// 图像温度数组不能为空,List<int64>
-	Temperatures []int32 `protobuf:"varint,2,rep,packed,name=temperatures,proto3" json:"temperatures,omitempty"`
-	// @gotags: binding:"required"
+	Temperatures []int32 `protobuf:"varint,2,rep,packed,name=temperatures,proto3" json:"temperatures,omitempty" binding:"required"`
+	 
 	// 温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100
-	TemperatureCoefficient int32 `protobuf:"varint,3,opt,name=temperatureCoefficient,proto3" json:"temperatureCoefficient,omitempty"`
-	// @gotags: binding:"required"
+	TemperatureCoefficient int32 `protobuf:"varint,3,opt,name=temperatureCoefficient,proto3" json:"temperatureCoefficient,omitempty" binding:"required"`
+	 
 	// 图像宽度，不能为空，单位为像素
-	ImageWidth int32 `protobuf:"varint,4,opt,name=imageWidth,proto3" json:"imageWidth,omitempty"`
-	// @gotags: binding:"required"
+	ImageWidth int32 `protobuf:"varint,4,opt,name=imageWidth,proto3" json:"imageWidth,omitempty" binding:"required"`
+	 
 	// 图像高度，不能为空，单位为像素
-	ImageHeight int32 `protobuf:"varint,5,opt,name=imageHeight,proto3" json:"imageHeight,omitempty"`
-	// @gotags: binding:"required"
+	ImageHeight int32 `protobuf:"varint,5,opt,name=imageHeight,proto3" json:"imageHeight,omitempty" binding:"required"`
+	 
 	// 体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
-	PositionType string `protobuf:"bytes,6,opt,name=positionType,proto3" json:"positionType,omitempty"`
+	PositionType string `protobuf:"bytes,6,opt,name=positionType,proto3" json:"positionType,omitempty" binding:"required"`
 	// 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
 	AcquisitionTime *string `protobuf:"bytes,7,opt,name=acquisitionTime,proto3,oneof" json:"acquisitionTime,omitempty"`
 	// 环境参数类
 	EnvironParams []*EnvironParamRequest `protobuf:"bytes,8,rep,name=environParams,proto3" json:"environParams,omitempty"`
-	// @gotags: binding:"required"
+	 
 	// 设备sn号
-	Sn string `protobuf:"bytes,9,opt,name=sn,proto3" json:"sn,omitempty"`
+	Sn string `protobuf:"bytes,9,opt,name=sn,proto3" json:"sn,omitempty" binding:"required"`
 	// 检查id
 	CheckId string `protobuf:"bytes,10,opt,name=checkId,proto3" json:"checkId,omitempty"`
-	// @gotags: binding:"required"
+	 
 	// zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
-	TemperaturesRaw string `protobuf:"bytes,11,opt,name=temperaturesRaw,proto3" json:"temperaturesRaw,omitempty"`
+	TemperaturesRaw string `protobuf:"bytes,11,opt,name=temperaturesRaw,proto3" json:"temperaturesRaw,omitempty" binding:"required"`
 }
 
 func (x *InfraredDataRequest) Reset() {
