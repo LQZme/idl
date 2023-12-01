@@ -22,6 +22,7 @@ build-job:
     - cd ${CI_PROJECT_DIR}
     - ls -l ./go/device/
     - protoc-go-inject-tag -input=./go/device/*.pb.go -remove_tag_comment
+    - sed -i 's/@gotags:\s*binding:\\"required\\"\\n//g' `grep 'gotags' -rl ./openapiv2`
     - git add .
     - git status
     - |
