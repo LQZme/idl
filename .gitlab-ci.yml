@@ -21,7 +21,7 @@ build-job:
     - ./gen
     - cd ${CI_PROJECT_DIR}
     - tree
-    - protoc-go-inject-tag -input="./go/device/*.pb.go" -remove_tag_comment
+    # - protoc-go-inject-tag -input="./go/device/*.pb.go" -remove_tag_comment
     - git add .
     - git status
     - |
