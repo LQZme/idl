@@ -27,8 +27,7 @@ type PatientListRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	 
-	PatientId string `protobuf:"bytes,1,opt,name=patient_id,json=patientId,proto3" json:"patient_id,omitempty" binding:"required"` //患者id
+	PatientId string `protobuf:"bytes,1,opt,name=patient_id,json=patientId,proto3" json:"patient_id,omitempty"` //患者id
 	IdCard    string `protobuf:"bytes,2,opt,name=id_card,json=idCard,proto3" json:"id_card,omitempty"`          //身份证号
 	Name      string `protobuf:"bytes,3,opt,name=name,proto3" json:"name,omitempty"`                            //患者名字
 	Page      int64  `protobuf:"varint,4,opt,name=page,proto3" json:"page,omitempty"`
