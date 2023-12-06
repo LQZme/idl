@@ -139,24 +139,31 @@ message CheckInfoListVoPageResponse {
 message InfraredDataRequest {
     // 消息id，不能为空
     optional string msgId = 1;
+    // @gotags: binding:"required"
     // 图像温度数组不能为空,List<int64>
     repeated int32 temperatures = 2;
+    // @gotags: binding:"required"
     //温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100
     int32 temperatureCoefficient = 3;
+    // @gotags: binding:"required"
     // 图像宽度，不能为空，单位为像素
     int32 imageWidth = 4;
+    // @gotags: binding:"required"
     // 图像高度，不能为空，单位为像素
     int32 imageHeight = 5;
+    // @gotags: binding:"required"
     //体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
-    optional string positionType = 6;
+    string positionType = 6;
     // 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
     optional string acquisitionTime = 7;
     //环境参数类
     repeated EnvironParamRequest environParams = 8;
+    // @gotags: binding:"required"
     //设备sn号
     string sn = 9;
     //检查id
     string checkId = 10;
+    // @gotags: binding:"required"
     // zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
     string temperaturesRaw = 11;
 }
