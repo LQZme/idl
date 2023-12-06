@@ -20,7 +20,7 @@ public final class PatientOuterClass {
 
     /**
      * <pre>
-     *患者id
+     * &#64;gotags: binding:"required"
      * </pre>
      *
      * <code>string patient_id = 1;</code>
@@ -29,7 +29,7 @@ public final class PatientOuterClass {
     java.lang.String getPatientId();
     /**
      * <pre>
-     *患者id
+     * &#64;gotags: binding:"required"
      * </pre>
      *
      * <code>string patient_id = 1;</code>
@@ -133,7 +133,7 @@ public final class PatientOuterClass {
     private volatile java.lang.Object patientId_ = "";
     /**
      * <pre>
-     *患者id
+     * &#64;gotags: binding:"required"
      * </pre>
      *
      * <code>string patient_id = 1;</code>
@@ -154,7 +154,7 @@ public final class PatientOuterClass {
     }
     /**
      * <pre>
-     *患者id
+     * &#64;gotags: binding:"required"
      * </pre>
      *
      * <code>string patient_id = 1;</code>
@@ -716,7 +716,7 @@ public final class PatientOuterClass {
       private java.lang.Object patientId_ = "";
       /**
        * <pre>
-       *患者id
+       * &#64;gotags: binding:"required"
        * </pre>
        *
        * <code>string patient_id = 1;</code>
@@ -736,7 +736,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       *患者id
+       * &#64;gotags: binding:"required"
        * </pre>
        *
        * <code>string patient_id = 1;</code>
@@ -757,7 +757,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       *患者id
+       * &#64;gotags: binding:"required"
        * </pre>
        *
        * <code>string patient_id = 1;</code>
@@ -774,7 +774,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       *患者id
+       * &#64;gotags: binding:"required"
        * </pre>
        *
        * <code>string patient_id = 1;</code>
@@ -788,7 +788,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       *患者id
+       * &#64;gotags: binding:"required"
        * </pre>
        *
        * <code>string patient_id = 1;</code>

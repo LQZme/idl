@@ -123,7 +123,7 @@
         "parameters": [
           {
             "name": "patient_id",
-            "description": "患者id",
+            "description": "\n患者id",
             "in": "query",
             "required": false,
             "type": "string"
