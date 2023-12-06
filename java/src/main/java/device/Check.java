@@ -232,7 +232,8 @@ public final class Check {
 
     /**
      * <pre>
-     * 当前页
+     * &#64;gotags: binding:"required"
+     * 当前页  必填
      * </pre>
      *
      * <code>int32 current = 9;</code>
@@ -242,7 +243,8 @@ public final class Check {
 
     /**
      * <pre>
-     * 每页显示条数
+     * &#64;gotags: binding:"required"
+     * 每页显示条数  必填
      * </pre>
      *
      * <code>int32 size = 10;</code>
@@ -708,7 +710,8 @@ public final class Check {
     private int current_ = 0;
     /**
      * <pre>
-     * 当前页
+     * &#64;gotags: binding:"required"
+     * 当前页  必填
      * </pre>
      *
      * <code>int32 current = 9;</code>
@@ -723,7 +726,8 @@ public final class Check {
     private int size_ = 0;
     /**
      * <pre>
-     * 每页显示条数
+     * &#64;gotags: binding:"required"
+     * 每页显示条数  必填
      * </pre>
      *
      * <code>int32 size = 10;</code>
@@ -2061,7 +2065,8 @@ public final class Check {
       private int current_ ;
       /**
        * <pre>
-       * 当前页
+       * &#64;gotags: binding:"required"
+       * 当前页  必填
        * </pre>
        *
        * <code>int32 current = 9;</code>
@@ -2073,7 +2078,8 @@ public final class Check {
       }
       /**
        * <pre>
-       * 当前页
+       * &#64;gotags: binding:"required"
+       * 当前页  必填
        * </pre>
        *
        * <code>int32 current = 9;</code>
@@ -2089,7 +2095,8 @@ public final class Check {
       }
       /**
        * <pre>
-       * 当前页
+       * &#64;gotags: binding:"required"
+       * 当前页  必填
        * </pre>
        *
        * <code>int32 current = 9;</code>
@@ -2105,7 +2112,8 @@ public final class Check {
       private int size_ ;
       /**
        * <pre>
-       * 每页显示条数
+       * &#64;gotags: binding:"required"
+       * 每页显示条数  必填
        * </pre>
        *
        * <code>int32 size = 10;</code>
@@ -2117,7 +2125,8 @@ public final class Check {
       }
       /**
        * <pre>
-       * 每页显示条数
+       * &#64;gotags: binding:"required"
+       * 每页显示条数  必填
        * </pre>
        *
        * <code>int32 size = 10;</code>
@@ -2133,7 +2142,8 @@ public final class Check {
       }
       /**
        * <pre>
-       * 每页显示条数
+       * &#64;gotags: binding:"required"
+       * 每页显示条数  必填
        * </pre>
        *
        * <code>int32 size = 10;</code>
@@ -2215,7 +2225,8 @@ public final class Check {
 
     /**
      * <pre>
-     *设备sn号
+     * &#64;gotags: binding:"required"
+     *设备sn号  必填
      * </pre>
      *
      * <code>string sn = 1;</code>
@@ -2224,7 +2235,8 @@ public final class Check {
     java.lang.String getSn();
     /**
      * <pre>
-     *设备sn号
+     * &#64;gotags: binding:"required"
+     *设备sn号  必填
      * </pre>
      *
      * <code>string sn = 1;</code>
@@ -2389,7 +2401,8 @@ public final class Check {
 
     /**
      * <pre>
-     * 当前页
+     * &#64;gotags: binding:"required"
+     * 当前页  必填
      * </pre>
      *
      * <code>int32 current = 8;</code>
@@ -2399,7 +2412,7 @@ public final class Check {
 
     /**
      * <pre>
-     * 每页显示条数
+     * 每页显示条数  必填
      * </pre>
      *
      * <code>int32 size = 9;</code>
@@ -2457,7 +2470,8 @@ public final class Check {
     private volatile java.lang.Object sn_ = "";
     /**
      * <pre>
-     *设备sn号
+     * &#64;gotags: binding:"required"
+     *设备sn号  必填
      * </pre>
      *
      * <code>string sn = 1;</code>
@@ -2478,7 +2492,8 @@ public final class Check {
     }
     /**
      * <pre>
-     *设备sn号
+     * &#64;gotags: binding:"required"
+     *设备sn号  必填
      * </pre>
      *
      * <code>string sn = 1;</code>
@@ -2793,7 +2808,8 @@ public final class Check {
     private int current_ = 0;
     /**
      * <pre>
-     * 当前页
+     * &#64;gotags: binding:"required"
+     * 当前页  必填
      * </pre>
      *
      * <code>int32 current = 8;</code>
@@ -2808,7 +2824,7 @@ public final class Check {
     private int size_ = 0;
     /**
      * <pre>
-     * 每页显示条数
+     * 每页显示条数  必填
      * </pre>
      *
      * <code>int32 size = 9;</code>
@@ -3380,7 +3396,8 @@ public final class Check {
       private java.lang.Object sn_ = "";
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -3400,7 +3417,8 @@ public final class Check {
       }
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -3421,7 +3439,8 @@ public final class Check {
       }
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -3438,7 +3457,8 @@ public final class Check {
       }
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -3452,7 +3472,8 @@ public final class Check {
       }
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -3996,7 +4017,8 @@ public final class Check {
       private int current_ ;
       /**
        * <pre>
-       * 当前页
+       * &#64;gotags: binding:"required"
+       * 当前页  必填
        * </pre>
        *
        * <code>int32 current = 8;</code>
@@ -4008,7 +4030,8 @@ public final class Check {
       }
       /**
        * <pre>
-       * 当前页
+       * &#64;gotags: binding:"required"
+       * 当前页  必填
        * </pre>
        *
        * <code>int32 current = 8;</code>
@@ -4024,7 +4047,8 @@ public final class Check {
       }
       /**
        * <pre>
-       * 当前页
+       * &#64;gotags: binding:"required"
+       * 当前页  必填
        * </pre>
        *
        * <code>int32 current = 8;</code>
@@ -4040,7 +4064,7 @@ public final class Check {
       private int size_ ;
       /**
        * <pre>
-       * 每页显示条数
+       * 每页显示条数  必填
        * </pre>
        *
        * <code>int32 size = 9;</code>
@@ -4052,7 +4076,7 @@ public final class Check {
       }
       /**
        * <pre>
-       * 每页显示条数
+       * 每页显示条数  必填
        * </pre>
        *
        * <code>int32 size = 9;</code>
@@ -4068,7 +4092,7 @@ public final class Check {
       }
       /**
        * <pre>
-       * 每页显示条数
+       * 每页显示条数  必填
        * </pre>
        *
        * <code>int32 size = 9;</code>
@@ -5360,6 +5384,7 @@ public final class Check {
 
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * 图像温度数组不能为空,List&lt;int64&gt;
      * </pre>
      *
@@ -5369,6 +5394,7 @@ public final class Check {
     java.util.List<java.lang.Integer> getTemperaturesList();
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * 图像温度数组不能为空,List&lt;int64&gt;
      * </pre>
      *
@@ -5378,6 +5404,7 @@ public final class Check {
     int getTemperaturesCount();
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * 图像温度数组不能为空,List&lt;int64&gt;
      * </pre>
      *
@@ -5389,6 +5416,7 @@ public final class Check {
 
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100
      * </pre>
      *
@@ -5399,6 +5427,7 @@ public final class Check {
 
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * 图像宽度，不能为空，单位为像素
      * </pre>
      *
@@ -5409,6 +5438,7 @@ public final class Check {
 
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * 图像高度，不能为空，单位为像素
      * </pre>
      *
@@ -5419,28 +5449,21 @@ public final class Check {
 
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
      * </pre>
      *
-     * <code>optional string positionType = 6;</code>
-     * @return Whether the positionType field is set.
-     */
-    boolean hasPositionType();
-    /**
-     * <pre>
-     *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
-     * </pre>
-     *
-     * <code>optional string positionType = 6;</code>
+     * <code>string positionType = 6;</code>
      * @return The positionType.
      */
     java.lang.String getPositionType();
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
      * </pre>
      *
-     * <code>optional string positionType = 6;</code>
+     * <code>string positionType = 6;</code>
      * @return The bytes for positionType.
      */
     com.google.protobuf.ByteString
@@ -5521,6 +5544,7 @@ public final class Check {
 
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *设备sn号
      * </pre>
      *
@@ -5530,6 +5554,7 @@ public final class Check {
     java.lang.String getSn();
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *设备sn号
      * </pre>
      *
@@ -5561,6 +5586,7 @@ public final class Check {
 
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
      * </pre>
      *
@@ -5570,6 +5596,7 @@ public final class Check {
     java.lang.String getTemperaturesRaw();
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
      * </pre>
      *
@@ -5691,6 +5718,7 @@ public final class Check {
     private com.google.protobuf.Internal.IntList temperatures_;
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * 图像温度数组不能为空,List&lt;int64&gt;
      * </pre>
      *
@@ -5704,6 +5732,7 @@ public final class Check {
     }
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * 图像温度数组不能为空,List&lt;int64&gt;
      * </pre>
      *
@@ -5715,6 +5744,7 @@ public final class Check {
     }
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * 图像温度数组不能为空,List&lt;int64&gt;
      * </pre>
      *
@@ -5731,6 +5761,7 @@ public final class Check {
     private int temperatureCoefficient_ = 0;
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100
      * </pre>
      *
@@ -5746,6 +5777,7 @@ public final class Check {
     private int imageWidth_ = 0;
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * 图像宽度，不能为空，单位为像素
      * </pre>
      *
@@ -5761,6 +5793,7 @@ public final class Check {
     private int imageHeight_ = 0;
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * 图像高度，不能为空，单位为像素
      * </pre>
      *
@@ -5777,22 +5810,11 @@ public final class Check {
     private volatile java.lang.Object positionType_ = "";
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
      * </pre>
      *
-     * <code>optional string positionType = 6;</code>
-     * @return Whether the positionType field is set.
-     */
-    @java.lang.Override
-    public boolean hasPositionType() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <pre>
-     *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
-     * </pre>
-     *
-     * <code>optional string positionType = 6;</code>
+     * <code>string positionType = 6;</code>
      * @return The positionType.
      */
     @java.lang.Override
@@ -5810,10 +5832,11 @@ public final class Check {
     }
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
      * </pre>
      *
-     * <code>optional string positionType = 6;</code>
+     * <code>string positionType = 6;</code>
      * @return The bytes for positionType.
      */
     @java.lang.Override
@@ -5844,7 +5867,7 @@ public final class Check {
      */
     @java.lang.Override
     public boolean hasAcquisitionTime() {
-      return ((bitField0_ & 0x00000004) != 0);
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <pre>
@@ -5956,6 +5979,7 @@ public final class Check {
     private volatile java.lang.Object sn_ = "";
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *设备sn号
      * </pre>
      *
@@ -5977,6 +6001,7 @@ public final class Check {
     }
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *设备sn号
      * </pre>
      *
@@ -6050,6 +6075,7 @@ public final class Check {
     private volatile java.lang.Object temperaturesRaw_ = "";
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
      * </pre>
      *
@@ -6071,6 +6097,7 @@ public final class Check {
     }
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
      * </pre>
      *
@@ -6126,10 +6153,10 @@ public final class Check {
       if (imageHeight_ != 0) {
         output.writeInt32(5, imageHeight_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionType_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, positionType_);
       }
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, acquisitionTime_);
       }
       for (int i = 0; i < environParams_.size(); i++) {
@@ -6182,10 +6209,10 @@ public final class Check {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(5, imageHeight_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionType_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, positionType_);
       }
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, acquisitionTime_);
       }
       for (int i = 0; i < environParams_.size(); i++) {
@@ -6229,11 +6256,8 @@ public final class Check {
           != other.getImageWidth()) return false;
       if (getImageHeight()
           != other.getImageHeight()) return false;
-      if (hasPositionType() != other.hasPositionType()) return false;
-      if (hasPositionType()) {
-        if (!getPositionType()
-            .equals(other.getPositionType())) return false;
-      }
+      if (!getPositionType()
+          .equals(other.getPositionType())) return false;
       if (hasAcquisitionTime() != other.hasAcquisitionTime()) return false;
       if (hasAcquisitionTime()) {
         if (!getAcquisitionTime()
@@ -6272,10 +6296,8 @@ public final class Check {
       hash = (53 * hash) + getImageWidth();
       hash = (37 * hash) + IMAGEHEIGHT_FIELD_NUMBER;
       hash = (53 * hash) + getImageHeight();
-      if (hasPositionType()) {
-        hash = (37 * hash) + POSITIONTYPE_FIELD_NUMBER;
-        hash = (53 * hash) + getPositionType().hashCode();
-      }
+      hash = (37 * hash) + POSITIONTYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getPositionType().hashCode();
       if (hasAcquisitionTime()) {
         hash = (37 * hash) + ACQUISITIONTIME_FIELD_NUMBER;
         hash = (53 * hash) + getAcquisitionTime().hashCode();
@@ -6509,11 +6531,10 @@ public final class Check {
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.positionType_ = positionType_;
-          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.acquisitionTime_ = acquisitionTime_;
-          to_bitField0_ |= 0x00000004;
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.sn_ = sn_;
@@ -6595,7 +6616,7 @@ public final class Check {
         if (other.getImageHeight() != 0) {
           setImageHeight(other.getImageHeight());
         }
-        if (other.hasPositionType()) {
+        if (!other.getPositionType().isEmpty()) {
           positionType_ = other.positionType_;
           bitField0_ |= 0x00000020;
           onChanged();
@@ -6875,6 +6896,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
@@ -6888,6 +6910,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
@@ -6899,6 +6922,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
@@ -6911,6 +6935,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
@@ -6929,6 +6954,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
@@ -6945,6 +6971,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
@@ -6962,6 +6989,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
@@ -6978,6 +7006,7 @@ public final class Check {
       private int temperatureCoefficient_ ;
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100
        * </pre>
        *
@@ -6990,6 +7019,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100
        * </pre>
        *
@@ -7006,6 +7036,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100
        * </pre>
        *
@@ -7022,6 +7053,7 @@ public final class Check {
       private int imageWidth_ ;
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 图像宽度，不能为空，单位为像素
        * </pre>
        *
@@ -7034,6 +7066,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 图像宽度，不能为空，单位为像素
        * </pre>
        *
@@ -7050,6 +7083,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 图像宽度，不能为空，单位为像素
        * </pre>
        *
@@ -7066,6 +7100,7 @@ public final class Check {
       private int imageHeight_ ;
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 图像高度，不能为空，单位为像素
        * </pre>
        *
@@ -7078,6 +7113,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 图像高度，不能为空，单位为像素
        * </pre>
        *
@@ -7094,6 +7130,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 图像高度，不能为空，单位为像素
        * </pre>
        *
@@ -7110,21 +7147,11 @@ public final class Check {
       private java.lang.Object positionType_ = "";
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
        * </pre>
        *
-       * <code>optional string positionType = 6;</code>
-       * @return Whether the positionType field is set.
-       */
-      public boolean hasPositionType() {
-        return ((bitField0_ & 0x00000020) != 0);
-      }
-      /**
-       * <pre>
-       *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
-       * </pre>
-       *
-       * <code>optional string positionType = 6;</code>
+       * <code>string positionType = 6;</code>
        * @return The positionType.
        */
       public java.lang.String getPositionType() {
@@ -7141,10 +7168,11 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
        * </pre>
        *
-       * <code>optional string positionType = 6;</code>
+       * <code>string positionType = 6;</code>
        * @return The bytes for positionType.
        */
       public com.google.protobuf.ByteString
@@ -7162,10 +7190,11 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
        * </pre>
        *
-       * <code>optional string positionType = 6;</code>
+       * <code>string positionType = 6;</code>
        * @param value The positionType to set.
        * @return This builder for chaining.
        */
@@ -7179,10 +7208,11 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
        * </pre>
        *
-       * <code>optional string positionType = 6;</code>
+       * <code>string positionType = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearPositionType() {
@@ -7193,10 +7223,11 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
        * </pre>
        *
-       * <code>optional string positionType = 6;</code>
+       * <code>string positionType = 6;</code>
        * @param value The bytes for positionType to set.
        * @return This builder for chaining.
        */
@@ -7628,6 +7659,7 @@ public final class Check {
       private java.lang.Object sn_ = "";
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *设备sn号
        * </pre>
        *
@@ -7648,6 +7680,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *设备sn号
        * </pre>
        *
@@ -7669,6 +7702,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *设备sn号
        * </pre>
        *
@@ -7686,6 +7720,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *设备sn号
        * </pre>
        *
@@ -7700,6 +7735,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *设备sn号
        * </pre>
        *
@@ -7812,6 +7848,7 @@ public final class Check {
       private java.lang.Object temperaturesRaw_ = "";
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
        * </pre>
        *
@@ -7832,6 +7869,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
        * </pre>
        *
@@ -7853,6 +7891,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
        * </pre>
        *
@@ -7870,6 +7909,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
        * </pre>
        *
@@ -7884,6 +7924,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
        * </pre>
        *
@@ -17967,7 +18008,8 @@ public final class Check {
 
     /**
      * <pre>
-     *设备sn号
+     * &#64;gotags: binding:"required"
+     *设备sn号  必填
      * </pre>
      *
      * <code>string sn = 1;</code>
@@ -17976,7 +18018,8 @@ public final class Check {
     java.lang.String getSn();
     /**
      * <pre>
-     *设备sn号
+     * &#64;gotags: binding:"required"
+     *设备sn号  必填
      * </pre>
      *
      * <code>string sn = 1;</code>
@@ -18057,7 +18100,8 @@ public final class Check {
     private volatile java.lang.Object sn_ = "";
     /**
      * <pre>
-     *设备sn号
+     * &#64;gotags: binding:"required"
+     *设备sn号  必填
      * </pre>
      *
      * <code>string sn = 1;</code>
@@ -18078,7 +18122,8 @@ public final class Check {
     }
     /**
      * <pre>
-     *设备sn号
+     * &#64;gotags: binding:"required"
+     *设备sn号  必填
      * </pre>
      *
      * <code>string sn = 1;</code>
@@ -18506,7 +18551,8 @@ public final class Check {
       private java.lang.Object sn_ = "";
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -18526,7 +18572,8 @@ public final class Check {
       }
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -18547,7 +18594,8 @@ public final class Check {
       }
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -18564,7 +18612,8 @@ public final class Check {
       }
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -18578,7 +18627,8 @@ public final class Check {
       }
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -21779,6 +21829,7 @@ public final class Check {
 
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * 设备sn号
      * </pre>
      *
@@ -21788,6 +21839,7 @@ public final class Check {
     java.lang.String getSn();
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * 设备sn号
      * </pre>
      *
@@ -21838,6 +21890,7 @@ public final class Check {
     private volatile java.lang.Object sn_ = "";
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * 设备sn号
      * </pre>
      *
@@ -21859,6 +21912,7 @@ public final class Check {
     }
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * 设备sn号
      * </pre>
      *
@@ -22209,6 +22263,7 @@ public final class Check {
       private java.lang.Object sn_ = "";
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 设备sn号
        * </pre>
        *
@@ -22229,6 +22284,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 设备sn号
        * </pre>
        *
@@ -22250,6 +22306,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 设备sn号
        * </pre>
        *
@@ -22267,6 +22324,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 设备sn号
        * </pre>
        *
@@ -22281,6 +22339,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 设备sn号
        * </pre>
        *
@@ -24586,6 +24645,7 @@ public final class Check {
 
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *检查id
      * </pre>
      *
@@ -24595,6 +24655,7 @@ public final class Check {
     java.lang.String getCheckId();
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *检查id
      * </pre>
      *
@@ -24606,6 +24667,7 @@ public final class Check {
 
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
@@ -24655,6 +24717,7 @@ public final class Check {
     private volatile java.lang.Object checkId_ = "";
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *检查id
      * </pre>
      *
@@ -24676,6 +24739,7 @@ public final class Check {
     }
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *检查id
      * </pre>
      *
@@ -24701,6 +24765,7 @@ public final class Check {
     private long checkStatus_ = 0L;
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
@@ -25065,6 +25130,7 @@ public final class Check {
       private java.lang.Object checkId_ = "";
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *检查id
        * </pre>
        *
@@ -25085,6 +25151,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *检查id
        * </pre>
        *
@@ -25106,6 +25173,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *检查id
        * </pre>
        *
@@ -25123,6 +25191,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *检查id
        * </pre>
        *
@@ -25137,6 +25206,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *检查id
        * </pre>
        *
@@ -25157,6 +25227,7 @@ public final class Check {
       private long checkStatus_ ;
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
@@ -25169,6 +25240,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
@@ -25185,6 +25257,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
@@ -26948,114 +27021,113 @@ public final class Check {
       "usB\014\n\n_startTimeB\n\n\010_endTime\"q\n\033CheckInf" +
       "oListVoPageResponse\022\017\n\007current\030\001 \001(\003\022\014\n\004" +
       "size\030\002 \001(\003\022\r\n\005total\030\003 \001(\003\022$\n\005items\030\004 \003(\013" +
-      "2\025.device.CheckRecordVo\"\332\002\n\023InfraredData" +
+      "2\025.device.CheckRecordVo\"\304\002\n\023InfraredData" +
       "Request\022\022\n\005msgId\030\001 \001(\tH\000\210\001\001\022\024\n\014temperatu" +
       "res\030\002 \003(\005\022\036\n\026temperatureCoefficient\030\003 \001(" +
       "\005\022\022\n\nimageWidth\030\004 \001(\005\022\023\n\013imageHeight\030\005 \001" +
-      "(\005\022\031\n\014positionType\030\006 \001(\tH\001\210\001\001\022\034\n\017acquisi" +
-      "tionTime\030\007 \001(\tH\002\210\001\001\0222\n\renvironParams\030\010 \003" +
-      "(\0132\033.device.EnvironParamRequest\022\n\n\002sn\030\t " +
-      "\001(\t\022\017\n\007checkId\030\n \001(\t\022\027\n\017temperaturesRaw\030" +
-      "\013 \001(\tB\010\n\006_msgIdB\017\n\r_positionTypeB\022\n\020_acq" +
-      "uisitionTime\"o\n\023EnvironParamRequest\022\014\n\004t" +
-      "ype\030\001 \001(\005\022\020\n\010typeText\030\002 \001(\t\022\021\n\tparamName" +
-      "\030\003 \001(\t\022\022\n\nparamValue\030\004 \001(\t\022\021\n\tasDefault\030" +
-      "\005 \001(\010\"\301\007\n\022InfraredVoResponse\022\017\n\002id\030\001 \001(\003" +
-      "H\000\210\001\001\022\022\n\005msgId\030\002 \001(\tH\001\210\001\001\022\034\n\017temperature" +
-      "sUrl\030\003 \001(\tH\002\210\001\001\022\031\n\014grayscaleUrl\030\004 \001(\tH\003\210" +
-      "\001\001\022\025\n\010imageUrl\030\005 \001(\tH\004\210\001\001\022\027\n\nimageWidth\030" +
-      "\006 \001(\003H\005\210\001\001\022\030\n\013imageHeight\030\007 \001(\003H\006\210\001\001\022\031\n\014" +
-      "positionType\030\010 \001(\tH\007\210\001\001\022\031\n\014positionName\030" +
-      "\t \001(\tH\010\210\001\001\022\027\n\ncreateTime\030\n \001(\tH\t\210\001\001\022#\n\026t" +
-      "emperatureCoefficient\030\013 \001(\003H\n\210\001\001\022\025\n\010uniq" +
-      "ueId\030\014 \001(\tH\013\210\001\001\022\034\n\017acquisitionTime\030\r \001(\t" +
-      "H\014\210\001\001\0222\n\renvironParams\030\016 \003(\0132\033.device.En" +
-      "vironParamRequest\0221\n\rcheckRecordVo\030\017 \001(\013" +
-      "2\025.device.CheckRecordVoH\r\210\001\001\022\023\n\006temMax\030\020" +
-      " \001(\001H\016\210\001\001\022\023\n\006temMin\030\021 \001(\001H\017\210\001\001\022\024\n\007grayMa" +
-      "x\030\022 \001(\005H\020\210\001\001\022\024\n\007grayMin\030\023 \001(\005H\021\210\001\001\022\023\n\006te" +
-      "mAvg\030\024 \001(\001H\022\210\001\001\022\026\n\ttemPosDev\030\025 \001(\001H\023\210\001\001\022" +
-      "\026\n\ttemNegDev\030\026 \001(\001H\024\210\001\001\022\025\n\010temRange\030\027 \001(" +
-      "\001H\025\210\001\001B\005\n\003_idB\010\n\006_msgIdB\022\n\020_temperatures" +
-      "UrlB\017\n\r_grayscaleUrlB\013\n\t_imageUrlB\r\n\013_im" +
-      "ageWidthB\016\n\014_imageHeightB\017\n\r_positionTyp" +
-      "eB\017\n\r_positionNameB\r\n\013_createTimeB\031\n\027_te" +
-      "mperatureCoefficientB\013\n\t_uniqueIdB\022\n\020_ac" +
-      "quisitionTimeB\020\n\016_checkRecordVoB\t\n\007_temM" +
-      "axB\t\n\007_temMinB\n\n\010_grayMaxB\n\n\010_grayMinB\t\n" +
-      "\007_temAvgB\014\n\n_temPosDevB\014\n\n_temNegDevB\013\n\t" +
-      "_temRange\"\311\005\n\rCheckRecordVo\022\017\n\002id\030\001 \001(\003H" +
-      "\000\210\001\001\022\027\n\nclinicCode\030\002 \001(\tH\001\210\001\001\022\026\n\tpatient" +
-      "Id\030\003 \001(\tH\002\210\001\001\022\024\n\007checkId\030\004 \001(\tH\003\210\001\001\022\024\n\007v" +
-      "isitNo\030\005 \001(\tH\004\210\001\001\022\025\n\010username\030\006 \001(\tH\005\210\001\001" +
-      "\022\022\n\005phone\030\007 \001(\tH\006\210\001\001\022\023\n\006gender\030\010 \001(\003H\007\210\001" +
-      "\001\022\020\n\003age\030\t \001(\003H\010\210\001\001\022\026\n\tcheckType\030\n \001(\003H\t" +
-      "\210\001\001\022\024\n\007project\030\013 \001(\003H\n\210\001\001\022\030\n\013projectName" +
-      "\030\014 \001(\tH\013\210\001\001\022\030\n\013checkStatus\030\r \001(\003H\014\210\001\001\022\034\n" +
-      "\017applicationTime\030\016 \001(\tH\r\210\001\001\022\026\n\tcheckTime" +
-      "\030\017 \001(\tH\016\210\001\001\022\026\n\taliasCode\030\020 \001(\tH\017\210\001\001\022\026\n\ta" +
-      "liasName\030\021 \001(\tH\020\210\001\001\022\031\n\014errorMessage\030\022 \001(" +
-      "\tH\021\210\001\001\022\027\n\nclinicName\030\023 \001(\tH\022\210\001\001B\005\n\003_idB\r" +
-      "\n\013_clinicCodeB\014\n\n_patientIdB\n\n\010_checkIdB" +
-      "\n\n\010_visitNoB\013\n\t_usernameB\010\n\006_phoneB\t\n\007_g" +
-      "enderB\006\n\004_ageB\014\n\n_checkTypeB\n\n\010_projectB" +
-      "\016\n\014_projectNameB\016\n\014_checkStatusB\022\n\020_appl" +
-      "icationTimeB\014\n\n_checkTimeB\014\n\n_aliasCodeB" +
-      "\014\n\n_aliasNameB\017\n\r_errorMessageB\r\n\013_clini" +
-      "cName\"Y\n!CreateCheckRecordInsertDtoReque" +
-      "st\022\n\n\002sn\030\001 \001(\t\022(\n\013checkRecord\030\002 \001(\0132\023.de" +
-      "vice.CheckRecord\"\376\002\n\013CheckRecord\022\017\n\002id\030\001" +
-      " \001(\003H\000\210\001\001\022\022\n\nclinicCode\030\002 \001(\t\022\021\n\tpatient" +
-      "Id\030\003 \001(\t\022\024\n\007checkId\030\004 \001(\tH\001\210\001\001\022\024\n\007visitN" +
-      "o\030\005 \001(\tH\002\210\001\001\022\025\n\010username\030\006 \001(\tH\003\210\001\001\022\022\n\005p" +
-      "hone\030\007 \001(\tH\004\210\001\001\022\023\n\006gender\030\010 \001(\003H\005\210\001\001\022\020\n\003" +
-      "age\030\t \001(\003H\006\210\001\001\022\026\n\tcheckType\030\n \001(\003H\007\210\001\001\022\024" +
-      "\n\007project\030\013 \001(\003H\010\210\001\001\022\030\n\013checkStatus\030\014 \001(" +
-      "\003H\t\210\001\001B\005\n\003_idB\n\n\010_checkIdB\n\n\010_visitNoB\013\n" +
-      "\t_usernameB\010\n\006_phoneB\t\n\007_genderB\006\n\004_ageB" +
-      "\014\n\n_checkTypeB\n\n\010_projectB\016\n\014_checkStatu" +
-      "s\"#\n\023CreateCheckResponse\022\014\n\004flag\030\001 \001(\010\"\035" +
-      "\n\017DeviceSnRequest\022\n\n\002sn\030\001 \001(\t\"B\n\024CheckAl" +
-      "iasVoResponse\022*\n\014checkAliasVo\030\001 \003(\0132\024.de" +
-      "vice.CheckAliasVo\"z\n\014CheckAliasVo\022\n\n\002id\030" +
-      "\001 \001(\005\022\022\n\nclinicCode\030\002 \001(\t\022\017\n\007project\030\003 \001" +
-      "(\003\022\023\n\013projectName\030\004 \001(\t\022\021\n\taliasCode\030\005 \001" +
-      "(\t\022\021\n\taliasName\030\006 \001(\t\"<\n\024CheckIdStatusRe" +
-      "quest\022\017\n\007checkId\030\001 \001(\t\022\023\n\013checkStatus\030\002 " +
-      "\001(\003\"\202\001\n\020CheckLastRequest\022\026\n\tpatientId\030\001 " +
-      "\001(\tH\000\210\001\001\022\027\n\nclinicCode\030\002 \001(\tH\001\210\001\001\022\024\n\007vis" +
-      "itNo\030\003 \001(\tH\002\210\001\001B\014\n\n_patientIdB\r\n\013_clinic" +
-      "CodeB\n\n\010_visitNo\"%\n\025CheckIdStatusRespons" +
-      "e\022\014\n\004flag\030\001 \001(\0102\266\010\n\014CheckService\022u\n\016Uplo" +
-      "adInfrared\022\033.device.InfraredDataRequest\032" +
-      "\032.device.InfraredVoResponse\"*\202\323\344\223\002$\"\037/in" +
-      "frared-check/infrared/upload:\001*\022\214\001\n\024Quer" +
-      "yClinicCheckList\022\".device.ClinicCheckQue" +
-      "ryDtoRequest\032#.device.CheckInfoListVoPag" +
-      "eResponse\"+\202\323\344\223\002%\" /infrared-check/clini" +
-      "cCheck/list:\001*\022\214\001\n\024QueryDeviceCheckList\022" +
-      "\".device.DeviceCheckQueryDtoRequest\032#.de" +
-      "vice.CheckInfoListVoPageResponse\"+\202\323\344\223\002%" +
-      "\" /infrared-check/deviceCheck/list:\001*\022\200\001" +
-      "\n\027CreateClinicCheckRecord\022\023.device.Check" +
-      "Record\032\033.device.CreateCheckResponse\"3\202\323\344" +
-      "\223\002-\"(/infrared-check/clinicCheck/createR" +
-      "ecord:\001*\022\220\001\n\027CreateDeviceCheckRecord\022).d" +
-      "evice.CreateCheckRecordInsertDtoRequest\032" +
-      "\025.device.CheckRecordVo\"3\202\323\344\223\002-\"(/infrare" +
-      "d-check/deviceCheck/createRecord:\001*\022\177\n\023G" +
-      "etDeviceCheckAlias\022\027.device.DeviceSnRequ" +
-      "est\032\034.device.CheckAliasVoResponse\"1\202\323\344\223\002" +
-      "+\022)/infrared-check/deviceCheck/getCheckA" +
-      "lias\022\206\001\n\025UpdateStatusByCheckId\022\034.device." +
-      "CheckIdStatusRequest\032\035.device.CheckIdSta" +
-      "tusResponse\"0\202\323\344\223\002*\"%/infrared-check/upd" +
-      "ateStatusByCheckId:\001*\022q\n\014GetLastCheck\022\030." +
-      "device.CheckLastRequest\032\025.device.CheckRe" +
-      "cordVo\"0\202\323\344\223\002*\022(/infrared-check/clinicCh" +
-      "eck/getLastCheckB9\n\006deviceB\005CheckZ(gitla" +
-      "b.yzygs.com/physician/idl/go/deviceb\006pro" +
-      "to3"
+      "(\005\022\024\n\014positionType\030\006 \001(\t\022\034\n\017acquisitionT" +
+      "ime\030\007 \001(\tH\001\210\001\001\0222\n\renvironParams\030\010 \003(\0132\033." +
+      "device.EnvironParamRequest\022\n\n\002sn\030\t \001(\t\022\017" +
+      "\n\007checkId\030\n \001(\t\022\027\n\017temperaturesRaw\030\013 \001(\t" +
+      "B\010\n\006_msgIdB\022\n\020_acquisitionTime\"o\n\023Enviro" +
+      "nParamRequest\022\014\n\004type\030\001 \001(\005\022\020\n\010typeText\030" +
+      "\002 \001(\t\022\021\n\tparamName\030\003 \001(\t\022\022\n\nparamValue\030\004" +
+      " \001(\t\022\021\n\tasDefault\030\005 \001(\010\"\301\007\n\022InfraredVoRe" +
+      "sponse\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\022\n\005msgId\030\002 \001(\tH\001" +
+      "\210\001\001\022\034\n\017temperaturesUrl\030\003 \001(\tH\002\210\001\001\022\031\n\014gra" +
+      "yscaleUrl\030\004 \001(\tH\003\210\001\001\022\025\n\010imageUrl\030\005 \001(\tH\004" +
+      "\210\001\001\022\027\n\nimageWidth\030\006 \001(\003H\005\210\001\001\022\030\n\013imageHei" +
+      "ght\030\007 \001(\003H\006\210\001\001\022\031\n\014positionType\030\010 \001(\tH\007\210\001" +
+      "\001\022\031\n\014positionName\030\t \001(\tH\010\210\001\001\022\027\n\ncreateTi" +
+      "me\030\n \001(\tH\t\210\001\001\022#\n\026temperatureCoefficient\030" +
+      "\013 \001(\003H\n\210\001\001\022\025\n\010uniqueId\030\014 \001(\tH\013\210\001\001\022\034\n\017acq" +
+      "uisitionTime\030\r \001(\tH\014\210\001\001\0222\n\renvironParams" +
+      "\030\016 \003(\0132\033.device.EnvironParamRequest\0221\n\rc" +
+      "heckRecordVo\030\017 \001(\0132\025.device.CheckRecordV" +
+      "oH\r\210\001\001\022\023\n\006temMax\030\020 \001(\001H\016\210\001\001\022\023\n\006temMin\030\021 " +
+      "\001(\001H\017\210\001\001\022\024\n\007grayMax\030\022 \001(\005H\020\210\001\001\022\024\n\007grayMi" +
+      "n\030\023 \001(\005H\021\210\001\001\022\023\n\006temAvg\030\024 \001(\001H\022\210\001\001\022\026\n\ttem" +
+      "PosDev\030\025 \001(\001H\023\210\001\001\022\026\n\ttemNegDev\030\026 \001(\001H\024\210\001" +
+      "\001\022\025\n\010temRange\030\027 \001(\001H\025\210\001\001B\005\n\003_idB\010\n\006_msgI" +
+      "dB\022\n\020_temperaturesUrlB\017\n\r_grayscaleUrlB\013" +
+      "\n\t_imageUrlB\r\n\013_imageWidthB\016\n\014_imageHeig" +
+      "htB\017\n\r_positionTypeB\017\n\r_positionNameB\r\n\013" +
+      "_createTimeB\031\n\027_temperatureCoefficientB\013" +
+      "\n\t_uniqueIdB\022\n\020_acquisitionTimeB\020\n\016_chec" +
+      "kRecordVoB\t\n\007_temMaxB\t\n\007_temMinB\n\n\010_gray" +
+      "MaxB\n\n\010_grayMinB\t\n\007_temAvgB\014\n\n_temPosDev" +
+      "B\014\n\n_temNegDevB\013\n\t_temRange\"\311\005\n\rCheckRec" +
+      "ordVo\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\027\n\nclinicCode\030\002 \001" +
+      "(\tH\001\210\001\001\022\026\n\tpatientId\030\003 \001(\tH\002\210\001\001\022\024\n\007check" +
+      "Id\030\004 \001(\tH\003\210\001\001\022\024\n\007visitNo\030\005 \001(\tH\004\210\001\001\022\025\n\010u" +
+      "sername\030\006 \001(\tH\005\210\001\001\022\022\n\005phone\030\007 \001(\tH\006\210\001\001\022\023" +
+      "\n\006gender\030\010 \001(\003H\007\210\001\001\022\020\n\003age\030\t \001(\003H\010\210\001\001\022\026\n" +
+      "\tcheckType\030\n \001(\003H\t\210\001\001\022\024\n\007project\030\013 \001(\003H\n" +
+      "\210\001\001\022\030\n\013projectName\030\014 \001(\tH\013\210\001\001\022\030\n\013checkSt" +
+      "atus\030\r \001(\003H\014\210\001\001\022\034\n\017applicationTime\030\016 \001(\t" +
+      "H\r\210\001\001\022\026\n\tcheckTime\030\017 \001(\tH\016\210\001\001\022\026\n\taliasCo" +
+      "de\030\020 \001(\tH\017\210\001\001\022\026\n\taliasName\030\021 \001(\tH\020\210\001\001\022\031\n" +
+      "\014errorMessage\030\022 \001(\tH\021\210\001\001\022\027\n\nclinicName\030\023" +
+      " \001(\tH\022\210\001\001B\005\n\003_idB\r\n\013_clinicCodeB\014\n\n_pati" +
+      "entIdB\n\n\010_checkIdB\n\n\010_visitNoB\013\n\t_userna" +
+      "meB\010\n\006_phoneB\t\n\007_genderB\006\n\004_ageB\014\n\n_chec" +
+      "kTypeB\n\n\010_projectB\016\n\014_projectNameB\016\n\014_ch" +
+      "eckStatusB\022\n\020_applicationTimeB\014\n\n_checkT" +
+      "imeB\014\n\n_aliasCodeB\014\n\n_aliasNameB\017\n\r_erro" +
+      "rMessageB\r\n\013_clinicName\"Y\n!CreateCheckRe" +
+      "cordInsertDtoRequest\022\n\n\002sn\030\001 \001(\t\022(\n\013chec" +
+      "kRecord\030\002 \001(\0132\023.device.CheckRecord\"\376\002\n\013C" +
+      "heckRecord\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\022\n\nclinicCod" +
+      "e\030\002 \001(\t\022\021\n\tpatientId\030\003 \001(\t\022\024\n\007checkId\030\004 " +
+      "\001(\tH\001\210\001\001\022\024\n\007visitNo\030\005 \001(\tH\002\210\001\001\022\025\n\010userna" +
+      "me\030\006 \001(\tH\003\210\001\001\022\022\n\005phone\030\007 \001(\tH\004\210\001\001\022\023\n\006gen" +
+      "der\030\010 \001(\003H\005\210\001\001\022\020\n\003age\030\t \001(\003H\006\210\001\001\022\026\n\tchec" +
+      "kType\030\n \001(\003H\007\210\001\001\022\024\n\007project\030\013 \001(\003H\010\210\001\001\022\030" +
+      "\n\013checkStatus\030\014 \001(\003H\t\210\001\001B\005\n\003_idB\n\n\010_chec" +
+      "kIdB\n\n\010_visitNoB\013\n\t_usernameB\010\n\006_phoneB\t" +
+      "\n\007_genderB\006\n\004_ageB\014\n\n_checkTypeB\n\n\010_proj" +
+      "ectB\016\n\014_checkStatus\"#\n\023CreateCheckRespon" +
+      "se\022\014\n\004flag\030\001 \001(\010\"\035\n\017DeviceSnRequest\022\n\n\002s" +
+      "n\030\001 \001(\t\"B\n\024CheckAliasVoResponse\022*\n\014check" +
+      "AliasVo\030\001 \003(\0132\024.device.CheckAliasVo\"z\n\014C" +
+      "heckAliasVo\022\n\n\002id\030\001 \001(\005\022\022\n\nclinicCode\030\002 " +
+      "\001(\t\022\017\n\007project\030\003 \001(\003\022\023\n\013projectName\030\004 \001(" +
+      "\t\022\021\n\taliasCode\030\005 \001(\t\022\021\n\taliasName\030\006 \001(\t\"" +
+      "<\n\024CheckIdStatusRequest\022\017\n\007checkId\030\001 \001(\t" +
+      "\022\023\n\013checkStatus\030\002 \001(\003\"\202\001\n\020CheckLastReque" +
+      "st\022\026\n\tpatientId\030\001 \001(\tH\000\210\001\001\022\027\n\nclinicCode" +
+      "\030\002 \001(\tH\001\210\001\001\022\024\n\007visitNo\030\003 \001(\tH\002\210\001\001B\014\n\n_pa" +
+      "tientIdB\r\n\013_clinicCodeB\n\n\010_visitNo\"%\n\025Ch" +
+      "eckIdStatusResponse\022\014\n\004flag\030\001 \001(\0102\266\010\n\014Ch" +
+      "eckService\022u\n\016UploadInfrared\022\033.device.In" +
+      "fraredDataRequest\032\032.device.InfraredVoRes" +
+      "ponse\"*\202\323\344\223\002$\"\037/infrared-check/infrared/" +
+      "upload:\001*\022\214\001\n\024QueryClinicCheckList\022\".dev" +
+      "ice.ClinicCheckQueryDtoRequest\032#.device." +
+      "CheckInfoListVoPageResponse\"+\202\323\344\223\002%\" /in" +
+      "frared-check/clinicCheck/list:\001*\022\214\001\n\024Que" +
+      "ryDeviceCheckList\022\".device.DeviceCheckQu" +
+      "eryDtoRequest\032#.device.CheckInfoListVoPa" +
+      "geResponse\"+\202\323\344\223\002%\" /infrared-check/devi" +
+      "ceCheck/list:\001*\022\200\001\n\027CreateClinicCheckRec" +
+      "ord\022\023.device.CheckRecord\032\033.device.Create" +
+      "CheckResponse\"3\202\323\344\223\002-\"(/infrared-check/c" +
+      "linicCheck/createRecord:\001*\022\220\001\n\027CreateDev" +
+      "iceCheckRecord\022).device.CreateCheckRecor" +
+      "dInsertDtoRequest\032\025.device.CheckRecordVo" +
+      "\"3\202\323\344\223\002-\"(/infrared-check/deviceCheck/cr" +
+      "eateRecord:\001*\022\177\n\023GetDeviceCheckAlias\022\027.d" +
+      "evice.DeviceSnRequest\032\034.device.CheckAlia" +
+      "sVoResponse\"1\202\323\344\223\002+\022)/infrared-check/dev" +
+      "iceCheck/getCheckAlias\022\206\001\n\025UpdateStatusB" +
+      "yCheckId\022\034.device.CheckIdStatusRequest\032\035" +
+      ".device.CheckIdStatusResponse\"0\202\323\344\223\002*\"%/" +
+      "infrared-check/updateStatusByCheckId:\001*\022" +
+      "q\n\014GetLastCheck\022\030.device.CheckLastReques" +
+      "t\032\025.device.CheckRecordVo\"0\202\323\344\223\002*\022(/infra" +
+      "red-check/clinicCheck/getLastCheckB9\n\006de" +
+      "viceB\005CheckZ(gitlab.yzygs.com/physician/" +
+      "idl/go/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -27085,7 +27157,7 @@ public final class Check {
     internal_static_device_InfraredDataRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_InfraredDataRequest_descriptor,
-        new java.lang.String[] { "MsgId", "Temperatures", "TemperatureCoefficient", "ImageWidth", "ImageHeight", "PositionType", "AcquisitionTime", "EnvironParams", "Sn", "CheckId", "TemperaturesRaw", "MsgId", "PositionType", "AcquisitionTime", });
+        new java.lang.String[] { "MsgId", "Temperatures", "TemperatureCoefficient", "ImageWidth", "ImageHeight", "PositionType", "AcquisitionTime", "EnvironParams", "Sn", "CheckId", "TemperaturesRaw", "MsgId", "AcquisitionTime", });
     internal_static_device_EnvironParamRequest_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_device_EnvironParamRequest_fieldAccessorTable = new
