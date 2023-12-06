@@ -33,6 +33,7 @@ service PatientService {
 }
 
 message PatientListRequest {
+  // @gotags: binding:"required"
   string patient_id = 1;//患者id
   string id_card =2; //身份证号
   string name = 3;//患者名字
