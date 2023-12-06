@@ -94,15 +94,18 @@ message ClinicCheckQueryDtoRequest {
     optional string startTime = 7;
     // 结束时间  2023-09-11 19:33
     optional string endTime = 8;
-    // 当前页
+    // @gotags: binding:"required"
+    // 当前页  必填
     int32 current = 9;
-    // 每页显示条数
+    // @gotags: binding:"required"
+    // 每页显示条数  必填
     int32 size = 10;
 }
 
 // 设备端红外舌面检查请求参数
 message DeviceCheckQueryDtoRequest {
-    //设备sn号
+    // @gotags: binding:"required"
+    //设备sn号  必填
     string sn = 1;
     //用户名
     optional string username = 2;
@@ -116,9 +119,10 @@ message DeviceCheckQueryDtoRequest {
     optional string startTime = 6;
     // 结束时间  2023-09-11 19:33
     optional string endTime = 7;
-    // 当前页
+    // @gotags: binding:"required"
+    // 当前页  必填
     int32 current = 8;
-    // 每页显示条数
+    // 每页显示条数  必填
     int32 size = 9;
 }
 
@@ -276,7 +280,8 @@ message CheckRecordVo {
 }
 // 设备检查创建实体
 message CreateCheckRecordInsertDtoRequest {
-    //设备sn号
+    // @gotags: binding:"required"
+    //设备sn号  必填
     string sn = 1;
     //创建实体
     CheckRecord checkRecord = 2;
@@ -317,6 +322,7 @@ message CreateCheckResponse {
 }
 
 message DeviceSnRequest {
+    // @gotags: binding:"required"
     // 设备sn号
     string sn = 1;
 }
@@ -342,8 +348,10 @@ message CheckAliasVo {
 }
 
 message CheckIdStatusRequest{
+    // @gotags: binding:"required"
     //检查id
     string checkId = 1;
+    // @gotags: binding:"required"
     //检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
     int64 checkStatus = 2;
 }
