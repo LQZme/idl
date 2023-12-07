@@ -4,7 +4,7 @@ stages:
 
 build-job:
   stage: build
-  image: harbor.yzygs.com/infrastructure/protoc:23.4-gateway
+  image: harbor.yzygs.com/infrastructure/protoc:24-with-tag
   script:
     - env
     - cat .git/config
@@ -20,6 +20,9 @@ build-job:
     - chmod +x gen
     - ./gen
     - cd ${CI_PROJECT_DIR}
+    - ls -l ./go/device/
+    - find ./go -type f -name "*.pb.go" | sed "s|//||" | xargs -I {} protoc-go-inject-tag -input={} -remove_tag_comment
+    - sed -i 's/@gotags:\s*binding:\\"required\\"\\n//g' `grep 'gotags' -rl ./openapiv2`
     - git add .
     - git status
     - |

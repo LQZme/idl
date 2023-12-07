@@ -381,12 +381,12 @@ type InfraredDataRequest struct {
 	EnvironParams []*EnvironParamRequest `protobuf:"bytes,8,rep,name=environParams,proto3" json:"environParams,omitempty"`
 	// @gotags: binding:"required"
 	// 设备sn号
-	Sn string `protobuf:"bytes,9,opt,name=sn,proto3" json:"sn,omitempty"`
+	Sn string `protobuf:"bytes,9,opt,name=sn,proto3" json:"sn,omitempty" binding:"required"`
 	// 检查id
 	CheckId string `protobuf:"bytes,10,opt,name=checkId,proto3" json:"checkId,omitempty"`
 	// @gotags: binding:"required"
 	// zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
-	TemperaturesRaw string `protobuf:"bytes,11,opt,name=temperaturesRaw,proto3" json:"temperaturesRaw,omitempty"`
+	TemperaturesRaw string `protobuf:"bytes,11,opt,name=temperaturesRaw,proto3" json:"temperaturesRaw,omitempty" binding:"required"`
 }
 
 func (x *InfraredDataRequest) Reset() {
