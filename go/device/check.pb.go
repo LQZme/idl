@@ -43,10 +43,12 @@ type ClinicCheckQueryDtoRequest struct {
 	StartTime *string `protobuf:"bytes,7,opt,name=startTime,proto3,oneof" json:"startTime,omitempty"`
 	// 结束时间  2023-09-11 19:33
 	EndTime *string `protobuf:"bytes,8,opt,name=endTime,proto3,oneof" json:"endTime,omitempty"`
-	// 当前页
-	Current int32 `protobuf:"varint,9,opt,name=current,proto3" json:"current,omitempty"`
-	// 每页显示条数
-	Size int32 `protobuf:"varint,10,opt,name=size,proto3" json:"size,omitempty"`
+	 
+	// 当前页  必填
+	Current int32 `protobuf:"varint,9,opt,name=current,proto3" json:"current,omitempty" binding:"required"`
+	 
+	// 每页显示条数  必填
+	Size int32 `protobuf:"varint,10,opt,name=size,proto3" json:"size,omitempty" binding:"required"`
 }
 
 func (x *ClinicCheckQueryDtoRequest) Reset() {
@@ -157,8 +159,9 @@ type DeviceCheckQueryDtoRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	// 设备sn号
-	Sn string `protobuf:"bytes,1,opt,name=sn,proto3" json:"sn,omitempty"`
+	 
+	// 设备sn号  必填
+	Sn string `protobuf:"bytes,1,opt,name=sn,proto3" json:"sn,omitempty" binding:"required"`
 	// 用户名
 	Username *string `protobuf:"bytes,2,opt,name=username,proto3,oneof" json:"username,omitempty"`
 	// 电话号
@@ -171,9 +174,10 @@ type DeviceCheckQueryDtoRequest struct {
 	StartTime *string `protobuf:"bytes,6,opt,name=startTime,proto3,oneof" json:"startTime,omitempty"`
 	// 结束时间  2023-09-11 19:33
 	EndTime *string `protobuf:"bytes,7,opt,name=endTime,proto3,oneof" json:"endTime,omitempty"`
-	// 当前页
-	Current int32 `protobuf:"varint,8,opt,name=current,proto3" json:"current,omitempty"`
-	// 每页显示条数
+	 
+	// 当前页  必填
+	Current int32 `protobuf:"varint,8,opt,name=current,proto3" json:"current,omitempty" binding:"required"`
+	// 每页显示条数  必填
 	Size int32 `protobuf:"varint,9,opt,name=size,proto3" json:"size,omitempty"`
 }
 
@@ -1043,8 +1047,9 @@ type CreateCheckRecordInsertDtoRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	// 设备sn号
-	Sn string `protobuf:"bytes,1,opt,name=sn,proto3" json:"sn,omitempty"`
+	 
+	// 设备sn号  必填
+	Sn string `protobuf:"bytes,1,opt,name=sn,proto3" json:"sn,omitempty" binding:"required"`
 	// 创建实体
 	CheckRecord *CheckRecord `protobuf:"bytes,2,opt,name=checkRecord,proto3" json:"checkRecord,omitempty"`
 }
@@ -1296,8 +1301,9 @@ type DeviceSnRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
+	 
 	// 设备sn号
-	Sn string `protobuf:"bytes,1,opt,name=sn,proto3" json:"sn,omitempty"`
+	Sn string `protobuf:"bytes,1,opt,name=sn,proto3" json:"sn,omitempty" binding:"required"`
 }
 
 func (x *DeviceSnRequest) Reset() {
@@ -1485,10 +1491,12 @@ type CheckIdStatusRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
+	 
 	// 检查id
-	CheckId string `protobuf:"bytes,1,opt,name=checkId,proto3" json:"checkId,omitempty"`
+	CheckId string `protobuf:"bytes,1,opt,name=checkId,proto3" json:"checkId,omitempty" binding:"required"`
+	 
 	// 检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
-	CheckStatus int64 `protobuf:"varint,2,opt,name=checkStatus,proto3" json:"checkStatus,omitempty"`
+	CheckStatus int64 `protobuf:"varint,2,opt,name=checkStatus,proto3" json:"checkStatus,omitempty" binding:"required"`
 }
 
 func (x *CheckIdStatusRequest) Reset() {

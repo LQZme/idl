@@ -232,7 +232,8 @@ public final class Check {
 
     /**
      * <pre>
-     * 当前页
+     * &#64;gotags: binding:"required"
+     * 当前页  必填
      * </pre>
      *
      * <code>int32 current = 9;</code>
@@ -242,7 +243,8 @@ public final class Check {
 
     /**
      * <pre>
-     * 每页显示条数
+     * &#64;gotags: binding:"required"
+     * 每页显示条数  必填
      * </pre>
      *
      * <code>int32 size = 10;</code>
@@ -708,7 +710,8 @@ public final class Check {
     private int current_ = 0;
     /**
      * <pre>
-     * 当前页
+     * &#64;gotags: binding:"required"
+     * 当前页  必填
      * </pre>
      *
      * <code>int32 current = 9;</code>
@@ -723,7 +726,8 @@ public final class Check {
     private int size_ = 0;
     /**
      * <pre>
-     * 每页显示条数
+     * &#64;gotags: binding:"required"
+     * 每页显示条数  必填
      * </pre>
      *
      * <code>int32 size = 10;</code>
@@ -2061,7 +2065,8 @@ public final class Check {
       private int current_ ;
       /**
        * <pre>
-       * 当前页
+       * &#64;gotags: binding:"required"
+       * 当前页  必填
        * </pre>
        *
        * <code>int32 current = 9;</code>
@@ -2073,7 +2078,8 @@ public final class Check {
       }
       /**
        * <pre>
-       * 当前页
+       * &#64;gotags: binding:"required"
+       * 当前页  必填
        * </pre>
        *
        * <code>int32 current = 9;</code>
@@ -2089,7 +2095,8 @@ public final class Check {
       }
       /**
        * <pre>
-       * 当前页
+       * &#64;gotags: binding:"required"
+       * 当前页  必填
        * </pre>
        *
        * <code>int32 current = 9;</code>
@@ -2105,7 +2112,8 @@ public final class Check {
       private int size_ ;
       /**
        * <pre>
-       * 每页显示条数
+       * &#64;gotags: binding:"required"
+       * 每页显示条数  必填
        * </pre>
        *
        * <code>int32 size = 10;</code>
@@ -2117,7 +2125,8 @@ public final class Check {
       }
       /**
        * <pre>
-       * 每页显示条数
+       * &#64;gotags: binding:"required"
+       * 每页显示条数  必填
        * </pre>
        *
        * <code>int32 size = 10;</code>
@@ -2133,7 +2142,8 @@ public final class Check {
       }
       /**
        * <pre>
-       * 每页显示条数
+       * &#64;gotags: binding:"required"
+       * 每页显示条数  必填
        * </pre>
        *
        * <code>int32 size = 10;</code>
@@ -2215,7 +2225,8 @@ public final class Check {
 
     /**
      * <pre>
-     *设备sn号
+     * &#64;gotags: binding:"required"
+     *设备sn号  必填
      * </pre>
      *
      * <code>string sn = 1;</code>
@@ -2224,7 +2235,8 @@ public final class Check {
     java.lang.String getSn();
     /**
      * <pre>
-     *设备sn号
+     * &#64;gotags: binding:"required"
+     *设备sn号  必填
      * </pre>
      *
      * <code>string sn = 1;</code>
@@ -2389,7 +2401,8 @@ public final class Check {
 
     /**
      * <pre>
-     * 当前页
+     * &#64;gotags: binding:"required"
+     * 当前页  必填
      * </pre>
      *
      * <code>int32 current = 8;</code>
@@ -2399,7 +2412,7 @@ public final class Check {
 
     /**
      * <pre>
-     * 每页显示条数
+     * 每页显示条数  必填
      * </pre>
      *
      * <code>int32 size = 9;</code>
@@ -2457,7 +2470,8 @@ public final class Check {
     private volatile java.lang.Object sn_ = "";
     /**
      * <pre>
-     *设备sn号
+     * &#64;gotags: binding:"required"
+     *设备sn号  必填
      * </pre>
      *
      * <code>string sn = 1;</code>
@@ -2478,7 +2492,8 @@ public final class Check {
     }
     /**
      * <pre>
-     *设备sn号
+     * &#64;gotags: binding:"required"
+     *设备sn号  必填
      * </pre>
      *
      * <code>string sn = 1;</code>
@@ -2793,7 +2808,8 @@ public final class Check {
     private int current_ = 0;
     /**
      * <pre>
-     * 当前页
+     * &#64;gotags: binding:"required"
+     * 当前页  必填
      * </pre>
      *
      * <code>int32 current = 8;</code>
@@ -2808,7 +2824,7 @@ public final class Check {
     private int size_ = 0;
     /**
      * <pre>
-     * 每页显示条数
+     * 每页显示条数  必填
      * </pre>
      *
      * <code>int32 size = 9;</code>
@@ -3380,7 +3396,8 @@ public final class Check {
       private java.lang.Object sn_ = "";
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -3400,7 +3417,8 @@ public final class Check {
       }
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -3421,7 +3439,8 @@ public final class Check {
       }
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -3438,7 +3457,8 @@ public final class Check {
       }
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -3452,7 +3472,8 @@ public final class Check {
       }
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -3996,7 +4017,8 @@ public final class Check {
       private int current_ ;
       /**
        * <pre>
-       * 当前页
+       * &#64;gotags: binding:"required"
+       * 当前页  必填
        * </pre>
        *
        * <code>int32 current = 8;</code>
@@ -4008,7 +4030,8 @@ public final class Check {
       }
       /**
        * <pre>
-       * 当前页
+       * &#64;gotags: binding:"required"
+       * 当前页  必填
        * </pre>
        *
        * <code>int32 current = 8;</code>
@@ -4024,7 +4047,8 @@ public final class Check {
       }
       /**
        * <pre>
-       * 当前页
+       * &#64;gotags: binding:"required"
+       * 当前页  必填
        * </pre>
        *
        * <code>int32 current = 8;</code>
@@ -4040,7 +4064,7 @@ public final class Check {
       private int size_ ;
       /**
        * <pre>
-       * 每页显示条数
+       * 每页显示条数  必填
        * </pre>
        *
        * <code>int32 size = 9;</code>
@@ -4052,7 +4076,7 @@ public final class Check {
       }
       /**
        * <pre>
-       * 每页显示条数
+       * 每页显示条数  必填
        * </pre>
        *
        * <code>int32 size = 9;</code>
@@ -4068,7 +4092,7 @@ public final class Check {
       }
       /**
        * <pre>
-       * 每页显示条数
+       * 每页显示条数  必填
        * </pre>
        *
        * <code>int32 size = 9;</code>
@@ -17984,7 +18008,8 @@ public final class Check {
 
     /**
      * <pre>
-     *设备sn号
+     * &#64;gotags: binding:"required"
+     *设备sn号  必填
      * </pre>
      *
      * <code>string sn = 1;</code>
@@ -17993,7 +18018,8 @@ public final class Check {
     java.lang.String getSn();
     /**
      * <pre>
-     *设备sn号
+     * &#64;gotags: binding:"required"
+     *设备sn号  必填
      * </pre>
      *
      * <code>string sn = 1;</code>
@@ -18074,7 +18100,8 @@ public final class Check {
     private volatile java.lang.Object sn_ = "";
     /**
      * <pre>
-     *设备sn号
+     * &#64;gotags: binding:"required"
+     *设备sn号  必填
      * </pre>
      *
      * <code>string sn = 1;</code>
@@ -18095,7 +18122,8 @@ public final class Check {
     }
     /**
      * <pre>
-     *设备sn号
+     * &#64;gotags: binding:"required"
+     *设备sn号  必填
      * </pre>
      *
      * <code>string sn = 1;</code>
@@ -18523,7 +18551,8 @@ public final class Check {
       private java.lang.Object sn_ = "";
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -18543,7 +18572,8 @@ public final class Check {
       }
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -18564,7 +18594,8 @@ public final class Check {
       }
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -18581,7 +18612,8 @@ public final class Check {
       }
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -18595,7 +18627,8 @@ public final class Check {
       }
       /**
        * <pre>
-       *设备sn号
+       * &#64;gotags: binding:"required"
+       *设备sn号  必填
        * </pre>
        *
        * <code>string sn = 1;</code>
@@ -21796,6 +21829,7 @@ public final class Check {
 
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * 设备sn号
      * </pre>
      *
@@ -21805,6 +21839,7 @@ public final class Check {
     java.lang.String getSn();
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * 设备sn号
      * </pre>
      *
@@ -21855,6 +21890,7 @@ public final class Check {
     private volatile java.lang.Object sn_ = "";
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * 设备sn号
      * </pre>
      *
@@ -21876,6 +21912,7 @@ public final class Check {
     }
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      * 设备sn号
      * </pre>
      *
@@ -22226,6 +22263,7 @@ public final class Check {
       private java.lang.Object sn_ = "";
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 设备sn号
        * </pre>
        *
@@ -22246,6 +22284,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 设备sn号
        * </pre>
        *
@@ -22267,6 +22306,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 设备sn号
        * </pre>
        *
@@ -22284,6 +22324,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 设备sn号
        * </pre>
        *
@@ -22298,6 +22339,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        * 设备sn号
        * </pre>
        *
@@ -24603,6 +24645,7 @@ public final class Check {
 
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *检查id
      * </pre>
      *
@@ -24612,6 +24655,7 @@ public final class Check {
     java.lang.String getCheckId();
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *检查id
      * </pre>
      *
@@ -24623,6 +24667,7 @@ public final class Check {
 
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
@@ -24672,6 +24717,7 @@ public final class Check {
     private volatile java.lang.Object checkId_ = "";
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *检查id
      * </pre>
      *
@@ -24693,6 +24739,7 @@ public final class Check {
     }
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *检查id
      * </pre>
      *
@@ -24718,6 +24765,7 @@ public final class Check {
     private long checkStatus_ = 0L;
     /**
      * <pre>
+     * &#64;gotags: binding:"required"
      *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
      * </pre>
      *
@@ -25082,6 +25130,7 @@ public final class Check {
       private java.lang.Object checkId_ = "";
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *检查id
        * </pre>
        *
@@ -25102,6 +25151,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *检查id
        * </pre>
        *
@@ -25123,6 +25173,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *检查id
        * </pre>
        *
@@ -25140,6 +25191,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *检查id
        * </pre>
        *
@@ -25154,6 +25206,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *检查id
        * </pre>
        *
@@ -25174,6 +25227,7 @@ public final class Check {
       private long checkStatus_ ;
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
@@ -25186,6 +25240,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *
@@ -25202,6 +25257,7 @@ public final class Check {
       }
       /**
        * <pre>
+       * &#64;gotags: binding:"required"
        *检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
        * </pre>
        *

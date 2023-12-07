@@ -578,12 +578,12 @@
         "current": {
           "type": "integer",
           "format": "int32",
-          "title": "当前页"
+          "title": "当前页  必填"
         },
         "size": {
           "type": "integer",
           "format": "int32",
-          "title": "每页显示条数"
+          "title": "每页显示条数  必填"
         }
       },
       "title": "素问前台红外舌面检查请求参数"
@@ -593,7 +593,7 @@
       "properties": {
         "sn": {
           "type": "string",
-          "title": "设备sn号"
+          "title": "设备sn号  必填"
         },
         "checkRecord": {
           "$ref": "#/definitions/deviceCheckRecord",
@@ -616,7 +616,7 @@
       "properties": {
         "sn": {
           "type": "string",
-          "title": "设备sn号"
+          "title": "设备sn号  必填"
         },
         "username": {
           "type": "string",
@@ -647,12 +647,12 @@
         "current": {
           "type": "integer",
           "format": "int32",
-          "title": "当前页"
+          "title": "当前页  必填"
         },
         "size": {
           "type": "integer",
           "format": "int32",
-          "title": "每页显示条数"
+          "title": "每页显示条数  必填"
         }
       },
       "title": "设备端红外舌面检查请求参数"
