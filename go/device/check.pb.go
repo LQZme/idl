@@ -356,9 +356,8 @@ type InfraredDataRequest struct {
 
 	// 消息id，不能为空
 	MsgId *string `protobuf:"bytes,1,opt,name=msgId,proto3,oneof" json:"msgId,omitempty"`
-	 
 	// 图像温度数组不能为空,List<int64>
-	Temperatures []int32 `protobuf:"varint,2,rep,packed,name=temperatures,proto3" json:"temperatures,omitempty" binding:"required"`
+	Temperatures []int32 `protobuf:"varint,2,rep,packed,name=temperatures,proto3" json:"temperatures,omitempty"`
 	 
 	// 温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100
 	TemperatureCoefficient int32 `protobuf:"varint,3,opt,name=temperatureCoefficient,proto3" json:"temperatureCoefficient,omitempty" binding:"required"`
@@ -380,9 +379,8 @@ type InfraredDataRequest struct {
 	Sn string `protobuf:"bytes,9,opt,name=sn,proto3" json:"sn,omitempty" binding:"required"`
 	// 检查id
 	CheckId string `protobuf:"bytes,10,opt,name=checkId,proto3" json:"checkId,omitempty"`
-	 
 	// zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
-	TemperaturesRaw string `protobuf:"bytes,11,opt,name=temperaturesRaw,proto3" json:"temperaturesRaw,omitempty" binding:"required"`
+	TemperaturesRaw string `protobuf:"bytes,11,opt,name=temperaturesRaw,proto3" json:"temperaturesRaw,omitempty"`
 }
 
 func (x *InfraredDataRequest) Reset() {
