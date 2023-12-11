@@ -5384,7 +5384,6 @@ public final class Check {
 
     /**
      * <pre>
-     * &#64;gotags: binding:"required"
      * 图像温度数组不能为空,List&lt;int64&gt;
      * </pre>
      *
@@ -5394,7 +5393,6 @@ public final class Check {
     java.util.List<java.lang.Integer> getTemperaturesList();
     /**
      * <pre>
-     * &#64;gotags: binding:"required"
      * 图像温度数组不能为空,List&lt;int64&gt;
      * </pre>
      *
@@ -5404,7 +5402,6 @@ public final class Check {
     int getTemperaturesCount();
     /**
      * <pre>
-     * &#64;gotags: binding:"required"
      * 图像温度数组不能为空,List&lt;int64&gt;
      * </pre>
      *
@@ -5586,7 +5583,6 @@ public final class Check {
 
     /**
      * <pre>
-     * &#64;gotags: binding:"required"
      * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
      * </pre>
      *
@@ -5596,7 +5592,6 @@ public final class Check {
     java.lang.String getTemperaturesRaw();
     /**
      * <pre>
-     * &#64;gotags: binding:"required"
      * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
      * </pre>
      *
@@ -5718,7 +5713,6 @@ public final class Check {
     private com.google.protobuf.Internal.IntList temperatures_;
     /**
      * <pre>
-     * &#64;gotags: binding:"required"
      * 图像温度数组不能为空,List&lt;int64&gt;
      * </pre>
      *
@@ -5732,7 +5726,6 @@ public final class Check {
     }
     /**
      * <pre>
-     * &#64;gotags: binding:"required"
      * 图像温度数组不能为空,List&lt;int64&gt;
      * </pre>
      *
@@ -5744,7 +5737,6 @@ public final class Check {
     }
     /**
      * <pre>
-     * &#64;gotags: binding:"required"
      * 图像温度数组不能为空,List&lt;int64&gt;
      * </pre>
      *
@@ -6075,7 +6067,6 @@ public final class Check {
     private volatile java.lang.Object temperaturesRaw_ = "";
     /**
      * <pre>
-     * &#64;gotags: binding:"required"
      * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
      * </pre>
      *
@@ -6097,7 +6088,6 @@ public final class Check {
     }
     /**
      * <pre>
-     * &#64;gotags: binding:"required"
      * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
      * </pre>
      *
@@ -6896,7 +6886,6 @@ public final class Check {
       }
       /**
        * <pre>
-       * &#64;gotags: binding:"required"
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
@@ -6910,7 +6899,6 @@ public final class Check {
       }
       /**
        * <pre>
-       * &#64;gotags: binding:"required"
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
@@ -6922,7 +6910,6 @@ public final class Check {
       }
       /**
        * <pre>
-       * &#64;gotags: binding:"required"
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
@@ -6935,7 +6922,6 @@ public final class Check {
       }
       /**
        * <pre>
-       * &#64;gotags: binding:"required"
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
@@ -6954,7 +6940,6 @@ public final class Check {
       }
       /**
        * <pre>
-       * &#64;gotags: binding:"required"
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
@@ -6971,7 +6956,6 @@ public final class Check {
       }
       /**
        * <pre>
-       * &#64;gotags: binding:"required"
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
@@ -6989,7 +6973,6 @@ public final class Check {
       }
       /**
        * <pre>
-       * &#64;gotags: binding:"required"
        * 图像温度数组不能为空,List&lt;int64&gt;
        * </pre>
        *
@@ -7848,7 +7831,6 @@ public final class Check {
       private java.lang.Object temperaturesRaw_ = "";
       /**
        * <pre>
-       * &#64;gotags: binding:"required"
        * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
        * </pre>
        *
@@ -7869,7 +7851,6 @@ public final class Check {
       }
       /**
        * <pre>
-       * &#64;gotags: binding:"required"
        * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
        * </pre>
        *
@@ -7891,7 +7872,6 @@ public final class Check {
       }
       /**
        * <pre>
-       * &#64;gotags: binding:"required"
        * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
        * </pre>
        *
@@ -7909,7 +7889,6 @@ public final class Check {
       }
       /**
        * <pre>
-       * &#64;gotags: binding:"required"
        * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
        * </pre>
        *
@@ -7924,7 +7903,6 @@ public final class Check {
       }
       /**
        * <pre>
-       * &#64;gotags: binding:"required"
        * zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
        * </pre>
        *

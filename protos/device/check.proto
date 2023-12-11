@@ -143,7 +143,6 @@ message CheckInfoListVoPageResponse {
 message InfraredDataRequest {
     // 消息id，不能为空
     optional string msgId = 1;
-    // @gotags: binding:"required"
     // 图像温度数组不能为空,List<int64>
     repeated int32 temperatures = 2;
     // @gotags: binding:"required"
@@ -167,7 +166,6 @@ message InfraredDataRequest {
     string sn = 9;
     //检查id
     string checkId = 10;
-    // @gotags: binding:"required"
     // zip且base64编码之后的温度数组，结构为{"temp_array":[[]]}json字符串
     string temperaturesRaw = 11;
 }
