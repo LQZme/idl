@@ -253,6 +253,39 @@
 				]
 			}
 		},
+		"/device-manage/delete": {
+			"post": {
+				"operationId": "DeviceService_DeleteDevice",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceDeleteDeviceRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceDeleteDeviceResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除设备",
+				"tags": [
+					"DeviceService"
+				]
+			}
+		},
 		"/device-manage/device-all-info": {
 			"post": {
 				"operationId": "DeviceService_QueryDeviceAllInfoBySn",
@@ -8512,6 +8545,24 @@
 			"properties": {
 				"flag": {
 					"title": "操作成功与否",
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"deviceDeleteDeviceRequest": {
+			"properties": {
+				"sn": {
+					"title": "设备编码",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceDeleteDeviceResponse": {
+			"properties": {
+				"flag": {
+					"title": "true 删除成功 false 删除失败",
 					"type": "boolean"
 				}
 			},

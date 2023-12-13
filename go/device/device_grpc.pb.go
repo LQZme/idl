@@ -50,6 +50,8 @@ type DeviceServiceClient interface {
 	CreateDevice(ctx context.Context, in *CreateDeviceRequest, opts ...grpc.CallOption) (*CreateDeviceFlagResponse, error)
 	// 批量创建设备
 	BatchCreateDevice(ctx context.Context, in *BatchCreateDeviceRequest, opts ...grpc.CallOption) (*BatchCreateDeviceFlagResponse, error)
+	// 删除设备
+	DeleteDevice(ctx context.Context, in *DeleteDeviceRequest, opts ...grpc.CallOption) (*DeleteDeviceResponse, error)
 }
 
 type deviceServiceClient struct {
@@ -186,6 +188,15 @@ func (c *deviceServiceClient) BatchCreateDevice(ctx context.Context, in *BatchCr
 	return out, nil
 }
 
+func (c *deviceServiceClient) DeleteDevice(ctx context.Context, in *DeleteDeviceRequest, opts ...grpc.CallOption) (*DeleteDeviceResponse, error) {
+	out := new(DeleteDeviceResponse)
+	err := c.cc.Invoke(ctx, "/device.DeviceService/DeleteDevice", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // DeviceServiceServer is the server API for DeviceService service.
 // All implementations must embed UnimplementedDeviceServiceServer
 // for forward compatibility
@@ -218,6 +229,8 @@ type DeviceServiceServer interface {
 	CreateDevice(context.Context, *CreateDeviceRequest) (*CreateDeviceFlagResponse, error)
 	// 批量创建设备
 	BatchCreateDevice(context.Context, *BatchCreateDeviceRequest) (*BatchCreateDeviceFlagResponse, error)
+	// 删除设备
+	DeleteDevice(context.Context, *DeleteDeviceRequest) (*DeleteDeviceResponse, error)
 	mustEmbedUnimplementedDeviceServiceServer()
 }
 
@@ -266,6 +279,9 @@ func (UnimplementedDeviceServiceServer) CreateDevice(context.Context, *CreateDev
 }
 func (UnimplementedDeviceServiceServer) BatchCreateDevice(context.Context, *BatchCreateDeviceRequest) (*BatchCreateDeviceFlagResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method BatchCreateDevice not implemented")
+}
+func (UnimplementedDeviceServiceServer) DeleteDevice(context.Context, *DeleteDeviceRequest) (*DeleteDeviceResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method DeleteDevice not implemented")
 }
 func (UnimplementedDeviceServiceServer) mustEmbedUnimplementedDeviceServiceServer() {}
 
@@ -532,6 +548,24 @@ func _DeviceService_BatchCreateDevice_Handler(srv interface{}, ctx context.Conte
 	return interceptor(ctx, in, info, handler)
 }
 
+func _DeviceService_DeleteDevice_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(DeleteDeviceRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DeviceServiceServer).DeleteDevice(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.DeviceService/DeleteDevice",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DeviceServiceServer).DeleteDevice(ctx, req.(*DeleteDeviceRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // DeviceService_ServiceDesc is the grpc.ServiceDesc for DeviceService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -594,6 +628,10 @@ var DeviceService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "BatchCreateDevice",
 			Handler:    _DeviceService_BatchCreateDevice_Handler,
+		},
+		{
+			MethodName: "DeleteDevice",
+			Handler:    _DeviceService_DeleteDevice_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
