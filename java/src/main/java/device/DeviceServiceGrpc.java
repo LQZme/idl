@@ -452,6 +452,37 @@ public final class DeviceServiceGrpc {
     return getBatchCreateDeviceMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<device.Device.DeleteDeviceRequest,
+      device.Device.DeleteDeviceResponse> getDeleteDeviceMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "DeleteDevice",
+      requestType = device.Device.DeleteDeviceRequest.class,
+      responseType = device.Device.DeleteDeviceResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Device.DeleteDeviceRequest,
+      device.Device.DeleteDeviceResponse> getDeleteDeviceMethod() {
+    io.grpc.MethodDescriptor<device.Device.DeleteDeviceRequest, device.Device.DeleteDeviceResponse> getDeleteDeviceMethod;
+    if ((getDeleteDeviceMethod = DeviceServiceGrpc.getDeleteDeviceMethod) == null) {
+      synchronized (DeviceServiceGrpc.class) {
+        if ((getDeleteDeviceMethod = DeviceServiceGrpc.getDeleteDeviceMethod) == null) {
+          DeviceServiceGrpc.getDeleteDeviceMethod = getDeleteDeviceMethod =
+              io.grpc.MethodDescriptor.<device.Device.DeleteDeviceRequest, device.Device.DeleteDeviceResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "DeleteDevice"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.DeleteDeviceRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.DeleteDeviceResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DeviceServiceMethodDescriptorSupplier("DeleteDevice"))
+              .build();
+        }
+      }
+    }
+    return getDeleteDeviceMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -643,6 +674,16 @@ public final class DeviceServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getBatchCreateDeviceMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 删除设备
+     * </pre>
+     */
+    public void deleteDevice(device.Device.DeleteDeviceRequest request,
+        io.grpc.stub.StreamObserver<device.Device.DeleteDeviceResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeleteDeviceMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -743,6 +784,13 @@ public final class DeviceServiceGrpc {
                 device.Device.BatchCreateDeviceRequest,
                 device.Device.BatchCreateDeviceFlagResponse>(
                   this, METHODID_BATCH_CREATE_DEVICE)))
+          .addMethod(
+            getDeleteDeviceMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Device.DeleteDeviceRequest,
+                device.Device.DeleteDeviceResponse>(
+                  this, METHODID_DELETE_DEVICE)))
           .build();
     }
   }
@@ -917,6 +965,17 @@ public final class DeviceServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getBatchCreateDeviceMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 删除设备
+     * </pre>
+     */
+    public void deleteDevice(device.Device.DeleteDeviceRequest request,
+        io.grpc.stub.StreamObserver<device.Device.DeleteDeviceResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getDeleteDeviceMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -1074,6 +1133,16 @@ public final class DeviceServiceGrpc {
     public device.Device.BatchCreateDeviceFlagResponse batchCreateDevice(device.Device.BatchCreateDeviceRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getBatchCreateDeviceMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 删除设备
+     * </pre>
+     */
+    public device.Device.DeleteDeviceResponse deleteDevice(device.Device.DeleteDeviceRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getDeleteDeviceMethod(), getCallOptions(), request);
     }
   }
 
@@ -1247,6 +1316,17 @@ public final class DeviceServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getBatchCreateDeviceMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 删除设备
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Device.DeleteDeviceResponse> deleteDevice(
+        device.Device.DeleteDeviceRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getDeleteDeviceMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_QUERY_DEVICE_LIST = 0;
@@ -1263,6 +1343,7 @@ public final class DeviceServiceGrpc {
   private static final int METHODID_UNBIND = 11;
   private static final int METHODID_CREATE_DEVICE = 12;
   private static final int METHODID_BATCH_CREATE_DEVICE = 13;
+  private static final int METHODID_DELETE_DEVICE = 14;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1336,6 +1417,10 @@ public final class DeviceServiceGrpc {
         case METHODID_BATCH_CREATE_DEVICE:
           serviceImpl.batchCreateDevice((device.Device.BatchCreateDeviceRequest) request,
               (io.grpc.stub.StreamObserver<device.Device.BatchCreateDeviceFlagResponse>) responseObserver);
+          break;
+        case METHODID_DELETE_DEVICE:
+          serviceImpl.deleteDevice((device.Device.DeleteDeviceRequest) request,
+              (io.grpc.stub.StreamObserver<device.Device.DeleteDeviceResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -1412,6 +1497,7 @@ public final class DeviceServiceGrpc {
               .addMethod(getUnbindMethod())
               .addMethod(getCreateDeviceMethod())
               .addMethod(getBatchCreateDeviceMethod())
+              .addMethod(getDeleteDeviceMethod())
               .build();
         }
       }

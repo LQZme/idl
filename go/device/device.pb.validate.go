@@ -35,6 +35,214 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on DeleteDeviceRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *DeleteDeviceRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on DeleteDeviceRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// DeleteDeviceRequestMultiError, or nil if none found.
+func (m *DeleteDeviceRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *DeleteDeviceRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Sn
+
+	if len(errors) > 0 {
+		return DeleteDeviceRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// DeleteDeviceRequestMultiError is an error wrapping multiple validation
+// errors returned by DeleteDeviceRequest.ValidateAll() if the designated
+// constraints aren't met.
+type DeleteDeviceRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m DeleteDeviceRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m DeleteDeviceRequestMultiError) AllErrors() []error { return m }
+
+// DeleteDeviceRequestValidationError is the validation error returned by
+// DeleteDeviceRequest.Validate if the designated constraints aren't met.
+type DeleteDeviceRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e DeleteDeviceRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e DeleteDeviceRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e DeleteDeviceRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e DeleteDeviceRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e DeleteDeviceRequestValidationError) ErrorName() string {
+	return "DeleteDeviceRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e DeleteDeviceRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sDeleteDeviceRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = DeleteDeviceRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = DeleteDeviceRequestValidationError{}
+
+// Validate checks the field values on DeleteDeviceResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *DeleteDeviceResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on DeleteDeviceResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// DeleteDeviceResponseMultiError, or nil if none found.
+func (m *DeleteDeviceResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *DeleteDeviceResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Flag
+
+	if len(errors) > 0 {
+		return DeleteDeviceResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// DeleteDeviceResponseMultiError is an error wrapping multiple validation
+// errors returned by DeleteDeviceResponse.ValidateAll() if the designated
+// constraints aren't met.
+type DeleteDeviceResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m DeleteDeviceResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m DeleteDeviceResponseMultiError) AllErrors() []error { return m }
+
+// DeleteDeviceResponseValidationError is the validation error returned by
+// DeleteDeviceResponse.Validate if the designated constraints aren't met.
+type DeleteDeviceResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e DeleteDeviceResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e DeleteDeviceResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e DeleteDeviceResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e DeleteDeviceResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e DeleteDeviceResponseValidationError) ErrorName() string {
+	return "DeleteDeviceResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e DeleteDeviceResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sDeleteDeviceResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = DeleteDeviceResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = DeleteDeviceResponseValidationError{}
+
 // Validate checks the field values on BatchCreateDeviceFlagResponse with the
 // rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.

@@ -118,6 +118,24 @@ service DeviceService {
     };
   }
 
+  // 删除设备
+  rpc DeleteDevice(DeleteDeviceRequest) returns (DeleteDeviceResponse) {
+    option (google.api.http) = {
+      post: "/device-manage/delete"
+      body: "*"
+    };
+  }
+
+}
+
+message DeleteDeviceRequest{
+  // 设备编码
+  string sn = 1;
+}
+
+message DeleteDeviceResponse {
+  // true 删除成功 false 删除失败
+  bool flag = 1;
 }
 
 message BatchCreateDeviceFlagResponse{
