@@ -34,8 +34,6 @@ type DeviceServiceClient interface {
 	QueryDeviceLog(ctx context.Context, in *DeviceLogQueryDtoRequest, opts ...grpc.CallOption) (*DeviceLogVoPageResponse, error)
 	// 设备停用
 	DeactivateDevice(ctx context.Context, in *DeactivateDeviceRequest, opts ...grpc.CallOption) (*DeactivateDeviceResponse, error)
-	// 获取机构列表
-	QueryClinicList(ctx context.Context, in *ClinicListRequest, opts ...grpc.CallOption) (*ClinicListResponse, error)
 	// 获取未绑定的设备列表
 	QueryUnboundDeviceList(ctx context.Context, in *UnboundDeviceListRequest, opts ...grpc.CallOption) (*UnboundDeviceListResponse, error)
 	// 绑定并激活设备
@@ -110,15 +108,6 @@ func (c *deviceServiceClient) QueryDeviceLog(ctx context.Context, in *DeviceLogQ
 func (c *deviceServiceClient) DeactivateDevice(ctx context.Context, in *DeactivateDeviceRequest, opts ...grpc.CallOption) (*DeactivateDeviceResponse, error) {
 	out := new(DeactivateDeviceResponse)
 	err := c.cc.Invoke(ctx, "/device.DeviceService/DeactivateDevice", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *deviceServiceClient) QueryClinicList(ctx context.Context, in *ClinicListRequest, opts ...grpc.CallOption) (*ClinicListResponse, error) {
-	out := new(ClinicListResponse)
-	err := c.cc.Invoke(ctx, "/device.DeviceService/QueryClinicList", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -213,8 +202,6 @@ type DeviceServiceServer interface {
 	QueryDeviceLog(context.Context, *DeviceLogQueryDtoRequest) (*DeviceLogVoPageResponse, error)
 	// 设备停用
 	DeactivateDevice(context.Context, *DeactivateDeviceRequest) (*DeactivateDeviceResponse, error)
-	// 获取机构列表
-	QueryClinicList(context.Context, *ClinicListRequest) (*ClinicListResponse, error)
 	// 获取未绑定的设备列表
 	QueryUnboundDeviceList(context.Context, *UnboundDeviceListRequest) (*UnboundDeviceListResponse, error)
 	// 绑定并激活设备
@@ -255,9 +242,6 @@ func (UnimplementedDeviceServiceServer) QueryDeviceLog(context.Context, *DeviceL
 }
 func (UnimplementedDeviceServiceServer) DeactivateDevice(context.Context, *DeactivateDeviceRequest) (*DeactivateDeviceResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method DeactivateDevice not implemented")
-}
-func (UnimplementedDeviceServiceServer) QueryClinicList(context.Context, *ClinicListRequest) (*ClinicListResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method QueryClinicList not implemented")
 }
 func (UnimplementedDeviceServiceServer) QueryUnboundDeviceList(context.Context, *UnboundDeviceListRequest) (*UnboundDeviceListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryUnboundDeviceList not implemented")
@@ -400,24 +384,6 @@ func _DeviceService_DeactivateDevice_Handler(srv interface{}, ctx context.Contex
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(DeviceServiceServer).DeactivateDevice(ctx, req.(*DeactivateDeviceRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _DeviceService_QueryClinicList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ClinicListRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(DeviceServiceServer).QueryClinicList(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/device.DeviceService/QueryClinicList",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(DeviceServiceServer).QueryClinicList(ctx, req.(*ClinicListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -596,10 +562,6 @@ var DeviceService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "DeactivateDevice",
 			Handler:    _DeviceService_DeactivateDevice_Handler,
-		},
-		{
-			MethodName: "QueryClinicList",
-			Handler:    _DeviceService_QueryClinicList_Handler,
 		},
 		{
 			MethodName: "QueryUnboundDeviceList",
