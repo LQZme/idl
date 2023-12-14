@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+package hera.hera_device;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/hera/device";
+option java_package = "device";
+option java_outer_classname = "Device";
+import "google/api/annotations.proto";
+import "google/protobuf/wrappers.proto";
+import "device/device.proto";
+
+// 设备管理
+service DeviceService {
+  // 创建单个设备
+  rpc CreateDevice(device.CreateDeviceRequest) returns (device.CreateDeviceFlagResponse){
+    option (google.api.http) = {
+      post: "/device-manage/create"
+      body: "*"
+    };
+  }
+  // 批量创建设备
+  rpc BatchCreateDevice(device.BatchCreateDeviceRequest) returns (device.BatchCreateDeviceFlagResponse){
+    option (google.api.http) = {
+      post: "/device-manage/batch-create"
+      body: "*"
+    };
+  }
+}
