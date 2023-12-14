@@ -204,37 +204,6 @@ public final class DeviceServiceGrpc {
     return getDeactivateDeviceMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<device.Device.ClinicListRequest,
-      device.Device.ClinicListResponse> getQueryClinicListMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "QueryClinicList",
-      requestType = device.Device.ClinicListRequest.class,
-      responseType = device.Device.ClinicListResponse.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<device.Device.ClinicListRequest,
-      device.Device.ClinicListResponse> getQueryClinicListMethod() {
-    io.grpc.MethodDescriptor<device.Device.ClinicListRequest, device.Device.ClinicListResponse> getQueryClinicListMethod;
-    if ((getQueryClinicListMethod = DeviceServiceGrpc.getQueryClinicListMethod) == null) {
-      synchronized (DeviceServiceGrpc.class) {
-        if ((getQueryClinicListMethod = DeviceServiceGrpc.getQueryClinicListMethod) == null) {
-          DeviceServiceGrpc.getQueryClinicListMethod = getQueryClinicListMethod =
-              io.grpc.MethodDescriptor.<device.Device.ClinicListRequest, device.Device.ClinicListResponse>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryClinicList"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  device.Device.ClinicListRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  device.Device.ClinicListResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new DeviceServiceMethodDescriptorSupplier("QueryClinicList"))
-              .build();
-        }
-      }
-    }
-    return getQueryClinicListMethod;
-  }
-
   private static volatile io.grpc.MethodDescriptor<device.Device.UnboundDeviceListRequest,
       device.Device.UnboundDeviceListResponse> getQueryUnboundDeviceListMethod;
 
@@ -596,16 +565,6 @@ public final class DeviceServiceGrpc {
 
     /**
      * <pre>
-     * 获取机构列表
-     * </pre>
-     */
-    public void queryClinicList(device.Device.ClinicListRequest request,
-        io.grpc.stub.StreamObserver<device.Device.ClinicListResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryClinicListMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
      * 获取未绑定的设备列表
      * </pre>
      */
@@ -728,13 +687,6 @@ public final class DeviceServiceGrpc {
                 device.Device.DeactivateDeviceRequest,
                 device.Device.DeactivateDeviceResponse>(
                   this, METHODID_DEACTIVATE_DEVICE)))
-          .addMethod(
-            getQueryClinicListMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                device.Device.ClinicListRequest,
-                device.Device.ClinicListResponse>(
-                  this, METHODID_QUERY_CLINIC_LIST)))
           .addMethod(
             getQueryUnboundDeviceListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -876,17 +828,6 @@ public final class DeviceServiceGrpc {
         io.grpc.stub.StreamObserver<device.Device.DeactivateDeviceResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getDeactivateDeviceMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     * <pre>
-     * 获取机构列表
-     * </pre>
-     */
-    public void queryClinicList(device.Device.ClinicListRequest request,
-        io.grpc.stub.StreamObserver<device.Device.ClinicListResponse> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getQueryClinicListMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -1057,16 +998,6 @@ public final class DeviceServiceGrpc {
 
     /**
      * <pre>
-     * 获取机构列表
-     * </pre>
-     */
-    public device.Device.ClinicListResponse queryClinicList(device.Device.ClinicListRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getQueryClinicListMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
      * 获取未绑定的设备列表
      * </pre>
      */
@@ -1231,17 +1162,6 @@ public final class DeviceServiceGrpc {
 
     /**
      * <pre>
-     * 获取机构列表
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<device.Device.ClinicListResponse> queryClinicList(
-        device.Device.ClinicListRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getQueryClinicListMethod(), getCallOptions()), request);
-    }
-
-    /**
-     * <pre>
      * 获取未绑定的设备列表
      * </pre>
      */
@@ -1335,15 +1255,14 @@ public final class DeviceServiceGrpc {
   private static final int METHODID_QUERY_SERVICE_NUM_BY_TIME_RANGE = 3;
   private static final int METHODID_QUERY_DEVICE_LOG = 4;
   private static final int METHODID_DEACTIVATE_DEVICE = 5;
-  private static final int METHODID_QUERY_CLINIC_LIST = 6;
-  private static final int METHODID_QUERY_UNBOUND_DEVICE_LIST = 7;
-  private static final int METHODID_BIND_DEVICE = 8;
-  private static final int METHODID_HEARTBEAT = 9;
-  private static final int METHODID_QUERY_DEVICE_ALL_INFO_BY_SN = 10;
-  private static final int METHODID_UNBIND = 11;
-  private static final int METHODID_CREATE_DEVICE = 12;
-  private static final int METHODID_BATCH_CREATE_DEVICE = 13;
-  private static final int METHODID_DELETE_DEVICE = 14;
+  private static final int METHODID_QUERY_UNBOUND_DEVICE_LIST = 6;
+  private static final int METHODID_BIND_DEVICE = 7;
+  private static final int METHODID_HEARTBEAT = 8;
+  private static final int METHODID_QUERY_DEVICE_ALL_INFO_BY_SN = 9;
+  private static final int METHODID_UNBIND = 10;
+  private static final int METHODID_CREATE_DEVICE = 11;
+  private static final int METHODID_BATCH_CREATE_DEVICE = 12;
+  private static final int METHODID_DELETE_DEVICE = 13;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1385,10 +1304,6 @@ public final class DeviceServiceGrpc {
         case METHODID_DEACTIVATE_DEVICE:
           serviceImpl.deactivateDevice((device.Device.DeactivateDeviceRequest) request,
               (io.grpc.stub.StreamObserver<device.Device.DeactivateDeviceResponse>) responseObserver);
-          break;
-        case METHODID_QUERY_CLINIC_LIST:
-          serviceImpl.queryClinicList((device.Device.ClinicListRequest) request,
-              (io.grpc.stub.StreamObserver<device.Device.ClinicListResponse>) responseObserver);
           break;
         case METHODID_QUERY_UNBOUND_DEVICE_LIST:
           serviceImpl.queryUnboundDeviceList((device.Device.UnboundDeviceListRequest) request,
@@ -1489,7 +1404,6 @@ public final class DeviceServiceGrpc {
               .addMethod(getQueryServiceNumByTimeRangeMethod())
               .addMethod(getQueryDeviceLogMethod())
               .addMethod(getDeactivateDeviceMethod())
-              .addMethod(getQueryClinicListMethod())
               .addMethod(getQueryUnboundDeviceListMethod())
               .addMethod(getBindDeviceMethod())
               .addMethod(getHeartbeatMethod())

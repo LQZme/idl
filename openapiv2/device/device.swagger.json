@@ -82,45 +82,6 @@
         ]
       }
     },
-    "/device-manage/clinic-list": {
-      "get": {
-        "summary": "获取机构列表",
-        "operationId": "DeviceService_QueryClinicList",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/deviceClinicListResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "clinicCode",
-            "description": "机构ID编码",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "clinicName",
-            "description": "机构名称",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          }
-        ],
-        "tags": [
-          "DeviceService"
-        ]
-      }
-    },
     "/device-manage/count": {
       "get": {
         "summary": "设备数量统计",
@@ -571,32 +532,6 @@
         "flag": {
           "type": "boolean",
           "title": "绑定成功与否"
-        }
-      }
-    },
-    "deviceClinicInfo": {
-      "type": "object",
-      "properties": {
-        "clinicCode": {
-          "type": "string",
-          "title": "机构编码"
-        },
-        "clinicName": {
-          "type": "string",
-          "title": "机构名称"
-        }
-      }
-    },
-    "deviceClinicListResponse": {
-      "type": "object",
-      "properties": {
-        "item": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/deviceClinicInfo"
-          },
-          "title": "门店信息数据"
         }
       }
     },

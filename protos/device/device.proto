@@ -55,13 +55,6 @@ service DeviceService {
     };
   };
 
-  // 获取机构列表
-  rpc QueryClinicList(ClinicListRequest) returns (ClinicListResponse){
-    option (google.api.http) = {
-      get: "/device-manage/clinic-list"
-    };
-  }
-
   // 获取未绑定的设备列表
   rpc QueryUnboundDeviceList(UnboundDeviceListRequest) returns (UnboundDeviceListResponse){
     option (google.api.http) = {
@@ -342,19 +335,6 @@ message DeactivateDeviceRequest {
 message DeactivateDeviceResponse {
   // 操作成功与否
   bool flag = 1;
-}
-
-message ClinicListRequest {
-  // 机构ID编码
-  optional string clinicCode = 1;
-  // 机构名称
-  optional string clinicName = 2;
-
-}
-
-message ClinicListResponse {
-  // 门店信息数据
-  repeated ClinicInfo item  = 1;
 }
 
 message ClinicInfo{
