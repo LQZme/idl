@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package ceres.zhonglian;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/ceres/zhonglian";
+option java_package = "ceres.zhonglian";
+option java_outer_classname = "ZhonglianOuterClass";
+import "google/protobuf/empty.proto";
+import "zeus/medical_record/medical_record.proto";
+
+service ZhonglianHisService {
+  // 回推病历
+  rpc PushEmrInfo(zeus.medical_record.UpdateMedicalRecordResponse) returns(google.protobuf.Empty){};
+  // 回推医嘱信息
+  rpc PushMedicalRecord(zeus.medical_record.UpdateMedicalRecordResponse) returns(google.protobuf.Empty) {};
+}

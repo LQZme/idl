@@ -72,12 +72,12 @@ message MedicalRecord {
   string phone = 4; // 手机号
   int64 gender = 5; // 性别, 1男 2女
   string birthday = 6; // 生日（出生日期）
-  int64 height = 27; // 身高(cm)
+  float height = 27; // 身高(cm)
   float weight = 28; // 体重(kg)
   float temperature = 29; // 体温(°C)
   float blood_sugar = 30; // 血糖(mmo/L)
-  float systolic_pressure = 31; // 收缩压(mmHg)
-  float diastolic_pressure = 32; // 舒张压(mmHg)
+  int64 systolic_pressure = 31; // 收缩压(mmHg)
+  int64 diastolic_pressure = 32; // 舒张压(mmHg)
   int64 breath = 33; // 呼吸(次)
   string family_history = 34; // 家族史
   string marital_reproductive_history = 35; // 婚育史
