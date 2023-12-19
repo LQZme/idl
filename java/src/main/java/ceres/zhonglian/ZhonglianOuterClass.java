@@ -3,8 +3,8 @@
 
 package ceres.zhonglian;
 
-public final class Zhonglian {
-  private Zhonglian() {}
+public final class ZhonglianOuterClass {
+  private ZhonglianOuterClass() {}
   public static void registerAllExtensions(
       com.google.protobuf.ExtensionRegistryLite registry) {
   }
@@ -31,8 +31,9 @@ public final class Zhonglian {
       "\032\026.google.protobuf.Empty\"\000\022_\n\021PushMedica" +
       "lRecord\0220.zeus.medical_record.UpdateMedi" +
       "calRecordResponse\032\026.google.protobuf.Empt" +
-      "y\"\000B3Z1gitlab.yzygs.com/physician/idl/go" +
-      "/ceres/zhonglianb\006proto3"
+      "y\"\000BY\n\017ceres.zhonglianB\023ZhonglianOuterCl" +
+      "assZ1gitlab.yzygs.com/physician/idl/go/c" +
+      "eres/zhonglianb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
