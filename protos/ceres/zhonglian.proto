@@ -3,6 +3,8 @@ syntax = "proto3";
 package ceres.zhonglian;
 
 option go_package = "gitlab.yzygs.com/physician/idl/go/ceres/zhonglian";
+option java_package = "ceres.zhonglian";
+option java_outer_classname = "ZhonglianOuterClass";
 import "google/protobuf/empty.proto";
 import "zeus/medical_record/medical_record.proto";
 
