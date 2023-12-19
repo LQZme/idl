@@ -324,7 +324,7 @@ public final class ZhonglianHisServiceGrpc {
 
     @java.lang.Override
     public com.google.protobuf.Descriptors.FileDescriptor getFileDescriptor() {
-      return ceres.zhonglian.ZhonglianOuterClass.getDescriptor();
+      return ceres.zhonglian.Zhonglian.getDescriptor();
     }
 
     @java.lang.Override
