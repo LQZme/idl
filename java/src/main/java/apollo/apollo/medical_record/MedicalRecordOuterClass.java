@@ -5512,10 +5512,10 @@ public final class MedicalRecordOuterClass {
      * 身高(cm)
      * </pre>
      *
-     * <code>int64 height = 27;</code>
+     * <code>float height = 27;</code>
      * @return The height.
      */
-    long getHeight();
+    float getHeight();
 
     /**
      * <pre>
@@ -5552,20 +5552,20 @@ public final class MedicalRecordOuterClass {
      * 收缩压(mmHg)
      * </pre>
      *
-     * <code>float systolic_pressure = 31;</code>
+     * <code>int64 systolic_pressure = 31;</code>
      * @return The systolicPressure.
      */
-    float getSystolicPressure();
+    long getSystolicPressure();
 
     /**
      * <pre>
      * 舒张压(mmHg)
      * </pre>
      *
-     * <code>float diastolic_pressure = 32;</code>
+     * <code>int64 diastolic_pressure = 32;</code>
      * @return The diastolicPressure.
      */
-    float getDiastolicPressure();
+    long getDiastolicPressure();
 
     /**
      * <pre>
@@ -6635,17 +6635,17 @@ public final class MedicalRecordOuterClass {
     }
 
     public static final int HEIGHT_FIELD_NUMBER = 27;
-    private long height_ = 0L;
+    private float height_ = 0F;
     /**
      * <pre>
      * 身高(cm)
      * </pre>
      *
-     * <code>int64 height = 27;</code>
+     * <code>float height = 27;</code>
      * @return The height.
      */
     @java.lang.Override
-    public long getHeight() {
+    public float getHeight() {
       return height_;
     }
 
@@ -6695,32 +6695,32 @@ public final class MedicalRecordOuterClass {
     }
 
     public static final int SYSTOLIC_PRESSURE_FIELD_NUMBER = 31;
-    private float systolicPressure_ = 0F;
+    private long systolicPressure_ = 0L;
     /**
      * <pre>
      * 收缩压(mmHg)
      * </pre>
      *
-     * <code>float systolic_pressure = 31;</code>
+     * <code>int64 systolic_pressure = 31;</code>
      * @return The systolicPressure.
      */
     @java.lang.Override
-    public float getSystolicPressure() {
+    public long getSystolicPressure() {
       return systolicPressure_;
     }
 
     public static final int DIASTOLIC_PRESSURE_FIELD_NUMBER = 32;
-    private float diastolicPressure_ = 0F;
+    private long diastolicPressure_ = 0L;
     /**
      * <pre>
      * 舒张压(mmHg)
      * </pre>
      *
-     * <code>float diastolic_pressure = 32;</code>
+     * <code>int64 diastolic_pressure = 32;</code>
      * @return The diastolicPressure.
      */
     @java.lang.Override
-    public float getDiastolicPressure() {
+    public long getDiastolicPressure() {
       return diastolicPressure_;
     }
 
@@ -8177,8 +8177,8 @@ public final class MedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalRecordId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 25, medicalRecordId_);
       }
-      if (height_ != 0L) {
-        output.writeInt64(27, height_);
+      if (java.lang.Float.floatToRawIntBits(height_) != 0) {
+        output.writeFloat(27, height_);
       }
       if (java.lang.Float.floatToRawIntBits(weight_) != 0) {
         output.writeFloat(28, weight_);
@@ -8189,11 +8189,11 @@ public final class MedicalRecordOuterClass {
       if (java.lang.Float.floatToRawIntBits(bloodSugar_) != 0) {
         output.writeFloat(30, bloodSugar_);
       }
-      if (java.lang.Float.floatToRawIntBits(systolicPressure_) != 0) {
-        output.writeFloat(31, systolicPressure_);
+      if (systolicPressure_ != 0L) {
+        output.writeInt64(31, systolicPressure_);
       }
-      if (java.lang.Float.floatToRawIntBits(diastolicPressure_) != 0) {
-        output.writeFloat(32, diastolicPressure_);
+      if (diastolicPressure_ != 0L) {
+        output.writeInt64(32, diastolicPressure_);
       }
       if (breath_ != 0L) {
         output.writeInt64(33, breath_);
@@ -8337,9 +8337,9 @@ public final class MedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalRecordId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(25, medicalRecordId_);
       }
-      if (height_ != 0L) {
+      if (java.lang.Float.floatToRawIntBits(height_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(27, height_);
+          .computeFloatSize(27, height_);
       }
       if (java.lang.Float.floatToRawIntBits(weight_) != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -8353,13 +8353,13 @@ public final class MedicalRecordOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeFloatSize(30, bloodSugar_);
       }
-      if (java.lang.Float.floatToRawIntBits(systolicPressure_) != 0) {
+      if (systolicPressure_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(31, systolicPressure_);
+          .computeInt64Size(31, systolicPressure_);
       }
-      if (java.lang.Float.floatToRawIntBits(diastolicPressure_) != 0) {
+      if (diastolicPressure_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(32, diastolicPressure_);
+          .computeInt64Size(32, diastolicPressure_);
       }
       if (breath_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -8456,8 +8456,9 @@ public final class MedicalRecordOuterClass {
           != other.getGender()) return false;
       if (!getBirthday()
           .equals(other.getBirthday())) return false;
-      if (getHeight()
-          != other.getHeight()) return false;
+      if (java.lang.Float.floatToIntBits(getHeight())
+          != java.lang.Float.floatToIntBits(
+              other.getHeight())) return false;
       if (java.lang.Float.floatToIntBits(getWeight())
           != java.lang.Float.floatToIntBits(
               other.getWeight())) return false;
@@ -8467,12 +8468,10 @@ public final class MedicalRecordOuterClass {
       if (java.lang.Float.floatToIntBits(getBloodSugar())
           != java.lang.Float.floatToIntBits(
               other.getBloodSugar())) return false;
-      if (java.lang.Float.floatToIntBits(getSystolicPressure())
-          != java.lang.Float.floatToIntBits(
-              other.getSystolicPressure())) return false;
-      if (java.lang.Float.floatToIntBits(getDiastolicPressure())
-          != java.lang.Float.floatToIntBits(
-              other.getDiastolicPressure())) return false;
+      if (getSystolicPressure()
+          != other.getSystolicPressure()) return false;
+      if (getDiastolicPressure()
+          != other.getDiastolicPressure()) return false;
       if (getBreath()
           != other.getBreath()) return false;
       if (!getFamilyHistory()
@@ -8573,7 +8572,7 @@ public final class MedicalRecordOuterClass {
       hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
       hash = (53 * hash) + getBirthday().hashCode();
       hash = (37 * hash) + HEIGHT_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getHeight());
       hash = (37 * hash) + WEIGHT_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
@@ -8585,10 +8584,10 @@ public final class MedicalRecordOuterClass {
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getBloodSugar());
       hash = (37 * hash) + SYSTOLIC_PRESSURE_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getSystolicPressure());
       hash = (37 * hash) + DIASTOLIC_PRESSURE_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getDiastolicPressure());
       hash = (37 * hash) + BREATH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
@@ -8807,12 +8806,12 @@ public final class MedicalRecordOuterClass {
         phone_ = "";
         gender_ = 0L;
         birthday_ = "";
-        height_ = 0L;
+        height_ = 0F;
         weight_ = 0F;
         temperature_ = 0F;
         bloodSugar_ = 0F;
-        systolicPressure_ = 0F;
-        diastolicPressure_ = 0F;
+        systolicPressure_ = 0L;
+        diastolicPressure_ = 0L;
         breath_ = 0L;
         familyHistory_ = "";
         maritalReproductiveHistory_ = "";
@@ -9123,7 +9122,7 @@ public final class MedicalRecordOuterClass {
           bitField0_ |= 0x00000200;
           onChanged();
         }
-        if (other.getHeight() != 0L) {
+        if (other.getHeight() != 0F) {
           setHeight(other.getHeight());
         }
         if (other.getWeight() != 0F) {
@@ -9135,10 +9134,10 @@ public final class MedicalRecordOuterClass {
         if (other.getBloodSugar() != 0F) {
           setBloodSugar(other.getBloodSugar());
         }
-        if (other.getSystolicPressure() != 0F) {
+        if (other.getSystolicPressure() != 0L) {
           setSystolicPressure(other.getSystolicPressure());
         }
-        if (other.getDiastolicPressure() != 0F) {
+        if (other.getDiastolicPressure() != 0L) {
           setDiastolicPressure(other.getDiastolicPressure());
         }
         if (other.getBreath() != 0L) {
@@ -9442,11 +9441,11 @@ public final class MedicalRecordOuterClass {
                 bitField0_ |= 0x00000010;
                 break;
               } // case 202
-              case 216: {
-                height_ = input.readInt64();
+              case 221: {
+                height_ = input.readFloat();
                 bitField0_ |= 0x00000400;
                 break;
-              } // case 216
+              } // case 221
               case 229: {
                 weight_ = input.readFloat();
                 bitField0_ |= 0x00000800;
@@ -9462,16 +9461,16 @@ public final class MedicalRecordOuterClass {
                 bitField0_ |= 0x00002000;
                 break;
               } // case 245
-              case 253: {
-                systolicPressure_ = input.readFloat();
+              case 248: {
+                systolicPressure_ = input.readInt64();
                 bitField0_ |= 0x00004000;
                 break;
-              } // case 253
-              case 261: {
-                diastolicPressure_ = input.readFloat();
+              } // case 248
+              case 256: {
+                diastolicPressure_ = input.readInt64();
                 bitField0_ |= 0x00008000;
                 break;
-              } // case 261
+              } // case 256
               case 264: {
                 breath_ = input.readInt64();
                 bitField0_ |= 0x00010000;
@@ -10409,17 +10408,17 @@ public final class MedicalRecordOuterClass {
         return this;
       }
 
-      private long height_ ;
+      private float height_ ;
       /**
        * <pre>
        * 身高(cm)
        * </pre>
        *
-       * <code>int64 height = 27;</code>
+       * <code>float height = 27;</code>
        * @return The height.
        */
       @java.lang.Override
-      public long getHeight() {
+      public float getHeight() {
         return height_;
       }
       /**
@@ -10427,11 +10426,11 @@ public final class MedicalRecordOuterClass {
        * 身高(cm)
        * </pre>
        *
-       * <code>int64 height = 27;</code>
+       * <code>float height = 27;</code>
        * @param value The height to set.
        * @return This builder for chaining.
        */
-      public Builder setHeight(long value) {
+      public Builder setHeight(float value) {
 
         height_ = value;
         bitField0_ |= 0x00000400;
@@ -10443,12 +10442,12 @@ public final class MedicalRecordOuterClass {
        * 身高(cm)
        * </pre>
        *
-       * <code>int64 height = 27;</code>
+       * <code>float height = 27;</code>
        * @return This builder for chaining.
        */
       public Builder clearHeight() {
         bitField0_ = (bitField0_ & ~0x00000400);
-        height_ = 0L;
+        height_ = 0F;
         onChanged();
         return this;
       }
@@ -10585,17 +10584,17 @@ public final class MedicalRecordOuterClass {
         return this;
       }
 
-      private float systolicPressure_ ;
+      private long systolicPressure_ ;
       /**
        * <pre>
        * 收缩压(mmHg)
        * </pre>
        *
-       * <code>float systolic_pressure = 31;</code>
+       * <code>int64 systolic_pressure = 31;</code>
        * @return The systolicPressure.
        */
       @java.lang.Override
-      public float getSystolicPressure() {
+      public long getSystolicPressure() {
         return systolicPressure_;
       }
       /**
@@ -10603,11 +10602,11 @@ public final class MedicalRecordOuterClass {
        * 收缩压(mmHg)
        * </pre>
        *
-       * <code>float systolic_pressure = 31;</code>
+       * <code>int64 systolic_pressure = 31;</code>
        * @param value The systolicPressure to set.
        * @return This builder for chaining.
        */
-      public Builder setSystolicPressure(float value) {
+      public Builder setSystolicPressure(long value) {
 
         systolicPressure_ = value;
         bitField0_ |= 0x00004000;
@@ -10619,27 +10618,27 @@ public final class MedicalRecordOuterClass {
        * 收缩压(mmHg)
        * </pre>
        *
-       * <code>float systolic_pressure = 31;</code>
+       * <code>int64 systolic_pressure = 31;</code>
        * @return This builder for chaining.
        */
       public Builder clearSystolicPressure() {
         bitField0_ = (bitField0_ & ~0x00004000);
-        systolicPressure_ = 0F;
+        systolicPressure_ = 0L;
         onChanged();
         return this;
       }
 
-      private float diastolicPressure_ ;
+      private long diastolicPressure_ ;
       /**
        * <pre>
        * 舒张压(mmHg)
        * </pre>
        *
-       * <code>float diastolic_pressure = 32;</code>
+       * <code>int64 diastolic_pressure = 32;</code>
        * @return The diastolicPressure.
        */
       @java.lang.Override
-      public float getDiastolicPressure() {
+      public long getDiastolicPressure() {
         return diastolicPressure_;
       }
       /**
@@ -10647,11 +10646,11 @@ public final class MedicalRecordOuterClass {
        * 舒张压(mmHg)
        * </pre>
        *
-       * <code>float diastolic_pressure = 32;</code>
+       * <code>int64 diastolic_pressure = 32;</code>
        * @param value The diastolicPressure to set.
        * @return This builder for chaining.
        */
-      public Builder setDiastolicPressure(float value) {
+      public Builder setDiastolicPressure(long value) {
 
         diastolicPressure_ = value;
         bitField0_ |= 0x00008000;
@@ -10663,12 +10662,12 @@ public final class MedicalRecordOuterClass {
        * 舒张压(mmHg)
        * </pre>
        *
-       * <code>float diastolic_pressure = 32;</code>
+       * <code>int64 diastolic_pressure = 32;</code>
        * @return This builder for chaining.
        */
       public Builder clearDiastolicPressure() {
         bitField0_ = (bitField0_ & ~0x00008000);
-        diastolicPressure_ = 0F;
+        diastolicPressure_ = 0L;
         onChanged();
         return this;
       }
@@ -13533,10 +13532,10 @@ public final class MedicalRecordOuterClass {
       "\030 \001(\t\022\031\n\021medical_record_id\030\031 \001(\t\022\022\n\npati" +
       "ent_id\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\r\n\005phone\030\004 \001(" +
       "\t\022\016\n\006gender\030\005 \001(\003\022\020\n\010birthday\030\006 \001(\t\022\016\n\006h" +
-      "eight\030\033 \001(\003\022\016\n\006weight\030\034 \001(\002\022\023\n\013temperatu" +
+      "eight\030\033 \001(\002\022\016\n\006weight\030\034 \001(\002\022\023\n\013temperatu" +
       "re\030\035 \001(\002\022\023\n\013blood_sugar\030\036 \001(\002\022\031\n\021systoli" +
-      "c_pressure\030\037 \001(\002\022\032\n\022diastolic_pressure\030 " +
-      " \001(\002\022\016\n\006breath\030! \001(\003\022\026\n\016family_history\030\"" +
+      "c_pressure\030\037 \001(\003\022\032\n\022diastolic_pressure\030 " +
+      " \001(\003\022\016\n\006breath\030! \001(\003\022\026\n\016family_history\030\"" +
       " \001(\t\022$\n\034marital_reproductive_history\030# \001" +
       "(\t\022\027\n\017allergy_history\030$ \001(\t\022 \n\030diagnosis" +
       "_treatment_sign\030% \001(\003\022\030\n\020onset_solar_ter" +

@@ -236,8 +236,8 @@
           "title": "生日（出生日期）"
         },
         "height": {
-          "type": "string",
-          "format": "int64",
+          "type": "number",
+          "format": "float",
           "title": "身高(cm)"
         },
         "weight": {
@@ -256,13 +256,13 @@
           "title": "血糖(mmo/L)"
         },
         "systolic_pressure": {
-          "type": "number",
-          "format": "float",
+          "type": "string",
+          "format": "int64",
           "title": "收缩压(mmHg)"
         },
         "diastolic_pressure": {
-          "type": "number",
-          "format": "float",
+          "type": "string",
+          "format": "int64",
           "title": "舒张压(mmHg)"
         },
         "breath": {
