@@ -145,14 +145,14 @@ func request_MedicalRecordService_GetMedicalRecord_0(ctx context.Context, marsha
 		_   = err
 	)
 
-	val, ok = pathParams["outpatient_no"]
+	val, ok = pathParams["id"]
 	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "outpatient_no")
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
 	}
 
-	protoReq.OutpatientNo, err = runtime.String(val)
+	protoReq.Id, err = runtime.Int64(val)
 	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "outpatient_no", err)
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
 	}
 
 	msg, err := client.GetMedicalRecord(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
@@ -162,6 +162,32 @@ func request_MedicalRecordService_GetMedicalRecord_0(ctx context.Context, marsha
 
 func local_request_MedicalRecordService_GetMedicalRecord_0(ctx context.Context, marshaler runtime.Marshaler, server MedicalRecordServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq medical_record.GetMedicalRecordRequest
+	var metadata runtime.ServerMetadata
+
+	var (
+		val string
+		ok  bool
+		err error
+		_   = err
+	)
+
+	val, ok = pathParams["id"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
+	}
+
+	protoReq.Id, err = runtime.Int64(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
+	}
+
+	msg, err := server.GetMedicalRecord(ctx, &protoReq)
+	return msg, metadata, err
+
+}
+
+func request_MedicalRecordService_GetByOutpatientNo_0(ctx context.Context, marshaler runtime.Marshaler, client MedicalRecordServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq medical_record.GetByOutpatientNoRequest
 	var metadata runtime.ServerMetadata
 
 	var (
@@ -181,7 +207,33 @@ func local_request_MedicalRecordService_GetMedicalRecord_0(ctx context.Context, 
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "outpatient_no", err)
 	}
 
-	msg, err := server.GetMedicalRecord(ctx, &protoReq)
+	msg, err := client.GetByOutpatientNo(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	return msg, metadata, err
+
+}
+
+func local_request_MedicalRecordService_GetByOutpatientNo_0(ctx context.Context, marshaler runtime.Marshaler, server MedicalRecordServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq medical_record.GetByOutpatientNoRequest
+	var metadata runtime.ServerMetadata
+
+	var (
+		val string
+		ok  bool
+		err error
+		_   = err
+	)
+
+	val, ok = pathParams["outpatient_no"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "outpatient_no")
+	}
+
+	protoReq.OutpatientNo, err = runtime.String(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "outpatient_no", err)
+	}
+
+	msg, err := server.GetByOutpatientNo(ctx, &protoReq)
 	return msg, metadata, err
 
 }
@@ -286,7 +338,7 @@ func RegisterMedicalRecordServiceHandlerServer(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/GetMedicalRecord", runtime.WithHTTPPathPattern("/v1/medical_record/{outpatient_no}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/GetMedicalRecord", runtime.WithHTTPPathPattern("/v1/medical_record/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -300,6 +352,31 @@ func RegisterMedicalRecordServiceHandlerServer(ctx context.Context, mux *runtime
 		}
 
 		forward_MedicalRecordService_GetMedicalRecord_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
+	mux.Handle("GET", pattern_MedicalRecordService_GetByOutpatientNo_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		var stream runtime.ServerTransportStream
+		ctx = grpc.NewContextWithServerTransportStream(ctx, &stream)
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/GetByOutpatientNo", runtime.WithHTTPPathPattern("/v1/medical_record/{outpatient_no}"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := local_request_MedicalRecordService_GetByOutpatientNo_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_MedicalRecordService_GetByOutpatientNo_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -419,7 +496,7 @@ func RegisterMedicalRecordServiceHandlerClient(ctx context.Context, mux *runtime
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/GetMedicalRecord", runtime.WithHTTPPathPattern("/v1/medical_record/{outpatient_no}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/GetMedicalRecord", runtime.WithHTTPPathPattern("/v1/medical_record/{id}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -432,6 +509,28 @@ func RegisterMedicalRecordServiceHandlerClient(ctx context.Context, mux *runtime
 		}
 
 		forward_MedicalRecordService_GetMedicalRecord_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
+	mux.Handle("GET", pattern_MedicalRecordService_GetByOutpatientNo_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.medical_record.MedicalRecordService/GetByOutpatientNo", runtime.WithHTTPPathPattern("/v1/medical_record/{outpatient_no}"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := request_MedicalRecordService_GetByOutpatientNo_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_MedicalRecordService_GetByOutpatientNo_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -465,7 +564,9 @@ var (
 
 	pattern_MedicalRecordService_UpdateMedicalRecord_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "medical_record", "id"}, ""))
 
-	pattern_MedicalRecordService_GetMedicalRecord_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "medical_record", "outpatient_no"}, ""))
+	pattern_MedicalRecordService_GetMedicalRecord_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "medical_record", "id"}, ""))
+
+	pattern_MedicalRecordService_GetByOutpatientNo_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "medical_record", "outpatient_no"}, ""))
 
 	pattern_MedicalRecordService_GetMedicalRecordList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "medical_record"}, ""))
 )
@@ -476,6 +577,8 @@ var (
 	forward_MedicalRecordService_UpdateMedicalRecord_0 = runtime.ForwardResponseMessage
 
 	forward_MedicalRecordService_GetMedicalRecord_0 = runtime.ForwardResponseMessage
+
+	forward_MedicalRecordService_GetByOutpatientNo_0 = runtime.ForwardResponseMessage
 
 	forward_MedicalRecordService_GetMedicalRecordList_0 = runtime.ForwardResponseMessage
 )

@@ -5383,6 +5383,36 @@
 			}
 		},
 		"/v1/medical_record/{id}": {
+			"get": {
+				"operationId": "MedicalRecordService_GetMedicalRecord",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medical_recordGetMedicalRecordResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取病历详情",
+				"tags": [
+					"MedicalRecordService"
+				]
+			},
 			"put": {
 				"operationId": "MedicalRecordService_UpdateMedicalRecord",
 				"parameters": [
@@ -5447,7 +5477,7 @@
 		},
 		"/v1/medical_record/{outpatient_no}": {
 			"get": {
-				"operationId": "MedicalRecordService_GetMedicalRecord",
+				"operationId": "MedicalRecordService_GetByOutpatientNo",
 				"parameters": [
 					{
 						"description": "门诊流水号",
@@ -5471,7 +5501,7 @@
 						}
 					}
 				},
-				"summary": "获取病历详情",
+				"summary": "根据门诊流水号获取病历详情",
 				"tags": [
 					"MedicalRecordService"
 				]
