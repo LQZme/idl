@@ -123,36 +123,6 @@
       }
     },
     "/v1/medical_record/{id}": {
-      "get": {
-        "summary": "获取病历详情",
-        "operationId": "MedicalRecordService_GetMedicalRecord",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/medical_recordGetMedicalRecordResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "type": "string",
-            "format": "int64"
-          }
-        ],
-        "tags": [
-          "MedicalRecordService"
-        ]
-      },
       "put": {
         "summary": "更新病历",
         "operationId": "MedicalRecordService_UpdateMedicalRecord",
@@ -208,6 +178,38 @@
                 }
               }
             }
+          }
+        ],
+        "tags": [
+          "MedicalRecordService"
+        ]
+      }
+    },
+    "/v1/medical_record/{outpatient_no}": {
+      "get": {
+        "summary": "获取病历详情",
+        "operationId": "MedicalRecordService_GetMedicalRecord",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medical_recordGetMedicalRecordResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "outpatient_no",
+            "description": "门诊流水号",
+            "in": "path",
+            "required": true,
+            "type": "string"
           }
         ],
         "tags": [

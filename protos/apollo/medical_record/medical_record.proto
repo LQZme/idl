@@ -26,7 +26,7 @@ service MedicalRecordService {
 }
 
 message GetMedicalRecordRequest {
-  int64 id = 1;
+  string outpatient_no = 1; // 门诊流水号
 }
 
 message CreateMedicalRecordRequest {

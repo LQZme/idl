@@ -57,7 +57,7 @@ func (m *GetMedicalRecordRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Id
+	// no validation rules for OutpatientNo
 
 	if len(errors) > 0 {
 		return GetMedicalRecordRequestMultiError(errors)
