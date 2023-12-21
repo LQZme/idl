@@ -24,7 +24,7 @@ service GlobalAgencyPushSwitchService {
     };
   };
   // 创建
-  rpc Create(apollo.agency_push_switch.AgencyPushSwitchAllocation) returns(apollo.agency_push_switch.AgencyPushSwitchAllocation) {
+  rpc Create(apollo.agency_push_switch.AgencyPushSwitch) returns(apollo.agency_push_switch.AgencyPushSwitch) {
     option (google.api.http) = {
       post: "/v1/global/agency_push_switch"
       body: "*"
