@@ -4143,24 +4143,24 @@ public final class AgencyPushSwitchOuterClass {
       "quest\022\n\n\002id\030\001 \001(\003\022\016\n\006status\030\002 \001(\003\"i\n\022Lis" +
       "tAgencyResponse\022\r\n\005total\030\001 \001(\003\022D\n\005items\030" +
       "\002 \003(\01325.apollo.agency_push_switch.Agency" +
-      "PushSwitchAllocation2\270\004\n\027AgencyPushSwitc" +
+      "PushSwitchAllocation2\263\004\n\027AgencyPushSwitc" +
       "hService\022\203\001\n\004List\022,.apollo.agency_push_s" +
       "witch.ListAgencyRequest\032-.apollo.agency_" +
       "push_switch.ListAgencyResponse\"\036\202\323\344\223\002\030\022\026" +
       "/v1/agency_push_switch\022\204\001\n\014ChangeStatus\022" +
       "4.apollo.agency_push_switch.ChangeAgency" +
       "StatusRequest\032\026.google.protobuf.Empty\"&\202" +
-      "\323\344\223\002 \032\033/v1/agency_push_switch/{id}:\001*\022\236\001" +
+      "\323\344\223\002 \032\033/v1/agency_push_switch/{id}:\001*\022\231\001" +
       "\n\006Create\0225.apollo.agency_push_switch.Age" +
       "ncyPushSwitchAllocation\0325.apollo.agency_" +
-      "push_switch.AgencyPushSwitchAllocation\"&" +
-      "\202\323\344\223\002 \"\033/v1/external_treatment_plan:\001*\022o" +
-      "\n\006Delete\022(.apollo.agency_push_switch.Del" +
-      "eteRequest\032\026.google.protobuf.Empty\"#\202\323\344\223" +
-      "\002\035*\033/v1/agency_push_switch/{id}Bt\n\031apoll" +
-      "o.agency_push_switchB\032AgencyPushSwitchOu" +
-      "terClassZ;gitlab.yzygs.com/physician/idl" +
-      "/go/apollo/agency_push_switchb\006proto3"
+      "push_switch.AgencyPushSwitchAllocation\"!" +
+      "\202\323\344\223\002\033\"\026/v1/agency_push_switch:\001*\022o\n\006Del" +
+      "ete\022(.apollo.agency_push_switch.DeleteRe" +
+      "quest\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035*\033/" +
+      "v1/agency_push_switch/{id}Bt\n\031apollo.age" +
+      "ncy_push_switchB\032AgencyPushSwitchOuterCl" +
+      "assZ;gitlab.yzygs.com/physician/idl/go/a" +
+      "pollo/agency_push_switchb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

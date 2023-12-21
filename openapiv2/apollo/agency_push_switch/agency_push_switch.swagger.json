@@ -53,6 +53,37 @@
         "tags": [
           "AgencyPushSwitchService"
         ]
+      },
+      "post": {
+        "summary": "创建",
+        "operationId": "AgencyPushSwitchService_Create",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/agency_push_switchAgencyPushSwitchAllocation"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/agency_push_switchAgencyPushSwitchAllocation"
+            }
+          }
+        ],
+        "tags": [
+          "AgencyPushSwitchService"
+        ]
       }
     },
     "/v1/agency_push_switch/{id}": {
@@ -126,39 +157,6 @@
                   "title": "状态 1启用 -1停用"
                 }
               }
-            }
-          }
-        ],
-        "tags": [
-          "AgencyPushSwitchService"
-        ]
-      }
-    },
-    "/v1/external_treatment_plan": {
-      "post": {
-        "summary": "创建",
-        "operationId": "AgencyPushSwitchService_Create",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/agency_push_switchAgencyPushSwitchAllocation"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/agency_push_switchAgencyPushSwitchAllocation"
             }
           }
         ],

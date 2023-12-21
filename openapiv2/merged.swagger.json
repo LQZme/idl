@@ -2825,6 +2825,155 @@
 				]
 			}
 		},
+		"/v1/global/agency_push_switch": {
+			"get": {
+				"operationId": "GlobalAgencyPushSwitchService_List",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/agency_push_switchListAgencyResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取方案列表",
+				"tags": [
+					"GlobalAgencyPushSwitchService"
+				]
+			},
+			"post": {
+				"operationId": "GlobalAgencyPushSwitchService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/agency_push_switchAgencyPushSwitchAllocation"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/agency_push_switchAgencyPushSwitchAllocation"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"GlobalAgencyPushSwitchService"
+				]
+			}
+		},
+		"/v1/global/agency_push_switch/{id}": {
+			"delete": {
+				"operationId": "GlobalAgencyPushSwitchService_Delete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除",
+				"tags": [
+					"GlobalAgencyPushSwitchService"
+				]
+			},
+			"put": {
+				"operationId": "GlobalAgencyPushSwitchService_ChangeStatus",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"status": {
+									"format": "int64",
+									"title": "状态 1启用 -1停用",
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "启用、停用",
+				"tags": [
+					"GlobalAgencyPushSwitchService"
+				]
+			}
+		},
 		"/v1/global/external_treatment_plan": {
 			"get": {
 				"operationId": "GlobalExternalTreatmentPlanService_List",
