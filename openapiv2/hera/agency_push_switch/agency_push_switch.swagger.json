@@ -87,37 +87,6 @@
       }
     },
     "/v1/global/agency_push_switch/{id}": {
-      "delete": {
-        "summary": "删除",
-        "operationId": "GlobalAgencyPushSwitchService_Delete",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "type": "object",
-              "properties": {}
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "type": "string",
-            "format": "int64"
-          }
-        ],
-        "tags": [
-          "GlobalAgencyPushSwitchService"
-        ]
-      },
       "put": {
         "summary": "启用、停用",
         "operationId": "GlobalAgencyPushSwitchService_ChangeStatus",

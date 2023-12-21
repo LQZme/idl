@@ -108,37 +108,6 @@ public final class GlobalAgencyPushSwitchServiceGrpc {
     return getCreateMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.agency_push_switch.AgencyPushSwitchOuterClass.DeleteRequest,
-      com.google.protobuf.Empty> getDeleteMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "Delete",
-      requestType = apollo.agency_push_switch.AgencyPushSwitchOuterClass.DeleteRequest.class,
-      responseType = com.google.protobuf.Empty.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.agency_push_switch.AgencyPushSwitchOuterClass.DeleteRequest,
-      com.google.protobuf.Empty> getDeleteMethod() {
-    io.grpc.MethodDescriptor<apollo.agency_push_switch.AgencyPushSwitchOuterClass.DeleteRequest, com.google.protobuf.Empty> getDeleteMethod;
-    if ((getDeleteMethod = GlobalAgencyPushSwitchServiceGrpc.getDeleteMethod) == null) {
-      synchronized (GlobalAgencyPushSwitchServiceGrpc.class) {
-        if ((getDeleteMethod = GlobalAgencyPushSwitchServiceGrpc.getDeleteMethod) == null) {
-          GlobalAgencyPushSwitchServiceGrpc.getDeleteMethod = getDeleteMethod =
-              io.grpc.MethodDescriptor.<apollo.agency_push_switch.AgencyPushSwitchOuterClass.DeleteRequest, com.google.protobuf.Empty>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Delete"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.agency_push_switch.AgencyPushSwitchOuterClass.DeleteRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
-              .setSchemaDescriptor(new GlobalAgencyPushSwitchServiceMethodDescriptorSupplier("Delete"))
-              .build();
-        }
-      }
-    }
-    return getDeleteMethod;
-  }
-
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -217,16 +186,6 @@ public final class GlobalAgencyPushSwitchServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateMethod(), responseObserver);
     }
 
-    /**
-     * <pre>
-     * 删除
-     * </pre>
-     */
-    public void delete(apollo.agency_push_switch.AgencyPushSwitchOuterClass.DeleteRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeleteMethod(), responseObserver);
-    }
-
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -250,13 +209,6 @@ public final class GlobalAgencyPushSwitchServiceGrpc {
                 apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation,
                 apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation>(
                   this, METHODID_CREATE)))
-          .addMethod(
-            getDeleteMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                apollo.agency_push_switch.AgencyPushSwitchOuterClass.DeleteRequest,
-                com.google.protobuf.Empty>(
-                  this, METHODID_DELETE)))
           .build();
     }
   }
@@ -307,17 +259,6 @@ public final class GlobalAgencyPushSwitchServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request, responseObserver);
     }
-
-    /**
-     * <pre>
-     * 删除
-     * </pre>
-     */
-    public void delete(apollo.agency_push_switch.AgencyPushSwitchOuterClass.DeleteRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getDeleteMethod(), getCallOptions()), request, responseObserver);
-    }
   }
 
   /**
@@ -362,16 +303,6 @@ public final class GlobalAgencyPushSwitchServiceGrpc {
     public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation create(apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
-     * 删除
-     * </pre>
-     */
-    public com.google.protobuf.Empty delete(apollo.agency_push_switch.AgencyPushSwitchOuterClass.DeleteRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getDeleteMethod(), getCallOptions(), request);
     }
   }
 
@@ -421,23 +352,11 @@ public final class GlobalAgencyPushSwitchServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request);
     }
-
-    /**
-     * <pre>
-     * 删除
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> delete(
-        apollo.agency_push_switch.AgencyPushSwitchOuterClass.DeleteRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getDeleteMethod(), getCallOptions()), request);
-    }
   }
 
   private static final int METHODID_LIST = 0;
   private static final int METHODID_CHANGE_STATUS = 1;
   private static final int METHODID_CREATE = 2;
-  private static final int METHODID_DELETE = 3;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -467,10 +386,6 @@ public final class GlobalAgencyPushSwitchServiceGrpc {
         case METHODID_CREATE:
           serviceImpl.create((apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation) request,
               (io.grpc.stub.StreamObserver<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation>) responseObserver);
-          break;
-        case METHODID_DELETE:
-          serviceImpl.delete((apollo.agency_push_switch.AgencyPushSwitchOuterClass.DeleteRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -536,7 +451,6 @@ public final class GlobalAgencyPushSwitchServiceGrpc {
               .addMethod(getListMethod())
               .addMethod(getChangeStatusMethod())
               .addMethod(getCreateMethod())
-              .addMethod(getDeleteMethod())
               .build();
         }
       }

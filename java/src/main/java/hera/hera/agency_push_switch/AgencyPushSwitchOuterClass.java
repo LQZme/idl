@@ -27,7 +27,7 @@ public final class AgencyPushSwitchOuterClass {
       "itch.proto\022\027hera.agency_push_switch\032\033goo" +
       "gle/protobuf/empty.proto\032\034google/api/ann" +
       "otations.proto\0322apollo/agency_push_switc" +
-      "h/agency_push_switch.proto2\325\004\n\035GlobalAge" +
+      "h/agency_push_switch.proto2\335\003\n\035GlobalAge" +
       "ncyPushSwitchService\022\212\001\n\004List\022,.apollo.a" +
       "gency_push_switch.ListAgencyRequest\032-.ap" +
       "ollo.agency_push_switch.ListAgencyRespon" +
@@ -39,10 +39,7 @@ public final class AgencyPushSwitchOuterClass {
       "llo.agency_push_switch.AgencyPushSwitchA" +
       "llocation\0325.apollo.agency_push_switch.Ag" +
       "encyPushSwitchAllocation\"(\202\323\344\223\002\"\"\035/v1/gl" +
-      "obal/agency_push_switch:\001*\022v\n\006Delete\022(.a" +
-      "pollo.agency_push_switch.DeleteRequest\032\026" +
-      ".google.protobuf.Empty\"*\202\323\344\223\002$*\"/v1/glob" +
-      "al/agency_push_switch/{id}Bp\n\027hera.agenc" +
+      "obal/agency_push_switch:\001*Bp\n\027hera.agenc" +
       "y_push_switchB\032AgencyPushSwitchOuterClas" +
       "sZ9gitlab.yzygs.com/physician/idl/go/her" +
       "a/agency_push_switchb\006proto3"
