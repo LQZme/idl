@@ -46,37 +46,6 @@ public final class GlobalAgencyPushSwitchServiceGrpc {
     return getListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.agency_push_switch.AgencyPushSwitchOuterClass.ChangeAgencyStatusRequest,
-      com.google.protobuf.Empty> getChangeStatusMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "ChangeStatus",
-      requestType = apollo.agency_push_switch.AgencyPushSwitchOuterClass.ChangeAgencyStatusRequest.class,
-      responseType = com.google.protobuf.Empty.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.agency_push_switch.AgencyPushSwitchOuterClass.ChangeAgencyStatusRequest,
-      com.google.protobuf.Empty> getChangeStatusMethod() {
-    io.grpc.MethodDescriptor<apollo.agency_push_switch.AgencyPushSwitchOuterClass.ChangeAgencyStatusRequest, com.google.protobuf.Empty> getChangeStatusMethod;
-    if ((getChangeStatusMethod = GlobalAgencyPushSwitchServiceGrpc.getChangeStatusMethod) == null) {
-      synchronized (GlobalAgencyPushSwitchServiceGrpc.class) {
-        if ((getChangeStatusMethod = GlobalAgencyPushSwitchServiceGrpc.getChangeStatusMethod) == null) {
-          GlobalAgencyPushSwitchServiceGrpc.getChangeStatusMethod = getChangeStatusMethod =
-              io.grpc.MethodDescriptor.<apollo.agency_push_switch.AgencyPushSwitchOuterClass.ChangeAgencyStatusRequest, com.google.protobuf.Empty>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ChangeStatus"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.agency_push_switch.AgencyPushSwitchOuterClass.ChangeAgencyStatusRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
-              .setSchemaDescriptor(new GlobalAgencyPushSwitchServiceMethodDescriptorSupplier("ChangeStatus"))
-              .build();
-        }
-      }
-    }
-    return getChangeStatusMethod;
-  }
-
   private static volatile io.grpc.MethodDescriptor<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation,
       apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation> getCreateMethod;
 
@@ -168,16 +137,6 @@ public final class GlobalAgencyPushSwitchServiceGrpc {
 
     /**
      * <pre>
-     * 启用、停用
-     * </pre>
-     */
-    public void changeStatus(apollo.agency_push_switch.AgencyPushSwitchOuterClass.ChangeAgencyStatusRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getChangeStatusMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
      * 创建
      * </pre>
      */
@@ -195,13 +154,6 @@ public final class GlobalAgencyPushSwitchServiceGrpc {
                 apollo.agency_push_switch.AgencyPushSwitchOuterClass.ListAgencyRequest,
                 apollo.agency_push_switch.AgencyPushSwitchOuterClass.ListAgencyResponse>(
                   this, METHODID_LIST)))
-          .addMethod(
-            getChangeStatusMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                apollo.agency_push_switch.AgencyPushSwitchOuterClass.ChangeAgencyStatusRequest,
-                com.google.protobuf.Empty>(
-                  this, METHODID_CHANGE_STATUS)))
           .addMethod(
             getCreateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -236,17 +188,6 @@ public final class GlobalAgencyPushSwitchServiceGrpc {
         io.grpc.stub.StreamObserver<apollo.agency_push_switch.AgencyPushSwitchOuterClass.ListAgencyResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     * <pre>
-     * 启用、停用
-     * </pre>
-     */
-    public void changeStatus(apollo.agency_push_switch.AgencyPushSwitchOuterClass.ChangeAgencyStatusRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getChangeStatusMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -287,16 +228,6 @@ public final class GlobalAgencyPushSwitchServiceGrpc {
 
     /**
      * <pre>
-     * 启用、停用
-     * </pre>
-     */
-    public com.google.protobuf.Empty changeStatus(apollo.agency_push_switch.AgencyPushSwitchOuterClass.ChangeAgencyStatusRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getChangeStatusMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
      * 创建
      * </pre>
      */
@@ -333,17 +264,6 @@ public final class GlobalAgencyPushSwitchServiceGrpc {
 
     /**
      * <pre>
-     * 启用、停用
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> changeStatus(
-        apollo.agency_push_switch.AgencyPushSwitchOuterClass.ChangeAgencyStatusRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getChangeStatusMethod(), getCallOptions()), request);
-    }
-
-    /**
-     * <pre>
      * 创建
      * </pre>
      */
@@ -355,8 +275,7 @@ public final class GlobalAgencyPushSwitchServiceGrpc {
   }
 
   private static final int METHODID_LIST = 0;
-  private static final int METHODID_CHANGE_STATUS = 1;
-  private static final int METHODID_CREATE = 2;
+  private static final int METHODID_CREATE = 1;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -378,10 +297,6 @@ public final class GlobalAgencyPushSwitchServiceGrpc {
         case METHODID_LIST:
           serviceImpl.list((apollo.agency_push_switch.AgencyPushSwitchOuterClass.ListAgencyRequest) request,
               (io.grpc.stub.StreamObserver<apollo.agency_push_switch.AgencyPushSwitchOuterClass.ListAgencyResponse>) responseObserver);
-          break;
-        case METHODID_CHANGE_STATUS:
-          serviceImpl.changeStatus((apollo.agency_push_switch.AgencyPushSwitchOuterClass.ChangeAgencyStatusRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_CREATE:
           serviceImpl.create((apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation) request,
@@ -449,7 +364,6 @@ public final class GlobalAgencyPushSwitchServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new GlobalAgencyPushSwitchServiceFileDescriptorSupplier())
               .addMethod(getListMethod())
-              .addMethod(getChangeStatusMethod())
               .addMethod(getCreateMethod())
               .build();
         }

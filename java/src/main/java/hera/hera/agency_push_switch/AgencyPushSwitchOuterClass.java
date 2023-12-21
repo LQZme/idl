@@ -27,22 +27,19 @@ public final class AgencyPushSwitchOuterClass {
       "itch.proto\022\027hera.agency_push_switch\032\033goo" +
       "gle/protobuf/empty.proto\032\034google/api/ann" +
       "otations.proto\0322apollo/agency_push_switc" +
-      "h/agency_push_switch.proto2\335\003\n\035GlobalAge" +
+      "h/agency_push_switch.proto2\317\002\n\035GlobalAge" +
       "ncyPushSwitchService\022\212\001\n\004List\022,.apollo.a" +
       "gency_push_switch.ListAgencyRequest\032-.ap" +
       "ollo.agency_push_switch.ListAgencyRespon" +
       "se\"%\202\323\344\223\002\037\022\035/v1/global/agency_push_switc" +
-      "h\022\213\001\n\014ChangeStatus\0224.apollo.agency_push_" +
-      "switch.ChangeAgencyStatusRequest\032\026.googl" +
-      "e.protobuf.Empty\"-\202\323\344\223\002\'\032\"/v1/global/age" +
-      "ncy_push_switch/{id}:\001*\022\240\001\n\006Create\0225.apo" +
-      "llo.agency_push_switch.AgencyPushSwitchA" +
-      "llocation\0325.apollo.agency_push_switch.Ag" +
-      "encyPushSwitchAllocation\"(\202\323\344\223\002\"\"\035/v1/gl" +
-      "obal/agency_push_switch:\001*Bp\n\027hera.agenc" +
-      "y_push_switchB\032AgencyPushSwitchOuterClas" +
-      "sZ9gitlab.yzygs.com/physician/idl/go/her" +
-      "a/agency_push_switchb\006proto3"
+      "h\022\240\001\n\006Create\0225.apollo.agency_push_switch" +
+      ".AgencyPushSwitchAllocation\0325.apollo.age" +
+      "ncy_push_switch.AgencyPushSwitchAllocati" +
+      "on\"(\202\323\344\223\002\"\"\035/v1/global/agency_push_switc" +
+      "h:\001*Bp\n\027hera.agency_push_switchB\032AgencyP" +
+      "ushSwitchOuterClassZ9gitlab.yzygs.com/ph" +
+      "ysician/idl/go/hera/agency_push_switchb\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

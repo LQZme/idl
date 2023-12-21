@@ -85,54 +85,6 @@
           "GlobalAgencyPushSwitchService"
         ]
       }
-    },
-    "/v1/global/agency_push_switch/{id}": {
-      "put": {
-        "summary": "启用、停用",
-        "operationId": "GlobalAgencyPushSwitchService_ChangeStatus",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "type": "object",
-              "properties": {}
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "type": "string",
-            "format": "int64"
-          },
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "type": "object",
-              "properties": {
-                "status": {
-                  "type": "string",
-                  "format": "int64",
-                  "title": "状态 1启用 -1停用"
-                }
-              }
-            }
-          }
-        ],
-        "tags": [
-          "GlobalAgencyPushSwitchService"
-        ]
-      }
     }
   },
   "definitions": {
