@@ -402,6 +402,31 @@
       },
       "title": "病历"
     },
+    "medical_recordUpdateMedicalRecordResponse": {
+      "type": "object",
+      "properties": {
+        "medical_record": {
+          "$ref": "#/definitions/medical_recordMedicalRecord",
+          "title": "病历基础信息"
+        },
+        "prescriptions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/apolloprescriptionCreateUpdateResponse"
+          },
+          "title": "处理后的处方列表(展示用)"
+        },
+        "external_treatment_medical_advice": {
+          "$ref": "#/definitions/apolloexternal_treatment_medical_adviceCreateUpdateResponse",
+          "title": "外治方案"
+        },
+        "patient": {
+          "$ref": "#/definitions/patientPatient",
+          "title": "患者信息"
+        }
+      }
+    },
     "patientPatient": {
       "type": "object",
       "properties": {

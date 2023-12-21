@@ -34,3 +34,137 @@ var (
 	_ = anypb.Any{}
 	_ = sort.Sort
 )
+
+// Validate checks the field values on PushRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *PushRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PushRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in PushRequestMultiError, or
+// nil if none found.
+func (m *PushRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PushRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if all {
+		switch v := interface{}(m.GetUpdateInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, PushRequestValidationError{
+					field:  "UpdateInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, PushRequestValidationError{
+					field:  "UpdateInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetUpdateInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return PushRequestValidationError{
+				field:  "UpdateInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	// no validation rules for Username
+
+	// no validation rules for OrgId
+
+	// no validation rules for DeptId
+
+	if len(errors) > 0 {
+		return PushRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// PushRequestMultiError is an error wrapping multiple validation errors
+// returned by PushRequest.ValidateAll() if the designated constraints aren't met.
+type PushRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PushRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PushRequestMultiError) AllErrors() []error { return m }
+
+// PushRequestValidationError is the validation error returned by
+// PushRequest.Validate if the designated constraints aren't met.
+type PushRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PushRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PushRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PushRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PushRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PushRequestValidationError) ErrorName() string { return "PushRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e PushRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPushRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PushRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PushRequestValidationError{}

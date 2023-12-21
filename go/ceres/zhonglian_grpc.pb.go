@@ -8,7 +8,6 @@ package zhonglian
 
 import (
 	context "context"
-	medical_record "gitlab.yzygs.com/physician/idl/go/zeus/medical_record"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -25,9 +24,9 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ZhonglianHisServiceClient interface {
 	// 回推病历
-	PushEmrInfo(ctx context.Context, in *medical_record.UpdateMedicalRecordResponse, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	PushEmrInfo(ctx context.Context, in *PushRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 回推医嘱信息
-	PushMedicalRecord(ctx context.Context, in *medical_record.UpdateMedicalRecordResponse, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	PushMedicalRecord(ctx context.Context, in *PushRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type zhonglianHisServiceClient struct {
@@ -38,7 +37,7 @@ func NewZhonglianHisServiceClient(cc grpc.ClientConnInterface) ZhonglianHisServi
 	return &zhonglianHisServiceClient{cc}
 }
 
-func (c *zhonglianHisServiceClient) PushEmrInfo(ctx context.Context, in *medical_record.UpdateMedicalRecordResponse, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *zhonglianHisServiceClient) PushEmrInfo(ctx context.Context, in *PushRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/ceres.zhonglian.ZhonglianHisService/PushEmrInfo", in, out, opts...)
 	if err != nil {
@@ -47,7 +46,7 @@ func (c *zhonglianHisServiceClient) PushEmrInfo(ctx context.Context, in *medical
 	return out, nil
 }
 
-func (c *zhonglianHisServiceClient) PushMedicalRecord(ctx context.Context, in *medical_record.UpdateMedicalRecordResponse, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *zhonglianHisServiceClient) PushMedicalRecord(ctx context.Context, in *PushRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/ceres.zhonglian.ZhonglianHisService/PushMedicalRecord", in, out, opts...)
 	if err != nil {
@@ -61,9 +60,9 @@ func (c *zhonglianHisServiceClient) PushMedicalRecord(ctx context.Context, in *m
 // for forward compatibility
 type ZhonglianHisServiceServer interface {
 	// 回推病历
-	PushEmrInfo(context.Context, *medical_record.UpdateMedicalRecordResponse) (*emptypb.Empty, error)
+	PushEmrInfo(context.Context, *PushRequest) (*emptypb.Empty, error)
 	// 回推医嘱信息
-	PushMedicalRecord(context.Context, *medical_record.UpdateMedicalRecordResponse) (*emptypb.Empty, error)
+	PushMedicalRecord(context.Context, *PushRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedZhonglianHisServiceServer()
 }
 
@@ -71,10 +70,10 @@ type ZhonglianHisServiceServer interface {
 type UnimplementedZhonglianHisServiceServer struct {
 }
 
-func (UnimplementedZhonglianHisServiceServer) PushEmrInfo(context.Context, *medical_record.UpdateMedicalRecordResponse) (*emptypb.Empty, error) {
+func (UnimplementedZhonglianHisServiceServer) PushEmrInfo(context.Context, *PushRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method PushEmrInfo not implemented")
 }
-func (UnimplementedZhonglianHisServiceServer) PushMedicalRecord(context.Context, *medical_record.UpdateMedicalRecordResponse) (*emptypb.Empty, error) {
+func (UnimplementedZhonglianHisServiceServer) PushMedicalRecord(context.Context, *PushRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method PushMedicalRecord not implemented")
 }
 func (UnimplementedZhonglianHisServiceServer) mustEmbedUnimplementedZhonglianHisServiceServer() {}
@@ -91,7 +90,7 @@ func RegisterZhonglianHisServiceServer(s grpc.ServiceRegistrar, srv ZhonglianHis
 }
 
 func _ZhonglianHisService_PushEmrInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(medical_record.UpdateMedicalRecordResponse)
+	in := new(PushRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -103,13 +102,13 @@ func _ZhonglianHisService_PushEmrInfo_Handler(srv interface{}, ctx context.Conte
 		FullMethod: "/ceres.zhonglian.ZhonglianHisService/PushEmrInfo",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ZhonglianHisServiceServer).PushEmrInfo(ctx, req.(*medical_record.UpdateMedicalRecordResponse))
+		return srv.(ZhonglianHisServiceServer).PushEmrInfo(ctx, req.(*PushRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _ZhonglianHisService_PushMedicalRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(medical_record.UpdateMedicalRecordResponse)
+	in := new(PushRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -121,7 +120,7 @@ func _ZhonglianHisService_PushMedicalRecord_Handler(srv interface{}, ctx context
 		FullMethod: "/ceres.zhonglian.ZhonglianHisService/PushMedicalRecord",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ZhonglianHisServiceServer).PushMedicalRecord(ctx, req.(*medical_record.UpdateMedicalRecordResponse))
+		return srv.(ZhonglianHisServiceServer).PushMedicalRecord(ctx, req.(*PushRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
