@@ -243,22 +243,22 @@ var _ interface {
 	ErrorName() string
 } = ListAgencyRequestValidationError{}
 
-// Validate checks the field values on AgencyPushSwitchAllocation with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *AgencyPushSwitchAllocation) Validate() error {
+// Validate checks the field values on AgencyPushSwitch with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *AgencyPushSwitch) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on AgencyPushSwitchAllocation with the
-// rules defined in the proto definition for this message. If any rules are
+// ValidateAll checks the field values on AgencyPushSwitch with the rules
+// defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// AgencyPushSwitchAllocationMultiError, or nil if none found.
-func (m *AgencyPushSwitchAllocation) ValidateAll() error {
+// AgencyPushSwitchMultiError, or nil if none found.
+func (m *AgencyPushSwitch) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *AgencyPushSwitchAllocation) validate(all bool) error {
+func (m *AgencyPushSwitch) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -280,19 +280,19 @@ func (m *AgencyPushSwitchAllocation) validate(all bool) error {
 	// no validation rules for CreateTime
 
 	if len(errors) > 0 {
-		return AgencyPushSwitchAllocationMultiError(errors)
+		return AgencyPushSwitchMultiError(errors)
 	}
 
 	return nil
 }
 
-// AgencyPushSwitchAllocationMultiError is an error wrapping multiple
-// validation errors returned by AgencyPushSwitchAllocation.ValidateAll() if
-// the designated constraints aren't met.
-type AgencyPushSwitchAllocationMultiError []error
+// AgencyPushSwitchMultiError is an error wrapping multiple validation errors
+// returned by AgencyPushSwitch.ValidateAll() if the designated constraints
+// aren't met.
+type AgencyPushSwitchMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m AgencyPushSwitchAllocationMultiError) Error() string {
+func (m AgencyPushSwitchMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -301,11 +301,11 @@ func (m AgencyPushSwitchAllocationMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m AgencyPushSwitchAllocationMultiError) AllErrors() []error { return m }
+func (m AgencyPushSwitchMultiError) AllErrors() []error { return m }
 
-// AgencyPushSwitchAllocationValidationError is the validation error returned
-// by AgencyPushSwitchAllocation.Validate if the designated constraints aren't met.
-type AgencyPushSwitchAllocationValidationError struct {
+// AgencyPushSwitchValidationError is the validation error returned by
+// AgencyPushSwitch.Validate if the designated constraints aren't met.
+type AgencyPushSwitchValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -313,24 +313,22 @@ type AgencyPushSwitchAllocationValidationError struct {
 }
 
 // Field function returns field value.
-func (e AgencyPushSwitchAllocationValidationError) Field() string { return e.field }
+func (e AgencyPushSwitchValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e AgencyPushSwitchAllocationValidationError) Reason() string { return e.reason }
+func (e AgencyPushSwitchValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e AgencyPushSwitchAllocationValidationError) Cause() error { return e.cause }
+func (e AgencyPushSwitchValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e AgencyPushSwitchAllocationValidationError) Key() bool { return e.key }
+func (e AgencyPushSwitchValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e AgencyPushSwitchAllocationValidationError) ErrorName() string {
-	return "AgencyPushSwitchAllocationValidationError"
-}
+func (e AgencyPushSwitchValidationError) ErrorName() string { return "AgencyPushSwitchValidationError" }
 
 // Error satisfies the builtin error interface
-func (e AgencyPushSwitchAllocationValidationError) Error() string {
+func (e AgencyPushSwitchValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -342,14 +340,14 @@ func (e AgencyPushSwitchAllocationValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sAgencyPushSwitchAllocation.%s: %s%s",
+		"invalid %sAgencyPushSwitch.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = AgencyPushSwitchAllocationValidationError{}
+var _ error = AgencyPushSwitchValidationError{}
 
 var _ interface {
 	Field() string
@@ -357,7 +355,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = AgencyPushSwitchAllocationValidationError{}
+} = AgencyPushSwitchValidationError{}
 
 // Validate checks the field values on ChangeAgencyStatusRequest with the rules
 // defined in the proto definition for this message. If any rules are

@@ -1041,8 +1041,8 @@ public final class AgencyPushSwitchOuterClass {
 
   }
 
-  public interface AgencyPushSwitchAllocationOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.agency_push_switch.AgencyPushSwitchAllocation)
+  public interface AgencyPushSwitchOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.agency_push_switch.AgencyPushSwitch)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -1166,18 +1166,18 @@ public final class AgencyPushSwitchOuterClass {
    * 推送控制表
    * </pre>
    *
-   * Protobuf type {@code apollo.agency_push_switch.AgencyPushSwitchAllocation}
+   * Protobuf type {@code apollo.agency_push_switch.AgencyPushSwitch}
    */
-  public static final class AgencyPushSwitchAllocation extends
+  public static final class AgencyPushSwitch extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.agency_push_switch.AgencyPushSwitchAllocation)
-      AgencyPushSwitchAllocationOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.agency_push_switch.AgencyPushSwitch)
+      AgencyPushSwitchOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use AgencyPushSwitchAllocation.newBuilder() to construct.
-    private AgencyPushSwitchAllocation(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use AgencyPushSwitch.newBuilder() to construct.
+    private AgencyPushSwitch(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private AgencyPushSwitchAllocation() {
+    private AgencyPushSwitch() {
       agencyCode_ = "";
       updater_ = "";
       updateTime_ = "";
@@ -1189,20 +1189,20 @@ public final class AgencyPushSwitchOuterClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new AgencyPushSwitchAllocation();
+      return new AgencyPushSwitch();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.agency_push_switch.AgencyPushSwitchOuterClass.internal_static_apollo_agency_push_switch_AgencyPushSwitchAllocation_descriptor;
+      return apollo.agency_push_switch.AgencyPushSwitchOuterClass.internal_static_apollo_agency_push_switch_AgencyPushSwitch_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.agency_push_switch.AgencyPushSwitchOuterClass.internal_static_apollo_agency_push_switch_AgencyPushSwitchAllocation_fieldAccessorTable
+      return apollo.agency_push_switch.AgencyPushSwitchOuterClass.internal_static_apollo_agency_push_switch_AgencyPushSwitch_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.class, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.Builder.class);
+              apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.class, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.Builder.class);
     }
 
     public static final int ID_FIELD_NUMBER = 1;
@@ -1543,10 +1543,10 @@ public final class AgencyPushSwitchOuterClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation)) {
+      if (!(obj instanceof apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch)) {
         return super.equals(obj);
       }
-      apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation other = (apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation) obj;
+      apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch other = (apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch) obj;
 
       if (getId()
           != other.getId()) return false;
@@ -1594,44 +1594,44 @@ public final class AgencyPushSwitchOuterClass {
       return hash;
     }
 
-    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation parseFrom(
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation parseFrom(
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation parseFrom(
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation parseFrom(
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation parseFrom(byte[] data)
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation parseFrom(
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation parseFrom(java.io.InputStream input)
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation parseFrom(
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -1639,26 +1639,26 @@ public final class AgencyPushSwitchOuterClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation parseDelimitedFrom(
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation parseFrom(
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation parseFrom(
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -1671,7 +1671,7 @@ public final class AgencyPushSwitchOuterClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation prototype) {
+    public static Builder newBuilder(apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -1691,26 +1691,26 @@ public final class AgencyPushSwitchOuterClass {
      * 推送控制表
      * </pre>
      *
-     * Protobuf type {@code apollo.agency_push_switch.AgencyPushSwitchAllocation}
+     * Protobuf type {@code apollo.agency_push_switch.AgencyPushSwitch}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.agency_push_switch.AgencyPushSwitchAllocation)
-        apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocationOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.agency_push_switch.AgencyPushSwitch)
+        apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.agency_push_switch.AgencyPushSwitchOuterClass.internal_static_apollo_agency_push_switch_AgencyPushSwitchAllocation_descriptor;
+        return apollo.agency_push_switch.AgencyPushSwitchOuterClass.internal_static_apollo_agency_push_switch_AgencyPushSwitch_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.agency_push_switch.AgencyPushSwitchOuterClass.internal_static_apollo_agency_push_switch_AgencyPushSwitchAllocation_fieldAccessorTable
+        return apollo.agency_push_switch.AgencyPushSwitchOuterClass.internal_static_apollo_agency_push_switch_AgencyPushSwitch_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.class, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.Builder.class);
+                apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.class, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.Builder.class);
       }
 
-      // Construct using apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.newBuilder()
+      // Construct using apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.newBuilder()
       private Builder() {
 
       }
@@ -1737,17 +1737,17 @@ public final class AgencyPushSwitchOuterClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.agency_push_switch.AgencyPushSwitchOuterClass.internal_static_apollo_agency_push_switch_AgencyPushSwitchAllocation_descriptor;
+        return apollo.agency_push_switch.AgencyPushSwitchOuterClass.internal_static_apollo_agency_push_switch_AgencyPushSwitch_descriptor;
       }
 
       @java.lang.Override
-      public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation getDefaultInstanceForType() {
-        return apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.getDefaultInstance();
+      public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch getDefaultInstanceForType() {
+        return apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation build() {
-        apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation result = buildPartial();
+      public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch build() {
+        apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -1755,14 +1755,14 @@ public final class AgencyPushSwitchOuterClass {
       }
 
       @java.lang.Override
-      public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation buildPartial() {
-        apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation result = new apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation(this);
+      public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch buildPartial() {
+        apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch result = new apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation result) {
+      private void buildPartial0(apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
@@ -1821,16 +1821,16 @@ public final class AgencyPushSwitchOuterClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation) {
-          return mergeFrom((apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation)other);
+        if (other instanceof apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch) {
+          return mergeFrom((apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation other) {
-        if (other == apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.getDefaultInstance()) return this;
+      public Builder mergeFrom(apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch other) {
+        if (other == apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.getDefaultInstance()) return this;
         if (other.getId() != 0L) {
           setId(other.getId());
         }
@@ -2488,23 +2488,23 @@ public final class AgencyPushSwitchOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.agency_push_switch.AgencyPushSwitchAllocation)
+      // @@protoc_insertion_point(builder_scope:apollo.agency_push_switch.AgencyPushSwitch)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.agency_push_switch.AgencyPushSwitchAllocation)
-    private static final apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.agency_push_switch.AgencyPushSwitch)
+    private static final apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation();
+      DEFAULT_INSTANCE = new apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch();
     }
 
-    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation getDefaultInstance() {
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<AgencyPushSwitchAllocation>
-        PARSER = new com.google.protobuf.AbstractParser<AgencyPushSwitchAllocation>() {
+    private static final com.google.protobuf.Parser<AgencyPushSwitch>
+        PARSER = new com.google.protobuf.AbstractParser<AgencyPushSwitch>() {
       @java.lang.Override
-      public AgencyPushSwitchAllocation parsePartialFrom(
+      public AgencyPushSwitch parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -2523,17 +2523,17 @@ public final class AgencyPushSwitchOuterClass {
       }
     };
 
-    public static com.google.protobuf.Parser<AgencyPushSwitchAllocation> parser() {
+    public static com.google.protobuf.Parser<AgencyPushSwitch> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<AgencyPushSwitchAllocation> getParserForType() {
+    public com.google.protobuf.Parser<AgencyPushSwitch> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation getDefaultInstanceForType() {
+    public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -3128,24 +3128,24 @@ public final class AgencyPushSwitchOuterClass {
      * 列表
      * </pre>
      *
-     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
      */
-    java.util.List<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation> 
+    java.util.List<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch> 
         getItemsList();
     /**
      * <pre>
      * 列表
      * </pre>
      *
-     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
      */
-    apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation getItems(int index);
+    apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch getItems(int index);
     /**
      * <pre>
      * 列表
      * </pre>
      *
-     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
      */
     int getItemsCount();
     /**
@@ -3153,18 +3153,18 @@ public final class AgencyPushSwitchOuterClass {
      * 列表
      * </pre>
      *
-     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
      */
-    java.util.List<? extends apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocationOrBuilder> 
+    java.util.List<? extends apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchOrBuilder> 
         getItemsOrBuilderList();
     /**
      * <pre>
      * 列表
      * </pre>
      *
-     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
      */
-    apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocationOrBuilder getItemsOrBuilder(
+    apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchOrBuilder getItemsOrBuilder(
         int index);
   }
   /**
@@ -3220,16 +3220,16 @@ public final class AgencyPushSwitchOuterClass {
 
     public static final int ITEMS_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation> items_;
+    private java.util.List<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch> items_;
     /**
      * <pre>
      * 列表
      * </pre>
      *
-     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation> getItemsList() {
+    public java.util.List<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch> getItemsList() {
       return items_;
     }
     /**
@@ -3237,10 +3237,10 @@ public final class AgencyPushSwitchOuterClass {
      * 列表
      * </pre>
      *
-     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocationOrBuilder> 
+    public java.util.List<? extends apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchOrBuilder> 
         getItemsOrBuilderList() {
       return items_;
     }
@@ -3249,7 +3249,7 @@ public final class AgencyPushSwitchOuterClass {
      * 列表
      * </pre>
      *
-     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
      */
     @java.lang.Override
     public int getItemsCount() {
@@ -3260,10 +3260,10 @@ public final class AgencyPushSwitchOuterClass {
      * 列表
      * </pre>
      *
-     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
      */
     @java.lang.Override
-    public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation getItems(int index) {
+    public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch getItems(int index) {
       return items_.get(index);
     }
     /**
@@ -3271,10 +3271,10 @@ public final class AgencyPushSwitchOuterClass {
      * 列表
      * </pre>
      *
-     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+     * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
      */
     @java.lang.Override
-    public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocationOrBuilder getItemsOrBuilder(
+    public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchOrBuilder getItemsOrBuilder(
         int index) {
       return items_.get(index);
     }
@@ -3648,9 +3648,9 @@ public final class AgencyPushSwitchOuterClass {
                 break;
               } // case 8
               case 18: {
-                apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation m =
+                apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch m =
                     input.readMessage(
-                        apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.parser(),
+                        apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.parser(),
                         extensionRegistry);
                 if (itemsBuilder_ == null) {
                   ensureItemsIsMutable();
@@ -3721,26 +3721,26 @@ public final class AgencyPushSwitchOuterClass {
         return this;
       }
 
-      private java.util.List<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation> items_ =
+      private java.util.List<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch> items_ =
         java.util.Collections.emptyList();
       private void ensureItemsIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
-          items_ = new java.util.ArrayList<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation>(items_);
+          items_ = new java.util.ArrayList<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch>(items_);
           bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.Builder, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocationOrBuilder> itemsBuilder_;
+          apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.Builder, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchOrBuilder> itemsBuilder_;
 
       /**
        * <pre>
        * 列表
        * </pre>
        *
-       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
        */
-      public java.util.List<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation> getItemsList() {
+      public java.util.List<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch> getItemsList() {
         if (itemsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(items_);
         } else {
@@ -3752,7 +3752,7 @@ public final class AgencyPushSwitchOuterClass {
        * 列表
        * </pre>
        *
-       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
        */
       public int getItemsCount() {
         if (itemsBuilder_ == null) {
@@ -3766,9 +3766,9 @@ public final class AgencyPushSwitchOuterClass {
        * 列表
        * </pre>
        *
-       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
        */
-      public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation getItems(int index) {
+      public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch getItems(int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);
         } else {
@@ -3780,10 +3780,10 @@ public final class AgencyPushSwitchOuterClass {
        * 列表
        * </pre>
        *
-       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
        */
       public Builder setItems(
-          int index, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation value) {
+          int index, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -3801,10 +3801,10 @@ public final class AgencyPushSwitchOuterClass {
        * 列表
        * </pre>
        *
-       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
        */
       public Builder setItems(
-          int index, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.Builder builderForValue) {
+          int index, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.set(index, builderForValue.build());
@@ -3819,9 +3819,9 @@ public final class AgencyPushSwitchOuterClass {
        * 列表
        * </pre>
        *
-       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
        */
-      public Builder addItems(apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation value) {
+      public Builder addItems(apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -3839,10 +3839,10 @@ public final class AgencyPushSwitchOuterClass {
        * 列表
        * </pre>
        *
-       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
        */
       public Builder addItems(
-          int index, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation value) {
+          int index, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -3860,10 +3860,10 @@ public final class AgencyPushSwitchOuterClass {
        * 列表
        * </pre>
        *
-       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
        */
       public Builder addItems(
-          apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.Builder builderForValue) {
+          apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(builderForValue.build());
@@ -3878,10 +3878,10 @@ public final class AgencyPushSwitchOuterClass {
        * 列表
        * </pre>
        *
-       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
        */
       public Builder addItems(
-          int index, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.Builder builderForValue) {
+          int index, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(index, builderForValue.build());
@@ -3896,10 +3896,10 @@ public final class AgencyPushSwitchOuterClass {
        * 列表
        * </pre>
        *
-       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
        */
       public Builder addAllItems(
-          java.lang.Iterable<? extends apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation> values) {
+          java.lang.Iterable<? extends apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch> values) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -3915,7 +3915,7 @@ public final class AgencyPushSwitchOuterClass {
        * 列表
        * </pre>
        *
-       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
        */
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
@@ -3932,7 +3932,7 @@ public final class AgencyPushSwitchOuterClass {
        * 列表
        * </pre>
        *
-       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
        */
       public Builder removeItems(int index) {
         if (itemsBuilder_ == null) {
@@ -3949,9 +3949,9 @@ public final class AgencyPushSwitchOuterClass {
        * 列表
        * </pre>
        *
-       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
        */
-      public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.Builder getItemsBuilder(
+      public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.Builder getItemsBuilder(
           int index) {
         return getItemsFieldBuilder().getBuilder(index);
       }
@@ -3960,9 +3960,9 @@ public final class AgencyPushSwitchOuterClass {
        * 列表
        * </pre>
        *
-       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
        */
-      public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocationOrBuilder getItemsOrBuilder(
+      public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchOrBuilder getItemsOrBuilder(
           int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);  } else {
@@ -3974,9 +3974,9 @@ public final class AgencyPushSwitchOuterClass {
        * 列表
        * </pre>
        *
-       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
        */
-      public java.util.List<? extends apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocationOrBuilder> 
+      public java.util.List<? extends apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchOrBuilder> 
            getItemsOrBuilderList() {
         if (itemsBuilder_ != null) {
           return itemsBuilder_.getMessageOrBuilderList();
@@ -3989,41 +3989,41 @@ public final class AgencyPushSwitchOuterClass {
        * 列表
        * </pre>
        *
-       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
        */
-      public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.Builder addItemsBuilder() {
+      public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.Builder addItemsBuilder() {
         return getItemsFieldBuilder().addBuilder(
-            apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.getDefaultInstance());
+            apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.getDefaultInstance());
       }
       /**
        * <pre>
        * 列表
        * </pre>
        *
-       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
        */
-      public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.Builder addItemsBuilder(
+      public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.Builder addItemsBuilder(
           int index) {
         return getItemsFieldBuilder().addBuilder(
-            index, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.getDefaultInstance());
+            index, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.getDefaultInstance());
       }
       /**
        * <pre>
        * 列表
        * </pre>
        *
-       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitchAllocation items = 2;</code>
+       * <code>repeated .apollo.agency_push_switch.AgencyPushSwitch items = 2;</code>
        */
-      public java.util.List<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.Builder> 
+      public java.util.List<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.Builder> 
            getItemsBuilderList() {
         return getItemsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.Builder, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocationOrBuilder> 
+          apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.Builder, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchOrBuilder> 
           getItemsFieldBuilder() {
         if (itemsBuilder_ == null) {
           itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.Builder, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocationOrBuilder>(
+              apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.Builder, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchOrBuilder>(
                   items_,
                   ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
@@ -4107,10 +4107,10 @@ public final class AgencyPushSwitchOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_agency_push_switch_ListAgencyRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_agency_push_switch_AgencyPushSwitchAllocation_descriptor;
+    internal_static_apollo_agency_push_switch_AgencyPushSwitch_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_agency_push_switch_AgencyPushSwitchAllocation_fieldAccessorTable;
+      internal_static_apollo_agency_push_switch_AgencyPushSwitch_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_agency_push_switch_ChangeAgencyStatusRequest_descriptor;
   private static final 
@@ -4135,25 +4135,24 @@ public final class AgencyPushSwitchOuterClass {
       "\033google/protobuf/empty.proto\032\034google/api" +
       "/annotations.proto\"\033\n\rDeleteRequest\022\n\n\002i" +
       "d\030\001 \001(\003\"4\n\021ListAgencyRequest\022\014\n\004page\030\001 \001" +
-      "(\003\022\021\n\tpage_size\030\002 \001(\003\"\230\001\n\032AgencyPushSwit" +
-      "chAllocation\022\n\n\002id\030\001 \001(\003\022\022\n\nAgencyCode\030\002" +
-      " \001(\t\022\016\n\006switch\030\003 \001(\003\022\017\n\007updater\030\004 \001(\t\022\023\n" +
-      "\013update_time\030\005 \001(\t\022\017\n\007creator\030\006 \001(\t\022\023\n\013c" +
-      "reate_time\030\007 \001(\t\"7\n\031ChangeAgencyStatusRe" +
-      "quest\022\n\n\002id\030\001 \001(\003\022\016\n\006status\030\002 \001(\003\"i\n\022Lis" +
-      "tAgencyResponse\022\r\n\005total\030\001 \001(\003\022D\n\005items\030" +
-      "\002 \003(\01325.apollo.agency_push_switch.Agency" +
-      "PushSwitchAllocation2\263\004\n\027AgencyPushSwitc" +
-      "hService\022\203\001\n\004List\022,.apollo.agency_push_s" +
-      "witch.ListAgencyRequest\032-.apollo.agency_" +
-      "push_switch.ListAgencyResponse\"\036\202\323\344\223\002\030\022\026" +
-      "/v1/agency_push_switch\022\204\001\n\014ChangeStatus\022" +
-      "4.apollo.agency_push_switch.ChangeAgency" +
-      "StatusRequest\032\026.google.protobuf.Empty\"&\202" +
-      "\323\344\223\002 \032\033/v1/agency_push_switch/{id}:\001*\022\231\001" +
-      "\n\006Create\0225.apollo.agency_push_switch.Age" +
-      "ncyPushSwitchAllocation\0325.apollo.agency_" +
-      "push_switch.AgencyPushSwitchAllocation\"!" +
+      "(\003\022\021\n\tpage_size\030\002 \001(\003\"\216\001\n\020AgencyPushSwit" +
+      "ch\022\n\n\002id\030\001 \001(\003\022\022\n\nAgencyCode\030\002 \001(\t\022\016\n\006sw" +
+      "itch\030\003 \001(\003\022\017\n\007updater\030\004 \001(\t\022\023\n\013update_ti" +
+      "me\030\005 \001(\t\022\017\n\007creator\030\006 \001(\t\022\023\n\013create_time" +
+      "\030\007 \001(\t\"7\n\031ChangeAgencyStatusRequest\022\n\n\002i" +
+      "d\030\001 \001(\003\022\016\n\006status\030\002 \001(\003\"_\n\022ListAgencyRes" +
+      "ponse\022\r\n\005total\030\001 \001(\003\022:\n\005items\030\002 \003(\0132+.ap" +
+      "ollo.agency_push_switch.AgencyPushSwitch" +
+      "2\237\004\n\027AgencyPushSwitchService\022\203\001\n\004List\022,." +
+      "apollo.agency_push_switch.ListAgencyRequ" +
+      "est\032-.apollo.agency_push_switch.ListAgen" +
+      "cyResponse\"\036\202\323\344\223\002\030\022\026/v1/agency_push_swit" +
+      "ch\022\204\001\n\014ChangeStatus\0224.apollo.agency_push" +
+      "_switch.ChangeAgencyStatusRequest\032\026.goog" +
+      "le.protobuf.Empty\"&\202\323\344\223\002 \032\033/v1/agency_pu" +
+      "sh_switch/{id}:\001*\022\205\001\n\006Create\022+.apollo.ag" +
+      "ency_push_switch.AgencyPushSwitch\032+.apol" +
+      "lo.agency_push_switch.AgencyPushSwitch\"!" +
       "\202\323\344\223\002\033\"\026/v1/agency_push_switch:\001*\022o\n\006Del" +
       "ete\022(.apollo.agency_push_switch.DeleteRe" +
       "quest\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035*\033/" +
@@ -4180,11 +4179,11 @@ public final class AgencyPushSwitchOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_agency_push_switch_ListAgencyRequest_descriptor,
         new java.lang.String[] { "Page", "PageSize", });
-    internal_static_apollo_agency_push_switch_AgencyPushSwitchAllocation_descriptor =
+    internal_static_apollo_agency_push_switch_AgencyPushSwitch_descriptor =
       getDescriptor().getMessageTypes().get(2);
-    internal_static_apollo_agency_push_switch_AgencyPushSwitchAllocation_fieldAccessorTable = new
+    internal_static_apollo_agency_push_switch_AgencyPushSwitch_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_agency_push_switch_AgencyPushSwitchAllocation_descriptor,
+        internal_static_apollo_agency_push_switch_AgencyPushSwitch_descriptor,
         new java.lang.String[] { "Id", "AgencyCode", "Switch", "Updater", "UpdateTime", "Creator", "CreateTime", });
     internal_static_apollo_agency_push_switch_ChangeAgencyStatusRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);

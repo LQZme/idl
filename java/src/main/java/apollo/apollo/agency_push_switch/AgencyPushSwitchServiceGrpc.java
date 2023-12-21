@@ -77,29 +77,29 @@ public final class AgencyPushSwitchServiceGrpc {
     return getChangeStatusMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation,
-      apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation> getCreateMethod;
+  private static volatile io.grpc.MethodDescriptor<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch,
+      apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch> getCreateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Create",
-      requestType = apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.class,
-      responseType = apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.class,
+      requestType = apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.class,
+      responseType = apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation,
-      apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation> getCreateMethod() {
-    io.grpc.MethodDescriptor<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation> getCreateMethod;
+  public static io.grpc.MethodDescriptor<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch,
+      apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch> getCreateMethod() {
+    io.grpc.MethodDescriptor<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch> getCreateMethod;
     if ((getCreateMethod = AgencyPushSwitchServiceGrpc.getCreateMethod) == null) {
       synchronized (AgencyPushSwitchServiceGrpc.class) {
         if ((getCreateMethod = AgencyPushSwitchServiceGrpc.getCreateMethod) == null) {
           AgencyPushSwitchServiceGrpc.getCreateMethod = getCreateMethod =
-              io.grpc.MethodDescriptor.<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch, apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Create"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.getDefaultInstance()))
+                  apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation.getDefaultInstance()))
+                  apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch.getDefaultInstance()))
               .setSchemaDescriptor(new AgencyPushSwitchServiceMethodDescriptorSupplier("Create"))
               .build();
         }
@@ -212,8 +212,8 @@ public final class AgencyPushSwitchServiceGrpc {
      * 创建
      * </pre>
      */
-    public void create(apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation request,
-        io.grpc.stub.StreamObserver<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation> responseObserver) {
+    public void create(apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch request,
+        io.grpc.stub.StreamObserver<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateMethod(), responseObserver);
     }
 
@@ -247,8 +247,8 @@ public final class AgencyPushSwitchServiceGrpc {
             getCreateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation,
-                apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation>(
+                apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch,
+                apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch>(
                   this, METHODID_CREATE)))
           .addMethod(
             getDeleteMethod(),
@@ -302,8 +302,8 @@ public final class AgencyPushSwitchServiceGrpc {
      * 创建
      * </pre>
      */
-    public void create(apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation request,
-        io.grpc.stub.StreamObserver<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation> responseObserver) {
+    public void create(apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch request,
+        io.grpc.stub.StreamObserver<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request, responseObserver);
     }
@@ -359,7 +359,7 @@ public final class AgencyPushSwitchServiceGrpc {
      * 创建
      * </pre>
      */
-    public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation create(apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation request) {
+    public apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch create(apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateMethod(), getCallOptions(), request);
     }
@@ -416,8 +416,8 @@ public final class AgencyPushSwitchServiceGrpc {
      * 创建
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation> create(
-        apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation request) {
+    public com.google.common.util.concurrent.ListenableFuture<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch> create(
+        apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request);
     }
@@ -465,8 +465,8 @@ public final class AgencyPushSwitchServiceGrpc {
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_CREATE:
-          serviceImpl.create((apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation) request,
-              (io.grpc.stub.StreamObserver<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitchAllocation>) responseObserver);
+          serviceImpl.create((apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch) request,
+              (io.grpc.stub.StreamObserver<apollo.agency_push_switch.AgencyPushSwitchOuterClass.AgencyPushSwitch>) responseObserver);
           break;
         case METHODID_DELETE:
           serviceImpl.delete((apollo.agency_push_switch.AgencyPushSwitchOuterClass.DeleteRequest) request,

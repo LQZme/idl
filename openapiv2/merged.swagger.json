@@ -7711,6 +7711,41 @@
 		}
 	},
 	"definitions": {
+		"agency_push_switchAgencyPushSwitch": {
+			"properties": {
+				"AgencyCode": {
+					"title": "机构或部门code",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"switch": {
+					"format": "int64",
+					"title": "是否推送",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "更新人",
+					"type": "string"
+				}
+			},
+			"title": "推送控制表",
+			"type": "object"
+		},
 		"agency_push_switchAgencyPushSwitchAllocation": {
 			"properties": {
 				"AgencyCode": {

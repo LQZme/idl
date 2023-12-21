@@ -28,7 +28,7 @@ type AgencyPushSwitchServiceClient interface {
 	// 启用、停用
 	ChangeStatus(ctx context.Context, in *ChangeAgencyStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 创建
-	Create(ctx context.Context, in *AgencyPushSwitchAllocation, opts ...grpc.CallOption) (*AgencyPushSwitchAllocation, error)
+	Create(ctx context.Context, in *AgencyPushSwitch, opts ...grpc.CallOption) (*AgencyPushSwitch, error)
 	// 删除
 	Delete(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
@@ -59,8 +59,8 @@ func (c *agencyPushSwitchServiceClient) ChangeStatus(ctx context.Context, in *Ch
 	return out, nil
 }
 
-func (c *agencyPushSwitchServiceClient) Create(ctx context.Context, in *AgencyPushSwitchAllocation, opts ...grpc.CallOption) (*AgencyPushSwitchAllocation, error) {
-	out := new(AgencyPushSwitchAllocation)
+func (c *agencyPushSwitchServiceClient) Create(ctx context.Context, in *AgencyPushSwitch, opts ...grpc.CallOption) (*AgencyPushSwitch, error) {
+	out := new(AgencyPushSwitch)
 	err := c.cc.Invoke(ctx, "/apollo.agency_push_switch.AgencyPushSwitchService/Create", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -86,7 +86,7 @@ type AgencyPushSwitchServiceServer interface {
 	// 启用、停用
 	ChangeStatus(context.Context, *ChangeAgencyStatusRequest) (*emptypb.Empty, error)
 	// 创建
-	Create(context.Context, *AgencyPushSwitchAllocation) (*AgencyPushSwitchAllocation, error)
+	Create(context.Context, *AgencyPushSwitch) (*AgencyPushSwitch, error)
 	// 删除
 	Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedAgencyPushSwitchServiceServer()
@@ -102,7 +102,7 @@ func (UnimplementedAgencyPushSwitchServiceServer) List(context.Context, *ListAge
 func (UnimplementedAgencyPushSwitchServiceServer) ChangeStatus(context.Context, *ChangeAgencyStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
 }
-func (UnimplementedAgencyPushSwitchServiceServer) Create(context.Context, *AgencyPushSwitchAllocation) (*AgencyPushSwitchAllocation, error) {
+func (UnimplementedAgencyPushSwitchServiceServer) Create(context.Context, *AgencyPushSwitch) (*AgencyPushSwitch, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
 func (UnimplementedAgencyPushSwitchServiceServer) Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error) {
@@ -159,7 +159,7 @@ func _AgencyPushSwitchService_ChangeStatus_Handler(srv interface{}, ctx context.
 }
 
 func _AgencyPushSwitchService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(AgencyPushSwitchAllocation)
+	in := new(AgencyPushSwitch)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -171,7 +171,7 @@ func _AgencyPushSwitchService_Create_Handler(srv interface{}, ctx context.Contex
 		FullMethod: "/apollo.agency_push_switch.AgencyPushSwitchService/Create",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(AgencyPushSwitchServiceServer).Create(ctx, req.(*AgencyPushSwitchAllocation))
+		return srv.(AgencyPushSwitchServiceServer).Create(ctx, req.(*AgencyPushSwitch))
 	}
 	return interceptor(ctx, in, info, handler)
 }

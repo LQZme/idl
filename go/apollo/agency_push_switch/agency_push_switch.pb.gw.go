@@ -136,7 +136,7 @@ func local_request_AgencyPushSwitchService_ChangeStatus_0(ctx context.Context, m
 }
 
 func request_AgencyPushSwitchService_Create_0(ctx context.Context, marshaler runtime.Marshaler, client AgencyPushSwitchServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq AgencyPushSwitchAllocation
+	var protoReq AgencyPushSwitch
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -153,7 +153,7 @@ func request_AgencyPushSwitchService_Create_0(ctx context.Context, marshaler run
 }
 
 func local_request_AgencyPushSwitchService_Create_0(ctx context.Context, marshaler runtime.Marshaler, server AgencyPushSwitchServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq AgencyPushSwitchAllocation
+	var protoReq AgencyPushSwitch
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

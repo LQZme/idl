@@ -27,7 +27,7 @@ public final class AgencyPushSwitchOuterClass {
       "itch.proto\022\027hera.agency_push_switch\032\033goo" +
       "gle/protobuf/empty.proto\032\034google/api/ann" +
       "otations.proto\0322apollo/agency_push_switc" +
-      "h/agency_push_switch.proto2\325\004\n\035GlobalAge" +
+      "h/agency_push_switch.proto2\301\004\n\035GlobalAge" +
       "ncyPushSwitchService\022\212\001\n\004List\022,.apollo.a" +
       "gency_push_switch.ListAgencyRequest\032-.ap" +
       "ollo.agency_push_switch.ListAgencyRespon" +
@@ -35,17 +35,17 @@ public final class AgencyPushSwitchOuterClass {
       "h\022\213\001\n\014ChangeStatus\0224.apollo.agency_push_" +
       "switch.ChangeAgencyStatusRequest\032\026.googl" +
       "e.protobuf.Empty\"-\202\323\344\223\002\'\032\"/v1/global/age" +
-      "ncy_push_switch/{id}:\001*\022\240\001\n\006Create\0225.apo" +
-      "llo.agency_push_switch.AgencyPushSwitchA" +
-      "llocation\0325.apollo.agency_push_switch.Ag" +
-      "encyPushSwitchAllocation\"(\202\323\344\223\002\"\"\035/v1/gl" +
-      "obal/agency_push_switch:\001*\022v\n\006Delete\022(.a" +
-      "pollo.agency_push_switch.DeleteRequest\032\026" +
-      ".google.protobuf.Empty\"*\202\323\344\223\002$*\"/v1/glob" +
-      "al/agency_push_switch/{id}Bp\n\027hera.agenc" +
-      "y_push_switchB\032AgencyPushSwitchOuterClas" +
-      "sZ9gitlab.yzygs.com/physician/idl/go/her" +
-      "a/agency_push_switchb\006proto3"
+      "ncy_push_switch/{id}:\001*\022\214\001\n\006Create\022+.apo" +
+      "llo.agency_push_switch.AgencyPushSwitch\032" +
+      "+.apollo.agency_push_switch.AgencyPushSw" +
+      "itch\"(\202\323\344\223\002\"\"\035/v1/global/agency_push_swi" +
+      "tch:\001*\022v\n\006Delete\022(.apollo.agency_push_sw" +
+      "itch.DeleteRequest\032\026.google.protobuf.Emp" +
+      "ty\"*\202\323\344\223\002$*\"/v1/global/agency_push_switc" +
+      "h/{id}Bp\n\027hera.agency_push_switchB\032Agenc" +
+      "yPushSwitchOuterClassZ9gitlab.yzygs.com/" +
+      "physician/idl/go/hera/agency_push_switch" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
