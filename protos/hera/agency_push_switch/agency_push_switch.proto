@@ -30,10 +30,10 @@ service GlobalAgencyPushSwitchService {
       body: "*"
     };
   };
-  // 更新
+  // 删除
   rpc Delete(apollo.agency_push_switch.DeleteRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      delete: "/v1/global/agency_push_switch"
+      delete: "/v1/global/agency_push_switch/{id}"
       body: "*"
     };
   };

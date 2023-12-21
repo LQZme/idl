@@ -25,7 +25,7 @@ service AgencyPushSwitchService {
   // 创建
   rpc Create(AgencyPushSwitchAllocation) returns(AgencyPushSwitchAllocation) {
     option (google.api.http) = {
-      post: "/v1/external_treatment_plan"
+      post: "/v1/agency_push_switch"
       body: "*"
     };
   };
