@@ -760,6 +760,124 @@
 				]
 			}
 		},
+		"/v1/agency_push_switch": {
+			"get": {
+				"operationId": "AgencyPushSwitchService_List",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/agency_push_switchListAgencyResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取配置列表",
+				"tags": [
+					"AgencyPushSwitchService"
+				]
+			}
+		},
+		"/v1/agency_push_switch/{id}": {
+			"delete": {
+				"operationId": "AgencyPushSwitchService_Delete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除",
+				"tags": [
+					"AgencyPushSwitchService"
+				]
+			},
+			"put": {
+				"operationId": "AgencyPushSwitchService_ChangeStatus",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"status": {
+									"format": "int64",
+									"title": "状态 1启用 -1停用",
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "启用、停用",
+				"tags": [
+					"AgencyPushSwitchService"
+				]
+			}
+		},
 		"/v1/algo/record": {
 			"get": {
 				"operationId": "AlgoRecordService_GetTAlgoRecord",
@@ -7444,6 +7562,59 @@
 		}
 	},
 	"definitions": {
+		"agency_push_switchAgencyPushSwitchAllocation": {
+			"properties": {
+				"AgencyCode": {
+					"title": "机构或部门code",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"switch": {
+					"format": "int64",
+					"title": "是否启动",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "更新人",
+					"type": "string"
+				}
+			},
+			"title": "推送控制表",
+			"type": "object"
+		},
+		"agency_push_switchListAgencyResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/agency_push_switchAgencyPushSwitchAllocation",
+						"type": "object"
+					},
+					"title": "列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"apolloexternal_treatment_medical_adviceCreateUpdateResponse": {
 			"properties": {
 				"create_time": {
