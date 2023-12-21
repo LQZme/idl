@@ -50,7 +50,7 @@ message ListAgencyRequest {
 message AgencyPushSwitchAllocation {
   int64 id = 1;
   string AgencyCode = 2; // 机构或部门code
-  int64 switch = 3; // 是否启动
+  int64  switch = 3; // 是否推送
   string updater = 4; // 更新人
   string update_time = 5; // 更新时间
   string creator = 6; // 创建人

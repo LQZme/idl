@@ -17,12 +17,12 @@ service GlobalAgencyPushSwitchService {
     };
   };
   // 启用、停用
-/*  rpc ChangeStatus(apollo.agency_push_switch.ChangeAgencyStatusRequest) returns(google.protobuf.Empty) {
+  rpc ChangeStatus(apollo.agency_push_switch.ChangeAgencyStatusRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       put: "/v1/global/agency_push_switch/{id}"
       body: "*"
     };
-  };*/
+  };
   // 创建
   rpc Create(apollo.agency_push_switch.AgencyPushSwitchAllocation) returns(apollo.agency_push_switch.AgencyPushSwitchAllocation) {
     option (google.api.http) = {
@@ -31,9 +31,9 @@ service GlobalAgencyPushSwitchService {
     };
   };
   // 删除
-/*  rpc Delete(apollo.agency_push_switch.DeleteRequest) returns(google.protobuf.Empty) {
+  rpc Delete(apollo.agency_push_switch.DeleteRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       delete: "/v1/global/agency_push_switch/{id}"
     };
-  };*/
+  };
 }
