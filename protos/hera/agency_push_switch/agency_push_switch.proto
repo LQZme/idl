@@ -19,7 +19,7 @@ service GlobalAgencyPushSwitchService {
   // 启用、停用
   rpc ChangeStatus(apollo.agency_push_switch.ChangeAgencyStatusRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      put: "/v1/global/agency_push_switch/{code}"
+      put: "/v1/global/agency_push_switch/{id}"
       body: "*"
     };
   };
