@@ -1073,7 +1073,7 @@ public final class AgencyPushSwitchOuterClass {
 
     /**
      * <pre>
-     * 是否启动
+     * 是否推送
      * </pre>
      *
      * <code>int64 switch = 3;</code>
@@ -1267,7 +1267,7 @@ public final class AgencyPushSwitchOuterClass {
     private long switch_ = 0L;
     /**
      * <pre>
-     * 是否启动
+     * 是否推送
      * </pre>
      *
      * <code>int64 switch = 3;</code>
@@ -2067,7 +2067,7 @@ public final class AgencyPushSwitchOuterClass {
       private long switch_ ;
       /**
        * <pre>
-       * 是否启动
+       * 是否推送
        * </pre>
        *
        * <code>int64 switch = 3;</code>
@@ -2079,7 +2079,7 @@ public final class AgencyPushSwitchOuterClass {
       }
       /**
        * <pre>
-       * 是否启动
+       * 是否推送
        * </pre>
        *
        * <code>int64 switch = 3;</code>
@@ -2095,7 +2095,7 @@ public final class AgencyPushSwitchOuterClass {
       }
       /**
        * <pre>
-       * 是否启动
+       * 是否推送
        * </pre>
        *
        * <code>int64 switch = 3;</code>

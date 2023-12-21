@@ -132,7 +132,7 @@ type AgencyPushSwitchAllocation struct {
 
 	Id         int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
 	AgencyCode string `protobuf:"bytes,2,opt,name=AgencyCode,proto3" json:"AgencyCode,omitempty"`                   // 机构或部门code
-	Switch     int64  `protobuf:"varint,3,opt,name=switch,proto3" json:"switch,omitempty"`                          // 是否启动
+	Switch     int64  `protobuf:"varint,3,opt,name=switch,proto3" json:"switch,omitempty"`                          // 是否推送
 	Updater    string `protobuf:"bytes,4,opt,name=updater,proto3" json:"updater,omitempty"`                         // 更新人
 	UpdateTime string `protobuf:"bytes,5,opt,name=update_time,json=updateTime,proto3" json:"update_time,omitempty"` // 更新时间
 	Creator    string `protobuf:"bytes,6,opt,name=creator,proto3" json:"creator,omitempty"`                         // 创建人

@@ -181,7 +181,7 @@
         "switch": {
           "type": "string",
           "format": "int64",
-          "title": "是否启动"
+          "title": "是否推送"
         },
         "updater": {
           "type": "string",
