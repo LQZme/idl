@@ -12,6 +12,7 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
+	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -25,8 +26,12 @@ const _ = grpc.SupportPackageIsVersion7
 type GlobalAgencyPushSwitchServiceClient interface {
 	// 获取方案列表
 	List(ctx context.Context, in *agency_push_switch.ListAgencyRequest, opts ...grpc.CallOption) (*agency_push_switch.ListAgencyResponse, error)
+	// 启用、停用
+	ChangeStatus(ctx context.Context, in *agency_push_switch.ChangeAgencyStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 创建
 	Create(ctx context.Context, in *agency_push_switch.AgencyPushSwitchAllocation, opts ...grpc.CallOption) (*agency_push_switch.AgencyPushSwitchAllocation, error)
+	// 删除
+	Delete(ctx context.Context, in *agency_push_switch.DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type globalAgencyPushSwitchServiceClient struct {
@@ -46,9 +51,27 @@ func (c *globalAgencyPushSwitchServiceClient) List(ctx context.Context, in *agen
 	return out, nil
 }
 
+func (c *globalAgencyPushSwitchServiceClient) ChangeStatus(ctx context.Context, in *agency_push_switch.ChangeAgencyStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/hera.agency_push_switch.GlobalAgencyPushSwitchService/ChangeStatus", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *globalAgencyPushSwitchServiceClient) Create(ctx context.Context, in *agency_push_switch.AgencyPushSwitchAllocation, opts ...grpc.CallOption) (*agency_push_switch.AgencyPushSwitchAllocation, error) {
 	out := new(agency_push_switch.AgencyPushSwitchAllocation)
 	err := c.cc.Invoke(ctx, "/hera.agency_push_switch.GlobalAgencyPushSwitchService/Create", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *globalAgencyPushSwitchServiceClient) Delete(ctx context.Context, in *agency_push_switch.DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/hera.agency_push_switch.GlobalAgencyPushSwitchService/Delete", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -61,8 +84,12 @@ func (c *globalAgencyPushSwitchServiceClient) Create(ctx context.Context, in *ag
 type GlobalAgencyPushSwitchServiceServer interface {
 	// 获取方案列表
 	List(context.Context, *agency_push_switch.ListAgencyRequest) (*agency_push_switch.ListAgencyResponse, error)
+	// 启用、停用
+	ChangeStatus(context.Context, *agency_push_switch.ChangeAgencyStatusRequest) (*emptypb.Empty, error)
 	// 创建
 	Create(context.Context, *agency_push_switch.AgencyPushSwitchAllocation) (*agency_push_switch.AgencyPushSwitchAllocation, error)
+	// 删除
+	Delete(context.Context, *agency_push_switch.DeleteRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedGlobalAgencyPushSwitchServiceServer()
 }
 
@@ -73,8 +100,14 @@ type UnimplementedGlobalAgencyPushSwitchServiceServer struct {
 func (UnimplementedGlobalAgencyPushSwitchServiceServer) List(context.Context, *agency_push_switch.ListAgencyRequest) (*agency_push_switch.ListAgencyResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
+func (UnimplementedGlobalAgencyPushSwitchServiceServer) ChangeStatus(context.Context, *agency_push_switch.ChangeAgencyStatusRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
+}
 func (UnimplementedGlobalAgencyPushSwitchServiceServer) Create(context.Context, *agency_push_switch.AgencyPushSwitchAllocation) (*agency_push_switch.AgencyPushSwitchAllocation, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
+}
+func (UnimplementedGlobalAgencyPushSwitchServiceServer) Delete(context.Context, *agency_push_switch.DeleteRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Delete not implemented")
 }
 func (UnimplementedGlobalAgencyPushSwitchServiceServer) mustEmbedUnimplementedGlobalAgencyPushSwitchServiceServer() {
 }
@@ -108,6 +141,24 @@ func _GlobalAgencyPushSwitchService_List_Handler(srv interface{}, ctx context.Co
 	return interceptor(ctx, in, info, handler)
 }
 
+func _GlobalAgencyPushSwitchService_ChangeStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(agency_push_switch.ChangeAgencyStatusRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(GlobalAgencyPushSwitchServiceServer).ChangeStatus(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/hera.agency_push_switch.GlobalAgencyPushSwitchService/ChangeStatus",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(GlobalAgencyPushSwitchServiceServer).ChangeStatus(ctx, req.(*agency_push_switch.ChangeAgencyStatusRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _GlobalAgencyPushSwitchService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(agency_push_switch.AgencyPushSwitchAllocation)
 	if err := dec(in); err != nil {
@@ -126,6 +177,24 @@ func _GlobalAgencyPushSwitchService_Create_Handler(srv interface{}, ctx context.
 	return interceptor(ctx, in, info, handler)
 }
 
+func _GlobalAgencyPushSwitchService_Delete_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(agency_push_switch.DeleteRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(GlobalAgencyPushSwitchServiceServer).Delete(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/hera.agency_push_switch.GlobalAgencyPushSwitchService/Delete",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(GlobalAgencyPushSwitchServiceServer).Delete(ctx, req.(*agency_push_switch.DeleteRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // GlobalAgencyPushSwitchService_ServiceDesc is the grpc.ServiceDesc for GlobalAgencyPushSwitchService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -138,8 +207,16 @@ var GlobalAgencyPushSwitchService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _GlobalAgencyPushSwitchService_List_Handler,
 		},
 		{
+			MethodName: "ChangeStatus",
+			Handler:    _GlobalAgencyPushSwitchService_ChangeStatus_Handler,
+		},
+		{
 			MethodName: "Create",
 			Handler:    _GlobalAgencyPushSwitchService_Create_Handler,
+		},
+		{
+			MethodName: "Delete",
+			Handler:    _GlobalAgencyPushSwitchService_Delete_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
