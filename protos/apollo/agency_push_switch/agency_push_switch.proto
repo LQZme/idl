@@ -18,7 +18,7 @@ service AgencyPushSwitchService {
   // 启用、停用
   rpc ChangeStatus(ChangeAgencyStatusRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
-      put: "/v1/agency_push_switch/{id}"
+      put: "/v1/agency_push_switch"
       body: "*"
     };
   };
