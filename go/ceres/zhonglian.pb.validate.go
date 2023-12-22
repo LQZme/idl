@@ -90,8 +90,6 @@ func (m *PushRequest) validate(all bool) error {
 
 	// no validation rules for OrgId
 
-	// no validation rules for DeptId
-
 	if len(errors) > 0 {
 		return PushRequestMultiError(errors)
 	}

@@ -72,26 +72,6 @@ public final class ZhonglianOuterClass {
      */
     com.google.protobuf.ByteString
         getOrgIdBytes();
-
-    /**
-     * <pre>
-     * 部门id
-     * </pre>
-     *
-     * <code>string dept_id = 4;</code>
-     * @return The deptId.
-     */
-    java.lang.String getDeptId();
-    /**
-     * <pre>
-     * 部门id
-     * </pre>
-     *
-     * <code>string dept_id = 4;</code>
-     * @return The bytes for deptId.
-     */
-    com.google.protobuf.ByteString
-        getDeptIdBytes();
   }
   /**
    * Protobuf type {@code ceres.zhonglian.PushRequest}
@@ -108,7 +88,6 @@ public final class ZhonglianOuterClass {
     private PushRequest() {
       username_ = "";
       orgId_ = "";
-      deptId_ = "";
     }
 
     @java.lang.Override
@@ -251,53 +230,6 @@ public final class ZhonglianOuterClass {
       }
     }
 
-    public static final int DEPT_ID_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object deptId_ = "";
-    /**
-     * <pre>
-     * 部门id
-     * </pre>
-     *
-     * <code>string dept_id = 4;</code>
-     * @return The deptId.
-     */
-    @java.lang.Override
-    public java.lang.String getDeptId() {
-      java.lang.Object ref = deptId_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        deptId_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 部门id
-     * </pre>
-     *
-     * <code>string dept_id = 4;</code>
-     * @return The bytes for deptId.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getDeptIdBytes() {
-      java.lang.Object ref = deptId_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        deptId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -321,9 +253,6 @@ public final class ZhonglianOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, orgId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, deptId_);
-      }
       getUnknownFields().writeTo(output);
     }
 
@@ -342,9 +271,6 @@ public final class ZhonglianOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, orgId_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, deptId_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -370,8 +296,6 @@ public final class ZhonglianOuterClass {
           .equals(other.getUsername())) return false;
       if (!getOrgId()
           .equals(other.getOrgId())) return false;
-      if (!getDeptId()
-          .equals(other.getDeptId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -391,8 +315,6 @@ public final class ZhonglianOuterClass {
       hash = (53 * hash) + getUsername().hashCode();
       hash = (37 * hash) + ORG_ID_FIELD_NUMBER;
       hash = (53 * hash) + getOrgId().hashCode();
-      hash = (37 * hash) + DEPT_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getDeptId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -531,7 +453,6 @@ public final class ZhonglianOuterClass {
         }
         username_ = "";
         orgId_ = "";
-        deptId_ = "";
         return this;
       }
 
@@ -575,9 +496,6 @@ public final class ZhonglianOuterClass {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.orgId_ = orgId_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.deptId_ = deptId_;
         }
       }
 
@@ -638,11 +556,6 @@ public final class ZhonglianOuterClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (!other.getDeptId().isEmpty()) {
-          deptId_ = other.deptId_;
-          bitField0_ |= 0x00000008;
-          onChanged();
-        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -686,11 +599,6 @@ public final class ZhonglianOuterClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
-              case 34: {
-                deptId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1010,98 +918,6 @@ public final class ZhonglianOuterClass {
         onChanged();
         return this;
       }
-
-      private java.lang.Object deptId_ = "";
-      /**
-       * <pre>
-       * 部门id
-       * </pre>
-       *
-       * <code>string dept_id = 4;</code>
-       * @return The deptId.
-       */
-      public java.lang.String getDeptId() {
-        java.lang.Object ref = deptId_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          deptId_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 部门id
-       * </pre>
-       *
-       * <code>string dept_id = 4;</code>
-       * @return The bytes for deptId.
-       */
-      public com.google.protobuf.ByteString
-          getDeptIdBytes() {
-        java.lang.Object ref = deptId_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          deptId_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 部门id
-       * </pre>
-       *
-       * <code>string dept_id = 4;</code>
-       * @param value The deptId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDeptId(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        deptId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 部门id
-       * </pre>
-       *
-       * <code>string dept_id = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDeptId() {
-        deptId_ = getDefaultInstance().getDeptId();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 部门id
-       * </pre>
-       *
-       * <code>string dept_id = 4;</code>
-       * @param value The bytes for deptId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDeptIdBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        deptId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -1182,17 +998,17 @@ public final class ZhonglianOuterClass {
     java.lang.String[] descriptorData = {
       "\n\025ceres/zhonglian.proto\022\017ceres.zhonglian" +
       "\032\033google/protobuf/empty.proto\032(zeus/medi" +
-      "cal_record/medical_record.proto\"\207\001\n\013Push" +
-      "Request\022E\n\013update_info\030\001 \001(\01320.zeus.medi" +
-      "cal_record.UpdateMedicalRecordResponse\022\020" +
-      "\n\010username\030\002 \001(\t\022\016\n\006org_id\030\003 \001(\t\022\017\n\007dept" +
-      "_id\030\004 \001(\t2\251\001\n\023ZhonglianHisService\022E\n\013Pus" +
-      "hEmrInfo\022\034.ceres.zhonglian.PushRequest\032\026" +
-      ".google.protobuf.Empty\"\000\022K\n\021PushMedicalR" +
-      "ecord\022\034.ceres.zhonglian.PushRequest\032\026.go" +
-      "ogle.protobuf.Empty\"\000BY\n\017ceres.zhonglian" +
-      "B\023ZhonglianOuterClassZ1gitlab.yzygs.com/" +
-      "physician/idl/go/ceres/zhonglianb\006proto3"
+      "cal_record/medical_record.proto\"v\n\013PushR" +
+      "equest\022E\n\013update_info\030\001 \001(\01320.zeus.medic" +
+      "al_record.UpdateMedicalRecordResponse\022\020\n" +
+      "\010username\030\002 \001(\t\022\016\n\006org_id\030\003 \001(\t2\251\001\n\023Zhon" +
+      "glianHisService\022E\n\013PushEmrInfo\022\034.ceres.z" +
+      "honglian.PushRequest\032\026.google.protobuf.E" +
+      "mpty\"\000\022K\n\021PushMedicalRecord\022\034.ceres.zhon" +
+      "glian.PushRequest\032\026.google.protobuf.Empt" +
+      "y\"\000BY\n\017ceres.zhonglianB\023ZhonglianOuterCl" +
+      "assZ1gitlab.yzygs.com/physician/idl/go/c" +
+      "eres/zhonglianb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1205,7 +1021,7 @@ public final class ZhonglianOuterClass {
     internal_static_ceres_zhonglian_PushRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_ceres_zhonglian_PushRequest_descriptor,
-        new java.lang.String[] { "UpdateInfo", "Username", "OrgId", "DeptId", });
+        new java.lang.String[] { "UpdateInfo", "Username", "OrgId", });
     com.google.protobuf.EmptyProto.getDescriptor();
     zeus.medical_record.MedicalRecordOuterClass.getDescriptor();
   }
