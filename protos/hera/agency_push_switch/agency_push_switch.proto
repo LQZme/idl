@@ -1,0 +1,39 @@
+syntax = "proto3";
+
+package hera.agency_push_switch;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/hera/agency_push_switch";
+option java_package = "hera.agency_push_switch";
+option java_outer_classname = "AgencyPushSwitchOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+import "apollo/agency_push_switch/agency_push_switch.proto";
+
+service GlobalAgencyPushSwitchService {
+  // 获取方案列表
+  rpc List(apollo.agency_push_switch.ListAgencyRequest) returns(apollo.agency_push_switch.ListAgencyResponse) {
+    option (google.api.http) = {
+      get: "/v1/global/agency_push_switch"
+    };
+  };
+  // 启用、停用
+  rpc ChangeStatus(apollo.agency_push_switch.ChangeAgencyStatusRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/global/agency_push_switch"
+      body: "*"
+    };
+  };
+  // 创建
+  rpc Create(apollo.agency_push_switch.AgencyPushSwitch) returns(apollo.agency_push_switch.AgencyPushSwitch) {
+    option (google.api.http) = {
+      post: "/v1/global/agency_push_switch"
+      body: "*"
+    };
+  };
+  // 删除
+  rpc Delete(apollo.agency_push_switch.DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/global/agency_push_switch/{id}"
+    };
+  };
+}

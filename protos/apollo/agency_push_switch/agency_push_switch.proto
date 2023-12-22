@@ -1,0 +1,70 @@
+syntax = "proto3";
+
+package apollo.agency_push_switch;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/agency_push_switch";
+option java_package = "apollo.agency_push_switch";
+option java_outer_classname = "AgencyPushSwitchOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service AgencyPushSwitchService {
+  // 获取配置列表
+  rpc List(ListAgencyRequest) returns(ListAgencyResponse) {
+    option (google.api.http) = {
+      get: "/v1/agency_push_switch"
+    };
+  };
+  // 启用、停用
+  rpc ChangeStatus(ChangeAgencyStatusRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      put: "/v1/agency_push_switch"
+      body: "*"
+    };
+  };
+  // 创建
+  rpc Create(AgencyPushSwitch) returns(AgencyPushSwitch) {
+    option (google.api.http) = {
+      post: "/v1/agency_push_switch"
+      body: "*"
+    };
+  };
+  // 删除
+  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/agency_push_switch/{id}"
+    };
+  };
+}
+
+message DeleteRequest {
+  int64 id = 1;
+}
+
+message ListAgencyRequest {
+  int64 page = 1;
+  int64 page_size = 2;
+}
+
+// 推送控制表
+message AgencyPushSwitch {
+  int64 id = 1;
+  string AgencyCode = 2; // 机构或部门code
+  int64  switch = 3; // 是否推送
+  string updater = 4; // 更新人
+  string update_time = 5; // 更新时间
+  string creator = 6; // 创建人
+  string create_time = 7; // 创建时间
+}
+
+message ChangeAgencyStatusRequest {
+  int64 id     = 1;
+  int64 status = 2; // 状态 1启用 -1停用
+  string updater = 3; // 更新人
+}
+
+message ListAgencyResponse {
+  int64 total = 1; // 总数
+  repeated AgencyPushSwitch items = 2; // 列表
+}
+
