@@ -14,6 +14,979 @@ public final class ZhonglianOuterClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface PushRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:ceres.zhonglian.PushRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>.zeus.medical_record.UpdateMedicalRecordResponse update_info = 1;</code>
+     * @return Whether the updateInfo field is set.
+     */
+    boolean hasUpdateInfo();
+    /**
+     * <code>.zeus.medical_record.UpdateMedicalRecordResponse update_info = 1;</code>
+     * @return The updateInfo.
+     */
+    zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse getUpdateInfo();
+    /**
+     * <code>.zeus.medical_record.UpdateMedicalRecordResponse update_info = 1;</code>
+     */
+    zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponseOrBuilder getUpdateInfoOrBuilder();
+
+    /**
+     * <pre>
+     * 用户名
+     * </pre>
+     *
+     * <code>string username = 2;</code>
+     * @return The username.
+     */
+    java.lang.String getUsername();
+    /**
+     * <pre>
+     * 用户名
+     * </pre>
+     *
+     * <code>string username = 2;</code>
+     * @return The bytes for username.
+     */
+    com.google.protobuf.ByteString
+        getUsernameBytes();
+
+    /**
+     * <pre>
+     * 机构id
+     * </pre>
+     *
+     * <code>string org_id = 3;</code>
+     * @return The orgId.
+     */
+    java.lang.String getOrgId();
+    /**
+     * <pre>
+     * 机构id
+     * </pre>
+     *
+     * <code>string org_id = 3;</code>
+     * @return The bytes for orgId.
+     */
+    com.google.protobuf.ByteString
+        getOrgIdBytes();
+  }
+  /**
+   * Protobuf type {@code ceres.zhonglian.PushRequest}
+   */
+  public static final class PushRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:ceres.zhonglian.PushRequest)
+      PushRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use PushRequest.newBuilder() to construct.
+    private PushRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private PushRequest() {
+      username_ = "";
+      orgId_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new PushRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return ceres.zhonglian.ZhonglianOuterClass.internal_static_ceres_zhonglian_PushRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return ceres.zhonglian.ZhonglianOuterClass.internal_static_ceres_zhonglian_PushRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              ceres.zhonglian.ZhonglianOuterClass.PushRequest.class, ceres.zhonglian.ZhonglianOuterClass.PushRequest.Builder.class);
+    }
+
+    public static final int UPDATE_INFO_FIELD_NUMBER = 1;
+    private zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse updateInfo_;
+    /**
+     * <code>.zeus.medical_record.UpdateMedicalRecordResponse update_info = 1;</code>
+     * @return Whether the updateInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasUpdateInfo() {
+      return updateInfo_ != null;
+    }
+    /**
+     * <code>.zeus.medical_record.UpdateMedicalRecordResponse update_info = 1;</code>
+     * @return The updateInfo.
+     */
+    @java.lang.Override
+    public zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse getUpdateInfo() {
+      return updateInfo_ == null ? zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse.getDefaultInstance() : updateInfo_;
+    }
+    /**
+     * <code>.zeus.medical_record.UpdateMedicalRecordResponse update_info = 1;</code>
+     */
+    @java.lang.Override
+    public zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponseOrBuilder getUpdateInfoOrBuilder() {
+      return updateInfo_ == null ? zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse.getDefaultInstance() : updateInfo_;
+    }
+
+    public static final int USERNAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object username_ = "";
+    /**
+     * <pre>
+     * 用户名
+     * </pre>
+     *
+     * <code>string username = 2;</code>
+     * @return The username.
+     */
+    @java.lang.Override
+    public java.lang.String getUsername() {
+      java.lang.Object ref = username_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        username_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 用户名
+     * </pre>
+     *
+     * <code>string username = 2;</code>
+     * @return The bytes for username.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUsernameBytes() {
+      java.lang.Object ref = username_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        username_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ORG_ID_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object orgId_ = "";
+    /**
+     * <pre>
+     * 机构id
+     * </pre>
+     *
+     * <code>string org_id = 3;</code>
+     * @return The orgId.
+     */
+    @java.lang.Override
+    public java.lang.String getOrgId() {
+      java.lang.Object ref = orgId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        orgId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构id
+     * </pre>
+     *
+     * <code>string org_id = 3;</code>
+     * @return The bytes for orgId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOrgIdBytes() {
+      java.lang.Object ref = orgId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        orgId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (updateInfo_ != null) {
+        output.writeMessage(1, getUpdateInfo());
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(username_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, username_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, orgId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (updateInfo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getUpdateInfo());
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(username_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, username_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(orgId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, orgId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof ceres.zhonglian.ZhonglianOuterClass.PushRequest)) {
+        return super.equals(obj);
+      }
+      ceres.zhonglian.ZhonglianOuterClass.PushRequest other = (ceres.zhonglian.ZhonglianOuterClass.PushRequest) obj;
+
+      if (hasUpdateInfo() != other.hasUpdateInfo()) return false;
+      if (hasUpdateInfo()) {
+        if (!getUpdateInfo()
+            .equals(other.getUpdateInfo())) return false;
+      }
+      if (!getUsername()
+          .equals(other.getUsername())) return false;
+      if (!getOrgId()
+          .equals(other.getOrgId())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasUpdateInfo()) {
+        hash = (37 * hash) + UPDATE_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getUpdateInfo().hashCode();
+      }
+      hash = (37 * hash) + USERNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getUsername().hashCode();
+      hash = (37 * hash) + ORG_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getOrgId().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static ceres.zhonglian.ZhonglianOuterClass.PushRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static ceres.zhonglian.ZhonglianOuterClass.PushRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static ceres.zhonglian.ZhonglianOuterClass.PushRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static ceres.zhonglian.ZhonglianOuterClass.PushRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static ceres.zhonglian.ZhonglianOuterClass.PushRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static ceres.zhonglian.ZhonglianOuterClass.PushRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static ceres.zhonglian.ZhonglianOuterClass.PushRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static ceres.zhonglian.ZhonglianOuterClass.PushRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static ceres.zhonglian.ZhonglianOuterClass.PushRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static ceres.zhonglian.ZhonglianOuterClass.PushRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static ceres.zhonglian.ZhonglianOuterClass.PushRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static ceres.zhonglian.ZhonglianOuterClass.PushRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(ceres.zhonglian.ZhonglianOuterClass.PushRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code ceres.zhonglian.PushRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:ceres.zhonglian.PushRequest)
+        ceres.zhonglian.ZhonglianOuterClass.PushRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return ceres.zhonglian.ZhonglianOuterClass.internal_static_ceres_zhonglian_PushRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return ceres.zhonglian.ZhonglianOuterClass.internal_static_ceres_zhonglian_PushRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                ceres.zhonglian.ZhonglianOuterClass.PushRequest.class, ceres.zhonglian.ZhonglianOuterClass.PushRequest.Builder.class);
+      }
+
+      // Construct using ceres.zhonglian.ZhonglianOuterClass.PushRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        updateInfo_ = null;
+        if (updateInfoBuilder_ != null) {
+          updateInfoBuilder_.dispose();
+          updateInfoBuilder_ = null;
+        }
+        username_ = "";
+        orgId_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return ceres.zhonglian.ZhonglianOuterClass.internal_static_ceres_zhonglian_PushRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public ceres.zhonglian.ZhonglianOuterClass.PushRequest getDefaultInstanceForType() {
+        return ceres.zhonglian.ZhonglianOuterClass.PushRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public ceres.zhonglian.ZhonglianOuterClass.PushRequest build() {
+        ceres.zhonglian.ZhonglianOuterClass.PushRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public ceres.zhonglian.ZhonglianOuterClass.PushRequest buildPartial() {
+        ceres.zhonglian.ZhonglianOuterClass.PushRequest result = new ceres.zhonglian.ZhonglianOuterClass.PushRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(ceres.zhonglian.ZhonglianOuterClass.PushRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.updateInfo_ = updateInfoBuilder_ == null
+              ? updateInfo_
+              : updateInfoBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.username_ = username_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.orgId_ = orgId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof ceres.zhonglian.ZhonglianOuterClass.PushRequest) {
+          return mergeFrom((ceres.zhonglian.ZhonglianOuterClass.PushRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(ceres.zhonglian.ZhonglianOuterClass.PushRequest other) {
+        if (other == ceres.zhonglian.ZhonglianOuterClass.PushRequest.getDefaultInstance()) return this;
+        if (other.hasUpdateInfo()) {
+          mergeUpdateInfo(other.getUpdateInfo());
+        }
+        if (!other.getUsername().isEmpty()) {
+          username_ = other.username_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getOrgId().isEmpty()) {
+          orgId_ = other.orgId_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                input.readMessage(
+                    getUpdateInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                username_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                orgId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse updateInfo_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse, zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse.Builder, zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponseOrBuilder> updateInfoBuilder_;
+      /**
+       * <code>.zeus.medical_record.UpdateMedicalRecordResponse update_info = 1;</code>
+       * @return Whether the updateInfo field is set.
+       */
+      public boolean hasUpdateInfo() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>.zeus.medical_record.UpdateMedicalRecordResponse update_info = 1;</code>
+       * @return The updateInfo.
+       */
+      public zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse getUpdateInfo() {
+        if (updateInfoBuilder_ == null) {
+          return updateInfo_ == null ? zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse.getDefaultInstance() : updateInfo_;
+        } else {
+          return updateInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.zeus.medical_record.UpdateMedicalRecordResponse update_info = 1;</code>
+       */
+      public Builder setUpdateInfo(zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse value) {
+        if (updateInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          updateInfo_ = value;
+        } else {
+          updateInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.zeus.medical_record.UpdateMedicalRecordResponse update_info = 1;</code>
+       */
+      public Builder setUpdateInfo(
+          zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse.Builder builderForValue) {
+        if (updateInfoBuilder_ == null) {
+          updateInfo_ = builderForValue.build();
+        } else {
+          updateInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.zeus.medical_record.UpdateMedicalRecordResponse update_info = 1;</code>
+       */
+      public Builder mergeUpdateInfo(zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse value) {
+        if (updateInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            updateInfo_ != null &&
+            updateInfo_ != zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse.getDefaultInstance()) {
+            getUpdateInfoBuilder().mergeFrom(value);
+          } else {
+            updateInfo_ = value;
+          }
+        } else {
+          updateInfoBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.zeus.medical_record.UpdateMedicalRecordResponse update_info = 1;</code>
+       */
+      public Builder clearUpdateInfo() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        updateInfo_ = null;
+        if (updateInfoBuilder_ != null) {
+          updateInfoBuilder_.dispose();
+          updateInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.zeus.medical_record.UpdateMedicalRecordResponse update_info = 1;</code>
+       */
+      public zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse.Builder getUpdateInfoBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return getUpdateInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.zeus.medical_record.UpdateMedicalRecordResponse update_info = 1;</code>
+       */
+      public zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponseOrBuilder getUpdateInfoOrBuilder() {
+        if (updateInfoBuilder_ != null) {
+          return updateInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return updateInfo_ == null ?
+              zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse.getDefaultInstance() : updateInfo_;
+        }
+      }
+      /**
+       * <code>.zeus.medical_record.UpdateMedicalRecordResponse update_info = 1;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse, zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse.Builder, zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponseOrBuilder> 
+          getUpdateInfoFieldBuilder() {
+        if (updateInfoBuilder_ == null) {
+          updateInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse, zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse.Builder, zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponseOrBuilder>(
+                  getUpdateInfo(),
+                  getParentForChildren(),
+                  isClean());
+          updateInfo_ = null;
+        }
+        return updateInfoBuilder_;
+      }
+
+      private java.lang.Object username_ = "";
+      /**
+       * <pre>
+       * 用户名
+       * </pre>
+       *
+       * <code>string username = 2;</code>
+       * @return The username.
+       */
+      public java.lang.String getUsername() {
+        java.lang.Object ref = username_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          username_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 用户名
+       * </pre>
+       *
+       * <code>string username = 2;</code>
+       * @return The bytes for username.
+       */
+      public com.google.protobuf.ByteString
+          getUsernameBytes() {
+        java.lang.Object ref = username_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          username_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 用户名
+       * </pre>
+       *
+       * <code>string username = 2;</code>
+       * @param value The username to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUsername(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        username_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户名
+       * </pre>
+       *
+       * <code>string username = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUsername() {
+        username_ = getDefaultInstance().getUsername();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户名
+       * </pre>
+       *
+       * <code>string username = 2;</code>
+       * @param value The bytes for username to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUsernameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        username_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object orgId_ = "";
+      /**
+       * <pre>
+       * 机构id
+       * </pre>
+       *
+       * <code>string org_id = 3;</code>
+       * @return The orgId.
+       */
+      public java.lang.String getOrgId() {
+        java.lang.Object ref = orgId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          orgId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构id
+       * </pre>
+       *
+       * <code>string org_id = 3;</code>
+       * @return The bytes for orgId.
+       */
+      public com.google.protobuf.ByteString
+          getOrgIdBytes() {
+        java.lang.Object ref = orgId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          orgId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构id
+       * </pre>
+       *
+       * <code>string org_id = 3;</code>
+       * @param value The orgId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOrgId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        orgId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构id
+       * </pre>
+       *
+       * <code>string org_id = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOrgId() {
+        orgId_ = getDefaultInstance().getOrgId();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构id
+       * </pre>
+       *
+       * <code>string org_id = 3;</code>
+       * @param value The bytes for orgId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOrgIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        orgId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:ceres.zhonglian.PushRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:ceres.zhonglian.PushRequest)
+    private static final ceres.zhonglian.ZhonglianOuterClass.PushRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new ceres.zhonglian.ZhonglianOuterClass.PushRequest();
+    }
+
+    public static ceres.zhonglian.ZhonglianOuterClass.PushRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<PushRequest>
+        PARSER = new com.google.protobuf.AbstractParser<PushRequest>() {
+      @java.lang.Override
+      public PushRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<PushRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<PushRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public ceres.zhonglian.ZhonglianOuterClass.PushRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_ceres_zhonglian_PushRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_ceres_zhonglian_PushRequest_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -25,12 +998,14 @@ public final class ZhonglianOuterClass {
     java.lang.String[] descriptorData = {
       "\n\025ceres/zhonglian.proto\022\017ceres.zhonglian" +
       "\032\033google/protobuf/empty.proto\032(zeus/medi" +
-      "cal_record/medical_record.proto2\321\001\n\023Zhon" +
-      "glianHisService\022Y\n\013PushEmrInfo\0220.zeus.me" +
-      "dical_record.UpdateMedicalRecordResponse" +
-      "\032\026.google.protobuf.Empty\"\000\022_\n\021PushMedica" +
-      "lRecord\0220.zeus.medical_record.UpdateMedi" +
-      "calRecordResponse\032\026.google.protobuf.Empt" +
+      "cal_record/medical_record.proto\"v\n\013PushR" +
+      "equest\022E\n\013update_info\030\001 \001(\01320.zeus.medic" +
+      "al_record.UpdateMedicalRecordResponse\022\020\n" +
+      "\010username\030\002 \001(\t\022\016\n\006org_id\030\003 \001(\t2\251\001\n\023Zhon" +
+      "glianHisService\022E\n\013PushEmrInfo\022\034.ceres.z" +
+      "honglian.PushRequest\032\026.google.protobuf.E" +
+      "mpty\"\000\022K\n\021PushMedicalRecord\022\034.ceres.zhon" +
+      "glian.PushRequest\032\026.google.protobuf.Empt" +
       "y\"\000BY\n\017ceres.zhonglianB\023ZhonglianOuterCl" +
       "assZ1gitlab.yzygs.com/physician/idl/go/c" +
       "eres/zhonglianb\006proto3"
@@ -41,6 +1016,12 @@ public final class ZhonglianOuterClass {
           com.google.protobuf.EmptyProto.getDescriptor(),
           zeus.medical_record.MedicalRecordOuterClass.getDescriptor(),
         });
+    internal_static_ceres_zhonglian_PushRequest_descriptor =
+      getDescriptor().getMessageTypes().get(0);
+    internal_static_ceres_zhonglian_PushRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_ceres_zhonglian_PushRequest_descriptor,
+        new java.lang.String[] { "UpdateInfo", "Username", "OrgId", });
     com.google.protobuf.EmptyProto.getDescriptor();
     zeus.medical_record.MedicalRecordOuterClass.getDescriptor();
   }

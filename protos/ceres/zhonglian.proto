@@ -10,7 +10,13 @@ import "zeus/medical_record/medical_record.proto";
 
 service ZhonglianHisService {
   // 回推病历
-  rpc PushEmrInfo(zeus.medical_record.UpdateMedicalRecordResponse) returns(google.protobuf.Empty){};
+  rpc PushEmrInfo(PushRequest) returns(google.protobuf.Empty){};
   // 回推医嘱信息
-  rpc PushMedicalRecord(zeus.medical_record.UpdateMedicalRecordResponse) returns(google.protobuf.Empty) {};
+  rpc PushMedicalRecord(PushRequest) returns(google.protobuf.Empty) {};
+}
+
+message PushRequest {
+  zeus.medical_record.UpdateMedicalRecordResponse update_info = 1;
+  string username = 2; // 用户名
+  string org_id = 3; // 机构id
 }

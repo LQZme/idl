@@ -755,6 +755,8 @@ func (m *MedicalRecord) validate(all bool) error {
 
 	// no validation rules for MedicalRecordId
 
+	// no validation rules for DeptId
+
 	// no validation rules for PatientId
 
 	// no validation rules for Name

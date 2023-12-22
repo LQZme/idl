@@ -21279,6 +21279,10 @@
 					"title": "现病史",
 					"type": "string"
 				},
+				"dept_id": {
+					"title": "科室id",
+					"type": "string"
+				},
 				"diagnosis_treatment_sign": {
 					"format": "int64",
 					"title": "诊疗标识 1初诊 2复诊",

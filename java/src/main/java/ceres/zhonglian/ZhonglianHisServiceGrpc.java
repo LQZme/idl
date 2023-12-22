@@ -15,27 +15,27 @@ public final class ZhonglianHisServiceGrpc {
   public static final String SERVICE_NAME = "ceres.zhonglian.ZhonglianHisService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse,
+  private static volatile io.grpc.MethodDescriptor<ceres.zhonglian.ZhonglianOuterClass.PushRequest,
       com.google.protobuf.Empty> getPushEmrInfoMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "PushEmrInfo",
-      requestType = zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse.class,
+      requestType = ceres.zhonglian.ZhonglianOuterClass.PushRequest.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse,
+  public static io.grpc.MethodDescriptor<ceres.zhonglian.ZhonglianOuterClass.PushRequest,
       com.google.protobuf.Empty> getPushEmrInfoMethod() {
-    io.grpc.MethodDescriptor<zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse, com.google.protobuf.Empty> getPushEmrInfoMethod;
+    io.grpc.MethodDescriptor<ceres.zhonglian.ZhonglianOuterClass.PushRequest, com.google.protobuf.Empty> getPushEmrInfoMethod;
     if ((getPushEmrInfoMethod = ZhonglianHisServiceGrpc.getPushEmrInfoMethod) == null) {
       synchronized (ZhonglianHisServiceGrpc.class) {
         if ((getPushEmrInfoMethod = ZhonglianHisServiceGrpc.getPushEmrInfoMethod) == null) {
           ZhonglianHisServiceGrpc.getPushEmrInfoMethod = getPushEmrInfoMethod =
-              io.grpc.MethodDescriptor.<zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<ceres.zhonglian.ZhonglianOuterClass.PushRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "PushEmrInfo"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse.getDefaultInstance()))
+                  ceres.zhonglian.ZhonglianOuterClass.PushRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new ZhonglianHisServiceMethodDescriptorSupplier("PushEmrInfo"))
@@ -46,27 +46,27 @@ public final class ZhonglianHisServiceGrpc {
     return getPushEmrInfoMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse,
+  private static volatile io.grpc.MethodDescriptor<ceres.zhonglian.ZhonglianOuterClass.PushRequest,
       com.google.protobuf.Empty> getPushMedicalRecordMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "PushMedicalRecord",
-      requestType = zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse.class,
+      requestType = ceres.zhonglian.ZhonglianOuterClass.PushRequest.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse,
+  public static io.grpc.MethodDescriptor<ceres.zhonglian.ZhonglianOuterClass.PushRequest,
       com.google.protobuf.Empty> getPushMedicalRecordMethod() {
-    io.grpc.MethodDescriptor<zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse, com.google.protobuf.Empty> getPushMedicalRecordMethod;
+    io.grpc.MethodDescriptor<ceres.zhonglian.ZhonglianOuterClass.PushRequest, com.google.protobuf.Empty> getPushMedicalRecordMethod;
     if ((getPushMedicalRecordMethod = ZhonglianHisServiceGrpc.getPushMedicalRecordMethod) == null) {
       synchronized (ZhonglianHisServiceGrpc.class) {
         if ((getPushMedicalRecordMethod = ZhonglianHisServiceGrpc.getPushMedicalRecordMethod) == null) {
           ZhonglianHisServiceGrpc.getPushMedicalRecordMethod = getPushMedicalRecordMethod =
-              io.grpc.MethodDescriptor.<zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<ceres.zhonglian.ZhonglianOuterClass.PushRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "PushMedicalRecord"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse.getDefaultInstance()))
+                  ceres.zhonglian.ZhonglianOuterClass.PushRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new ZhonglianHisServiceMethodDescriptorSupplier("PushMedicalRecord"))
@@ -130,7 +130,7 @@ public final class ZhonglianHisServiceGrpc {
      * 回推病历
      * </pre>
      */
-    public void pushEmrInfo(zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse request,
+    public void pushEmrInfo(ceres.zhonglian.ZhonglianOuterClass.PushRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPushEmrInfoMethod(), responseObserver);
     }
@@ -140,7 +140,7 @@ public final class ZhonglianHisServiceGrpc {
      * 回推医嘱信息
      * </pre>
      */
-    public void pushMedicalRecord(zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse request,
+    public void pushMedicalRecord(ceres.zhonglian.ZhonglianOuterClass.PushRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPushMedicalRecordMethod(), responseObserver);
     }
@@ -151,14 +151,14 @@ public final class ZhonglianHisServiceGrpc {
             getPushEmrInfoMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse,
+                ceres.zhonglian.ZhonglianOuterClass.PushRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_PUSH_EMR_INFO)))
           .addMethod(
             getPushMedicalRecordMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse,
+                ceres.zhonglian.ZhonglianOuterClass.PushRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_PUSH_MEDICAL_RECORD)))
           .build();
@@ -184,7 +184,7 @@ public final class ZhonglianHisServiceGrpc {
      * 回推病历
      * </pre>
      */
-    public void pushEmrInfo(zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse request,
+    public void pushEmrInfo(ceres.zhonglian.ZhonglianOuterClass.PushRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getPushEmrInfoMethod(), getCallOptions()), request, responseObserver);
@@ -195,7 +195,7 @@ public final class ZhonglianHisServiceGrpc {
      * 回推医嘱信息
      * </pre>
      */
-    public void pushMedicalRecord(zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse request,
+    public void pushMedicalRecord(ceres.zhonglian.ZhonglianOuterClass.PushRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getPushMedicalRecordMethod(), getCallOptions()), request, responseObserver);
@@ -221,7 +221,7 @@ public final class ZhonglianHisServiceGrpc {
      * 回推病历
      * </pre>
      */
-    public com.google.protobuf.Empty pushEmrInfo(zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse request) {
+    public com.google.protobuf.Empty pushEmrInfo(ceres.zhonglian.ZhonglianOuterClass.PushRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getPushEmrInfoMethod(), getCallOptions(), request);
     }
@@ -231,7 +231,7 @@ public final class ZhonglianHisServiceGrpc {
      * 回推医嘱信息
      * </pre>
      */
-    public com.google.protobuf.Empty pushMedicalRecord(zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse request) {
+    public com.google.protobuf.Empty pushMedicalRecord(ceres.zhonglian.ZhonglianOuterClass.PushRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getPushMedicalRecordMethod(), getCallOptions(), request);
     }
@@ -257,7 +257,7 @@ public final class ZhonglianHisServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> pushEmrInfo(
-        zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse request) {
+        ceres.zhonglian.ZhonglianOuterClass.PushRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getPushEmrInfoMethod(), getCallOptions()), request);
     }
@@ -268,7 +268,7 @@ public final class ZhonglianHisServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> pushMedicalRecord(
-        zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse request) {
+        ceres.zhonglian.ZhonglianOuterClass.PushRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getPushMedicalRecordMethod(), getCallOptions()), request);
     }
@@ -295,11 +295,11 @@ public final class ZhonglianHisServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_PUSH_EMR_INFO:
-          serviceImpl.pushEmrInfo((zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse) request,
+          serviceImpl.pushEmrInfo((ceres.zhonglian.ZhonglianOuterClass.PushRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_PUSH_MEDICAL_RECORD:
-          serviceImpl.pushMedicalRecord((zeus.medical_record.MedicalRecordOuterClass.UpdateMedicalRecordResponse) request,
+          serviceImpl.pushMedicalRecord((ceres.zhonglian.ZhonglianOuterClass.PushRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:

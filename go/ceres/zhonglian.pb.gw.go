@@ -15,7 +15,6 @@ import (
 
 	"github.com/grpc-ecosystem/grpc-gateway/v2/runtime"
 	"github.com/grpc-ecosystem/grpc-gateway/v2/utilities"
-	medical_record_0 "gitlab.yzygs.com/physician/idl/go/zeus/medical_record"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/grpclog"
@@ -33,7 +32,7 @@ var _ = utilities.NewDoubleArray
 var _ = metadata.Join
 
 func request_ZhonglianHisService_PushEmrInfo_0(ctx context.Context, marshaler runtime.Marshaler, client ZhonglianHisServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq medical_record_0.UpdateMedicalRecordResponse
+	var protoReq PushRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -50,7 +49,7 @@ func request_ZhonglianHisService_PushEmrInfo_0(ctx context.Context, marshaler ru
 }
 
 func local_request_ZhonglianHisService_PushEmrInfo_0(ctx context.Context, marshaler runtime.Marshaler, server ZhonglianHisServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq medical_record_0.UpdateMedicalRecordResponse
+	var protoReq PushRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -67,7 +66,7 @@ func local_request_ZhonglianHisService_PushEmrInfo_0(ctx context.Context, marsha
 }
 
 func request_ZhonglianHisService_PushMedicalRecord_0(ctx context.Context, marshaler runtime.Marshaler, client ZhonglianHisServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq medical_record_0.UpdateMedicalRecordResponse
+	var protoReq PushRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -84,7 +83,7 @@ func request_ZhonglianHisService_PushMedicalRecord_0(ctx context.Context, marsha
 }
 
 func local_request_ZhonglianHisService_PushMedicalRecord_0(ctx context.Context, marshaler runtime.Marshaler, server ZhonglianHisServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq medical_record_0.UpdateMedicalRecordResponse
+	var protoReq PushRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
