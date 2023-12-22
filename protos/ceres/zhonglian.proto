@@ -19,5 +19,4 @@ message PushRequest {
   zeus.medical_record.UpdateMedicalRecordResponse update_info = 1;
   string username = 2; // 用户名
   string org_id = 3; // 机构id
-  string dept_id = 4; // 部门id
 }
