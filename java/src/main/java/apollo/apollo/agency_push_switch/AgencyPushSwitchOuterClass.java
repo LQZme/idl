@@ -4327,24 +4327,24 @@ public final class AgencyPushSwitchOuterClass {
       "d\030\001 \001(\003\022\016\n\006status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t" +
       "\"_\n\022ListAgencyResponse\022\r\n\005total\030\001 \001(\003\022:\n" +
       "\005items\030\002 \003(\0132+.apollo.agency_push_switch" +
-      ".AgencyPushSwitch2\237\004\n\027AgencyPushSwitchSe" +
+      ".AgencyPushSwitch2\231\004\n\027AgencyPushSwitchSe" +
       "rvice\022\203\001\n\004List\022,.apollo.agency_push_swit" +
       "ch.ListAgencyRequest\032-.apollo.agency_pus" +
       "h_switch.ListAgencyResponse\"\036\202\323\344\223\002\030\022\026/v1" +
-      "/agency_push_switch\022\204\001\n\014ChangeStatus\0224.a" +
-      "pollo.agency_push_switch.ChangeAgencySta" +
-      "tusRequest\032\026.google.protobuf.Empty\"&\202\323\344\223" +
-      "\002 \032\033/v1/agency_push_switch/{id}:\001*\022\205\001\n\006C" +
-      "reate\022+.apollo.agency_push_switch.Agency" +
-      "PushSwitch\032+.apollo.agency_push_switch.A" +
-      "gencyPushSwitch\"!\202\323\344\223\002\033\"\026/v1/agency_push" +
-      "_switch:\001*\022o\n\006Delete\022(.apollo.agency_pus" +
-      "h_switch.DeleteRequest\032\026.google.protobuf" +
-      ".Empty\"#\202\323\344\223\002\035*\033/v1/agency_push_switch/{" +
-      "id}Bt\n\031apollo.agency_push_switchB\032Agency" +
-      "PushSwitchOuterClassZ;gitlab.yzygs.com/p" +
-      "hysician/idl/go/apollo/agency_push_switc" +
-      "hb\006proto3"
+      "/agency_push_switch\022\177\n\014ChangeStatus\0224.ap" +
+      "ollo.agency_push_switch.ChangeAgencyStat" +
+      "usRequest\032\026.google.protobuf.Empty\"!\202\323\344\223\002" +
+      "\033\032\026/v1/agency_push_switch:\001*\022\205\001\n\006Create\022" +
+      "+.apollo.agency_push_switch.AgencyPushSw" +
+      "itch\032+.apollo.agency_push_switch.AgencyP" +
+      "ushSwitch\"!\202\323\344\223\002\033\"\026/v1/agency_push_switc" +
+      "h:\001*\022o\n\006Delete\022(.apollo.agency_push_swit" +
+      "ch.DeleteRequest\032\026.google.protobuf.Empty" +
+      "\"#\202\323\344\223\002\035*\033/v1/agency_push_switch/{id}Bt\n" +
+      "\031apollo.agency_push_switchB\032AgencyPushSw" +
+      "itchOuterClassZ;gitlab.yzygs.com/physici" +
+      "an/idl/go/apollo/agency_push_switchb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -7781,6 +7781,24 @@
 			"title": "推送控制表",
 			"type": "object"
 		},
+		"agency_push_switchChangeAgencyStatusRequest": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 1启用 -1停用",
+					"type": "string"
+				},
+				"updater": {
+					"title": "更新人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"agency_push_switchListAgencyResponse": {
 			"properties": {
 				"items": {

@@ -79,23 +79,6 @@ func request_AgencyPushSwitchService_ChangeStatus_0(ctx context.Context, marshal
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	var (
-		val string
-		ok  bool
-		err error
-		_   = err
-	)
-
-	val, ok = pathParams["id"]
-	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
-	}
-
-	protoReq.Id, err = runtime.Int64(val)
-	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
-	}
-
 	msg, err := client.ChangeStatus(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
@@ -111,23 +94,6 @@ func local_request_AgencyPushSwitchService_ChangeStatus_0(ctx context.Context, m
 	}
 	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
-
-	var (
-		val string
-		ok  bool
-		err error
-		_   = err
-	)
-
-	val, ok = pathParams["id"]
-	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "id")
-	}
-
-	protoReq.Id, err = runtime.Int64(val)
-	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "id", err)
 	}
 
 	msg, err := server.ChangeStatus(ctx, &protoReq)
@@ -260,7 +226,7 @@ func RegisterAgencyPushSwitchServiceHandlerServer(ctx context.Context, mux *runt
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.agency_push_switch.AgencyPushSwitchService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/agency_push_switch/{id}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.agency_push_switch.AgencyPushSwitchService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/agency_push_switch"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -396,7 +362,7 @@ func RegisterAgencyPushSwitchServiceHandlerClient(ctx context.Context, mux *runt
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.agency_push_switch.AgencyPushSwitchService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/agency_push_switch/{id}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.agency_push_switch.AgencyPushSwitchService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/agency_push_switch"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -462,7 +428,7 @@ func RegisterAgencyPushSwitchServiceHandlerClient(ctx context.Context, mux *runt
 var (
 	pattern_AgencyPushSwitchService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "agency_push_switch"}, ""))
 
-	pattern_AgencyPushSwitchService_ChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "agency_push_switch", "id"}, ""))
+	pattern_AgencyPushSwitchService_ChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "agency_push_switch"}, ""))
 
 	pattern_AgencyPushSwitchService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "agency_push_switch"}, ""))
 
