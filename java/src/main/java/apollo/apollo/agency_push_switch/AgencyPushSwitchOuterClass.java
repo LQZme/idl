@@ -2558,6 +2558,26 @@ public final class AgencyPushSwitchOuterClass {
      * @return The status.
      */
     long getStatus();
+
+    /**
+     * <pre>
+     * 更新人
+     * </pre>
+     *
+     * <code>string updater = 3;</code>
+     * @return The updater.
+     */
+    java.lang.String getUpdater();
+    /**
+     * <pre>
+     * 更新人
+     * </pre>
+     *
+     * <code>string updater = 3;</code>
+     * @return The bytes for updater.
+     */
+    com.google.protobuf.ByteString
+        getUpdaterBytes();
   }
   /**
    * Protobuf type {@code apollo.agency_push_switch.ChangeAgencyStatusRequest}
@@ -2572,6 +2592,7 @@ public final class AgencyPushSwitchOuterClass {
       super(builder);
     }
     private ChangeAgencyStatusRequest() {
+      updater_ = "";
     }
 
     @java.lang.Override
@@ -2620,6 +2641,53 @@ public final class AgencyPushSwitchOuterClass {
       return status_;
     }
 
+    public static final int UPDATER_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object updater_ = "";
+    /**
+     * <pre>
+     * 更新人
+     * </pre>
+     *
+     * <code>string updater = 3;</code>
+     * @return The updater.
+     */
+    @java.lang.Override
+    public java.lang.String getUpdater() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        updater_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 更新人
+     * </pre>
+     *
+     * <code>string updater = 3;</code>
+     * @return The bytes for updater.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUpdaterBytes() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        updater_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2640,6 +2708,9 @@ public final class AgencyPushSwitchOuterClass {
       if (status_ != 0L) {
         output.writeInt64(2, status_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, updater_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2656,6 +2727,9 @@ public final class AgencyPushSwitchOuterClass {
       if (status_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(2, status_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, updater_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2676,6 +2750,8 @@ public final class AgencyPushSwitchOuterClass {
           != other.getId()) return false;
       if (getStatus()
           != other.getStatus()) return false;
+      if (!getUpdater()
+          .equals(other.getUpdater())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2693,6 +2769,8 @@ public final class AgencyPushSwitchOuterClass {
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getStatus());
+      hash = (37 * hash) + UPDATER_FIELD_NUMBER;
+      hash = (53 * hash) + getUpdater().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2826,6 +2904,7 @@ public final class AgencyPushSwitchOuterClass {
         bitField0_ = 0;
         id_ = 0L;
         status_ = 0L;
+        updater_ = "";
         return this;
       }
 
@@ -2864,6 +2943,9 @@ public final class AgencyPushSwitchOuterClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.status_ = status_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.updater_ = updater_;
         }
       }
 
@@ -2917,6 +2999,11 @@ public final class AgencyPushSwitchOuterClass {
         if (other.getStatus() != 0L) {
           setStatus(other.getStatus());
         }
+        if (!other.getUpdater().isEmpty()) {
+          updater_ = other.updater_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -2953,6 +3040,11 @@ public final class AgencyPushSwitchOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
+              case 26: {
+                updater_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3042,6 +3134,98 @@ public final class AgencyPushSwitchOuterClass {
       public Builder clearStatus() {
         bitField0_ = (bitField0_ & ~0x00000002);
         status_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object updater_ = "";
+      /**
+       * <pre>
+       * 更新人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @return The updater.
+       */
+      public java.lang.String getUpdater() {
+        java.lang.Object ref = updater_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          updater_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 更新人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @return The bytes for updater.
+       */
+      public com.google.protobuf.ByteString
+          getUpdaterBytes() {
+        java.lang.Object ref = updater_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          updater_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 更新人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @param value The updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdater(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        updater_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 更新人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUpdater() {
+        updater_ = getDefaultInstance().getUpdater();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 更新人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @param value The bytes for updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdaterBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        updater_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -4139,27 +4323,28 @@ public final class AgencyPushSwitchOuterClass {
       "ch\022\n\n\002id\030\001 \001(\003\022\022\n\nAgencyCode\030\002 \001(\t\022\016\n\006sw" +
       "itch\030\003 \001(\003\022\017\n\007updater\030\004 \001(\t\022\023\n\013update_ti" +
       "me\030\005 \001(\t\022\017\n\007creator\030\006 \001(\t\022\023\n\013create_time" +
-      "\030\007 \001(\t\"7\n\031ChangeAgencyStatusRequest\022\n\n\002i" +
-      "d\030\001 \001(\003\022\016\n\006status\030\002 \001(\003\"_\n\022ListAgencyRes" +
-      "ponse\022\r\n\005total\030\001 \001(\003\022:\n\005items\030\002 \003(\0132+.ap" +
-      "ollo.agency_push_switch.AgencyPushSwitch" +
-      "2\237\004\n\027AgencyPushSwitchService\022\203\001\n\004List\022,." +
-      "apollo.agency_push_switch.ListAgencyRequ" +
-      "est\032-.apollo.agency_push_switch.ListAgen" +
-      "cyResponse\"\036\202\323\344\223\002\030\022\026/v1/agency_push_swit" +
-      "ch\022\204\001\n\014ChangeStatus\0224.apollo.agency_push" +
-      "_switch.ChangeAgencyStatusRequest\032\026.goog" +
-      "le.protobuf.Empty\"&\202\323\344\223\002 \032\033/v1/agency_pu" +
-      "sh_switch/{id}:\001*\022\205\001\n\006Create\022+.apollo.ag" +
-      "ency_push_switch.AgencyPushSwitch\032+.apol" +
-      "lo.agency_push_switch.AgencyPushSwitch\"!" +
-      "\202\323\344\223\002\033\"\026/v1/agency_push_switch:\001*\022o\n\006Del" +
-      "ete\022(.apollo.agency_push_switch.DeleteRe" +
-      "quest\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035*\033/" +
-      "v1/agency_push_switch/{id}Bt\n\031apollo.age" +
-      "ncy_push_switchB\032AgencyPushSwitchOuterCl" +
-      "assZ;gitlab.yzygs.com/physician/idl/go/a" +
-      "pollo/agency_push_switchb\006proto3"
+      "\030\007 \001(\t\"H\n\031ChangeAgencyStatusRequest\022\n\n\002i" +
+      "d\030\001 \001(\003\022\016\n\006status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t" +
+      "\"_\n\022ListAgencyResponse\022\r\n\005total\030\001 \001(\003\022:\n" +
+      "\005items\030\002 \003(\0132+.apollo.agency_push_switch" +
+      ".AgencyPushSwitch2\237\004\n\027AgencyPushSwitchSe" +
+      "rvice\022\203\001\n\004List\022,.apollo.agency_push_swit" +
+      "ch.ListAgencyRequest\032-.apollo.agency_pus" +
+      "h_switch.ListAgencyResponse\"\036\202\323\344\223\002\030\022\026/v1" +
+      "/agency_push_switch\022\204\001\n\014ChangeStatus\0224.a" +
+      "pollo.agency_push_switch.ChangeAgencySta" +
+      "tusRequest\032\026.google.protobuf.Empty\"&\202\323\344\223" +
+      "\002 \032\033/v1/agency_push_switch/{id}:\001*\022\205\001\n\006C" +
+      "reate\022+.apollo.agency_push_switch.Agency" +
+      "PushSwitch\032+.apollo.agency_push_switch.A" +
+      "gencyPushSwitch\"!\202\323\344\223\002\033\"\026/v1/agency_push" +
+      "_switch:\001*\022o\n\006Delete\022(.apollo.agency_pus" +
+      "h_switch.DeleteRequest\032\026.google.protobuf" +
+      ".Empty\"#\202\323\344\223\002\035*\033/v1/agency_push_switch/{" +
+      "id}Bt\n\031apollo.agency_push_switchB\032Agency" +
+      "PushSwitchOuterClassZ;gitlab.yzygs.com/p" +
+      "hysician/idl/go/apollo/agency_push_switc" +
+      "hb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -4190,7 +4375,7 @@ public final class AgencyPushSwitchOuterClass {
     internal_static_apollo_agency_push_switch_ChangeAgencyStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_agency_push_switch_ChangeAgencyStatusRequest_descriptor,
-        new java.lang.String[] { "Id", "Status", });
+        new java.lang.String[] { "Id", "Status", "Updater", });
     internal_static_apollo_agency_push_switch_ListAgencyResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_agency_push_switch_ListAgencyResponse_fieldAccessorTable = new
