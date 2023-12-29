@@ -1,0 +1,113 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/medicinal_material_dict/medicinal_material_dict.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MedicinalMaterialDictService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/medicinal_material_dict": {
+      "post": {
+        "summary": "创建",
+        "operationId": "MedicinalMaterialDictService_Create",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicinal_material_dictMedicinalMaterialDict"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicinal_material_dictMedicinalMaterialDict"
+            }
+          }
+        ],
+        "tags": [
+          "MedicinalMaterialDictService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "medicinal_material_dictMedicinalMaterialDict": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "medicinal_material_code": {
+          "type": "string",
+          "title": "素问药材编码"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_medicinal_material_code": {
+          "type": "string",
+          "title": "机构药材code"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      },
+      "title": "药材字典表"
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}
