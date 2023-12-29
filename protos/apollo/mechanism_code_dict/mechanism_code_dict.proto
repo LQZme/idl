@@ -12,7 +12,7 @@ service MechanismCodeDictService {
   // 创建
   rpc Create(MechanismCodeDict) returns(MechanismCodeDict) {
     option (google.api.http) = {
-      post: "/v1/medicinal_material_dict"
+      post: "/v1/mechanism_code_dict"
       body: "*"
     };
   };
