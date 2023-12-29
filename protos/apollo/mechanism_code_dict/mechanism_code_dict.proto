@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+package apollo.mechanism_code_dict;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_code_dict";
+option java_package = "apollo.mechanism_code_dict";
+option java_outer_classname = "MechanismCodeDictOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service MechanismCodeDictService {
+  // 创建
+  rpc Create(MechanismCodeDict) returns(MechanismCodeDict) {
+    option (google.api.http) = {
+      post: "/v1/medicinal_material_dict"
+      body: "*"
+    };
+  };
+}
+
+// 机构code映射素问code表
+message MechanismCodeDict {
+  int64 id = 1;
+  string mapping_code = 2; // 素问编码
+  string mechanism_code = 3; // 机构code
+  string mechanism_mapping_code = 4; // 机构药材code
+  string type = 5; // 映射类型，1药品；2外治方案；
+  string create_time = 6; // 创建时间
+  string update_time = 7; // 更新时间
+}
