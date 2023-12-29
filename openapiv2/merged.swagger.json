@@ -11298,6 +11298,40 @@
 			},
 			"type": "object"
 		},
+		"mechanism_code_dictMechanismCodeDict": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"mapping_code": {
+					"title": "素问编码",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_mapping_code": {
+					"title": "机构药材code",
+					"type": "string"
+				},
+				"type": {
+					"title": "映射类型，1药品；2外治方案；",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "机构code映射素问code表",
+			"type": "object"
+		},
 		"medicalAlgoReceiveFinishResponse": {
 			"properties": {
 				"algoVersion": {
