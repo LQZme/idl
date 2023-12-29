@@ -16,7 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/medicinal_material_dict": {
+    "/v1/mechanism_code_dict": {
       "post": {
         "summary": "创建",
         "operationId": "MechanismCodeDictService_Create",
@@ -72,6 +72,7 @@
         },
         "type": {
           "type": "string",
+          "format": "int64",
           "title": "映射类型，1药品；2外治方案；"
         },
         "create_time": {

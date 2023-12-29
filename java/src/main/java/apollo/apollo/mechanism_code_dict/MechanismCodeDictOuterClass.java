@@ -89,20 +89,10 @@ public final class MechanismCodeDictOuterClass {
      * 映射类型，1药品；2外治方案；
      * </pre>
      *
-     * <code>string type = 5;</code>
+     * <code>int64 type = 5;</code>
      * @return The type.
      */
-    java.lang.String getType();
-    /**
-     * <pre>
-     * 映射类型，1药品；2外治方案；
-     * </pre>
-     *
-     * <code>string type = 5;</code>
-     * @return The bytes for type.
-     */
-    com.google.protobuf.ByteString
-        getTypeBytes();
+    long getType();
 
     /**
      * <pre>
@@ -164,7 +154,6 @@ public final class MechanismCodeDictOuterClass {
       mappingCode_ = "";
       mechanismCode_ = "";
       mechanismMappingCode_ = "";
-      type_ = "";
       createTime_ = "";
       updateTime_ = "";
     }
@@ -342,50 +331,18 @@ public final class MechanismCodeDictOuterClass {
     }
 
     public static final int TYPE_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object type_ = "";
+    private long type_ = 0L;
     /**
      * <pre>
      * 映射类型，1药品；2外治方案；
      * </pre>
      *
-     * <code>string type = 5;</code>
+     * <code>int64 type = 5;</code>
      * @return The type.
      */
     @java.lang.Override
-    public java.lang.String getType() {
-      java.lang.Object ref = type_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        type_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 映射类型，1药品；2外治方案；
-     * </pre>
-     *
-     * <code>string type = 5;</code>
-     * @return The bytes for type.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getTypeBytes() {
-      java.lang.Object ref = type_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        type_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getType() {
+      return type_;
     }
 
     public static final int CREATE_TIME_FIELD_NUMBER = 6;
@@ -508,8 +465,8 @@ public final class MechanismCodeDictOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismMappingCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, mechanismMappingCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, type_);
+      if (type_ != 0L) {
+        output.writeInt64(5, type_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, createTime_);
@@ -539,8 +496,9 @@ public final class MechanismCodeDictOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismMappingCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, mechanismMappingCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, type_);
+      if (type_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, type_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, createTime_);
@@ -571,8 +529,8 @@ public final class MechanismCodeDictOuterClass {
           .equals(other.getMechanismCode())) return false;
       if (!getMechanismMappingCode()
           .equals(other.getMechanismMappingCode())) return false;
-      if (!getType()
-          .equals(other.getType())) return false;
+      if (getType()
+          != other.getType()) return false;
       if (!getCreateTime()
           .equals(other.getCreateTime())) return false;
       if (!getUpdateTime()
@@ -598,7 +556,8 @@ public final class MechanismCodeDictOuterClass {
       hash = (37 * hash) + MECHANISM_MAPPING_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismMappingCode().hashCode();
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getType().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getType());
       hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getCreateTime().hashCode();
       hash = (37 * hash) + UPDATE_TIME_FIELD_NUMBER;
@@ -742,7 +701,7 @@ public final class MechanismCodeDictOuterClass {
         mappingCode_ = "";
         mechanismCode_ = "";
         mechanismMappingCode_ = "";
-        type_ = "";
+        type_ = 0L;
         createTime_ = "";
         updateTime_ = "";
         return this;
@@ -863,10 +822,8 @@ public final class MechanismCodeDictOuterClass {
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (!other.getType().isEmpty()) {
-          type_ = other.type_;
-          bitField0_ |= 0x00000010;
-          onChanged();
+        if (other.getType() != 0L) {
+          setType(other.getType());
         }
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
@@ -924,11 +881,11 @@ public final class MechanismCodeDictOuterClass {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
-              case 42: {
-                type_ = input.readStringRequireUtf8();
+              case 40: {
+                type_ = input.readInt64();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 42
+              } // case 40
               case 50: {
                 createTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000020;
@@ -1264,60 +1221,30 @@ public final class MechanismCodeDictOuterClass {
         return this;
       }
 
-      private java.lang.Object type_ = "";
+      private long type_ ;
       /**
        * <pre>
        * 映射类型，1药品；2外治方案；
        * </pre>
        *
-       * <code>string type = 5;</code>
+       * <code>int64 type = 5;</code>
        * @return The type.
        */
-      public java.lang.String getType() {
-        java.lang.Object ref = type_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          type_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getType() {
+        return type_;
       }
       /**
        * <pre>
        * 映射类型，1药品；2外治方案；
        * </pre>
        *
-       * <code>string type = 5;</code>
-       * @return The bytes for type.
-       */
-      public com.google.protobuf.ByteString
-          getTypeBytes() {
-        java.lang.Object ref = type_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          type_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 映射类型，1药品；2外治方案；
-       * </pre>
-       *
-       * <code>string type = 5;</code>
+       * <code>int64 type = 5;</code>
        * @param value The type to set.
        * @return This builder for chaining.
        */
-      public Builder setType(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setType(long value) {
+
         type_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
@@ -1328,30 +1255,12 @@ public final class MechanismCodeDictOuterClass {
        * 映射类型，1药品；2外治方案；
        * </pre>
        *
-       * <code>string type = 5;</code>
+       * <code>int64 type = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
-        type_ = getDefaultInstance().getType();
         bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 映射类型，1药品；2外治方案；
-       * </pre>
-       *
-       * <code>string type = 5;</code>
-       * @param value The bytes for type to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTypeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        type_ = value;
-        bitField0_ |= 0x00000010;
+        type_ = 0L;
         onChanged();
         return this;
       }
@@ -1623,16 +1532,16 @@ public final class MechanismCodeDictOuterClass {
       "api/annotations.proto\"\245\001\n\021MechanismCodeD" +
       "ict\022\n\n\002id\030\001 \001(\003\022\024\n\014mapping_code\030\002 \001(\t\022\026\n" +
       "\016mechanism_code\030\003 \001(\t\022\036\n\026mechanism_mappi" +
-      "ng_code\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\023\n\013create_ti" +
-      "me\030\006 \001(\t\022\023\n\013update_time\030\007 \001(\t2\253\001\n\030Mechan" +
-      "ismCodeDictService\022\216\001\n\006Create\022-.apollo.m" +
+      "ng_code\030\004 \001(\t\022\014\n\004type\030\005 \001(\003\022\023\n\013create_ti" +
+      "me\030\006 \001(\t\022\023\n\013update_time\030\007 \001(\t2\247\001\n\030Mechan" +
+      "ismCodeDictService\022\212\001\n\006Create\022-.apollo.m" +
       "echanism_code_dict.MechanismCodeDict\032-.a" +
       "pollo.mechanism_code_dict.MechanismCodeD" +
-      "ict\"&\202\323\344\223\002 \"\033/v1/medicinal_material_dict" +
-      ":\001*Bw\n\032apollo.mechanism_code_dictB\033Mecha" +
-      "nismCodeDictOuterClassZ<gitlab.yzygs.com" +
-      "/physician/idl/go/apollo/mechanism_code_" +
-      "dictb\006proto3"
+      "ict\"\"\202\323\344\223\002\034\"\027/v1/mechanism_code_dict:\001*B" +
+      "w\n\032apollo.mechanism_code_dictB\033Mechanism" +
+      "CodeDictOuterClassZ<gitlab.yzygs.com/phy" +
+      "sician/idl/go/apollo/mechanism_code_dict" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

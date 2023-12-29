@@ -3986,6 +3986,39 @@
 				]
 			}
 		},
+		"/v1/mechanism_code_dict": {
+			"post": {
+				"operationId": "MechanismCodeDictService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/mechanism_code_dictMechanismCodeDict"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mechanism_code_dictMechanismCodeDict"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"MechanismCodeDictService"
+				]
+			}
+		},
 		"/v1/medical/institution/info": {
 			"post": {
 				"operationId": "MedicalInstitutionInfoService_CreateTMedicalInstitutionInfo",
