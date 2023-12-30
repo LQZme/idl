@@ -22,6 +22,53 @@ const (
 	_ = protoimpl.EnforceVersion(protoimpl.MaxVersion - 20)
 )
 
+type GetRequest struct {
+	state         protoimpl.MessageState
+	sizeCache     protoimpl.SizeCache
+	unknownFields protoimpl.UnknownFields
+
+	AgencyCode string `protobuf:"bytes,2,opt,name=agency_code,json=agencyCode,proto3" json:"agency_code,omitempty"` // 机构或部门code
+}
+
+func (x *GetRequest) Reset() {
+	*x = GetRequest{}
+	if protoimpl.UnsafeEnabled {
+		mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[0]
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		ms.StoreMessageInfo(mi)
+	}
+}
+
+func (x *GetRequest) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*GetRequest) ProtoMessage() {}
+
+func (x *GetRequest) ProtoReflect() protoreflect.Message {
+	mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[0]
+	if protoimpl.UnsafeEnabled && x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use GetRequest.ProtoReflect.Descriptor instead.
+func (*GetRequest) Descriptor() ([]byte, []int) {
+	return file_apollo_agency_push_switch_agency_push_switch_proto_rawDescGZIP(), []int{0}
+}
+
+func (x *GetRequest) GetAgencyCode() string {
+	if x != nil {
+		return x.AgencyCode
+	}
+	return ""
+}
+
 type DeleteRequest struct {
 	state         protoimpl.MessageState
 	sizeCache     protoimpl.SizeCache
@@ -33,7 +80,7 @@ type DeleteRequest struct {
 func (x *DeleteRequest) Reset() {
 	*x = DeleteRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[0]
+		mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[1]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -46,7 +93,7 @@ func (x *DeleteRequest) String() string {
 func (*DeleteRequest) ProtoMessage() {}
 
 func (x *DeleteRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[0]
+	mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[1]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -59,7 +106,7 @@ func (x *DeleteRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeleteRequest.ProtoReflect.Descriptor instead.
 func (*DeleteRequest) Descriptor() ([]byte, []int) {
-	return file_apollo_agency_push_switch_agency_push_switch_proto_rawDescGZIP(), []int{0}
+	return file_apollo_agency_push_switch_agency_push_switch_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *DeleteRequest) GetId() int64 {
@@ -81,7 +128,7 @@ type ListAgencyRequest struct {
 func (x *ListAgencyRequest) Reset() {
 	*x = ListAgencyRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[1]
+		mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[2]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -94,7 +141,7 @@ func (x *ListAgencyRequest) String() string {
 func (*ListAgencyRequest) ProtoMessage() {}
 
 func (x *ListAgencyRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[1]
+	mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[2]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -107,7 +154,7 @@ func (x *ListAgencyRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListAgencyRequest.ProtoReflect.Descriptor instead.
 func (*ListAgencyRequest) Descriptor() ([]byte, []int) {
-	return file_apollo_agency_push_switch_agency_push_switch_proto_rawDescGZIP(), []int{1}
+	return file_apollo_agency_push_switch_agency_push_switch_proto_rawDescGZIP(), []int{2}
 }
 
 func (x *ListAgencyRequest) GetPage() int64 {
@@ -131,7 +178,7 @@ type AgencyPushSwitch struct {
 	unknownFields protoimpl.UnknownFields
 
 	Id         int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
-	AgencyCode string `protobuf:"bytes,2,opt,name=AgencyCode,proto3" json:"AgencyCode,omitempty"`                   // 机构或部门code
+	AgencyCode string `protobuf:"bytes,2,opt,name=agency_code,json=agencyCode,proto3" json:"agency_code,omitempty"` // 机构或部门code
 	Switch     int64  `protobuf:"varint,3,opt,name=switch,proto3" json:"switch,omitempty"`                          // 是否推送
 	Updater    string `protobuf:"bytes,4,opt,name=updater,proto3" json:"updater,omitempty"`                         // 更新人
 	UpdateTime string `protobuf:"bytes,5,opt,name=update_time,json=updateTime,proto3" json:"update_time,omitempty"` // 更新时间
@@ -142,7 +189,7 @@ type AgencyPushSwitch struct {
 func (x *AgencyPushSwitch) Reset() {
 	*x = AgencyPushSwitch{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[2]
+		mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[3]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -155,7 +202,7 @@ func (x *AgencyPushSwitch) String() string {
 func (*AgencyPushSwitch) ProtoMessage() {}
 
 func (x *AgencyPushSwitch) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[2]
+	mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[3]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -168,7 +215,7 @@ func (x *AgencyPushSwitch) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use AgencyPushSwitch.ProtoReflect.Descriptor instead.
 func (*AgencyPushSwitch) Descriptor() ([]byte, []int) {
-	return file_apollo_agency_push_switch_agency_push_switch_proto_rawDescGZIP(), []int{2}
+	return file_apollo_agency_push_switch_agency_push_switch_proto_rawDescGZIP(), []int{3}
 }
 
 func (x *AgencyPushSwitch) GetId() int64 {
@@ -233,7 +280,7 @@ type ChangeAgencyStatusRequest struct {
 func (x *ChangeAgencyStatusRequest) Reset() {
 	*x = ChangeAgencyStatusRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[3]
+		mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[4]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -246,7 +293,7 @@ func (x *ChangeAgencyStatusRequest) String() string {
 func (*ChangeAgencyStatusRequest) ProtoMessage() {}
 
 func (x *ChangeAgencyStatusRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[3]
+	mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[4]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -259,7 +306,7 @@ func (x *ChangeAgencyStatusRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ChangeAgencyStatusRequest.ProtoReflect.Descriptor instead.
 func (*ChangeAgencyStatusRequest) Descriptor() ([]byte, []int) {
-	return file_apollo_agency_push_switch_agency_push_switch_proto_rawDescGZIP(), []int{3}
+	return file_apollo_agency_push_switch_agency_push_switch_proto_rawDescGZIP(), []int{4}
 }
 
 func (x *ChangeAgencyStatusRequest) GetId() int64 {
@@ -295,7 +342,7 @@ type ListAgencyResponse struct {
 func (x *ListAgencyResponse) Reset() {
 	*x = ListAgencyResponse{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[4]
+		mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[5]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -308,7 +355,7 @@ func (x *ListAgencyResponse) String() string {
 func (*ListAgencyResponse) ProtoMessage() {}
 
 func (x *ListAgencyResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[4]
+	mi := &file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[5]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -321,7 +368,7 @@ func (x *ListAgencyResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListAgencyResponse.ProtoReflect.Descriptor instead.
 func (*ListAgencyResponse) Descriptor() ([]byte, []int) {
-	return file_apollo_agency_push_switch_agency_push_switch_proto_rawDescGZIP(), []int{4}
+	return file_apollo_agency_push_switch_agency_push_switch_proto_rawDescGZIP(), []int{5}
 }
 
 func (x *ListAgencyResponse) GetTotal() int64 {
@@ -349,17 +396,20 @@ var file_apollo_agency_push_switch_agency_push_switch_proto_rawDesc = []byte{
 	0x1b, 0x67, 0x6f, 0x6f, 0x67, 0x6c, 0x65, 0x2f, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x62, 0x75, 0x66,
 	0x2f, 0x65, 0x6d, 0x70, 0x74, 0x79, 0x2e, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x1a, 0x1c, 0x67, 0x6f,
 	0x6f, 0x67, 0x6c, 0x65, 0x2f, 0x61, 0x70, 0x69, 0x2f, 0x61, 0x6e, 0x6e, 0x6f, 0x74, 0x61, 0x74,
-	0x69, 0x6f, 0x6e, 0x73, 0x2e, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x22, 0x1f, 0x0a, 0x0d, 0x44, 0x65,
-	0x6c, 0x65, 0x74, 0x65, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x12, 0x0e, 0x0a, 0x02, 0x69,
-	0x64, 0x18, 0x01, 0x20, 0x01, 0x28, 0x03, 0x52, 0x02, 0x69, 0x64, 0x22, 0x44, 0x0a, 0x11, 0x4c,
-	0x69, 0x73, 0x74, 0x41, 0x67, 0x65, 0x6e, 0x63, 0x79, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74,
-	0x12, 0x12, 0x0a, 0x04, 0x70, 0x61, 0x67, 0x65, 0x18, 0x01, 0x20, 0x01, 0x28, 0x03, 0x52, 0x04,
-	0x70, 0x61, 0x67, 0x65, 0x12, 0x1b, 0x0a, 0x09, 0x70, 0x61, 0x67, 0x65, 0x5f, 0x73, 0x69, 0x7a,
-	0x65, 0x18, 0x02, 0x20, 0x01, 0x28, 0x03, 0x52, 0x08, 0x70, 0x61, 0x67, 0x65, 0x53, 0x69, 0x7a,
-	0x65, 0x22, 0xd0, 0x01, 0x0a, 0x10, 0x41, 0x67, 0x65, 0x6e, 0x63, 0x79, 0x50, 0x75, 0x73, 0x68,
-	0x53, 0x77, 0x69, 0x74, 0x63, 0x68, 0x12, 0x0e, 0x0a, 0x02, 0x69, 0x64, 0x18, 0x01, 0x20, 0x01,
-	0x28, 0x03, 0x52, 0x02, 0x69, 0x64, 0x12, 0x1e, 0x0a, 0x0a, 0x41, 0x67, 0x65, 0x6e, 0x63, 0x79,
-	0x43, 0x6f, 0x64, 0x65, 0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0a, 0x41, 0x67, 0x65, 0x6e,
+	0x69, 0x6f, 0x6e, 0x73, 0x2e, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x22, 0x2d, 0x0a, 0x0a, 0x47, 0x65,
+	0x74, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x12, 0x1f, 0x0a, 0x0b, 0x61, 0x67, 0x65, 0x6e,
+	0x63, 0x79, 0x5f, 0x63, 0x6f, 0x64, 0x65, 0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0a, 0x61,
+	0x67, 0x65, 0x6e, 0x63, 0x79, 0x43, 0x6f, 0x64, 0x65, 0x22, 0x1f, 0x0a, 0x0d, 0x44, 0x65, 0x6c,
+	0x65, 0x74, 0x65, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x12, 0x0e, 0x0a, 0x02, 0x69, 0x64,
+	0x18, 0x01, 0x20, 0x01, 0x28, 0x03, 0x52, 0x02, 0x69, 0x64, 0x22, 0x44, 0x0a, 0x11, 0x4c, 0x69,
+	0x73, 0x74, 0x41, 0x67, 0x65, 0x6e, 0x63, 0x79, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x12,
+	0x12, 0x0a, 0x04, 0x70, 0x61, 0x67, 0x65, 0x18, 0x01, 0x20, 0x01, 0x28, 0x03, 0x52, 0x04, 0x70,
+	0x61, 0x67, 0x65, 0x12, 0x1b, 0x0a, 0x09, 0x70, 0x61, 0x67, 0x65, 0x5f, 0x73, 0x69, 0x7a, 0x65,
+	0x18, 0x02, 0x20, 0x01, 0x28, 0x03, 0x52, 0x08, 0x70, 0x61, 0x67, 0x65, 0x53, 0x69, 0x7a, 0x65,
+	0x22, 0xd1, 0x01, 0x0a, 0x10, 0x41, 0x67, 0x65, 0x6e, 0x63, 0x79, 0x50, 0x75, 0x73, 0x68, 0x53,
+	0x77, 0x69, 0x74, 0x63, 0x68, 0x12, 0x0e, 0x0a, 0x02, 0x69, 0x64, 0x18, 0x01, 0x20, 0x01, 0x28,
+	0x03, 0x52, 0x02, 0x69, 0x64, 0x12, 0x1f, 0x0a, 0x0b, 0x61, 0x67, 0x65, 0x6e, 0x63, 0x79, 0x5f,
+	0x63, 0x6f, 0x64, 0x65, 0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0a, 0x61, 0x67, 0x65, 0x6e,
 	0x63, 0x79, 0x43, 0x6f, 0x64, 0x65, 0x12, 0x16, 0x0a, 0x06, 0x73, 0x77, 0x69, 0x74, 0x63, 0x68,
 	0x18, 0x03, 0x20, 0x01, 0x28, 0x03, 0x52, 0x06, 0x73, 0x77, 0x69, 0x74, 0x63, 0x68, 0x12, 0x18,
 	0x0a, 0x07, 0x75, 0x70, 0x64, 0x61, 0x74, 0x65, 0x72, 0x18, 0x04, 0x20, 0x01, 0x28, 0x09, 0x52,
@@ -382,7 +432,7 @@ var file_apollo_agency_push_switch_agency_push_switch_proto_rawDesc = []byte{
 	0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x61, 0x67, 0x65, 0x6e, 0x63, 0x79, 0x5f, 0x70,
 	0x75, 0x73, 0x68, 0x5f, 0x73, 0x77, 0x69, 0x74, 0x63, 0x68, 0x2e, 0x41, 0x67, 0x65, 0x6e, 0x63,
 	0x79, 0x50, 0x75, 0x73, 0x68, 0x53, 0x77, 0x69, 0x74, 0x63, 0x68, 0x52, 0x05, 0x69, 0x74, 0x65,
-	0x6d, 0x73, 0x32, 0x99, 0x04, 0x0a, 0x17, 0x41, 0x67, 0x65, 0x6e, 0x63, 0x79, 0x50, 0x75, 0x73,
+	0x6d, 0x73, 0x32, 0xa3, 0x05, 0x0a, 0x17, 0x41, 0x67, 0x65, 0x6e, 0x63, 0x79, 0x50, 0x75, 0x73,
 	0x68, 0x53, 0x77, 0x69, 0x74, 0x63, 0x68, 0x53, 0x65, 0x72, 0x76, 0x69, 0x63, 0x65, 0x12, 0x83,
 	0x01, 0x0a, 0x04, 0x4c, 0x69, 0x73, 0x74, 0x12, 0x2c, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f,
 	0x2e, 0x61, 0x67, 0x65, 0x6e, 0x63, 0x79, 0x5f, 0x70, 0x75, 0x73, 0x68, 0x5f, 0x73, 0x77, 0x69,
@@ -415,15 +465,24 @@ var file_apollo_agency_push_switch_agency_push_switch_proto_rawDesc = []byte{
 	0x74, 0x1a, 0x16, 0x2e, 0x67, 0x6f, 0x6f, 0x67, 0x6c, 0x65, 0x2e, 0x70, 0x72, 0x6f, 0x74, 0x6f,
 	0x62, 0x75, 0x66, 0x2e, 0x45, 0x6d, 0x70, 0x74, 0x79, 0x22, 0x23, 0x82, 0xd3, 0xe4, 0x93, 0x02,
 	0x1d, 0x2a, 0x1b, 0x2f, 0x76, 0x31, 0x2f, 0x61, 0x67, 0x65, 0x6e, 0x63, 0x79, 0x5f, 0x70, 0x75,
-	0x73, 0x68, 0x5f, 0x73, 0x77, 0x69, 0x74, 0x63, 0x68, 0x2f, 0x7b, 0x69, 0x64, 0x7d, 0x42, 0x74,
-	0x0a, 0x19, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x61, 0x67, 0x65, 0x6e, 0x63, 0x79, 0x5f,
-	0x70, 0x75, 0x73, 0x68, 0x5f, 0x73, 0x77, 0x69, 0x74, 0x63, 0x68, 0x42, 0x1a, 0x41, 0x67, 0x65,
-	0x6e, 0x63, 0x79, 0x50, 0x75, 0x73, 0x68, 0x53, 0x77, 0x69, 0x74, 0x63, 0x68, 0x4f, 0x75, 0x74,
-	0x65, 0x72, 0x43, 0x6c, 0x61, 0x73, 0x73, 0x5a, 0x3b, 0x67, 0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e,
-	0x79, 0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63,
-	0x69, 0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67, 0x6f, 0x2f, 0x61, 0x70, 0x6f, 0x6c, 0x6c,
-	0x6f, 0x2f, 0x61, 0x67, 0x65, 0x6e, 0x63, 0x79, 0x5f, 0x70, 0x75, 0x73, 0x68, 0x5f, 0x73, 0x77,
-	0x69, 0x74, 0x63, 0x68, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
+	0x73, 0x68, 0x5f, 0x73, 0x77, 0x69, 0x74, 0x63, 0x68, 0x2f, 0x7b, 0x69, 0x64, 0x7d, 0x12, 0x87,
+	0x01, 0x0a, 0x03, 0x47, 0x65, 0x74, 0x12, 0x25, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e,
+	0x61, 0x67, 0x65, 0x6e, 0x63, 0x79, 0x5f, 0x70, 0x75, 0x73, 0x68, 0x5f, 0x73, 0x77, 0x69, 0x74,
+	0x63, 0x68, 0x2e, 0x47, 0x65, 0x74, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x2b, 0x2e,
+	0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x61, 0x67, 0x65, 0x6e, 0x63, 0x79, 0x5f, 0x70, 0x75,
+	0x73, 0x68, 0x5f, 0x73, 0x77, 0x69, 0x74, 0x63, 0x68, 0x2e, 0x41, 0x67, 0x65, 0x6e, 0x63, 0x79,
+	0x50, 0x75, 0x73, 0x68, 0x53, 0x77, 0x69, 0x74, 0x63, 0x68, 0x22, 0x2c, 0x82, 0xd3, 0xe4, 0x93,
+	0x02, 0x26, 0x12, 0x24, 0x2f, 0x76, 0x31, 0x2f, 0x61, 0x67, 0x65, 0x6e, 0x63, 0x79, 0x5f, 0x70,
+	0x75, 0x73, 0x68, 0x5f, 0x73, 0x77, 0x69, 0x74, 0x63, 0x68, 0x2f, 0x7b, 0x61, 0x67, 0x65, 0x6e,
+	0x63, 0x79, 0x5f, 0x63, 0x6f, 0x64, 0x65, 0x7d, 0x42, 0x74, 0x0a, 0x19, 0x61, 0x70, 0x6f, 0x6c,
+	0x6c, 0x6f, 0x2e, 0x61, 0x67, 0x65, 0x6e, 0x63, 0x79, 0x5f, 0x70, 0x75, 0x73, 0x68, 0x5f, 0x73,
+	0x77, 0x69, 0x74, 0x63, 0x68, 0x42, 0x1a, 0x41, 0x67, 0x65, 0x6e, 0x63, 0x79, 0x50, 0x75, 0x73,
+	0x68, 0x53, 0x77, 0x69, 0x74, 0x63, 0x68, 0x4f, 0x75, 0x74, 0x65, 0x72, 0x43, 0x6c, 0x61, 0x73,
+	0x73, 0x5a, 0x3b, 0x67, 0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e, 0x79, 0x7a, 0x79, 0x67, 0x73, 0x2e,
+	0x63, 0x6f, 0x6d, 0x2f, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63, 0x69, 0x61, 0x6e, 0x2f, 0x69, 0x64,
+	0x6c, 0x2f, 0x67, 0x6f, 0x2f, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2f, 0x61, 0x67, 0x65, 0x6e,
+	0x63, 0x79, 0x5f, 0x70, 0x75, 0x73, 0x68, 0x5f, 0x73, 0x77, 0x69, 0x74, 0x63, 0x68, 0x62, 0x06,
+	0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
 }
 
 var (
@@ -438,27 +497,30 @@ func file_apollo_agency_push_switch_agency_push_switch_proto_rawDescGZIP() []byt
 	return file_apollo_agency_push_switch_agency_push_switch_proto_rawDescData
 }
 
-var file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes = make([]protoimpl.MessageInfo, 5)
+var file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes = make([]protoimpl.MessageInfo, 6)
 var file_apollo_agency_push_switch_agency_push_switch_proto_goTypes = []interface{}{
-	(*DeleteRequest)(nil),             // 0: apollo.agency_push_switch.DeleteRequest
-	(*ListAgencyRequest)(nil),         // 1: apollo.agency_push_switch.ListAgencyRequest
-	(*AgencyPushSwitch)(nil),          // 2: apollo.agency_push_switch.AgencyPushSwitch
-	(*ChangeAgencyStatusRequest)(nil), // 3: apollo.agency_push_switch.ChangeAgencyStatusRequest
-	(*ListAgencyResponse)(nil),        // 4: apollo.agency_push_switch.ListAgencyResponse
-	(*emptypb.Empty)(nil),             // 5: google.protobuf.Empty
+	(*GetRequest)(nil),                // 0: apollo.agency_push_switch.GetRequest
+	(*DeleteRequest)(nil),             // 1: apollo.agency_push_switch.DeleteRequest
+	(*ListAgencyRequest)(nil),         // 2: apollo.agency_push_switch.ListAgencyRequest
+	(*AgencyPushSwitch)(nil),          // 3: apollo.agency_push_switch.AgencyPushSwitch
+	(*ChangeAgencyStatusRequest)(nil), // 4: apollo.agency_push_switch.ChangeAgencyStatusRequest
+	(*ListAgencyResponse)(nil),        // 5: apollo.agency_push_switch.ListAgencyResponse
+	(*emptypb.Empty)(nil),             // 6: google.protobuf.Empty
 }
 var file_apollo_agency_push_switch_agency_push_switch_proto_depIdxs = []int32{
-	2, // 0: apollo.agency_push_switch.ListAgencyResponse.items:type_name -> apollo.agency_push_switch.AgencyPushSwitch
-	1, // 1: apollo.agency_push_switch.AgencyPushSwitchService.List:input_type -> apollo.agency_push_switch.ListAgencyRequest
-	3, // 2: apollo.agency_push_switch.AgencyPushSwitchService.ChangeStatus:input_type -> apollo.agency_push_switch.ChangeAgencyStatusRequest
-	2, // 3: apollo.agency_push_switch.AgencyPushSwitchService.Create:input_type -> apollo.agency_push_switch.AgencyPushSwitch
-	0, // 4: apollo.agency_push_switch.AgencyPushSwitchService.Delete:input_type -> apollo.agency_push_switch.DeleteRequest
-	4, // 5: apollo.agency_push_switch.AgencyPushSwitchService.List:output_type -> apollo.agency_push_switch.ListAgencyResponse
-	5, // 6: apollo.agency_push_switch.AgencyPushSwitchService.ChangeStatus:output_type -> google.protobuf.Empty
-	2, // 7: apollo.agency_push_switch.AgencyPushSwitchService.Create:output_type -> apollo.agency_push_switch.AgencyPushSwitch
-	5, // 8: apollo.agency_push_switch.AgencyPushSwitchService.Delete:output_type -> google.protobuf.Empty
-	5, // [5:9] is the sub-list for method output_type
-	1, // [1:5] is the sub-list for method input_type
+	3, // 0: apollo.agency_push_switch.ListAgencyResponse.items:type_name -> apollo.agency_push_switch.AgencyPushSwitch
+	2, // 1: apollo.agency_push_switch.AgencyPushSwitchService.List:input_type -> apollo.agency_push_switch.ListAgencyRequest
+	4, // 2: apollo.agency_push_switch.AgencyPushSwitchService.ChangeStatus:input_type -> apollo.agency_push_switch.ChangeAgencyStatusRequest
+	3, // 3: apollo.agency_push_switch.AgencyPushSwitchService.Create:input_type -> apollo.agency_push_switch.AgencyPushSwitch
+	1, // 4: apollo.agency_push_switch.AgencyPushSwitchService.Delete:input_type -> apollo.agency_push_switch.DeleteRequest
+	0, // 5: apollo.agency_push_switch.AgencyPushSwitchService.Get:input_type -> apollo.agency_push_switch.GetRequest
+	5, // 6: apollo.agency_push_switch.AgencyPushSwitchService.List:output_type -> apollo.agency_push_switch.ListAgencyResponse
+	6, // 7: apollo.agency_push_switch.AgencyPushSwitchService.ChangeStatus:output_type -> google.protobuf.Empty
+	3, // 8: apollo.agency_push_switch.AgencyPushSwitchService.Create:output_type -> apollo.agency_push_switch.AgencyPushSwitch
+	6, // 9: apollo.agency_push_switch.AgencyPushSwitchService.Delete:output_type -> google.protobuf.Empty
+	3, // 10: apollo.agency_push_switch.AgencyPushSwitchService.Get:output_type -> apollo.agency_push_switch.AgencyPushSwitch
+	6, // [6:11] is the sub-list for method output_type
+	1, // [1:6] is the sub-list for method input_type
 	1, // [1:1] is the sub-list for extension type_name
 	1, // [1:1] is the sub-list for extension extendee
 	0, // [0:1] is the sub-list for field type_name
@@ -471,7 +533,7 @@ func file_apollo_agency_push_switch_agency_push_switch_proto_init() {
 	}
 	if !protoimpl.UnsafeEnabled {
 		file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[0].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*DeleteRequest); i {
+			switch v := v.(*GetRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -483,7 +545,7 @@ func file_apollo_agency_push_switch_agency_push_switch_proto_init() {
 			}
 		}
 		file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[1].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*ListAgencyRequest); i {
+			switch v := v.(*DeleteRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -495,7 +557,7 @@ func file_apollo_agency_push_switch_agency_push_switch_proto_init() {
 			}
 		}
 		file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[2].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*AgencyPushSwitch); i {
+			switch v := v.(*ListAgencyRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -507,7 +569,7 @@ func file_apollo_agency_push_switch_agency_push_switch_proto_init() {
 			}
 		}
 		file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[3].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*ChangeAgencyStatusRequest); i {
+			switch v := v.(*AgencyPushSwitch); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -519,6 +581,18 @@ func file_apollo_agency_push_switch_agency_push_switch_proto_init() {
 			}
 		}
 		file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[4].Exporter = func(v interface{}, i int) interface{} {
+			switch v := v.(*ChangeAgencyStatusRequest); i {
+			case 0:
+				return &v.state
+			case 1:
+				return &v.sizeCache
+			case 2:
+				return &v.unknownFields
+			default:
+				return nil
+			}
+		}
+		file_apollo_agency_push_switch_agency_push_switch_proto_msgTypes[5].Exporter = func(v interface{}, i int) interface{} {
 			switch v := v.(*ListAgencyResponse); i {
 			case 0:
 				return &v.state
@@ -537,7 +611,7 @@ func file_apollo_agency_push_switch_agency_push_switch_proto_init() {
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: file_apollo_agency_push_switch_agency_push_switch_proto_rawDesc,
 			NumEnums:      0,
-			NumMessages:   5,
+			NumMessages:   6,
 			NumExtensions: 0,
 			NumServices:   1,
 		},
