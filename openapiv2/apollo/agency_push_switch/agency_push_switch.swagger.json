@@ -118,6 +118,38 @@
         ]
       }
     },
+    "/v1/agency_push_switch/{agency_code}": {
+      "get": {
+        "summary": "根据部门code获取配置",
+        "operationId": "AgencyPushSwitchService_Get",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/agency_push_switchAgencyPushSwitch"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "agency_code",
+            "description": "机构或部门code",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "AgencyPushSwitchService"
+        ]
+      }
+    },
     "/v1/agency_push_switch/{id}": {
       "delete": {
         "summary": "删除",
@@ -160,7 +192,7 @@
           "type": "string",
           "format": "int64"
         },
-        "AgencyCode": {
+        "agency_code": {
           "type": "string",
           "title": "机构或部门code"
         },

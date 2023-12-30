@@ -14,6 +14,594 @@ public final class AgencyPushSwitchOuterClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface GetRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.agency_push_switch.GetRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 机构或部门code
+     * </pre>
+     *
+     * <code>string agency_code = 2;</code>
+     * @return The agencyCode.
+     */
+    java.lang.String getAgencyCode();
+    /**
+     * <pre>
+     * 机构或部门code
+     * </pre>
+     *
+     * <code>string agency_code = 2;</code>
+     * @return The bytes for agencyCode.
+     */
+    com.google.protobuf.ByteString
+        getAgencyCodeBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.agency_push_switch.GetRequest}
+   */
+  public static final class GetRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.agency_push_switch.GetRequest)
+      GetRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetRequest.newBuilder() to construct.
+    private GetRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetRequest() {
+      agencyCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.agency_push_switch.AgencyPushSwitchOuterClass.internal_static_apollo_agency_push_switch_GetRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.agency_push_switch.AgencyPushSwitchOuterClass.internal_static_apollo_agency_push_switch_GetRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest.class, apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest.Builder.class);
+    }
+
+    public static final int AGENCY_CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object agencyCode_ = "";
+    /**
+     * <pre>
+     * 机构或部门code
+     * </pre>
+     *
+     * <code>string agency_code = 2;</code>
+     * @return The agencyCode.
+     */
+    @java.lang.Override
+    public java.lang.String getAgencyCode() {
+      java.lang.Object ref = agencyCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        agencyCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构或部门code
+     * </pre>
+     *
+     * <code>string agency_code = 2;</code>
+     * @return The bytes for agencyCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAgencyCodeBytes() {
+      java.lang.Object ref = agencyCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        agencyCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(agencyCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, agencyCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(agencyCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, agencyCode_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest)) {
+        return super.equals(obj);
+      }
+      apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest other = (apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest) obj;
+
+      if (!getAgencyCode()
+          .equals(other.getAgencyCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + AGENCY_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getAgencyCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.agency_push_switch.GetRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.agency_push_switch.GetRequest)
+        apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.agency_push_switch.AgencyPushSwitchOuterClass.internal_static_apollo_agency_push_switch_GetRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.agency_push_switch.AgencyPushSwitchOuterClass.internal_static_apollo_agency_push_switch_GetRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest.class, apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest.Builder.class);
+      }
+
+      // Construct using apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        agencyCode_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.agency_push_switch.AgencyPushSwitchOuterClass.internal_static_apollo_agency_push_switch_GetRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest getDefaultInstanceForType() {
+        return apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest build() {
+        apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest buildPartial() {
+        apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest result = new apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.agencyCode_ = agencyCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest) {
+          return mergeFrom((apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest other) {
+        if (other == apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest.getDefaultInstance()) return this;
+        if (!other.getAgencyCode().isEmpty()) {
+          agencyCode_ = other.agencyCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 18: {
+                agencyCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object agencyCode_ = "";
+      /**
+       * <pre>
+       * 机构或部门code
+       * </pre>
+       *
+       * <code>string agency_code = 2;</code>
+       * @return The agencyCode.
+       */
+      public java.lang.String getAgencyCode() {
+        java.lang.Object ref = agencyCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          agencyCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构或部门code
+       * </pre>
+       *
+       * <code>string agency_code = 2;</code>
+       * @return The bytes for agencyCode.
+       */
+      public com.google.protobuf.ByteString
+          getAgencyCodeBytes() {
+        java.lang.Object ref = agencyCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          agencyCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构或部门code
+       * </pre>
+       *
+       * <code>string agency_code = 2;</code>
+       * @param value The agencyCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAgencyCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        agencyCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构或部门code
+       * </pre>
+       *
+       * <code>string agency_code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAgencyCode() {
+        agencyCode_ = getDefaultInstance().getAgencyCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构或部门code
+       * </pre>
+       *
+       * <code>string agency_code = 2;</code>
+       * @param value The bytes for agencyCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAgencyCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        agencyCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.agency_push_switch.GetRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.agency_push_switch.GetRequest)
+    private static final apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest();
+    }
+
+    public static apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetRequest>() {
+      @java.lang.Override
+      public GetRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.agency_push_switch.AgencyPushSwitchOuterClass.GetRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface DeleteRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:apollo.agency_push_switch.DeleteRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -1056,7 +1644,7 @@ public final class AgencyPushSwitchOuterClass {
      * 机构或部门code
      * </pre>
      *
-     * <code>string AgencyCode = 2;</code>
+     * <code>string agency_code = 2;</code>
      * @return The agencyCode.
      */
     java.lang.String getAgencyCode();
@@ -1065,7 +1653,7 @@ public final class AgencyPushSwitchOuterClass {
      * 机构或部门code
      * </pre>
      *
-     * <code>string AgencyCode = 2;</code>
+     * <code>string agency_code = 2;</code>
      * @return The bytes for agencyCode.
      */
     com.google.protobuf.ByteString
@@ -1216,7 +1804,7 @@ public final class AgencyPushSwitchOuterClass {
       return id_;
     }
 
-    public static final int AGENCYCODE_FIELD_NUMBER = 2;
+    public static final int AGENCY_CODE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object agencyCode_ = "";
     /**
@@ -1224,7 +1812,7 @@ public final class AgencyPushSwitchOuterClass {
      * 机构或部门code
      * </pre>
      *
-     * <code>string AgencyCode = 2;</code>
+     * <code>string agency_code = 2;</code>
      * @return The agencyCode.
      */
     @java.lang.Override
@@ -1245,7 +1833,7 @@ public final class AgencyPushSwitchOuterClass {
      * 机构或部门code
      * </pre>
      *
-     * <code>string AgencyCode = 2;</code>
+     * <code>string agency_code = 2;</code>
      * @return The bytes for agencyCode.
      */
     @java.lang.Override
@@ -1576,7 +2164,7 @@ public final class AgencyPushSwitchOuterClass {
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getId());
-      hash = (37 * hash) + AGENCYCODE_FIELD_NUMBER;
+      hash = (37 * hash) + AGENCY_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getAgencyCode().hashCode();
       hash = (37 * hash) + SWITCH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
@@ -1978,7 +2566,7 @@ public final class AgencyPushSwitchOuterClass {
        * 机构或部门code
        * </pre>
        *
-       * <code>string AgencyCode = 2;</code>
+       * <code>string agency_code = 2;</code>
        * @return The agencyCode.
        */
       public java.lang.String getAgencyCode() {
@@ -1998,7 +2586,7 @@ public final class AgencyPushSwitchOuterClass {
        * 机构或部门code
        * </pre>
        *
-       * <code>string AgencyCode = 2;</code>
+       * <code>string agency_code = 2;</code>
        * @return The bytes for agencyCode.
        */
       public com.google.protobuf.ByteString
@@ -2019,7 +2607,7 @@ public final class AgencyPushSwitchOuterClass {
        * 机构或部门code
        * </pre>
        *
-       * <code>string AgencyCode = 2;</code>
+       * <code>string agency_code = 2;</code>
        * @param value The agencyCode to set.
        * @return This builder for chaining.
        */
@@ -2036,7 +2624,7 @@ public final class AgencyPushSwitchOuterClass {
        * 机构或部门code
        * </pre>
        *
-       * <code>string AgencyCode = 2;</code>
+       * <code>string agency_code = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearAgencyCode() {
@@ -2050,7 +2638,7 @@ public final class AgencyPushSwitchOuterClass {
        * 机构或部门code
        * </pre>
        *
-       * <code>string AgencyCode = 2;</code>
+       * <code>string agency_code = 2;</code>
        * @param value The bytes for agencyCode to set.
        * @return This builder for chaining.
        */
@@ -4281,6 +4869,11 @@ public final class AgencyPushSwitchOuterClass {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_agency_push_switch_GetRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_agency_push_switch_GetRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_agency_push_switch_DeleteRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -4317,34 +4910,38 @@ public final class AgencyPushSwitchOuterClass {
       "\n2apollo/agency_push_switch/agency_push_" +
       "switch.proto\022\031apollo.agency_push_switch\032" +
       "\033google/protobuf/empty.proto\032\034google/api" +
-      "/annotations.proto\"\033\n\rDeleteRequest\022\n\n\002i" +
-      "d\030\001 \001(\003\"4\n\021ListAgencyRequest\022\014\n\004page\030\001 \001" +
-      "(\003\022\021\n\tpage_size\030\002 \001(\003\"\216\001\n\020AgencyPushSwit" +
-      "ch\022\n\n\002id\030\001 \001(\003\022\022\n\nAgencyCode\030\002 \001(\t\022\016\n\006sw" +
-      "itch\030\003 \001(\003\022\017\n\007updater\030\004 \001(\t\022\023\n\013update_ti" +
-      "me\030\005 \001(\t\022\017\n\007creator\030\006 \001(\t\022\023\n\013create_time" +
-      "\030\007 \001(\t\"H\n\031ChangeAgencyStatusRequest\022\n\n\002i" +
-      "d\030\001 \001(\003\022\016\n\006status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t" +
-      "\"_\n\022ListAgencyResponse\022\r\n\005total\030\001 \001(\003\022:\n" +
-      "\005items\030\002 \003(\0132+.apollo.agency_push_switch" +
-      ".AgencyPushSwitch2\231\004\n\027AgencyPushSwitchSe" +
-      "rvice\022\203\001\n\004List\022,.apollo.agency_push_swit" +
-      "ch.ListAgencyRequest\032-.apollo.agency_pus" +
-      "h_switch.ListAgencyResponse\"\036\202\323\344\223\002\030\022\026/v1" +
-      "/agency_push_switch\022\177\n\014ChangeStatus\0224.ap" +
-      "ollo.agency_push_switch.ChangeAgencyStat" +
-      "usRequest\032\026.google.protobuf.Empty\"!\202\323\344\223\002" +
-      "\033\032\026/v1/agency_push_switch:\001*\022\205\001\n\006Create\022" +
-      "+.apollo.agency_push_switch.AgencyPushSw" +
-      "itch\032+.apollo.agency_push_switch.AgencyP" +
-      "ushSwitch\"!\202\323\344\223\002\033\"\026/v1/agency_push_switc" +
-      "h:\001*\022o\n\006Delete\022(.apollo.agency_push_swit" +
-      "ch.DeleteRequest\032\026.google.protobuf.Empty" +
-      "\"#\202\323\344\223\002\035*\033/v1/agency_push_switch/{id}Bt\n" +
-      "\031apollo.agency_push_switchB\032AgencyPushSw" +
-      "itchOuterClassZ;gitlab.yzygs.com/physici" +
-      "an/idl/go/apollo/agency_push_switchb\006pro" +
-      "to3"
+      "/annotations.proto\"!\n\nGetRequest\022\023\n\013agen" +
+      "cy_code\030\002 \001(\t\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001" +
+      "(\003\"4\n\021ListAgencyRequest\022\014\n\004page\030\001 \001(\003\022\021\n" +
+      "\tpage_size\030\002 \001(\003\"\217\001\n\020AgencyPushSwitch\022\n\n" +
+      "\002id\030\001 \001(\003\022\023\n\013agency_code\030\002 \001(\t\022\016\n\006switch" +
+      "\030\003 \001(\003\022\017\n\007updater\030\004 \001(\t\022\023\n\013update_time\030\005" +
+      " \001(\t\022\017\n\007creator\030\006 \001(\t\022\023\n\013create_time\030\007 \001" +
+      "(\t\"H\n\031ChangeAgencyStatusRequest\022\n\n\002id\030\001 " +
+      "\001(\003\022\016\n\006status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t\"_\n\022" +
+      "ListAgencyResponse\022\r\n\005total\030\001 \001(\003\022:\n\005ite" +
+      "ms\030\002 \003(\0132+.apollo.agency_push_switch.Age" +
+      "ncyPushSwitch2\243\005\n\027AgencyPushSwitchServic" +
+      "e\022\203\001\n\004List\022,.apollo.agency_push_switch.L" +
+      "istAgencyRequest\032-.apollo.agency_push_sw" +
+      "itch.ListAgencyResponse\"\036\202\323\344\223\002\030\022\026/v1/age" +
+      "ncy_push_switch\022\177\n\014ChangeStatus\0224.apollo" +
+      ".agency_push_switch.ChangeAgencyStatusRe" +
+      "quest\032\026.google.protobuf.Empty\"!\202\323\344\223\002\033\032\026/" +
+      "v1/agency_push_switch:\001*\022\205\001\n\006Create\022+.ap" +
+      "ollo.agency_push_switch.AgencyPushSwitch" +
+      "\032+.apollo.agency_push_switch.AgencyPushS" +
+      "witch\"!\202\323\344\223\002\033\"\026/v1/agency_push_switch:\001*" +
+      "\022o\n\006Delete\022(.apollo.agency_push_switch.D" +
+      "eleteRequest\032\026.google.protobuf.Empty\"#\202\323" +
+      "\344\223\002\035*\033/v1/agency_push_switch/{id}\022\207\001\n\003Ge" +
+      "t\022%.apollo.agency_push_switch.GetRequest" +
+      "\032+.apollo.agency_push_switch.AgencyPushS" +
+      "witch\",\202\323\344\223\002&\022$/v1/agency_push_switch/{a" +
+      "gency_code}Bt\n\031apollo.agency_push_switch" +
+      "B\032AgencyPushSwitchOuterClassZ;gitlab.yzy" +
+      "gs.com/physician/idl/go/apollo/agency_pu" +
+      "sh_switchb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -4352,32 +4949,38 @@ public final class AgencyPushSwitchOuterClass {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
-    internal_static_apollo_agency_push_switch_DeleteRequest_descriptor =
+    internal_static_apollo_agency_push_switch_GetRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_apollo_agency_push_switch_GetRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_agency_push_switch_GetRequest_descriptor,
+        new java.lang.String[] { "AgencyCode", });
+    internal_static_apollo_agency_push_switch_DeleteRequest_descriptor =
+      getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_agency_push_switch_DeleteRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_agency_push_switch_DeleteRequest_descriptor,
         new java.lang.String[] { "Id", });
     internal_static_apollo_agency_push_switch_ListAgencyRequest_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_agency_push_switch_ListAgencyRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_agency_push_switch_ListAgencyRequest_descriptor,
         new java.lang.String[] { "Page", "PageSize", });
     internal_static_apollo_agency_push_switch_AgencyPushSwitch_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_agency_push_switch_AgencyPushSwitch_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_agency_push_switch_AgencyPushSwitch_descriptor,
         new java.lang.String[] { "Id", "AgencyCode", "Switch", "Updater", "UpdateTime", "Creator", "CreateTime", });
     internal_static_apollo_agency_push_switch_ChangeAgencyStatusRequest_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_agency_push_switch_ChangeAgencyStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_agency_push_switch_ChangeAgencyStatusRequest_descriptor,
         new java.lang.String[] { "Id", "Status", "Updater", });
     internal_static_apollo_agency_push_switch_ListAgencyResponse_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_agency_push_switch_ListAgencyResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_agency_push_switch_ListAgencyResponse_descriptor,

@@ -160,7 +160,7 @@
           "type": "string",
           "format": "int64"
         },
-        "AgencyCode": {
+        "agency_code": {
           "type": "string",
           "title": "机构或部门code"
         },
