@@ -35,6 +35,16 @@ service AgencyPushSwitchService {
       delete: "/v1/agency_push_switch/{id}"
     };
   };
+  // 根据部门code获取配置
+  rpc Get(GetRequest) returns(AgencyPushSwitch) {
+    option (google.api.http) = {
+      get: "/v1/agency_push_switch/{agency_code}"
+    };
+  };
+}
+
+message GetRequest{
+  string agency_code = 2; // 机构或部门code
 }
 
 message DeleteRequest {
@@ -49,7 +59,7 @@ message ListAgencyRequest {
 // 推送控制表
 message AgencyPushSwitch {
   int64 id = 1;
-  string AgencyCode = 2; // 机构或部门code
+  string agency_code = 2; // 机构或部门code
   int64  switch = 3; // 是否推送
   string updater = 4; // 更新人
   string update_time = 5; // 更新时间
