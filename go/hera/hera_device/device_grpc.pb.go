@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.2.0
 // - protoc             v4.23.4
-// source: hera/hera_device/device.proto
+// source: hera/device/device.proto
 
 package device
 
@@ -39,7 +39,7 @@ func NewDeviceServiceClient(cc grpc.ClientConnInterface) DeviceServiceClient {
 
 func (c *deviceServiceClient) CreateDevice(ctx context.Context, in *device.CreateDeviceRequest, opts ...grpc.CallOption) (*device.CreateDeviceFlagResponse, error) {
 	out := new(device.CreateDeviceFlagResponse)
-	err := c.cc.Invoke(ctx, "/hera.hera_device.DeviceService/CreateDevice", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/hera.device.DeviceService/CreateDevice", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -48,7 +48,7 @@ func (c *deviceServiceClient) CreateDevice(ctx context.Context, in *device.Creat
 
 func (c *deviceServiceClient) BatchCreateDevice(ctx context.Context, in *device.BatchCreateDeviceRequest, opts ...grpc.CallOption) (*device.BatchCreateDeviceFlagResponse, error) {
 	out := new(device.BatchCreateDeviceFlagResponse)
-	err := c.cc.Invoke(ctx, "/hera.hera_device.DeviceService/BatchCreateDevice", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/hera.device.DeviceService/BatchCreateDevice", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -99,7 +99,7 @@ func _DeviceService_CreateDevice_Handler(srv interface{}, ctx context.Context, d
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/hera.hera_device.DeviceService/CreateDevice",
+		FullMethod: "/hera.device.DeviceService/CreateDevice",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(DeviceServiceServer).CreateDevice(ctx, req.(*device.CreateDeviceRequest))
@@ -117,7 +117,7 @@ func _DeviceService_BatchCreateDevice_Handler(srv interface{}, ctx context.Conte
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/hera.hera_device.DeviceService/BatchCreateDevice",
+		FullMethod: "/hera.device.DeviceService/BatchCreateDevice",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(DeviceServiceServer).BatchCreateDevice(ctx, req.(*device.BatchCreateDeviceRequest))
@@ -129,7 +129,7 @@ func _DeviceService_BatchCreateDevice_Handler(srv interface{}, ctx context.Conte
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var DeviceService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "hera.hera_device.DeviceService",
+	ServiceName: "hera.device.DeviceService",
 	HandlerType: (*DeviceServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
@@ -142,5 +142,5 @@ var DeviceService_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "hera/hera_device/device.proto",
+	Metadata: "hera/device/device.proto",
 }

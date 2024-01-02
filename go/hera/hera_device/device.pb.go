@@ -2,7 +2,7 @@
 // versions:
 // 	protoc-gen-go v1.28.1
 // 	protoc        v4.23.4
-// source: hera/hera_device/device.proto
+// source: hera/device/device.proto
 
 package device
 
@@ -64,10 +64,10 @@ var file_hera_hera_device_device_proto_goTypes = []interface{}{
 	(*device.BatchCreateDeviceFlagResponse)(nil), // 3: device.BatchCreateDeviceFlagResponse
 }
 var file_hera_hera_device_device_proto_depIdxs = []int32{
-	0, // 0: hera.hera_device.DeviceService.CreateDevice:input_type -> device.CreateDeviceRequest
-	1, // 1: hera.hera_device.DeviceService.BatchCreateDevice:input_type -> device.BatchCreateDeviceRequest
-	2, // 2: hera.hera_device.DeviceService.CreateDevice:output_type -> device.CreateDeviceFlagResponse
-	3, // 3: hera.hera_device.DeviceService.BatchCreateDevice:output_type -> device.BatchCreateDeviceFlagResponse
+	0, // 0: hera.device.DeviceService.CreateDevice:input_type -> device.CreateDeviceRequest
+	1, // 1: hera.device.DeviceService.BatchCreateDevice:input_type -> device.BatchCreateDeviceRequest
+	2, // 2: hera.device.DeviceService.CreateDevice:output_type -> device.CreateDeviceFlagResponse
+	3, // 3: hera.device.DeviceService.BatchCreateDevice:output_type -> device.BatchCreateDeviceFlagResponse
 	2, // [2:4] is the sub-list for method output_type
 	0, // [0:2] is the sub-list for method input_type
 	0, // [0:0] is the sub-list for extension type_name
