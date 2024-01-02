@@ -1,0 +1,42 @@
+syntax = "proto3";
+
+package zeus.medicine_fried;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/medicine_fried";
+option java_package = "zeus.medicine_fried";
+option java_outer_classname = "MedicineFriedOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+import "apollo/prescription/prescription.proto";
+import "apollo/medicine_fried/medicine_fried.proto";
+import "apollo/external_treatment_medical_advice/external_treatment_medical_advice.proto";
+import "apollo/patient/patient.proto";
+
+service MedicineFriedService {
+  // 新建中药煎法
+  rpc CreateMedicineFried(apollo.medicine_fried.MedicineFried) returns (apollo.medicine_fried.MedicineFried) {
+    option (google.api.http) = {
+      post: "/v1/medicine_fried"
+      body: "*"
+    };
+  };
+  // 更新中药煎法
+  rpc UpdateMedicineFried(apollo.medicine_fried.MedicineFried) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/medicine_fried/{id}"
+      body: "*"
+    };
+  };
+  // 删除中药煎法详情
+  rpc DelMedicineFried(apollo.medicine_fried.DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/medicine_fried/{id}"
+    };
+  }
+  // 中药煎法列表
+  rpc GetMedicineFriedList(google.protobuf.Empty) returns(apollo.medicine_fried.ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/medicine_fried"
+    };
+  };
+}
