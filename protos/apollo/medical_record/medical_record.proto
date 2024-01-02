@@ -74,6 +74,7 @@ message MedicalRecord {
   string outpatient_no = 24; //门诊流水号
   string medical_record_id = 25; //病历ID
   string dept_id = 26; // 科室id
+  string dept_name = 52; // 科室name
   string patient_id = 2; // 患者id 患者表中的patient_id字段
   string name = 3; // 姓名
   string phone = 4; // 手机号
