@@ -16,28 +16,28 @@ public final class MedicineOralServiceGrpc {
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      apollo.medicine_oral.MedicineOralOuterClass.MedicineOral> getListMethod;
+      apollo.medicine_oral.MedicineOralOuterClass.ListResponse> getListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "List",
       requestType = com.google.protobuf.Empty.class,
-      responseType = apollo.medicine_oral.MedicineOralOuterClass.MedicineOral.class,
+      responseType = apollo.medicine_oral.MedicineOralOuterClass.ListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      apollo.medicine_oral.MedicineOralOuterClass.MedicineOral> getListMethod() {
-    io.grpc.MethodDescriptor<com.google.protobuf.Empty, apollo.medicine_oral.MedicineOralOuterClass.MedicineOral> getListMethod;
+      apollo.medicine_oral.MedicineOralOuterClass.ListResponse> getListMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, apollo.medicine_oral.MedicineOralOuterClass.ListResponse> getListMethod;
     if ((getListMethod = MedicineOralServiceGrpc.getListMethod) == null) {
       synchronized (MedicineOralServiceGrpc.class) {
         if ((getListMethod = MedicineOralServiceGrpc.getListMethod) == null) {
           MedicineOralServiceGrpc.getListMethod = getListMethod =
-              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, apollo.medicine_oral.MedicineOralOuterClass.MedicineOral>newBuilder()
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, apollo.medicine_oral.MedicineOralOuterClass.ListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "List"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.medicine_oral.MedicineOralOuterClass.MedicineOral.getDefaultInstance()))
+                  apollo.medicine_oral.MedicineOralOuterClass.ListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new MedicineOralServiceMethodDescriptorSupplier("List"))
               .build();
         }
@@ -193,7 +193,7 @@ public final class MedicineOralServiceGrpc {
      * </pre>
      */
     public void list(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<apollo.medicine_oral.MedicineOralOuterClass.MedicineOral> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.medicine_oral.MedicineOralOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListMethod(), responseObserver);
     }
 
@@ -234,7 +234,7 @@ public final class MedicineOralServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 com.google.protobuf.Empty,
-                apollo.medicine_oral.MedicineOralOuterClass.MedicineOral>(
+                apollo.medicine_oral.MedicineOralOuterClass.ListResponse>(
                   this, METHODID_LIST)))
           .addMethod(
             getCreateMethod(),
@@ -281,7 +281,7 @@ public final class MedicineOralServiceGrpc {
      * </pre>
      */
     public void list(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<apollo.medicine_oral.MedicineOralOuterClass.MedicineOral> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.medicine_oral.MedicineOralOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
     }
@@ -339,7 +339,7 @@ public final class MedicineOralServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public apollo.medicine_oral.MedicineOralOuterClass.MedicineOral list(com.google.protobuf.Empty request) {
+    public apollo.medicine_oral.MedicineOralOuterClass.ListResponse list(com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListMethod(), getCallOptions(), request);
     }
@@ -394,7 +394,7 @@ public final class MedicineOralServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.medicine_oral.MedicineOralOuterClass.MedicineOral> list(
+    public com.google.common.util.concurrent.ListenableFuture<apollo.medicine_oral.MedicineOralOuterClass.ListResponse> list(
         com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request);
@@ -458,7 +458,7 @@ public final class MedicineOralServiceGrpc {
       switch (methodId) {
         case METHODID_LIST:
           serviceImpl.list((com.google.protobuf.Empty) request,
-              (io.grpc.stub.StreamObserver<apollo.medicine_oral.MedicineOralOuterClass.MedicineOral>) responseObserver);
+              (io.grpc.stub.StreamObserver<apollo.medicine_oral.MedicineOralOuterClass.ListResponse>) responseObserver);
           break;
         case METHODID_CREATE:
           serviceImpl.create((apollo.medicine_oral.MedicineOralOuterClass.MedicineOral) request,

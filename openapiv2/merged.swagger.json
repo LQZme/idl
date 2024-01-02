@@ -22037,6 +22037,18 @@
 			"title": "诊断字典表",
 			"type": "object"
 		},
+		"medicine_friedListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicine_friedMedicineFried",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"medicine_friedMedicineFried": {
 			"properties": {
 				"create_time": {
@@ -22057,6 +22069,18 @@
 				}
 			},
 			"title": "MedicineOral 中药煎法",
+			"type": "object"
+		},
+		"medicine_oralListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicine_oralMedicineOral",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
 			"type": "object"
 		},
 		"medicine_oralMedicineOral": {

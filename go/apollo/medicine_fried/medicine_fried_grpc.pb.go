@@ -24,7 +24,7 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type MedicineFriedServiceClient interface {
 	// 获取列表
-	List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*MedicineFried, error)
+	List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error)
 	// 创建
 	Create(ctx context.Context, in *MedicineFried, opts ...grpc.CallOption) (*MedicineFried, error)
 	// 更新
@@ -41,8 +41,8 @@ func NewMedicineFriedServiceClient(cc grpc.ClientConnInterface) MedicineFriedSer
 	return &medicineFriedServiceClient{cc}
 }
 
-func (c *medicineFriedServiceClient) List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*MedicineFried, error) {
-	out := new(MedicineFried)
+func (c *medicineFriedServiceClient) List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error) {
+	out := new(ListResponse)
 	err := c.cc.Invoke(ctx, "/apollo.medicine_fried.MedicineFriedService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -82,7 +82,7 @@ func (c *medicineFriedServiceClient) Delete(ctx context.Context, in *DeleteReque
 // for forward compatibility
 type MedicineFriedServiceServer interface {
 	// 获取列表
-	List(context.Context, *emptypb.Empty) (*MedicineFried, error)
+	List(context.Context, *emptypb.Empty) (*ListResponse, error)
 	// 创建
 	Create(context.Context, *MedicineFried) (*MedicineFried, error)
 	// 更新
@@ -96,7 +96,7 @@ type MedicineFriedServiceServer interface {
 type UnimplementedMedicineFriedServiceServer struct {
 }
 
-func (UnimplementedMedicineFriedServiceServer) List(context.Context, *emptypb.Empty) (*MedicineFried, error) {
+func (UnimplementedMedicineFriedServiceServer) List(context.Context, *emptypb.Empty) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
 func (UnimplementedMedicineFriedServiceServer) Create(context.Context, *MedicineFried) (*MedicineFried, error) {

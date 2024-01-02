@@ -24,7 +24,7 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type MedicineOralServiceClient interface {
 	// 获取列表
-	List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*MedicineOral, error)
+	List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error)
 	// 创建
 	Create(ctx context.Context, in *MedicineOral, opts ...grpc.CallOption) (*MedicineOral, error)
 	// 更新
@@ -41,8 +41,8 @@ func NewMedicineOralServiceClient(cc grpc.ClientConnInterface) MedicineOralServi
 	return &medicineOralServiceClient{cc}
 }
 
-func (c *medicineOralServiceClient) List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*MedicineOral, error) {
-	out := new(MedicineOral)
+func (c *medicineOralServiceClient) List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error) {
+	out := new(ListResponse)
 	err := c.cc.Invoke(ctx, "/apollo.medicine_oral.MedicineOralService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -82,7 +82,7 @@ func (c *medicineOralServiceClient) Delete(ctx context.Context, in *DeleteReques
 // for forward compatibility
 type MedicineOralServiceServer interface {
 	// 获取列表
-	List(context.Context, *emptypb.Empty) (*MedicineOral, error)
+	List(context.Context, *emptypb.Empty) (*ListResponse, error)
 	// 创建
 	Create(context.Context, *MedicineOral) (*MedicineOral, error)
 	// 更新
@@ -96,7 +96,7 @@ type MedicineOralServiceServer interface {
 type UnimplementedMedicineOralServiceServer struct {
 }
 
-func (UnimplementedMedicineOralServiceServer) List(context.Context, *emptypb.Empty) (*MedicineOral, error) {
+func (UnimplementedMedicineOralServiceServer) List(context.Context, *emptypb.Empty) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
 func (UnimplementedMedicineOralServiceServer) Create(context.Context, *MedicineOral) (*MedicineOral, error) {

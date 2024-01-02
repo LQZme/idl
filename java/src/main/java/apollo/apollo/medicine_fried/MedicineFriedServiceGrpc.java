@@ -16,28 +16,28 @@ public final class MedicineFriedServiceGrpc {
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      apollo.medicine_fried.MedicineFriedOuterClass.MedicineFried> getListMethod;
+      apollo.medicine_fried.MedicineFriedOuterClass.ListResponse> getListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "List",
       requestType = com.google.protobuf.Empty.class,
-      responseType = apollo.medicine_fried.MedicineFriedOuterClass.MedicineFried.class,
+      responseType = apollo.medicine_fried.MedicineFriedOuterClass.ListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      apollo.medicine_fried.MedicineFriedOuterClass.MedicineFried> getListMethod() {
-    io.grpc.MethodDescriptor<com.google.protobuf.Empty, apollo.medicine_fried.MedicineFriedOuterClass.MedicineFried> getListMethod;
+      apollo.medicine_fried.MedicineFriedOuterClass.ListResponse> getListMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, apollo.medicine_fried.MedicineFriedOuterClass.ListResponse> getListMethod;
     if ((getListMethod = MedicineFriedServiceGrpc.getListMethod) == null) {
       synchronized (MedicineFriedServiceGrpc.class) {
         if ((getListMethod = MedicineFriedServiceGrpc.getListMethod) == null) {
           MedicineFriedServiceGrpc.getListMethod = getListMethod =
-              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, apollo.medicine_fried.MedicineFriedOuterClass.MedicineFried>newBuilder()
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, apollo.medicine_fried.MedicineFriedOuterClass.ListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "List"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.medicine_fried.MedicineFriedOuterClass.MedicineFried.getDefaultInstance()))
+                  apollo.medicine_fried.MedicineFriedOuterClass.ListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new MedicineFriedServiceMethodDescriptorSupplier("List"))
               .build();
         }
@@ -193,7 +193,7 @@ public final class MedicineFriedServiceGrpc {
      * </pre>
      */
     public void list(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<apollo.medicine_fried.MedicineFriedOuterClass.MedicineFried> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.medicine_fried.MedicineFriedOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListMethod(), responseObserver);
     }
 
@@ -234,7 +234,7 @@ public final class MedicineFriedServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 com.google.protobuf.Empty,
-                apollo.medicine_fried.MedicineFriedOuterClass.MedicineFried>(
+                apollo.medicine_fried.MedicineFriedOuterClass.ListResponse>(
                   this, METHODID_LIST)))
           .addMethod(
             getCreateMethod(),
@@ -281,7 +281,7 @@ public final class MedicineFriedServiceGrpc {
      * </pre>
      */
     public void list(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<apollo.medicine_fried.MedicineFriedOuterClass.MedicineFried> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.medicine_fried.MedicineFriedOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
     }
@@ -339,7 +339,7 @@ public final class MedicineFriedServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public apollo.medicine_fried.MedicineFriedOuterClass.MedicineFried list(com.google.protobuf.Empty request) {
+    public apollo.medicine_fried.MedicineFriedOuterClass.ListResponse list(com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListMethod(), getCallOptions(), request);
     }
@@ -394,7 +394,7 @@ public final class MedicineFriedServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.medicine_fried.MedicineFriedOuterClass.MedicineFried> list(
+    public com.google.common.util.concurrent.ListenableFuture<apollo.medicine_fried.MedicineFriedOuterClass.ListResponse> list(
         com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request);
@@ -458,7 +458,7 @@ public final class MedicineFriedServiceGrpc {
       switch (methodId) {
         case METHODID_LIST:
           serviceImpl.list((com.google.protobuf.Empty) request,
-              (io.grpc.stub.StreamObserver<apollo.medicine_fried.MedicineFriedOuterClass.MedicineFried>) responseObserver);
+              (io.grpc.stub.StreamObserver<apollo.medicine_fried.MedicineFriedOuterClass.ListResponse>) responseObserver);
           break;
         case METHODID_CREATE:
           serviceImpl.create((apollo.medicine_fried.MedicineFriedOuterClass.MedicineFried) request,

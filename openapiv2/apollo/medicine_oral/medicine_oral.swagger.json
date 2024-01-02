@@ -24,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/medicine_oralMedicineOral"
+              "$ref": "#/definitions/medicine_oralListResponse"
             }
           },
           "default": {
@@ -136,6 +136,18 @@
     }
   },
   "definitions": {
+    "medicine_oralListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicine_oralMedicineOral"
+          }
+        }
+      }
+    },
     "medicine_oralMedicineOral": {
       "type": "object",
       "properties": {

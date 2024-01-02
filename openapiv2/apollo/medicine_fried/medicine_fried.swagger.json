@@ -24,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/medicine_friedMedicineFried"
+              "$ref": "#/definitions/medicine_friedListResponse"
             }
           },
           "default": {
@@ -136,6 +136,18 @@
     }
   },
   "definitions": {
+    "medicine_friedListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicine_friedMedicineFried"
+          }
+        }
+      }
+    },
     "medicine_friedMedicineFried": {
       "type": "object",
       "properties": {
