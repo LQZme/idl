@@ -162,8 +162,7 @@
         },
         "machining_type": {
           "type": "string",
-          "format": "int64",
-          "title": "加工类型, 1无 2代煎 3打粉"
+          "title": "加工类型, 中药服法id"
         },
         "dosage_total": {
           "type": "string",
@@ -207,8 +206,7 @@
         },
         "machining_type": {
           "type": "string",
-          "format": "int64",
-          "title": "加工类型, 1无 2代煎 3打粉"
+          "title": "加工类型, 中药服法id"
         },
         "dosage_total": {
           "type": "string",
@@ -293,14 +291,13 @@
           "title": "单位"
         },
         "quantity": {
-          "type": "number",
-          "format": "float",
+          "type": "string",
+          "format": "int64",
           "title": "数量"
         },
         "machining_type": {
           "type": "string",
-          "format": "int64",
-          "title": "加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备"
+          "title": "加工类型, 中药材煎法id"
         }
       },
       "title": "处方药材信息表（关联表）"
@@ -354,8 +351,7 @@
         },
         "machining_type": {
           "type": "string",
-          "format": "int64",
-          "title": "加工类型"
+          "title": "加工类型，中药服法id"
         },
         "dosage_total": {
           "type": "string",
