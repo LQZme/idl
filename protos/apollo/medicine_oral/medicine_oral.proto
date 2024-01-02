@@ -1,0 +1,50 @@
+syntax = "proto3";
+
+package apollo.medicine_oral;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/medicine_oral";
+option java_package = "apollo.medicine_oral";
+option java_outer_classname = "MedicineOralOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service MedicineOralService {
+  // 获取列表
+  rpc List(google.protobuf.Empty) returns(MedicineOral) {
+    option (google.api.http) = {
+      get: "/v1/medicine_oral"
+    };
+  };
+  // 创建
+  rpc Create(MedicineOral) returns(MedicineOral) {
+    option (google.api.http) = {
+      post: "/v1/medicine_oral"
+      body: "*"
+    };
+  };
+  // 更新
+  rpc Update(MedicineOral) returns(MedicineOral) {
+    option (google.api.http) = {
+      put: "/v1/medicine_oral"
+      body: "*"
+    };
+  };
+  // 删除
+  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/medicine_oral/{id}"
+    };
+  };
+}
+
+// MedicineOral 中药用法
+message MedicineOral {
+  int64 id = 1;
+  string oral_id = 2; // 服法Id
+  string oral_name = 3; // 服法名称
+  string create_time = 4; // 创建时间
+}
+
+message DeleteRequest {
+  int64 id = 1;
+}
