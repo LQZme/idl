@@ -3,8 +3,8 @@ syntax = "proto3";
 package hera.hera_device;
 
 option go_package = "gitlab.yzygs.com/physician/idl/go/hera/device";
-option java_package = "device";
-option java_outer_classname = "Device";
+option java_package = "hera.device";
+option java_outer_classname = "hera.Device";
 import "google/api/annotations.proto";
 import "google/protobuf/wrappers.proto";
 import "device/device.proto";

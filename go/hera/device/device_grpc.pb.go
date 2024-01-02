@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.2.0
 // - protoc             v4.23.4
-// source: hera/hera_device/device.proto
+// source: hera/device/device.proto
 
 package device
 
@@ -142,5 +142,5 @@ var DeviceService_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "hera/hera_device/device.proto",
+	Metadata: "hera/device/device.proto",
 }
