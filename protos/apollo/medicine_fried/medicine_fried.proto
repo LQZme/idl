@@ -37,11 +37,11 @@ service MedicineFriedService {
   };
 }
 
-// MedicineOral 中药煎法
+// 中药煎法表
 message MedicineFried {
   int64 id = 1;
-  string fried_id = 2; // 煎法Id
-  string fried_name = 3; // 煎法名称
+  string fried_id = 2; // id
+  string fried_name = 3; // 名称
   string create_time = 4; // 创建时间
 }
 

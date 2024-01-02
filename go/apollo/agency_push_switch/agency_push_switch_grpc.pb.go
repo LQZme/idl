@@ -31,6 +31,8 @@ type AgencyPushSwitchServiceClient interface {
 	Create(ctx context.Context, in *AgencyPushSwitch, opts ...grpc.CallOption) (*AgencyPushSwitch, error)
 	// 删除
 	Delete(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 根据部门code获取配置
+	Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*AgencyPushSwitch, error)
 }
 
 type agencyPushSwitchServiceClient struct {
@@ -77,6 +79,15 @@ func (c *agencyPushSwitchServiceClient) Delete(ctx context.Context, in *DeleteRe
 	return out, nil
 }
 
+func (c *agencyPushSwitchServiceClient) Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*AgencyPushSwitch, error) {
+	out := new(AgencyPushSwitch)
+	err := c.cc.Invoke(ctx, "/apollo.agency_push_switch.AgencyPushSwitchService/Get", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // AgencyPushSwitchServiceServer is the server API for AgencyPushSwitchService service.
 // All implementations must embed UnimplementedAgencyPushSwitchServiceServer
 // for forward compatibility
@@ -89,6 +100,8 @@ type AgencyPushSwitchServiceServer interface {
 	Create(context.Context, *AgencyPushSwitch) (*AgencyPushSwitch, error)
 	// 删除
 	Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error)
+	// 根据部门code获取配置
+	Get(context.Context, *GetRequest) (*AgencyPushSwitch, error)
 	mustEmbedUnimplementedAgencyPushSwitchServiceServer()
 }
 
@@ -107,6 +120,9 @@ func (UnimplementedAgencyPushSwitchServiceServer) Create(context.Context, *Agenc
 }
 func (UnimplementedAgencyPushSwitchServiceServer) Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Delete not implemented")
+}
+func (UnimplementedAgencyPushSwitchServiceServer) Get(context.Context, *GetRequest) (*AgencyPushSwitch, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
 }
 func (UnimplementedAgencyPushSwitchServiceServer) mustEmbedUnimplementedAgencyPushSwitchServiceServer() {
 }
@@ -194,6 +210,24 @@ func _AgencyPushSwitchService_Delete_Handler(srv interface{}, ctx context.Contex
 	return interceptor(ctx, in, info, handler)
 }
 
+func _AgencyPushSwitchService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(AgencyPushSwitchServiceServer).Get(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.agency_push_switch.AgencyPushSwitchService/Get",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(AgencyPushSwitchServiceServer).Get(ctx, req.(*GetRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // AgencyPushSwitchService_ServiceDesc is the grpc.ServiceDesc for AgencyPushSwitchService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -216,6 +250,10 @@ var AgencyPushSwitchService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Delete",
 			Handler:    _AgencyPushSwitchService_Delete_Handler,
+		},
+		{
+			MethodName: "Get",
+			Handler:    _AgencyPushSwitchService_Get_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

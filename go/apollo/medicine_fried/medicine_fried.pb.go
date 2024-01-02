@@ -22,15 +22,15 @@ const (
 	_ = protoimpl.EnforceVersion(protoimpl.MaxVersion - 20)
 )
 
-// MedicineOral 中药煎法
+// 中药煎法表
 type MedicineFried struct {
 	state         protoimpl.MessageState
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
 	Id         int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
-	FriedId    string `protobuf:"bytes,2,opt,name=fried_id,json=friedId,proto3" json:"fried_id,omitempty"`          // 煎法Id
-	FriedName  string `protobuf:"bytes,3,opt,name=fried_name,json=friedName,proto3" json:"fried_name,omitempty"`    // 煎法名称
+	FriedId    string `protobuf:"bytes,2,opt,name=fried_id,json=friedId,proto3" json:"fried_id,omitempty"`          // id
+	FriedName  string `protobuf:"bytes,3,opt,name=fried_name,json=friedName,proto3" json:"fried_name,omitempty"`    // 名称
 	CreateTime string `protobuf:"bytes,4,opt,name=create_time,json=createTime,proto3" json:"create_time,omitempty"` // 创建时间
 }
 

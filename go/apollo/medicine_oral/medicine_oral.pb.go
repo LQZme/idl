@@ -22,15 +22,15 @@ const (
 	_ = protoimpl.EnforceVersion(protoimpl.MaxVersion - 20)
 )
 
-// MedicineOral 中药用法
+// 中药服法表
 type MedicineOral struct {
 	state         protoimpl.MessageState
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
 	Id         int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
-	OralId     string `protobuf:"bytes,2,opt,name=oral_id,json=oralId,proto3" json:"oral_id,omitempty"`             // 服法Id
-	OralName   string `protobuf:"bytes,3,opt,name=oral_name,json=oralName,proto3" json:"oral_name,omitempty"`       // 服法名称
+	OralId     string `protobuf:"bytes,2,opt,name=oral_id,json=oralId,proto3" json:"oral_id,omitempty"`             // id
+	OralName   string `protobuf:"bytes,3,opt,name=oral_name,json=oralName,proto3" json:"oral_name,omitempty"`       // 名称
 	CreateTime string `protobuf:"bytes,4,opt,name=create_time,json=createTime,proto3" json:"create_time,omitempty"` // 创建时间
 }
 

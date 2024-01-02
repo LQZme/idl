@@ -26,7 +26,7 @@ public final class MedicineOralOuterClass {
 
     /**
      * <pre>
-     * 服法Id
+     * id
      * </pre>
      *
      * <code>string oral_id = 2;</code>
@@ -35,7 +35,7 @@ public final class MedicineOralOuterClass {
     java.lang.String getOralId();
     /**
      * <pre>
-     * 服法Id
+     * id
      * </pre>
      *
      * <code>string oral_id = 2;</code>
@@ -46,7 +46,7 @@ public final class MedicineOralOuterClass {
 
     /**
      * <pre>
-     * 服法名称
+     * 名称
      * </pre>
      *
      * <code>string oral_name = 3;</code>
@@ -55,7 +55,7 @@ public final class MedicineOralOuterClass {
     java.lang.String getOralName();
     /**
      * <pre>
-     * 服法名称
+     * 名称
      * </pre>
      *
      * <code>string oral_name = 3;</code>
@@ -86,7 +86,7 @@ public final class MedicineOralOuterClass {
   }
   /**
    * <pre>
-   * MedicineOral 中药用法
+   * 中药服法表
    * </pre>
    *
    * Protobuf type {@code apollo.medicine_oral.MedicineOral}
@@ -142,7 +142,7 @@ public final class MedicineOralOuterClass {
     private volatile java.lang.Object oralId_ = "";
     /**
      * <pre>
-     * 服法Id
+     * id
      * </pre>
      *
      * <code>string oral_id = 2;</code>
@@ -163,7 +163,7 @@ public final class MedicineOralOuterClass {
     }
     /**
      * <pre>
-     * 服法Id
+     * id
      * </pre>
      *
      * <code>string oral_id = 2;</code>
@@ -189,7 +189,7 @@ public final class MedicineOralOuterClass {
     private volatile java.lang.Object oralName_ = "";
     /**
      * <pre>
-     * 服法名称
+     * 名称
      * </pre>
      *
      * <code>string oral_name = 3;</code>
@@ -210,7 +210,7 @@ public final class MedicineOralOuterClass {
     }
     /**
      * <pre>
-     * 服法名称
+     * 名称
      * </pre>
      *
      * <code>string oral_name = 3;</code>
@@ -468,7 +468,7 @@ public final class MedicineOralOuterClass {
     }
     /**
      * <pre>
-     * MedicineOral 中药用法
+     * 中药服法表
      * </pre>
      *
      * Protobuf type {@code apollo.medicine_oral.MedicineOral}
@@ -715,7 +715,7 @@ public final class MedicineOralOuterClass {
       private java.lang.Object oralId_ = "";
       /**
        * <pre>
-       * 服法Id
+       * id
        * </pre>
        *
        * <code>string oral_id = 2;</code>
@@ -735,7 +735,7 @@ public final class MedicineOralOuterClass {
       }
       /**
        * <pre>
-       * 服法Id
+       * id
        * </pre>
        *
        * <code>string oral_id = 2;</code>
@@ -756,7 +756,7 @@ public final class MedicineOralOuterClass {
       }
       /**
        * <pre>
-       * 服法Id
+       * id
        * </pre>
        *
        * <code>string oral_id = 2;</code>
@@ -773,7 +773,7 @@ public final class MedicineOralOuterClass {
       }
       /**
        * <pre>
-       * 服法Id
+       * id
        * </pre>
        *
        * <code>string oral_id = 2;</code>
@@ -787,7 +787,7 @@ public final class MedicineOralOuterClass {
       }
       /**
        * <pre>
-       * 服法Id
+       * id
        * </pre>
        *
        * <code>string oral_id = 2;</code>
@@ -807,7 +807,7 @@ public final class MedicineOralOuterClass {
       private java.lang.Object oralName_ = "";
       /**
        * <pre>
-       * 服法名称
+       * 名称
        * </pre>
        *
        * <code>string oral_name = 3;</code>
@@ -827,7 +827,7 @@ public final class MedicineOralOuterClass {
       }
       /**
        * <pre>
-       * 服法名称
+       * 名称
        * </pre>
        *
        * <code>string oral_name = 3;</code>
@@ -848,7 +848,7 @@ public final class MedicineOralOuterClass {
       }
       /**
        * <pre>
-       * 服法名称
+       * 名称
        * </pre>
        *
        * <code>string oral_name = 3;</code>
@@ -865,7 +865,7 @@ public final class MedicineOralOuterClass {
       }
       /**
        * <pre>
-       * 服法名称
+       * 名称
        * </pre>
        *
        * <code>string oral_name = 3;</code>
@@ -879,7 +879,7 @@ public final class MedicineOralOuterClass {
       }
       /**
        * <pre>
-       * 服法名称
+       * 名称
        * </pre>
        *
        * <code>string oral_name = 3;</code>

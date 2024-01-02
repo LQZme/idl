@@ -37,14 +37,13 @@ service MedicineOralService {
   };
 }
 
-// MedicineOral 中药用法
+// 中药服法表
 message MedicineOral {
   int64 id = 1;
-  string oral_id = 2; // 服法Id
-  string oral_name = 3; // 服法名称
+  string oral_id = 2; // id
+  string oral_name = 3; // 名称
   string create_time = 4; // 创建时间
 }
-
 
 message ListResponse {
   repeated MedicineOral items = 1;

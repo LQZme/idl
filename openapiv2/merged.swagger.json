@@ -799,6 +799,38 @@
 				]
 			}
 		},
+		"/v1/agency_push_switch/{agency_code}": {
+			"get": {
+				"operationId": "AgencyPushSwitchService_Get",
+				"parameters": [
+					{
+						"description": "机构或部门code",
+						"in": "path",
+						"name": "agency_code",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/agency_push_switchAgencyPushSwitch"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据部门code获取配置",
+				"tags": [
+					"AgencyPushSwitchService"
+				]
+			}
+		},
 		"/v1/agency_push_switch/{id}": {
 			"delete": {
 				"operationId": "AgencyPushSwitchService_Delete",
@@ -3986,39 +4018,6 @@
 				]
 			}
 		},
-		"/v1/mechanism_code_dict": {
-			"post": {
-				"operationId": "MechanismCodeDictService_Create",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/mechanism_code_dictMechanismCodeDict"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/mechanism_code_dictMechanismCodeDict"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建",
-				"tags": [
-					"MechanismCodeDictService"
-				]
-			}
-		},
 		"/v1/medical/institution/info": {
 			"post": {
 				"operationId": "MedicalInstitutionInfoService_CreateTMedicalInstitutionInfo",
@@ -5925,39 +5924,6 @@
 				]
 			}
 		},
-		"/v1/medicinal_material_dict": {
-			"post": {
-				"operationId": "MedicinalMaterialDictService_Create",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/medicinal_material_dictMedicinalMaterialDict"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicinal_material_dictMedicinalMaterialDict"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建",
-				"tags": [
-					"MedicinalMaterialDictService"
-				]
-			}
-		},
 		"/v1/medicine_diagnosis": {
 			"get": {
 				"operationId": "MedicineDiagnosisService_List",
@@ -6114,7 +6080,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medicine_friedMedicineFried"
+							"$ref": "#/definitions/medicine_friedListResponse"
 						}
 					},
 					"default": {
@@ -6232,7 +6198,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medicine_oralMedicineOral"
+							"$ref": "#/definitions/medicine_oralListResponse"
 						}
 					},
 					"default": {
@@ -11565,40 +11531,6 @@
 					"type": "string"
 				}
 			},
-			"type": "object"
-		},
-		"mechanism_code_dictMechanismCodeDict": {
-			"properties": {
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"mapping_code": {
-					"title": "素问编码",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"mechanism_mapping_code": {
-					"title": "机构药材code",
-					"type": "string"
-				},
-				"type": {
-					"title": "映射类型，1药品；2外治方案；",
-					"type": "string"
-				},
-				"update_time": {
-					"title": "更新时间",
-					"type": "string"
-				}
-			},
-			"title": "机构code映射素问code表",
 			"type": "object"
 		},
 		"medicalAlgoReceiveFinishResponse": {
@@ -21934,36 +21866,6 @@
 			"title": "药材字典表",
 			"type": "object"
 		},
-		"medicinal_material_dictMedicinalMaterialDict": {
-			"properties": {
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"mechanism_medicinal_material_code": {
-					"title": "机构药材code",
-					"type": "string"
-				},
-				"medicinal_material_code": {
-					"title": "素问药材编码",
-					"type": "string"
-				},
-				"update_time": {
-					"title": "更新时间",
-					"type": "string"
-				}
-			},
-			"title": "药材字典表",
-			"type": "object"
-		},
 		"medicine_diagnosisListResponse": {
 			"properties": {
 				"items": {
@@ -22056,11 +21958,11 @@
 					"type": "string"
 				},
 				"fried_id": {
-					"title": "煎法Id",
+					"title": "id",
 					"type": "string"
 				},
 				"fried_name": {
-					"title": "煎法名称",
+					"title": "名称",
 					"type": "string"
 				},
 				"id": {
@@ -22068,7 +21970,7 @@
 					"type": "string"
 				}
 			},
-			"title": "MedicineOral 中药煎法",
+			"title": "中药煎法表",
 			"type": "object"
 		},
 		"medicine_oralListResponse": {
@@ -22094,15 +21996,15 @@
 					"type": "string"
 				},
 				"oral_id": {
-					"title": "服法Id",
+					"title": "id",
 					"type": "string"
 				},
 				"oral_name": {
-					"title": "服法名称",
+					"title": "名称",
 					"type": "string"
 				}
 			},
-			"title": "MedicineOral 中药用法",
+			"title": "中药服法表",
 			"type": "object"
 		},
 		"multiple_symptomsDiseaseNode": {
@@ -22806,8 +22708,7 @@
 					"type": "string"
 				},
 				"machining_type": {
-					"format": "int64",
-					"title": "加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备",
+					"title": "加工类型, 中药材煎法id",
 					"type": "string"
 				},
 				"prescription_id": {
@@ -22816,9 +22717,9 @@
 					"type": "string"
 				},
 				"quantity": {
-					"format": "float",
+					"format": "int64",
 					"title": "数量",
-					"type": "number"
+					"type": "string"
 				},
 				"unit": {
 					"title": "单位",
@@ -22893,8 +22794,7 @@
 					"type": "string"
 				},
 				"machining_type": {
-					"format": "int64",
-					"title": "加工类型",
+					"title": "加工类型，中药服法id",
 					"type": "string"
 				},
 				"medical_record_id": {

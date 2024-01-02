@@ -157,18 +157,18 @@
         },
         "fried_id": {
           "type": "string",
-          "title": "煎法Id"
+          "title": "id"
         },
         "fried_name": {
           "type": "string",
-          "title": "煎法名称"
+          "title": "名称"
         },
         "create_time": {
           "type": "string",
           "title": "创建时间"
         }
       },
-      "title": "MedicineOral 中药煎法"
+      "title": "中药煎法表"
     },
     "protobufAny": {
       "type": "object",
