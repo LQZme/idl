@@ -2099,6 +2099,26 @@ public final class TreatmentRecord {
      */
     com.google.protobuf.ByteString
         getFutureTreatmentOptionsBytes();
+
+    /**
+     * <pre>
+     *科室id
+     * </pre>
+     *
+     * <code>string medicalDepartmentId = 48;</code>
+     * @return The medicalDepartmentId.
+     */
+    java.lang.String getMedicalDepartmentId();
+    /**
+     * <pre>
+     *科室id
+     * </pre>
+     *
+     * <code>string medicalDepartmentId = 48;</code>
+     * @return The bytes for medicalDepartmentId.
+     */
+    com.google.protobuf.ByteString
+        getMedicalDepartmentIdBytes();
   }
   /**
    * Protobuf type {@code data.medical.TTreatmentRecord}
@@ -2159,6 +2179,7 @@ public final class TreatmentRecord {
       operationMethod_ = "";
       allergicContent_ = "";
       futureTreatmentOptions_ = "";
+      medicalDepartmentId_ = "";
     }
 
     @java.lang.Override
@@ -4358,6 +4379,53 @@ public final class TreatmentRecord {
       }
     }
 
+    public static final int MEDICALDEPARTMENTID_FIELD_NUMBER = 48;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object medicalDepartmentId_ = "";
+    /**
+     * <pre>
+     *科室id
+     * </pre>
+     *
+     * <code>string medicalDepartmentId = 48;</code>
+     * @return The medicalDepartmentId.
+     */
+    @java.lang.Override
+    public java.lang.String getMedicalDepartmentId() {
+      java.lang.Object ref = medicalDepartmentId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        medicalDepartmentId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *科室id
+     * </pre>
+     *
+     * <code>string medicalDepartmentId = 48;</code>
+     * @return The bytes for medicalDepartmentId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMedicalDepartmentIdBytes() {
+      java.lang.Object ref = medicalDepartmentId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        medicalDepartmentId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -4513,6 +4581,9 @@ public final class TreatmentRecord {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(futureTreatmentOptions_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 47, futureTreatmentOptions_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalDepartmentId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 48, medicalDepartmentId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -4664,6 +4735,9 @@ public final class TreatmentRecord {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(futureTreatmentOptions_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(47, futureTreatmentOptions_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalDepartmentId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(48, medicalDepartmentId_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -4773,6 +4847,8 @@ public final class TreatmentRecord {
           .equals(other.getAllergicContent())) return false;
       if (!getFutureTreatmentOptions()
           .equals(other.getFutureTreatmentOptions())) return false;
+      if (!getMedicalDepartmentId()
+          .equals(other.getMedicalDepartmentId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4878,6 +4954,8 @@ public final class TreatmentRecord {
       hash = (53 * hash) + getAllergicContent().hashCode();
       hash = (37 * hash) + FUTURETREATMENTOPTIONS_FIELD_NUMBER;
       hash = (53 * hash) + getFutureTreatmentOptions().hashCode();
+      hash = (37 * hash) + MEDICALDEPARTMENTID_FIELD_NUMBER;
+      hash = (53 * hash) + getMedicalDepartmentId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5057,6 +5135,7 @@ public final class TreatmentRecord {
         operationMethod_ = "";
         allergicContent_ = "";
         futureTreatmentOptions_ = "";
+        medicalDepartmentId_ = "";
         return this;
       }
 
@@ -5235,6 +5314,9 @@ public final class TreatmentRecord {
         }
         if (((from_bitField1_ & 0x00004000) != 0)) {
           result.futureTreatmentOptions_ = futureTreatmentOptions_;
+        }
+        if (((from_bitField1_ & 0x00008000) != 0)) {
+          result.medicalDepartmentId_ = medicalDepartmentId_;
         }
       }
 
@@ -5515,6 +5597,11 @@ public final class TreatmentRecord {
           bitField1_ |= 0x00004000;
           onChanged();
         }
+        if (!other.getMedicalDepartmentId().isEmpty()) {
+          medicalDepartmentId_ = other.medicalDepartmentId_;
+          bitField1_ |= 0x00008000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5776,6 +5863,11 @@ public final class TreatmentRecord {
                 bitField1_ |= 0x00004000;
                 break;
               } // case 378
+              case 386: {
+                medicalDepartmentId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00008000;
+                break;
+              } // case 386
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -10069,6 +10161,98 @@ public final class TreatmentRecord {
         onChanged();
         return this;
       }
+
+      private java.lang.Object medicalDepartmentId_ = "";
+      /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
+       * <code>string medicalDepartmentId = 48;</code>
+       * @return The medicalDepartmentId.
+       */
+      public java.lang.String getMedicalDepartmentId() {
+        java.lang.Object ref = medicalDepartmentId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          medicalDepartmentId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
+       * <code>string medicalDepartmentId = 48;</code>
+       * @return The bytes for medicalDepartmentId.
+       */
+      public com.google.protobuf.ByteString
+          getMedicalDepartmentIdBytes() {
+        java.lang.Object ref = medicalDepartmentId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          medicalDepartmentId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
+       * <code>string medicalDepartmentId = 48;</code>
+       * @param value The medicalDepartmentId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalDepartmentId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        medicalDepartmentId_ = value;
+        bitField1_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
+       * <code>string medicalDepartmentId = 48;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMedicalDepartmentId() {
+        medicalDepartmentId_ = getDefaultInstance().getMedicalDepartmentId();
+        bitField1_ = (bitField1_ & ~0x00008000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
+       * <code>string medicalDepartmentId = 48;</code>
+       * @param value The bytes for medicalDepartmentId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalDepartmentIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        medicalDepartmentId_ = value;
+        bitField1_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -14039,7 +14223,7 @@ public final class TreatmentRecord {
       "cal\032\034google/api/annotations.proto\"#\n\020tre" +
       "atmentRequest\022\017\n\007thirdId\030\001 \001(\t\"F\n\021treatm" +
       "entResponse\0221\n\ttreatment\030\001 \001(\0132\036.data.me" +
-      "dical.TTreatmentRecord\"\205\t\n\020TTreatmentRec" +
+      "dical.TTreatmentRecord\"\242\t\n\020TTreatmentRec" +
       "ord\022\n\n\002id\030\001 \001(\t\022\030\n\020outpatientNumber\030\002 \001(" +
       "\t\022\027\n\017inpatientNumber\030\003 \001(\t\022\030\n\020electronic" +
       "Number\030\004 \001(\t\022\035\n\025medicalDepartmentName\030\005 " +
@@ -14068,37 +14252,37 @@ public final class TreatmentRecord {
       "\n\014outpatientNo\030* \001(\t\022\022\n\ncreateTime\030+ \001(\t" +
       "\022\022\n\nupdateTime\030, \001(\t\022\027\n\017operationMethod\030" +
       "- \001(\t\022\027\n\017allergicContent\030. \001(\t\022\036\n\026future" +
-      "TreatmentOptions\030/ \001(\t\"(\n\032GetTTreatmentR" +
-      "ecordRequest\022\n\n\002id\030\001 \001(\003\"0\n\036CreateTTreat" +
-      "mentRecordResponse\022\016\n\006result\030\001 \001(\005\"0\n\036Up" +
-      "dateTTreatmentRecordResponse\022\016\n\006result\030\001" +
-      " \001(\005\"\232\001\n\034QueryTTreatmentRecordRequest\022\n\n" +
-      "\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tstartTim" +
-      "e\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(" +
-      "\005\022\020\n\010pageSize\030\006 \001(\005\022\024\n\014outpatientNo\030\007 \001(" +
-      "\t\"[\n\033ListTreatmentRecordResponse\022-\n\005item" +
-      "s\030\001 \003(\0132\036.data.medical.TTreatmentRecord\022" +
-      "\r\n\005count\030\002 \001(\0032\307\005\n\026TreatmentRecordServic" +
-      "e\022\212\001\n\023GetTTreatmentRecord\022(.data.medical" +
-      ".GetTTreatmentRecordRequest\032\036.data.medic" +
-      "al.TTreatmentRecord\")\202\323\344\223\002#\022!/v1/medical" +
-      "/record/treatment/{id}\022\224\001\n\026CreateTTreatm" +
-      "entRecord\022\036.data.medical.TTreatmentRecor" +
-      "d\032,.data.medical.CreateTTreatmentRecordR" +
-      "esponse\",\202\323\344\223\002&\"!/v1/medical/record/trea" +
-      "tment/info:\001*\022\224\001\n\026UpdateTTreatmentRecord" +
-      "\022\036.data.medical.TTreatmentRecord\032,.data." +
-      "medical.UpdateTTreatmentRecordResponse\"," +
-      "\202\323\344\223\002&\032!/v1/medical/record/treatment/inf" +
-      "o:\001*\022\234\001\n\025QueryTTreatmentRecord\022*.data.me" +
-      "dical.QueryTTreatmentRecordRequest\032).dat" +
-      "a.medical.ListTreatmentRecordResponse\",\202" +
-      "\323\344\223\002&\"!/v1/medical/record/treatment/list" +
-      ":\001*\022S\n\014subTreatment\022\036.data.medical.treat" +
-      "mentRequest\032\037.data.medical.treatmentResp" +
-      "onse\"\0000\001BG\n\014data.medicalB\017TreatmentRecor" +
-      "dZ&gitlab.yzygs.com/physician/idl/go/dat" +
-      "ab\006proto3"
+      "TreatmentOptions\030/ \001(\t\022\033\n\023medicalDepartm" +
+      "entId\0300 \001(\t\"(\n\032GetTTreatmentRecordReques" +
+      "t\022\n\n\002id\030\001 \001(\003\"0\n\036CreateTTreatmentRecordR" +
+      "esponse\022\016\n\006result\030\001 \001(\005\"0\n\036UpdateTTreatm" +
+      "entRecordResponse\022\016\n\006result\030\001 \001(\005\"\232\001\n\034Qu" +
+      "eryTTreatmentRecordRequest\022\n\n\002id\030\001 \001(\003\022\021" +
+      "\n\tpatientId\030\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007" +
+      "endTime\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSi" +
+      "ze\030\006 \001(\005\022\024\n\014outpatientNo\030\007 \001(\t\"[\n\033ListTr" +
+      "eatmentRecordResponse\022-\n\005items\030\001 \003(\0132\036.d" +
+      "ata.medical.TTreatmentRecord\022\r\n\005count\030\002 " +
+      "\001(\0032\307\005\n\026TreatmentRecordService\022\212\001\n\023GetTT" +
+      "reatmentRecord\022(.data.medical.GetTTreatm" +
+      "entRecordRequest\032\036.data.medical.TTreatme" +
+      "ntRecord\")\202\323\344\223\002#\022!/v1/medical/record/tre" +
+      "atment/{id}\022\224\001\n\026CreateTTreatmentRecord\022\036" +
+      ".data.medical.TTreatmentRecord\032,.data.me" +
+      "dical.CreateTTreatmentRecordResponse\",\202\323" +
+      "\344\223\002&\"!/v1/medical/record/treatment/info:" +
+      "\001*\022\224\001\n\026UpdateTTreatmentRecord\022\036.data.med" +
+      "ical.TTreatmentRecord\032,.data.medical.Upd" +
+      "ateTTreatmentRecordResponse\",\202\323\344\223\002&\032!/v1" +
+      "/medical/record/treatment/info:\001*\022\234\001\n\025Qu" +
+      "eryTTreatmentRecord\022*.data.medical.Query" +
+      "TTreatmentRecordRequest\032).data.medical.L" +
+      "istTreatmentRecordResponse\",\202\323\344\223\002&\"!/v1/" +
+      "medical/record/treatment/list:\001*\022S\n\014subT" +
+      "reatment\022\036.data.medical.treatmentRequest" +
+      "\032\037.data.medical.treatmentResponse\"\0000\001BG\n" +
+      "\014data.medicalB\017TreatmentRecordZ&gitlab.y" +
+      "zygs.com/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -14122,7 +14306,7 @@ public final class TreatmentRecord {
     internal_static_data_medical_TTreatmentRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TTreatmentRecord_descriptor,
-        new java.lang.String[] { "Id", "OutpatientNumber", "InpatientNumber", "ElectronicNumber", "MedicalDepartmentName", "HospitalAreaName", "WardNumber", "BedNumber", "PatientId", "PatientName", "Sex", "AgeYear", "AgeMonth", "Weight", "ClinicalDiagnosis", "DiseaseCoding", "DiagnosisDate", "HandlingGuidance", "IsAcceptInvasive", "OperationCode", "OperationName", "OperationPositionName", "InterventionalMaterialsName", "OperationCount", "OperationDate", "DrugName", "DrugUseMethod", "TmcUseTypeCode", "DrugDosageFrequencyCode", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageTotal", "DrugChannelCode", "IsAllergic", "ProjectAdviceRemark", "FollowupMethodCode", "FollowupDate", "FollowupCycleSuggestionCode", "ExecuteDepartmentExamineUserName", "SigningTime", "OutpatientNo", "CreateTime", "UpdateTime", "OperationMethod", "AllergicContent", "FutureTreatmentOptions", });
+        new java.lang.String[] { "Id", "OutpatientNumber", "InpatientNumber", "ElectronicNumber", "MedicalDepartmentName", "HospitalAreaName", "WardNumber", "BedNumber", "PatientId", "PatientName", "Sex", "AgeYear", "AgeMonth", "Weight", "ClinicalDiagnosis", "DiseaseCoding", "DiagnosisDate", "HandlingGuidance", "IsAcceptInvasive", "OperationCode", "OperationName", "OperationPositionName", "InterventionalMaterialsName", "OperationCount", "OperationDate", "DrugName", "DrugUseMethod", "TmcUseTypeCode", "DrugDosageFrequencyCode", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageTotal", "DrugChannelCode", "IsAllergic", "ProjectAdviceRemark", "FollowupMethodCode", "FollowupDate", "FollowupCycleSuggestionCode", "ExecuteDepartmentExamineUserName", "SigningTime", "OutpatientNo", "CreateTime", "UpdateTime", "OperationMethod", "AllergicContent", "FutureTreatmentOptions", "MedicalDepartmentId", });
     internal_static_data_medical_GetTTreatmentRecordRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_data_medical_GetTTreatmentRecordRequest_fieldAccessorTable = new

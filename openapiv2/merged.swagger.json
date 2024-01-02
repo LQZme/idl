@@ -16612,6 +16612,10 @@
 					"title": "药物规格",
 					"type": "string"
 				},
+				"giveMode": {
+					"title": "给药方式",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"title": "主键id",
@@ -16702,6 +16706,10 @@
 				},
 				"sex": {
 					"title": "性别代码 GB/T2261.1",
+					"type": "string"
+				},
+				"storeHouseId": {
+					"title": "药房id",
 					"type": "string"
 				},
 				"tmcDecoctionCount": {

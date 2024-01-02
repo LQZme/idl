@@ -401,6 +401,10 @@
         "futureTreatmentOptions": {
           "type": "string",
           "title": "今后治疗方案"
+        },
+        "medicalDepartmentId": {
+          "type": "string",
+          "title": "科室id"
         }
       }
     },

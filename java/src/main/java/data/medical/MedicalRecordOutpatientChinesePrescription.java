@@ -797,6 +797,46 @@ public final class MedicalRecordOutpatientChinesePrescription {
      */
     com.google.protobuf.ByteString
         getOutpatientNoBytes();
+
+    /**
+     * <pre>
+     *给药方式
+     * </pre>
+     *
+     * <code>string giveMode = 42;</code>
+     * @return The giveMode.
+     */
+    java.lang.String getGiveMode();
+    /**
+     * <pre>
+     *给药方式
+     * </pre>
+     *
+     * <code>string giveMode = 42;</code>
+     * @return The bytes for giveMode.
+     */
+    com.google.protobuf.ByteString
+        getGiveModeBytes();
+
+    /**
+     * <pre>
+     *药房id
+     * </pre>
+     *
+     * <code>string storeHouseId = 43;</code>
+     * @return The storeHouseId.
+     */
+    java.lang.String getStoreHouseId();
+    /**
+     * <pre>
+     *药房id
+     * </pre>
+     *
+     * <code>string storeHouseId = 43;</code>
+     * @return The bytes for storeHouseId.
+     */
+    com.google.protobuf.ByteString
+        getStoreHouseIdBytes();
   }
   /**
    * Protobuf type {@code data.medical.TMedicalRecordOutpatientChinesePrescription}
@@ -848,6 +888,8 @@ public final class MedicalRecordOutpatientChinesePrescription {
       createTime_ = "";
       updateTime_ = "";
       outpatientNo_ = "";
+      giveMode_ = "";
+      storeHouseId_ = "";
     }
 
     @java.lang.Override
@@ -2669,6 +2711,100 @@ public final class MedicalRecordOutpatientChinesePrescription {
       }
     }
 
+    public static final int GIVEMODE_FIELD_NUMBER = 42;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object giveMode_ = "";
+    /**
+     * <pre>
+     *给药方式
+     * </pre>
+     *
+     * <code>string giveMode = 42;</code>
+     * @return The giveMode.
+     */
+    @java.lang.Override
+    public java.lang.String getGiveMode() {
+      java.lang.Object ref = giveMode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        giveMode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *给药方式
+     * </pre>
+     *
+     * <code>string giveMode = 42;</code>
+     * @return The bytes for giveMode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getGiveModeBytes() {
+      java.lang.Object ref = giveMode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        giveMode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int STOREHOUSEID_FIELD_NUMBER = 43;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object storeHouseId_ = "";
+    /**
+     * <pre>
+     *药房id
+     * </pre>
+     *
+     * <code>string storeHouseId = 43;</code>
+     * @return The storeHouseId.
+     */
+    @java.lang.Override
+    public java.lang.String getStoreHouseId() {
+      java.lang.Object ref = storeHouseId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        storeHouseId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *药房id
+     * </pre>
+     *
+     * <code>string storeHouseId = 43;</code>
+     * @return The bytes for storeHouseId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getStoreHouseIdBytes() {
+      java.lang.Object ref = storeHouseId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        storeHouseId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2806,6 +2942,12 @@ public final class MedicalRecordOutpatientChinesePrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 41, outpatientNo_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(giveMode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 42, giveMode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(storeHouseId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 43, storeHouseId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2942,6 +3084,12 @@ public final class MedicalRecordOutpatientChinesePrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(41, outpatientNo_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(giveMode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(42, giveMode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(storeHouseId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(43, storeHouseId_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -3040,6 +3188,10 @@ public final class MedicalRecordOutpatientChinesePrescription {
           .equals(other.getUpdateTime())) return false;
       if (!getOutpatientNo()
           .equals(other.getOutpatientNo())) return false;
+      if (!getGiveMode()
+          .equals(other.getGiveMode())) return false;
+      if (!getStoreHouseId()
+          .equals(other.getStoreHouseId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3135,6 +3287,10 @@ public final class MedicalRecordOutpatientChinesePrescription {
       hash = (53 * hash) + getUpdateTime().hashCode();
       hash = (37 * hash) + OUTPATIENTNO_FIELD_NUMBER;
       hash = (53 * hash) + getOutpatientNo().hashCode();
+      hash = (37 * hash) + GIVEMODE_FIELD_NUMBER;
+      hash = (53 * hash) + getGiveMode().hashCode();
+      hash = (37 * hash) + STOREHOUSEID_FIELD_NUMBER;
+      hash = (53 * hash) + getStoreHouseId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3308,6 +3464,8 @@ public final class MedicalRecordOutpatientChinesePrescription {
         createTime_ = "";
         updateTime_ = "";
         outpatientNo_ = "";
+        giveMode_ = "";
+        storeHouseId_ = "";
         return this;
       }
 
@@ -3468,6 +3626,12 @@ public final class MedicalRecordOutpatientChinesePrescription {
         }
         if (((from_bitField1_ & 0x00000100) != 0)) {
           result.outpatientNo_ = outpatientNo_;
+        }
+        if (((from_bitField1_ & 0x00000200) != 0)) {
+          result.giveMode_ = giveMode_;
+        }
+        if (((from_bitField1_ & 0x00000400) != 0)) {
+          result.storeHouseId_ = storeHouseId_;
         }
       }
 
@@ -3712,6 +3876,16 @@ public final class MedicalRecordOutpatientChinesePrescription {
           bitField1_ |= 0x00000100;
           onChanged();
         }
+        if (!other.getGiveMode().isEmpty()) {
+          giveMode_ = other.giveMode_;
+          bitField1_ |= 0x00000200;
+          onChanged();
+        }
+        if (!other.getStoreHouseId().isEmpty()) {
+          storeHouseId_ = other.storeHouseId_;
+          bitField1_ |= 0x00000400;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3943,6 +4117,16 @@ public final class MedicalRecordOutpatientChinesePrescription {
                 bitField1_ |= 0x00000100;
                 break;
               } // case 330
+              case 338: {
+                giveMode_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000200;
+                break;
+              } // case 338
+              case 346: {
+                storeHouseId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000400;
+                break;
+              } // case 346
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -7540,6 +7724,190 @@ public final class MedicalRecordOutpatientChinesePrescription {
         onChanged();
         return this;
       }
+
+      private java.lang.Object giveMode_ = "";
+      /**
+       * <pre>
+       *给药方式
+       * </pre>
+       *
+       * <code>string giveMode = 42;</code>
+       * @return The giveMode.
+       */
+      public java.lang.String getGiveMode() {
+        java.lang.Object ref = giveMode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          giveMode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *给药方式
+       * </pre>
+       *
+       * <code>string giveMode = 42;</code>
+       * @return The bytes for giveMode.
+       */
+      public com.google.protobuf.ByteString
+          getGiveModeBytes() {
+        java.lang.Object ref = giveMode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          giveMode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *给药方式
+       * </pre>
+       *
+       * <code>string giveMode = 42;</code>
+       * @param value The giveMode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGiveMode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        giveMode_ = value;
+        bitField1_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *给药方式
+       * </pre>
+       *
+       * <code>string giveMode = 42;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGiveMode() {
+        giveMode_ = getDefaultInstance().getGiveMode();
+        bitField1_ = (bitField1_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *给药方式
+       * </pre>
+       *
+       * <code>string giveMode = 42;</code>
+       * @param value The bytes for giveMode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGiveModeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        giveMode_ = value;
+        bitField1_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object storeHouseId_ = "";
+      /**
+       * <pre>
+       *药房id
+       * </pre>
+       *
+       * <code>string storeHouseId = 43;</code>
+       * @return The storeHouseId.
+       */
+      public java.lang.String getStoreHouseId() {
+        java.lang.Object ref = storeHouseId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          storeHouseId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *药房id
+       * </pre>
+       *
+       * <code>string storeHouseId = 43;</code>
+       * @return The bytes for storeHouseId.
+       */
+      public com.google.protobuf.ByteString
+          getStoreHouseIdBytes() {
+        java.lang.Object ref = storeHouseId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          storeHouseId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *药房id
+       * </pre>
+       *
+       * <code>string storeHouseId = 43;</code>
+       * @param value The storeHouseId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStoreHouseId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        storeHouseId_ = value;
+        bitField1_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *药房id
+       * </pre>
+       *
+       * <code>string storeHouseId = 43;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStoreHouseId() {
+        storeHouseId_ = getDefaultInstance().getStoreHouseId();
+        bitField1_ = (bitField1_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *药房id
+       * </pre>
+       *
+       * <code>string storeHouseId = 43;</code>
+       * @param value The bytes for storeHouseId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStoreHouseIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        storeHouseId_ = value;
+        bitField1_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -9616,6 +9984,46 @@ public final class MedicalRecordOutpatientChinesePrescription {
      */
     com.google.protobuf.ByteString
         getOutpatientNoBytes();
+
+    /**
+     * <pre>
+     *给药方式
+     * </pre>
+     *
+     * <code>string giveMode = 39;</code>
+     * @return The giveMode.
+     */
+    java.lang.String getGiveMode();
+    /**
+     * <pre>
+     *给药方式
+     * </pre>
+     *
+     * <code>string giveMode = 39;</code>
+     * @return The bytes for giveMode.
+     */
+    com.google.protobuf.ByteString
+        getGiveModeBytes();
+
+    /**
+     * <pre>
+     *药房id
+     * </pre>
+     *
+     * <code>string storeHouseId = 40;</code>
+     * @return The storeHouseId.
+     */
+    java.lang.String getStoreHouseId();
+    /**
+     * <pre>
+     *药房id
+     * </pre>
+     *
+     * <code>string storeHouseId = 40;</code>
+     * @return The bytes for storeHouseId.
+     */
+    com.google.protobuf.ByteString
+        getStoreHouseIdBytes();
   }
   /**
    * Protobuf type {@code data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest}
@@ -9665,6 +10073,8 @@ public final class MedicalRecordOutpatientChinesePrescription {
       prescriptionNote_ = "";
       tmcDecoctionPrescription_ = "";
       outpatientNo_ = "";
+      giveMode_ = "";
+      storeHouseId_ = "";
     }
 
     @java.lang.Override
@@ -11377,6 +11787,100 @@ public final class MedicalRecordOutpatientChinesePrescription {
       }
     }
 
+    public static final int GIVEMODE_FIELD_NUMBER = 39;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object giveMode_ = "";
+    /**
+     * <pre>
+     *给药方式
+     * </pre>
+     *
+     * <code>string giveMode = 39;</code>
+     * @return The giveMode.
+     */
+    @java.lang.Override
+    public java.lang.String getGiveMode() {
+      java.lang.Object ref = giveMode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        giveMode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *给药方式
+     * </pre>
+     *
+     * <code>string giveMode = 39;</code>
+     * @return The bytes for giveMode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getGiveModeBytes() {
+      java.lang.Object ref = giveMode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        giveMode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int STOREHOUSEID_FIELD_NUMBER = 40;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object storeHouseId_ = "";
+    /**
+     * <pre>
+     *药房id
+     * </pre>
+     *
+     * <code>string storeHouseId = 40;</code>
+     * @return The storeHouseId.
+     */
+    @java.lang.Override
+    public java.lang.String getStoreHouseId() {
+      java.lang.Object ref = storeHouseId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        storeHouseId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *药房id
+     * </pre>
+     *
+     * <code>string storeHouseId = 40;</code>
+     * @return The bytes for storeHouseId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getStoreHouseIdBytes() {
+      java.lang.Object ref = storeHouseId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        storeHouseId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -11505,6 +12009,12 @@ public final class MedicalRecordOutpatientChinesePrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 38, outpatientNo_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(giveMode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 39, giveMode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(storeHouseId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 40, storeHouseId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -11631,6 +12141,12 @@ public final class MedicalRecordOutpatientChinesePrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(38, outpatientNo_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(giveMode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(39, giveMode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(storeHouseId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(40, storeHouseId_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -11723,6 +12239,10 @@ public final class MedicalRecordOutpatientChinesePrescription {
           .equals(other.getTmcDecoctionPrescription())) return false;
       if (!getOutpatientNo()
           .equals(other.getOutpatientNo())) return false;
+      if (!getGiveMode()
+          .equals(other.getGiveMode())) return false;
+      if (!getStoreHouseId()
+          .equals(other.getStoreHouseId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -11811,6 +12331,10 @@ public final class MedicalRecordOutpatientChinesePrescription {
       hash = (53 * hash) + getTmcDecoctionPrescription().hashCode();
       hash = (37 * hash) + OUTPATIENTNO_FIELD_NUMBER;
       hash = (53 * hash) + getOutpatientNo().hashCode();
+      hash = (37 * hash) + GIVEMODE_FIELD_NUMBER;
+      hash = (53 * hash) + getGiveMode().hashCode();
+      hash = (37 * hash) + STOREHOUSEID_FIELD_NUMBER;
+      hash = (53 * hash) + getStoreHouseId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -11981,6 +12505,8 @@ public final class MedicalRecordOutpatientChinesePrescription {
         prescriptionDrugsAmount_ = 0D;
         tmcDecoctionPrescription_ = "";
         outpatientNo_ = "";
+        giveMode_ = "";
+        storeHouseId_ = "";
         return this;
       }
 
@@ -12132,6 +12658,12 @@ public final class MedicalRecordOutpatientChinesePrescription {
         }
         if (((from_bitField1_ & 0x00000020) != 0)) {
           result.outpatientNo_ = outpatientNo_;
+        }
+        if (((from_bitField1_ & 0x00000040) != 0)) {
+          result.giveMode_ = giveMode_;
+        }
+        if (((from_bitField1_ & 0x00000080) != 0)) {
+          result.storeHouseId_ = storeHouseId_;
         }
       }
 
@@ -12363,6 +12895,16 @@ public final class MedicalRecordOutpatientChinesePrescription {
           bitField1_ |= 0x00000020;
           onChanged();
         }
+        if (!other.getGiveMode().isEmpty()) {
+          giveMode_ = other.giveMode_;
+          bitField1_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getStoreHouseId().isEmpty()) {
+          storeHouseId_ = other.storeHouseId_;
+          bitField1_ |= 0x00000080;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -12579,6 +13121,16 @@ public final class MedicalRecordOutpatientChinesePrescription {
                 bitField1_ |= 0x00000020;
                 break;
               } // case 306
+              case 314: {
+                giveMode_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000040;
+                break;
+              } // case 314
+              case 322: {
+                storeHouseId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000080;
+                break;
+              } // case 322
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -15948,6 +16500,190 @@ public final class MedicalRecordOutpatientChinesePrescription {
         onChanged();
         return this;
       }
+
+      private java.lang.Object giveMode_ = "";
+      /**
+       * <pre>
+       *给药方式
+       * </pre>
+       *
+       * <code>string giveMode = 39;</code>
+       * @return The giveMode.
+       */
+      public java.lang.String getGiveMode() {
+        java.lang.Object ref = giveMode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          giveMode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *给药方式
+       * </pre>
+       *
+       * <code>string giveMode = 39;</code>
+       * @return The bytes for giveMode.
+       */
+      public com.google.protobuf.ByteString
+          getGiveModeBytes() {
+        java.lang.Object ref = giveMode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          giveMode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *给药方式
+       * </pre>
+       *
+       * <code>string giveMode = 39;</code>
+       * @param value The giveMode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGiveMode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        giveMode_ = value;
+        bitField1_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *给药方式
+       * </pre>
+       *
+       * <code>string giveMode = 39;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGiveMode() {
+        giveMode_ = getDefaultInstance().getGiveMode();
+        bitField1_ = (bitField1_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *给药方式
+       * </pre>
+       *
+       * <code>string giveMode = 39;</code>
+       * @param value The bytes for giveMode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGiveModeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        giveMode_ = value;
+        bitField1_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object storeHouseId_ = "";
+      /**
+       * <pre>
+       *药房id
+       * </pre>
+       *
+       * <code>string storeHouseId = 40;</code>
+       * @return The storeHouseId.
+       */
+      public java.lang.String getStoreHouseId() {
+        java.lang.Object ref = storeHouseId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          storeHouseId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *药房id
+       * </pre>
+       *
+       * <code>string storeHouseId = 40;</code>
+       * @return The bytes for storeHouseId.
+       */
+      public com.google.protobuf.ByteString
+          getStoreHouseIdBytes() {
+        java.lang.Object ref = storeHouseId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          storeHouseId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *药房id
+       * </pre>
+       *
+       * <code>string storeHouseId = 40;</code>
+       * @param value The storeHouseId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStoreHouseId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        storeHouseId_ = value;
+        bitField1_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *药房id
+       * </pre>
+       *
+       * <code>string storeHouseId = 40;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStoreHouseId() {
+        storeHouseId_ = getDefaultInstance().getStoreHouseId();
+        bitField1_ = (bitField1_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *药房id
+       * </pre>
+       *
+       * <code>string storeHouseId = 40;</code>
+       * @param value The bytes for storeHouseId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStoreHouseIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        storeHouseId_ = value;
+        bitField1_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -18033,6 +18769,46 @@ public final class MedicalRecordOutpatientChinesePrescription {
      */
     com.google.protobuf.ByteString
         getOutpatientNoBytes();
+
+    /**
+     * <pre>
+     *给药方式
+     * </pre>
+     *
+     * <code>string giveMode = 40;</code>
+     * @return The giveMode.
+     */
+    java.lang.String getGiveMode();
+    /**
+     * <pre>
+     *给药方式
+     * </pre>
+     *
+     * <code>string giveMode = 40;</code>
+     * @return The bytes for giveMode.
+     */
+    com.google.protobuf.ByteString
+        getGiveModeBytes();
+
+    /**
+     * <pre>
+     *药房id
+     * </pre>
+     *
+     * <code>string storeHouseId = 41;</code>
+     * @return The storeHouseId.
+     */
+    java.lang.String getStoreHouseId();
+    /**
+     * <pre>
+     *药房id
+     * </pre>
+     *
+     * <code>string storeHouseId = 41;</code>
+     * @return The bytes for storeHouseId.
+     */
+    com.google.protobuf.ByteString
+        getStoreHouseIdBytes();
   }
   /**
    * Protobuf type {@code data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest}
@@ -18082,6 +18858,8 @@ public final class MedicalRecordOutpatientChinesePrescription {
       prescriptionNote_ = "";
       tmcDecoctionPrescription_ = "";
       outpatientNo_ = "";
+      giveMode_ = "";
+      storeHouseId_ = "";
     }
 
     @java.lang.Override
@@ -19809,6 +20587,100 @@ public final class MedicalRecordOutpatientChinesePrescription {
       }
     }
 
+    public static final int GIVEMODE_FIELD_NUMBER = 40;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object giveMode_ = "";
+    /**
+     * <pre>
+     *给药方式
+     * </pre>
+     *
+     * <code>string giveMode = 40;</code>
+     * @return The giveMode.
+     */
+    @java.lang.Override
+    public java.lang.String getGiveMode() {
+      java.lang.Object ref = giveMode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        giveMode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *给药方式
+     * </pre>
+     *
+     * <code>string giveMode = 40;</code>
+     * @return The bytes for giveMode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getGiveModeBytes() {
+      java.lang.Object ref = giveMode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        giveMode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int STOREHOUSEID_FIELD_NUMBER = 41;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object storeHouseId_ = "";
+    /**
+     * <pre>
+     *药房id
+     * </pre>
+     *
+     * <code>string storeHouseId = 41;</code>
+     * @return The storeHouseId.
+     */
+    @java.lang.Override
+    public java.lang.String getStoreHouseId() {
+      java.lang.Object ref = storeHouseId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        storeHouseId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *药房id
+     * </pre>
+     *
+     * <code>string storeHouseId = 41;</code>
+     * @return The bytes for storeHouseId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getStoreHouseIdBytes() {
+      java.lang.Object ref = storeHouseId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        storeHouseId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -19940,6 +20812,12 @@ public final class MedicalRecordOutpatientChinesePrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 39, outpatientNo_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(giveMode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 40, giveMode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(storeHouseId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 41, storeHouseId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -20070,6 +20948,12 @@ public final class MedicalRecordOutpatientChinesePrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(39, outpatientNo_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(giveMode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(40, giveMode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(storeHouseId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(41, storeHouseId_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -20164,6 +21048,10 @@ public final class MedicalRecordOutpatientChinesePrescription {
           .equals(other.getTmcDecoctionPrescription())) return false;
       if (!getOutpatientNo()
           .equals(other.getOutpatientNo())) return false;
+      if (!getGiveMode()
+          .equals(other.getGiveMode())) return false;
+      if (!getStoreHouseId()
+          .equals(other.getStoreHouseId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -20255,6 +21143,10 @@ public final class MedicalRecordOutpatientChinesePrescription {
       hash = (53 * hash) + getTmcDecoctionPrescription().hashCode();
       hash = (37 * hash) + OUTPATIENTNO_FIELD_NUMBER;
       hash = (53 * hash) + getOutpatientNo().hashCode();
+      hash = (37 * hash) + GIVEMODE_FIELD_NUMBER;
+      hash = (53 * hash) + getGiveMode().hashCode();
+      hash = (37 * hash) + STOREHOUSEID_FIELD_NUMBER;
+      hash = (53 * hash) + getStoreHouseId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -20426,6 +21318,8 @@ public final class MedicalRecordOutpatientChinesePrescription {
         prescriptionDrugsAmount_ = 0D;
         tmcDecoctionPrescription_ = "";
         outpatientNo_ = "";
+        giveMode_ = "";
+        storeHouseId_ = "";
         return this;
       }
 
@@ -20580,6 +21474,12 @@ public final class MedicalRecordOutpatientChinesePrescription {
         }
         if (((from_bitField1_ & 0x00000040) != 0)) {
           result.outpatientNo_ = outpatientNo_;
+        }
+        if (((from_bitField1_ & 0x00000080) != 0)) {
+          result.giveMode_ = giveMode_;
+        }
+        if (((from_bitField1_ & 0x00000100) != 0)) {
+          result.storeHouseId_ = storeHouseId_;
         }
       }
 
@@ -20814,6 +21714,16 @@ public final class MedicalRecordOutpatientChinesePrescription {
           bitField1_ |= 0x00000040;
           onChanged();
         }
+        if (!other.getGiveMode().isEmpty()) {
+          giveMode_ = other.giveMode_;
+          bitField1_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getStoreHouseId().isEmpty()) {
+          storeHouseId_ = other.storeHouseId_;
+          bitField1_ |= 0x00000100;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -21035,6 +21945,16 @@ public final class MedicalRecordOutpatientChinesePrescription {
                 bitField1_ |= 0x00000040;
                 break;
               } // case 314
+              case 322: {
+                giveMode_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000080;
+                break;
+              } // case 322
+              case 330: {
+                storeHouseId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000100;
+                break;
+              } // case 330
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -24448,6 +25368,190 @@ public final class MedicalRecordOutpatientChinesePrescription {
         onChanged();
         return this;
       }
+
+      private java.lang.Object giveMode_ = "";
+      /**
+       * <pre>
+       *给药方式
+       * </pre>
+       *
+       * <code>string giveMode = 40;</code>
+       * @return The giveMode.
+       */
+      public java.lang.String getGiveMode() {
+        java.lang.Object ref = giveMode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          giveMode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *给药方式
+       * </pre>
+       *
+       * <code>string giveMode = 40;</code>
+       * @return The bytes for giveMode.
+       */
+      public com.google.protobuf.ByteString
+          getGiveModeBytes() {
+        java.lang.Object ref = giveMode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          giveMode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *给药方式
+       * </pre>
+       *
+       * <code>string giveMode = 40;</code>
+       * @param value The giveMode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGiveMode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        giveMode_ = value;
+        bitField1_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *给药方式
+       * </pre>
+       *
+       * <code>string giveMode = 40;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGiveMode() {
+        giveMode_ = getDefaultInstance().getGiveMode();
+        bitField1_ = (bitField1_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *给药方式
+       * </pre>
+       *
+       * <code>string giveMode = 40;</code>
+       * @param value The bytes for giveMode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGiveModeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        giveMode_ = value;
+        bitField1_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object storeHouseId_ = "";
+      /**
+       * <pre>
+       *药房id
+       * </pre>
+       *
+       * <code>string storeHouseId = 41;</code>
+       * @return The storeHouseId.
+       */
+      public java.lang.String getStoreHouseId() {
+        java.lang.Object ref = storeHouseId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          storeHouseId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *药房id
+       * </pre>
+       *
+       * <code>string storeHouseId = 41;</code>
+       * @return The bytes for storeHouseId.
+       */
+      public com.google.protobuf.ByteString
+          getStoreHouseIdBytes() {
+        java.lang.Object ref = storeHouseId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          storeHouseId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *药房id
+       * </pre>
+       *
+       * <code>string storeHouseId = 41;</code>
+       * @param value The storeHouseId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStoreHouseId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        storeHouseId_ = value;
+        bitField1_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *药房id
+       * </pre>
+       *
+       * <code>string storeHouseId = 41;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStoreHouseId() {
+        storeHouseId_ = getDefaultInstance().getStoreHouseId();
+        bitField1_ = (bitField1_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *药房id
+       * </pre>
+       *
+       * <code>string storeHouseId = 41;</code>
+       * @param value The bytes for storeHouseId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStoreHouseIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        storeHouseId_ = value;
+        bitField1_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -27453,7 +28557,7 @@ public final class MedicalRecordOutpatientChinesePrescription {
     java.lang.String[] descriptorData = {
       "\n6data/TMedicalRecordOutpatientChinesePr" +
       "escription.proto\022\014data.medical\032\034google/a" +
-      "pi/annotations.proto\"\321\010\n+TMedicalRecordO" +
+      "pi/annotations.proto\"\371\010\n+TMedicalRecordO" +
       "utpatientChinesePrescription\022\n\n\002id\030\001 \001(\003" +
       "\022\037\n\027medicalOrganizationCode\030\002 \001(\t\022\030\n\020out" +
       "patientNumber\030\003 \001(\t\022\032\n\022prescriptionNumbe" +
@@ -27481,12 +28585,13 @@ public final class MedicalRecordOutpatientChinesePrescription {
       "\037\n\027prescriptionDrugsAmount\030% \001(\001\022 \n\030tmcD" +
       "ecoctionPrescription\030& \001(\t\022\022\n\ncreateTime" +
       "\030\' \001(\t\022\022\n\nupdateTime\030( \001(\t\022\024\n\014outpatient" +
-      "No\030) \001(\t\"C\n5GetTMedicalRecordOutpatientC" +
+      "No\030) \001(\t\022\020\n\010giveMode\030* \001(\t\022\024\n\014storeHouse" +
+      "Id\030+ \001(\t\"C\n5GetTMedicalRecordOutpatientC" +
       "hinesePrescriptionRequest\022\n\n\002id\030\001 \001(\003\"\232\001" +
       "\n<CreateTMedicalRecordOutpatientChineseP" +
       "rescriptionListRequest\022Z\n\ncreateList\030\001 \003" +
       "(\0132F.data.medical.CreateTMedicalRecordOu" +
-      "tpatientChinesePrescriptionRequest\"\252\010\n8C" +
+      "tpatientChinesePrescriptionRequest\"\322\010\n8C" +
       "reateTMedicalRecordOutpatientChinesePres" +
       "criptionRequest\022\037\n\027medicalOrganizationCo" +
       "de\030\001 \001(\t\022\030\n\020outpatientNumber\030\002 \001(\t\022\032\n\022pr" +
@@ -27513,13 +28618,14 @@ public final class MedicalRecordOutpatientChinesePrescription {
       "rescriptionGrantDoctor\030\" \001(\t\022\030\n\020prescrip" +
       "tionNote\030# \001(\t\022\037\n\027prescriptionDrugsAmoun" +
       "t\030$ \001(\001\022 \n\030tmcDecoctionPrescription\030% \001(" +
-      "\t\022\024\n\014outpatientNo\030& \001(\t\"K\n9CreateTMedica" +
+      "\t\022\024\n\014outpatientNo\030& \001(\t\022\020\n\010giveMode\030\' \001(" +
+      "\t\022\024\n\014storeHouseId\030( \001(\t\"K\n9CreateTMedica" +
       "lRecordOutpatientChinesePrescriptionResp" +
       "onse\022\016\n\006result\030\001 \001(\005\"\232\001\n<UpdateTMedicalR" +
       "ecordOutpatientChinesePrescriptionListRe" +
       "quest\022Z\n\nupdateList\030\001 \003(\0132F.data.medical" +
       ".UpdateTMedicalRecordOutpatientChinesePr" +
-      "escriptionRequest\"\266\010\n8UpdateTMedicalReco" +
+      "escriptionRequest\"\336\010\n8UpdateTMedicalReco" +
       "rdOutpatientChinesePrescriptionRequest\022\n" +
       "\n\002id\030\001 \001(\003\022\037\n\027medicalOrganizationCode\030\002 " +
       "\001(\t\022\030\n\020outpatientNumber\030\003 \001(\t\022\032\n\022prescri" +
@@ -27546,7 +28652,8 @@ public final class MedicalRecordOutpatientChinesePrescription {
       "iptionGrantDoctor\030# \001(\t\022\030\n\020prescriptionN" +
       "ote\030$ \001(\t\022\037\n\027prescriptionDrugsAmount\030% \001" +
       "(\001\022 \n\030tmcDecoctionPrescription\030& \001(\t\022\024\n\014" +
-      "outpatientNo\030\' \001(\t\"K\n9UpdateTMedicalReco" +
+      "outpatientNo\030\' \001(\t\022\020\n\010giveMode\030( \001(\t\022\024\n\014" +
+      "storeHouseId\030) \001(\t\"K\n9UpdateTMedicalReco" +
       "rdOutpatientChinesePrescriptionResponse\022" +
       "\016\n\006result\030\001 \001(\005\"\265\001\n7QueryTMedicalRecordO" +
       "utpatientChinesePrescriptionRequest\022\n\n\002i" +
@@ -27597,7 +28704,7 @@ public final class MedicalRecordOutpatientChinesePrescription {
     internal_static_data_medical_TMedicalRecordOutpatientChinesePrescription_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TMedicalRecordOutpatientChinesePrescription_descriptor,
-        new java.lang.String[] { "Id", "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "AgeMonth", "WesternDiseaseCoding", "TmcDiseaseCode", "TmcSymptomsCode", "DrugName", "DrugUnit", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageFrequencyCode", "DrugChannelCode", "DrugDosageTotal", "PrescriptionDrugsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "PrescriptionDrugsAmount", "TmcDecoctionPrescription", "CreateTime", "UpdateTime", "OutpatientNo", });
+        new java.lang.String[] { "Id", "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "AgeMonth", "WesternDiseaseCoding", "TmcDiseaseCode", "TmcSymptomsCode", "DrugName", "DrugUnit", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageFrequencyCode", "DrugChannelCode", "DrugDosageTotal", "PrescriptionDrugsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "PrescriptionDrugsAmount", "TmcDecoctionPrescription", "CreateTime", "UpdateTime", "OutpatientNo", "GiveMode", "StoreHouseId", });
     internal_static_data_medical_GetTMedicalRecordOutpatientChinesePrescriptionRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_data_medical_GetTMedicalRecordOutpatientChinesePrescriptionRequest_fieldAccessorTable = new
@@ -27615,7 +28722,7 @@ public final class MedicalRecordOutpatientChinesePrescription {
     internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionRequest_descriptor,
-        new java.lang.String[] { "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "AgeMonth", "WesternDiseaseCoding", "TmcDiseaseCode", "TmcSymptomsCode", "DrugName", "DrugUnit", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageFrequencyCode", "DrugChannelCode", "DrugDosageTotal", "PrescriptionDrugsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "PrescriptionDrugsAmount", "TmcDecoctionPrescription", "OutpatientNo", });
+        new java.lang.String[] { "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "AgeMonth", "WesternDiseaseCoding", "TmcDiseaseCode", "TmcSymptomsCode", "DrugName", "DrugUnit", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageFrequencyCode", "DrugChannelCode", "DrugDosageTotal", "PrescriptionDrugsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "PrescriptionDrugsAmount", "TmcDecoctionPrescription", "OutpatientNo", "GiveMode", "StoreHouseId", });
     internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionResponse_fieldAccessorTable = new
@@ -27633,7 +28740,7 @@ public final class MedicalRecordOutpatientChinesePrescription {
     internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionRequest_descriptor,
-        new java.lang.String[] { "Id", "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "AgeMonth", "WesternDiseaseCoding", "TmcDiseaseCode", "TmcSymptomsCode", "DrugName", "DrugUnit", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageFrequencyCode", "DrugChannelCode", "DrugDosageTotal", "PrescriptionDrugsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "PrescriptionDrugsAmount", "TmcDecoctionPrescription", "OutpatientNo", });
+        new java.lang.String[] { "Id", "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "AgeMonth", "WesternDiseaseCoding", "TmcDiseaseCode", "TmcSymptomsCode", "DrugName", "DrugUnit", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageFrequencyCode", "DrugChannelCode", "DrugDosageTotal", "PrescriptionDrugsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "PrescriptionDrugsAmount", "TmcDecoctionPrescription", "OutpatientNo", "GiveMode", "StoreHouseId", });
     internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionResponse_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionResponse_fieldAccessorTable = new
