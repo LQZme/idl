@@ -10,7 +10,7 @@ import "google/api/annotations.proto";
 
 service MedicineFriedService {
   // 获取列表
-  rpc List(google.protobuf.Empty) returns(MedicineFried) {
+  rpc List(google.protobuf.Empty) returns(ListResponse) {
     option (google.api.http) = {
       get: "/v1/medicine_fried"
     };
@@ -43,6 +43,10 @@ message MedicineFried {
   string fried_id = 2; // 煎法Id
   string fried_name = 3; // 煎法名称
   string create_time = 4; // 创建时间
+}
+
+message ListResponse {
+  repeated MedicineFried items = 1;
 }
 
 message DeleteRequest {
