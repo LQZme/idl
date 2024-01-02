@@ -21551,6 +21551,10 @@
 					"title": "科室id",
 					"type": "string"
 				},
+				"dept_name": {
+					"title": "科室name",
+					"type": "string"
+				},
 				"diagnosis_treatment_sign": {
 					"format": "int64",
 					"title": "诊疗标识 1初诊 2复诊",

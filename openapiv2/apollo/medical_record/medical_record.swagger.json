@@ -98,6 +98,10 @@
           "type": "string",
           "title": "科室id"
         },
+        "dept_name": {
+          "type": "string",
+          "title": "科室name"
+        },
         "patient_id": {
           "type": "string",
           "title": "患者id 患者表中的patient_id字段"
