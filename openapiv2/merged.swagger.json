@@ -6141,12 +6141,12 @@
 		},
 		"/v1/medicine_fried": {
 			"get": {
-				"operationId": "MedicineFriedService_List",
+				"operationId": "MedicineFriedService_GetMedicineFriedList",
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medicine_friedListResponse"
+							"$ref": "#/definitions/apollomedicine_friedListResponse"
 						}
 					},
 					"default": {
@@ -6156,13 +6156,13 @@
 						}
 					}
 				},
-				"summary": "获取列表",
+				"summary": "中药煎法列表",
 				"tags": [
 					"MedicineFriedService"
 				]
 			},
 			"post": {
-				"operationId": "MedicineFriedService_Create",
+				"operationId": "MedicineFriedService_CreateMedicineFried",
 				"parameters": [
 					{
 						"in": "body",
@@ -6187,38 +6187,7 @@
 						}
 					}
 				},
-				"summary": "创建",
-				"tags": [
-					"MedicineFriedService"
-				]
-			},
-			"put": {
-				"operationId": "MedicineFriedService_Update",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/medicine_friedMedicineFried"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicine_friedMedicineFried"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "更新",
+				"summary": "新建中药煎法",
 				"tags": [
 					"MedicineFriedService"
 				]
@@ -6226,7 +6195,7 @@
 		},
 		"/v1/medicine_fried/{id}": {
 			"delete": {
-				"operationId": "MedicineFriedService_Delete",
+				"operationId": "MedicineFriedService_DelMedicineFried",
 				"parameters": [
 					{
 						"format": "int64",
@@ -6251,7 +6220,61 @@
 						}
 					}
 				},
-				"summary": "删除",
+				"summary": "删除中药煎法详情",
+				"tags": [
+					"MedicineFriedService"
+				]
+			},
+			"put": {
+				"operationId": "MedicineFriedService_UpdateMedicineFried",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"create_time": {
+									"title": "创建时间",
+									"type": "string"
+								},
+								"fried_id": {
+									"title": "id",
+									"type": "string"
+								},
+								"fried_name": {
+									"title": "名称",
+									"type": "string"
+								}
+							},
+							"title": "中药煎法表",
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新中药煎法",
 				"tags": [
 					"MedicineFriedService"
 				]
@@ -6259,12 +6282,12 @@
 		},
 		"/v1/medicine_oral": {
 			"get": {
-				"operationId": "MedicineOralService_List",
+				"operationId": "MedicineOralService_GetMedicineOralList",
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medicine_oralListResponse"
+							"$ref": "#/definitions/apollomedicine_oralListResponse"
 						}
 					},
 					"default": {
@@ -6274,13 +6297,13 @@
 						}
 					}
 				},
-				"summary": "获取列表",
+				"summary": "中药煎法列表",
 				"tags": [
 					"MedicineOralService"
 				]
 			},
 			"post": {
-				"operationId": "MedicineOralService_Create",
+				"operationId": "MedicineOralService_CreateMedicineOral",
 				"parameters": [
 					{
 						"in": "body",
@@ -6305,38 +6328,7 @@
 						}
 					}
 				},
-				"summary": "创建",
-				"tags": [
-					"MedicineOralService"
-				]
-			},
-			"put": {
-				"operationId": "MedicineOralService_Update",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/medicine_oralMedicineOral"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicine_oralMedicineOral"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "更新",
+				"summary": "新建中药煎法",
 				"tags": [
 					"MedicineOralService"
 				]
@@ -6344,7 +6336,7 @@
 		},
 		"/v1/medicine_oral/{id}": {
 			"delete": {
-				"operationId": "MedicineOralService_Delete",
+				"operationId": "MedicineOralService_DelMedicineOral",
 				"parameters": [
 					{
 						"format": "int64",
@@ -6369,7 +6361,61 @@
 						}
 					}
 				},
-				"summary": "删除",
+				"summary": "删除中药煎法详情",
+				"tags": [
+					"MedicineOralService"
+				]
+			},
+			"put": {
+				"operationId": "MedicineOralService_UpdateMedicineOral",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"create_time": {
+									"title": "创建时间",
+									"type": "string"
+								},
+								"oral_id": {
+									"title": "id",
+									"type": "string"
+								},
+								"oral_name": {
+									"title": "名称",
+									"type": "string"
+								}
+							},
+							"title": "中药服法表",
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新中药煎法",
 				"tags": [
 					"MedicineOralService"
 				]
@@ -8173,6 +8219,30 @@
 				"items": {
 					"items": {
 						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlanAllocation",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"apollomedicine_friedListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicine_friedMedicineFried",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"apollomedicine_oralListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicine_oralMedicineOral",
 						"type": "object"
 					},
 					"type": "array"
