@@ -6962,6 +6962,26 @@ public final class PrescriptionOuterClass {
      */
     com.google.protobuf.ByteString
         getHisDrugNameBytes();
+
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 6;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 6;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
   }
   /**
    * <pre>
@@ -6984,6 +7004,7 @@ public final class PrescriptionOuterClass {
       centerDrugName_ = "";
       hisDrugId_ = "";
       hisDrugName_ = "";
+      mechanismCode_ = "";
     }
 
     @java.lang.Override
@@ -7205,6 +7226,53 @@ public final class PrescriptionOuterClass {
       }
     }
 
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 6;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 6;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -7234,6 +7302,9 @@ public final class PrescriptionOuterClass {
       if (id_ != 0L) {
         output.writeInt64(5, id_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, mechanismCode_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -7258,6 +7329,9 @@ public final class PrescriptionOuterClass {
       if (id_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(5, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, mechanismCode_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -7284,6 +7358,8 @@ public final class PrescriptionOuterClass {
           .equals(other.getHisDrugId())) return false;
       if (!getHisDrugName()
           .equals(other.getHisDrugName())) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7306,6 +7382,8 @@ public final class PrescriptionOuterClass {
       hash = (53 * hash) + getHisDrugId().hashCode();
       hash = (37 * hash) + HIS_DRUG_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getHisDrugName().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7446,6 +7524,7 @@ public final class PrescriptionOuterClass {
         centerDrugName_ = "";
         hisDrugId_ = "";
         hisDrugName_ = "";
+        mechanismCode_ = "";
         return this;
       }
 
@@ -7493,6 +7572,9 @@ public final class PrescriptionOuterClass {
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.hisDrugName_ = hisDrugName_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
         }
       }
 
@@ -7563,6 +7645,11 @@ public final class PrescriptionOuterClass {
           bitField0_ |= 0x00000010;
           onChanged();
         }
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -7614,6 +7701,11 @@ public final class PrescriptionOuterClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 40
+              case 50: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -8027,6 +8119,98 @@ public final class PrescriptionOuterClass {
         checkByteStringIsUtf8(value);
         hisDrugName_ = value;
         bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 6;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 6;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 6;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 6;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -17504,57 +17688,58 @@ public final class PrescriptionOuterClass {
       "ionResponse\022\031\n\021medical_record_id\030\001 \001(\003\022@" +
       "\n\005items\030\002 \003(\01321.apollo.prescription.Pres" +
       "criptionBasicAndDrugInfo\"\'\n\031DeletePrescr" +
-      "iptionRequest\022\n\n\002id\030\001 \001(\003\"p\n\004Herb\022\n\n\002id\030" +
-      "\005 \001(\003\022\026\n\016center_drug_id\030\001 \001(\t\022\030\n\020center_" +
-      "drug_name\030\002 \001(\t\022\023\n\013his_drug_id\030\003 \001(\t\022\025\n\r" +
-      "his_drug_name\030\004 \001(\t\"\361\001\n\014Prescription\022\n\n\002" +
-      "id\030\001 \001(\003\022\031\n\021medical_record_id\030\002 \001(\003\022\014\n\004n" +
-      "ame\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\t\022\024\n\014dos" +
-      "age_total\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n" +
-      "\017daily_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\023\n\013" +
-      "create_time\030\t \001(\t\022\023\n\013update_time\030\n \001(\t\022\027" +
-      "\n\017prescription_no\030\013 \001(\t\"\325\001\n\023Prescription" +
-      "Collect\022\n\n\002id\030\001 \001(\003\022\021\n\tdoctor_id\030\002 \001(\t\022\014" +
-      "\n\004name\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\t\022\024\n\014" +
-      "dosage_total\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003" +
-      "\022\027\n\017daily_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022" +
-      "\021\n\tdrug_info\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\"" +
-      "\326\001\n\032CollectPrescriptionRequest\022\021\n\tdoctor" +
-      "_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\026\n\016machining_typ" +
-      "e\030\003 \001(\t\022\024\n\014dosage_total\030\004 \001(\003\022\024\n\014daily_d" +
-      "osage\030\005 \001(\003\022\027\n\017daily_frequency\030\006 \001(\003\022\014\n\004" +
-      "desc\030\007 \001(\t\022,\n\005drugs\030\010 \003(\0132\035.apollo.presc" +
-      "ription.DrugInfo\"4\n\037GetCollectedPrescrip" +
-      "tionRequest\022\021\n\tdoctor_id\030\001 \001(\t\"a\n GetCol" +
-      "lectedPrescriptionResponse\022=\n\005items\030\001 \003(" +
-      "\0132..apollo.prescription.CollectedPrescri" +
-      "ptionInfo\"\352\001\n\031CollectedPrescriptionInfo\022" +
-      "\021\n\tdoctor_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\026\n\016mach" +
-      "ining_type\030\003 \001(\t\022\024\n\014dosage_total\030\004 \001(\003\022\024" +
-      "\n\014daily_dosage\030\005 \001(\003\022\027\n\017daily_frequency\030" +
-      "\006 \001(\003\022\014\n\004desc\030\007 \001(\t\022,\n\005drugs\030\010 \003(\0132\035.apo" +
-      "llo.prescription.DrugInfo\022\023\n\013create_time" +
-      "\030\n \001(\t2\320\005\n\023PrescriptionService\022\225\001\n\030Creat" +
-      "eUpdatePrescription\0221.apollo.prescriptio" +
-      "n.PrescriptionBasicAndDrugInfo\032).apollo." +
-      "prescription.CreateUpdateResponse\"\033\202\323\344\223\002" +
-      "\025\"\020/v1/prescription:\001*\022n\n\017GetPrescriptio" +
-      "n\022+.apollo.prescription.GetPrescriptionR" +
-      "equest\032,.apollo.prescription.GetPrescrip" +
-      "tionResponse\"\000\022{\n\022DeletePrescription\022..a" +
-      "pollo.prescription.DeletePrescriptionReq" +
-      "uest\032\026.google.protobuf.Empty\"\035\202\323\344\223\002\027*\025/v" +
-      "1/prescription/{id}\022\205\001\n\023CollectPrescript" +
-      "ion\022/.apollo.prescription.CollectPrescri" +
-      "ptionRequest\032\026.google.protobuf.Empty\"%\202\323" +
-      "\344\223\002\037\"\032/v1/prescription/collected:\001*\022\253\001\n\030" +
-      "GetCollectedPrescription\0224.apollo.prescr" +
-      "iption.GetCollectedPrescriptionRequest\0325" +
-      ".apollo.prescription.GetCollectedPrescri" +
-      "ptionResponse\"\"\202\323\344\223\002\034\022\032/v1/prescription/" +
-      "collectedBd\n\023apollo.prescriptionB\026Prescr" +
-      "iptionOuterClassZ5gitlab.yzygs.com/physi" +
-      "cian/idl/go/apollo/prescriptionb\006proto3"
+      "iptionRequest\022\n\n\002id\030\001 \001(\003\"\210\001\n\004Herb\022\n\n\002id" +
+      "\030\005 \001(\003\022\026\n\016center_drug_id\030\001 \001(\t\022\030\n\020center" +
+      "_drug_name\030\002 \001(\t\022\023\n\013his_drug_id\030\003 \001(\t\022\025\n" +
+      "\rhis_drug_name\030\004 \001(\t\022\026\n\016mechanism_code\030\006" +
+      " \001(\t\"\361\001\n\014Prescription\022\n\n\002id\030\001 \001(\003\022\031\n\021med" +
+      "ical_record_id\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\026\n\016ma" +
+      "chining_type\030\004 \001(\t\022\024\n\014dosage_total\030\005 \001(\003" +
+      "\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily_frequenc" +
+      "y\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\023\n\013create_time\030\t \001" +
+      "(\t\022\023\n\013update_time\030\n \001(\t\022\027\n\017prescription_" +
+      "no\030\013 \001(\t\"\325\001\n\023PrescriptionCollect\022\n\n\002id\030\001" +
+      " \001(\003\022\021\n\tdoctor_id\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\026\n" +
+      "\016machining_type\030\004 \001(\t\022\024\n\014dosage_total\030\005 " +
+      "\001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily_frequ" +
+      "ency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\021\n\tdrug_info\030\t " +
+      "\001(\t\022\023\n\013create_time\030\n \001(\t\"\326\001\n\032CollectPres" +
+      "criptionRequest\022\021\n\tdoctor_id\030\001 \001(\t\022\014\n\004na" +
+      "me\030\002 \001(\t\022\026\n\016machining_type\030\003 \001(\t\022\024\n\014dosa" +
+      "ge_total\030\004 \001(\003\022\024\n\014daily_dosage\030\005 \001(\003\022\027\n\017" +
+      "daily_frequency\030\006 \001(\003\022\014\n\004desc\030\007 \001(\t\022,\n\005d" +
+      "rugs\030\010 \003(\0132\035.apollo.prescription.DrugInf" +
+      "o\"4\n\037GetCollectedPrescriptionRequest\022\021\n\t" +
+      "doctor_id\030\001 \001(\t\"a\n GetCollectedPrescript" +
+      "ionResponse\022=\n\005items\030\001 \003(\0132..apollo.pres" +
+      "cription.CollectedPrescriptionInfo\"\352\001\n\031C" +
+      "ollectedPrescriptionInfo\022\021\n\tdoctor_id\030\001 " +
+      "\001(\t\022\014\n\004name\030\002 \001(\t\022\026\n\016machining_type\030\003 \001(" +
+      "\t\022\024\n\014dosage_total\030\004 \001(\003\022\024\n\014daily_dosage\030" +
+      "\005 \001(\003\022\027\n\017daily_frequency\030\006 \001(\003\022\014\n\004desc\030\007" +
+      " \001(\t\022,\n\005drugs\030\010 \003(\0132\035.apollo.prescriptio" +
+      "n.DrugInfo\022\023\n\013create_time\030\n \001(\t2\320\005\n\023Pres" +
+      "criptionService\022\225\001\n\030CreateUpdatePrescrip" +
+      "tion\0221.apollo.prescription.PrescriptionB" +
+      "asicAndDrugInfo\032).apollo.prescription.Cr" +
+      "eateUpdateResponse\"\033\202\323\344\223\002\025\"\020/v1/prescrip" +
+      "tion:\001*\022n\n\017GetPrescription\022+.apollo.pres" +
+      "cription.GetPrescriptionRequest\032,.apollo" +
+      ".prescription.GetPrescriptionResponse\"\000\022" +
+      "{\n\022DeletePrescription\022..apollo.prescript" +
+      "ion.DeletePrescriptionRequest\032\026.google.p" +
+      "rotobuf.Empty\"\035\202\323\344\223\002\027*\025/v1/prescription/" +
+      "{id}\022\205\001\n\023CollectPrescription\022/.apollo.pr" +
+      "escription.CollectPrescriptionRequest\032\026." +
+      "google.protobuf.Empty\"%\202\323\344\223\002\037\"\032/v1/presc" +
+      "ription/collected:\001*\022\253\001\n\030GetCollectedPre" +
+      "scription\0224.apollo.prescription.GetColle" +
+      "ctedPrescriptionRequest\0325.apollo.prescri" +
+      "ption.GetCollectedPrescriptionResponse\"\"" +
+      "\202\323\344\223\002\034\022\032/v1/prescription/collectedBd\n\023ap" +
+      "ollo.prescriptionB\026PrescriptionOuterClas" +
+      "sZ5gitlab.yzygs.com/physician/idl/go/apo" +
+      "llo/prescriptionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -17603,7 +17788,7 @@ public final class PrescriptionOuterClass {
     internal_static_apollo_prescription_Herb_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_prescription_Herb_descriptor,
-        new java.lang.String[] { "Id", "CenterDrugId", "CenterDrugName", "HisDrugId", "HisDrugName", });
+        new java.lang.String[] { "Id", "CenterDrugId", "CenterDrugName", "HisDrugId", "HisDrugName", "MechanismCode", });
     internal_static_apollo_prescription_Prescription_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_prescription_Prescription_fieldAccessorTable = new

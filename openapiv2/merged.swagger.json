@@ -4018,6 +4018,39 @@
 				]
 			}
 		},
+		"/v1/mechanism_code_dict": {
+			"post": {
+				"operationId": "MechanismCodeDictService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/mechanism_code_dictMechanismCodeDict"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mechanism_code_dictMechanismCodeDict"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"MechanismCodeDictService"
+				]
+			}
+		},
 		"/v1/medical/institution/info": {
 			"post": {
 				"operationId": "MedicalInstitutionInfoService_CreateTMedicalInstitutionInfo",
@@ -5921,6 +5954,39 @@
 				"summary": "删除",
 				"tags": [
 					"MedicinalMaterialService"
+				]
+			}
+		},
+		"/v1/medicinal_material_dict": {
+			"post": {
+				"operationId": "MedicinalMaterialDictService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicinal_material_dictMedicinalMaterialDict"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicinal_material_dictMedicinalMaterialDict"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"MedicinalMaterialDictService"
 				]
 			}
 		},
@@ -11531,6 +11597,41 @@
 					"type": "string"
 				}
 			},
+			"type": "object"
+		},
+		"mechanism_code_dictMechanismCodeDict": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"mapping_code": {
+					"title": "素问编码",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_mapping_code": {
+					"title": "机构药材code",
+					"type": "string"
+				},
+				"type": {
+					"format": "int64",
+					"title": "映射类型，1药品；2外治方案；",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "机构code映射素问code表",
 			"type": "object"
 		},
 		"medicalAlgoReceiveFinishResponse": {
@@ -21860,6 +21961,36 @@
 				},
 				"unit": {
 					"title": "单位",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "药材字典表",
+			"type": "object"
+		},
+		"medicinal_material_dictMedicinalMaterialDict": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_medicinal_material_code": {
+					"title": "机构药材code",
+					"type": "string"
+				},
+				"medicinal_material_code": {
+					"title": "素问药材编码",
 					"type": "string"
 				},
 				"update_time": {

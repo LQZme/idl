@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package apollo.external_treat_dict;
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/external_treat_dict";
+option java_package = "apollo.external_treat_dict";
+option java_outer_classname = "ExternalTreatDictOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+service ExternalTreatDictService {
+
+}
+// 外治方案对照表
+message ExternalTreatDict{
+  int64 id = 1;
+  string ExternalTreatCode = 2;
+  string MechanismCode = 3;
+  string MechanismExternalTreatCode = 4;
+}

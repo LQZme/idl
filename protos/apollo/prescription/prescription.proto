@@ -92,6 +92,7 @@ message Herb {
   string center_drug_name = 2; // 算法中台药材名称
   string his_drug_id = 3; // his药材id
   string his_drug_name = 4; // his药材名称
+  string mechanism_code = 6; // 机构code
 }
 
 // 处方表

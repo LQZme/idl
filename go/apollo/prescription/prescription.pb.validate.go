@@ -819,6 +819,8 @@ func (m *Herb) validate(all bool) error {
 
 	// no validation rules for HisDrugName
 
+	// no validation rules for MechanismCode
+
 	if len(errors) > 0 {
 		return HerbMultiError(errors)
 	}
