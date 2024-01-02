@@ -1084,13 +1084,23 @@ public final class PrescriptionOuterClass {
 
     /**
      * <pre>
-     * 加工类型
+     * 加工类型，中药服法id
      * </pre>
      *
-     * <code>int64 machining_type = 4;</code>
+     * <code>string machining_type = 4;</code>
      * @return The machiningType.
      */
-    long getMachiningType();
+    java.lang.String getMachiningType();
+    /**
+     * <pre>
+     * 加工类型，中药服法id
+     * </pre>
+     *
+     * <code>string machining_type = 4;</code>
+     * @return The bytes for machiningType.
+     */
+    com.google.protobuf.ByteString
+        getMachiningTypeBytes();
 
     /**
      * <pre>
@@ -1220,6 +1230,7 @@ public final class PrescriptionOuterClass {
     }
     private PrescriptionBasicAndDrugInfo() {
       prescriptionName_ = "";
+      machiningType_ = "";
       desc_ = "";
       prescriptionNo_ = "";
       drugs_ = java.util.Collections.emptyList();
@@ -1319,18 +1330,50 @@ public final class PrescriptionOuterClass {
     }
 
     public static final int MACHINING_TYPE_FIELD_NUMBER = 4;
-    private long machiningType_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object machiningType_ = "";
     /**
      * <pre>
-     * 加工类型
+     * 加工类型，中药服法id
      * </pre>
      *
-     * <code>int64 machining_type = 4;</code>
+     * <code>string machining_type = 4;</code>
      * @return The machiningType.
      */
     @java.lang.Override
-    public long getMachiningType() {
-      return machiningType_;
+    public java.lang.String getMachiningType() {
+      java.lang.Object ref = machiningType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        machiningType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 加工类型，中药服法id
+     * </pre>
+     *
+     * <code>string machining_type = 4;</code>
+     * @return The bytes for machiningType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMachiningTypeBytes() {
+      java.lang.Object ref = machiningType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        machiningType_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int DOSAGE_TOTAL_FIELD_NUMBER = 5;
@@ -1553,8 +1596,8 @@ public final class PrescriptionOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, prescriptionName_);
       }
-      if (machiningType_ != 0L) {
-        output.writeInt64(4, machiningType_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(machiningType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, machiningType_);
       }
       if (dosageTotal_ != 0L) {
         output.writeInt64(5, dosageTotal_);
@@ -1593,9 +1636,8 @@ public final class PrescriptionOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, prescriptionName_);
       }
-      if (machiningType_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(4, machiningType_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(machiningType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, machiningType_);
       }
       if (dosageTotal_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -1644,8 +1686,8 @@ public final class PrescriptionOuterClass {
           != other.getMedicalRecordId()) return false;
       if (!getPrescriptionName()
           .equals(other.getPrescriptionName())) return false;
-      if (getMachiningType()
-          != other.getMachiningType()) return false;
+      if (!getMachiningType()
+          .equals(other.getMachiningType())) return false;
       if (getDosageTotal()
           != other.getDosageTotal()) return false;
       if (getDailyDosage()
@@ -1678,8 +1720,7 @@ public final class PrescriptionOuterClass {
       hash = (37 * hash) + PRESCRIPTION_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getPrescriptionName().hashCode();
       hash = (37 * hash) + MACHINING_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getMachiningType());
+      hash = (53 * hash) + getMachiningType().hashCode();
       hash = (37 * hash) + DOSAGE_TOTAL_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getDosageTotal());
@@ -1831,7 +1872,7 @@ public final class PrescriptionOuterClass {
         id_ = 0L;
         medicalRecordId_ = 0L;
         prescriptionName_ = "";
-        machiningType_ = 0L;
+        machiningType_ = "";
         dosageTotal_ = 0L;
         dailyDosage_ = 0L;
         dailyFrequency_ = 0L;
@@ -1974,8 +2015,10 @@ public final class PrescriptionOuterClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (other.getMachiningType() != 0L) {
-          setMachiningType(other.getMachiningType());
+        if (!other.getMachiningType().isEmpty()) {
+          machiningType_ = other.machiningType_;
+          bitField0_ |= 0x00000008;
+          onChanged();
         }
         if (other.getDosageTotal() != 0L) {
           setDosageTotal(other.getDosageTotal());
@@ -2058,11 +2101,11 @@ public final class PrescriptionOuterClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 18
-              case 32: {
-                machiningType_ = input.readInt64();
+              case 34: {
+                machiningType_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 32
+              } // case 34
               case 40: {
                 dosageTotal_ = input.readInt64();
                 bitField0_ |= 0x00000010;
@@ -2291,30 +2334,60 @@ public final class PrescriptionOuterClass {
         return this;
       }
 
-      private long machiningType_ ;
+      private java.lang.Object machiningType_ = "";
       /**
        * <pre>
-       * 加工类型
+       * 加工类型，中药服法id
        * </pre>
        *
-       * <code>int64 machining_type = 4;</code>
+       * <code>string machining_type = 4;</code>
        * @return The machiningType.
        */
-      @java.lang.Override
-      public long getMachiningType() {
-        return machiningType_;
+      public java.lang.String getMachiningType() {
+        java.lang.Object ref = machiningType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          machiningType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
-       * 加工类型
+       * 加工类型，中药服法id
        * </pre>
        *
-       * <code>int64 machining_type = 4;</code>
+       * <code>string machining_type = 4;</code>
+       * @return The bytes for machiningType.
+       */
+      public com.google.protobuf.ByteString
+          getMachiningTypeBytes() {
+        java.lang.Object ref = machiningType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          machiningType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 加工类型，中药服法id
+       * </pre>
+       *
+       * <code>string machining_type = 4;</code>
        * @param value The machiningType to set.
        * @return This builder for chaining.
        */
-      public Builder setMachiningType(long value) {
-
+      public Builder setMachiningType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         machiningType_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
@@ -2322,15 +2395,33 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 加工类型
+       * 加工类型，中药服法id
        * </pre>
        *
-       * <code>int64 machining_type = 4;</code>
+       * <code>string machining_type = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearMachiningType() {
+        machiningType_ = getDefaultInstance().getMachiningType();
         bitField0_ = (bitField0_ & ~0x00000008);
-        machiningType_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 加工类型，中药服法id
+       * </pre>
+       *
+       * <code>string machining_type = 4;</code>
+       * @param value The bytes for machiningType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMachiningTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        machiningType_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -3151,20 +3242,30 @@ public final class PrescriptionOuterClass {
      * 数量
      * </pre>
      *
-     * <code>float quantity = 5;</code>
+     * <code>int64 quantity = 5;</code>
      * @return The quantity.
      */
-    float getQuantity();
+    long getQuantity();
 
     /**
      * <pre>
-     * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+     * 加工类型, 中药材煎法id
      * </pre>
      *
-     * <code>int64 machining_type = 9;</code>
+     * <code>string machining_type = 9;</code>
      * @return The machiningType.
      */
-    long getMachiningType();
+    java.lang.String getMachiningType();
+    /**
+     * <pre>
+     * 加工类型, 中药材煎法id
+     * </pre>
+     *
+     * <code>string machining_type = 9;</code>
+     * @return The bytes for machiningType.
+     */
+    com.google.protobuf.ByteString
+        getMachiningTypeBytes();
   }
   /**
    * <pre>
@@ -3188,6 +3289,7 @@ public final class PrescriptionOuterClass {
       centerDrugId_ = "";
       centerDrugName_ = "";
       unit_ = "";
+      machiningType_ = "";
     }
 
     @java.lang.Override
@@ -3472,33 +3574,65 @@ public final class PrescriptionOuterClass {
     }
 
     public static final int QUANTITY_FIELD_NUMBER = 5;
-    private float quantity_ = 0F;
+    private long quantity_ = 0L;
     /**
      * <pre>
      * 数量
      * </pre>
      *
-     * <code>float quantity = 5;</code>
+     * <code>int64 quantity = 5;</code>
      * @return The quantity.
      */
     @java.lang.Override
-    public float getQuantity() {
+    public long getQuantity() {
       return quantity_;
     }
 
     public static final int MACHINING_TYPE_FIELD_NUMBER = 9;
-    private long machiningType_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object machiningType_ = "";
     /**
      * <pre>
-     * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+     * 加工类型, 中药材煎法id
      * </pre>
      *
-     * <code>int64 machining_type = 9;</code>
+     * <code>string machining_type = 9;</code>
      * @return The machiningType.
      */
     @java.lang.Override
-    public long getMachiningType() {
-      return machiningType_;
+    public java.lang.String getMachiningType() {
+      java.lang.Object ref = machiningType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        machiningType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 加工类型, 中药材煎法id
+     * </pre>
+     *
+     * <code>string machining_type = 9;</code>
+     * @return The bytes for machiningType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMachiningTypeBytes() {
+      java.lang.Object ref = machiningType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        machiningType_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -3527,8 +3661,8 @@ public final class PrescriptionOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, unit_);
       }
-      if (java.lang.Float.floatToRawIntBits(quantity_) != 0) {
-        output.writeFloat(5, quantity_);
+      if (quantity_ != 0L) {
+        output.writeInt64(5, quantity_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(centerDrugId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, centerDrugId_);
@@ -3539,8 +3673,8 @@ public final class PrescriptionOuterClass {
       if (prescriptionId_ != 0L) {
         output.writeInt64(8, prescriptionId_);
       }
-      if (machiningType_ != 0L) {
-        output.writeInt64(9, machiningType_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(machiningType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, machiningType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -3564,9 +3698,9 @@ public final class PrescriptionOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, unit_);
       }
-      if (java.lang.Float.floatToRawIntBits(quantity_) != 0) {
+      if (quantity_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(5, quantity_);
+          .computeInt64Size(5, quantity_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(centerDrugId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, centerDrugId_);
@@ -3578,9 +3712,8 @@ public final class PrescriptionOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(8, prescriptionId_);
       }
-      if (machiningType_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(9, machiningType_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(machiningType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, machiningType_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3611,11 +3744,10 @@ public final class PrescriptionOuterClass {
           .equals(other.getCenterDrugName())) return false;
       if (!getUnit()
           .equals(other.getUnit())) return false;
-      if (java.lang.Float.floatToIntBits(getQuantity())
-          != java.lang.Float.floatToIntBits(
-              other.getQuantity())) return false;
-      if (getMachiningType()
-          != other.getMachiningType()) return false;
+      if (getQuantity()
+          != other.getQuantity()) return false;
+      if (!getMachiningType()
+          .equals(other.getMachiningType())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3644,11 +3776,10 @@ public final class PrescriptionOuterClass {
       hash = (37 * hash) + UNIT_FIELD_NUMBER;
       hash = (53 * hash) + getUnit().hashCode();
       hash = (37 * hash) + QUANTITY_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getQuantity());
       hash = (37 * hash) + MACHINING_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getMachiningType());
+      hash = (53 * hash) + getMachiningType().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3791,8 +3922,8 @@ public final class PrescriptionOuterClass {
         centerDrugId_ = "";
         centerDrugName_ = "";
         unit_ = "";
-        quantity_ = 0F;
-        machiningType_ = 0L;
+        quantity_ = 0L;
+        machiningType_ = "";
         return this;
       }
 
@@ -3930,11 +4061,13 @@ public final class PrescriptionOuterClass {
           bitField0_ |= 0x00000040;
           onChanged();
         }
-        if (other.getQuantity() != 0F) {
+        if (other.getQuantity() != 0L) {
           setQuantity(other.getQuantity());
         }
-        if (other.getMachiningType() != 0L) {
-          setMachiningType(other.getMachiningType());
+        if (!other.getMachiningType().isEmpty()) {
+          machiningType_ = other.machiningType_;
+          bitField0_ |= 0x00000100;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -3982,11 +4115,11 @@ public final class PrescriptionOuterClass {
                 bitField0_ |= 0x00000040;
                 break;
               } // case 34
-              case 45: {
-                quantity_ = input.readFloat();
+              case 40: {
+                quantity_ = input.readInt64();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 45
+              } // case 40
               case 50: {
                 centerDrugId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
@@ -4002,11 +4135,11 @@ public final class PrescriptionOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 64
-              case 72: {
-                machiningType_ = input.readInt64();
+              case 74: {
+                machiningType_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 72
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4560,17 +4693,17 @@ public final class PrescriptionOuterClass {
         return this;
       }
 
-      private float quantity_ ;
+      private long quantity_ ;
       /**
        * <pre>
        * 数量
        * </pre>
        *
-       * <code>float quantity = 5;</code>
+       * <code>int64 quantity = 5;</code>
        * @return The quantity.
        */
       @java.lang.Override
-      public float getQuantity() {
+      public long getQuantity() {
         return quantity_;
       }
       /**
@@ -4578,11 +4711,11 @@ public final class PrescriptionOuterClass {
        * 数量
        * </pre>
        *
-       * <code>float quantity = 5;</code>
+       * <code>int64 quantity = 5;</code>
        * @param value The quantity to set.
        * @return This builder for chaining.
        */
-      public Builder setQuantity(float value) {
+      public Builder setQuantity(long value) {
 
         quantity_ = value;
         bitField0_ |= 0x00000080;
@@ -4594,40 +4727,70 @@ public final class PrescriptionOuterClass {
        * 数量
        * </pre>
        *
-       * <code>float quantity = 5;</code>
+       * <code>int64 quantity = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearQuantity() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        quantity_ = 0F;
+        quantity_ = 0L;
         onChanged();
         return this;
       }
 
-      private long machiningType_ ;
+      private java.lang.Object machiningType_ = "";
       /**
        * <pre>
-       * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+       * 加工类型, 中药材煎法id
        * </pre>
        *
-       * <code>int64 machining_type = 9;</code>
+       * <code>string machining_type = 9;</code>
        * @return The machiningType.
        */
-      @java.lang.Override
-      public long getMachiningType() {
-        return machiningType_;
+      public java.lang.String getMachiningType() {
+        java.lang.Object ref = machiningType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          machiningType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
-       * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+       * 加工类型, 中药材煎法id
        * </pre>
        *
-       * <code>int64 machining_type = 9;</code>
+       * <code>string machining_type = 9;</code>
+       * @return The bytes for machiningType.
+       */
+      public com.google.protobuf.ByteString
+          getMachiningTypeBytes() {
+        java.lang.Object ref = machiningType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          machiningType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 加工类型, 中药材煎法id
+       * </pre>
+       *
+       * <code>string machining_type = 9;</code>
        * @param value The machiningType to set.
        * @return This builder for chaining.
        */
-      public Builder setMachiningType(long value) {
-
+      public Builder setMachiningType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         machiningType_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
@@ -4635,15 +4798,33 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+       * 加工类型, 中药材煎法id
        * </pre>
        *
-       * <code>int64 machining_type = 9;</code>
+       * <code>string machining_type = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearMachiningType() {
+        machiningType_ = getDefaultInstance().getMachiningType();
         bitField0_ = (bitField0_ & ~0x00000100);
-        machiningType_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 加工类型, 中药材煎法id
+       * </pre>
+       *
+       * <code>string machining_type = 9;</code>
+       * @param value The bytes for machiningType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMachiningTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        machiningType_ = value;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -7955,13 +8136,23 @@ public final class PrescriptionOuterClass {
 
     /**
      * <pre>
-     * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+     * 加工类型, 中药服法id
      * </pre>
      *
-     * <code>int64 machining_type = 4;</code>
+     * <code>string machining_type = 4;</code>
      * @return The machiningType.
      */
-    long getMachiningType();
+    java.lang.String getMachiningType();
+    /**
+     * <pre>
+     * 加工类型, 中药服法id
+     * </pre>
+     *
+     * <code>string machining_type = 4;</code>
+     * @return The bytes for machiningType.
+     */
+    com.google.protobuf.ByteString
+        getMachiningTypeBytes();
 
     /**
      * <pre>
@@ -8091,6 +8282,7 @@ public final class PrescriptionOuterClass {
     }
     private Prescription() {
       name_ = "";
+      machiningType_ = "";
       desc_ = "";
       createTime_ = "";
       updateTime_ = "";
@@ -8191,18 +8383,50 @@ public final class PrescriptionOuterClass {
     }
 
     public static final int MACHINING_TYPE_FIELD_NUMBER = 4;
-    private long machiningType_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object machiningType_ = "";
     /**
      * <pre>
-     * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+     * 加工类型, 中药服法id
      * </pre>
      *
-     * <code>int64 machining_type = 4;</code>
+     * <code>string machining_type = 4;</code>
      * @return The machiningType.
      */
     @java.lang.Override
-    public long getMachiningType() {
-      return machiningType_;
+    public java.lang.String getMachiningType() {
+      java.lang.Object ref = machiningType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        machiningType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 加工类型, 中药服法id
+     * </pre>
+     *
+     * <code>string machining_type = 4;</code>
+     * @return The bytes for machiningType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMachiningTypeBytes() {
+      java.lang.Object ref = machiningType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        machiningType_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int DOSAGE_TOTAL_FIELD_NUMBER = 5;
@@ -8461,8 +8685,8 @@ public final class PrescriptionOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
       }
-      if (machiningType_ != 0L) {
-        output.writeInt64(4, machiningType_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(machiningType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, machiningType_);
       }
       if (dosageTotal_ != 0L) {
         output.writeInt64(5, dosageTotal_);
@@ -8505,9 +8729,8 @@ public final class PrescriptionOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
       }
-      if (machiningType_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(4, machiningType_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(machiningType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, machiningType_);
       }
       if (dosageTotal_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -8554,8 +8777,8 @@ public final class PrescriptionOuterClass {
           != other.getMedicalRecordId()) return false;
       if (!getName()
           .equals(other.getName())) return false;
-      if (getMachiningType()
-          != other.getMachiningType()) return false;
+      if (!getMachiningType()
+          .equals(other.getMachiningType())) return false;
       if (getDosageTotal()
           != other.getDosageTotal()) return false;
       if (getDailyDosage()
@@ -8590,8 +8813,7 @@ public final class PrescriptionOuterClass {
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + MACHINING_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getMachiningType());
+      hash = (53 * hash) + getMachiningType().hashCode();
       hash = (37 * hash) + DOSAGE_TOTAL_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getDosageTotal());
@@ -8747,7 +8969,7 @@ public final class PrescriptionOuterClass {
         id_ = 0L;
         medicalRecordId_ = 0L;
         name_ = "";
-        machiningType_ = 0L;
+        machiningType_ = "";
         dosageTotal_ = 0L;
         dailyDosage_ = 0L;
         dailyFrequency_ = 0L;
@@ -8878,8 +9100,10 @@ public final class PrescriptionOuterClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (other.getMachiningType() != 0L) {
-          setMachiningType(other.getMachiningType());
+        if (!other.getMachiningType().isEmpty()) {
+          machiningType_ = other.machiningType_;
+          bitField0_ |= 0x00000008;
+          onChanged();
         }
         if (other.getDosageTotal() != 0L) {
           setDosageTotal(other.getDosageTotal());
@@ -8951,11 +9175,11 @@ public final class PrescriptionOuterClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
-              case 32: {
-                machiningType_ = input.readInt64();
+              case 34: {
+                machiningType_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 32
+              } // case 34
               case 40: {
                 dosageTotal_ = input.readInt64();
                 bitField0_ |= 0x00000010;
@@ -9176,30 +9400,60 @@ public final class PrescriptionOuterClass {
         return this;
       }
 
-      private long machiningType_ ;
+      private java.lang.Object machiningType_ = "";
       /**
        * <pre>
-       * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+       * 加工类型, 中药服法id
        * </pre>
        *
-       * <code>int64 machining_type = 4;</code>
+       * <code>string machining_type = 4;</code>
        * @return The machiningType.
        */
-      @java.lang.Override
-      public long getMachiningType() {
-        return machiningType_;
+      public java.lang.String getMachiningType() {
+        java.lang.Object ref = machiningType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          machiningType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
-       * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+       * 加工类型, 中药服法id
        * </pre>
        *
-       * <code>int64 machining_type = 4;</code>
+       * <code>string machining_type = 4;</code>
+       * @return The bytes for machiningType.
+       */
+      public com.google.protobuf.ByteString
+          getMachiningTypeBytes() {
+        java.lang.Object ref = machiningType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          machiningType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 加工类型, 中药服法id
+       * </pre>
+       *
+       * <code>string machining_type = 4;</code>
        * @param value The machiningType to set.
        * @return This builder for chaining.
        */
-      public Builder setMachiningType(long value) {
-
+      public Builder setMachiningType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         machiningType_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
@@ -9207,15 +9461,33 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 加工类型, 1无 2先煎 3后下 4冲服 5捣碎 6包煎 7烊化 8另包 9另煎 10自备
+       * 加工类型, 中药服法id
        * </pre>
        *
-       * <code>int64 machining_type = 4;</code>
+       * <code>string machining_type = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearMachiningType() {
+        machiningType_ = getDefaultInstance().getMachiningType();
         bitField0_ = (bitField0_ & ~0x00000008);
-        machiningType_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 加工类型, 中药服法id
+       * </pre>
+       *
+       * <code>string machining_type = 4;</code>
+       * @param value The bytes for machiningType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMachiningTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        machiningType_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -9835,13 +10107,23 @@ public final class PrescriptionOuterClass {
 
     /**
      * <pre>
-     * 加工类型, 1无 2代煎 3打粉
+     * 加工类型, 中药服法id
      * </pre>
      *
-     * <code>int64 machining_type = 4;</code>
+     * <code>string machining_type = 4;</code>
      * @return The machiningType.
      */
-    long getMachiningType();
+    java.lang.String getMachiningType();
+    /**
+     * <pre>
+     * 加工类型, 中药服法id
+     * </pre>
+     *
+     * <code>string machining_type = 4;</code>
+     * @return The bytes for machiningType.
+     */
+    com.google.protobuf.ByteString
+        getMachiningTypeBytes();
 
     /**
      * <pre>
@@ -9952,6 +10234,7 @@ public final class PrescriptionOuterClass {
     private PrescriptionCollect() {
       doctorId_ = "";
       name_ = "";
+      machiningType_ = "";
       desc_ = "";
       drugInfo_ = "";
       createTime_ = "";
@@ -10083,18 +10366,50 @@ public final class PrescriptionOuterClass {
     }
 
     public static final int MACHINING_TYPE_FIELD_NUMBER = 4;
-    private long machiningType_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object machiningType_ = "";
     /**
      * <pre>
-     * 加工类型, 1无 2代煎 3打粉
+     * 加工类型, 中药服法id
      * </pre>
      *
-     * <code>int64 machining_type = 4;</code>
+     * <code>string machining_type = 4;</code>
      * @return The machiningType.
      */
     @java.lang.Override
-    public long getMachiningType() {
-      return machiningType_;
+    public java.lang.String getMachiningType() {
+      java.lang.Object ref = machiningType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        machiningType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 加工类型, 中药服法id
+     * </pre>
+     *
+     * <code>string machining_type = 4;</code>
+     * @return The bytes for machiningType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMachiningTypeBytes() {
+      java.lang.Object ref = machiningType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        machiningType_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int DOSAGE_TOTAL_FIELD_NUMBER = 5;
@@ -10306,8 +10621,8 @@ public final class PrescriptionOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
       }
-      if (machiningType_ != 0L) {
-        output.writeInt64(4, machiningType_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(machiningType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, machiningType_);
       }
       if (dosageTotal_ != 0L) {
         output.writeInt64(5, dosageTotal_);
@@ -10346,9 +10661,8 @@ public final class PrescriptionOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
       }
-      if (machiningType_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(4, machiningType_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(machiningType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, machiningType_);
       }
       if (dosageTotal_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -10392,8 +10706,8 @@ public final class PrescriptionOuterClass {
           .equals(other.getDoctorId())) return false;
       if (!getName()
           .equals(other.getName())) return false;
-      if (getMachiningType()
-          != other.getMachiningType()) return false;
+      if (!getMachiningType()
+          .equals(other.getMachiningType())) return false;
       if (getDosageTotal()
           != other.getDosageTotal()) return false;
       if (getDailyDosage()
@@ -10425,8 +10739,7 @@ public final class PrescriptionOuterClass {
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + MACHINING_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getMachiningType());
+      hash = (53 * hash) + getMachiningType().hashCode();
       hash = (37 * hash) + DOSAGE_TOTAL_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getDosageTotal());
@@ -10580,7 +10893,7 @@ public final class PrescriptionOuterClass {
         id_ = 0L;
         doctorId_ = "";
         name_ = "";
-        machiningType_ = 0L;
+        machiningType_ = "";
         dosageTotal_ = 0L;
         dailyDosage_ = 0L;
         dailyFrequency_ = 0L;
@@ -10709,8 +11022,10 @@ public final class PrescriptionOuterClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (other.getMachiningType() != 0L) {
-          setMachiningType(other.getMachiningType());
+        if (!other.getMachiningType().isEmpty()) {
+          machiningType_ = other.machiningType_;
+          bitField0_ |= 0x00000008;
+          onChanged();
         }
         if (other.getDosageTotal() != 0L) {
           setDosageTotal(other.getDosageTotal());
@@ -10777,11 +11092,11 @@ public final class PrescriptionOuterClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
-              case 32: {
-                machiningType_ = input.readInt64();
+              case 34: {
+                machiningType_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 32
+              } // case 34
               case 40: {
                 dosageTotal_ = input.readInt64();
                 bitField0_ |= 0x00000010;
@@ -11045,30 +11360,60 @@ public final class PrescriptionOuterClass {
         return this;
       }
 
-      private long machiningType_ ;
+      private java.lang.Object machiningType_ = "";
       /**
        * <pre>
-       * 加工类型, 1无 2代煎 3打粉
+       * 加工类型, 中药服法id
        * </pre>
        *
-       * <code>int64 machining_type = 4;</code>
+       * <code>string machining_type = 4;</code>
        * @return The machiningType.
        */
-      @java.lang.Override
-      public long getMachiningType() {
-        return machiningType_;
+      public java.lang.String getMachiningType() {
+        java.lang.Object ref = machiningType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          machiningType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
-       * 加工类型, 1无 2代煎 3打粉
+       * 加工类型, 中药服法id
        * </pre>
        *
-       * <code>int64 machining_type = 4;</code>
+       * <code>string machining_type = 4;</code>
+       * @return The bytes for machiningType.
+       */
+      public com.google.protobuf.ByteString
+          getMachiningTypeBytes() {
+        java.lang.Object ref = machiningType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          machiningType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 加工类型, 中药服法id
+       * </pre>
+       *
+       * <code>string machining_type = 4;</code>
        * @param value The machiningType to set.
        * @return This builder for chaining.
        */
-      public Builder setMachiningType(long value) {
-
+      public Builder setMachiningType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         machiningType_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
@@ -11076,15 +11421,33 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 加工类型, 1无 2代煎 3打粉
+       * 加工类型, 中药服法id
        * </pre>
        *
-       * <code>int64 machining_type = 4;</code>
+       * <code>string machining_type = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearMachiningType() {
+        machiningType_ = getDefaultInstance().getMachiningType();
         bitField0_ = (bitField0_ & ~0x00000008);
-        machiningType_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 加工类型, 中药服法id
+       * </pre>
+       *
+       * <code>string machining_type = 4;</code>
+       * @param value The bytes for machiningType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMachiningTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        machiningType_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -11606,13 +11969,23 @@ public final class PrescriptionOuterClass {
 
     /**
      * <pre>
-     * 加工类型, 1无 2代煎 3打粉
+     * 加工类型, 中药服法id
      * </pre>
      *
-     * <code>int64 machining_type = 3;</code>
+     * <code>string machining_type = 3;</code>
      * @return The machiningType.
      */
-    long getMachiningType();
+    java.lang.String getMachiningType();
+    /**
+     * <pre>
+     * 加工类型, 中药服法id
+     * </pre>
+     *
+     * <code>string machining_type = 3;</code>
+     * @return The bytes for machiningType.
+     */
+    com.google.protobuf.ByteString
+        getMachiningTypeBytes();
 
     /**
      * <pre>
@@ -11723,6 +12096,7 @@ public final class PrescriptionOuterClass {
     private CollectPrescriptionRequest() {
       doctorId_ = "";
       name_ = "";
+      machiningType_ = "";
       desc_ = "";
       drugs_ = java.util.Collections.emptyList();
     }
@@ -11842,18 +12216,50 @@ public final class PrescriptionOuterClass {
     }
 
     public static final int MACHINING_TYPE_FIELD_NUMBER = 3;
-    private long machiningType_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object machiningType_ = "";
     /**
      * <pre>
-     * 加工类型, 1无 2代煎 3打粉
+     * 加工类型, 中药服法id
      * </pre>
      *
-     * <code>int64 machining_type = 3;</code>
+     * <code>string machining_type = 3;</code>
      * @return The machiningType.
      */
     @java.lang.Override
-    public long getMachiningType() {
-      return machiningType_;
+    public java.lang.String getMachiningType() {
+      java.lang.Object ref = machiningType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        machiningType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 加工类型, 中药服法id
+     * </pre>
+     *
+     * <code>string machining_type = 3;</code>
+     * @return The bytes for machiningType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMachiningTypeBytes() {
+      java.lang.Object ref = machiningType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        machiningType_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int DOSAGE_TOTAL_FIELD_NUMBER = 4;
@@ -12029,8 +12435,8 @@ public final class PrescriptionOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
       }
-      if (machiningType_ != 0L) {
-        output.writeInt64(3, machiningType_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(machiningType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, machiningType_);
       }
       if (dosageTotal_ != 0L) {
         output.writeInt64(4, dosageTotal_);
@@ -12062,9 +12468,8 @@ public final class PrescriptionOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
       }
-      if (machiningType_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, machiningType_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(machiningType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, machiningType_);
       }
       if (dosageTotal_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -12104,8 +12509,8 @@ public final class PrescriptionOuterClass {
           .equals(other.getDoctorId())) return false;
       if (!getName()
           .equals(other.getName())) return false;
-      if (getMachiningType()
-          != other.getMachiningType()) return false;
+      if (!getMachiningType()
+          .equals(other.getMachiningType())) return false;
       if (getDosageTotal()
           != other.getDosageTotal()) return false;
       if (getDailyDosage()
@@ -12132,8 +12537,7 @@ public final class PrescriptionOuterClass {
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + MACHINING_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getMachiningType());
+      hash = (53 * hash) + getMachiningType().hashCode();
       hash = (37 * hash) + DOSAGE_TOTAL_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getDosageTotal());
@@ -12282,7 +12686,7 @@ public final class PrescriptionOuterClass {
         bitField0_ = 0;
         doctorId_ = "";
         name_ = "";
-        machiningType_ = 0L;
+        machiningType_ = "";
         dosageTotal_ = 0L;
         dailyDosage_ = 0L;
         dailyFrequency_ = 0L;
@@ -12417,8 +12821,10 @@ public final class PrescriptionOuterClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (other.getMachiningType() != 0L) {
-          setMachiningType(other.getMachiningType());
+        if (!other.getMachiningType().isEmpty()) {
+          machiningType_ = other.machiningType_;
+          bitField0_ |= 0x00000004;
+          onChanged();
         }
         if (other.getDosageTotal() != 0L) {
           setDosageTotal(other.getDosageTotal());
@@ -12496,11 +12902,11 @@ public final class PrescriptionOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 24: {
-                machiningType_ = input.readInt64();
+              case 26: {
+                machiningType_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 26
               case 32: {
                 dosageTotal_ = input.readInt64();
                 bitField0_ |= 0x00000008;
@@ -12735,30 +13141,60 @@ public final class PrescriptionOuterClass {
         return this;
       }
 
-      private long machiningType_ ;
+      private java.lang.Object machiningType_ = "";
       /**
        * <pre>
-       * 加工类型, 1无 2代煎 3打粉
+       * 加工类型, 中药服法id
        * </pre>
        *
-       * <code>int64 machining_type = 3;</code>
+       * <code>string machining_type = 3;</code>
        * @return The machiningType.
        */
-      @java.lang.Override
-      public long getMachiningType() {
-        return machiningType_;
+      public java.lang.String getMachiningType() {
+        java.lang.Object ref = machiningType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          machiningType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
-       * 加工类型, 1无 2代煎 3打粉
+       * 加工类型, 中药服法id
        * </pre>
        *
-       * <code>int64 machining_type = 3;</code>
+       * <code>string machining_type = 3;</code>
+       * @return The bytes for machiningType.
+       */
+      public com.google.protobuf.ByteString
+          getMachiningTypeBytes() {
+        java.lang.Object ref = machiningType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          machiningType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 加工类型, 中药服法id
+       * </pre>
+       *
+       * <code>string machining_type = 3;</code>
        * @param value The machiningType to set.
        * @return This builder for chaining.
        */
-      public Builder setMachiningType(long value) {
-
+      public Builder setMachiningType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         machiningType_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
@@ -12766,15 +13202,33 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 加工类型, 1无 2代煎 3打粉
+       * 加工类型, 中药服法id
        * </pre>
        *
-       * <code>int64 machining_type = 3;</code>
+       * <code>string machining_type = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearMachiningType() {
+        machiningType_ = getDefaultInstance().getMachiningType();
         bitField0_ = (bitField0_ & ~0x00000004);
-        machiningType_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 加工类型, 中药服法id
+       * </pre>
+       *
+       * <code>string machining_type = 3;</code>
+       * @param value The bytes for machiningType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMachiningTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        machiningType_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -14906,13 +15360,23 @@ public final class PrescriptionOuterClass {
 
     /**
      * <pre>
-     * 加工类型, 1无 2代煎 3打粉
+     * 加工类型, 中药服法id
      * </pre>
      *
-     * <code>int64 machining_type = 3;</code>
+     * <code>string machining_type = 3;</code>
      * @return The machiningType.
      */
-    long getMachiningType();
+    java.lang.String getMachiningType();
+    /**
+     * <pre>
+     * 加工类型, 中药服法id
+     * </pre>
+     *
+     * <code>string machining_type = 3;</code>
+     * @return The bytes for machiningType.
+     */
+    com.google.protobuf.ByteString
+        getMachiningTypeBytes();
 
     /**
      * <pre>
@@ -15043,6 +15507,7 @@ public final class PrescriptionOuterClass {
     private CollectedPrescriptionInfo() {
       doctorId_ = "";
       name_ = "";
+      machiningType_ = "";
       desc_ = "";
       drugs_ = java.util.Collections.emptyList();
       createTime_ = "";
@@ -15163,18 +15628,50 @@ public final class PrescriptionOuterClass {
     }
 
     public static final int MACHINING_TYPE_FIELD_NUMBER = 3;
-    private long machiningType_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object machiningType_ = "";
     /**
      * <pre>
-     * 加工类型, 1无 2代煎 3打粉
+     * 加工类型, 中药服法id
      * </pre>
      *
-     * <code>int64 machining_type = 3;</code>
+     * <code>string machining_type = 3;</code>
      * @return The machiningType.
      */
     @java.lang.Override
-    public long getMachiningType() {
-      return machiningType_;
+    public java.lang.String getMachiningType() {
+      java.lang.Object ref = machiningType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        machiningType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 加工类型, 中药服法id
+     * </pre>
+     *
+     * <code>string machining_type = 3;</code>
+     * @return The bytes for machiningType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMachiningTypeBytes() {
+      java.lang.Object ref = machiningType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        machiningType_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int DOSAGE_TOTAL_FIELD_NUMBER = 4;
@@ -15397,8 +15894,8 @@ public final class PrescriptionOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
       }
-      if (machiningType_ != 0L) {
-        output.writeInt64(3, machiningType_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(machiningType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, machiningType_);
       }
       if (dosageTotal_ != 0L) {
         output.writeInt64(4, dosageTotal_);
@@ -15433,9 +15930,8 @@ public final class PrescriptionOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
       }
-      if (machiningType_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, machiningType_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(machiningType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, machiningType_);
       }
       if (dosageTotal_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -15478,8 +15974,8 @@ public final class PrescriptionOuterClass {
           .equals(other.getDoctorId())) return false;
       if (!getName()
           .equals(other.getName())) return false;
-      if (getMachiningType()
-          != other.getMachiningType()) return false;
+      if (!getMachiningType()
+          .equals(other.getMachiningType())) return false;
       if (getDosageTotal()
           != other.getDosageTotal()) return false;
       if (getDailyDosage()
@@ -15508,8 +16004,7 @@ public final class PrescriptionOuterClass {
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + MACHINING_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getMachiningType());
+      hash = (53 * hash) + getMachiningType().hashCode();
       hash = (37 * hash) + DOSAGE_TOTAL_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getDosageTotal());
@@ -15660,7 +16155,7 @@ public final class PrescriptionOuterClass {
         bitField0_ = 0;
         doctorId_ = "";
         name_ = "";
-        machiningType_ = 0L;
+        machiningType_ = "";
         dosageTotal_ = 0L;
         dailyDosage_ = 0L;
         dailyFrequency_ = 0L;
@@ -15799,8 +16294,10 @@ public final class PrescriptionOuterClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (other.getMachiningType() != 0L) {
-          setMachiningType(other.getMachiningType());
+        if (!other.getMachiningType().isEmpty()) {
+          machiningType_ = other.machiningType_;
+          bitField0_ |= 0x00000004;
+          onChanged();
         }
         if (other.getDosageTotal() != 0L) {
           setDosageTotal(other.getDosageTotal());
@@ -15883,11 +16380,11 @@ public final class PrescriptionOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 24: {
-                machiningType_ = input.readInt64();
+              case 26: {
+                machiningType_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 26
               case 32: {
                 dosageTotal_ = input.readInt64();
                 bitField0_ |= 0x00000008;
@@ -16127,30 +16624,60 @@ public final class PrescriptionOuterClass {
         return this;
       }
 
-      private long machiningType_ ;
+      private java.lang.Object machiningType_ = "";
       /**
        * <pre>
-       * 加工类型, 1无 2代煎 3打粉
+       * 加工类型, 中药服法id
        * </pre>
        *
-       * <code>int64 machining_type = 3;</code>
+       * <code>string machining_type = 3;</code>
        * @return The machiningType.
        */
-      @java.lang.Override
-      public long getMachiningType() {
-        return machiningType_;
+      public java.lang.String getMachiningType() {
+        java.lang.Object ref = machiningType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          machiningType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
-       * 加工类型, 1无 2代煎 3打粉
+       * 加工类型, 中药服法id
        * </pre>
        *
-       * <code>int64 machining_type = 3;</code>
+       * <code>string machining_type = 3;</code>
+       * @return The bytes for machiningType.
+       */
+      public com.google.protobuf.ByteString
+          getMachiningTypeBytes() {
+        java.lang.Object ref = machiningType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          machiningType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 加工类型, 中药服法id
+       * </pre>
+       *
+       * <code>string machining_type = 3;</code>
        * @param value The machiningType to set.
        * @return This builder for chaining.
        */
-      public Builder setMachiningType(long value) {
-
+      public Builder setMachiningType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         machiningType_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
@@ -16158,15 +16685,33 @@ public final class PrescriptionOuterClass {
       }
       /**
        * <pre>
-       * 加工类型, 1无 2代煎 3打粉
+       * 加工类型, 中药服法id
        * </pre>
        *
-       * <code>int64 machining_type = 3;</code>
+       * <code>string machining_type = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearMachiningType() {
+        machiningType_ = getDefaultInstance().getMachiningType();
         bitField0_ = (bitField0_ & ~0x00000004);
-        machiningType_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 加工类型, 中药服法id
+       * </pre>
+       *
+       * <code>string machining_type = 3;</code>
+       * @param value The bytes for machiningType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMachiningTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        machiningType_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -16945,7 +17490,7 @@ public final class PrescriptionOuterClass {
       "ate_time\030\004 \001(\t\"\222\002\n\034PrescriptionBasicAndD" +
       "rugInfo\022\n\n\002id\030\n \001(\003\022\031\n\021medical_record_id" +
       "\030\001 \001(\003\022\031\n\021prescription_name\030\002 \001(\t\022\026\n\016mac" +
-      "hining_type\030\004 \001(\003\022\024\n\014dosage_total\030\005 \001(\003\022" +
+      "hining_type\030\004 \001(\t\022\024\n\014dosage_total\030\005 \001(\003\022" +
       "\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily_frequency" +
       "\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\027\n\017prescription_no\030" +
       "\013 \001(\t\022,\n\005drugs\030\t \003(\0132\035.apollo.prescripti" +
@@ -16953,8 +17498,8 @@ public final class PrescriptionOuterClass {
       "prescription_id\030\010 \001(\003\022\023\n\013his_drug_id\030\002 \001" +
       "(\t\022\025\n\rhis_drug_name\030\003 \001(\t\022\026\n\016center_drug" +
       "_id\030\006 \001(\t\022\030\n\020center_drug_name\030\007 \001(\t\022\014\n\004u" +
-      "nit\030\004 \001(\t\022\020\n\010quantity\030\005 \001(\002\022\026\n\016machining" +
-      "_type\030\t \001(\003\"3\n\026GetPrescriptionRequest\022\031\n" +
+      "nit\030\004 \001(\t\022\020\n\010quantity\030\005 \001(\003\022\026\n\016machining" +
+      "_type\030\t \001(\t\"3\n\026GetPrescriptionRequest\022\031\n" +
       "\021medical_record_id\030\001 \001(\003\"v\n\027GetPrescript" +
       "ionResponse\022\031\n\021medical_record_id\030\001 \001(\003\022@" +
       "\n\005items\030\002 \003(\01321.apollo.prescription.Pres" +
@@ -16964,19 +17509,19 @@ public final class PrescriptionOuterClass {
       "drug_name\030\002 \001(\t\022\023\n\013his_drug_id\030\003 \001(\t\022\025\n\r" +
       "his_drug_name\030\004 \001(\t\"\361\001\n\014Prescription\022\n\n\002" +
       "id\030\001 \001(\003\022\031\n\021medical_record_id\030\002 \001(\003\022\014\n\004n" +
-      "ame\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\003\022\024\n\014dos" +
+      "ame\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\t\022\024\n\014dos" +
       "age_total\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n" +
       "\017daily_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\023\n\013" +
       "create_time\030\t \001(\t\022\023\n\013update_time\030\n \001(\t\022\027" +
       "\n\017prescription_no\030\013 \001(\t\"\325\001\n\023Prescription" +
       "Collect\022\n\n\002id\030\001 \001(\003\022\021\n\tdoctor_id\030\002 \001(\t\022\014" +
-      "\n\004name\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\003\022\024\n\014" +
+      "\n\004name\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\t\022\024\n\014" +
       "dosage_total\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003" +
       "\022\027\n\017daily_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022" +
       "\021\n\tdrug_info\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\"" +
       "\326\001\n\032CollectPrescriptionRequest\022\021\n\tdoctor" +
       "_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\026\n\016machining_typ" +
-      "e\030\003 \001(\003\022\024\n\014dosage_total\030\004 \001(\003\022\024\n\014daily_d" +
+      "e\030\003 \001(\t\022\024\n\014dosage_total\030\004 \001(\003\022\024\n\014daily_d" +
       "osage\030\005 \001(\003\022\027\n\017daily_frequency\030\006 \001(\003\022\014\n\004" +
       "desc\030\007 \001(\t\022,\n\005drugs\030\010 \003(\0132\035.apollo.presc" +
       "ription.DrugInfo\"4\n\037GetCollectedPrescrip" +
@@ -16985,7 +17530,7 @@ public final class PrescriptionOuterClass {
       "\0132..apollo.prescription.CollectedPrescri" +
       "ptionInfo\"\352\001\n\031CollectedPrescriptionInfo\022" +
       "\021\n\tdoctor_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\026\n\016mach" +
-      "ining_type\030\003 \001(\003\022\024\n\014dosage_total\030\004 \001(\003\022\024" +
+      "ining_type\030\003 \001(\t\022\024\n\014dosage_total\030\004 \001(\003\022\024" +
       "\n\014daily_dosage\030\005 \001(\003\022\027\n\017daily_frequency\030" +
       "\006 \001(\003\022\014\n\004desc\030\007 \001(\t\022,\n\005drugs\030\010 \003(\0132\035.apo" +
       "llo.prescription.DrugInfo\022\023\n\013create_time" +
