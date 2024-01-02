@@ -1,4 +1,4 @@
-package hera.device.hera;
+package hera.equipment;
 
 import static io.grpc.MethodDescriptor.generateFullMethodName;
 
@@ -9,13 +9,13 @@ import static io.grpc.MethodDescriptor.generateFullMethodName;
  */
 @javax.annotation.Generated(
     value = "by gRPC proto compiler (version 1.50.1)",
-    comments = "Source: hera/device/device.proto")
+    comments = "Source: hera/equipment/equipment.proto")
 @io.grpc.stub.annotations.GrpcGenerated
 public final class DeviceServiceGrpc {
 
   private DeviceServiceGrpc() {}
 
-  public static final String SERVICE_NAME = "hera.hera_device.DeviceService";
+  public static final String SERVICE_NAME = "hera.equipment.DeviceService";
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<device.Device.CreateDeviceRequest,
@@ -339,7 +339,7 @@ public final class DeviceServiceGrpc {
 
     @java.lang.Override
     public com.google.protobuf.Descriptors.FileDescriptor getFileDescriptor() {
-      return hera.device.hera.Device.getDescriptor();
+      return hera.equipment.EquipmentOuterClass.getDescriptor();
     }
 
     @java.lang.Override
