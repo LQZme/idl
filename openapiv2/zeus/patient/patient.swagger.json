@@ -632,6 +632,14 @@
         "outpatientNo": {
           "type": "string",
           "title": "门诊流水号"
+        },
+        "giveMode": {
+          "type": "string",
+          "title": "给药方式"
+        },
+        "storeHouseId": {
+          "type": "string",
+          "title": "药房id"
         }
       }
     },
