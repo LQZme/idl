@@ -144,6 +144,8 @@ message TTreatmentRecord {
   string allergicContent = 46;
   //今后治疗方案
   string futureTreatmentOptions = 47;
+  //科室id
+  string medicalDepartmentId = 48 ;
 }
 
 

@@ -121,6 +121,10 @@ message TMedicalRecordOutpatientChinesePrescription {
   string updateTime = 40;
   //门诊流水号
   string outpatientNo = 41;
+  //给药方式
+  string giveMode = 42;
+  //药房id
+  string storeHouseId = 43;
 }
 
 
@@ -214,6 +218,10 @@ message CreateTMedicalRecordOutpatientChinesePrescriptionRequest {
   string tmcDecoctionPrescription = 37;
   //门诊流水号
   string outpatientNo = 38;
+  //给药方式
+  string giveMode = 39;
+  //药房id
+  string storeHouseId = 40;
 }
 
 message CreateTMedicalRecordOutpatientChinesePrescriptionResponse {
@@ -306,6 +314,10 @@ message UpdateTMedicalRecordOutpatientChinesePrescriptionRequest {
   string tmcDecoctionPrescription = 38;
   //门诊流水号
   string outpatientNo = 39;
+  //给药方式
+  string giveMode = 40;
+  //药房id
+  string storeHouseId = 41;
 }
 
 message UpdateTMedicalRecordOutpatientChinesePrescriptionResponse {
