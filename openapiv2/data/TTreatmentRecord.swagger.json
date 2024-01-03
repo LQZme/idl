@@ -405,6 +405,12 @@
         "medicalDepartmentId": {
           "type": "string",
           "title": "科室id"
+        },
+        "medicalOrganizationCode": {
+          "type": "string"
+        },
+        "medicalOrganizationName": {
+          "type": "string"
         }
       }
     },
