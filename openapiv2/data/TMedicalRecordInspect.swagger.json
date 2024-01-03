@@ -429,6 +429,9 @@
         "outpatientNo": {
           "type": "string",
           "title": "门诊流水号"
+        },
+        "medicalOrganizationName": {
+          "type": "string"
         }
       }
     },
@@ -1080,6 +1083,9 @@
         "outpatientNo": {
           "type": "string",
           "title": "门诊流水号"
+        },
+        "medicalOrganizationName": {
+          "type": "string"
         }
       }
     },

@@ -146,6 +146,10 @@ message TTreatmentRecord {
   string futureTreatmentOptions = 47;
   //科室id
   string medicalDepartmentId = 48 ;
+
+  string medicalOrganizationCode = 49 ;
+
+  string medicalOrganizationName = 50 ;
 }
 
 
