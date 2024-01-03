@@ -336,6 +336,8 @@ message CreateTMedicalRecordInspectRequest {
   string objective = 67;
   //门诊流水号
   string outpatientNo = 68;
+
+  string medicalOrganizationName = 69;
 }
 
 message CreateTMedicalRecordInspectResponse {
@@ -483,6 +485,8 @@ message UpdateTMedicalRecordInspectRequest {
   string objective = 68;
   //门诊流水号
   string outpatientNo = 69;
+
+  string medicalOrganizationName= 70;
 }
 
 message UpdateTMedicalRecordInspectResponse {
