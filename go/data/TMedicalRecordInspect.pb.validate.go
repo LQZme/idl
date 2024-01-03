@@ -778,6 +778,8 @@ func (m *CreateTMedicalRecordInspectRequest) validate(all bool) error {
 
 	// no validation rules for OutpatientNo
 
+	// no validation rules for MedicalOrganizationName
+
 	if len(errors) > 0 {
 		return CreateTMedicalRecordInspectRequestMultiError(errors)
 	}
@@ -1127,6 +1129,8 @@ func (m *UpdateTMedicalRecordInspectRequest) validate(all bool) error {
 	// no validation rules for Objective
 
 	// no validation rules for OutpatientNo
+
+	// no validation rules for MedicalOrganizationName
 
 	if len(errors) > 0 {
 		return UpdateTMedicalRecordInspectRequestMultiError(errors)
