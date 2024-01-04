@@ -16267,9 +16267,8 @@
 					"type": "string"
 				},
 				"medicalDepartmentId": {
-					"format": "int32",
 					"title": "科室id",
-					"type": "integer"
+					"type": "string"
 				},
 				"medicalDepartmentName": {
 					"title": "科室名称",

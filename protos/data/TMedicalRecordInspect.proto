@@ -77,7 +77,7 @@ message TMedicalRecordInspect {
   //科室名称
   string medicalDepartmentName = 13;
   //科室id
-  int32 medicalDepartmentId = 14;
+  string medicalDepartmentId = 14;
   //病区名称
   string hospitalAreaName = 15;
   //病房号
@@ -225,7 +225,7 @@ message CreateTMedicalRecordInspectRequest {
   //科室名称
   string medicalDepartmentName = 12;
   //科室id
-  int32 medicalDepartmentId = 13;
+  string medicalDepartmentId = 13;
   //病区名称
   string hospitalAreaName = 14;
   //病房号
@@ -374,7 +374,7 @@ message UpdateTMedicalRecordInspectRequest {
   //科室名称
   string medicalDepartmentName = 13;
   //科室id
-  int32 medicalDepartmentId = 14;
+  string medicalDepartmentId = 14;
   //病区名称
   string hospitalAreaName = 15;
   //病房号

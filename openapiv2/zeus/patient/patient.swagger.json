@@ -222,8 +222,7 @@
           "title": "科室名称"
         },
         "medicalDepartmentId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "科室id"
         },
         "hospitalAreaName": {
