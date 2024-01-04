@@ -16162,9 +16162,8 @@
 					"type": "string"
 				},
 				"electronicNumber": {
-					"format": "int32",
 					"title": "电子申请单编号",
-					"type": "integer"
+					"type": "string"
 				},
 				"examineDoctorName": {
 					"title": "审核医师签名",

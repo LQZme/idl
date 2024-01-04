@@ -85,7 +85,7 @@ message TMedicalRecordInspect {
   //病床号
   int32 bedNumber = 17;
   //电子申请单编号
-  int32 electronicNumber = 18;
+  string electronicNumber = 18;
   //检查申请机构名称
   string inspectInstitutionName = 19;
   //检查申请科室
@@ -233,7 +233,7 @@ message CreateTMedicalRecordInspectRequest {
   //病床号
   int32 bedNumber = 16;
   //电子申请单编号
-  int32 electronicNumber = 17;
+  string electronicNumber = 17;
   //检查申请机构名称
   string inspectInstitutionName = 18;
   //检查申请科室
@@ -382,7 +382,7 @@ message UpdateTMedicalRecordInspectRequest {
   //病床号
   int32 bedNumber = 17;
   //电子申请单编号
-  int32 electronicNumber = 18;
+  string electronicNumber = 18;
   //检查申请机构名称
   string inspectInstitutionName = 19;
   //检查申请科室

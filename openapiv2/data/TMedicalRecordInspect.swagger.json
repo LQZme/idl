@@ -217,8 +217,7 @@
           "title": "病床号"
         },
         "electronicNumber": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "电子申请单编号"
         },
         "inspectInstitutionName": {
@@ -572,8 +571,7 @@
           "title": "病床号"
         },
         "electronicNumber": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "电子申请单编号"
         },
         "inspectInstitutionName": {
@@ -869,8 +867,7 @@
           "title": "病床号"
         },
         "electronicNumber": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "电子申请单编号"
         },
         "inspectInstitutionName": {
