@@ -1415,10 +1415,20 @@ public final class MedicalRecordInspect {
      *科室id
      * </pre>
      *
-     * <code>int32 medicalDepartmentId = 14;</code>
+     * <code>string medicalDepartmentId = 14;</code>
      * @return The medicalDepartmentId.
      */
-    int getMedicalDepartmentId();
+    java.lang.String getMedicalDepartmentId();
+    /**
+     * <pre>
+     *科室id
+     * </pre>
+     *
+     * <code>string medicalDepartmentId = 14;</code>
+     * @return The bytes for medicalDepartmentId.
+     */
+    com.google.protobuf.ByteString
+        getMedicalDepartmentIdBytes();
 
     /**
      * <pre>
@@ -2524,6 +2534,7 @@ public final class MedicalRecordInspect {
       ageMonth_ = "";
       phone_ = "";
       medicalDepartmentName_ = "";
+      medicalDepartmentId_ = "";
       hospitalAreaName_ = "";
       wardNumber_ = "";
       inspectInstitutionName_ = "";
@@ -3145,18 +3156,50 @@ public final class MedicalRecordInspect {
     }
 
     public static final int MEDICALDEPARTMENTID_FIELD_NUMBER = 14;
-    private int medicalDepartmentId_ = 0;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object medicalDepartmentId_ = "";
     /**
      * <pre>
      *科室id
      * </pre>
      *
-     * <code>int32 medicalDepartmentId = 14;</code>
+     * <code>string medicalDepartmentId = 14;</code>
      * @return The medicalDepartmentId.
      */
     @java.lang.Override
-    public int getMedicalDepartmentId() {
-      return medicalDepartmentId_;
+    public java.lang.String getMedicalDepartmentId() {
+      java.lang.Object ref = medicalDepartmentId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        medicalDepartmentId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *科室id
+     * </pre>
+     *
+     * <code>string medicalDepartmentId = 14;</code>
+     * @return The bytes for medicalDepartmentId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMedicalDepartmentIdBytes() {
+      java.lang.Object ref = medicalDepartmentId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        medicalDepartmentId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int HOSPITALAREANAME_FIELD_NUMBER = 15;
@@ -5699,8 +5742,8 @@ public final class MedicalRecordInspect {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalDepartmentName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 13, medicalDepartmentName_);
       }
-      if (medicalDepartmentId_ != 0) {
-        output.writeInt32(14, medicalDepartmentId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalDepartmentId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, medicalDepartmentId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalAreaName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 15, hospitalAreaName_);
@@ -5923,9 +5966,8 @@ public final class MedicalRecordInspect {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalDepartmentName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, medicalDepartmentName_);
       }
-      if (medicalDepartmentId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, medicalDepartmentId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalDepartmentId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, medicalDepartmentId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalAreaName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, hospitalAreaName_);
@@ -6145,8 +6187,8 @@ public final class MedicalRecordInspect {
           .equals(other.getPhone())) return false;
       if (!getMedicalDepartmentName()
           .equals(other.getMedicalDepartmentName())) return false;
-      if (getMedicalDepartmentId()
-          != other.getMedicalDepartmentId()) return false;
+      if (!getMedicalDepartmentId()
+          .equals(other.getMedicalDepartmentId())) return false;
       if (!getHospitalAreaName()
           .equals(other.getHospitalAreaName())) return false;
       if (!getWardNumber()
@@ -6300,7 +6342,7 @@ public final class MedicalRecordInspect {
       hash = (37 * hash) + MEDICALDEPARTMENTNAME_FIELD_NUMBER;
       hash = (53 * hash) + getMedicalDepartmentName().hashCode();
       hash = (37 * hash) + MEDICALDEPARTMENTID_FIELD_NUMBER;
-      hash = (53 * hash) + getMedicalDepartmentId();
+      hash = (53 * hash) + getMedicalDepartmentId().hashCode();
       hash = (37 * hash) + HOSPITALAREANAME_FIELD_NUMBER;
       hash = (53 * hash) + getHospitalAreaName().hashCode();
       hash = (37 * hash) + WARDNUMBER_FIELD_NUMBER;
@@ -6561,7 +6603,7 @@ public final class MedicalRecordInspect {
         ageMonth_ = "";
         phone_ = "";
         medicalDepartmentName_ = "";
-        medicalDepartmentId_ = 0;
+        medicalDepartmentId_ = "";
         hospitalAreaName_ = "";
         wardNumber_ = "";
         bedNumber_ = 0;
@@ -6982,8 +7024,10 @@ public final class MedicalRecordInspect {
           bitField0_ |= 0x00001000;
           onChanged();
         }
-        if (other.getMedicalDepartmentId() != 0) {
-          setMedicalDepartmentId(other.getMedicalDepartmentId());
+        if (!other.getMedicalDepartmentId().isEmpty()) {
+          medicalDepartmentId_ = other.medicalDepartmentId_;
+          bitField0_ |= 0x00002000;
+          onChanged();
         }
         if (!other.getHospitalAreaName().isEmpty()) {
           hospitalAreaName_ = other.hospitalAreaName_;
@@ -7349,11 +7393,11 @@ public final class MedicalRecordInspect {
                 bitField0_ |= 0x00001000;
                 break;
               } // case 106
-              case 112: {
-                medicalDepartmentId_ = input.readInt32();
+              case 114: {
+                medicalDepartmentId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00002000;
                 break;
-              } // case 112
+              } // case 114
               case 122: {
                 hospitalAreaName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00004000;
@@ -8758,30 +8802,60 @@ public final class MedicalRecordInspect {
         return this;
       }
 
-      private int medicalDepartmentId_ ;
+      private java.lang.Object medicalDepartmentId_ = "";
       /**
        * <pre>
        *科室id
        * </pre>
        *
-       * <code>int32 medicalDepartmentId = 14;</code>
+       * <code>string medicalDepartmentId = 14;</code>
        * @return The medicalDepartmentId.
        */
-      @java.lang.Override
-      public int getMedicalDepartmentId() {
-        return medicalDepartmentId_;
+      public java.lang.String getMedicalDepartmentId() {
+        java.lang.Object ref = medicalDepartmentId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          medicalDepartmentId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        *科室id
        * </pre>
        *
-       * <code>int32 medicalDepartmentId = 14;</code>
+       * <code>string medicalDepartmentId = 14;</code>
+       * @return The bytes for medicalDepartmentId.
+       */
+      public com.google.protobuf.ByteString
+          getMedicalDepartmentIdBytes() {
+        java.lang.Object ref = medicalDepartmentId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          medicalDepartmentId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
+       * <code>string medicalDepartmentId = 14;</code>
        * @param value The medicalDepartmentId to set.
        * @return This builder for chaining.
        */
-      public Builder setMedicalDepartmentId(int value) {
-
+      public Builder setMedicalDepartmentId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         medicalDepartmentId_ = value;
         bitField0_ |= 0x00002000;
         onChanged();
@@ -8792,12 +8866,30 @@ public final class MedicalRecordInspect {
        *科室id
        * </pre>
        *
-       * <code>int32 medicalDepartmentId = 14;</code>
+       * <code>string medicalDepartmentId = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearMedicalDepartmentId() {
+        medicalDepartmentId_ = getDefaultInstance().getMedicalDepartmentId();
         bitField0_ = (bitField0_ & ~0x00002000);
-        medicalDepartmentId_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
+       * <code>string medicalDepartmentId = 14;</code>
+       * @param value The bytes for medicalDepartmentId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalDepartmentIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        medicalDepartmentId_ = value;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -14537,10 +14629,20 @@ public final class MedicalRecordInspect {
      *科室id
      * </pre>
      *
-     * <code>int32 medicalDepartmentId = 13;</code>
+     * <code>string medicalDepartmentId = 13;</code>
      * @return The medicalDepartmentId.
      */
-    int getMedicalDepartmentId();
+    java.lang.String getMedicalDepartmentId();
+    /**
+     * <pre>
+     *科室id
+     * </pre>
+     *
+     * <code>string medicalDepartmentId = 13;</code>
+     * @return The bytes for medicalDepartmentId.
+     */
+    com.google.protobuf.ByteString
+        getMedicalDepartmentIdBytes();
 
     /**
      * <pre>
@@ -15618,6 +15720,7 @@ public final class MedicalRecordInspect {
       ageMonth_ = "";
       phone_ = "";
       medicalDepartmentName_ = "";
+      medicalDepartmentId_ = "";
       hospitalAreaName_ = "";
       wardNumber_ = "";
       inspectInstitutionName_ = "";
@@ -16223,18 +16326,50 @@ public final class MedicalRecordInspect {
     }
 
     public static final int MEDICALDEPARTMENTID_FIELD_NUMBER = 13;
-    private int medicalDepartmentId_ = 0;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object medicalDepartmentId_ = "";
     /**
      * <pre>
      *科室id
      * </pre>
      *
-     * <code>int32 medicalDepartmentId = 13;</code>
+     * <code>string medicalDepartmentId = 13;</code>
      * @return The medicalDepartmentId.
      */
     @java.lang.Override
-    public int getMedicalDepartmentId() {
-      return medicalDepartmentId_;
+    public java.lang.String getMedicalDepartmentId() {
+      java.lang.Object ref = medicalDepartmentId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        medicalDepartmentId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *科室id
+     * </pre>
+     *
+     * <code>string medicalDepartmentId = 13;</code>
+     * @return The bytes for medicalDepartmentId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMedicalDepartmentIdBytes() {
+      java.lang.Object ref = medicalDepartmentId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        medicalDepartmentId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int HOSPITALAREANAME_FIELD_NUMBER = 14;
@@ -18719,8 +18854,8 @@ public final class MedicalRecordInspect {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalDepartmentName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 12, medicalDepartmentName_);
       }
-      if (medicalDepartmentId_ != 0) {
-        output.writeInt32(13, medicalDepartmentId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalDepartmentId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, medicalDepartmentId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalAreaName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 14, hospitalAreaName_);
@@ -18936,9 +19071,8 @@ public final class MedicalRecordInspect {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalDepartmentName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, medicalDepartmentName_);
       }
-      if (medicalDepartmentId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(13, medicalDepartmentId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalDepartmentId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, medicalDepartmentId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalAreaName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, hospitalAreaName_);
@@ -19153,8 +19287,8 @@ public final class MedicalRecordInspect {
           .equals(other.getPhone())) return false;
       if (!getMedicalDepartmentName()
           .equals(other.getMedicalDepartmentName())) return false;
-      if (getMedicalDepartmentId()
-          != other.getMedicalDepartmentId()) return false;
+      if (!getMedicalDepartmentId()
+          .equals(other.getMedicalDepartmentId())) return false;
       if (!getHospitalAreaName()
           .equals(other.getHospitalAreaName())) return false;
       if (!getWardNumber()
@@ -19303,7 +19437,7 @@ public final class MedicalRecordInspect {
       hash = (37 * hash) + MEDICALDEPARTMENTNAME_FIELD_NUMBER;
       hash = (53 * hash) + getMedicalDepartmentName().hashCode();
       hash = (37 * hash) + MEDICALDEPARTMENTID_FIELD_NUMBER;
-      hash = (53 * hash) + getMedicalDepartmentId();
+      hash = (53 * hash) + getMedicalDepartmentId().hashCode();
       hash = (37 * hash) + HOSPITALAREANAME_FIELD_NUMBER;
       hash = (53 * hash) + getHospitalAreaName().hashCode();
       hash = (37 * hash) + WARDNUMBER_FIELD_NUMBER;
@@ -19561,7 +19695,7 @@ public final class MedicalRecordInspect {
         ageMonth_ = "";
         phone_ = "";
         medicalDepartmentName_ = "";
-        medicalDepartmentId_ = 0;
+        medicalDepartmentId_ = "";
         hospitalAreaName_ = "";
         wardNumber_ = "";
         bedNumber_ = 0;
@@ -19972,8 +20106,10 @@ public final class MedicalRecordInspect {
           bitField0_ |= 0x00000800;
           onChanged();
         }
-        if (other.getMedicalDepartmentId() != 0) {
-          setMedicalDepartmentId(other.getMedicalDepartmentId());
+        if (!other.getMedicalDepartmentId().isEmpty()) {
+          medicalDepartmentId_ = other.medicalDepartmentId_;
+          bitField0_ |= 0x00001000;
+          onChanged();
         }
         if (!other.getHospitalAreaName().isEmpty()) {
           hospitalAreaName_ = other.hospitalAreaName_;
@@ -20329,11 +20465,11 @@ public final class MedicalRecordInspect {
                 bitField0_ |= 0x00000800;
                 break;
               } // case 98
-              case 104: {
-                medicalDepartmentId_ = input.readInt32();
+              case 106: {
+                medicalDepartmentId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00001000;
                 break;
-              } // case 104
+              } // case 106
               case 114: {
                 hospitalAreaName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00002000;
@@ -21689,30 +21825,60 @@ public final class MedicalRecordInspect {
         return this;
       }
 
-      private int medicalDepartmentId_ ;
+      private java.lang.Object medicalDepartmentId_ = "";
       /**
        * <pre>
        *科室id
        * </pre>
        *
-       * <code>int32 medicalDepartmentId = 13;</code>
+       * <code>string medicalDepartmentId = 13;</code>
        * @return The medicalDepartmentId.
        */
-      @java.lang.Override
-      public int getMedicalDepartmentId() {
-        return medicalDepartmentId_;
+      public java.lang.String getMedicalDepartmentId() {
+        java.lang.Object ref = medicalDepartmentId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          medicalDepartmentId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        *科室id
        * </pre>
        *
-       * <code>int32 medicalDepartmentId = 13;</code>
+       * <code>string medicalDepartmentId = 13;</code>
+       * @return The bytes for medicalDepartmentId.
+       */
+      public com.google.protobuf.ByteString
+          getMedicalDepartmentIdBytes() {
+        java.lang.Object ref = medicalDepartmentId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          medicalDepartmentId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
+       * <code>string medicalDepartmentId = 13;</code>
        * @param value The medicalDepartmentId to set.
        * @return This builder for chaining.
        */
-      public Builder setMedicalDepartmentId(int value) {
-
+      public Builder setMedicalDepartmentId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         medicalDepartmentId_ = value;
         bitField0_ |= 0x00001000;
         onChanged();
@@ -21723,12 +21889,30 @@ public final class MedicalRecordInspect {
        *科室id
        * </pre>
        *
-       * <code>int32 medicalDepartmentId = 13;</code>
+       * <code>string medicalDepartmentId = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearMedicalDepartmentId() {
+        medicalDepartmentId_ = getDefaultInstance().getMedicalDepartmentId();
         bitField0_ = (bitField0_ & ~0x00001000);
-        medicalDepartmentId_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
+       * <code>string medicalDepartmentId = 13;</code>
+       * @param value The bytes for medicalDepartmentId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalDepartmentIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        medicalDepartmentId_ = value;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -27385,10 +27569,20 @@ public final class MedicalRecordInspect {
      *科室id
      * </pre>
      *
-     * <code>int32 medicalDepartmentId = 14;</code>
+     * <code>string medicalDepartmentId = 14;</code>
      * @return The medicalDepartmentId.
      */
-    int getMedicalDepartmentId();
+    java.lang.String getMedicalDepartmentId();
+    /**
+     * <pre>
+     *科室id
+     * </pre>
+     *
+     * <code>string medicalDepartmentId = 14;</code>
+     * @return The bytes for medicalDepartmentId.
+     */
+    com.google.protobuf.ByteString
+        getMedicalDepartmentIdBytes();
 
     /**
      * <pre>
@@ -28466,6 +28660,7 @@ public final class MedicalRecordInspect {
       ageMonth_ = "";
       phone_ = "";
       medicalDepartmentName_ = "";
+      medicalDepartmentId_ = "";
       hospitalAreaName_ = "";
       wardNumber_ = "";
       inspectInstitutionName_ = "";
@@ -29086,18 +29281,50 @@ public final class MedicalRecordInspect {
     }
 
     public static final int MEDICALDEPARTMENTID_FIELD_NUMBER = 14;
-    private int medicalDepartmentId_ = 0;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object medicalDepartmentId_ = "";
     /**
      * <pre>
      *科室id
      * </pre>
      *
-     * <code>int32 medicalDepartmentId = 14;</code>
+     * <code>string medicalDepartmentId = 14;</code>
      * @return The medicalDepartmentId.
      */
     @java.lang.Override
-    public int getMedicalDepartmentId() {
-      return medicalDepartmentId_;
+    public java.lang.String getMedicalDepartmentId() {
+      java.lang.Object ref = medicalDepartmentId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        medicalDepartmentId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *科室id
+     * </pre>
+     *
+     * <code>string medicalDepartmentId = 14;</code>
+     * @return The bytes for medicalDepartmentId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMedicalDepartmentIdBytes() {
+      java.lang.Object ref = medicalDepartmentId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        medicalDepartmentId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int HOSPITALAREANAME_FIELD_NUMBER = 15;
@@ -31585,8 +31812,8 @@ public final class MedicalRecordInspect {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalDepartmentName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 13, medicalDepartmentName_);
       }
-      if (medicalDepartmentId_ != 0) {
-        output.writeInt32(14, medicalDepartmentId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalDepartmentId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, medicalDepartmentId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalAreaName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 15, hospitalAreaName_);
@@ -31806,9 +32033,8 @@ public final class MedicalRecordInspect {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalDepartmentName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, medicalDepartmentName_);
       }
-      if (medicalDepartmentId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, medicalDepartmentId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalDepartmentId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, medicalDepartmentId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalAreaName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, hospitalAreaName_);
@@ -32025,8 +32251,8 @@ public final class MedicalRecordInspect {
           .equals(other.getPhone())) return false;
       if (!getMedicalDepartmentName()
           .equals(other.getMedicalDepartmentName())) return false;
-      if (getMedicalDepartmentId()
-          != other.getMedicalDepartmentId()) return false;
+      if (!getMedicalDepartmentId()
+          .equals(other.getMedicalDepartmentId())) return false;
       if (!getHospitalAreaName()
           .equals(other.getHospitalAreaName())) return false;
       if (!getWardNumber()
@@ -32178,7 +32404,7 @@ public final class MedicalRecordInspect {
       hash = (37 * hash) + MEDICALDEPARTMENTNAME_FIELD_NUMBER;
       hash = (53 * hash) + getMedicalDepartmentName().hashCode();
       hash = (37 * hash) + MEDICALDEPARTMENTID_FIELD_NUMBER;
-      hash = (53 * hash) + getMedicalDepartmentId();
+      hash = (53 * hash) + getMedicalDepartmentId().hashCode();
       hash = (37 * hash) + HOSPITALAREANAME_FIELD_NUMBER;
       hash = (53 * hash) + getHospitalAreaName().hashCode();
       hash = (37 * hash) + WARDNUMBER_FIELD_NUMBER;
@@ -32437,7 +32663,7 @@ public final class MedicalRecordInspect {
         ageMonth_ = "";
         phone_ = "";
         medicalDepartmentName_ = "";
-        medicalDepartmentId_ = 0;
+        medicalDepartmentId_ = "";
         hospitalAreaName_ = "";
         wardNumber_ = "";
         bedNumber_ = 0;
@@ -32854,8 +33080,10 @@ public final class MedicalRecordInspect {
           bitField0_ |= 0x00001000;
           onChanged();
         }
-        if (other.getMedicalDepartmentId() != 0) {
-          setMedicalDepartmentId(other.getMedicalDepartmentId());
+        if (!other.getMedicalDepartmentId().isEmpty()) {
+          medicalDepartmentId_ = other.medicalDepartmentId_;
+          bitField0_ |= 0x00002000;
+          onChanged();
         }
         if (!other.getHospitalAreaName().isEmpty()) {
           hospitalAreaName_ = other.hospitalAreaName_;
@@ -33216,11 +33444,11 @@ public final class MedicalRecordInspect {
                 bitField0_ |= 0x00001000;
                 break;
               } // case 106
-              case 112: {
-                medicalDepartmentId_ = input.readInt32();
+              case 114: {
+                medicalDepartmentId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00002000;
                 break;
-              } // case 112
+              } // case 114
               case 122: {
                 hospitalAreaName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00004000;
@@ -34620,30 +34848,60 @@ public final class MedicalRecordInspect {
         return this;
       }
 
-      private int medicalDepartmentId_ ;
+      private java.lang.Object medicalDepartmentId_ = "";
       /**
        * <pre>
        *科室id
        * </pre>
        *
-       * <code>int32 medicalDepartmentId = 14;</code>
+       * <code>string medicalDepartmentId = 14;</code>
        * @return The medicalDepartmentId.
        */
-      @java.lang.Override
-      public int getMedicalDepartmentId() {
-        return medicalDepartmentId_;
+      public java.lang.String getMedicalDepartmentId() {
+        java.lang.Object ref = medicalDepartmentId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          medicalDepartmentId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        *科室id
        * </pre>
        *
-       * <code>int32 medicalDepartmentId = 14;</code>
+       * <code>string medicalDepartmentId = 14;</code>
+       * @return The bytes for medicalDepartmentId.
+       */
+      public com.google.protobuf.ByteString
+          getMedicalDepartmentIdBytes() {
+        java.lang.Object ref = medicalDepartmentId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          medicalDepartmentId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
+       * <code>string medicalDepartmentId = 14;</code>
        * @param value The medicalDepartmentId to set.
        * @return This builder for chaining.
        */
-      public Builder setMedicalDepartmentId(int value) {
-
+      public Builder setMedicalDepartmentId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         medicalDepartmentId_ = value;
         bitField0_ |= 0x00002000;
         onChanged();
@@ -34654,12 +34912,30 @@ public final class MedicalRecordInspect {
        *科室id
        * </pre>
        *
-       * <code>int32 medicalDepartmentId = 14;</code>
+       * <code>string medicalDepartmentId = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearMedicalDepartmentId() {
+        medicalDepartmentId_ = getDefaultInstance().getMedicalDepartmentId();
         bitField0_ = (bitField0_ & ~0x00002000);
-        medicalDepartmentId_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *科室id
+       * </pre>
+       *
+       * <code>string medicalDepartmentId = 14;</code>
+       * @param value The bytes for medicalDepartmentId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalDepartmentIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        medicalDepartmentId_ = value;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -42522,7 +42798,7 @@ public final class MedicalRecordInspect {
       "tType\030\007 \001(\t\022\023\n\013patientName\030\010 \001(\t\022\013\n\003sex\030" +
       "\t \001(\t\022\017\n\007ageYear\030\n \001(\t\022\020\n\010ageMonth\030\013 \001(\t" +
       "\022\r\n\005phone\030\014 \001(\t\022\035\n\025medicalDepartmentName" +
-      "\030\r \001(\t\022\033\n\023medicalDepartmentId\030\016 \001(\005\022\030\n\020h" +
+      "\030\r \001(\t\022\033\n\023medicalDepartmentId\030\016 \001(\t\022\030\n\020h" +
       "ospitalAreaName\030\017 \001(\t\022\022\n\nwardNumber\030\020 \001(" +
       "\t\022\021\n\tbedNumber\030\021 \001(\005\022\030\n\020electronicNumber" +
       "\030\022 \001(\005\022\036\n\026inspectInstitutionName\030\023 \001(\t\022$" +
@@ -42568,7 +42844,7 @@ public final class MedicalRecordInspect {
       "ientType\030\006 \001(\t\022\023\n\013patientName\030\007 \001(\t\022\013\n\003s" +
       "ex\030\010 \001(\t\022\017\n\007ageYear\030\t \001(\t\022\020\n\010ageMonth\030\n " +
       "\001(\t\022\r\n\005phone\030\013 \001(\t\022\035\n\025medicalDepartmentN" +
-      "ame\030\014 \001(\t\022\033\n\023medicalDepartmentId\030\r \001(\005\022\030" +
+      "ame\030\014 \001(\t\022\033\n\023medicalDepartmentId\030\r \001(\t\022\030" +
       "\n\020hospitalAreaName\030\016 \001(\t\022\022\n\nwardNumber\030\017" +
       " \001(\t\022\021\n\tbedNumber\030\020 \001(\005\022\030\n\020electronicNum" +
       "ber\030\021 \001(\005\022\036\n\026inspectInstitutionName\030\022 \001(" +
@@ -42615,7 +42891,7 @@ public final class MedicalRecordInspect {
       "tName\030\010 \001(\t\022\013\n\003sex\030\t \001(\t\022\017\n\007ageYear\030\n \001(" +
       "\t\022\020\n\010ageMonth\030\013 \001(\t\022\r\n\005phone\030\014 \001(\t\022\035\n\025me" +
       "dicalDepartmentName\030\r \001(\t\022\033\n\023medicalDepa" +
-      "rtmentId\030\016 \001(\005\022\030\n\020hospitalAreaName\030\017 \001(\t" +
+      "rtmentId\030\016 \001(\t\022\030\n\020hospitalAreaName\030\017 \001(\t" +
       "\022\022\n\nwardNumber\030\020 \001(\t\022\021\n\tbedNumber\030\021 \001(\005\022" +
       "\030\n\020electronicNumber\030\022 \001(\005\022\036\n\026inspectInst" +
       "itutionName\030\023 \001(\t\022$\n\034inspectMedicalDepar" +
