@@ -22410,9 +22410,8 @@
 					"type": "integer"
 				},
 				"prescription_department_id": {
-					"format": "int32",
 					"title": "处方开立科室id",
-					"type": "integer"
+					"type": "string"
 				},
 				"prescription_department_name": {
 					"title": "处方开立科室名称",
