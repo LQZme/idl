@@ -56,7 +56,7 @@ message TMedicalRecordOutpatientChinesePrescription {
   //处方开立科室名称
   string prescriptionDepartmentName = 8;
   //处方开立科室id
-  int32 prescriptionDepartmentId = 9;
+  string prescriptionDepartmentId = 9;
   //患者姓名
   string patientName = 10;
   //患者id
