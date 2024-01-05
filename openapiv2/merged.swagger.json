@@ -16727,9 +16727,8 @@
 					"type": "integer"
 				},
 				"prescriptionDepartmentId": {
-					"format": "int32",
 					"title": "处方开立科室id",
-					"type": "integer"
+					"type": "string"
 				},
 				"prescriptionDepartmentName": {
 					"title": "处方开立科室名称",

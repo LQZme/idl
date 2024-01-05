@@ -163,10 +163,20 @@ public final class MedicalRecordOutpatientChinesePrescription {
      *处方开立科室id
      * </pre>
      *
-     * <code>int32 prescriptionDepartmentId = 9;</code>
+     * <code>string prescriptionDepartmentId = 9;</code>
      * @return The prescriptionDepartmentId.
      */
-    int getPrescriptionDepartmentId();
+    java.lang.String getPrescriptionDepartmentId();
+    /**
+     * <pre>
+     *处方开立科室id
+     * </pre>
+     *
+     * <code>string prescriptionDepartmentId = 9;</code>
+     * @return The bytes for prescriptionDepartmentId.
+     */
+    com.google.protobuf.ByteString
+        getPrescriptionDepartmentIdBytes();
 
     /**
      * <pre>
@@ -857,6 +867,7 @@ public final class MedicalRecordOutpatientChinesePrescription {
       prescriptionType_ = "";
       prescriptionCreateDate_ = "";
       prescriptionDepartmentName_ = "";
+      prescriptionDepartmentId_ = "";
       patientName_ = "";
       patientId_ = "";
       sex_ = "";
@@ -1225,18 +1236,50 @@ public final class MedicalRecordOutpatientChinesePrescription {
     }
 
     public static final int PRESCRIPTIONDEPARTMENTID_FIELD_NUMBER = 9;
-    private int prescriptionDepartmentId_ = 0;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object prescriptionDepartmentId_ = "";
     /**
      * <pre>
      *处方开立科室id
      * </pre>
      *
-     * <code>int32 prescriptionDepartmentId = 9;</code>
+     * <code>string prescriptionDepartmentId = 9;</code>
      * @return The prescriptionDepartmentId.
      */
     @java.lang.Override
-    public int getPrescriptionDepartmentId() {
-      return prescriptionDepartmentId_;
+    public java.lang.String getPrescriptionDepartmentId() {
+      java.lang.Object ref = prescriptionDepartmentId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        prescriptionDepartmentId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *处方开立科室id
+     * </pre>
+     *
+     * <code>string prescriptionDepartmentId = 9;</code>
+     * @return The bytes for prescriptionDepartmentId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPrescriptionDepartmentIdBytes() {
+      java.lang.Object ref = prescriptionDepartmentId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        prescriptionDepartmentId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int PATIENTNAME_FIELD_NUMBER = 10;
@@ -2843,8 +2886,8 @@ public final class MedicalRecordOutpatientChinesePrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionDepartmentName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, prescriptionDepartmentName_);
       }
-      if (prescriptionDepartmentId_ != 0) {
-        output.writeInt32(9, prescriptionDepartmentId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionDepartmentId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, prescriptionDepartmentId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, patientName_);
@@ -2983,9 +3026,8 @@ public final class MedicalRecordOutpatientChinesePrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionDepartmentName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, prescriptionDepartmentName_);
       }
-      if (prescriptionDepartmentId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(9, prescriptionDepartmentId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionDepartmentId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, prescriptionDepartmentId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, patientName_);
@@ -3121,8 +3163,8 @@ public final class MedicalRecordOutpatientChinesePrescription {
           != other.getPrescriptionDays()) return false;
       if (!getPrescriptionDepartmentName()
           .equals(other.getPrescriptionDepartmentName())) return false;
-      if (getPrescriptionDepartmentId()
-          != other.getPrescriptionDepartmentId()) return false;
+      if (!getPrescriptionDepartmentId()
+          .equals(other.getPrescriptionDepartmentId())) return false;
       if (!getPatientName()
           .equals(other.getPatientName())) return false;
       if (!getPatientId()
@@ -3221,7 +3263,7 @@ public final class MedicalRecordOutpatientChinesePrescription {
       hash = (37 * hash) + PRESCRIPTIONDEPARTMENTNAME_FIELD_NUMBER;
       hash = (53 * hash) + getPrescriptionDepartmentName().hashCode();
       hash = (37 * hash) + PRESCRIPTIONDEPARTMENTID_FIELD_NUMBER;
-      hash = (53 * hash) + getPrescriptionDepartmentId();
+      hash = (53 * hash) + getPrescriptionDepartmentId().hashCode();
       hash = (37 * hash) + PATIENTNAME_FIELD_NUMBER;
       hash = (53 * hash) + getPatientName().hashCode();
       hash = (37 * hash) + PATIENTID_FIELD_NUMBER;
@@ -3431,7 +3473,7 @@ public final class MedicalRecordOutpatientChinesePrescription {
         prescriptionCreateDate_ = "";
         prescriptionDays_ = 0;
         prescriptionDepartmentName_ = "";
-        prescriptionDepartmentId_ = 0;
+        prescriptionDepartmentId_ = "";
         patientName_ = "";
         patientId_ = "";
         sex_ = "";
@@ -3715,8 +3757,10 @@ public final class MedicalRecordOutpatientChinesePrescription {
           bitField0_ |= 0x00000080;
           onChanged();
         }
-        if (other.getPrescriptionDepartmentId() != 0) {
-          setPrescriptionDepartmentId(other.getPrescriptionDepartmentId());
+        if (!other.getPrescriptionDepartmentId().isEmpty()) {
+          prescriptionDepartmentId_ = other.prescriptionDepartmentId_;
+          bitField0_ |= 0x00000100;
+          onChanged();
         }
         if (!other.getPatientName().isEmpty()) {
           patientName_ = other.patientName_;
@@ -3952,11 +3996,11 @@ public final class MedicalRecordOutpatientChinesePrescription {
                 bitField0_ |= 0x00000080;
                 break;
               } // case 66
-              case 72: {
-                prescriptionDepartmentId_ = input.readInt32();
+              case 74: {
+                prescriptionDepartmentId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 72
+              } // case 74
               case 82: {
                 patientName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000200;
@@ -4785,30 +4829,60 @@ public final class MedicalRecordOutpatientChinesePrescription {
         return this;
       }
 
-      private int prescriptionDepartmentId_ ;
+      private java.lang.Object prescriptionDepartmentId_ = "";
       /**
        * <pre>
        *处方开立科室id
        * </pre>
        *
-       * <code>int32 prescriptionDepartmentId = 9;</code>
+       * <code>string prescriptionDepartmentId = 9;</code>
        * @return The prescriptionDepartmentId.
        */
-      @java.lang.Override
-      public int getPrescriptionDepartmentId() {
-        return prescriptionDepartmentId_;
+      public java.lang.String getPrescriptionDepartmentId() {
+        java.lang.Object ref = prescriptionDepartmentId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          prescriptionDepartmentId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        *处方开立科室id
        * </pre>
        *
-       * <code>int32 prescriptionDepartmentId = 9;</code>
+       * <code>string prescriptionDepartmentId = 9;</code>
+       * @return The bytes for prescriptionDepartmentId.
+       */
+      public com.google.protobuf.ByteString
+          getPrescriptionDepartmentIdBytes() {
+        java.lang.Object ref = prescriptionDepartmentId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          prescriptionDepartmentId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *处方开立科室id
+       * </pre>
+       *
+       * <code>string prescriptionDepartmentId = 9;</code>
        * @param value The prescriptionDepartmentId to set.
        * @return This builder for chaining.
        */
-      public Builder setPrescriptionDepartmentId(int value) {
-
+      public Builder setPrescriptionDepartmentId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         prescriptionDepartmentId_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
@@ -4819,12 +4893,30 @@ public final class MedicalRecordOutpatientChinesePrescription {
        *处方开立科室id
        * </pre>
        *
-       * <code>int32 prescriptionDepartmentId = 9;</code>
+       * <code>string prescriptionDepartmentId = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearPrescriptionDepartmentId() {
+        prescriptionDepartmentId_ = getDefaultInstance().getPrescriptionDepartmentId();
         bitField0_ = (bitField0_ & ~0x00000100);
-        prescriptionDepartmentId_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *处方开立科室id
+       * </pre>
+       *
+       * <code>string prescriptionDepartmentId = 9;</code>
+       * @param value The bytes for prescriptionDepartmentId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrescriptionDepartmentIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        prescriptionDepartmentId_ = value;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -28657,7 +28749,7 @@ public final class MedicalRecordOutpatientChinesePrescription {
       "scriptionCreateDate\030\006 \001(\t\022\030\n\020prescriptio" +
       "nDays\030\007 \001(\005\022\"\n\032prescriptionDepartmentNam" +
       "e\030\010 \001(\t\022 \n\030prescriptionDepartmentId\030\t \001(" +
-      "\005\022\023\n\013patientName\030\n \001(\t\022\021\n\tpatientId\030\013 \001(" +
+      "\t\022\023\n\013patientName\030\n \001(\t\022\021\n\tpatientId\030\013 \001(" +
       "\t\022\013\n\003sex\030\014 \001(\t\022\017\n\007ageYear\030\r \001(\t\022\020\n\010ageMo" +
       "nth\030\016 \001(\t\022\034\n\024westernDiseaseCoding\030\017 \001(\t\022" +
       "\026\n\016tmcDiseaseCode\030\020 \001(\t\022\027\n\017tmcSymptomsCo" +
