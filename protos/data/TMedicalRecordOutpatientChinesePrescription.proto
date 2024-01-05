@@ -157,7 +157,7 @@ message CreateTMedicalRecordOutpatientChinesePrescriptionRequest {
   //处方开立科室名称
   string prescriptionDepartmentName = 7;
   //处方开立科室id
-  int32 prescriptionDepartmentId = 8;
+  string prescriptionDepartmentId = 8;
   //患者姓名
   string patientName = 9;
   //患者id
