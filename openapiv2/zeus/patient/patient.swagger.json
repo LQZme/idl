@@ -677,8 +677,7 @@
           "title": "处方开立科室名称"
         },
         "prescription_department_id": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "处方开立科室id"
         },
         "patient_name": {
