@@ -29,6 +29,13 @@ service QiboConsultationService {
       body: "*"
     };
   }
+  // 治疗推荐
+  rpc TreatmentRecommend(ConsultationRequest) returns(TreatmentRecommendResponse) {
+    option (google.api.http) = {
+      post: "/v1/qibo/treatment_recommend"
+      body: "*"
+    };
+  }
 }
 
 message MainSuitRequest{
@@ -51,6 +58,9 @@ message ConsultationRequest{
    int64 sex = 4;//0男1女
    int64 age = 5;
    string content = 6;
+   repeated string tongue = 7;
+   repeated string pulse = 8;
+   bool ai_recommand = 9;
 }
 
 message ConsultationResponse{
@@ -74,21 +84,40 @@ message item {
   repeated item content = 7;
 }
 
+message TreatmentRecommendResponse {
+  repeated Recommend similar_medical_recommend = 1;
+  repeated Recommend ai_recommend = 2;
+  repeated string summary = 3;
+  repeated Recommend teaching_material = 4;
+}
+
+message Recommend {
+  string medical_records = 1; // 医案原文
+  repeated DiagnosisItem symptom = 2; // 证型
+  repeated DiagnosisItem chinese_disease_name = 3; // 中医病名
+  repeated DiagnosisItem western_disease_name = 4; // 西医病名
+  repeated string treatment = 5; // 治法治则
+  repeated string report = 6; // 报告
+  repeated string provenance = 7; // 医案出处
+  repeated string doctor_advice = 8; // 医嘱
+  repeated string chinese_patent_medicine = 9; // 中成药
+  repeated string external_treatment = 10; // 外治方案
+  repeated string diet_therapy = 11; // 食疗方案
+  repeated DiagnosisItem prescription_info = 12; // 处方信息
+  float score = 13; // 分数
+  repeated string main_suit = 14; // 主诉
+  repeated string disease_symptom = 15; // 症状
+  repeated string coated_tongue = 16; // 舌苔
+  repeated string tongue_quality = 17; // 舌质
+  repeated string pulse_pattern = 18; // 脉象
+}
+
 message DiagnosisItem {
   string id = 1; // 编码
   string name = 2; // 名称
   float value = 3; // 药品数值
   string units = 4; // 单位
-}
-
-message DiagnosisResponseItem {
-  string medical_record = 1; // 医案原文
-  string usage = 2; // 使用方法
-  repeated DiagnosisItem symptom = 3; // 症型
-  repeated DiagnosisItem prescription = 4; // 方药
-  repeated DiagnosisItem disease_name = 5; // 西医病名
-}
-
-message DiagnosisResponse {
-  repeated DiagnosisResponseItem items = 1;
+  repeated string usage = 5;
+  repeated DiagnosisItem data = 6;
+  repeated DiagnosisItem decocting_method = 7;
 }
