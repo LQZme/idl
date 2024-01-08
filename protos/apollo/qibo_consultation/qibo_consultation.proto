@@ -60,7 +60,7 @@ message ConsultationRequest{
    string content = 6;
    repeated string tongue = 7;
    repeated string pulse = 8;
-   bool ai_recommand = 9;
+   bool ai_recommend = 9;
 }
 
 message ConsultationResponse{
