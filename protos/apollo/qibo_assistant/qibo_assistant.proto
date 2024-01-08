@@ -21,6 +21,7 @@ message QuestionInfo {
   string content = 2; // 内容
   string doctor = 3; // 医生
   string patient_id = 4; // 患者id
+  string size = 5; // 患者id
 }
 
 message AssistantLog {
@@ -44,12 +45,13 @@ message Qa {
 
 message Question {
   string type = 1; // 类型
-  string from_content = 2; // 提问内容
-  string to_content = 3; // 回答内容
+  string content = 2; // 内容
   string doctor = 4; // 医生
   string patient_id = 5; // 患者id
   string message_id = 6; //回话id
   string function = 7;  //引用模型
   string create_time = 8; //创建时间
+  string role = 3;      //消息类型 user 问 ai答
+  string response = 9;      //算法返回原始数据
 }
 
