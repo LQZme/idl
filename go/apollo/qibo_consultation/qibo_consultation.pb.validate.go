@@ -504,7 +504,7 @@ func (m *ConsultationRequest) validate(all bool) error {
 
 	// no validation rules for Content
 
-	// no validation rules for AiRecommand
+	// no validation rules for AiRecommend
 
 	if len(errors) > 0 {
 		return ConsultationRequestMultiError(errors)

@@ -2351,10 +2351,10 @@ public final class QiboConsultationClass {
         getPulseBytes(int index);
 
     /**
-     * <code>bool ai_recommand = 9;</code>
-     * @return The aiRecommand.
+     * <code>bool ai_recommend = 9;</code>
+     * @return The aiRecommend.
      */
-    boolean getAiRecommand();
+    boolean getAiRecommend();
   }
   /**
    * Protobuf type {@code apollo.qibo_consultation.ConsultationRequest}
@@ -2701,15 +2701,15 @@ public final class QiboConsultationClass {
       return pulse_.getByteString(index);
     }
 
-    public static final int AI_RECOMMAND_FIELD_NUMBER = 9;
-    private boolean aiRecommand_ = false;
+    public static final int AI_RECOMMEND_FIELD_NUMBER = 9;
+    private boolean aiRecommend_ = false;
     /**
-     * <code>bool ai_recommand = 9;</code>
-     * @return The aiRecommand.
+     * <code>bool ai_recommend = 9;</code>
+     * @return The aiRecommend.
      */
     @java.lang.Override
-    public boolean getAiRecommand() {
-      return aiRecommand_;
+    public boolean getAiRecommend() {
+      return aiRecommend_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -2750,8 +2750,8 @@ public final class QiboConsultationClass {
       for (int i = 0; i < pulse_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, pulse_.getRaw(i));
       }
-      if (aiRecommand_ != false) {
-        output.writeBool(9, aiRecommand_);
+      if (aiRecommend_ != false) {
+        output.writeBool(9, aiRecommend_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -2801,9 +2801,9 @@ public final class QiboConsultationClass {
         size += dataSize;
         size += 1 * getPulseList().size();
       }
-      if (aiRecommand_ != false) {
+      if (aiRecommend_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, aiRecommand_);
+          .computeBoolSize(9, aiRecommend_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2836,8 +2836,8 @@ public final class QiboConsultationClass {
           .equals(other.getTongueList())) return false;
       if (!getPulseList()
           .equals(other.getPulseList())) return false;
-      if (getAiRecommand()
-          != other.getAiRecommand()) return false;
+      if (getAiRecommend()
+          != other.getAiRecommend()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2877,9 +2877,9 @@ public final class QiboConsultationClass {
         hash = (37 * hash) + PULSE_FIELD_NUMBER;
         hash = (53 * hash) + getPulseList().hashCode();
       }
-      hash = (37 * hash) + AI_RECOMMAND_FIELD_NUMBER;
+      hash = (37 * hash) + AI_RECOMMEND_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getAiRecommand());
+          getAiRecommend());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3039,7 +3039,7 @@ public final class QiboConsultationClass {
             com.google.protobuf.LazyStringArrayList.emptyList();
         pulse_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        aiRecommand_ = false;
+        aiRecommend_ = false;
         return this;
       }
 
@@ -3122,7 +3122,7 @@ public final class QiboConsultationClass {
           result.pulse_ = pulse_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.aiRecommand_ = aiRecommand_;
+          result.aiRecommend_ = aiRecommend_;
         }
       }
 
@@ -3279,8 +3279,8 @@ public final class QiboConsultationClass {
           }
           onChanged();
         }
-        if (other.getAiRecommand() != false) {
-          setAiRecommand(other.getAiRecommand());
+        if (other.getAiRecommend() != false) {
+          setAiRecommend(other.getAiRecommend());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -3375,7 +3375,7 @@ public final class QiboConsultationClass {
                 break;
               } // case 66
               case 72: {
-                aiRecommand_ = input.readBool();
+                aiRecommend_ = input.readBool();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 72
@@ -4630,34 +4630,34 @@ public final class QiboConsultationClass {
         return this;
       }
 
-      private boolean aiRecommand_ ;
+      private boolean aiRecommend_ ;
       /**
-       * <code>bool ai_recommand = 9;</code>
-       * @return The aiRecommand.
+       * <code>bool ai_recommend = 9;</code>
+       * @return The aiRecommend.
        */
       @java.lang.Override
-      public boolean getAiRecommand() {
-        return aiRecommand_;
+      public boolean getAiRecommend() {
+        return aiRecommend_;
       }
       /**
-       * <code>bool ai_recommand = 9;</code>
-       * @param value The aiRecommand to set.
+       * <code>bool ai_recommend = 9;</code>
+       * @param value The aiRecommend to set.
        * @return This builder for chaining.
        */
-      public Builder setAiRecommand(boolean value) {
+      public Builder setAiRecommend(boolean value) {
 
-        aiRecommand_ = value;
+        aiRecommend_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>bool ai_recommand = 9;</code>
+       * <code>bool ai_recommend = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAiRecommand() {
+      public Builder clearAiRecommend() {
         bitField0_ = (bitField0_ & ~0x00000100);
-        aiRecommand_ = false;
+        aiRecommend_ = false;
         onChanged();
         return this;
       }
@@ -17503,7 +17503,7 @@ public final class QiboConsultationClass {
       "em\0228\n\020operation_status\030\003 \003(\0132\036.apollo.qi" +
       "bo_consultation.item\022\013\n\003sex\030\004 \001(\003\022\013\n\003age" +
       "\030\005 \001(\003\022\017\n\007content\030\006 \001(\t\022\016\n\006tongue\030\007 \003(\t\022" +
-      "\r\n\005pulse\030\010 \003(\t\022\024\n\014ai_recommand\030\t \001(\010\"E\n\024" +
+      "\r\n\005pulse\030\010 \003(\t\022\024\n\014ai_recommend\030\t \001(\010\"E\n\024" +
       "ConsultationResponse\022-\n\005items\030\001 \003(\0132\036.ap" +
       "ollo.qibo_consultation.item\"\344\001\n\004item\022\n\n\002" +
       "id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\0228\n\020attribute_sele" +
@@ -17587,7 +17587,7 @@ public final class QiboConsultationClass {
     internal_static_apollo_qibo_consultation_ConsultationRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_ConsultationRequest_descriptor,
-        new java.lang.String[] { "MainSuit", "Status", "OperationStatus", "Sex", "Age", "Content", "Tongue", "Pulse", "AiRecommand", });
+        new java.lang.String[] { "MainSuit", "Status", "OperationStatus", "Sex", "Age", "Content", "Tongue", "Pulse", "AiRecommend", });
     internal_static_apollo_qibo_consultation_ConsultationResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_qibo_consultation_ConsultationResponse_fieldAccessorTable = new
