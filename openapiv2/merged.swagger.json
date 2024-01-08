@@ -16162,9 +16162,8 @@
 					"type": "string"
 				},
 				"electronicNumber": {
-					"format": "int32",
 					"title": "电子申请单编号",
-					"type": "integer"
+					"type": "string"
 				},
 				"examineDoctorName": {
 					"title": "审核医师签名",
@@ -16267,9 +16266,8 @@
 					"type": "string"
 				},
 				"medicalDepartmentId": {
-					"format": "int32",
 					"title": "科室id",
-					"type": "integer"
+					"type": "string"
 				},
 				"medicalDepartmentName": {
 					"title": "科室名称",
@@ -16729,9 +16727,8 @@
 					"type": "integer"
 				},
 				"prescriptionDepartmentId": {
-					"format": "int32",
 					"title": "处方开立科室id",
-					"type": "integer"
+					"type": "string"
 				},
 				"prescriptionDepartmentName": {
 					"title": "处方开立科室名称",
@@ -22413,9 +22410,8 @@
 					"type": "integer"
 				},
 				"prescription_department_id": {
-					"format": "int32",
 					"title": "处方开立科室id",
-					"type": "integer"
+					"type": "string"
 				},
 				"prescription_department_name": {
 					"title": "处方开立科室名称",

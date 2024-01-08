@@ -77,7 +77,7 @@ message TMedicalRecordInspect {
   //科室名称
   string medicalDepartmentName = 13;
   //科室id
-  int32 medicalDepartmentId = 14;
+  string medicalDepartmentId = 14;
   //病区名称
   string hospitalAreaName = 15;
   //病房号
@@ -85,7 +85,7 @@ message TMedicalRecordInspect {
   //病床号
   int32 bedNumber = 17;
   //电子申请单编号
-  int32 electronicNumber = 18;
+  string electronicNumber = 18;
   //检查申请机构名称
   string inspectInstitutionName = 19;
   //检查申请科室
@@ -225,7 +225,7 @@ message CreateTMedicalRecordInspectRequest {
   //科室名称
   string medicalDepartmentName = 12;
   //科室id
-  int32 medicalDepartmentId = 13;
+  string medicalDepartmentId = 13;
   //病区名称
   string hospitalAreaName = 14;
   //病房号
@@ -233,7 +233,7 @@ message CreateTMedicalRecordInspectRequest {
   //病床号
   int32 bedNumber = 16;
   //电子申请单编号
-  int32 electronicNumber = 17;
+  string electronicNumber = 17;
   //检查申请机构名称
   string inspectInstitutionName = 18;
   //检查申请科室
@@ -336,6 +336,8 @@ message CreateTMedicalRecordInspectRequest {
   string objective = 67;
   //门诊流水号
   string outpatientNo = 68;
+
+  string medicalOrganizationName = 69;
 }
 
 message CreateTMedicalRecordInspectResponse {
@@ -372,7 +374,7 @@ message UpdateTMedicalRecordInspectRequest {
   //科室名称
   string medicalDepartmentName = 13;
   //科室id
-  int32 medicalDepartmentId = 14;
+  string medicalDepartmentId = 14;
   //病区名称
   string hospitalAreaName = 15;
   //病房号
@@ -380,7 +382,7 @@ message UpdateTMedicalRecordInspectRequest {
   //病床号
   int32 bedNumber = 17;
   //电子申请单编号
-  int32 electronicNumber = 18;
+  string electronicNumber = 18;
   //检查申请机构名称
   string inspectInstitutionName = 19;
   //检查申请科室
@@ -483,6 +485,8 @@ message UpdateTMedicalRecordInspectRequest {
   string objective = 68;
   //门诊流水号
   string outpatientNo = 69;
+
+  string medicalOrganizationName= 70;
 }
 
 message UpdateTMedicalRecordInspectResponse {

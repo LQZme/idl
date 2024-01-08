@@ -222,8 +222,7 @@
           "title": "科室名称"
         },
         "medicalDepartmentId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "科室id"
         },
         "hospitalAreaName": {
@@ -240,8 +239,7 @@
           "title": "病床号"
         },
         "electronicNumber": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "电子申请单编号"
         },
         "inspectInstitutionName": {
@@ -500,8 +498,7 @@
           "title": "处方开立科室名称"
         },
         "prescriptionDepartmentId": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "处方开立科室id"
         },
         "patientName": {
@@ -680,8 +677,7 @@
           "title": "处方开立科室名称"
         },
         "prescription_department_id": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "处方开立科室id"
         },
         "patient_name": {
