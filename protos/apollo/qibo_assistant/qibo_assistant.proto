@@ -44,14 +44,15 @@ message Qa {
 }
 
 message Question {
-  string type = 1; // 类型
-  string content = 2; // 内容
+  string question_type = 1; // 类型 text 文本img 图片
+  string session_id = 2; //查询条件 医生id-患者id-年月日
   string doctor = 4; // 医生
   string patient_id = 5; // 患者id
-  string message_id = 6; //回话id
-  string function = 7;  //引用模型
+  string message_id = 6; //会话uuid
+  string model_type = 7;  //引用模型类型
   string create_time = 8; //创建时间
   string role = 3;      //消息类型 user 问 ai答
-  string response = 9;      //算法返回原始数据
+  string content = 9;      //返回内容
 }
+
 
