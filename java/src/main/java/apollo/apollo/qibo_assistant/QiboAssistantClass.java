@@ -4375,43 +4375,43 @@ public final class QiboAssistantClass {
 
     /**
      * <pre>
-     * 类型
+     * 类型 text 文本img 图片
      * </pre>
      *
-     * <code>string type = 1;</code>
-     * @return The type.
+     * <code>string question_type = 1;</code>
+     * @return The questionType.
      */
-    java.lang.String getType();
+    java.lang.String getQuestionType();
     /**
      * <pre>
-     * 类型
+     * 类型 text 文本img 图片
      * </pre>
      *
-     * <code>string type = 1;</code>
-     * @return The bytes for type.
+     * <code>string question_type = 1;</code>
+     * @return The bytes for questionType.
      */
     com.google.protobuf.ByteString
-        getTypeBytes();
+        getQuestionTypeBytes();
 
     /**
      * <pre>
-     * 内容
+     *查询条件 医生id-患者id-年月日
      * </pre>
      *
-     * <code>string content = 2;</code>
-     * @return The content.
+     * <code>string session_id = 2;</code>
+     * @return The sessionId.
      */
-    java.lang.String getContent();
+    java.lang.String getSessionId();
     /**
      * <pre>
-     * 内容
+     *查询条件 医生id-患者id-年月日
      * </pre>
      *
-     * <code>string content = 2;</code>
-     * @return The bytes for content.
+     * <code>string session_id = 2;</code>
+     * @return The bytes for sessionId.
      */
     com.google.protobuf.ByteString
-        getContentBytes();
+        getSessionIdBytes();
 
     /**
      * <pre>
@@ -4455,7 +4455,7 @@ public final class QiboAssistantClass {
 
     /**
      * <pre>
-     *回话id
+     *会话uuid
      * </pre>
      *
      * <code>string message_id = 6;</code>
@@ -4464,7 +4464,7 @@ public final class QiboAssistantClass {
     java.lang.String getMessageId();
     /**
      * <pre>
-     *回话id
+     *会话uuid
      * </pre>
      *
      * <code>string message_id = 6;</code>
@@ -4475,23 +4475,23 @@ public final class QiboAssistantClass {
 
     /**
      * <pre>
-     *引用模型
+     *引用模型类型
      * </pre>
      *
-     * <code>string function = 7;</code>
-     * @return The function.
+     * <code>string model_type = 7;</code>
+     * @return The modelType.
      */
-    java.lang.String getFunction();
+    java.lang.String getModelType();
     /**
      * <pre>
-     *引用模型
+     *引用模型类型
      * </pre>
      *
-     * <code>string function = 7;</code>
-     * @return The bytes for function.
+     * <code>string model_type = 7;</code>
+     * @return The bytes for modelType.
      */
     com.google.protobuf.ByteString
-        getFunctionBytes();
+        getModelTypeBytes();
 
     /**
      * <pre>
@@ -4535,23 +4535,23 @@ public final class QiboAssistantClass {
 
     /**
      * <pre>
-     *算法返回原始数据
+     *返回内容
      * </pre>
      *
-     * <code>string response = 9;</code>
-     * @return The response.
+     * <code>string content = 9;</code>
+     * @return The content.
      */
-    java.lang.String getResponse();
+    java.lang.String getContent();
     /**
      * <pre>
-     *算法返回原始数据
+     *返回内容
      * </pre>
      *
-     * <code>string response = 9;</code>
-     * @return The bytes for response.
+     * <code>string content = 9;</code>
+     * @return The bytes for content.
      */
     com.google.protobuf.ByteString
-        getResponseBytes();
+        getContentBytes();
   }
   /**
    * Protobuf type {@code apollo.qibo_assistant.Question}
@@ -4566,15 +4566,15 @@ public final class QiboAssistantClass {
       super(builder);
     }
     private Question() {
-      type_ = "";
-      content_ = "";
+      questionType_ = "";
+      sessionId_ = "";
       doctor_ = "";
       patientId_ = "";
       messageId_ = "";
-      function_ = "";
+      modelType_ = "";
       createTime_ = "";
       role_ = "";
-      response_ = "";
+      content_ = "";
     }
 
     @java.lang.Override
@@ -4597,94 +4597,94 @@ public final class QiboAssistantClass {
               apollo.qibo_assistant.QiboAssistantClass.Question.class, apollo.qibo_assistant.QiboAssistantClass.Question.Builder.class);
     }
 
-    public static final int TYPE_FIELD_NUMBER = 1;
+    public static final int QUESTION_TYPE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object type_ = "";
+    private volatile java.lang.Object questionType_ = "";
     /**
      * <pre>
-     * 类型
+     * 类型 text 文本img 图片
      * </pre>
      *
-     * <code>string type = 1;</code>
-     * @return The type.
+     * <code>string question_type = 1;</code>
+     * @return The questionType.
      */
     @java.lang.Override
-    public java.lang.String getType() {
-      java.lang.Object ref = type_;
+    public java.lang.String getQuestionType() {
+      java.lang.Object ref = questionType_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        type_ = s;
+        questionType_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 类型
+     * 类型 text 文本img 图片
      * </pre>
      *
-     * <code>string type = 1;</code>
-     * @return The bytes for type.
+     * <code>string question_type = 1;</code>
+     * @return The bytes for questionType.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getTypeBytes() {
-      java.lang.Object ref = type_;
+        getQuestionTypeBytes() {
+      java.lang.Object ref = questionType_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        type_ = b;
+        questionType_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int CONTENT_FIELD_NUMBER = 2;
+    public static final int SESSION_ID_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object content_ = "";
+    private volatile java.lang.Object sessionId_ = "";
     /**
      * <pre>
-     * 内容
+     *查询条件 医生id-患者id-年月日
      * </pre>
      *
-     * <code>string content = 2;</code>
-     * @return The content.
+     * <code>string session_id = 2;</code>
+     * @return The sessionId.
      */
     @java.lang.Override
-    public java.lang.String getContent() {
-      java.lang.Object ref = content_;
+    public java.lang.String getSessionId() {
+      java.lang.Object ref = sessionId_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        content_ = s;
+        sessionId_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 内容
+     *查询条件 医生id-患者id-年月日
      * </pre>
      *
-     * <code>string content = 2;</code>
-     * @return The bytes for content.
+     * <code>string session_id = 2;</code>
+     * @return The bytes for sessionId.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getContentBytes() {
-      java.lang.Object ref = content_;
+        getSessionIdBytes() {
+      java.lang.Object ref = sessionId_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        content_ = b;
+        sessionId_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -4790,7 +4790,7 @@ public final class QiboAssistantClass {
     private volatile java.lang.Object messageId_ = "";
     /**
      * <pre>
-     *回话id
+     *会话uuid
      * </pre>
      *
      * <code>string message_id = 6;</code>
@@ -4811,7 +4811,7 @@ public final class QiboAssistantClass {
     }
     /**
      * <pre>
-     *回话id
+     *会话uuid
      * </pre>
      *
      * <code>string message_id = 6;</code>
@@ -4832,47 +4832,47 @@ public final class QiboAssistantClass {
       }
     }
 
-    public static final int FUNCTION_FIELD_NUMBER = 7;
+    public static final int MODEL_TYPE_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object function_ = "";
+    private volatile java.lang.Object modelType_ = "";
     /**
      * <pre>
-     *引用模型
+     *引用模型类型
      * </pre>
      *
-     * <code>string function = 7;</code>
-     * @return The function.
+     * <code>string model_type = 7;</code>
+     * @return The modelType.
      */
     @java.lang.Override
-    public java.lang.String getFunction() {
-      java.lang.Object ref = function_;
+    public java.lang.String getModelType() {
+      java.lang.Object ref = modelType_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        function_ = s;
+        modelType_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     *引用模型
+     *引用模型类型
      * </pre>
      *
-     * <code>string function = 7;</code>
-     * @return The bytes for function.
+     * <code>string model_type = 7;</code>
+     * @return The bytes for modelType.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getFunctionBytes() {
-      java.lang.Object ref = function_;
+        getModelTypeBytes() {
+      java.lang.Object ref = modelType_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        function_ = b;
+        modelType_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -4973,47 +4973,47 @@ public final class QiboAssistantClass {
       }
     }
 
-    public static final int RESPONSE_FIELD_NUMBER = 9;
+    public static final int CONTENT_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object response_ = "";
+    private volatile java.lang.Object content_ = "";
     /**
      * <pre>
-     *算法返回原始数据
+     *返回内容
      * </pre>
      *
-     * <code>string response = 9;</code>
-     * @return The response.
+     * <code>string content = 9;</code>
+     * @return The content.
      */
     @java.lang.Override
-    public java.lang.String getResponse() {
-      java.lang.Object ref = response_;
+    public java.lang.String getContent() {
+      java.lang.Object ref = content_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        response_ = s;
+        content_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     *算法返回原始数据
+     *返回内容
      * </pre>
      *
-     * <code>string response = 9;</code>
-     * @return The bytes for response.
+     * <code>string content = 9;</code>
+     * @return The bytes for content.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getResponseBytes() {
-      java.lang.Object ref = response_;
+        getContentBytes() {
+      java.lang.Object ref = content_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        response_ = b;
+        content_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -5034,11 +5034,11 @@ public final class QiboAssistantClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, type_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(questionType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, questionType_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(content_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, content_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sessionId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, sessionId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(role_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, role_);
@@ -5052,14 +5052,14 @@ public final class QiboAssistantClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(messageId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, messageId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(function_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, function_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(modelType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, modelType_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, createTime_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(response_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, response_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(content_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, content_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -5070,11 +5070,11 @@ public final class QiboAssistantClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, type_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(questionType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, questionType_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(content_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, content_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(sessionId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, sessionId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(role_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, role_);
@@ -5088,14 +5088,14 @@ public final class QiboAssistantClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(messageId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, messageId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(function_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, function_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(modelType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, modelType_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, createTime_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(response_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, response_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(content_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, content_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5112,24 +5112,24 @@ public final class QiboAssistantClass {
       }
       apollo.qibo_assistant.QiboAssistantClass.Question other = (apollo.qibo_assistant.QiboAssistantClass.Question) obj;
 
-      if (!getType()
-          .equals(other.getType())) return false;
-      if (!getContent()
-          .equals(other.getContent())) return false;
+      if (!getQuestionType()
+          .equals(other.getQuestionType())) return false;
+      if (!getSessionId()
+          .equals(other.getSessionId())) return false;
       if (!getDoctor()
           .equals(other.getDoctor())) return false;
       if (!getPatientId()
           .equals(other.getPatientId())) return false;
       if (!getMessageId()
           .equals(other.getMessageId())) return false;
-      if (!getFunction()
-          .equals(other.getFunction())) return false;
+      if (!getModelType()
+          .equals(other.getModelType())) return false;
       if (!getCreateTime()
           .equals(other.getCreateTime())) return false;
       if (!getRole()
           .equals(other.getRole())) return false;
-      if (!getResponse()
-          .equals(other.getResponse())) return false;
+      if (!getContent()
+          .equals(other.getContent())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5141,24 +5141,24 @@ public final class QiboAssistantClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getType().hashCode();
-      hash = (37 * hash) + CONTENT_FIELD_NUMBER;
-      hash = (53 * hash) + getContent().hashCode();
+      hash = (37 * hash) + QUESTION_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getQuestionType().hashCode();
+      hash = (37 * hash) + SESSION_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSessionId().hashCode();
       hash = (37 * hash) + DOCTOR_FIELD_NUMBER;
       hash = (53 * hash) + getDoctor().hashCode();
       hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getPatientId().hashCode();
       hash = (37 * hash) + MESSAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getMessageId().hashCode();
-      hash = (37 * hash) + FUNCTION_FIELD_NUMBER;
-      hash = (53 * hash) + getFunction().hashCode();
+      hash = (37 * hash) + MODEL_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getModelType().hashCode();
       hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getCreateTime().hashCode();
       hash = (37 * hash) + ROLE_FIELD_NUMBER;
       hash = (53 * hash) + getRole().hashCode();
-      hash = (37 * hash) + RESPONSE_FIELD_NUMBER;
-      hash = (53 * hash) + getResponse().hashCode();
+      hash = (37 * hash) + CONTENT_FIELD_NUMBER;
+      hash = (53 * hash) + getContent().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5290,15 +5290,15 @@ public final class QiboAssistantClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        type_ = "";
-        content_ = "";
+        questionType_ = "";
+        sessionId_ = "";
         doctor_ = "";
         patientId_ = "";
         messageId_ = "";
-        function_ = "";
+        modelType_ = "";
         createTime_ = "";
         role_ = "";
-        response_ = "";
+        content_ = "";
         return this;
       }
 
@@ -5333,10 +5333,10 @@ public final class QiboAssistantClass {
       private void buildPartial0(apollo.qibo_assistant.QiboAssistantClass.Question result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.type_ = type_;
+          result.questionType_ = questionType_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.content_ = content_;
+          result.sessionId_ = sessionId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.doctor_ = doctor_;
@@ -5348,7 +5348,7 @@ public final class QiboAssistantClass {
           result.messageId_ = messageId_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.function_ = function_;
+          result.modelType_ = modelType_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.createTime_ = createTime_;
@@ -5357,7 +5357,7 @@ public final class QiboAssistantClass {
           result.role_ = role_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.response_ = response_;
+          result.content_ = content_;
         }
       }
 
@@ -5405,13 +5405,13 @@ public final class QiboAssistantClass {
 
       public Builder mergeFrom(apollo.qibo_assistant.QiboAssistantClass.Question other) {
         if (other == apollo.qibo_assistant.QiboAssistantClass.Question.getDefaultInstance()) return this;
-        if (!other.getType().isEmpty()) {
-          type_ = other.type_;
+        if (!other.getQuestionType().isEmpty()) {
+          questionType_ = other.questionType_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getContent().isEmpty()) {
-          content_ = other.content_;
+        if (!other.getSessionId().isEmpty()) {
+          sessionId_ = other.sessionId_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
@@ -5430,8 +5430,8 @@ public final class QiboAssistantClass {
           bitField0_ |= 0x00000010;
           onChanged();
         }
-        if (!other.getFunction().isEmpty()) {
-          function_ = other.function_;
+        if (!other.getModelType().isEmpty()) {
+          modelType_ = other.modelType_;
           bitField0_ |= 0x00000020;
           onChanged();
         }
@@ -5445,8 +5445,8 @@ public final class QiboAssistantClass {
           bitField0_ |= 0x00000080;
           onChanged();
         }
-        if (!other.getResponse().isEmpty()) {
-          response_ = other.response_;
+        if (!other.getContent().isEmpty()) {
+          content_ = other.content_;
           bitField0_ |= 0x00000100;
           onChanged();
         }
@@ -5477,12 +5477,12 @@ public final class QiboAssistantClass {
                 done = true;
                 break;
               case 10: {
-                type_ = input.readStringRequireUtf8();
+                questionType_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
-                content_ = input.readStringRequireUtf8();
+                sessionId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
@@ -5507,7 +5507,7 @@ public final class QiboAssistantClass {
                 break;
               } // case 50
               case 58: {
-                function_ = input.readStringRequireUtf8();
+                modelType_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 58
@@ -5517,7 +5517,7 @@ public final class QiboAssistantClass {
                 break;
               } // case 66
               case 74: {
-                response_ = input.readStringRequireUtf8();
+                content_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
@@ -5538,22 +5538,22 @@ public final class QiboAssistantClass {
       }
       private int bitField0_;
 
-      private java.lang.Object type_ = "";
+      private java.lang.Object questionType_ = "";
       /**
        * <pre>
-       * 类型
+       * 类型 text 文本img 图片
        * </pre>
        *
-       * <code>string type = 1;</code>
-       * @return The type.
+       * <code>string question_type = 1;</code>
+       * @return The questionType.
        */
-      public java.lang.String getType() {
-        java.lang.Object ref = type_;
+      public java.lang.String getQuestionType() {
+        java.lang.Object ref = questionType_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          type_ = s;
+          questionType_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -5561,20 +5561,20 @@ public final class QiboAssistantClass {
       }
       /**
        * <pre>
-       * 类型
+       * 类型 text 文本img 图片
        * </pre>
        *
-       * <code>string type = 1;</code>
-       * @return The bytes for type.
+       * <code>string question_type = 1;</code>
+       * @return The bytes for questionType.
        */
       public com.google.protobuf.ByteString
-          getTypeBytes() {
-        java.lang.Object ref = type_;
+          getQuestionTypeBytes() {
+        java.lang.Object ref = questionType_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          type_ = b;
+          questionType_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -5582,70 +5582,70 @@ public final class QiboAssistantClass {
       }
       /**
        * <pre>
-       * 类型
+       * 类型 text 文本img 图片
        * </pre>
        *
-       * <code>string type = 1;</code>
-       * @param value The type to set.
+       * <code>string question_type = 1;</code>
+       * @param value The questionType to set.
        * @return This builder for chaining.
        */
-      public Builder setType(
+      public Builder setQuestionType(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        type_ = value;
+        questionType_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 类型
+       * 类型 text 文本img 图片
        * </pre>
        *
-       * <code>string type = 1;</code>
+       * <code>string question_type = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearType() {
-        type_ = getDefaultInstance().getType();
+      public Builder clearQuestionType() {
+        questionType_ = getDefaultInstance().getQuestionType();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 类型
+       * 类型 text 文本img 图片
        * </pre>
        *
-       * <code>string type = 1;</code>
-       * @param value The bytes for type to set.
+       * <code>string question_type = 1;</code>
+       * @param value The bytes for questionType to set.
        * @return This builder for chaining.
        */
-      public Builder setTypeBytes(
+      public Builder setQuestionTypeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        type_ = value;
+        questionType_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
 
-      private java.lang.Object content_ = "";
+      private java.lang.Object sessionId_ = "";
       /**
        * <pre>
-       * 内容
+       *查询条件 医生id-患者id-年月日
        * </pre>
        *
-       * <code>string content = 2;</code>
-       * @return The content.
+       * <code>string session_id = 2;</code>
+       * @return The sessionId.
        */
-      public java.lang.String getContent() {
-        java.lang.Object ref = content_;
+      public java.lang.String getSessionId() {
+        java.lang.Object ref = sessionId_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          content_ = s;
+          sessionId_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -5653,20 +5653,20 @@ public final class QiboAssistantClass {
       }
       /**
        * <pre>
-       * 内容
+       *查询条件 医生id-患者id-年月日
        * </pre>
        *
-       * <code>string content = 2;</code>
-       * @return The bytes for content.
+       * <code>string session_id = 2;</code>
+       * @return The bytes for sessionId.
        */
       public com.google.protobuf.ByteString
-          getContentBytes() {
-        java.lang.Object ref = content_;
+          getSessionIdBytes() {
+        java.lang.Object ref = sessionId_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          content_ = b;
+          sessionId_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -5674,49 +5674,49 @@ public final class QiboAssistantClass {
       }
       /**
        * <pre>
-       * 内容
+       *查询条件 医生id-患者id-年月日
        * </pre>
        *
-       * <code>string content = 2;</code>
-       * @param value The content to set.
+       * <code>string session_id = 2;</code>
+       * @param value The sessionId to set.
        * @return This builder for chaining.
        */
-      public Builder setContent(
+      public Builder setSessionId(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        content_ = value;
+        sessionId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 内容
+       *查询条件 医生id-患者id-年月日
        * </pre>
        *
-       * <code>string content = 2;</code>
+       * <code>string session_id = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearContent() {
-        content_ = getDefaultInstance().getContent();
+      public Builder clearSessionId() {
+        sessionId_ = getDefaultInstance().getSessionId();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 内容
+       *查询条件 医生id-患者id-年月日
        * </pre>
        *
-       * <code>string content = 2;</code>
-       * @param value The bytes for content to set.
+       * <code>string session_id = 2;</code>
+       * @param value The bytes for sessionId to set.
        * @return This builder for chaining.
        */
-      public Builder setContentBytes(
+      public Builder setSessionIdBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        content_ = value;
+        sessionId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -5909,7 +5909,7 @@ public final class QiboAssistantClass {
       private java.lang.Object messageId_ = "";
       /**
        * <pre>
-       *回话id
+       *会话uuid
        * </pre>
        *
        * <code>string message_id = 6;</code>
@@ -5929,7 +5929,7 @@ public final class QiboAssistantClass {
       }
       /**
        * <pre>
-       *回话id
+       *会话uuid
        * </pre>
        *
        * <code>string message_id = 6;</code>
@@ -5950,7 +5950,7 @@ public final class QiboAssistantClass {
       }
       /**
        * <pre>
-       *回话id
+       *会话uuid
        * </pre>
        *
        * <code>string message_id = 6;</code>
@@ -5967,7 +5967,7 @@ public final class QiboAssistantClass {
       }
       /**
        * <pre>
-       *回话id
+       *会话uuid
        * </pre>
        *
        * <code>string message_id = 6;</code>
@@ -5981,7 +5981,7 @@ public final class QiboAssistantClass {
       }
       /**
        * <pre>
-       *回话id
+       *会话uuid
        * </pre>
        *
        * <code>string message_id = 6;</code>
@@ -5998,22 +5998,22 @@ public final class QiboAssistantClass {
         return this;
       }
 
-      private java.lang.Object function_ = "";
+      private java.lang.Object modelType_ = "";
       /**
        * <pre>
-       *引用模型
+       *引用模型类型
        * </pre>
        *
-       * <code>string function = 7;</code>
-       * @return The function.
+       * <code>string model_type = 7;</code>
+       * @return The modelType.
        */
-      public java.lang.String getFunction() {
-        java.lang.Object ref = function_;
+      public java.lang.String getModelType() {
+        java.lang.Object ref = modelType_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          function_ = s;
+          modelType_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -6021,20 +6021,20 @@ public final class QiboAssistantClass {
       }
       /**
        * <pre>
-       *引用模型
+       *引用模型类型
        * </pre>
        *
-       * <code>string function = 7;</code>
-       * @return The bytes for function.
+       * <code>string model_type = 7;</code>
+       * @return The bytes for modelType.
        */
       public com.google.protobuf.ByteString
-          getFunctionBytes() {
-        java.lang.Object ref = function_;
+          getModelTypeBytes() {
+        java.lang.Object ref = modelType_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          function_ = b;
+          modelType_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -6042,49 +6042,49 @@ public final class QiboAssistantClass {
       }
       /**
        * <pre>
-       *引用模型
+       *引用模型类型
        * </pre>
        *
-       * <code>string function = 7;</code>
-       * @param value The function to set.
+       * <code>string model_type = 7;</code>
+       * @param value The modelType to set.
        * @return This builder for chaining.
        */
-      public Builder setFunction(
+      public Builder setModelType(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        function_ = value;
+        modelType_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *引用模型
+       *引用模型类型
        * </pre>
        *
-       * <code>string function = 7;</code>
+       * <code>string model_type = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFunction() {
-        function_ = getDefaultInstance().getFunction();
+      public Builder clearModelType() {
+        modelType_ = getDefaultInstance().getModelType();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *引用模型
+       *引用模型类型
        * </pre>
        *
-       * <code>string function = 7;</code>
-       * @param value The bytes for function to set.
+       * <code>string model_type = 7;</code>
+       * @param value The bytes for modelType to set.
        * @return This builder for chaining.
        */
-      public Builder setFunctionBytes(
+      public Builder setModelTypeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        function_ = value;
+        modelType_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
@@ -6274,22 +6274,22 @@ public final class QiboAssistantClass {
         return this;
       }
 
-      private java.lang.Object response_ = "";
+      private java.lang.Object content_ = "";
       /**
        * <pre>
-       *算法返回原始数据
+       *返回内容
        * </pre>
        *
-       * <code>string response = 9;</code>
-       * @return The response.
+       * <code>string content = 9;</code>
+       * @return The content.
        */
-      public java.lang.String getResponse() {
-        java.lang.Object ref = response_;
+      public java.lang.String getContent() {
+        java.lang.Object ref = content_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          response_ = s;
+          content_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -6297,20 +6297,20 @@ public final class QiboAssistantClass {
       }
       /**
        * <pre>
-       *算法返回原始数据
+       *返回内容
        * </pre>
        *
-       * <code>string response = 9;</code>
-       * @return The bytes for response.
+       * <code>string content = 9;</code>
+       * @return The bytes for content.
        */
       public com.google.protobuf.ByteString
-          getResponseBytes() {
-        java.lang.Object ref = response_;
+          getContentBytes() {
+        java.lang.Object ref = content_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          response_ = b;
+          content_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -6318,49 +6318,49 @@ public final class QiboAssistantClass {
       }
       /**
        * <pre>
-       *算法返回原始数据
+       *返回内容
        * </pre>
        *
-       * <code>string response = 9;</code>
-       * @param value The response to set.
+       * <code>string content = 9;</code>
+       * @param value The content to set.
        * @return This builder for chaining.
        */
-      public Builder setResponse(
+      public Builder setContent(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        response_ = value;
+        content_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *算法返回原始数据
+       *返回内容
        * </pre>
        *
-       * <code>string response = 9;</code>
+       * <code>string content = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearResponse() {
-        response_ = getDefaultInstance().getResponse();
+      public Builder clearContent() {
+        content_ = getDefaultInstance().getContent();
         bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *算法返回原始数据
+       *返回内容
        * </pre>
        *
-       * <code>string response = 9;</code>
-       * @param value The bytes for response to set.
+       * <code>string content = 9;</code>
+       * @param value The bytes for content to set.
        * @return This builder for chaining.
        */
-      public Builder setResponseBytes(
+      public Builder setContentBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        response_ = value;
+        content_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
@@ -6470,18 +6470,18 @@ public final class QiboAssistantClass {
       "status\030\007 \001(\003\"z\n\002Qa\022\014\n\004type\030\001 \001(\t\022\017\n\007cont" +
       "ent\030\002 \003(\t\022\021\n\ttimestamp\030\003 \001(\t\022\016\n\006userid\030\004" +
       " \001(\t\022\022\n\nmessage_id\030\005 \001(\t\022\014\n\004role\030\006 \001(\t\022\020" +
-      "\n\010function\030\007 \001(\t\"\250\001\n\010Question\022\014\n\004type\030\001 " +
-      "\001(\t\022\017\n\007content\030\002 \001(\t\022\016\n\006doctor\030\004 \001(\t\022\022\n\n" +
-      "patient_id\030\005 \001(\t\022\022\n\nmessage_id\030\006 \001(\t\022\020\n\010" +
-      "function\030\007 \001(\t\022\023\n\013create_time\030\010 \001(\t\022\014\n\004r" +
-      "ole\030\003 \001(\t\022\020\n\010response\030\t \001(\t2\217\001\n\024QiboAssi" +
-      "stantService\022w\n\010Question\022#.apollo.qibo_a" +
-      "ssistant.QuestionInfo\032#.apollo.qibo_assi" +
-      "stant.AssistantLog\"!\202\323\344\223\002\033\"\026/v1/assistan" +
-      "t/question:\001*Bd\n\025apollo.qibo_assistantB\022" +
-      "QiboAssistantClassZ7gitlab.yzygs.com/phy" +
-      "sician/idl/go/apollo/qibo_assistantb\006pro" +
-      "to3"
+      "\n\010function\030\007 \001(\t\"\265\001\n\010Question\022\025\n\rquestio" +
+      "n_type\030\001 \001(\t\022\022\n\nsession_id\030\002 \001(\t\022\016\n\006doct" +
+      "or\030\004 \001(\t\022\022\n\npatient_id\030\005 \001(\t\022\022\n\nmessage_" +
+      "id\030\006 \001(\t\022\022\n\nmodel_type\030\007 \001(\t\022\023\n\013create_t" +
+      "ime\030\010 \001(\t\022\014\n\004role\030\003 \001(\t\022\017\n\007content\030\t \001(\t" +
+      "2\217\001\n\024QiboAssistantService\022w\n\010Question\022#." +
+      "apollo.qibo_assistant.QuestionInfo\032#.apo" +
+      "llo.qibo_assistant.AssistantLog\"!\202\323\344\223\002\033\"" +
+      "\026/v1/assistant/question:\001*Bd\n\025apollo.qib" +
+      "o_assistantB\022QiboAssistantClassZ7gitlab." +
+      "yzygs.com/physician/idl/go/apollo/qibo_a" +
+      "ssistantb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6511,7 +6511,7 @@ public final class QiboAssistantClass {
     internal_static_apollo_qibo_assistant_Question_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_assistant_Question_descriptor,
-        new java.lang.String[] { "Type", "Content", "Doctor", "PatientId", "MessageId", "Function", "CreateTime", "Role", "Response", });
+        new java.lang.String[] { "QuestionType", "SessionId", "Doctor", "PatientId", "MessageId", "ModelType", "CreateTime", "Role", "Content", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

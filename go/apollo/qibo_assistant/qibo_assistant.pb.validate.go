@@ -441,9 +441,9 @@ func (m *Question) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Type
+	// no validation rules for QuestionType
 
-	// no validation rules for Content
+	// no validation rules for SessionId
 
 	// no validation rules for Doctor
 
@@ -451,13 +451,13 @@ func (m *Question) validate(all bool) error {
 
 	// no validation rules for MessageId
 
-	// no validation rules for Function
+	// no validation rules for ModelType
 
 	// no validation rules for CreateTime
 
 	// no validation rules for Role
 
-	// no validation rules for Response
+	// no validation rules for Content
 
 	if len(errors) > 0 {
 		return QuestionMultiError(errors)
