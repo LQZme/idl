@@ -1,0 +1,161 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/qibo_assistant/qibo_assistant.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "QiboAssistantService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/assistant/question": {
+      "post": {
+        "operationId": "QiboAssistantService_Question",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/qibo_assistantAssistantLog"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/qibo_assistantQuestionInfo"
+            }
+          }
+        ],
+        "tags": [
+          "QiboAssistantService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "qibo_assistantAssistantLog": {
+      "type": "object",
+      "properties": {
+        "question": {
+          "$ref": "#/definitions/qibo_assistantQa",
+          "title": "问题"
+        },
+        "answer": {
+          "$ref": "#/definitions/qibo_assistantQa",
+          "title": "答案"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "医生"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "create_time": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态，1进行中 -1停止"
+        }
+      }
+    },
+    "qibo_assistantQa": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string"
+        },
+        "content": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "timestamp": {
+          "type": "string"
+        },
+        "userid": {
+          "type": "string"
+        },
+        "message_id": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string"
+        },
+        "function": {
+          "type": "string"
+        }
+      }
+    },
+    "qibo_assistantQuestionInfo": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "title": "类型"
+        },
+        "content": {
+          "type": "string",
+          "title": "内容"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "医生"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        }
+      }
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

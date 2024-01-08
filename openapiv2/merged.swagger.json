@@ -1042,6 +1042,38 @@
 				]
 			}
 		},
+		"/v1/assistant/question": {
+			"post": {
+				"operationId": "QiboAssistantService_Question",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/qibo_assistantQuestionInfo"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/qibo_assistantAssistantLog"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"QiboAssistantService"
+				]
+			}
+		},
 		"/v1/assisted_consultation/consultation": {
 			"get": {
 				"operationId": "AssistedConsultationService_GetConsultationList",
@@ -23026,6 +23058,85 @@
 			"additionalProperties": {},
 			"properties": {
 				"@type": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_assistantAssistantLog": {
+			"properties": {
+				"answer": {
+					"$ref": "#/definitions/qibo_assistantQa",
+					"title": "答案"
+				},
+				"create_time": {
+					"type": "string"
+				},
+				"doctor": {
+					"title": "医生",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"question": {
+					"$ref": "#/definitions/qibo_assistantQa",
+					"title": "问题"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态，1进行中 -1停止",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_assistantQa": {
+			"properties": {
+				"content": {
+					"items": {
+						"type": "string"
+					},
+					"type": "array"
+				},
+				"function": {
+					"type": "string"
+				},
+				"message_id": {
+					"type": "string"
+				},
+				"role": {
+					"type": "string"
+				},
+				"timestamp": {
+					"type": "string"
+				},
+				"type": {
+					"type": "string"
+				},
+				"userid": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_assistantQuestionInfo": {
+			"properties": {
+				"content": {
+					"title": "内容",
+					"type": "string"
+				},
+				"doctor": {
+					"title": "医生",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"type": {
+					"title": "类型",
 					"type": "string"
 				}
 			},
