@@ -135,6 +135,10 @@
         "patient_id": {
           "type": "string",
           "title": "患者id"
+        },
+        "size": {
+          "type": "string",
+          "title": "患者id"
         }
       }
     },

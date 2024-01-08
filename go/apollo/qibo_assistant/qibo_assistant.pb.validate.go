@@ -65,6 +65,8 @@ func (m *QuestionInfo) validate(all bool) error {
 
 	// no validation rules for PatientId
 
+	// no validation rules for Size
+
 	if len(errors) > 0 {
 		return QuestionInfoMultiError(errors)
 	}
@@ -441,9 +443,7 @@ func (m *Question) validate(all bool) error {
 
 	// no validation rules for Type
 
-	// no validation rules for FromContent
-
-	// no validation rules for ToContent
+	// no validation rules for Content
 
 	// no validation rules for Doctor
 
@@ -454,6 +454,10 @@ func (m *Question) validate(all bool) error {
 	// no validation rules for Function
 
 	// no validation rules for CreateTime
+
+	// no validation rules for Role
+
+	// no validation rules for Response
 
 	if len(errors) > 0 {
 		return QuestionMultiError(errors)
