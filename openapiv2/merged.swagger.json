@@ -797,6 +797,69 @@
 				"tags": [
 					"AgencyPushSwitchService"
 				]
+			},
+			"post": {
+				"operationId": "AgencyPushSwitchService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/agency_push_switchAgencyPushSwitch"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/agency_push_switchAgencyPushSwitch"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"AgencyPushSwitchService"
+				]
+			},
+			"put": {
+				"operationId": "AgencyPushSwitchService_ChangeStatus",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/agency_push_switchChangeAgencyStatusRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "启用、停用",
+				"tags": [
+					"AgencyPushSwitchService"
+				]
 			}
 		},
 		"/v1/agency_push_switch/{agency_code}": {
@@ -859,52 +922,6 @@
 					}
 				},
 				"summary": "删除",
-				"tags": [
-					"AgencyPushSwitchService"
-				]
-			},
-			"put": {
-				"operationId": "AgencyPushSwitchService_ChangeStatus",
-				"parameters": [
-					{
-						"format": "int64",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"status": {
-									"format": "int64",
-									"title": "状态 1启用 -1停用",
-									"type": "string"
-								}
-							},
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "启用、停用",
 				"tags": [
 					"AgencyPushSwitchService"
 				]
@@ -2903,7 +2920,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/agency_push_switchAgencyPushSwitchAllocation"
+							"$ref": "#/definitions/agency_push_switchAgencyPushSwitch"
 						}
 					}
 				],
@@ -2911,7 +2928,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/agency_push_switchAgencyPushSwitchAllocation"
+							"$ref": "#/definitions/agency_push_switchAgencyPushSwitch"
 						}
 					},
 					"default": {
@@ -2922,6 +2939,38 @@
 					}
 				},
 				"summary": "创建",
+				"tags": [
+					"GlobalAgencyPushSwitchService"
+				]
+			},
+			"put": {
+				"operationId": "GlobalAgencyPushSwitchService_ChangeStatus",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/agency_push_switchChangeAgencyStatusRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "启用、停用",
 				"tags": [
 					"GlobalAgencyPushSwitchService"
 				]
@@ -2955,52 +3004,6 @@
 					}
 				},
 				"summary": "删除",
-				"tags": [
-					"GlobalAgencyPushSwitchService"
-				]
-			},
-			"put": {
-				"operationId": "GlobalAgencyPushSwitchService_ChangeStatus",
-				"parameters": [
-					{
-						"format": "int64",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"status": {
-									"format": "int64",
-									"title": "状态 1启用 -1停用",
-									"type": "string"
-								}
-							},
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "启用、停用",
 				"tags": [
 					"GlobalAgencyPushSwitchService"
 				]
@@ -4015,39 +4018,6 @@
 				"summary": "删除",
 				"tags": [
 					"InspectionItemService"
-				]
-			}
-		},
-		"/v1/mechanism_code_dict": {
-			"post": {
-				"operationId": "MechanismCodeDictService_Create",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/mechanism_code_dictMechanismCodeDict"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/mechanism_code_dictMechanismCodeDict"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建",
-				"tags": [
-					"MechanismCodeDictService"
 				]
 			}
 		},
@@ -5954,39 +5924,6 @@
 				"summary": "删除",
 				"tags": [
 					"MedicinalMaterialService"
-				]
-			}
-		},
-		"/v1/medicinal_material_dict": {
-			"post": {
-				"operationId": "MedicinalMaterialDictService_Create",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/medicinal_material_dictMedicinalMaterialDict"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicinal_material_dictMedicinalMaterialDict"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建",
-				"tags": [
-					"MedicinalMaterialDictService"
 				]
 			}
 		},
@@ -8126,7 +8063,7 @@
 	"definitions": {
 		"agency_push_switchAgencyPushSwitch": {
 			"properties": {
-				"AgencyCode": {
+				"agency_code": {
 					"title": "机构或部门code",
 					"type": "string"
 				},
@@ -8145,41 +8082,6 @@
 				"switch": {
 					"format": "int64",
 					"title": "是否推送",
-					"type": "string"
-				},
-				"update_time": {
-					"title": "更新时间",
-					"type": "string"
-				},
-				"updater": {
-					"title": "更新人",
-					"type": "string"
-				}
-			},
-			"title": "推送控制表",
-			"type": "object"
-		},
-		"agency_push_switchAgencyPushSwitchAllocation": {
-			"properties": {
-				"AgencyCode": {
-					"title": "机构或部门code",
-					"type": "string"
-				},
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"creator": {
-					"title": "创建人",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"switch": {
-					"format": "int64",
-					"title": "是否启动",
 					"type": "string"
 				},
 				"update_time": {
@@ -8216,7 +8118,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/agency_push_switchAgencyPushSwitchAllocation",
+						"$ref": "#/definitions/agency_push_switchAgencyPushSwitch",
 						"type": "object"
 					},
 					"title": "列表",
@@ -11702,41 +11604,6 @@
 			},
 			"type": "object"
 		},
-		"mechanism_code_dictMechanismCodeDict": {
-			"properties": {
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"mapping_code": {
-					"title": "素问编码",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"mechanism_mapping_code": {
-					"title": "机构药材code",
-					"type": "string"
-				},
-				"type": {
-					"format": "int64",
-					"title": "映射类型，1药品；2外治方案；",
-					"type": "string"
-				},
-				"update_time": {
-					"title": "更新时间",
-					"type": "string"
-				}
-			},
-			"title": "机构code映射素问code表",
-			"type": "object"
-		},
 		"medicalAlgoReceiveFinishResponse": {
 			"properties": {
 				"algoVersion": {
@@ -12298,9 +12165,8 @@
 					"type": "string"
 				},
 				"electronicNumber": {
-					"format": "int32",
 					"title": "电子申请单编号",
-					"type": "integer"
+					"type": "string"
 				},
 				"examineDoctorName": {
 					"title": "审核医师签名",
@@ -12398,9 +12264,8 @@
 					"type": "string"
 				},
 				"medicalDepartmentId": {
-					"format": "int32",
 					"title": "科室id",
-					"type": "integer"
+					"type": "string"
 				},
 				"medicalDepartmentName": {
 					"title": "科室名称",
@@ -12408,6 +12273,9 @@
 				},
 				"medicalOrganizationCode": {
 					"title": "医疗机构组织机构代码WS218",
+					"type": "string"
+				},
+				"medicalOrganizationName": {
 					"type": "string"
 				},
 				"narcotismCode": {
@@ -12598,6 +12466,10 @@
 					"title": "药物规格",
 					"type": "string"
 				},
+				"giveMode": {
+					"title": "给药方式",
+					"type": "string"
+				},
 				"medicalOrganizationCode": {
 					"title": "医疗机构组织机构代码WS218-2002",
 					"type": "string"
@@ -12636,9 +12508,8 @@
 					"type": "integer"
 				},
 				"prescriptionDepartmentId": {
-					"format": "int32",
 					"title": "处方开立科室id",
-					"type": "integer"
+					"type": "string"
 				},
 				"prescriptionDepartmentName": {
 					"title": "处方开立科室名称",
@@ -12683,6 +12554,10 @@
 				},
 				"sex": {
 					"title": "性别代码 GB/T2261.1",
+					"type": "string"
+				},
+				"storeHouseId": {
+					"title": "药房id",
 					"type": "string"
 				},
 				"tmcDecoctionCount": {
@@ -18708,8 +18583,18 @@
 					"title": "过敏史标志",
 					"type": "string"
 				},
+				"medicalDepartmentId": {
+					"title": "科室id",
+					"type": "string"
+				},
 				"medicalDepartmentName": {
 					"title": "科室名称",
+					"type": "string"
+				},
+				"medicalOrganizationCode": {
+					"type": "string"
+				},
+				"medicalOrganizationName": {
 					"type": "string"
 				},
 				"operationCode": {
@@ -19249,9 +19134,8 @@
 					"type": "string"
 				},
 				"electronicNumber": {
-					"format": "int32",
 					"title": "电子申请单编号",
-					"type": "integer"
+					"type": "string"
 				},
 				"examineDoctorName": {
 					"title": "审核医师签名",
@@ -19354,9 +19238,8 @@
 					"type": "string"
 				},
 				"medicalDepartmentId": {
-					"format": "int32",
 					"title": "科室id",
-					"type": "integer"
+					"type": "string"
 				},
 				"medicalDepartmentName": {
 					"title": "科室名称",
@@ -19364,6 +19247,9 @@
 				},
 				"medicalOrganizationCode": {
 					"title": "医疗机构组织机构代码WS218",
+					"type": "string"
+				},
+				"medicalOrganizationName": {
 					"type": "string"
 				},
 				"narcotismCode": {
@@ -19554,6 +19440,10 @@
 					"title": "药物规格",
 					"type": "string"
 				},
+				"giveMode": {
+					"title": "给药方式",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"title": "主键id",
@@ -19597,9 +19487,8 @@
 					"type": "integer"
 				},
 				"prescriptionDepartmentId": {
-					"format": "int32",
 					"title": "处方开立科室id",
-					"type": "integer"
+					"type": "string"
 				},
 				"prescriptionDepartmentName": {
 					"title": "处方开立科室名称",
@@ -19644,6 +19533,10 @@
 				},
 				"sex": {
 					"title": "性别代码 GB/T2261.1",
+					"type": "string"
+				},
+				"storeHouseId": {
+					"title": "药房id",
 					"type": "string"
 				},
 				"tmcDecoctionCount": {
@@ -22079,36 +21972,6 @@
 			"title": "药材字典表",
 			"type": "object"
 		},
-		"medicinal_material_dictMedicinalMaterialDict": {
-			"properties": {
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"mechanism_medicinal_material_code": {
-					"title": "机构药材code",
-					"type": "string"
-				},
-				"medicinal_material_code": {
-					"title": "素问药材编码",
-					"type": "string"
-				},
-				"update_time": {
-					"title": "更新时间",
-					"type": "string"
-				}
-			},
-			"title": "药材字典表",
-			"type": "object"
-		},
 		"medicine_diagnosisListResponse": {
 			"properties": {
 				"items": {
@@ -22850,8 +22713,7 @@
 					"type": "array"
 				},
 				"machining_type": {
-					"format": "int64",
-					"title": "加工类型, 1无 2代煎 3打粉",
+					"title": "加工类型, 中药服法id",
 					"type": "string"
 				},
 				"name": {
@@ -22899,8 +22761,7 @@
 					"type": "array"
 				},
 				"machining_type": {
-					"format": "int64",
-					"title": "加工类型, 1无 2代煎 3打粉",
+					"title": "加工类型, 中药服法id",
 					"type": "string"
 				},
 				"name": {
@@ -23070,6 +22931,9 @@
 					"format": "int64",
 					"type": "string"
 				},
+				"ai_recommend": {
+					"type": "boolean"
+				},
 				"content": {
 					"type": "string"
 				},
@@ -23088,6 +22952,12 @@
 					"title": "首次发送时为空数组",
 					"type": "array"
 				},
+				"pulse": {
+					"items": {
+						"type": "string"
+					},
+					"type": "array"
+				},
 				"sex": {
 					"format": "int64",
 					"title": "0男1女",
@@ -23099,6 +22969,12 @@
 						"type": "object"
 					},
 					"title": "首次发送时为空数组",
+					"type": "array"
+				},
+				"tongue": {
+					"items": {
+						"type": "string"
+					},
 					"type": "array"
 				}
 			},
