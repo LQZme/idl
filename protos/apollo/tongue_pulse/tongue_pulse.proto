@@ -58,5 +58,5 @@ message DeleteRequest {
 }
 
 message ListRequest {
-  int64 type = 1; // 类型 1舌象 2脉象 3AI
+  int64 item_type = 1; // 类型 1舌象 2脉象 3AI
 }
