@@ -2444,10 +2444,20 @@ public final class QiboAssistantClass {
      *引用内容
      * </pre>
      *
-     * <code>int64 quote_content = 7;</code>
+     * <code>string quote_content = 7;</code>
      * @return The quoteContent.
      */
-    long getQuoteContent();
+    java.lang.String getQuoteContent();
+    /**
+     * <pre>
+     *引用内容
+     * </pre>
+     *
+     * <code>string quote_content = 7;</code>
+     * @return The bytes for quoteContent.
+     */
+    com.google.protobuf.ByteString
+        getQuoteContentBytes();
   }
   /**
    * Protobuf type {@code apollo.qibo_assistant.AssistantItem}
@@ -2467,6 +2477,7 @@ public final class QiboAssistantClass {
       patientId_ = "";
       createTime_ = "";
       role_ = "";
+      quoteContent_ = "";
     }
 
     @java.lang.Override
@@ -2724,18 +2735,50 @@ public final class QiboAssistantClass {
     }
 
     public static final int QUOTE_CONTENT_FIELD_NUMBER = 7;
-    private long quoteContent_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object quoteContent_ = "";
     /**
      * <pre>
      *引用内容
      * </pre>
      *
-     * <code>int64 quote_content = 7;</code>
+     * <code>string quote_content = 7;</code>
      * @return The quoteContent.
      */
     @java.lang.Override
-    public long getQuoteContent() {
-      return quoteContent_;
+    public java.lang.String getQuoteContent() {
+      java.lang.Object ref = quoteContent_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        quoteContent_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *引用内容
+     * </pre>
+     *
+     * <code>string quote_content = 7;</code>
+     * @return The bytes for quoteContent.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getQuoteContentBytes() {
+      java.lang.Object ref = quoteContent_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        quoteContent_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -2770,8 +2813,8 @@ public final class QiboAssistantClass {
       if (status_ != 0L) {
         output.writeInt64(6, status_);
       }
-      if (quoteContent_ != 0L) {
-        output.writeInt64(7, quoteContent_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(quoteContent_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, quoteContent_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -2801,9 +2844,8 @@ public final class QiboAssistantClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(6, status_);
       }
-      if (quoteContent_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(7, quoteContent_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(quoteContent_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, quoteContent_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2832,8 +2874,8 @@ public final class QiboAssistantClass {
           .equals(other.getRole())) return false;
       if (getStatus()
           != other.getStatus()) return false;
-      if (getQuoteContent()
-          != other.getQuoteContent()) return false;
+      if (!getQuoteContent()
+          .equals(other.getQuoteContent())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2859,8 +2901,7 @@ public final class QiboAssistantClass {
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getStatus());
       hash = (37 * hash) + QUOTE_CONTENT_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getQuoteContent());
+      hash = (53 * hash) + getQuoteContent().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2998,7 +3039,7 @@ public final class QiboAssistantClass {
         createTime_ = "";
         role_ = "";
         status_ = 0L;
-        quoteContent_ = 0L;
+        quoteContent_ = "";
         return this;
       }
 
@@ -3127,8 +3168,10 @@ public final class QiboAssistantClass {
         if (other.getStatus() != 0L) {
           setStatus(other.getStatus());
         }
-        if (other.getQuoteContent() != 0L) {
-          setQuoteContent(other.getQuoteContent());
+        if (!other.getQuoteContent().isEmpty()) {
+          quoteContent_ = other.quoteContent_;
+          bitField0_ |= 0x00000040;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -3186,11 +3229,11 @@ public final class QiboAssistantClass {
                 bitField0_ |= 0x00000020;
                 break;
               } // case 48
-              case 56: {
-                quoteContent_ = input.readInt64();
+              case 58: {
+                quoteContent_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 56
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3672,30 +3715,60 @@ public final class QiboAssistantClass {
         return this;
       }
 
-      private long quoteContent_ ;
+      private java.lang.Object quoteContent_ = "";
       /**
        * <pre>
        *引用内容
        * </pre>
        *
-       * <code>int64 quote_content = 7;</code>
+       * <code>string quote_content = 7;</code>
        * @return The quoteContent.
        */
-      @java.lang.Override
-      public long getQuoteContent() {
-        return quoteContent_;
+      public java.lang.String getQuoteContent() {
+        java.lang.Object ref = quoteContent_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          quoteContent_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        *引用内容
        * </pre>
        *
-       * <code>int64 quote_content = 7;</code>
+       * <code>string quote_content = 7;</code>
+       * @return The bytes for quoteContent.
+       */
+      public com.google.protobuf.ByteString
+          getQuoteContentBytes() {
+        java.lang.Object ref = quoteContent_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          quoteContent_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *引用内容
+       * </pre>
+       *
+       * <code>string quote_content = 7;</code>
        * @param value The quoteContent to set.
        * @return This builder for chaining.
        */
-      public Builder setQuoteContent(long value) {
-
+      public Builder setQuoteContent(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         quoteContent_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
@@ -3706,12 +3779,30 @@ public final class QiboAssistantClass {
        *引用内容
        * </pre>
        *
-       * <code>int64 quote_content = 7;</code>
+       * <code>string quote_content = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearQuoteContent() {
+        quoteContent_ = getDefaultInstance().getQuoteContent();
         bitField0_ = (bitField0_ & ~0x00000040);
-        quoteContent_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *引用内容
+       * </pre>
+       *
+       * <code>string quote_content = 7;</code>
+       * @param value The bytes for quoteContent to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuoteContentBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        quoteContent_ = value;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -5879,7 +5970,7 @@ public final class QiboAssistantClass {
       "\216\001\n\rAssistantItem\022\017\n\007content\030\001 \001(\t\022\016\n\006do" +
       "ctor\030\002 \001(\t\022\022\n\npatient_id\030\003 \001(\t\022\023\n\013create" +
       "_time\030\004 \001(\t\022\014\n\004role\030\005 \001(\t\022\016\n\006status\030\006 \001(" +
-      "\003\022\025\n\rquote_content\030\007 \001(\003\"\265\001\n\010Question\022\025\n" +
+      "\003\022\025\n\rquote_content\030\007 \001(\t\"\265\001\n\010Question\022\025\n" +
       "\rquestion_type\030\001 \001(\t\022\022\n\nsession_id\030\002 \001(\t" +
       "\022\016\n\006doctor\030\004 \001(\t\022\022\n\npatient_id\030\005 \001(\t\022\022\n\n" +
       "message_id\030\006 \001(\t\022\022\n\nmodel_type\030\007 \001(\t\022\023\n\013" +

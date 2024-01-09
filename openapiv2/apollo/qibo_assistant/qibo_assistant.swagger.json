@@ -87,7 +87,6 @@
         },
         "quote_content": {
           "type": "string",
-          "format": "int64",
           "title": "引用内容"
         }
       }
