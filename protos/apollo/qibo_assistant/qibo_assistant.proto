@@ -25,22 +25,19 @@ message QuestionInfo {
 }
 
 message AssistantLog {
-  Qa question = 2; // 问题
-  Qa answer = 3; // 答案
-  string doctor = 4; // 医生
-  string patient_id = 5; // 患者id
-  string create_time = 6;
-  int64 status = 7; // 状态，1进行中 -1停止
+  repeated AssistantItem item = 1;
+  int64 total = 2;
+  int64 page = 3;
+  int64 size = 4;
 }
 
-message Qa {
-  string type = 1;
-  repeated string content = 2;
-  string timestamp = 3;
-  string userid = 4;
-  string message_id = 5;
-  string role = 6;
-  string function = 7;
+message AssistantItem {
+  string content= 1; // 内容
+  string doctor = 2; // 医生
+  string patient_id = 3; // 患者id
+  string create_time = 4;
+  string role = 5;
+  int64 status = 6; // 状态，1进行中 -1停止
 }
 
 message Question {
