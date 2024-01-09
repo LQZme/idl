@@ -166,71 +166,45 @@ func (m *AssistantLog) validate(all bool) error {
 
 	var errors []error
 
-	if all {
-		switch v := interface{}(m.GetQuestion()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, AssistantLogValidationError{
-					field:  "Question",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
+	for idx, item := range m.GetItem() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AssistantLogValidationError{
+						field:  fmt.Sprintf("Item[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AssistantLogValidationError{
+						field:  fmt.Sprintf("Item[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
 			}
-		case interface{ Validate() error }:
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				errors = append(errors, AssistantLogValidationError{
-					field:  "Question",
+				return AssistantLogValidationError{
+					field:  fmt.Sprintf("Item[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
-				})
+				}
 			}
 		}
-	} else if v, ok := interface{}(m.GetQuestion()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return AssistantLogValidationError{
-				field:  "Question",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
+
 	}
 
-	if all {
-		switch v := interface{}(m.GetAnswer()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, AssistantLogValidationError{
-					field:  "Answer",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, AssistantLogValidationError{
-					field:  "Answer",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetAnswer()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return AssistantLogValidationError{
-				field:  "Answer",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
+	// no validation rules for Total
 
-	// no validation rules for Doctor
+	// no validation rules for Page
 
-	// no validation rules for PatientId
-
-	// no validation rules for CreateTime
-
-	// no validation rules for Status
+	// no validation rules for Size
 
 	if len(errors) > 0 {
 		return AssistantLogMultiError(errors)
@@ -309,52 +283,54 @@ var _ interface {
 	ErrorName() string
 } = AssistantLogValidationError{}
 
-// Validate checks the field values on Qa with the rules defined in the proto
-// definition for this message. If any rules are violated, the first error
-// encountered is returned, or nil if there are no violations.
-func (m *Qa) Validate() error {
+// Validate checks the field values on AssistantItem with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *AssistantItem) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on Qa with the rules defined in the
-// proto definition for this message. If any rules are violated, the result is
-// a list of violation errors wrapped in QaMultiError, or nil if none found.
-func (m *Qa) ValidateAll() error {
+// ValidateAll checks the field values on AssistantItem with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in AssistantItemMultiError, or
+// nil if none found.
+func (m *AssistantItem) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *Qa) validate(all bool) error {
+func (m *AssistantItem) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
 
 	var errors []error
 
-	// no validation rules for Type
+	// no validation rules for Content
 
-	// no validation rules for Timestamp
+	// no validation rules for Doctor
 
-	// no validation rules for Userid
+	// no validation rules for PatientId
 
-	// no validation rules for MessageId
+	// no validation rules for CreateTime
 
 	// no validation rules for Role
 
-	// no validation rules for Function
+	// no validation rules for Status
 
 	if len(errors) > 0 {
-		return QaMultiError(errors)
+		return AssistantItemMultiError(errors)
 	}
 
 	return nil
 }
 
-// QaMultiError is an error wrapping multiple validation errors returned by
-// Qa.ValidateAll() if the designated constraints aren't met.
-type QaMultiError []error
+// AssistantItemMultiError is an error wrapping multiple validation errors
+// returned by AssistantItem.ValidateAll() if the designated constraints
+// aren't met.
+type AssistantItemMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m QaMultiError) Error() string {
+func (m AssistantItemMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -363,11 +339,11 @@ func (m QaMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m QaMultiError) AllErrors() []error { return m }
+func (m AssistantItemMultiError) AllErrors() []error { return m }
 
-// QaValidationError is the validation error returned by Qa.Validate if the
-// designated constraints aren't met.
-type QaValidationError struct {
+// AssistantItemValidationError is the validation error returned by
+// AssistantItem.Validate if the designated constraints aren't met.
+type AssistantItemValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -375,22 +351,22 @@ type QaValidationError struct {
 }
 
 // Field function returns field value.
-func (e QaValidationError) Field() string { return e.field }
+func (e AssistantItemValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e QaValidationError) Reason() string { return e.reason }
+func (e AssistantItemValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e QaValidationError) Cause() error { return e.cause }
+func (e AssistantItemValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e QaValidationError) Key() bool { return e.key }
+func (e AssistantItemValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e QaValidationError) ErrorName() string { return "QaValidationError" }
+func (e AssistantItemValidationError) ErrorName() string { return "AssistantItemValidationError" }
 
 // Error satisfies the builtin error interface
-func (e QaValidationError) Error() string {
+func (e AssistantItemValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -402,14 +378,14 @@ func (e QaValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sQa.%s: %s%s",
+		"invalid %sAssistantItem.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = QaValidationError{}
+var _ error = AssistantItemValidationError{}
 
 var _ interface {
 	Field() string
@@ -417,7 +393,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = QaValidationError{}
+} = AssistantItemValidationError{}
 
 // Validate checks the field values on Question with the rules defined in the
 // proto definition for this message. If any rules are violated, the first

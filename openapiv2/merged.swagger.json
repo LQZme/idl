@@ -23063,6 +23063,34 @@
 			},
 			"type": "object"
 		},
+		"qibo_assistantAssistantItem": {
+			"properties": {
+				"content": {
+					"title": "内容",
+					"type": "string"
+				},
+				"create_time": {
+					"type": "string"
+				},
+				"doctor": {
+					"title": "医生",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"role": {
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态，1进行中 -1停止",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"qibo_assistantAssistantLog": {
 			"properties": {
 				"answer": {

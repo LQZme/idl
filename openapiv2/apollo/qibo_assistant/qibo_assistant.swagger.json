@@ -59,16 +59,12 @@
       },
       "additionalProperties": {}
     },
-    "qibo_assistantAssistantLog": {
+    "qibo_assistantAssistantItem": {
       "type": "object",
       "properties": {
-        "question": {
-          "$ref": "#/definitions/qibo_assistantQa",
-          "title": "问题"
-        },
-        "answer": {
-          "$ref": "#/definitions/qibo_assistantQa",
-          "title": "答案"
+        "content": {
+          "type": "string",
+          "title": "内容"
         },
         "doctor": {
           "type": "string",
@@ -81,6 +77,9 @@
         "create_time": {
           "type": "string"
         },
+        "role": {
+          "type": "string"
+        },
         "status": {
           "type": "string",
           "format": "int64",
@@ -88,32 +87,27 @@
         }
       }
     },
-    "qibo_assistantQa": {
+    "qibo_assistantAssistantLog": {
       "type": "object",
       "properties": {
-        "type": {
-          "type": "string"
-        },
-        "content": {
+        "item": {
           "type": "array",
           "items": {
-            "type": "string"
+            "type": "object",
+            "$ref": "#/definitions/qibo_assistantAssistantItem"
           }
         },
-        "timestamp": {
-          "type": "string"
+        "total": {
+          "type": "string",
+          "format": "int64"
         },
-        "userid": {
-          "type": "string"
+        "page": {
+          "type": "string",
+          "format": "int64"
         },
-        "message_id": {
-          "type": "string"
-        },
-        "role": {
-          "type": "string"
-        },
-        "function": {
-          "type": "string"
+        "size": {
+          "type": "string",
+          "format": "int64"
         }
       }
     },
