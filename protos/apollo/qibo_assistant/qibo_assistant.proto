@@ -21,7 +21,8 @@ message QuestionInfo {
   string content = 2; // 内容
   string doctor = 3; // 医生
   string patient_id = 4; // 患者id
-  string size = 5; // 患者id
+  int64 size = 5; // 页数
+  int64 page = 6; // 页码
 }
 
 message AssistantLog {
@@ -38,6 +39,7 @@ message AssistantItem {
   string create_time = 4;
   string role = 5;
   int64 status = 6; // 状态，1进行中 -1停止
+  int64 quote_content = 7; //引用内容
 }
 
 message Question {
