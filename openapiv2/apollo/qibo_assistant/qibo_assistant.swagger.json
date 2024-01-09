@@ -84,6 +84,11 @@
           "type": "string",
           "format": "int64",
           "title": "状态，1进行中 -1停止"
+        },
+        "quote_content": {
+          "type": "string",
+          "format": "int64",
+          "title": "引用内容"
         }
       }
     },
@@ -132,7 +137,13 @@
         },
         "size": {
           "type": "string",
-          "title": "患者id"
+          "format": "int64",
+          "title": "页数"
+        },
+        "page": {
+          "type": "string",
+          "format": "int64",
+          "title": "页码"
         }
       }
     },

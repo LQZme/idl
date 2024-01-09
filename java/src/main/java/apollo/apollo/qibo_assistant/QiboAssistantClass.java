@@ -100,23 +100,23 @@ public final class QiboAssistantClass {
 
     /**
      * <pre>
-     * 患者id
+     * 页数
      * </pre>
      *
-     * <code>string size = 5;</code>
+     * <code>int64 size = 5;</code>
      * @return The size.
      */
-    java.lang.String getSize();
+    long getSize();
+
     /**
      * <pre>
-     * 患者id
+     * 页码
      * </pre>
      *
-     * <code>string size = 5;</code>
-     * @return The bytes for size.
+     * <code>int64 page = 6;</code>
+     * @return The page.
      */
-    com.google.protobuf.ByteString
-        getSizeBytes();
+    long getPage();
   }
   /**
    * Protobuf type {@code apollo.qibo_assistant.QuestionInfo}
@@ -135,7 +135,6 @@ public final class QiboAssistantClass {
       content_ = "";
       doctor_ = "";
       patientId_ = "";
-      size_ = "";
     }
 
     @java.lang.Override
@@ -347,50 +346,33 @@ public final class QiboAssistantClass {
     }
 
     public static final int SIZE_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object size_ = "";
+    private long size_ = 0L;
     /**
      * <pre>
-     * 患者id
+     * 页数
      * </pre>
      *
-     * <code>string size = 5;</code>
+     * <code>int64 size = 5;</code>
      * @return The size.
      */
     @java.lang.Override
-    public java.lang.String getSize() {
-      java.lang.Object ref = size_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        size_ = s;
-        return s;
-      }
+    public long getSize() {
+      return size_;
     }
+
+    public static final int PAGE_FIELD_NUMBER = 6;
+    private long page_ = 0L;
     /**
      * <pre>
-     * 患者id
+     * 页码
      * </pre>
      *
-     * <code>string size = 5;</code>
-     * @return The bytes for size.
+     * <code>int64 page = 6;</code>
+     * @return The page.
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getSizeBytes() {
-      java.lang.Object ref = size_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        size_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getPage() {
+      return page_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -419,8 +401,11 @@ public final class QiboAssistantClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, patientId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(size_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, size_);
+      if (size_ != 0L) {
+        output.writeInt64(5, size_);
+      }
+      if (page_ != 0L) {
+        output.writeInt64(6, page_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -443,8 +428,13 @@ public final class QiboAssistantClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, patientId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(size_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, size_);
+      if (size_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, size_);
+      }
+      if (page_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(6, page_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -469,8 +459,10 @@ public final class QiboAssistantClass {
           .equals(other.getDoctor())) return false;
       if (!getPatientId()
           .equals(other.getPatientId())) return false;
-      if (!getSize()
-          .equals(other.getSize())) return false;
+      if (getSize()
+          != other.getSize()) return false;
+      if (getPage()
+          != other.getPage()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -491,7 +483,11 @@ public final class QiboAssistantClass {
       hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getPatientId().hashCode();
       hash = (37 * hash) + SIZE_FIELD_NUMBER;
-      hash = (53 * hash) + getSize().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getSize());
+      hash = (37 * hash) + PAGE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPage());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -627,7 +623,8 @@ public final class QiboAssistantClass {
         content_ = "";
         doctor_ = "";
         patientId_ = "";
-        size_ = "";
+        size_ = 0L;
+        page_ = 0L;
         return this;
       }
 
@@ -675,6 +672,9 @@ public final class QiboAssistantClass {
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.size_ = size_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.page_ = page_;
         }
       }
 
@@ -742,10 +742,11 @@ public final class QiboAssistantClass {
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (!other.getSize().isEmpty()) {
-          size_ = other.size_;
-          bitField0_ |= 0x00000010;
-          onChanged();
+        if (other.getSize() != 0L) {
+          setSize(other.getSize());
+        }
+        if (other.getPage() != 0L) {
+          setPage(other.getPage());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -793,11 +794,16 @@ public final class QiboAssistantClass {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
-              case 42: {
-                size_ = input.readStringRequireUtf8();
+              case 40: {
+                size_ = input.readInt64();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 42
+              } // case 40
+              case 48: {
+                page_ = input.readInt64();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1183,60 +1189,30 @@ public final class QiboAssistantClass {
         return this;
       }
 
-      private java.lang.Object size_ = "";
+      private long size_ ;
       /**
        * <pre>
-       * 患者id
+       * 页数
        * </pre>
        *
-       * <code>string size = 5;</code>
+       * <code>int64 size = 5;</code>
        * @return The size.
        */
-      public java.lang.String getSize() {
-        java.lang.Object ref = size_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          size_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getSize() {
+        return size_;
       }
       /**
        * <pre>
-       * 患者id
+       * 页数
        * </pre>
        *
-       * <code>string size = 5;</code>
-       * @return The bytes for size.
-       */
-      public com.google.protobuf.ByteString
-          getSizeBytes() {
-        java.lang.Object ref = size_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          size_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 患者id
-       * </pre>
-       *
-       * <code>string size = 5;</code>
+       * <code>int64 size = 5;</code>
        * @param value The size to set.
        * @return This builder for chaining.
        */
-      public Builder setSize(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setSize(long value) {
+
         size_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
@@ -1244,33 +1220,59 @@ public final class QiboAssistantClass {
       }
       /**
        * <pre>
-       * 患者id
+       * 页数
        * </pre>
        *
-       * <code>string size = 5;</code>
+       * <code>int64 size = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearSize() {
-        size_ = getDefaultInstance().getSize();
         bitField0_ = (bitField0_ & ~0x00000010);
+        size_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long page_ ;
+      /**
+       * <pre>
+       * 页码
+       * </pre>
+       *
+       * <code>int64 page = 6;</code>
+       * @return The page.
+       */
+      @java.lang.Override
+      public long getPage() {
+        return page_;
+      }
+      /**
+       * <pre>
+       * 页码
+       * </pre>
+       *
+       * <code>int64 page = 6;</code>
+       * @param value The page to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPage(long value) {
+
+        page_ = value;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 患者id
+       * 页码
        * </pre>
        *
-       * <code>string size = 5;</code>
-       * @param value The bytes for size to set.
+       * <code>int64 page = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder setSizeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        size_ = value;
-        bitField0_ |= 0x00000010;
+      public Builder clearPage() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        page_ = 0L;
         onChanged();
         return this;
       }
@@ -2436,6 +2438,16 @@ public final class QiboAssistantClass {
      * @return The status.
      */
     long getStatus();
+
+    /**
+     * <pre>
+     *引用内容
+     * </pre>
+     *
+     * <code>int64 quote_content = 7;</code>
+     * @return The quoteContent.
+     */
+    long getQuoteContent();
   }
   /**
    * Protobuf type {@code apollo.qibo_assistant.AssistantItem}
@@ -2711,6 +2723,21 @@ public final class QiboAssistantClass {
       return status_;
     }
 
+    public static final int QUOTE_CONTENT_FIELD_NUMBER = 7;
+    private long quoteContent_ = 0L;
+    /**
+     * <pre>
+     *引用内容
+     * </pre>
+     *
+     * <code>int64 quote_content = 7;</code>
+     * @return The quoteContent.
+     */
+    @java.lang.Override
+    public long getQuoteContent() {
+      return quoteContent_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2743,6 +2770,9 @@ public final class QiboAssistantClass {
       if (status_ != 0L) {
         output.writeInt64(6, status_);
       }
+      if (quoteContent_ != 0L) {
+        output.writeInt64(7, quoteContent_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2771,6 +2801,10 @@ public final class QiboAssistantClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(6, status_);
       }
+      if (quoteContent_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(7, quoteContent_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -2798,6 +2832,8 @@ public final class QiboAssistantClass {
           .equals(other.getRole())) return false;
       if (getStatus()
           != other.getStatus()) return false;
+      if (getQuoteContent()
+          != other.getQuoteContent()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2822,6 +2858,9 @@ public final class QiboAssistantClass {
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getStatus());
+      hash = (37 * hash) + QUOTE_CONTENT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getQuoteContent());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2959,6 +2998,7 @@ public final class QiboAssistantClass {
         createTime_ = "";
         role_ = "";
         status_ = 0L;
+        quoteContent_ = 0L;
         return this;
       }
 
@@ -3009,6 +3049,9 @@ public final class QiboAssistantClass {
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.status_ = status_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.quoteContent_ = quoteContent_;
         }
       }
 
@@ -3084,6 +3127,9 @@ public final class QiboAssistantClass {
         if (other.getStatus() != 0L) {
           setStatus(other.getStatus());
         }
+        if (other.getQuoteContent() != 0L) {
+          setQuoteContent(other.getQuoteContent());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3140,6 +3186,11 @@ public final class QiboAssistantClass {
                 bitField0_ |= 0x00000020;
                 break;
               } // case 48
+              case 56: {
+                quoteContent_ = input.readInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3617,6 +3668,50 @@ public final class QiboAssistantClass {
       public Builder clearStatus() {
         bitField0_ = (bitField0_ & ~0x00000020);
         status_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long quoteContent_ ;
+      /**
+       * <pre>
+       *引用内容
+       * </pre>
+       *
+       * <code>int64 quote_content = 7;</code>
+       * @return The quoteContent.
+       */
+      @java.lang.Override
+      public long getQuoteContent() {
+        return quoteContent_;
+      }
+      /**
+       * <pre>
+       *引用内容
+       * </pre>
+       *
+       * <code>int64 quote_content = 7;</code>
+       * @param value The quoteContent to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuoteContent(long value) {
+
+        quoteContent_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *引用内容
+       * </pre>
+       *
+       * <code>int64 quote_content = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQuoteContent() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        quoteContent_ = 0L;
         onChanged();
         return this;
       }
@@ -5775,26 +5870,27 @@ public final class QiboAssistantClass {
     java.lang.String[] descriptorData = {
       "\n*apollo/qibo_assistant/qibo_assistant.p" +
       "roto\022\025apollo.qibo_assistant\032\034google/api/" +
-      "annotations.proto\"_\n\014QuestionInfo\022\014\n\004typ" +
+      "annotations.proto\"m\n\014QuestionInfo\022\014\n\004typ" +
       "e\030\001 \001(\t\022\017\n\007content\030\002 \001(\t\022\016\n\006doctor\030\003 \001(\t" +
-      "\022\022\n\npatient_id\030\004 \001(\t\022\014\n\004size\030\005 \001(\t\"m\n\014As" +
-      "sistantLog\0222\n\004item\030\001 \003(\0132$.apollo.qibo_a" +
-      "ssistant.AssistantItem\022\r\n\005total\030\002 \001(\003\022\014\n" +
-      "\004page\030\003 \001(\003\022\014\n\004size\030\004 \001(\003\"w\n\rAssistantIt" +
-      "em\022\017\n\007content\030\001 \001(\t\022\016\n\006doctor\030\002 \001(\t\022\022\n\np" +
-      "atient_id\030\003 \001(\t\022\023\n\013create_time\030\004 \001(\t\022\014\n\004" +
-      "role\030\005 \001(\t\022\016\n\006status\030\006 \001(\003\"\265\001\n\010Question\022" +
-      "\025\n\rquestion_type\030\001 \001(\t\022\022\n\nsession_id\030\002 \001" +
-      "(\t\022\016\n\006doctor\030\004 \001(\t\022\022\n\npatient_id\030\005 \001(\t\022\022" +
-      "\n\nmessage_id\030\006 \001(\t\022\022\n\nmodel_type\030\007 \001(\t\022\023" +
-      "\n\013create_time\030\010 \001(\t\022\014\n\004role\030\003 \001(\t\022\017\n\007con" +
-      "tent\030\t \001(\t2\217\001\n\024QiboAssistantService\022w\n\010Q" +
-      "uestion\022#.apollo.qibo_assistant.Question" +
-      "Info\032#.apollo.qibo_assistant.AssistantLo" +
-      "g\"!\202\323\344\223\002\033\"\026/v1/assistant/question:\001*Bd\n\025" +
-      "apollo.qibo_assistantB\022QiboAssistantClas" +
-      "sZ7gitlab.yzygs.com/physician/idl/go/apo" +
-      "llo/qibo_assistantb\006proto3"
+      "\022\022\n\npatient_id\030\004 \001(\t\022\014\n\004size\030\005 \001(\003\022\014\n\004pa" +
+      "ge\030\006 \001(\003\"m\n\014AssistantLog\0222\n\004item\030\001 \003(\0132$" +
+      ".apollo.qibo_assistant.AssistantItem\022\r\n\005" +
+      "total\030\002 \001(\003\022\014\n\004page\030\003 \001(\003\022\014\n\004size\030\004 \001(\003\"" +
+      "\216\001\n\rAssistantItem\022\017\n\007content\030\001 \001(\t\022\016\n\006do" +
+      "ctor\030\002 \001(\t\022\022\n\npatient_id\030\003 \001(\t\022\023\n\013create" +
+      "_time\030\004 \001(\t\022\014\n\004role\030\005 \001(\t\022\016\n\006status\030\006 \001(" +
+      "\003\022\025\n\rquote_content\030\007 \001(\003\"\265\001\n\010Question\022\025\n" +
+      "\rquestion_type\030\001 \001(\t\022\022\n\nsession_id\030\002 \001(\t" +
+      "\022\016\n\006doctor\030\004 \001(\t\022\022\n\npatient_id\030\005 \001(\t\022\022\n\n" +
+      "message_id\030\006 \001(\t\022\022\n\nmodel_type\030\007 \001(\t\022\023\n\013" +
+      "create_time\030\010 \001(\t\022\014\n\004role\030\003 \001(\t\022\017\n\007conte" +
+      "nt\030\t \001(\t2\217\001\n\024QiboAssistantService\022w\n\010Que" +
+      "stion\022#.apollo.qibo_assistant.QuestionIn" +
+      "fo\032#.apollo.qibo_assistant.AssistantLog\"" +
+      "!\202\323\344\223\002\033\"\026/v1/assistant/question:\001*Bd\n\025ap" +
+      "ollo.qibo_assistantB\022QiboAssistantClassZ" +
+      "7gitlab.yzygs.com/physician/idl/go/apoll" +
+      "o/qibo_assistantb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -5806,7 +5902,7 @@ public final class QiboAssistantClass {
     internal_static_apollo_qibo_assistant_QuestionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_assistant_QuestionInfo_descriptor,
-        new java.lang.String[] { "Type", "Content", "Doctor", "PatientId", "Size", });
+        new java.lang.String[] { "Type", "Content", "Doctor", "PatientId", "Size", "Page", });
     internal_static_apollo_qibo_assistant_AssistantLog_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_qibo_assistant_AssistantLog_fieldAccessorTable = new
@@ -5818,7 +5914,7 @@ public final class QiboAssistantClass {
     internal_static_apollo_qibo_assistant_AssistantItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_assistant_AssistantItem_descriptor,
-        new java.lang.String[] { "Content", "Doctor", "PatientId", "CreateTime", "Role", "Status", });
+        new java.lang.String[] { "Content", "Doctor", "PatientId", "CreateTime", "Role", "Status", "QuoteContent", });
     internal_static_apollo_qibo_assistant_Question_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_qibo_assistant_Question_fieldAccessorTable = new
