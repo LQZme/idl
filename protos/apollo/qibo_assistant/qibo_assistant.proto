@@ -1,0 +1,57 @@
+syntax = "proto3";
+
+package apollo.qibo_assistant;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/qibo_assistant";
+option java_package = "apollo.qibo_assistant";
+option java_outer_classname = "QiboAssistantClass";
+import "google/api/annotations.proto";
+
+service QiboAssistantService {
+  rpc Question(QuestionInfo) returns(AssistantLog) {
+    option (google.api.http) = {
+      post: "/v1/assistant/question"
+      body: "*"
+    };
+  };
+}
+
+message QuestionInfo {
+  string type = 1; // 类型
+  string content = 2; // 内容
+  string doctor = 3; // 医生
+  string patient_id = 4; // 患者id
+  int64 size = 5; // 页数
+  int64 page = 6; // 页码
+}
+
+message AssistantLog {
+  repeated AssistantItem item = 1;
+  int64 total = 2;
+  int64 page = 3;
+  int64 size = 4;
+}
+
+message AssistantItem {
+  string content= 1; // 内容
+  string doctor = 2; // 医生
+  string patient_id = 3; // 患者id
+  string create_time = 4;
+  string role = 5;
+  int64 status = 6; // 状态，1进行中 -1停止
+  string quote_content = 7; //引用内容
+}
+
+message Question {
+  string question_type = 1; // 类型 text 文本img 图片
+  string session_id = 2; //查询条件 医生id-患者id-年月日
+  string doctor = 4; // 医生
+  string patient_id = 5; // 患者id
+  string message_id = 6; //会话uuid
+  string model_type = 7;  //引用模型类型
+  string create_time = 8; //创建时间
+  string role = 3;      //消息类型 user 问 ai答
+  string content = 9;      //返回内容
+}
+
+
