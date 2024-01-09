@@ -106,7 +106,7 @@ public final class TonguePulseOuterClass {
 
     /**
      * <pre>
-     * 类型 1舌象 2脉象
+     * 类型 1舌象 2脉象 3AI
      * </pre>
      *
      * <code>int64 type = 6;</code>
@@ -402,7 +402,7 @@ public final class TonguePulseOuterClass {
     private long type_ = 0L;
     /**
      * <pre>
-     * 类型 1舌象 2脉象
+     * 类型 1舌象 2脉象 3AI
      * </pre>
      *
      * <code>int64 type = 6;</code>
@@ -1408,7 +1408,7 @@ public final class TonguePulseOuterClass {
       private long type_ ;
       /**
        * <pre>
-       * 类型 1舌象 2脉象
+       * 类型 1舌象 2脉象 3AI
        * </pre>
        *
        * <code>int64 type = 6;</code>
@@ -1420,7 +1420,7 @@ public final class TonguePulseOuterClass {
       }
       /**
        * <pre>
-       * 类型 1舌象 2脉象
+       * 类型 1舌象 2脉象 3AI
        * </pre>
        *
        * <code>int64 type = 6;</code>
@@ -1436,7 +1436,7 @@ public final class TonguePulseOuterClass {
       }
       /**
        * <pre>
-       * 类型 1舌象 2脉象
+       * 类型 1舌象 2脉象 3AI
        * </pre>
        *
        * <code>int64 type = 6;</code>
@@ -2955,6 +2955,503 @@ public final class TonguePulseOuterClass {
 
   }
 
+  public interface ListRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.tongue_pulse.ListRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 类型 1舌象 2脉象 3AI
+     * </pre>
+     *
+     * <code>int64 item_type = 1;</code>
+     * @return The itemType.
+     */
+    long getItemType();
+  }
+  /**
+   * Protobuf type {@code apollo.tongue_pulse.ListRequest}
+   */
+  public static final class ListRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.tongue_pulse.ListRequest)
+      ListRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ListRequest.newBuilder() to construct.
+    private ListRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ListRequest() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ListRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_ListRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_ListRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.tonguePulse.TonguePulseOuterClass.ListRequest.class, apollo.tonguePulse.TonguePulseOuterClass.ListRequest.Builder.class);
+    }
+
+    public static final int ITEM_TYPE_FIELD_NUMBER = 1;
+    private long itemType_ = 0L;
+    /**
+     * <pre>
+     * 类型 1舌象 2脉象 3AI
+     * </pre>
+     *
+     * <code>int64 item_type = 1;</code>
+     * @return The itemType.
+     */
+    @java.lang.Override
+    public long getItemType() {
+      return itemType_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (itemType_ != 0L) {
+        output.writeInt64(1, itemType_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (itemType_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, itemType_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.tonguePulse.TonguePulseOuterClass.ListRequest)) {
+        return super.equals(obj);
+      }
+      apollo.tonguePulse.TonguePulseOuterClass.ListRequest other = (apollo.tonguePulse.TonguePulseOuterClass.ListRequest) obj;
+
+      if (getItemType()
+          != other.getItemType()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ITEM_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getItemType());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.ListRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.ListRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.ListRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.ListRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.ListRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.ListRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.ListRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.ListRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.ListRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.ListRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.ListRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.ListRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.tonguePulse.TonguePulseOuterClass.ListRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.tongue_pulse.ListRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.tongue_pulse.ListRequest)
+        apollo.tonguePulse.TonguePulseOuterClass.ListRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_ListRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_ListRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.tonguePulse.TonguePulseOuterClass.ListRequest.class, apollo.tonguePulse.TonguePulseOuterClass.ListRequest.Builder.class);
+      }
+
+      // Construct using apollo.tonguePulse.TonguePulseOuterClass.ListRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        itemType_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_ListRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.tonguePulse.TonguePulseOuterClass.ListRequest getDefaultInstanceForType() {
+        return apollo.tonguePulse.TonguePulseOuterClass.ListRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.tonguePulse.TonguePulseOuterClass.ListRequest build() {
+        apollo.tonguePulse.TonguePulseOuterClass.ListRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.tonguePulse.TonguePulseOuterClass.ListRequest buildPartial() {
+        apollo.tonguePulse.TonguePulseOuterClass.ListRequest result = new apollo.tonguePulse.TonguePulseOuterClass.ListRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.tonguePulse.TonguePulseOuterClass.ListRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.itemType_ = itemType_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.tonguePulse.TonguePulseOuterClass.ListRequest) {
+          return mergeFrom((apollo.tonguePulse.TonguePulseOuterClass.ListRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.tonguePulse.TonguePulseOuterClass.ListRequest other) {
+        if (other == apollo.tonguePulse.TonguePulseOuterClass.ListRequest.getDefaultInstance()) return this;
+        if (other.getItemType() != 0L) {
+          setItemType(other.getItemType());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                itemType_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long itemType_ ;
+      /**
+       * <pre>
+       * 类型 1舌象 2脉象 3AI
+       * </pre>
+       *
+       * <code>int64 item_type = 1;</code>
+       * @return The itemType.
+       */
+      @java.lang.Override
+      public long getItemType() {
+        return itemType_;
+      }
+      /**
+       * <pre>
+       * 类型 1舌象 2脉象 3AI
+       * </pre>
+       *
+       * <code>int64 item_type = 1;</code>
+       * @param value The itemType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setItemType(long value) {
+
+        itemType_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 类型 1舌象 2脉象 3AI
+       * </pre>
+       *
+       * <code>int64 item_type = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearItemType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        itemType_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.tongue_pulse.ListRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.tongue_pulse.ListRequest)
+    private static final apollo.tonguePulse.TonguePulseOuterClass.ListRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.tonguePulse.TonguePulseOuterClass.ListRequest();
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.ListRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ListRequest>
+        PARSER = new com.google.protobuf.AbstractParser<ListRequest>() {
+      @java.lang.Override
+      public ListRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ListRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ListRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.tonguePulse.TonguePulseOuterClass.ListRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_tongue_pulse_TonguePulse_descriptor;
   private static final 
@@ -2970,6 +3467,11 @@ public final class TonguePulseOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_tongue_pulse_DeleteRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_tongue_pulse_ListRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_tongue_pulse_ListRequest_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -2988,20 +3490,22 @@ public final class TonguePulseOuterClass {
       "\001(\003\022\023\n\013create_time\030\013 \001(\t\022\023\n\013update_time\030" +
       "\014 \001(\t\"?\n\014ListResponse\022/\n\005items\030\001 \003(\0132 .a" +
       "pollo.tongue_pulse.TonguePulse\"\033\n\rDelete" +
-      "Request\022\n\n\002id\030\001 \001(\0032\254\003\n\022TonguePulseServi" +
-      "ce\022[\n\004List\022\026.google.protobuf.Empty\032!.apo" +
-      "llo.tongue_pulse.ListResponse\"\030\202\323\344\223\002\022\022\020/" +
-      "v1/tongue_pulse\022i\n\006Create\022 .apollo.tongu" +
-      "e_pulse.TonguePulse\032 .apollo.tongue_puls" +
-      "e.TonguePulse\"\033\202\323\344\223\002\025\"\020/v1/tongue_pulse:" +
-      "\001*\022i\n\006Update\022 .apollo.tongue_pulse.Tongu" +
-      "ePulse\032 .apollo.tongue_pulse.TonguePulse" +
-      "\"\033\202\323\344\223\002\025\032\020/v1/tongue_pulse:\001*\022c\n\006Delete\022" +
-      "\".apollo.tongue_pulse.DeleteRequest\032\026.go" +
-      "ogle.protobuf.Empty\"\035\202\323\344\223\002\027*\025/v1/tongue_" +
-      "pulse/{id}Bb\n\022apollo.tonguePulseB\025Tongue" +
-      "PulseOuterClassZ5gitlab.yzygs.com/physic" +
-      "ian/idl/go/apollo/tongue_pulseb\006proto3"
+      "Request\022\n\n\002id\030\001 \001(\003\" \n\013ListRequest\022\021\n\tit" +
+      "em_type\030\001 \001(\0032\266\003\n\022TonguePulseService\022e\n\004" +
+      "List\022 .apollo.tongue_pulse.ListRequest\032!" +
+      ".apollo.tongue_pulse.ListResponse\"\030\202\323\344\223\002" +
+      "\022\022\020/v1/tongue_pulse\022i\n\006Create\022 .apollo.t" +
+      "ongue_pulse.TonguePulse\032 .apollo.tongue_" +
+      "pulse.TonguePulse\"\033\202\323\344\223\002\025\"\020/v1/tongue_pu" +
+      "lse:\001*\022i\n\006Update\022 .apollo.tongue_pulse.T" +
+      "onguePulse\032 .apollo.tongue_pulse.TongueP" +
+      "ulse\"\033\202\323\344\223\002\025\032\020/v1/tongue_pulse:\001*\022c\n\006Del" +
+      "ete\022\".apollo.tongue_pulse.DeleteRequest\032" +
+      "\026.google.protobuf.Empty\"\035\202\323\344\223\002\027*\025/v1/ton" +
+      "gue_pulse/{id}Bb\n\022apollo.tonguePulseB\025To" +
+      "nguePulseOuterClassZ5gitlab.yzygs.com/ph" +
+      "ysician/idl/go/apollo/tongue_pulseb\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3027,6 +3531,12 @@ public final class TonguePulseOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_tongue_pulse_DeleteRequest_descriptor,
         new java.lang.String[] { "Id", });
+    internal_static_apollo_tongue_pulse_ListRequest_descriptor =
+      getDescriptor().getMessageTypes().get(3);
+    internal_static_apollo_tongue_pulse_ListRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_tongue_pulse_ListRequest_descriptor,
+        new java.lang.String[] { "ItemType", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
