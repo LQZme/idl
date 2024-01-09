@@ -15,27 +15,27 @@ public final class TonguePulseServiceGrpc {
   public static final String SERVICE_NAME = "apollo.tongue_pulse.TonguePulseService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+  private static volatile io.grpc.MethodDescriptor<apollo.tonguePulse.TonguePulseOuterClass.ListRequest,
       apollo.tonguePulse.TonguePulseOuterClass.ListResponse> getListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "List",
-      requestType = com.google.protobuf.Empty.class,
+      requestType = apollo.tonguePulse.TonguePulseOuterClass.ListRequest.class,
       responseType = apollo.tonguePulse.TonguePulseOuterClass.ListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+  public static io.grpc.MethodDescriptor<apollo.tonguePulse.TonguePulseOuterClass.ListRequest,
       apollo.tonguePulse.TonguePulseOuterClass.ListResponse> getListMethod() {
-    io.grpc.MethodDescriptor<com.google.protobuf.Empty, apollo.tonguePulse.TonguePulseOuterClass.ListResponse> getListMethod;
+    io.grpc.MethodDescriptor<apollo.tonguePulse.TonguePulseOuterClass.ListRequest, apollo.tonguePulse.TonguePulseOuterClass.ListResponse> getListMethod;
     if ((getListMethod = TonguePulseServiceGrpc.getListMethod) == null) {
       synchronized (TonguePulseServiceGrpc.class) {
         if ((getListMethod = TonguePulseServiceGrpc.getListMethod) == null) {
           TonguePulseServiceGrpc.getListMethod = getListMethod =
-              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, apollo.tonguePulse.TonguePulseOuterClass.ListResponse>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.tonguePulse.TonguePulseOuterClass.ListRequest, apollo.tonguePulse.TonguePulseOuterClass.ListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "List"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
+                  apollo.tonguePulse.TonguePulseOuterClass.ListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.tonguePulse.TonguePulseOuterClass.ListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new TonguePulseServiceMethodDescriptorSupplier("List"))
@@ -192,7 +192,7 @@ public final class TonguePulseServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public void list(com.google.protobuf.Empty request,
+    public void list(apollo.tonguePulse.TonguePulseOuterClass.ListRequest request,
         io.grpc.stub.StreamObserver<apollo.tonguePulse.TonguePulseOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListMethod(), responseObserver);
     }
@@ -233,7 +233,7 @@ public final class TonguePulseServiceGrpc {
             getListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                com.google.protobuf.Empty,
+                apollo.tonguePulse.TonguePulseOuterClass.ListRequest,
                 apollo.tonguePulse.TonguePulseOuterClass.ListResponse>(
                   this, METHODID_LIST)))
           .addMethod(
@@ -280,7 +280,7 @@ public final class TonguePulseServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public void list(com.google.protobuf.Empty request,
+    public void list(apollo.tonguePulse.TonguePulseOuterClass.ListRequest request,
         io.grpc.stub.StreamObserver<apollo.tonguePulse.TonguePulseOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
@@ -339,7 +339,7 @@ public final class TonguePulseServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public apollo.tonguePulse.TonguePulseOuterClass.ListResponse list(com.google.protobuf.Empty request) {
+    public apollo.tonguePulse.TonguePulseOuterClass.ListResponse list(apollo.tonguePulse.TonguePulseOuterClass.ListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListMethod(), getCallOptions(), request);
     }
@@ -395,7 +395,7 @@ public final class TonguePulseServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.tonguePulse.TonguePulseOuterClass.ListResponse> list(
-        com.google.protobuf.Empty request) {
+        apollo.tonguePulse.TonguePulseOuterClass.ListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request);
     }
@@ -457,7 +457,7 @@ public final class TonguePulseServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_LIST:
-          serviceImpl.list((com.google.protobuf.Empty) request,
+          serviceImpl.list((apollo.tonguePulse.TonguePulseOuterClass.ListRequest) request,
               (io.grpc.stub.StreamObserver<apollo.tonguePulse.TonguePulseOuterClass.ListResponse>) responseObserver);
           break;
         case METHODID_CREATE:

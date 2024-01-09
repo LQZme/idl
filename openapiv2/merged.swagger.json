@@ -7883,6 +7883,16 @@
 		"/v1/tongue_pulse": {
 			"get": {
 				"operationId": "TonguePulseService_List",
+				"parameters": [
+					{
+						"description": "类型 1舌象 2脉象 3AI",
+						"format": "int64",
+						"in": "query",
+						"name": "item_type",
+						"required": false,
+						"type": "string"
+					}
+				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
@@ -22974,6 +22984,10 @@
 					"title": "患者id",
 					"type": "string"
 				},
+				"quote_content": {
+					"title": "引用内容",
+					"type": "string"
+				},
 				"role": {
 					"type": "string"
 				},
@@ -22987,57 +23001,23 @@
 		},
 		"qibo_assistantAssistantLog": {
 			"properties": {
-				"answer": {
-					"$ref": "#/definitions/qibo_assistantQa",
-					"title": "答案"
-				},
-				"create_time": {
-					"type": "string"
-				},
-				"doctor": {
-					"title": "医生",
-					"type": "string"
-				},
-				"patient_id": {
-					"title": "患者id",
-					"type": "string"
-				},
-				"question": {
-					"$ref": "#/definitions/qibo_assistantQa",
-					"title": "问题"
-				},
-				"status": {
-					"format": "int64",
-					"title": "状态，1进行中 -1停止",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"qibo_assistantQa": {
-			"properties": {
-				"content": {
+				"item": {
 					"items": {
-						"type": "string"
+						"$ref": "#/definitions/qibo_assistantAssistantItem",
+						"type": "object"
 					},
 					"type": "array"
 				},
-				"function": {
+				"page": {
+					"format": "int64",
 					"type": "string"
 				},
-				"message_id": {
+				"size": {
+					"format": "int64",
 					"type": "string"
 				},
-				"role": {
-					"type": "string"
-				},
-				"timestamp": {
-					"type": "string"
-				},
-				"type": {
-					"type": "string"
-				},
-				"userid": {
+				"total": {
+					"format": "int64",
 					"type": "string"
 				}
 			},
@@ -23053,8 +23033,18 @@
 					"title": "医生",
 					"type": "string"
 				},
+				"page": {
+					"format": "int64",
+					"title": "页码",
+					"type": "string"
+				},
 				"patient_id": {
 					"title": "患者id",
+					"type": "string"
+				},
+				"size": {
+					"format": "int64",
+					"title": "页数",
 					"type": "string"
 				},
 				"type": {
@@ -23670,7 +23660,7 @@
 				},
 				"type": {
 					"format": "int64",
-					"title": "类型 1舌象 2脉象",
+					"title": "类型 1舌象 2脉象 3AI",
 					"type": "string"
 				},
 				"update_time": {

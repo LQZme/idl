@@ -10,7 +10,7 @@ import "google/api/annotations.proto";
 
 service TonguePulseService {
   // 获取列表
-  rpc List(google.protobuf.Empty) returns(ListResponse) {
+  rpc List(ListRequest) returns(ListResponse) {
     option (google.api.http) = {
       get: "/v1/tongue_pulse"
     };
@@ -44,7 +44,7 @@ message TonguePulse {
   string name = 3; // 名称
   string classification_code = 4; // 分类编码
   string classification = 5; // 分类名称
-  int64 type = 6; // 类型 1舌象 2脉象
+  int64 type = 6; // 类型 1舌象 2脉象 3AI
   string create_time = 11; // 创建时间
   string update_time = 12; // 更新时间
 }
@@ -55,4 +55,8 @@ message ListResponse {
 
 message DeleteRequest {
   int64 id = 1;
+}
+
+message ListRequest {
+  int64 item_type = 1; // 类型 1舌象 2脉象 3AI
 }

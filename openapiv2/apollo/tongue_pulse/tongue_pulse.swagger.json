@@ -34,6 +34,16 @@
             }
           }
         },
+        "parameters": [
+          {
+            "name": "item_type",
+            "description": "类型 1舌象 2脉象 3AI",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
         "tags": [
           "TonguePulseService"
         ]
@@ -202,7 +212,7 @@
         "type": {
           "type": "string",
           "format": "int64",
-          "title": "类型 1舌象 2脉象"
+          "title": "类型 1舌象 2脉象 3AI"
         },
         "create_time": {
           "type": "string",

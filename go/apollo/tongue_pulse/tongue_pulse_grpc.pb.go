@@ -24,7 +24,7 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type TonguePulseServiceClient interface {
 	// 获取列表
-	List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error)
+	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 创建
 	Create(ctx context.Context, in *TonguePulse, opts ...grpc.CallOption) (*TonguePulse, error)
 	// 更新
@@ -41,7 +41,7 @@ func NewTonguePulseServiceClient(cc grpc.ClientConnInterface) TonguePulseService
 	return &tonguePulseServiceClient{cc}
 }
 
-func (c *tonguePulseServiceClient) List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ListResponse, error) {
+func (c *tonguePulseServiceClient) List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
 	out := new(ListResponse)
 	err := c.cc.Invoke(ctx, "/apollo.tongue_pulse.TonguePulseService/List", in, out, opts...)
 	if err != nil {
@@ -82,7 +82,7 @@ func (c *tonguePulseServiceClient) Delete(ctx context.Context, in *DeleteRequest
 // for forward compatibility
 type TonguePulseServiceServer interface {
 	// 获取列表
-	List(context.Context, *emptypb.Empty) (*ListResponse, error)
+	List(context.Context, *ListRequest) (*ListResponse, error)
 	// 创建
 	Create(context.Context, *TonguePulse) (*TonguePulse, error)
 	// 更新
@@ -96,7 +96,7 @@ type TonguePulseServiceServer interface {
 type UnimplementedTonguePulseServiceServer struct {
 }
 
-func (UnimplementedTonguePulseServiceServer) List(context.Context, *emptypb.Empty) (*ListResponse, error) {
+func (UnimplementedTonguePulseServiceServer) List(context.Context, *ListRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
 func (UnimplementedTonguePulseServiceServer) Create(context.Context, *TonguePulse) (*TonguePulse, error) {
@@ -122,7 +122,7 @@ func RegisterTonguePulseServiceServer(s grpc.ServiceRegistrar, srv TonguePulseSe
 }
 
 func _TonguePulseService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(emptypb.Empty)
+	in := new(ListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -134,7 +134,7 @@ func _TonguePulseService_List_Handler(srv interface{}, ctx context.Context, dec 
 		FullMethod: "/apollo.tongue_pulse.TonguePulseService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(TonguePulseServiceServer).List(ctx, req.(*emptypb.Empty))
+		return srv.(TonguePulseServiceServer).List(ctx, req.(*ListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
