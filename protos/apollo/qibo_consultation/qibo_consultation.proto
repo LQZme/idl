@@ -36,6 +36,13 @@ service QiboConsultationService {
       body: "*"
     };
   }
+  // 点赞/点踩
+  rpc Feedback(FeedbackRecord) returns(FeedbackRecord) {
+    option (google.api.http) = {
+      post: "/v1/qibo/feedback"
+      body: "*"
+    };
+  }
 }
 
 message MainSuitRequest{
@@ -120,4 +127,17 @@ message DiagnosisItem {
   repeated string usage = 5;
   repeated DiagnosisItem data = 6;
   repeated DiagnosisItem decocting_method = 7;
+}
+
+// 岐伯推荐内容点赞/点踩记录表
+message FeedbackRecord {
+  int64 id = 1;
+  string content = 2; // 点赞/点踩的内容
+  string medical_record_info = 3; // 病历内容
+  int64 status = 8; // 状态, 1无 2赞 3踩
+  string username = 4; // 操作人
+  string mechanism_code = 5; // 机构code
+  string mechanism_name = 6; //机构名称
+  string create_time = 7; // 创建时间
+  string update_time = 9; // 更新时间
 }

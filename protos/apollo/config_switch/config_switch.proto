@@ -1,0 +1,131 @@
+syntax = "proto3";
+
+package apollo.config_switch;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/config_switch";
+option java_package = "apollo.config_switch";
+option java_outer_classname = "ConfigSwitchClass";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+
+
+service ConfigSwitchService {
+  // 获取个人配置列表
+  rpc ListPersonal(ListPersonalRequest) returns(ListPersonalResponse) {
+    option (google.api.http) = {
+      get: "/v1/personal_config"
+    };
+  }
+  // 获取全局配置列表
+  rpc ListGlobal(ListGlobalRequest) returns(ListGlobalResponse) {
+    option (google.api.http) = {
+      get: "/v1/global_config"
+    };
+  }
+  // 创建更新个人配置
+  rpc CreateUpdatePersonal(CreateUpdatePersonalRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/personal_config"
+      body: "*"
+    };
+  }
+  // 创建更新全局配置
+  rpc CreateUpdateGlobal(CreateUpdateGlobalRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/global_config"
+      body: "*"
+    };
+  }
+  // 获取配置项列表
+  rpc ListSwitch(ListSwitchRequest) returns(ListSwitchResponse) {
+    option (google.api.http) = {
+      get: "/v1/switch"
+    };
+  }
+  // 创建更新配置项
+  rpc CreateUpdate(SwitchItem) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/switch"
+      body: "*"
+    };
+  }
+  // 删除配置项
+  rpc DeleteSwitch(DeleteSwitchRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/switch"
+    };
+  }
+}
+
+message ListGlobalRequest {
+  string switch_code = 1; // 开关唯一标识
+}
+
+message ListGlobalResponse {
+  repeated GlobalSwitchConfig items = 1;
+}
+
+message ListPersonalRequest {
+  string userid = 1; // 用户id
+  string switch_code = 2; // 开关唯一标识
+}
+
+message ListPersonalResponse {
+  repeated PersonalSwitchConfig items = 1;
+}
+
+message CreateUpdatePersonalRequest {
+  repeated PersonalSwitchConfig items = 1;
+}
+
+message CreateUpdateGlobalRequest {
+  repeated GlobalSwitchConfig items = 1;
+}
+
+message ListSwitchRequest {
+  int64 page = 1;
+  int64 page_size = 2;
+  string name = 3; // 开关名称
+  string operator = 4; // 操作人
+  int64 status = 5; // 状态 1启用 -1停用
+}
+
+message ListSwitchResponse {
+  repeated SwitchItem items = 1;
+  int64 total = 2;
+}
+
+message DeleteSwitchRequest {
+  int64 id = 1;
+}
+
+// 开关配置项表
+message SwitchItem {
+  int64 id = 1;
+  string code = 2; // 唯一标识
+  string name = 3; // 开关名称
+  int64 status = 4; // 状态 1启用 -1停用
+  string operator = 5; // 操作人
+  string operation_time = 6; // 操作时间
+}
+
+// 全局开关配置表
+message GlobalSwitchConfig {
+  int64 id = 1;
+  string switch_code = 2; // 开关唯一标识
+  string switch_name = 3; // 开关名称
+  int64 status = 4; // 状态 1开启 -1停用
+  string operator = 5; // 操作人
+  string operation_time = 6; // 操作时间
+}
+
+// 个人开关配置表
+message PersonalSwitchConfig {
+  int64 id = 1;
+  string userid = 2; // 用户id
+  string switch_code = 3; // 开关唯一标识
+  string switch_name = 4; // 开关名称
+  int64 status = 5; // 状态 1开启 -1停用
+  string operator = 6; // 操作人
+  string operation_time = 7; // 操作时间
+}
