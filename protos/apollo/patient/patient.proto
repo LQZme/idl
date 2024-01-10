@@ -49,9 +49,30 @@ message ListRequest {
 }
 
 message ListResponse {
-  repeated Patient patients = 1; // 患者列表
+  repeated PatientResponse patients = 1; // 患者列表
 }
 
 message GetRequest {
   string patient_id = 1;
+}
+
+message PatientResponse {
+  string name = 2; // 姓名
+  string phone = 3; // 手机号
+  int64 gender = 4; // 性别, 1男 2女
+  string id_card = 5; // 身份证号
+  string occupation = 6; // 职业
+  string province = 11; // 省
+  string city = 12; // 市
+  string county = 13; // 县
+  int64 province_id = 14; // 省id
+  int64 city_id = 15; // 市id
+  int64 county_id = 16; // 县id
+  string address = 8; // 详细住址
+  string birthday = 9; // 生日（出生日期）
+  string create_time = 10; // 创建时间
+  string outpatient_id  = 22; //门诊ID
+  string inpatient_id = 23; //住院ID
+  string patient_id = 24; //患者ID
+  int64 age = 7; // 年龄
 }
