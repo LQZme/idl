@@ -142,6 +142,37 @@ public final class QiboConsultationServiceGrpc {
     return getTreatmentRecommendMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord,
+      apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord> getFeedbackMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "Feedback",
+      requestType = apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord.class,
+      responseType = apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord,
+      apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord> getFeedbackMethod() {
+    io.grpc.MethodDescriptor<apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord, apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord> getFeedbackMethod;
+    if ((getFeedbackMethod = QiboConsultationServiceGrpc.getFeedbackMethod) == null) {
+      synchronized (QiboConsultationServiceGrpc.class) {
+        if ((getFeedbackMethod = QiboConsultationServiceGrpc.getFeedbackMethod) == null) {
+          QiboConsultationServiceGrpc.getFeedbackMethod = getFeedbackMethod =
+              io.grpc.MethodDescriptor.<apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord, apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Feedback"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord.getDefaultInstance()))
+              .setSchemaDescriptor(new QiboConsultationServiceMethodDescriptorSupplier("Feedback"))
+              .build();
+        }
+      }
+    }
+    return getFeedbackMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -230,6 +261,16 @@ public final class QiboConsultationServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getTreatmentRecommendMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 点赞/点踩
+     * </pre>
+     */
+    public void feedback(apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord request,
+        io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getFeedbackMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -260,6 +301,13 @@ public final class QiboConsultationServiceGrpc {
                 apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest,
                 apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse>(
                   this, METHODID_TREATMENT_RECOMMEND)))
+          .addMethod(
+            getFeedbackMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord,
+                apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord>(
+                  this, METHODID_FEEDBACK)))
           .build();
     }
   }
@@ -321,6 +369,17 @@ public final class QiboConsultationServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getTreatmentRecommendMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 点赞/点踩
+     * </pre>
+     */
+    public void feedback(apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord request,
+        io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getFeedbackMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -375,6 +434,16 @@ public final class QiboConsultationServiceGrpc {
     public apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse treatmentRecommend(apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getTreatmentRecommendMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 点赞/点踩
+     * </pre>
+     */
+    public apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord feedback(apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getFeedbackMethod(), getCallOptions(), request);
     }
   }
 
@@ -435,12 +504,24 @@ public final class QiboConsultationServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getTreatmentRecommendMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 点赞/点踩
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord> feedback(
+        apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getFeedbackMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CONSULTATION = 0;
   private static final int METHODID_MAIN_SUIT = 1;
   private static final int METHODID_DIAGNOSIS = 2;
   private static final int METHODID_TREATMENT_RECOMMEND = 3;
+  private static final int METHODID_FEEDBACK = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -474,6 +555,10 @@ public final class QiboConsultationServiceGrpc {
         case METHODID_TREATMENT_RECOMMEND:
           serviceImpl.treatmentRecommend((apollo.qibo_consultation.QiboConsultationClass.ConsultationRequest) request,
               (io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.TreatmentRecommendResponse>) responseObserver);
+          break;
+        case METHODID_FEEDBACK:
+          serviceImpl.feedback((apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord) request,
+              (io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -540,6 +625,7 @@ public final class QiboConsultationServiceGrpc {
               .addMethod(getMainSuitMethod())
               .addMethod(getDiagnosisMethod())
               .addMethod(getTreatmentRecommendMethod())
+              .addMethod(getFeedbackMethod())
               .build();
         }
       }
