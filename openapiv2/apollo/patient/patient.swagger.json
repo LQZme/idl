@@ -57,7 +57,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/patientPatient"
+            "$ref": "#/definitions/patientPatientResponse"
           },
           "title": "患者列表"
         }
@@ -144,6 +144,88 @@
         }
       },
       "title": "患者表"
+    },
+    "patientPatientResponse": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "occupation": {
+          "type": "string",
+          "title": "职业"
+        },
+        "province": {
+          "type": "string",
+          "title": "省"
+        },
+        "city": {
+          "type": "string",
+          "title": "市"
+        },
+        "county": {
+          "type": "string",
+          "title": "县"
+        },
+        "province_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "省id"
+        },
+        "city_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "市id"
+        },
+        "county_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "县id"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细住址"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日（出生日期）"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊ID"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者ID"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
+        }
+      }
     },
     "protobufAny": {
       "type": "object",

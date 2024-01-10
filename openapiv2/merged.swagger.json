@@ -22737,6 +22737,88 @@
 			},
 			"type": "object"
 		},
+		"patientPatientResponse": {
+			"properties": {
+				"address": {
+					"title": "详细住址",
+					"type": "string"
+				},
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "生日（出生日期）",
+					"type": "string"
+				},
+				"city": {
+					"title": "市",
+					"type": "string"
+				},
+				"city_id": {
+					"format": "int64",
+					"title": "市id",
+					"type": "string"
+				},
+				"county": {
+					"title": "县",
+					"type": "string"
+				},
+				"county_id": {
+					"format": "int64",
+					"title": "县id",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别, 1男 2女",
+					"type": "string"
+				},
+				"id_card": {
+					"title": "身份证号",
+					"type": "string"
+				},
+				"inpatient_id": {
+					"title": "住院ID",
+					"type": "string"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"occupation": {
+					"title": "职业",
+					"type": "string"
+				},
+				"outpatient_id": {
+					"title": "门诊ID",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者ID",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"province": {
+					"title": "省",
+					"type": "string"
+				},
+				"province_id": {
+					"format": "int64",
+					"title": "省id",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"patientpatient": {
 			"properties": {
 				"Permanent_residence": {
