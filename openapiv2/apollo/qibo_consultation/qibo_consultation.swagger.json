@@ -113,6 +113,39 @@
         ]
       }
     },
+    "/v1/qibo/feedback": {
+      "post": {
+        "summary": "点赞/点踩",
+        "operationId": "QiboConsultationService_Feedback",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationQiboFeedbackRecord"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationQiboFeedbackRecord"
+            }
+          }
+        ],
+        "tags": [
+          "QiboConsultationService"
+        ]
+      }
+    },
     "/v1/qibo/treatment_recommend": {
       "post": {
         "summary": "治疗推荐",
@@ -901,6 +934,49 @@
           }
         }
       }
+    },
+    "qibo_consultationQiboFeedbackRecord": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "content": {
+          "type": "string",
+          "title": "点赞/点踩的内容"
+        },
+        "medical_record_info": {
+          "type": "string",
+          "title": "病历内容"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态, 1无 2赞 3踩"
+        },
+        "username": {
+          "type": "string",
+          "title": "操作人"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      },
+      "title": "岐伯推荐内容点赞/点踩记录表"
     },
     "qibo_consultationRecommend": {
       "type": "object",

@@ -30,6 +30,8 @@ type QiboConsultationServiceClient interface {
 	Diagnosis(ctx context.Context, in *ConsultationRequest, opts ...grpc.CallOption) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error)
 	// 治疗推荐
 	TreatmentRecommend(ctx context.Context, in *ConsultationRequest, opts ...grpc.CallOption) (*TreatmentRecommendResponse, error)
+	// 点赞/点踩
+	Feedback(ctx context.Context, in *QiboFeedbackRecord, opts ...grpc.CallOption) (*QiboFeedbackRecord, error)
 }
 
 type qiboConsultationServiceClient struct {
@@ -76,6 +78,15 @@ func (c *qiboConsultationServiceClient) TreatmentRecommend(ctx context.Context, 
 	return out, nil
 }
 
+func (c *qiboConsultationServiceClient) Feedback(ctx context.Context, in *QiboFeedbackRecord, opts ...grpc.CallOption) (*QiboFeedbackRecord, error) {
+	out := new(QiboFeedbackRecord)
+	err := c.cc.Invoke(ctx, "/apollo.qibo_consultation.QiboConsultationService/Feedback", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // QiboConsultationServiceServer is the server API for QiboConsultationService service.
 // All implementations must embed UnimplementedQiboConsultationServiceServer
 // for forward compatibility
@@ -87,6 +98,8 @@ type QiboConsultationServiceServer interface {
 	Diagnosis(context.Context, *ConsultationRequest) (*assisted_consultation.GetDiseaseInfoAndTreatmentPlanResponse, error)
 	// 治疗推荐
 	TreatmentRecommend(context.Context, *ConsultationRequest) (*TreatmentRecommendResponse, error)
+	// 点赞/点踩
+	Feedback(context.Context, *QiboFeedbackRecord) (*QiboFeedbackRecord, error)
 	mustEmbedUnimplementedQiboConsultationServiceServer()
 }
 
@@ -105,6 +118,9 @@ func (UnimplementedQiboConsultationServiceServer) Diagnosis(context.Context, *Co
 }
 func (UnimplementedQiboConsultationServiceServer) TreatmentRecommend(context.Context, *ConsultationRequest) (*TreatmentRecommendResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method TreatmentRecommend not implemented")
+}
+func (UnimplementedQiboConsultationServiceServer) Feedback(context.Context, *QiboFeedbackRecord) (*QiboFeedbackRecord, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Feedback not implemented")
 }
 func (UnimplementedQiboConsultationServiceServer) mustEmbedUnimplementedQiboConsultationServiceServer() {
 }
@@ -192,6 +208,24 @@ func _QiboConsultationService_TreatmentRecommend_Handler(srv interface{}, ctx co
 	return interceptor(ctx, in, info, handler)
 }
 
+func _QiboConsultationService_Feedback_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(QiboFeedbackRecord)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(QiboConsultationServiceServer).Feedback(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.qibo_consultation.QiboConsultationService/Feedback",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(QiboConsultationServiceServer).Feedback(ctx, req.(*QiboFeedbackRecord))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // QiboConsultationService_ServiceDesc is the grpc.ServiceDesc for QiboConsultationService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -214,6 +248,10 @@ var QiboConsultationService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "TreatmentRecommend",
 			Handler:    _QiboConsultationService_TreatmentRecommend_Handler,
+		},
+		{
+			MethodName: "Feedback",
+			Handler:    _QiboConsultationService_Feedback_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

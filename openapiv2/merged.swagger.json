@@ -7243,6 +7243,39 @@
 				]
 			}
 		},
+		"/v1/qibo/feedback": {
+			"post": {
+				"operationId": "QiboConsultationService_Feedback",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/qibo_consultationQiboFeedbackRecord"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/qibo_consultationQiboFeedbackRecord"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "点赞/点踩",
+				"tags": [
+					"QiboConsultationService"
+				]
+			}
+		},
 		"/v1/qibo/treatment_recommend": {
 			"post": {
 				"operationId": "QiboConsultationService_TreatmentRecommend",
@@ -7564,6 +7597,209 @@
 				"summary": "分页居民健康档案个人基本信息",
 				"tags": [
 					"ResidentHealthRecordsUserInfoService"
+				]
+			}
+		},
+		"/v1/switch_config": {
+			"get": {
+				"operationId": "ConfigSwitchService_ListSwitchConfig",
+				"parameters": [
+					{
+						"description": "用户id",
+						"in": "query",
+						"name": "userid",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "开关唯一标识",
+						"in": "query",
+						"name": "switch_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "范围，1全局 2个人",
+						"format": "int64",
+						"in": "query",
+						"name": "scope",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/config_switchListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取配置列表",
+				"tags": [
+					"ConfigSwitchService"
+				]
+			},
+			"post": {
+				"operationId": "ConfigSwitchService_CreateUpdateSwitchConfig",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/config_switchCreateUpdateRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建更新配置",
+				"tags": [
+					"ConfigSwitchService"
+				]
+			}
+		},
+		"/v1/switch_item": {
+			"delete": {
+				"operationId": "ConfigSwitchService_DeleteSwitch",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除配置项",
+				"tags": [
+					"ConfigSwitchService"
+				]
+			},
+			"get": {
+				"operationId": "ConfigSwitchService_ListSwitch",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "开关名称",
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "操作人",
+						"in": "query",
+						"name": "operator",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "状态 1启用 -1停用",
+						"format": "int64",
+						"in": "query",
+						"name": "status",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/config_switchListSwitchResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取配置项列表",
+				"tags": [
+					"ConfigSwitchService"
+				]
+			},
+			"post": {
+				"operationId": "ConfigSwitchService_CreateUpdateSwitchItem",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/config_switchSwitchItem"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建更新配置项",
+				"tags": [
+					"ConfigSwitchService"
 				]
 			}
 		},
@@ -8679,6 +8915,117 @@
 					"type": "string"
 				}
 			},
+			"type": "object"
+		},
+		"config_switchCreateUpdateRequest": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/config_switchSwitchConfig",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"scope": {
+					"format": "int64",
+					"title": "范围，1全局 2个人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"config_switchListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/config_switchSwitchConfig",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"config_switchListSwitchResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/config_switchSwitchItem",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"config_switchSwitchConfig": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "操作时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 1开启 -1停用",
+					"type": "string"
+				},
+				"switch_code": {
+					"title": "开关唯一标识",
+					"type": "string"
+				},
+				"switch_name": {
+					"title": "开关名称",
+					"type": "string"
+				},
+				"userid": {
+					"title": "用户id",
+					"type": "string"
+				}
+			},
+			"title": "开关配置表",
+			"type": "object"
+		},
+		"config_switchSwitchItem": {
+			"properties": {
+				"code": {
+					"title": "唯一标识",
+					"type": "string"
+				},
+				"enabled": {
+					"format": "int64",
+					"title": "状态 1启用 -1停用",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "开关名称",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "操作时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
+					"type": "string"
+				}
+			},
+			"title": "开关配置项表",
 			"type": "object"
 		},
 		"datamedicalSyndrome": {
@@ -23186,6 +23533,49 @@
 					"type": "array"
 				}
 			},
+			"type": "object"
+		},
+		"qibo_consultationQiboFeedbackRecord": {
+			"properties": {
+				"content": {
+					"title": "点赞/点踩的内容",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"medical_record_info": {
+					"title": "病历内容",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态, 1无 2赞 3踩",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"username": {
+					"title": "操作人",
+					"type": "string"
+				}
+			},
+			"title": "岐伯推荐内容点赞/点踩记录表",
 			"type": "object"
 		},
 		"qibo_consultationRecommend": {
