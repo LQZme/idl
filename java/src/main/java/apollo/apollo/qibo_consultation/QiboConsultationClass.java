@@ -17435,8 +17435,8 @@ public final class QiboConsultationClass {
 
   }
 
-  public interface FeedbackRecordOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.qibo_consultation.FeedbackRecord)
+  public interface QiboFeedbackRecordOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.qibo_consultation.QiboFeedbackRecord)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -17600,18 +17600,18 @@ public final class QiboConsultationClass {
    * 岐伯推荐内容点赞/点踩记录表
    * </pre>
    *
-   * Protobuf type {@code apollo.qibo_consultation.FeedbackRecord}
+   * Protobuf type {@code apollo.qibo_consultation.QiboFeedbackRecord}
    */
-  public static final class FeedbackRecord extends
+  public static final class QiboFeedbackRecord extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.qibo_consultation.FeedbackRecord)
-      FeedbackRecordOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.qibo_consultation.QiboFeedbackRecord)
+      QiboFeedbackRecordOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use FeedbackRecord.newBuilder() to construct.
-    private FeedbackRecord(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use QiboFeedbackRecord.newBuilder() to construct.
+    private QiboFeedbackRecord(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private FeedbackRecord() {
+    private QiboFeedbackRecord() {
       content_ = "";
       medicalRecordInfo_ = "";
       username_ = "";
@@ -17625,20 +17625,20 @@ public final class QiboConsultationClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new FeedbackRecord();
+      return new QiboFeedbackRecord();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.qibo_consultation.QiboConsultationClass.internal_static_apollo_qibo_consultation_FeedbackRecord_descriptor;
+      return apollo.qibo_consultation.QiboConsultationClass.internal_static_apollo_qibo_consultation_QiboFeedbackRecord_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.qibo_consultation.QiboConsultationClass.internal_static_apollo_qibo_consultation_FeedbackRecord_fieldAccessorTable
+      return apollo.qibo_consultation.QiboConsultationClass.internal_static_apollo_qibo_consultation_QiboFeedbackRecord_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord.class, apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord.Builder.class);
+              apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord.class, apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord.Builder.class);
     }
 
     public static final int ID_FIELD_NUMBER = 1;
@@ -18085,10 +18085,10 @@ public final class QiboConsultationClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord)) {
+      if (!(obj instanceof apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord)) {
         return super.equals(obj);
       }
-      apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord other = (apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord) obj;
+      apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord other = (apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord) obj;
 
       if (getId()
           != other.getId()) return false;
@@ -18144,44 +18144,44 @@ public final class QiboConsultationClass {
       return hash;
     }
 
-    public static apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord parseFrom(
+    public static apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord parseFrom(
+    public static apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord parseFrom(
+    public static apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord parseFrom(
+    public static apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord parseFrom(byte[] data)
+    public static apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord parseFrom(
+    public static apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord parseFrom(java.io.InputStream input)
+    public static apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord parseFrom(
+    public static apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -18189,26 +18189,26 @@ public final class QiboConsultationClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord parseDelimitedFrom(
+    public static apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord parseFrom(
+    public static apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord parseFrom(
+    public static apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -18221,7 +18221,7 @@ public final class QiboConsultationClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord prototype) {
+    public static Builder newBuilder(apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -18241,26 +18241,26 @@ public final class QiboConsultationClass {
      * 岐伯推荐内容点赞/点踩记录表
      * </pre>
      *
-     * Protobuf type {@code apollo.qibo_consultation.FeedbackRecord}
+     * Protobuf type {@code apollo.qibo_consultation.QiboFeedbackRecord}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.qibo_consultation.FeedbackRecord)
-        apollo.qibo_consultation.QiboConsultationClass.FeedbackRecordOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.qibo_consultation.QiboFeedbackRecord)
+        apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecordOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.qibo_consultation.QiboConsultationClass.internal_static_apollo_qibo_consultation_FeedbackRecord_descriptor;
+        return apollo.qibo_consultation.QiboConsultationClass.internal_static_apollo_qibo_consultation_QiboFeedbackRecord_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.qibo_consultation.QiboConsultationClass.internal_static_apollo_qibo_consultation_FeedbackRecord_fieldAccessorTable
+        return apollo.qibo_consultation.QiboConsultationClass.internal_static_apollo_qibo_consultation_QiboFeedbackRecord_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord.class, apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord.Builder.class);
+                apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord.class, apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord.Builder.class);
       }
 
-      // Construct using apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord.newBuilder()
+      // Construct using apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord.newBuilder()
       private Builder() {
 
       }
@@ -18289,17 +18289,17 @@ public final class QiboConsultationClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.qibo_consultation.QiboConsultationClass.internal_static_apollo_qibo_consultation_FeedbackRecord_descriptor;
+        return apollo.qibo_consultation.QiboConsultationClass.internal_static_apollo_qibo_consultation_QiboFeedbackRecord_descriptor;
       }
 
       @java.lang.Override
-      public apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord getDefaultInstanceForType() {
-        return apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord.getDefaultInstance();
+      public apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord getDefaultInstanceForType() {
+        return apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord build() {
-        apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord result = buildPartial();
+      public apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord build() {
+        apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -18307,14 +18307,14 @@ public final class QiboConsultationClass {
       }
 
       @java.lang.Override
-      public apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord buildPartial() {
-        apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord result = new apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord(this);
+      public apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord buildPartial() {
+        apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord result = new apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord result) {
+      private void buildPartial0(apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
@@ -18379,16 +18379,16 @@ public final class QiboConsultationClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord) {
-          return mergeFrom((apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord)other);
+        if (other instanceof apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord) {
+          return mergeFrom((apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord other) {
-        if (other == apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord.getDefaultInstance()) return this;
+      public Builder mergeFrom(apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord other) {
+        if (other == apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord.getDefaultInstance()) return this;
         if (other.getId() != 0L) {
           setId(other.getId());
         }
@@ -19250,23 +19250,23 @@ public final class QiboConsultationClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.qibo_consultation.FeedbackRecord)
+      // @@protoc_insertion_point(builder_scope:apollo.qibo_consultation.QiboFeedbackRecord)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.qibo_consultation.FeedbackRecord)
-    private static final apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.qibo_consultation.QiboFeedbackRecord)
+    private static final apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord();
+      DEFAULT_INSTANCE = new apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord();
     }
 
-    public static apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord getDefaultInstance() {
+    public static apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<FeedbackRecord>
-        PARSER = new com.google.protobuf.AbstractParser<FeedbackRecord>() {
+    private static final com.google.protobuf.Parser<QiboFeedbackRecord>
+        PARSER = new com.google.protobuf.AbstractParser<QiboFeedbackRecord>() {
       @java.lang.Override
-      public FeedbackRecord parsePartialFrom(
+      public QiboFeedbackRecord parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -19285,17 +19285,17 @@ public final class QiboConsultationClass {
       }
     };
 
-    public static com.google.protobuf.Parser<FeedbackRecord> parser() {
+    public static com.google.protobuf.Parser<QiboFeedbackRecord> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<FeedbackRecord> getParserForType() {
+    public com.google.protobuf.Parser<QiboFeedbackRecord> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.qibo_consultation.QiboConsultationClass.FeedbackRecord getDefaultInstanceForType() {
+    public apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -19347,10 +19347,10 @@ public final class QiboConsultationClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_qibo_consultation_DiagnosisItem_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_qibo_consultation_FeedbackRecord_descriptor;
+    internal_static_apollo_qibo_consultation_QiboFeedbackRecord_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_qibo_consultation_FeedbackRecord_fieldAccessorTable;
+      internal_static_apollo_qibo_consultation_QiboFeedbackRecord_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -19408,34 +19408,35 @@ public final class QiboConsultationClass {
       "\005units\030\004 \001(\t\022\r\n\005usage\030\005 \003(\t\0225\n\004data\030\006 \003(" +
       "\0132\'.apollo.qibo_consultation.DiagnosisIt" +
       "em\022A\n\020decocting_method\030\007 \003(\0132\'.apollo.qi" +
-      "bo_consultation.DiagnosisItem\"\306\001\n\016Feedba" +
-      "ckRecord\022\n\n\002id\030\001 \001(\003\022\017\n\007content\030\002 \001(\t\022\033\n" +
-      "\023medical_record_info\030\003 \001(\t\022\016\n\006status\030\010 \001" +
-      "(\003\022\020\n\010username\030\004 \001(\t\022\026\n\016mechanism_code\030\005" +
-      " \001(\t\022\026\n\016mechanism_name\030\006 \001(\t\022\023\n\013create_t" +
-      "ime\030\007 \001(\t\022\023\n\013update_time\030\t \001(\t2\375\005\n\027QiboC" +
-      "onsultationService\022\217\001\n\014Consultation\022-.ap" +
-      "ollo.qibo_consultation.ConsultationReque" +
-      "st\032..apollo.qibo_consultation.Consultati" +
-      "onResponse\" \202\323\344\223\002\032\"\025/v1/qibo/consultatio" +
-      "n:\001*\022\212\001\n\010MainSuit\022).apollo.qibo_consulta" +
-      "tion.MainSuitRequest\032*.apollo.qibo_consu" +
-      "ltation.MainSuitResponse\"\'\202\323\344\223\002!\022\037/v1/qi" +
-      "bo/consultation/main_suit\022\237\001\n\tDiagnosis\022" +
+      "bo_consultation.DiagnosisItem\"\312\001\n\022QiboFe" +
+      "edbackRecord\022\n\n\002id\030\001 \001(\003\022\017\n\007content\030\002 \001(" +
+      "\t\022\033\n\023medical_record_info\030\003 \001(\t\022\016\n\006status" +
+      "\030\010 \001(\003\022\020\n\010username\030\004 \001(\t\022\026\n\016mechanism_co" +
+      "de\030\005 \001(\t\022\026\n\016mechanism_name\030\006 \001(\t\022\023\n\013crea" +
+      "te_time\030\007 \001(\t\022\023\n\013update_time\030\t \001(\t2\206\006\n\027Q" +
+      "iboConsultationService\022\217\001\n\014Consultation\022" +
       "-.apollo.qibo_consultation.ConsultationR" +
-      "equest\032D.apollo.assisted_consultation.Ge" +
-      "tDiseaseInfoAndTreatmentPlanResponse\"\035\202\323" +
-      "\344\223\002\027\"\022/v1/qibo/diagnosis:\001*\022\242\001\n\022Treatmen" +
-      "tRecommend\022-.apollo.qibo_consultation.Co" +
-      "nsultationRequest\0324.apollo.qibo_consulta" +
-      "tion.TreatmentRecommendResponse\"\'\202\323\344\223\002!\"" +
-      "\034/v1/qibo/treatment_recommend:\001*\022|\n\010Feed" +
-      "back\022(.apollo.qibo_consultation.Feedback" +
-      "Record\032(.apollo.qibo_consultation.Feedba" +
-      "ckRecord\"\034\202\323\344\223\002\026\"\021/v1/qibo/feedback:\001*Bm" +
-      "\n\030apollo.qibo_consultationB\025QiboConsulta" +
-      "tionClassZ:gitlab.yzygs.com/physician/id" +
-      "l/go/apollo/qibo_consultationb\006proto3"
+      "equest\032..apollo.qibo_consultation.Consul" +
+      "tationResponse\" \202\323\344\223\002\032\"\025/v1/qibo/consult" +
+      "ation:\001*\022\212\001\n\010MainSuit\022).apollo.qibo_cons" +
+      "ultation.MainSuitRequest\032*.apollo.qibo_c" +
+      "onsultation.MainSuitResponse\"\'\202\323\344\223\002!\022\037/v" +
+      "1/qibo/consultation/main_suit\022\237\001\n\tDiagno" +
+      "sis\022-.apollo.qibo_consultation.Consultat" +
+      "ionRequest\032D.apollo.assisted_consultatio" +
+      "n.GetDiseaseInfoAndTreatmentPlanResponse" +
+      "\"\035\202\323\344\223\002\027\"\022/v1/qibo/diagnosis:\001*\022\242\001\n\022Trea" +
+      "tmentRecommend\022-.apollo.qibo_consultatio" +
+      "n.ConsultationRequest\0324.apollo.qibo_cons" +
+      "ultation.TreatmentRecommendResponse\"\'\202\323\344" +
+      "\223\002!\"\034/v1/qibo/treatment_recommend:\001*\022\204\001\n" +
+      "\010Feedback\022,.apollo.qibo_consultation.Qib" +
+      "oFeedbackRecord\032,.apollo.qibo_consultati" +
+      "on.QiboFeedbackRecord\"\034\202\323\344\223\002\026\"\021/v1/qibo/" +
+      "feedback:\001*Bm\n\030apollo.qibo_consultationB" +
+      "\025QiboConsultationClassZ:gitlab.yzygs.com" +
+      "/physician/idl/go/apollo/qibo_consultati" +
+      "onb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -19497,11 +19498,11 @@ public final class QiboConsultationClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_DiagnosisItem_descriptor,
         new java.lang.String[] { "Id", "Name", "Value", "Units", "Usage", "Data", "DecoctingMethod", });
-    internal_static_apollo_qibo_consultation_FeedbackRecord_descriptor =
+    internal_static_apollo_qibo_consultation_QiboFeedbackRecord_descriptor =
       getDescriptor().getMessageTypes().get(9);
-    internal_static_apollo_qibo_consultation_FeedbackRecord_fieldAccessorTable = new
+    internal_static_apollo_qibo_consultation_QiboFeedbackRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_qibo_consultation_FeedbackRecord_descriptor,
+        internal_static_apollo_qibo_consultation_QiboFeedbackRecord_descriptor,
         new java.lang.String[] { "Id", "Content", "MedicalRecordInfo", "Status", "Username", "MechanismCode", "MechanismName", "CreateTime", "UpdateTime", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();

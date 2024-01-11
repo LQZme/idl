@@ -31,7 +31,7 @@ type QiboConsultationServiceClient interface {
 	// 治疗推荐
 	TreatmentRecommend(ctx context.Context, in *ConsultationRequest, opts ...grpc.CallOption) (*TreatmentRecommendResponse, error)
 	// 点赞/点踩
-	Feedback(ctx context.Context, in *FeedbackRecord, opts ...grpc.CallOption) (*FeedbackRecord, error)
+	Feedback(ctx context.Context, in *QiboFeedbackRecord, opts ...grpc.CallOption) (*QiboFeedbackRecord, error)
 }
 
 type qiboConsultationServiceClient struct {
@@ -78,8 +78,8 @@ func (c *qiboConsultationServiceClient) TreatmentRecommend(ctx context.Context, 
 	return out, nil
 }
 
-func (c *qiboConsultationServiceClient) Feedback(ctx context.Context, in *FeedbackRecord, opts ...grpc.CallOption) (*FeedbackRecord, error) {
-	out := new(FeedbackRecord)
+func (c *qiboConsultationServiceClient) Feedback(ctx context.Context, in *QiboFeedbackRecord, opts ...grpc.CallOption) (*QiboFeedbackRecord, error) {
+	out := new(QiboFeedbackRecord)
 	err := c.cc.Invoke(ctx, "/apollo.qibo_consultation.QiboConsultationService/Feedback", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -99,7 +99,7 @@ type QiboConsultationServiceServer interface {
 	// 治疗推荐
 	TreatmentRecommend(context.Context, *ConsultationRequest) (*TreatmentRecommendResponse, error)
 	// 点赞/点踩
-	Feedback(context.Context, *FeedbackRecord) (*FeedbackRecord, error)
+	Feedback(context.Context, *QiboFeedbackRecord) (*QiboFeedbackRecord, error)
 	mustEmbedUnimplementedQiboConsultationServiceServer()
 }
 
@@ -119,7 +119,7 @@ func (UnimplementedQiboConsultationServiceServer) Diagnosis(context.Context, *Co
 func (UnimplementedQiboConsultationServiceServer) TreatmentRecommend(context.Context, *ConsultationRequest) (*TreatmentRecommendResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method TreatmentRecommend not implemented")
 }
-func (UnimplementedQiboConsultationServiceServer) Feedback(context.Context, *FeedbackRecord) (*FeedbackRecord, error) {
+func (UnimplementedQiboConsultationServiceServer) Feedback(context.Context, *QiboFeedbackRecord) (*QiboFeedbackRecord, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Feedback not implemented")
 }
 func (UnimplementedQiboConsultationServiceServer) mustEmbedUnimplementedQiboConsultationServiceServer() {
@@ -209,7 +209,7 @@ func _QiboConsultationService_TreatmentRecommend_Handler(srv interface{}, ctx co
 }
 
 func _QiboConsultationService_Feedback_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(FeedbackRecord)
+	in := new(QiboFeedbackRecord)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -221,7 +221,7 @@ func _QiboConsultationService_Feedback_Handler(srv interface{}, ctx context.Cont
 		FullMethod: "/apollo.qibo_consultation.QiboConsultationService/Feedback",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(QiboConsultationServiceServer).Feedback(ctx, req.(*FeedbackRecord))
+		return srv.(QiboConsultationServiceServer).Feedback(ctx, req.(*QiboFeedbackRecord))
 	}
 	return interceptor(ctx, in, info, handler)
 }

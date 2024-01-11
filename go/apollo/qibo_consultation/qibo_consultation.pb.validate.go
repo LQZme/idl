@@ -1549,22 +1549,22 @@ var _ interface {
 	ErrorName() string
 } = DiagnosisItemValidationError{}
 
-// Validate checks the field values on FeedbackRecord with the rules defined in
-// the proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *FeedbackRecord) Validate() error {
+// Validate checks the field values on QiboFeedbackRecord with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *QiboFeedbackRecord) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on FeedbackRecord with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in FeedbackRecordMultiError,
-// or nil if none found.
-func (m *FeedbackRecord) ValidateAll() error {
+// ValidateAll checks the field values on QiboFeedbackRecord with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// QiboFeedbackRecordMultiError, or nil if none found.
+func (m *QiboFeedbackRecord) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *FeedbackRecord) validate(all bool) error {
+func (m *QiboFeedbackRecord) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -1590,19 +1590,19 @@ func (m *FeedbackRecord) validate(all bool) error {
 	// no validation rules for UpdateTime
 
 	if len(errors) > 0 {
-		return FeedbackRecordMultiError(errors)
+		return QiboFeedbackRecordMultiError(errors)
 	}
 
 	return nil
 }
 
-// FeedbackRecordMultiError is an error wrapping multiple validation errors
-// returned by FeedbackRecord.ValidateAll() if the designated constraints
+// QiboFeedbackRecordMultiError is an error wrapping multiple validation errors
+// returned by QiboFeedbackRecord.ValidateAll() if the designated constraints
 // aren't met.
-type FeedbackRecordMultiError []error
+type QiboFeedbackRecordMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m FeedbackRecordMultiError) Error() string {
+func (m QiboFeedbackRecordMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -1611,11 +1611,11 @@ func (m FeedbackRecordMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m FeedbackRecordMultiError) AllErrors() []error { return m }
+func (m QiboFeedbackRecordMultiError) AllErrors() []error { return m }
 
-// FeedbackRecordValidationError is the validation error returned by
-// FeedbackRecord.Validate if the designated constraints aren't met.
-type FeedbackRecordValidationError struct {
+// QiboFeedbackRecordValidationError is the validation error returned by
+// QiboFeedbackRecord.Validate if the designated constraints aren't met.
+type QiboFeedbackRecordValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -1623,22 +1623,24 @@ type FeedbackRecordValidationError struct {
 }
 
 // Field function returns field value.
-func (e FeedbackRecordValidationError) Field() string { return e.field }
+func (e QiboFeedbackRecordValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e FeedbackRecordValidationError) Reason() string { return e.reason }
+func (e QiboFeedbackRecordValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e FeedbackRecordValidationError) Cause() error { return e.cause }
+func (e QiboFeedbackRecordValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e FeedbackRecordValidationError) Key() bool { return e.key }
+func (e QiboFeedbackRecordValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e FeedbackRecordValidationError) ErrorName() string { return "FeedbackRecordValidationError" }
+func (e QiboFeedbackRecordValidationError) ErrorName() string {
+	return "QiboFeedbackRecordValidationError"
+}
 
 // Error satisfies the builtin error interface
-func (e FeedbackRecordValidationError) Error() string {
+func (e QiboFeedbackRecordValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -1650,14 +1652,14 @@ func (e FeedbackRecordValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sFeedbackRecord.%s: %s%s",
+		"invalid %sQiboFeedbackRecord.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = FeedbackRecordValidationError{}
+var _ error = QiboFeedbackRecordValidationError{}
 
 var _ interface {
 	Field() string
@@ -1665,4 +1667,4 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = FeedbackRecordValidationError{}
+} = QiboFeedbackRecordValidationError{}

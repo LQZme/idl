@@ -170,7 +170,7 @@ func local_request_QiboConsultationService_TreatmentRecommend_0(ctx context.Cont
 }
 
 func request_QiboConsultationService_Feedback_0(ctx context.Context, marshaler runtime.Marshaler, client QiboConsultationServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq FeedbackRecord
+	var protoReq QiboFeedbackRecord
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -187,7 +187,7 @@ func request_QiboConsultationService_Feedback_0(ctx context.Context, marshaler r
 }
 
 func local_request_QiboConsultationService_Feedback_0(ctx context.Context, marshaler runtime.Marshaler, server QiboConsultationServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq FeedbackRecord
+	var protoReq QiboFeedbackRecord
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
