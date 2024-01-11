@@ -84,12 +84,13 @@ message SwitchItem {
   int64 enabled = 4; // 状态 1启用 -1停用
   string operator = 5; // 操作人
   string operation_time = 6; // 操作时间
+  int64 user_allowed = 7; // 是否允许用户配置，1是 -1否
 }
 
 // 开关配置表
 message SwitchConfig {
   int64 id = 1;
-  string userid = 2; // 用户id
+  string username = 2; // 用户名
   string switch_code = 3; // 开关唯一标识
   string switch_name = 4; // 开关名称
   int64 status = 5; // 状态 1开启 -1停用
