@@ -15,128 +15,66 @@ public final class ConfigSwitchServiceGrpc {
   public static final String SERVICE_NAME = "apollo.config_switch.ConfigSwitchService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.ListPersonalRequest,
-      apollo.config_switch.ConfigSwitchClass.ListPersonalResponse> getListPersonalMethod;
+  private static volatile io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.ListRequest,
+      apollo.config_switch.ConfigSwitchClass.ListResponse> getListSwitchConfigMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "ListPersonal",
-      requestType = apollo.config_switch.ConfigSwitchClass.ListPersonalRequest.class,
-      responseType = apollo.config_switch.ConfigSwitchClass.ListPersonalResponse.class,
+      fullMethodName = SERVICE_NAME + '/' + "ListSwitchConfig",
+      requestType = apollo.config_switch.ConfigSwitchClass.ListRequest.class,
+      responseType = apollo.config_switch.ConfigSwitchClass.ListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.ListPersonalRequest,
-      apollo.config_switch.ConfigSwitchClass.ListPersonalResponse> getListPersonalMethod() {
-    io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.ListPersonalRequest, apollo.config_switch.ConfigSwitchClass.ListPersonalResponse> getListPersonalMethod;
-    if ((getListPersonalMethod = ConfigSwitchServiceGrpc.getListPersonalMethod) == null) {
+  public static io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.ListRequest,
+      apollo.config_switch.ConfigSwitchClass.ListResponse> getListSwitchConfigMethod() {
+    io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.ListRequest, apollo.config_switch.ConfigSwitchClass.ListResponse> getListSwitchConfigMethod;
+    if ((getListSwitchConfigMethod = ConfigSwitchServiceGrpc.getListSwitchConfigMethod) == null) {
       synchronized (ConfigSwitchServiceGrpc.class) {
-        if ((getListPersonalMethod = ConfigSwitchServiceGrpc.getListPersonalMethod) == null) {
-          ConfigSwitchServiceGrpc.getListPersonalMethod = getListPersonalMethod =
-              io.grpc.MethodDescriptor.<apollo.config_switch.ConfigSwitchClass.ListPersonalRequest, apollo.config_switch.ConfigSwitchClass.ListPersonalResponse>newBuilder()
+        if ((getListSwitchConfigMethod = ConfigSwitchServiceGrpc.getListSwitchConfigMethod) == null) {
+          ConfigSwitchServiceGrpc.getListSwitchConfigMethod = getListSwitchConfigMethod =
+              io.grpc.MethodDescriptor.<apollo.config_switch.ConfigSwitchClass.ListRequest, apollo.config_switch.ConfigSwitchClass.ListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ListPersonal"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ListSwitchConfig"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.config_switch.ConfigSwitchClass.ListPersonalRequest.getDefaultInstance()))
+                  apollo.config_switch.ConfigSwitchClass.ListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.config_switch.ConfigSwitchClass.ListPersonalResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new ConfigSwitchServiceMethodDescriptorSupplier("ListPersonal"))
+                  apollo.config_switch.ConfigSwitchClass.ListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ConfigSwitchServiceMethodDescriptorSupplier("ListSwitchConfig"))
               .build();
         }
       }
     }
-    return getListPersonalMethod;
+    return getListSwitchConfigMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.ListGlobalRequest,
-      apollo.config_switch.ConfigSwitchClass.ListGlobalResponse> getListGlobalMethod;
+  private static volatile io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest,
+      com.google.protobuf.Empty> getCreateUpdateSwitchConfigMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "ListGlobal",
-      requestType = apollo.config_switch.ConfigSwitchClass.ListGlobalRequest.class,
-      responseType = apollo.config_switch.ConfigSwitchClass.ListGlobalResponse.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.ListGlobalRequest,
-      apollo.config_switch.ConfigSwitchClass.ListGlobalResponse> getListGlobalMethod() {
-    io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.ListGlobalRequest, apollo.config_switch.ConfigSwitchClass.ListGlobalResponse> getListGlobalMethod;
-    if ((getListGlobalMethod = ConfigSwitchServiceGrpc.getListGlobalMethod) == null) {
-      synchronized (ConfigSwitchServiceGrpc.class) {
-        if ((getListGlobalMethod = ConfigSwitchServiceGrpc.getListGlobalMethod) == null) {
-          ConfigSwitchServiceGrpc.getListGlobalMethod = getListGlobalMethod =
-              io.grpc.MethodDescriptor.<apollo.config_switch.ConfigSwitchClass.ListGlobalRequest, apollo.config_switch.ConfigSwitchClass.ListGlobalResponse>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ListGlobal"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.config_switch.ConfigSwitchClass.ListGlobalRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.config_switch.ConfigSwitchClass.ListGlobalResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new ConfigSwitchServiceMethodDescriptorSupplier("ListGlobal"))
-              .build();
-        }
-      }
-    }
-    return getListGlobalMethod;
-  }
-
-  private static volatile io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest,
-      com.google.protobuf.Empty> getCreateUpdatePersonalMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "CreateUpdatePersonal",
-      requestType = apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest.class,
+      fullMethodName = SERVICE_NAME + '/' + "CreateUpdateSwitchConfig",
+      requestType = apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest,
-      com.google.protobuf.Empty> getCreateUpdatePersonalMethod() {
-    io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest, com.google.protobuf.Empty> getCreateUpdatePersonalMethod;
-    if ((getCreateUpdatePersonalMethod = ConfigSwitchServiceGrpc.getCreateUpdatePersonalMethod) == null) {
+  public static io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest,
+      com.google.protobuf.Empty> getCreateUpdateSwitchConfigMethod() {
+    io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest, com.google.protobuf.Empty> getCreateUpdateSwitchConfigMethod;
+    if ((getCreateUpdateSwitchConfigMethod = ConfigSwitchServiceGrpc.getCreateUpdateSwitchConfigMethod) == null) {
       synchronized (ConfigSwitchServiceGrpc.class) {
-        if ((getCreateUpdatePersonalMethod = ConfigSwitchServiceGrpc.getCreateUpdatePersonalMethod) == null) {
-          ConfigSwitchServiceGrpc.getCreateUpdatePersonalMethod = getCreateUpdatePersonalMethod =
-              io.grpc.MethodDescriptor.<apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest, com.google.protobuf.Empty>newBuilder()
+        if ((getCreateUpdateSwitchConfigMethod = ConfigSwitchServiceGrpc.getCreateUpdateSwitchConfigMethod) == null) {
+          ConfigSwitchServiceGrpc.getCreateUpdateSwitchConfigMethod = getCreateUpdateSwitchConfigMethod =
+              io.grpc.MethodDescriptor.<apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateUpdatePersonal"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateUpdateSwitchConfig"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest.getDefaultInstance()))
+                  apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
-              .setSchemaDescriptor(new ConfigSwitchServiceMethodDescriptorSupplier("CreateUpdatePersonal"))
+              .setSchemaDescriptor(new ConfigSwitchServiceMethodDescriptorSupplier("CreateUpdateSwitchConfig"))
               .build();
         }
       }
     }
-    return getCreateUpdatePersonalMethod;
-  }
-
-  private static volatile io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest,
-      com.google.protobuf.Empty> getCreateUpdateGlobalMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "CreateUpdateGlobal",
-      requestType = apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest.class,
-      responseType = com.google.protobuf.Empty.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest,
-      com.google.protobuf.Empty> getCreateUpdateGlobalMethod() {
-    io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest, com.google.protobuf.Empty> getCreateUpdateGlobalMethod;
-    if ((getCreateUpdateGlobalMethod = ConfigSwitchServiceGrpc.getCreateUpdateGlobalMethod) == null) {
-      synchronized (ConfigSwitchServiceGrpc.class) {
-        if ((getCreateUpdateGlobalMethod = ConfigSwitchServiceGrpc.getCreateUpdateGlobalMethod) == null) {
-          ConfigSwitchServiceGrpc.getCreateUpdateGlobalMethod = getCreateUpdateGlobalMethod =
-              io.grpc.MethodDescriptor.<apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest, com.google.protobuf.Empty>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateUpdateGlobal"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
-              .setSchemaDescriptor(new ConfigSwitchServiceMethodDescriptorSupplier("CreateUpdateGlobal"))
-              .build();
-        }
-      }
-    }
-    return getCreateUpdateGlobalMethod;
+    return getCreateUpdateSwitchConfigMethod;
   }
 
   private static volatile io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.ListSwitchRequest,
@@ -171,34 +109,34 @@ public final class ConfigSwitchServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.SwitchItem,
-      com.google.protobuf.Empty> getCreateUpdateMethod;
+      com.google.protobuf.Empty> getCreateUpdateSwitchItemMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "CreateUpdate",
+      fullMethodName = SERVICE_NAME + '/' + "CreateUpdateSwitchItem",
       requestType = apollo.config_switch.ConfigSwitchClass.SwitchItem.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.SwitchItem,
-      com.google.protobuf.Empty> getCreateUpdateMethod() {
-    io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.SwitchItem, com.google.protobuf.Empty> getCreateUpdateMethod;
-    if ((getCreateUpdateMethod = ConfigSwitchServiceGrpc.getCreateUpdateMethod) == null) {
+      com.google.protobuf.Empty> getCreateUpdateSwitchItemMethod() {
+    io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.SwitchItem, com.google.protobuf.Empty> getCreateUpdateSwitchItemMethod;
+    if ((getCreateUpdateSwitchItemMethod = ConfigSwitchServiceGrpc.getCreateUpdateSwitchItemMethod) == null) {
       synchronized (ConfigSwitchServiceGrpc.class) {
-        if ((getCreateUpdateMethod = ConfigSwitchServiceGrpc.getCreateUpdateMethod) == null) {
-          ConfigSwitchServiceGrpc.getCreateUpdateMethod = getCreateUpdateMethod =
+        if ((getCreateUpdateSwitchItemMethod = ConfigSwitchServiceGrpc.getCreateUpdateSwitchItemMethod) == null) {
+          ConfigSwitchServiceGrpc.getCreateUpdateSwitchItemMethod = getCreateUpdateSwitchItemMethod =
               io.grpc.MethodDescriptor.<apollo.config_switch.ConfigSwitchClass.SwitchItem, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateUpdate"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateUpdateSwitchItem"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.config_switch.ConfigSwitchClass.SwitchItem.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
-              .setSchemaDescriptor(new ConfigSwitchServiceMethodDescriptorSupplier("CreateUpdate"))
+              .setSchemaDescriptor(new ConfigSwitchServiceMethodDescriptorSupplier("CreateUpdateSwitchItem"))
               .build();
         }
       }
     }
-    return getCreateUpdateMethod;
+    return getCreateUpdateSwitchItemMethod;
   }
 
   private static volatile io.grpc.MethodDescriptor<apollo.config_switch.ConfigSwitchClass.DeleteSwitchRequest,
@@ -282,42 +220,22 @@ public final class ConfigSwitchServiceGrpc {
 
     /**
      * <pre>
-     * 获取个人配置列表
+     * 获取配置列表
      * </pre>
      */
-    public void listPersonal(apollo.config_switch.ConfigSwitchClass.ListPersonalRequest request,
-        io.grpc.stub.StreamObserver<apollo.config_switch.ConfigSwitchClass.ListPersonalResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListPersonalMethod(), responseObserver);
+    public void listSwitchConfig(apollo.config_switch.ConfigSwitchClass.ListRequest request,
+        io.grpc.stub.StreamObserver<apollo.config_switch.ConfigSwitchClass.ListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListSwitchConfigMethod(), responseObserver);
     }
 
     /**
      * <pre>
-     * 获取全局配置列表
+     * 创建更新配置
      * </pre>
      */
-    public void listGlobal(apollo.config_switch.ConfigSwitchClass.ListGlobalRequest request,
-        io.grpc.stub.StreamObserver<apollo.config_switch.ConfigSwitchClass.ListGlobalResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListGlobalMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
-     * 创建更新个人配置
-     * </pre>
-     */
-    public void createUpdatePersonal(apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest request,
+    public void createUpdateSwitchConfig(apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdatePersonalMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
-     * 创建更新全局配置
-     * </pre>
-     */
-    public void createUpdateGlobal(apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdateGlobalMethod(), responseObserver);
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdateSwitchConfigMethod(), responseObserver);
     }
 
     /**
@@ -335,9 +253,9 @@ public final class ConfigSwitchServiceGrpc {
      * 创建更新配置项
      * </pre>
      */
-    public void createUpdate(apollo.config_switch.ConfigSwitchClass.SwitchItem request,
+    public void createUpdateSwitchItem(apollo.config_switch.ConfigSwitchClass.SwitchItem request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdateMethod(), responseObserver);
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdateSwitchItemMethod(), responseObserver);
     }
 
     /**
@@ -353,33 +271,19 @@ public final class ConfigSwitchServiceGrpc {
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
-            getListPersonalMethod(),
+            getListSwitchConfigMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.config_switch.ConfigSwitchClass.ListPersonalRequest,
-                apollo.config_switch.ConfigSwitchClass.ListPersonalResponse>(
-                  this, METHODID_LIST_PERSONAL)))
+                apollo.config_switch.ConfigSwitchClass.ListRequest,
+                apollo.config_switch.ConfigSwitchClass.ListResponse>(
+                  this, METHODID_LIST_SWITCH_CONFIG)))
           .addMethod(
-            getListGlobalMethod(),
+            getCreateUpdateSwitchConfigMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.config_switch.ConfigSwitchClass.ListGlobalRequest,
-                apollo.config_switch.ConfigSwitchClass.ListGlobalResponse>(
-                  this, METHODID_LIST_GLOBAL)))
-          .addMethod(
-            getCreateUpdatePersonalMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest,
+                apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest,
                 com.google.protobuf.Empty>(
-                  this, METHODID_CREATE_UPDATE_PERSONAL)))
-          .addMethod(
-            getCreateUpdateGlobalMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest,
-                com.google.protobuf.Empty>(
-                  this, METHODID_CREATE_UPDATE_GLOBAL)))
+                  this, METHODID_CREATE_UPDATE_SWITCH_CONFIG)))
           .addMethod(
             getListSwitchMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -388,12 +292,12 @@ public final class ConfigSwitchServiceGrpc {
                 apollo.config_switch.ConfigSwitchClass.ListSwitchResponse>(
                   this, METHODID_LIST_SWITCH)))
           .addMethod(
-            getCreateUpdateMethod(),
+            getCreateUpdateSwitchItemMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 apollo.config_switch.ConfigSwitchClass.SwitchItem,
                 com.google.protobuf.Empty>(
-                  this, METHODID_CREATE_UPDATE)))
+                  this, METHODID_CREATE_UPDATE_SWITCH_ITEM)))
           .addMethod(
             getDeleteSwitchMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -421,46 +325,24 @@ public final class ConfigSwitchServiceGrpc {
 
     /**
      * <pre>
-     * 获取个人配置列表
+     * 获取配置列表
      * </pre>
      */
-    public void listPersonal(apollo.config_switch.ConfigSwitchClass.ListPersonalRequest request,
-        io.grpc.stub.StreamObserver<apollo.config_switch.ConfigSwitchClass.ListPersonalResponse> responseObserver) {
+    public void listSwitchConfig(apollo.config_switch.ConfigSwitchClass.ListRequest request,
+        io.grpc.stub.StreamObserver<apollo.config_switch.ConfigSwitchClass.ListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getListPersonalMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getListSwitchConfigMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
      * <pre>
-     * 获取全局配置列表
+     * 创建更新配置
      * </pre>
      */
-    public void listGlobal(apollo.config_switch.ConfigSwitchClass.ListGlobalRequest request,
-        io.grpc.stub.StreamObserver<apollo.config_switch.ConfigSwitchClass.ListGlobalResponse> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getListGlobalMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     * <pre>
-     * 创建更新个人配置
-     * </pre>
-     */
-    public void createUpdatePersonal(apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest request,
+    public void createUpdateSwitchConfig(apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getCreateUpdatePersonalMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     * <pre>
-     * 创建更新全局配置
-     * </pre>
-     */
-    public void createUpdateGlobal(apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getCreateUpdateGlobalMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getCreateUpdateSwitchConfigMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -479,10 +361,10 @@ public final class ConfigSwitchServiceGrpc {
      * 创建更新配置项
      * </pre>
      */
-    public void createUpdate(apollo.config_switch.ConfigSwitchClass.SwitchItem request,
+    public void createUpdateSwitchItem(apollo.config_switch.ConfigSwitchClass.SwitchItem request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getCreateUpdateMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getCreateUpdateSwitchItemMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -513,42 +395,22 @@ public final class ConfigSwitchServiceGrpc {
 
     /**
      * <pre>
-     * 获取个人配置列表
+     * 获取配置列表
      * </pre>
      */
-    public apollo.config_switch.ConfigSwitchClass.ListPersonalResponse listPersonal(apollo.config_switch.ConfigSwitchClass.ListPersonalRequest request) {
+    public apollo.config_switch.ConfigSwitchClass.ListResponse listSwitchConfig(apollo.config_switch.ConfigSwitchClass.ListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getListPersonalMethod(), getCallOptions(), request);
+          getChannel(), getListSwitchConfigMethod(), getCallOptions(), request);
     }
 
     /**
      * <pre>
-     * 获取全局配置列表
+     * 创建更新配置
      * </pre>
      */
-    public apollo.config_switch.ConfigSwitchClass.ListGlobalResponse listGlobal(apollo.config_switch.ConfigSwitchClass.ListGlobalRequest request) {
+    public com.google.protobuf.Empty createUpdateSwitchConfig(apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getListGlobalMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
-     * 创建更新个人配置
-     * </pre>
-     */
-    public com.google.protobuf.Empty createUpdatePersonal(apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getCreateUpdatePersonalMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
-     * 创建更新全局配置
-     * </pre>
-     */
-    public com.google.protobuf.Empty createUpdateGlobal(apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getCreateUpdateGlobalMethod(), getCallOptions(), request);
+          getChannel(), getCreateUpdateSwitchConfigMethod(), getCallOptions(), request);
     }
 
     /**
@@ -566,9 +428,9 @@ public final class ConfigSwitchServiceGrpc {
      * 创建更新配置项
      * </pre>
      */
-    public com.google.protobuf.Empty createUpdate(apollo.config_switch.ConfigSwitchClass.SwitchItem request) {
+    public com.google.protobuf.Empty createUpdateSwitchItem(apollo.config_switch.ConfigSwitchClass.SwitchItem request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getCreateUpdateMethod(), getCallOptions(), request);
+          getChannel(), getCreateUpdateSwitchItemMethod(), getCallOptions(), request);
     }
 
     /**
@@ -598,46 +460,24 @@ public final class ConfigSwitchServiceGrpc {
 
     /**
      * <pre>
-     * 获取个人配置列表
+     * 获取配置列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.config_switch.ConfigSwitchClass.ListPersonalResponse> listPersonal(
-        apollo.config_switch.ConfigSwitchClass.ListPersonalRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<apollo.config_switch.ConfigSwitchClass.ListResponse> listSwitchConfig(
+        apollo.config_switch.ConfigSwitchClass.ListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getListPersonalMethod(), getCallOptions()), request);
+          getChannel().newCall(getListSwitchConfigMethod(), getCallOptions()), request);
     }
 
     /**
      * <pre>
-     * 获取全局配置列表
+     * 创建更新配置
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.config_switch.ConfigSwitchClass.ListGlobalResponse> listGlobal(
-        apollo.config_switch.ConfigSwitchClass.ListGlobalRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> createUpdateSwitchConfig(
+        apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getListGlobalMethod(), getCallOptions()), request);
-    }
-
-    /**
-     * <pre>
-     * 创建更新个人配置
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> createUpdatePersonal(
-        apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getCreateUpdatePersonalMethod(), getCallOptions()), request);
-    }
-
-    /**
-     * <pre>
-     * 创建更新全局配置
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> createUpdateGlobal(
-        apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getCreateUpdateGlobalMethod(), getCallOptions()), request);
+          getChannel().newCall(getCreateUpdateSwitchConfigMethod(), getCallOptions()), request);
     }
 
     /**
@@ -656,10 +496,10 @@ public final class ConfigSwitchServiceGrpc {
      * 创建更新配置项
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> createUpdate(
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> createUpdateSwitchItem(
         apollo.config_switch.ConfigSwitchClass.SwitchItem request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getCreateUpdateMethod(), getCallOptions()), request);
+          getChannel().newCall(getCreateUpdateSwitchItemMethod(), getCallOptions()), request);
     }
 
     /**
@@ -674,13 +514,11 @@ public final class ConfigSwitchServiceGrpc {
     }
   }
 
-  private static final int METHODID_LIST_PERSONAL = 0;
-  private static final int METHODID_LIST_GLOBAL = 1;
-  private static final int METHODID_CREATE_UPDATE_PERSONAL = 2;
-  private static final int METHODID_CREATE_UPDATE_GLOBAL = 3;
-  private static final int METHODID_LIST_SWITCH = 4;
-  private static final int METHODID_CREATE_UPDATE = 5;
-  private static final int METHODID_DELETE_SWITCH = 6;
+  private static final int METHODID_LIST_SWITCH_CONFIG = 0;
+  private static final int METHODID_CREATE_UPDATE_SWITCH_CONFIG = 1;
+  private static final int METHODID_LIST_SWITCH = 2;
+  private static final int METHODID_CREATE_UPDATE_SWITCH_ITEM = 3;
+  private static final int METHODID_DELETE_SWITCH = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -699,28 +537,20 @@ public final class ConfigSwitchServiceGrpc {
     @java.lang.SuppressWarnings("unchecked")
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
-        case METHODID_LIST_PERSONAL:
-          serviceImpl.listPersonal((apollo.config_switch.ConfigSwitchClass.ListPersonalRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.config_switch.ConfigSwitchClass.ListPersonalResponse>) responseObserver);
+        case METHODID_LIST_SWITCH_CONFIG:
+          serviceImpl.listSwitchConfig((apollo.config_switch.ConfigSwitchClass.ListRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.config_switch.ConfigSwitchClass.ListResponse>) responseObserver);
           break;
-        case METHODID_LIST_GLOBAL:
-          serviceImpl.listGlobal((apollo.config_switch.ConfigSwitchClass.ListGlobalRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.config_switch.ConfigSwitchClass.ListGlobalResponse>) responseObserver);
-          break;
-        case METHODID_CREATE_UPDATE_PERSONAL:
-          serviceImpl.createUpdatePersonal((apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
-          break;
-        case METHODID_CREATE_UPDATE_GLOBAL:
-          serviceImpl.createUpdateGlobal((apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest) request,
+        case METHODID_CREATE_UPDATE_SWITCH_CONFIG:
+          serviceImpl.createUpdateSwitchConfig((apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_LIST_SWITCH:
           serviceImpl.listSwitch((apollo.config_switch.ConfigSwitchClass.ListSwitchRequest) request,
               (io.grpc.stub.StreamObserver<apollo.config_switch.ConfigSwitchClass.ListSwitchResponse>) responseObserver);
           break;
-        case METHODID_CREATE_UPDATE:
-          serviceImpl.createUpdate((apollo.config_switch.ConfigSwitchClass.SwitchItem) request,
+        case METHODID_CREATE_UPDATE_SWITCH_ITEM:
+          serviceImpl.createUpdateSwitchItem((apollo.config_switch.ConfigSwitchClass.SwitchItem) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_DELETE_SWITCH:
@@ -788,12 +618,10 @@ public final class ConfigSwitchServiceGrpc {
         if (result == null) {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new ConfigSwitchServiceFileDescriptorSupplier())
-              .addMethod(getListPersonalMethod())
-              .addMethod(getListGlobalMethod())
-              .addMethod(getCreateUpdatePersonalMethod())
-              .addMethod(getCreateUpdateGlobalMethod())
+              .addMethod(getListSwitchConfigMethod())
+              .addMethod(getCreateUpdateSwitchConfigMethod())
               .addMethod(getListSwitchMethod())
-              .addMethod(getCreateUpdateMethod())
+              .addMethod(getCreateUpdateSwitchItemMethod())
               .addMethod(getDeleteSwitchMethod())
               .build();
         }

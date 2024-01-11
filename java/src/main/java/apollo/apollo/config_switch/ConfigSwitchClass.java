@@ -14,1378 +14,8 @@ public final class ConfigSwitchClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
-  public interface ListGlobalRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.config_switch.ListGlobalRequest)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <pre>
-     * 开关唯一标识
-     * </pre>
-     *
-     * <code>string switch_code = 1;</code>
-     * @return The switchCode.
-     */
-    java.lang.String getSwitchCode();
-    /**
-     * <pre>
-     * 开关唯一标识
-     * </pre>
-     *
-     * <code>string switch_code = 1;</code>
-     * @return The bytes for switchCode.
-     */
-    com.google.protobuf.ByteString
-        getSwitchCodeBytes();
-  }
-  /**
-   * Protobuf type {@code apollo.config_switch.ListGlobalRequest}
-   */
-  public static final class ListGlobalRequest extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.config_switch.ListGlobalRequest)
-      ListGlobalRequestOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use ListGlobalRequest.newBuilder() to construct.
-    private ListGlobalRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private ListGlobalRequest() {
-      switchCode_ = "";
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new ListGlobalRequest();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListGlobalRequest_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListGlobalRequest_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              apollo.config_switch.ConfigSwitchClass.ListGlobalRequest.class, apollo.config_switch.ConfigSwitchClass.ListGlobalRequest.Builder.class);
-    }
-
-    public static final int SWITCH_CODE_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object switchCode_ = "";
-    /**
-     * <pre>
-     * 开关唯一标识
-     * </pre>
-     *
-     * <code>string switch_code = 1;</code>
-     * @return The switchCode.
-     */
-    @java.lang.Override
-    public java.lang.String getSwitchCode() {
-      java.lang.Object ref = switchCode_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        switchCode_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 开关唯一标识
-     * </pre>
-     *
-     * <code>string switch_code = 1;</code>
-     * @return The bytes for switchCode.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getSwitchCodeBytes() {
-      java.lang.Object ref = switchCode_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        switchCode_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(switchCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, switchCode_);
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(switchCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, switchCode_);
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof apollo.config_switch.ConfigSwitchClass.ListGlobalRequest)) {
-        return super.equals(obj);
-      }
-      apollo.config_switch.ConfigSwitchClass.ListGlobalRequest other = (apollo.config_switch.ConfigSwitchClass.ListGlobalRequest) obj;
-
-      if (!getSwitchCode()
-          .equals(other.getSwitchCode())) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + SWITCH_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getSwitchCode().hashCode();
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalRequest parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalRequest parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalRequest parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalRequest parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalRequest parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalRequest parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalRequest parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalRequest parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalRequest parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalRequest parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalRequest parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalRequest parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(apollo.config_switch.ConfigSwitchClass.ListGlobalRequest prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code apollo.config_switch.ListGlobalRequest}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.config_switch.ListGlobalRequest)
-        apollo.config_switch.ConfigSwitchClass.ListGlobalRequestOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListGlobalRequest_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListGlobalRequest_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                apollo.config_switch.ConfigSwitchClass.ListGlobalRequest.class, apollo.config_switch.ConfigSwitchClass.ListGlobalRequest.Builder.class);
-      }
-
-      // Construct using apollo.config_switch.ConfigSwitchClass.ListGlobalRequest.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        switchCode_ = "";
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListGlobalRequest_descriptor;
-      }
-
-      @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.ListGlobalRequest getDefaultInstanceForType() {
-        return apollo.config_switch.ConfigSwitchClass.ListGlobalRequest.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.ListGlobalRequest build() {
-        apollo.config_switch.ConfigSwitchClass.ListGlobalRequest result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.ListGlobalRequest buildPartial() {
-        apollo.config_switch.ConfigSwitchClass.ListGlobalRequest result = new apollo.config_switch.ConfigSwitchClass.ListGlobalRequest(this);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartial0(apollo.config_switch.ConfigSwitchClass.ListGlobalRequest result) {
-        int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.switchCode_ = switchCode_;
-        }
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.config_switch.ConfigSwitchClass.ListGlobalRequest) {
-          return mergeFrom((apollo.config_switch.ConfigSwitchClass.ListGlobalRequest)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(apollo.config_switch.ConfigSwitchClass.ListGlobalRequest other) {
-        if (other == apollo.config_switch.ConfigSwitchClass.ListGlobalRequest.getDefaultInstance()) return this;
-        if (!other.getSwitchCode().isEmpty()) {
-          switchCode_ = other.switchCode_;
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 10: {
-                switchCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 10
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private java.lang.Object switchCode_ = "";
-      /**
-       * <pre>
-       * 开关唯一标识
-       * </pre>
-       *
-       * <code>string switch_code = 1;</code>
-       * @return The switchCode.
-       */
-      public java.lang.String getSwitchCode() {
-        java.lang.Object ref = switchCode_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          switchCode_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 开关唯一标识
-       * </pre>
-       *
-       * <code>string switch_code = 1;</code>
-       * @return The bytes for switchCode.
-       */
-      public com.google.protobuf.ByteString
-          getSwitchCodeBytes() {
-        java.lang.Object ref = switchCode_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          switchCode_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 开关唯一标识
-       * </pre>
-       *
-       * <code>string switch_code = 1;</code>
-       * @param value The switchCode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSwitchCode(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        switchCode_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 开关唯一标识
-       * </pre>
-       *
-       * <code>string switch_code = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSwitchCode() {
-        switchCode_ = getDefaultInstance().getSwitchCode();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 开关唯一标识
-       * </pre>
-       *
-       * <code>string switch_code = 1;</code>
-       * @param value The bytes for switchCode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSwitchCodeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        switchCode_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
-
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:apollo.config_switch.ListGlobalRequest)
-    }
-
-    // @@protoc_insertion_point(class_scope:apollo.config_switch.ListGlobalRequest)
-    private static final apollo.config_switch.ConfigSwitchClass.ListGlobalRequest DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new apollo.config_switch.ConfigSwitchClass.ListGlobalRequest();
-    }
-
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalRequest getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<ListGlobalRequest>
-        PARSER = new com.google.protobuf.AbstractParser<ListGlobalRequest>() {
-      @java.lang.Override
-      public ListGlobalRequest parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<ListGlobalRequest> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<ListGlobalRequest> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public apollo.config_switch.ConfigSwitchClass.ListGlobalRequest getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
-  public interface ListGlobalResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.config_switch.ListGlobalResponse)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    java.util.List<apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig> 
-        getItemsList();
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig getItems(int index);
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    int getItemsCount();
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    java.util.List<? extends apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfigOrBuilder> 
-        getItemsOrBuilderList();
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfigOrBuilder getItemsOrBuilder(
-        int index);
-  }
-  /**
-   * Protobuf type {@code apollo.config_switch.ListGlobalResponse}
-   */
-  public static final class ListGlobalResponse extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.config_switch.ListGlobalResponse)
-      ListGlobalResponseOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use ListGlobalResponse.newBuilder() to construct.
-    private ListGlobalResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private ListGlobalResponse() {
-      items_ = java.util.Collections.emptyList();
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new ListGlobalResponse();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListGlobalResponse_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListGlobalResponse_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              apollo.config_switch.ConfigSwitchClass.ListGlobalResponse.class, apollo.config_switch.ConfigSwitchClass.ListGlobalResponse.Builder.class);
-    }
-
-    public static final int ITEMS_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private java.util.List<apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig> items_;
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    @java.lang.Override
-    public java.util.List<apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig> getItemsList() {
-      return items_;
-    }
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfigOrBuilder> 
-        getItemsOrBuilderList() {
-      return items_;
-    }
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    @java.lang.Override
-    public int getItemsCount() {
-      return items_.size();
-    }
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    @java.lang.Override
-    public apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig getItems(int index) {
-      return items_.get(index);
-    }
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    @java.lang.Override
-    public apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfigOrBuilder getItemsOrBuilder(
-        int index) {
-      return items_.get(index);
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      for (int i = 0; i < items_.size(); i++) {
-        output.writeMessage(1, items_.get(i));
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      for (int i = 0; i < items_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, items_.get(i));
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof apollo.config_switch.ConfigSwitchClass.ListGlobalResponse)) {
-        return super.equals(obj);
-      }
-      apollo.config_switch.ConfigSwitchClass.ListGlobalResponse other = (apollo.config_switch.ConfigSwitchClass.ListGlobalResponse) obj;
-
-      if (!getItemsList()
-          .equals(other.getItemsList())) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      if (getItemsCount() > 0) {
-        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
-        hash = (53 * hash) + getItemsList().hashCode();
-      }
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalResponse parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalResponse parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalResponse parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalResponse parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalResponse parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalResponse parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalResponse parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalResponse parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalResponse parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalResponse parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalResponse parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalResponse parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(apollo.config_switch.ConfigSwitchClass.ListGlobalResponse prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code apollo.config_switch.ListGlobalResponse}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.config_switch.ListGlobalResponse)
-        apollo.config_switch.ConfigSwitchClass.ListGlobalResponseOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListGlobalResponse_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListGlobalResponse_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                apollo.config_switch.ConfigSwitchClass.ListGlobalResponse.class, apollo.config_switch.ConfigSwitchClass.ListGlobalResponse.Builder.class);
-      }
-
-      // Construct using apollo.config_switch.ConfigSwitchClass.ListGlobalResponse.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        if (itemsBuilder_ == null) {
-          items_ = java.util.Collections.emptyList();
-        } else {
-          items_ = null;
-          itemsBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListGlobalResponse_descriptor;
-      }
-
-      @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.ListGlobalResponse getDefaultInstanceForType() {
-        return apollo.config_switch.ConfigSwitchClass.ListGlobalResponse.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.ListGlobalResponse build() {
-        apollo.config_switch.ConfigSwitchClass.ListGlobalResponse result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.ListGlobalResponse buildPartial() {
-        apollo.config_switch.ConfigSwitchClass.ListGlobalResponse result = new apollo.config_switch.ConfigSwitchClass.ListGlobalResponse(this);
-        buildPartialRepeatedFields(result);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartialRepeatedFields(apollo.config_switch.ConfigSwitchClass.ListGlobalResponse result) {
-        if (itemsBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            items_ = java.util.Collections.unmodifiableList(items_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.items_ = items_;
-        } else {
-          result.items_ = itemsBuilder_.build();
-        }
-      }
-
-      private void buildPartial0(apollo.config_switch.ConfigSwitchClass.ListGlobalResponse result) {
-        int from_bitField0_ = bitField0_;
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.config_switch.ConfigSwitchClass.ListGlobalResponse) {
-          return mergeFrom((apollo.config_switch.ConfigSwitchClass.ListGlobalResponse)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(apollo.config_switch.ConfigSwitchClass.ListGlobalResponse other) {
-        if (other == apollo.config_switch.ConfigSwitchClass.ListGlobalResponse.getDefaultInstance()) return this;
-        if (itemsBuilder_ == null) {
-          if (!other.items_.isEmpty()) {
-            if (items_.isEmpty()) {
-              items_ = other.items_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-            } else {
-              ensureItemsIsMutable();
-              items_.addAll(other.items_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.items_.isEmpty()) {
-            if (itemsBuilder_.isEmpty()) {
-              itemsBuilder_.dispose();
-              itemsBuilder_ = null;
-              items_ = other.items_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              itemsBuilder_ = 
-                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getItemsFieldBuilder() : null;
-            } else {
-              itemsBuilder_.addAllMessages(other.items_);
-            }
-          }
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 10: {
-                apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig m =
-                    input.readMessage(
-                        apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.parser(),
-                        extensionRegistry);
-                if (itemsBuilder_ == null) {
-                  ensureItemsIsMutable();
-                  items_.add(m);
-                } else {
-                  itemsBuilder_.addMessage(m);
-                }
-                break;
-              } // case 10
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private java.util.List<apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig> items_ =
-        java.util.Collections.emptyList();
-      private void ensureItemsIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          items_ = new java.util.ArrayList<apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig>(items_);
-          bitField0_ |= 0x00000001;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfigOrBuilder> itemsBuilder_;
-
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public java.util.List<apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig> getItemsList() {
-        if (itemsBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(items_);
-        } else {
-          return itemsBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public int getItemsCount() {
-        if (itemsBuilder_ == null) {
-          return items_.size();
-        } else {
-          return itemsBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig getItems(int index) {
-        if (itemsBuilder_ == null) {
-          return items_.get(index);
-        } else {
-          return itemsBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public Builder setItems(
-          int index, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig value) {
-        if (itemsBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureItemsIsMutable();
-          items_.set(index, value);
-          onChanged();
-        } else {
-          itemsBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public Builder setItems(
-          int index, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder builderForValue) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          itemsBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public Builder addItems(apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig value) {
-        if (itemsBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureItemsIsMutable();
-          items_.add(value);
-          onChanged();
-        } else {
-          itemsBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public Builder addItems(
-          int index, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig value) {
-        if (itemsBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureItemsIsMutable();
-          items_.add(index, value);
-          onChanged();
-        } else {
-          itemsBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public Builder addItems(
-          apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder builderForValue) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.add(builderForValue.build());
-          onChanged();
-        } else {
-          itemsBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public Builder addItems(
-          int index, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder builderForValue) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          itemsBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public Builder addAllItems(
-          java.lang.Iterable<? extends apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig> values) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, items_);
-          onChanged();
-        } else {
-          itemsBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public Builder clearItems() {
-        if (itemsBuilder_ == null) {
-          items_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          itemsBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public Builder removeItems(int index) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.remove(index);
-          onChanged();
-        } else {
-          itemsBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder getItemsBuilder(
-          int index) {
-        return getItemsFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfigOrBuilder getItemsOrBuilder(
-          int index) {
-        if (itemsBuilder_ == null) {
-          return items_.get(index);  } else {
-          return itemsBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public java.util.List<? extends apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfigOrBuilder> 
-           getItemsOrBuilderList() {
-        if (itemsBuilder_ != null) {
-          return itemsBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(items_);
-        }
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder addItemsBuilder() {
-        return getItemsFieldBuilder().addBuilder(
-            apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder addItemsBuilder(
-          int index) {
-        return getItemsFieldBuilder().addBuilder(
-            index, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public java.util.List<apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder> 
-           getItemsBuilderList() {
-        return getItemsFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfigOrBuilder> 
-          getItemsFieldBuilder() {
-        if (itemsBuilder_ == null) {
-          itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfigOrBuilder>(
-                  items_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          items_ = null;
-        }
-        return itemsBuilder_;
-      }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
-
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:apollo.config_switch.ListGlobalResponse)
-    }
-
-    // @@protoc_insertion_point(class_scope:apollo.config_switch.ListGlobalResponse)
-    private static final apollo.config_switch.ConfigSwitchClass.ListGlobalResponse DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new apollo.config_switch.ConfigSwitchClass.ListGlobalResponse();
-    }
-
-    public static apollo.config_switch.ConfigSwitchClass.ListGlobalResponse getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<ListGlobalResponse>
-        PARSER = new com.google.protobuf.AbstractParser<ListGlobalResponse>() {
-      @java.lang.Override
-      public ListGlobalResponse parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<ListGlobalResponse> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<ListGlobalResponse> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public apollo.config_switch.ConfigSwitchClass.ListGlobalResponse getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
-  public interface ListPersonalRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.config_switch.ListPersonalRequest)
+  public interface ListRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.config_switch.ListRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -1427,20 +57,30 @@ public final class ConfigSwitchClass {
      */
     com.google.protobuf.ByteString
         getSwitchCodeBytes();
+
+    /**
+     * <pre>
+     * 范围，1全局 2个人
+     * </pre>
+     *
+     * <code>int64 scope = 3;</code>
+     * @return The scope.
+     */
+    long getScope();
   }
   /**
-   * Protobuf type {@code apollo.config_switch.ListPersonalRequest}
+   * Protobuf type {@code apollo.config_switch.ListRequest}
    */
-  public static final class ListPersonalRequest extends
+  public static final class ListRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.config_switch.ListPersonalRequest)
-      ListPersonalRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.config_switch.ListRequest)
+      ListRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use ListPersonalRequest.newBuilder() to construct.
-    private ListPersonalRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use ListRequest.newBuilder() to construct.
+    private ListRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private ListPersonalRequest() {
+    private ListRequest() {
       userid_ = "";
       switchCode_ = "";
     }
@@ -1449,20 +89,20 @@ public final class ConfigSwitchClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new ListPersonalRequest();
+      return new ListRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListPersonalRequest_descriptor;
+      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListPersonalRequest_fieldAccessorTable
+      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.config_switch.ConfigSwitchClass.ListPersonalRequest.class, apollo.config_switch.ConfigSwitchClass.ListPersonalRequest.Builder.class);
+              apollo.config_switch.ConfigSwitchClass.ListRequest.class, apollo.config_switch.ConfigSwitchClass.ListRequest.Builder.class);
     }
 
     public static final int USERID_FIELD_NUMBER = 1;
@@ -1559,6 +199,21 @@ public final class ConfigSwitchClass {
       }
     }
 
+    public static final int SCOPE_FIELD_NUMBER = 3;
+    private long scope_ = 0L;
+    /**
+     * <pre>
+     * 范围，1全局 2个人
+     * </pre>
+     *
+     * <code>int64 scope = 3;</code>
+     * @return The scope.
+     */
+    @java.lang.Override
+    public long getScope() {
+      return scope_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1579,6 +234,9 @@ public final class ConfigSwitchClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(switchCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, switchCode_);
       }
+      if (scope_ != 0L) {
+        output.writeInt64(3, scope_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1594,6 +252,10 @@ public final class ConfigSwitchClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(switchCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, switchCode_);
       }
+      if (scope_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, scope_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -1604,15 +266,17 @@ public final class ConfigSwitchClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.config_switch.ConfigSwitchClass.ListPersonalRequest)) {
+      if (!(obj instanceof apollo.config_switch.ConfigSwitchClass.ListRequest)) {
         return super.equals(obj);
       }
-      apollo.config_switch.ConfigSwitchClass.ListPersonalRequest other = (apollo.config_switch.ConfigSwitchClass.ListPersonalRequest) obj;
+      apollo.config_switch.ConfigSwitchClass.ListRequest other = (apollo.config_switch.ConfigSwitchClass.ListRequest) obj;
 
       if (!getUserid()
           .equals(other.getUserid())) return false;
       if (!getSwitchCode()
           .equals(other.getSwitchCode())) return false;
+      if (getScope()
+          != other.getScope()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1628,49 +292,52 @@ public final class ConfigSwitchClass {
       hash = (53 * hash) + getUserid().hashCode();
       hash = (37 * hash) + SWITCH_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getSwitchCode().hashCode();
+      hash = (37 * hash) + SCOPE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getScope());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
     }
 
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalRequest parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.ListRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalRequest parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.ListRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalRequest parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.ListRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalRequest parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.ListRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalRequest parseFrom(byte[] data)
+    public static apollo.config_switch.ConfigSwitchClass.ListRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalRequest parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.ListRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalRequest parseFrom(java.io.InputStream input)
+    public static apollo.config_switch.ConfigSwitchClass.ListRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalRequest parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.ListRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -1678,26 +345,26 @@ public final class ConfigSwitchClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalRequest parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.config_switch.ConfigSwitchClass.ListRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalRequest parseDelimitedFrom(
+    public static apollo.config_switch.ConfigSwitchClass.ListRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalRequest parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.ListRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalRequest parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.ListRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -1710,7 +377,7 @@ public final class ConfigSwitchClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.config_switch.ConfigSwitchClass.ListPersonalRequest prototype) {
+    public static Builder newBuilder(apollo.config_switch.ConfigSwitchClass.ListRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -1726,26 +393,26 @@ public final class ConfigSwitchClass {
       return builder;
     }
     /**
-     * Protobuf type {@code apollo.config_switch.ListPersonalRequest}
+     * Protobuf type {@code apollo.config_switch.ListRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.config_switch.ListPersonalRequest)
-        apollo.config_switch.ConfigSwitchClass.ListPersonalRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.config_switch.ListRequest)
+        apollo.config_switch.ConfigSwitchClass.ListRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListPersonalRequest_descriptor;
+        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListPersonalRequest_fieldAccessorTable
+        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.config_switch.ConfigSwitchClass.ListPersonalRequest.class, apollo.config_switch.ConfigSwitchClass.ListPersonalRequest.Builder.class);
+                apollo.config_switch.ConfigSwitchClass.ListRequest.class, apollo.config_switch.ConfigSwitchClass.ListRequest.Builder.class);
       }
 
-      // Construct using apollo.config_switch.ConfigSwitchClass.ListPersonalRequest.newBuilder()
+      // Construct using apollo.config_switch.ConfigSwitchClass.ListRequest.newBuilder()
       private Builder() {
 
       }
@@ -1761,23 +428,24 @@ public final class ConfigSwitchClass {
         bitField0_ = 0;
         userid_ = "";
         switchCode_ = "";
+        scope_ = 0L;
         return this;
       }
 
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListPersonalRequest_descriptor;
+        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListRequest_descriptor;
       }
 
       @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.ListPersonalRequest getDefaultInstanceForType() {
-        return apollo.config_switch.ConfigSwitchClass.ListPersonalRequest.getDefaultInstance();
+      public apollo.config_switch.ConfigSwitchClass.ListRequest getDefaultInstanceForType() {
+        return apollo.config_switch.ConfigSwitchClass.ListRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.ListPersonalRequest build() {
-        apollo.config_switch.ConfigSwitchClass.ListPersonalRequest result = buildPartial();
+      public apollo.config_switch.ConfigSwitchClass.ListRequest build() {
+        apollo.config_switch.ConfigSwitchClass.ListRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -1785,20 +453,23 @@ public final class ConfigSwitchClass {
       }
 
       @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.ListPersonalRequest buildPartial() {
-        apollo.config_switch.ConfigSwitchClass.ListPersonalRequest result = new apollo.config_switch.ConfigSwitchClass.ListPersonalRequest(this);
+      public apollo.config_switch.ConfigSwitchClass.ListRequest buildPartial() {
+        apollo.config_switch.ConfigSwitchClass.ListRequest result = new apollo.config_switch.ConfigSwitchClass.ListRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(apollo.config_switch.ConfigSwitchClass.ListPersonalRequest result) {
+      private void buildPartial0(apollo.config_switch.ConfigSwitchClass.ListRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.userid_ = userid_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.switchCode_ = switchCode_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.scope_ = scope_;
         }
       }
 
@@ -1836,16 +507,16 @@ public final class ConfigSwitchClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.config_switch.ConfigSwitchClass.ListPersonalRequest) {
-          return mergeFrom((apollo.config_switch.ConfigSwitchClass.ListPersonalRequest)other);
+        if (other instanceof apollo.config_switch.ConfigSwitchClass.ListRequest) {
+          return mergeFrom((apollo.config_switch.ConfigSwitchClass.ListRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.config_switch.ConfigSwitchClass.ListPersonalRequest other) {
-        if (other == apollo.config_switch.ConfigSwitchClass.ListPersonalRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(apollo.config_switch.ConfigSwitchClass.ListRequest other) {
+        if (other == apollo.config_switch.ConfigSwitchClass.ListRequest.getDefaultInstance()) return this;
         if (!other.getUserid().isEmpty()) {
           userid_ = other.userid_;
           bitField0_ |= 0x00000001;
@@ -1855,6 +526,9 @@ public final class ConfigSwitchClass {
           switchCode_ = other.switchCode_;
           bitField0_ |= 0x00000002;
           onChanged();
+        }
+        if (other.getScope() != 0L) {
+          setScope(other.getScope());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1892,6 +566,11 @@ public final class ConfigSwitchClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 24: {
+                scope_ = input.readInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2092,6 +771,50 @@ public final class ConfigSwitchClass {
         onChanged();
         return this;
       }
+
+      private long scope_ ;
+      /**
+       * <pre>
+       * 范围，1全局 2个人
+       * </pre>
+       *
+       * <code>int64 scope = 3;</code>
+       * @return The scope.
+       */
+      @java.lang.Override
+      public long getScope() {
+        return scope_;
+      }
+      /**
+       * <pre>
+       * 范围，1全局 2个人
+       * </pre>
+       *
+       * <code>int64 scope = 3;</code>
+       * @param value The scope to set.
+       * @return This builder for chaining.
+       */
+      public Builder setScope(long value) {
+
+        scope_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 范围，1全局 2个人
+       * </pre>
+       *
+       * <code>int64 scope = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearScope() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        scope_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -2105,23 +828,23 @@ public final class ConfigSwitchClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.config_switch.ListPersonalRequest)
+      // @@protoc_insertion_point(builder_scope:apollo.config_switch.ListRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.config_switch.ListPersonalRequest)
-    private static final apollo.config_switch.ConfigSwitchClass.ListPersonalRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.config_switch.ListRequest)
+    private static final apollo.config_switch.ConfigSwitchClass.ListRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.config_switch.ConfigSwitchClass.ListPersonalRequest();
+      DEFAULT_INSTANCE = new apollo.config_switch.ConfigSwitchClass.ListRequest();
     }
 
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalRequest getDefaultInstance() {
+    public static apollo.config_switch.ConfigSwitchClass.ListRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<ListPersonalRequest>
-        PARSER = new com.google.protobuf.AbstractParser<ListPersonalRequest>() {
+    private static final com.google.protobuf.Parser<ListRequest>
+        PARSER = new com.google.protobuf.AbstractParser<ListRequest>() {
       @java.lang.Override
-      public ListPersonalRequest parsePartialFrom(
+      public ListRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -2140,63 +863,63 @@ public final class ConfigSwitchClass {
       }
     };
 
-    public static com.google.protobuf.Parser<ListPersonalRequest> parser() {
+    public static com.google.protobuf.Parser<ListRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<ListPersonalRequest> getParserForType() {
+    public com.google.protobuf.Parser<ListRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.config_switch.ConfigSwitchClass.ListPersonalRequest getDefaultInstanceForType() {
+    public apollo.config_switch.ConfigSwitchClass.ListRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
   }
 
-  public interface ListPersonalResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.config_switch.ListPersonalResponse)
+  public interface ListResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.config_switch.ListResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
-    java.util.List<apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig> 
+    java.util.List<apollo.config_switch.ConfigSwitchClass.SwitchConfig> 
         getItemsList();
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
-    apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig getItems(int index);
+    apollo.config_switch.ConfigSwitchClass.SwitchConfig getItems(int index);
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
     int getItemsCount();
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
-    java.util.List<? extends apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfigOrBuilder> 
+    java.util.List<? extends apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder> 
         getItemsOrBuilderList();
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
-    apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfigOrBuilder getItemsOrBuilder(
+    apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder getItemsOrBuilder(
         int index);
   }
   /**
-   * Protobuf type {@code apollo.config_switch.ListPersonalResponse}
+   * Protobuf type {@code apollo.config_switch.ListResponse}
    */
-  public static final class ListPersonalResponse extends
+  public static final class ListResponse extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.config_switch.ListPersonalResponse)
-      ListPersonalResponseOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.config_switch.ListResponse)
+      ListResponseOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use ListPersonalResponse.newBuilder() to construct.
-    private ListPersonalResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use ListResponse.newBuilder() to construct.
+    private ListResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private ListPersonalResponse() {
+    private ListResponse() {
       items_ = java.util.Collections.emptyList();
     }
 
@@ -2204,59 +927,59 @@ public final class ConfigSwitchClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new ListPersonalResponse();
+      return new ListResponse();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListPersonalResponse_descriptor;
+      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListPersonalResponse_fieldAccessorTable
+      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.config_switch.ConfigSwitchClass.ListPersonalResponse.class, apollo.config_switch.ConfigSwitchClass.ListPersonalResponse.Builder.class);
+              apollo.config_switch.ConfigSwitchClass.ListResponse.class, apollo.config_switch.ConfigSwitchClass.ListResponse.Builder.class);
     }
 
     public static final int ITEMS_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig> items_;
+    private java.util.List<apollo.config_switch.ConfigSwitchClass.SwitchConfig> items_;
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig> getItemsList() {
+    public java.util.List<apollo.config_switch.ConfigSwitchClass.SwitchConfig> getItemsList() {
       return items_;
     }
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfigOrBuilder> 
+    public java.util.List<? extends apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder> 
         getItemsOrBuilderList() {
       return items_;
     }
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
     @java.lang.Override
     public int getItemsCount() {
       return items_.size();
     }
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
     @java.lang.Override
-    public apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig getItems(int index) {
+    public apollo.config_switch.ConfigSwitchClass.SwitchConfig getItems(int index) {
       return items_.get(index);
     }
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
     @java.lang.Override
-    public apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfigOrBuilder getItemsOrBuilder(
+    public apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder getItemsOrBuilder(
         int index) {
       return items_.get(index);
     }
@@ -2301,10 +1024,10 @@ public final class ConfigSwitchClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.config_switch.ConfigSwitchClass.ListPersonalResponse)) {
+      if (!(obj instanceof apollo.config_switch.ConfigSwitchClass.ListResponse)) {
         return super.equals(obj);
       }
-      apollo.config_switch.ConfigSwitchClass.ListPersonalResponse other = (apollo.config_switch.ConfigSwitchClass.ListPersonalResponse) obj;
+      apollo.config_switch.ConfigSwitchClass.ListResponse other = (apollo.config_switch.ConfigSwitchClass.ListResponse) obj;
 
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
@@ -2328,44 +1051,44 @@ public final class ConfigSwitchClass {
       return hash;
     }
 
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalResponse parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.ListResponse parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalResponse parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.ListResponse parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalResponse parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.ListResponse parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalResponse parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.ListResponse parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalResponse parseFrom(byte[] data)
+    public static apollo.config_switch.ConfigSwitchClass.ListResponse parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalResponse parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.ListResponse parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalResponse parseFrom(java.io.InputStream input)
+    public static apollo.config_switch.ConfigSwitchClass.ListResponse parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalResponse parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.ListResponse parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -2373,26 +1096,26 @@ public final class ConfigSwitchClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalResponse parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.config_switch.ConfigSwitchClass.ListResponse parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalResponse parseDelimitedFrom(
+    public static apollo.config_switch.ConfigSwitchClass.ListResponse parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalResponse parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.ListResponse parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalResponse parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.ListResponse parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -2405,7 +1128,7 @@ public final class ConfigSwitchClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.config_switch.ConfigSwitchClass.ListPersonalResponse prototype) {
+    public static Builder newBuilder(apollo.config_switch.ConfigSwitchClass.ListResponse prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -2421,26 +1144,26 @@ public final class ConfigSwitchClass {
       return builder;
     }
     /**
-     * Protobuf type {@code apollo.config_switch.ListPersonalResponse}
+     * Protobuf type {@code apollo.config_switch.ListResponse}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.config_switch.ListPersonalResponse)
-        apollo.config_switch.ConfigSwitchClass.ListPersonalResponseOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.config_switch.ListResponse)
+        apollo.config_switch.ConfigSwitchClass.ListResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListPersonalResponse_descriptor;
+        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListPersonalResponse_fieldAccessorTable
+        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.config_switch.ConfigSwitchClass.ListPersonalResponse.class, apollo.config_switch.ConfigSwitchClass.ListPersonalResponse.Builder.class);
+                apollo.config_switch.ConfigSwitchClass.ListResponse.class, apollo.config_switch.ConfigSwitchClass.ListResponse.Builder.class);
       }
 
-      // Construct using apollo.config_switch.ConfigSwitchClass.ListPersonalResponse.newBuilder()
+      // Construct using apollo.config_switch.ConfigSwitchClass.ListResponse.newBuilder()
       private Builder() {
 
       }
@@ -2467,17 +1190,17 @@ public final class ConfigSwitchClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListPersonalResponse_descriptor;
+        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_ListResponse_descriptor;
       }
 
       @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.ListPersonalResponse getDefaultInstanceForType() {
-        return apollo.config_switch.ConfigSwitchClass.ListPersonalResponse.getDefaultInstance();
+      public apollo.config_switch.ConfigSwitchClass.ListResponse getDefaultInstanceForType() {
+        return apollo.config_switch.ConfigSwitchClass.ListResponse.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.ListPersonalResponse build() {
-        apollo.config_switch.ConfigSwitchClass.ListPersonalResponse result = buildPartial();
+      public apollo.config_switch.ConfigSwitchClass.ListResponse build() {
+        apollo.config_switch.ConfigSwitchClass.ListResponse result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -2485,15 +1208,15 @@ public final class ConfigSwitchClass {
       }
 
       @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.ListPersonalResponse buildPartial() {
-        apollo.config_switch.ConfigSwitchClass.ListPersonalResponse result = new apollo.config_switch.ConfigSwitchClass.ListPersonalResponse(this);
+      public apollo.config_switch.ConfigSwitchClass.ListResponse buildPartial() {
+        apollo.config_switch.ConfigSwitchClass.ListResponse result = new apollo.config_switch.ConfigSwitchClass.ListResponse(this);
         buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(apollo.config_switch.ConfigSwitchClass.ListPersonalResponse result) {
+      private void buildPartialRepeatedFields(apollo.config_switch.ConfigSwitchClass.ListResponse result) {
         if (itemsBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
             items_ = java.util.Collections.unmodifiableList(items_);
@@ -2505,7 +1228,7 @@ public final class ConfigSwitchClass {
         }
       }
 
-      private void buildPartial0(apollo.config_switch.ConfigSwitchClass.ListPersonalResponse result) {
+      private void buildPartial0(apollo.config_switch.ConfigSwitchClass.ListResponse result) {
         int from_bitField0_ = bitField0_;
       }
 
@@ -2543,16 +1266,16 @@ public final class ConfigSwitchClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.config_switch.ConfigSwitchClass.ListPersonalResponse) {
-          return mergeFrom((apollo.config_switch.ConfigSwitchClass.ListPersonalResponse)other);
+        if (other instanceof apollo.config_switch.ConfigSwitchClass.ListResponse) {
+          return mergeFrom((apollo.config_switch.ConfigSwitchClass.ListResponse)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.config_switch.ConfigSwitchClass.ListPersonalResponse other) {
-        if (other == apollo.config_switch.ConfigSwitchClass.ListPersonalResponse.getDefaultInstance()) return this;
+      public Builder mergeFrom(apollo.config_switch.ConfigSwitchClass.ListResponse other) {
+        if (other == apollo.config_switch.ConfigSwitchClass.ListResponse.getDefaultInstance()) return this;
         if (itemsBuilder_ == null) {
           if (!other.items_.isEmpty()) {
             if (items_.isEmpty()) {
@@ -2606,9 +1329,9 @@ public final class ConfigSwitchClass {
                 done = true;
                 break;
               case 10: {
-                apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig m =
+                apollo.config_switch.ConfigSwitchClass.SwitchConfig m =
                     input.readMessage(
-                        apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.parser(),
+                        apollo.config_switch.ConfigSwitchClass.SwitchConfig.parser(),
                         extensionRegistry);
                 if (itemsBuilder_ == null) {
                   ensureItemsIsMutable();
@@ -2635,22 +1358,22 @@ public final class ConfigSwitchClass {
       }
       private int bitField0_;
 
-      private java.util.List<apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig> items_ =
+      private java.util.List<apollo.config_switch.ConfigSwitchClass.SwitchConfig> items_ =
         java.util.Collections.emptyList();
       private void ensureItemsIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          items_ = new java.util.ArrayList<apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig>(items_);
+          items_ = new java.util.ArrayList<apollo.config_switch.ConfigSwitchClass.SwitchConfig>(items_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfigOrBuilder> itemsBuilder_;
+          apollo.config_switch.ConfigSwitchClass.SwitchConfig, apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder, apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder> itemsBuilder_;
 
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
-      public java.util.List<apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig> getItemsList() {
+      public java.util.List<apollo.config_switch.ConfigSwitchClass.SwitchConfig> getItemsList() {
         if (itemsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(items_);
         } else {
@@ -2658,7 +1381,7 @@ public final class ConfigSwitchClass {
         }
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
       public int getItemsCount() {
         if (itemsBuilder_ == null) {
@@ -2668,9 +1391,9 @@ public final class ConfigSwitchClass {
         }
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
-      public apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig getItems(int index) {
+      public apollo.config_switch.ConfigSwitchClass.SwitchConfig getItems(int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);
         } else {
@@ -2678,10 +1401,10 @@ public final class ConfigSwitchClass {
         }
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
       public Builder setItems(
-          int index, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig value) {
+          int index, apollo.config_switch.ConfigSwitchClass.SwitchConfig value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -2695,10 +1418,10 @@ public final class ConfigSwitchClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
       public Builder setItems(
-          int index, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder builderForValue) {
+          int index, apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.set(index, builderForValue.build());
@@ -2709,9 +1432,9 @@ public final class ConfigSwitchClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
-      public Builder addItems(apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig value) {
+      public Builder addItems(apollo.config_switch.ConfigSwitchClass.SwitchConfig value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -2725,10 +1448,10 @@ public final class ConfigSwitchClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
       public Builder addItems(
-          int index, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig value) {
+          int index, apollo.config_switch.ConfigSwitchClass.SwitchConfig value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -2742,10 +1465,10 @@ public final class ConfigSwitchClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
       public Builder addItems(
-          apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder builderForValue) {
+          apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(builderForValue.build());
@@ -2756,10 +1479,10 @@ public final class ConfigSwitchClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
       public Builder addItems(
-          int index, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder builderForValue) {
+          int index, apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(index, builderForValue.build());
@@ -2770,10 +1493,10 @@ public final class ConfigSwitchClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
       public Builder addAllItems(
-          java.lang.Iterable<? extends apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig> values) {
+          java.lang.Iterable<? extends apollo.config_switch.ConfigSwitchClass.SwitchConfig> values) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -2785,7 +1508,7 @@ public final class ConfigSwitchClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
@@ -2798,7 +1521,7 @@ public final class ConfigSwitchClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
       public Builder removeItems(int index) {
         if (itemsBuilder_ == null) {
@@ -2811,16 +1534,16 @@ public final class ConfigSwitchClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
-      public apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder getItemsBuilder(
+      public apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder getItemsBuilder(
           int index) {
         return getItemsFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
-      public apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfigOrBuilder getItemsOrBuilder(
+      public apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder getItemsOrBuilder(
           int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);  } else {
@@ -2828,9 +1551,9 @@ public final class ConfigSwitchClass {
         }
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
-      public java.util.List<? extends apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfigOrBuilder> 
+      public java.util.List<? extends apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder> 
            getItemsOrBuilderList() {
         if (itemsBuilder_ != null) {
           return itemsBuilder_.getMessageOrBuilderList();
@@ -2839,33 +1562,33 @@ public final class ConfigSwitchClass {
         }
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
-      public apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder addItemsBuilder() {
+      public apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder addItemsBuilder() {
         return getItemsFieldBuilder().addBuilder(
-            apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.getDefaultInstance());
+            apollo.config_switch.ConfigSwitchClass.SwitchConfig.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
-      public apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder addItemsBuilder(
+      public apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder addItemsBuilder(
           int index) {
         return getItemsFieldBuilder().addBuilder(
-            index, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.getDefaultInstance());
+            index, apollo.config_switch.ConfigSwitchClass.SwitchConfig.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
-      public java.util.List<apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder> 
+      public java.util.List<apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder> 
            getItemsBuilderList() {
         return getItemsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfigOrBuilder> 
+          apollo.config_switch.ConfigSwitchClass.SwitchConfig, apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder, apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder> 
           getItemsFieldBuilder() {
         if (itemsBuilder_ == null) {
           itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfigOrBuilder>(
+              apollo.config_switch.ConfigSwitchClass.SwitchConfig, apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder, apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder>(
                   items_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -2887,23 +1610,23 @@ public final class ConfigSwitchClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.config_switch.ListPersonalResponse)
+      // @@protoc_insertion_point(builder_scope:apollo.config_switch.ListResponse)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.config_switch.ListPersonalResponse)
-    private static final apollo.config_switch.ConfigSwitchClass.ListPersonalResponse DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.config_switch.ListResponse)
+    private static final apollo.config_switch.ConfigSwitchClass.ListResponse DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.config_switch.ConfigSwitchClass.ListPersonalResponse();
+      DEFAULT_INSTANCE = new apollo.config_switch.ConfigSwitchClass.ListResponse();
     }
 
-    public static apollo.config_switch.ConfigSwitchClass.ListPersonalResponse getDefaultInstance() {
+    public static apollo.config_switch.ConfigSwitchClass.ListResponse getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<ListPersonalResponse>
-        PARSER = new com.google.protobuf.AbstractParser<ListPersonalResponse>() {
+    private static final com.google.protobuf.Parser<ListResponse>
+        PARSER = new com.google.protobuf.AbstractParser<ListResponse>() {
       @java.lang.Override
-      public ListPersonalResponse parsePartialFrom(
+      public ListResponse parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -2922,63 +1645,73 @@ public final class ConfigSwitchClass {
       }
     };
 
-    public static com.google.protobuf.Parser<ListPersonalResponse> parser() {
+    public static com.google.protobuf.Parser<ListResponse> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<ListPersonalResponse> getParserForType() {
+    public com.google.protobuf.Parser<ListResponse> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.config_switch.ConfigSwitchClass.ListPersonalResponse getDefaultInstanceForType() {
+    public apollo.config_switch.ConfigSwitchClass.ListResponse getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
   }
 
-  public interface CreateUpdatePersonalRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.config_switch.CreateUpdatePersonalRequest)
+  public interface CreateUpdateRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.config_switch.CreateUpdateRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
-    java.util.List<apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig> 
+    java.util.List<apollo.config_switch.ConfigSwitchClass.SwitchConfig> 
         getItemsList();
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
-    apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig getItems(int index);
+    apollo.config_switch.ConfigSwitchClass.SwitchConfig getItems(int index);
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
     int getItemsCount();
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
-    java.util.List<? extends apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfigOrBuilder> 
+    java.util.List<? extends apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder> 
         getItemsOrBuilderList();
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
-    apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfigOrBuilder getItemsOrBuilder(
+    apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder getItemsOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     * 范围，1全局 2个人
+     * </pre>
+     *
+     * <code>int64 scope = 2;</code>
+     * @return The scope.
+     */
+    long getScope();
   }
   /**
-   * Protobuf type {@code apollo.config_switch.CreateUpdatePersonalRequest}
+   * Protobuf type {@code apollo.config_switch.CreateUpdateRequest}
    */
-  public static final class CreateUpdatePersonalRequest extends
+  public static final class CreateUpdateRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.config_switch.CreateUpdatePersonalRequest)
-      CreateUpdatePersonalRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.config_switch.CreateUpdateRequest)
+      CreateUpdateRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use CreateUpdatePersonalRequest.newBuilder() to construct.
-    private CreateUpdatePersonalRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use CreateUpdateRequest.newBuilder() to construct.
+    private CreateUpdateRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private CreateUpdatePersonalRequest() {
+    private CreateUpdateRequest() {
       items_ = java.util.Collections.emptyList();
     }
 
@@ -2986,61 +1719,76 @@ public final class ConfigSwitchClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new CreateUpdatePersonalRequest();
+      return new CreateUpdateRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_CreateUpdatePersonalRequest_descriptor;
+      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_CreateUpdateRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_CreateUpdatePersonalRequest_fieldAccessorTable
+      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_CreateUpdateRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest.class, apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest.Builder.class);
+              apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest.class, apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest.Builder.class);
     }
 
     public static final int ITEMS_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig> items_;
+    private java.util.List<apollo.config_switch.ConfigSwitchClass.SwitchConfig> items_;
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig> getItemsList() {
+    public java.util.List<apollo.config_switch.ConfigSwitchClass.SwitchConfig> getItemsList() {
       return items_;
     }
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfigOrBuilder> 
+    public java.util.List<? extends apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder> 
         getItemsOrBuilderList() {
       return items_;
     }
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
     @java.lang.Override
     public int getItemsCount() {
       return items_.size();
     }
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
     @java.lang.Override
-    public apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig getItems(int index) {
+    public apollo.config_switch.ConfigSwitchClass.SwitchConfig getItems(int index) {
       return items_.get(index);
     }
     /**
-     * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+     * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
      */
     @java.lang.Override
-    public apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfigOrBuilder getItemsOrBuilder(
+    public apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder getItemsOrBuilder(
         int index) {
       return items_.get(index);
+    }
+
+    public static final int SCOPE_FIELD_NUMBER = 2;
+    private long scope_ = 0L;
+    /**
+     * <pre>
+     * 范围，1全局 2个人
+     * </pre>
+     *
+     * <code>int64 scope = 2;</code>
+     * @return The scope.
+     */
+    @java.lang.Override
+    public long getScope() {
+      return scope_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -3060,6 +1808,9 @@ public final class ConfigSwitchClass {
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(1, items_.get(i));
       }
+      if (scope_ != 0L) {
+        output.writeInt64(2, scope_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3073,6 +1824,10 @@ public final class ConfigSwitchClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, items_.get(i));
       }
+      if (scope_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, scope_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -3083,13 +1838,15 @@ public final class ConfigSwitchClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest)) {
+      if (!(obj instanceof apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest)) {
         return super.equals(obj);
       }
-      apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest other = (apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest) obj;
+      apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest other = (apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest) obj;
 
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
+      if (getScope()
+          != other.getScope()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3105,49 +1862,52 @@ public final class ConfigSwitchClass {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
       }
+      hash = (37 * hash) + SCOPE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getScope());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
     }
 
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest parseFrom(byte[] data)
+    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest parseFrom(java.io.InputStream input)
+    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -3155,26 +1915,26 @@ public final class ConfigSwitchClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest parseDelimitedFrom(
+    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -3187,7 +1947,7 @@ public final class ConfigSwitchClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest prototype) {
+    public static Builder newBuilder(apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -3203,26 +1963,26 @@ public final class ConfigSwitchClass {
       return builder;
     }
     /**
-     * Protobuf type {@code apollo.config_switch.CreateUpdatePersonalRequest}
+     * Protobuf type {@code apollo.config_switch.CreateUpdateRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.config_switch.CreateUpdatePersonalRequest)
-        apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.config_switch.CreateUpdateRequest)
+        apollo.config_switch.ConfigSwitchClass.CreateUpdateRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_CreateUpdatePersonalRequest_descriptor;
+        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_CreateUpdateRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_CreateUpdatePersonalRequest_fieldAccessorTable
+        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_CreateUpdateRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest.class, apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest.Builder.class);
+                apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest.class, apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest.Builder.class);
       }
 
-      // Construct using apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest.newBuilder()
+      // Construct using apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest.newBuilder()
       private Builder() {
 
       }
@@ -3243,23 +2003,24 @@ public final class ConfigSwitchClass {
           itemsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
+        scope_ = 0L;
         return this;
       }
 
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_CreateUpdatePersonalRequest_descriptor;
+        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_CreateUpdateRequest_descriptor;
       }
 
       @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest getDefaultInstanceForType() {
-        return apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest.getDefaultInstance();
+      public apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest getDefaultInstanceForType() {
+        return apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest build() {
-        apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest result = buildPartial();
+      public apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest build() {
+        apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -3267,15 +2028,15 @@ public final class ConfigSwitchClass {
       }
 
       @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest buildPartial() {
-        apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest result = new apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest(this);
+      public apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest buildPartial() {
+        apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest result = new apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest(this);
         buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest result) {
+      private void buildPartialRepeatedFields(apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest result) {
         if (itemsBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
             items_ = java.util.Collections.unmodifiableList(items_);
@@ -3287,8 +2048,11 @@ public final class ConfigSwitchClass {
         }
       }
 
-      private void buildPartial0(apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest result) {
+      private void buildPartial0(apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.scope_ = scope_;
+        }
       }
 
       @java.lang.Override
@@ -3325,16 +2089,16 @@ public final class ConfigSwitchClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest) {
-          return mergeFrom((apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest)other);
+        if (other instanceof apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest) {
+          return mergeFrom((apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest other) {
-        if (other == apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest other) {
+        if (other == apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest.getDefaultInstance()) return this;
         if (itemsBuilder_ == null) {
           if (!other.items_.isEmpty()) {
             if (items_.isEmpty()) {
@@ -3360,6 +2124,9 @@ public final class ConfigSwitchClass {
               itemsBuilder_.addAllMessages(other.items_);
             }
           }
+        }
+        if (other.getScope() != 0L) {
+          setScope(other.getScope());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -3388,9 +2155,9 @@ public final class ConfigSwitchClass {
                 done = true;
                 break;
               case 10: {
-                apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig m =
+                apollo.config_switch.ConfigSwitchClass.SwitchConfig m =
                     input.readMessage(
-                        apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.parser(),
+                        apollo.config_switch.ConfigSwitchClass.SwitchConfig.parser(),
                         extensionRegistry);
                 if (itemsBuilder_ == null) {
                   ensureItemsIsMutable();
@@ -3400,6 +2167,11 @@ public final class ConfigSwitchClass {
                 }
                 break;
               } // case 10
+              case 16: {
+                scope_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3417,22 +2189,22 @@ public final class ConfigSwitchClass {
       }
       private int bitField0_;
 
-      private java.util.List<apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig> items_ =
+      private java.util.List<apollo.config_switch.ConfigSwitchClass.SwitchConfig> items_ =
         java.util.Collections.emptyList();
       private void ensureItemsIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          items_ = new java.util.ArrayList<apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig>(items_);
+          items_ = new java.util.ArrayList<apollo.config_switch.ConfigSwitchClass.SwitchConfig>(items_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfigOrBuilder> itemsBuilder_;
+          apollo.config_switch.ConfigSwitchClass.SwitchConfig, apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder, apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder> itemsBuilder_;
 
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
-      public java.util.List<apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig> getItemsList() {
+      public java.util.List<apollo.config_switch.ConfigSwitchClass.SwitchConfig> getItemsList() {
         if (itemsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(items_);
         } else {
@@ -3440,7 +2212,7 @@ public final class ConfigSwitchClass {
         }
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
       public int getItemsCount() {
         if (itemsBuilder_ == null) {
@@ -3450,9 +2222,9 @@ public final class ConfigSwitchClass {
         }
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
-      public apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig getItems(int index) {
+      public apollo.config_switch.ConfigSwitchClass.SwitchConfig getItems(int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);
         } else {
@@ -3460,10 +2232,10 @@ public final class ConfigSwitchClass {
         }
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
       public Builder setItems(
-          int index, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig value) {
+          int index, apollo.config_switch.ConfigSwitchClass.SwitchConfig value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -3477,10 +2249,10 @@ public final class ConfigSwitchClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
       public Builder setItems(
-          int index, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder builderForValue) {
+          int index, apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.set(index, builderForValue.build());
@@ -3491,9 +2263,9 @@ public final class ConfigSwitchClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
-      public Builder addItems(apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig value) {
+      public Builder addItems(apollo.config_switch.ConfigSwitchClass.SwitchConfig value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -3507,10 +2279,10 @@ public final class ConfigSwitchClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
       public Builder addItems(
-          int index, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig value) {
+          int index, apollo.config_switch.ConfigSwitchClass.SwitchConfig value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -3524,10 +2296,10 @@ public final class ConfigSwitchClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
       public Builder addItems(
-          apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder builderForValue) {
+          apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(builderForValue.build());
@@ -3538,10 +2310,10 @@ public final class ConfigSwitchClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
       public Builder addItems(
-          int index, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder builderForValue) {
+          int index, apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(index, builderForValue.build());
@@ -3552,10 +2324,10 @@ public final class ConfigSwitchClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
       public Builder addAllItems(
-          java.lang.Iterable<? extends apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig> values) {
+          java.lang.Iterable<? extends apollo.config_switch.ConfigSwitchClass.SwitchConfig> values) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -3567,7 +2339,7 @@ public final class ConfigSwitchClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
@@ -3580,7 +2352,7 @@ public final class ConfigSwitchClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
       public Builder removeItems(int index) {
         if (itemsBuilder_ == null) {
@@ -3593,16 +2365,16 @@ public final class ConfigSwitchClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
-      public apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder getItemsBuilder(
+      public apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder getItemsBuilder(
           int index) {
         return getItemsFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
-      public apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfigOrBuilder getItemsOrBuilder(
+      public apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder getItemsOrBuilder(
           int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);  } else {
@@ -3610,9 +2382,9 @@ public final class ConfigSwitchClass {
         }
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
-      public java.util.List<? extends apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfigOrBuilder> 
+      public java.util.List<? extends apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder> 
            getItemsOrBuilderList() {
         if (itemsBuilder_ != null) {
           return itemsBuilder_.getMessageOrBuilderList();
@@ -3621,33 +2393,33 @@ public final class ConfigSwitchClass {
         }
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
-      public apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder addItemsBuilder() {
+      public apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder addItemsBuilder() {
         return getItemsFieldBuilder().addBuilder(
-            apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.getDefaultInstance());
+            apollo.config_switch.ConfigSwitchClass.SwitchConfig.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
-      public apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder addItemsBuilder(
+      public apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder addItemsBuilder(
           int index) {
         return getItemsFieldBuilder().addBuilder(
-            index, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.getDefaultInstance());
+            index, apollo.config_switch.ConfigSwitchClass.SwitchConfig.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.config_switch.PersonalSwitchConfig items = 1;</code>
+       * <code>repeated .apollo.config_switch.SwitchConfig items = 1;</code>
        */
-      public java.util.List<apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder> 
+      public java.util.List<apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder> 
            getItemsBuilderList() {
         return getItemsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfigOrBuilder> 
+          apollo.config_switch.ConfigSwitchClass.SwitchConfig, apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder, apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder> 
           getItemsFieldBuilder() {
         if (itemsBuilder_ == null) {
           itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfigOrBuilder>(
+              apollo.config_switch.ConfigSwitchClass.SwitchConfig, apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder, apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder>(
                   items_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -3656,787 +2428,49 @@ public final class ConfigSwitchClass {
         }
         return itemsBuilder_;
       }
+
+      private long scope_ ;
+      /**
+       * <pre>
+       * 范围，1全局 2个人
+       * </pre>
+       *
+       * <code>int64 scope = 2;</code>
+       * @return The scope.
+       */
       @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
+      public long getScope() {
+        return scope_;
       }
+      /**
+       * <pre>
+       * 范围，1全局 2个人
+       * </pre>
+       *
+       * <code>int64 scope = 2;</code>
+       * @param value The scope to set.
+       * @return This builder for chaining.
+       */
+      public Builder setScope(long value) {
 
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:apollo.config_switch.CreateUpdatePersonalRequest)
-    }
-
-    // @@protoc_insertion_point(class_scope:apollo.config_switch.CreateUpdatePersonalRequest)
-    private static final apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest();
-    }
-
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<CreateUpdatePersonalRequest>
-        PARSER = new com.google.protobuf.AbstractParser<CreateUpdatePersonalRequest>() {
-      @java.lang.Override
-      public CreateUpdatePersonalRequest parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<CreateUpdatePersonalRequest> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<CreateUpdatePersonalRequest> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public apollo.config_switch.ConfigSwitchClass.CreateUpdatePersonalRequest getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
-  public interface CreateUpdateGlobalRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.config_switch.CreateUpdateGlobalRequest)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    java.util.List<apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig> 
-        getItemsList();
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig getItems(int index);
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    int getItemsCount();
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    java.util.List<? extends apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfigOrBuilder> 
-        getItemsOrBuilderList();
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfigOrBuilder getItemsOrBuilder(
-        int index);
-  }
-  /**
-   * Protobuf type {@code apollo.config_switch.CreateUpdateGlobalRequest}
-   */
-  public static final class CreateUpdateGlobalRequest extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.config_switch.CreateUpdateGlobalRequest)
-      CreateUpdateGlobalRequestOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use CreateUpdateGlobalRequest.newBuilder() to construct.
-    private CreateUpdateGlobalRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private CreateUpdateGlobalRequest() {
-      items_ = java.util.Collections.emptyList();
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new CreateUpdateGlobalRequest();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_CreateUpdateGlobalRequest_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_CreateUpdateGlobalRequest_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest.class, apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest.Builder.class);
-    }
-
-    public static final int ITEMS_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private java.util.List<apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig> items_;
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    @java.lang.Override
-    public java.util.List<apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig> getItemsList() {
-      return items_;
-    }
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfigOrBuilder> 
-        getItemsOrBuilderList() {
-      return items_;
-    }
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    @java.lang.Override
-    public int getItemsCount() {
-      return items_.size();
-    }
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    @java.lang.Override
-    public apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig getItems(int index) {
-      return items_.get(index);
-    }
-    /**
-     * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-     */
-    @java.lang.Override
-    public apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfigOrBuilder getItemsOrBuilder(
-        int index) {
-      return items_.get(index);
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      for (int i = 0; i < items_.size(); i++) {
-        output.writeMessage(1, items_.get(i));
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      for (int i = 0; i < items_.size(); i++) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, items_.get(i));
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest)) {
-        return super.equals(obj);
-      }
-      apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest other = (apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest) obj;
-
-      if (!getItemsList()
-          .equals(other.getItemsList())) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      if (getItemsCount() > 0) {
-        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
-        hash = (53 * hash) + getItemsList().hashCode();
-      }
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code apollo.config_switch.CreateUpdateGlobalRequest}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.config_switch.CreateUpdateGlobalRequest)
-        apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequestOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_CreateUpdateGlobalRequest_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_CreateUpdateGlobalRequest_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest.class, apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest.Builder.class);
-      }
-
-      // Construct using apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        if (itemsBuilder_ == null) {
-          items_ = java.util.Collections.emptyList();
-        } else {
-          items_ = null;
-          itemsBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_CreateUpdateGlobalRequest_descriptor;
-      }
-
-      @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest getDefaultInstanceForType() {
-        return apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest build() {
-        apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest buildPartial() {
-        apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest result = new apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest(this);
-        buildPartialRepeatedFields(result);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartialRepeatedFields(apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest result) {
-        if (itemsBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            items_ = java.util.Collections.unmodifiableList(items_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.items_ = items_;
-        } else {
-          result.items_ = itemsBuilder_.build();
-        }
-      }
-
-      private void buildPartial0(apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest result) {
-        int from_bitField0_ = bitField0_;
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest) {
-          return mergeFrom((apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest other) {
-        if (other == apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest.getDefaultInstance()) return this;
-        if (itemsBuilder_ == null) {
-          if (!other.items_.isEmpty()) {
-            if (items_.isEmpty()) {
-              items_ = other.items_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-            } else {
-              ensureItemsIsMutable();
-              items_.addAll(other.items_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.items_.isEmpty()) {
-            if (itemsBuilder_.isEmpty()) {
-              itemsBuilder_.dispose();
-              itemsBuilder_ = null;
-              items_ = other.items_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              itemsBuilder_ = 
-                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getItemsFieldBuilder() : null;
-            } else {
-              itemsBuilder_.addAllMessages(other.items_);
-            }
-          }
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
+        scope_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 10: {
-                apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig m =
-                    input.readMessage(
-                        apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.parser(),
-                        extensionRegistry);
-                if (itemsBuilder_ == null) {
-                  ensureItemsIsMutable();
-                  items_.add(m);
-                } else {
-                  itemsBuilder_.addMessage(m);
-                }
-                break;
-              } // case 10
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
+      /**
+       * <pre>
+       * 范围，1全局 2个人
+       * </pre>
+       *
+       * <code>int64 scope = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearScope() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        scope_ = 0L;
+        onChanged();
         return this;
-      }
-      private int bitField0_;
-
-      private java.util.List<apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig> items_ =
-        java.util.Collections.emptyList();
-      private void ensureItemsIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          items_ = new java.util.ArrayList<apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig>(items_);
-          bitField0_ |= 0x00000001;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfigOrBuilder> itemsBuilder_;
-
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public java.util.List<apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig> getItemsList() {
-        if (itemsBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(items_);
-        } else {
-          return itemsBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public int getItemsCount() {
-        if (itemsBuilder_ == null) {
-          return items_.size();
-        } else {
-          return itemsBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig getItems(int index) {
-        if (itemsBuilder_ == null) {
-          return items_.get(index);
-        } else {
-          return itemsBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public Builder setItems(
-          int index, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig value) {
-        if (itemsBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureItemsIsMutable();
-          items_.set(index, value);
-          onChanged();
-        } else {
-          itemsBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public Builder setItems(
-          int index, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder builderForValue) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          itemsBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public Builder addItems(apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig value) {
-        if (itemsBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureItemsIsMutable();
-          items_.add(value);
-          onChanged();
-        } else {
-          itemsBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public Builder addItems(
-          int index, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig value) {
-        if (itemsBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ensureItemsIsMutable();
-          items_.add(index, value);
-          onChanged();
-        } else {
-          itemsBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public Builder addItems(
-          apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder builderForValue) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.add(builderForValue.build());
-          onChanged();
-        } else {
-          itemsBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public Builder addItems(
-          int index, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder builderForValue) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          itemsBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public Builder addAllItems(
-          java.lang.Iterable<? extends apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig> values) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, items_);
-          onChanged();
-        } else {
-          itemsBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public Builder clearItems() {
-        if (itemsBuilder_ == null) {
-          items_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          itemsBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public Builder removeItems(int index) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.remove(index);
-          onChanged();
-        } else {
-          itemsBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder getItemsBuilder(
-          int index) {
-        return getItemsFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfigOrBuilder getItemsOrBuilder(
-          int index) {
-        if (itemsBuilder_ == null) {
-          return items_.get(index);  } else {
-          return itemsBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public java.util.List<? extends apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfigOrBuilder> 
-           getItemsOrBuilderList() {
-        if (itemsBuilder_ != null) {
-          return itemsBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(items_);
-        }
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder addItemsBuilder() {
-        return getItemsFieldBuilder().addBuilder(
-            apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder addItemsBuilder(
-          int index) {
-        return getItemsFieldBuilder().addBuilder(
-            index, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .apollo.config_switch.GlobalSwitchConfig items = 1;</code>
-       */
-      public java.util.List<apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder> 
-           getItemsBuilderList() {
-        return getItemsFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfigOrBuilder> 
-          getItemsFieldBuilder() {
-        if (itemsBuilder_ == null) {
-          itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfigOrBuilder>(
-                  items_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          items_ = null;
-        }
-        return itemsBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -4451,23 +2485,23 @@ public final class ConfigSwitchClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.config_switch.CreateUpdateGlobalRequest)
+      // @@protoc_insertion_point(builder_scope:apollo.config_switch.CreateUpdateRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.config_switch.CreateUpdateGlobalRequest)
-    private static final apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.config_switch.CreateUpdateRequest)
+    private static final apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest();
+      DEFAULT_INSTANCE = new apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest();
     }
 
-    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest getDefaultInstance() {
+    public static apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<CreateUpdateGlobalRequest>
-        PARSER = new com.google.protobuf.AbstractParser<CreateUpdateGlobalRequest>() {
+    private static final com.google.protobuf.Parser<CreateUpdateRequest>
+        PARSER = new com.google.protobuf.AbstractParser<CreateUpdateRequest>() {
       @java.lang.Override
-      public CreateUpdateGlobalRequest parsePartialFrom(
+      public CreateUpdateRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -4486,17 +2520,17 @@ public final class ConfigSwitchClass {
       }
     };
 
-    public static com.google.protobuf.Parser<CreateUpdateGlobalRequest> parser() {
+    public static com.google.protobuf.Parser<CreateUpdateRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<CreateUpdateGlobalRequest> getParserForType() {
+    public com.google.protobuf.Parser<CreateUpdateRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.config_switch.ConfigSwitchClass.CreateUpdateGlobalRequest getDefaultInstanceForType() {
+    public apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -8159,1322 +6193,8 @@ public final class ConfigSwitchClass {
 
   }
 
-  public interface GlobalSwitchConfigOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.config_switch.GlobalSwitchConfig)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    long getId();
-
-    /**
-     * <pre>
-     * 开关唯一标识
-     * </pre>
-     *
-     * <code>string switch_code = 2;</code>
-     * @return The switchCode.
-     */
-    java.lang.String getSwitchCode();
-    /**
-     * <pre>
-     * 开关唯一标识
-     * </pre>
-     *
-     * <code>string switch_code = 2;</code>
-     * @return The bytes for switchCode.
-     */
-    com.google.protobuf.ByteString
-        getSwitchCodeBytes();
-
-    /**
-     * <pre>
-     * 开关名称
-     * </pre>
-     *
-     * <code>string switch_name = 3;</code>
-     * @return The switchName.
-     */
-    java.lang.String getSwitchName();
-    /**
-     * <pre>
-     * 开关名称
-     * </pre>
-     *
-     * <code>string switch_name = 3;</code>
-     * @return The bytes for switchName.
-     */
-    com.google.protobuf.ByteString
-        getSwitchNameBytes();
-
-    /**
-     * <pre>
-     * 状态 1开启 -1停用
-     * </pre>
-     *
-     * <code>int64 status = 4;</code>
-     * @return The status.
-     */
-    long getStatus();
-
-    /**
-     * <pre>
-     * 操作人
-     * </pre>
-     *
-     * <code>string operator = 5;</code>
-     * @return The operator.
-     */
-    java.lang.String getOperator();
-    /**
-     * <pre>
-     * 操作人
-     * </pre>
-     *
-     * <code>string operator = 5;</code>
-     * @return The bytes for operator.
-     */
-    com.google.protobuf.ByteString
-        getOperatorBytes();
-
-    /**
-     * <pre>
-     * 操作时间
-     * </pre>
-     *
-     * <code>string operation_time = 6;</code>
-     * @return The operationTime.
-     */
-    java.lang.String getOperationTime();
-    /**
-     * <pre>
-     * 操作时间
-     * </pre>
-     *
-     * <code>string operation_time = 6;</code>
-     * @return The bytes for operationTime.
-     */
-    com.google.protobuf.ByteString
-        getOperationTimeBytes();
-  }
-  /**
-   * <pre>
-   * 全局开关配置表
-   * </pre>
-   *
-   * Protobuf type {@code apollo.config_switch.GlobalSwitchConfig}
-   */
-  public static final class GlobalSwitchConfig extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.config_switch.GlobalSwitchConfig)
-      GlobalSwitchConfigOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use GlobalSwitchConfig.newBuilder() to construct.
-    private GlobalSwitchConfig(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private GlobalSwitchConfig() {
-      switchCode_ = "";
-      switchName_ = "";
-      operator_ = "";
-      operationTime_ = "";
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new GlobalSwitchConfig();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_GlobalSwitchConfig_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_GlobalSwitchConfig_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.class, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder.class);
-    }
-
-    public static final int ID_FIELD_NUMBER = 1;
-    private long id_ = 0L;
-    /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    @java.lang.Override
-    public long getId() {
-      return id_;
-    }
-
-    public static final int SWITCH_CODE_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object switchCode_ = "";
-    /**
-     * <pre>
-     * 开关唯一标识
-     * </pre>
-     *
-     * <code>string switch_code = 2;</code>
-     * @return The switchCode.
-     */
-    @java.lang.Override
-    public java.lang.String getSwitchCode() {
-      java.lang.Object ref = switchCode_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        switchCode_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 开关唯一标识
-     * </pre>
-     *
-     * <code>string switch_code = 2;</code>
-     * @return The bytes for switchCode.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getSwitchCodeBytes() {
-      java.lang.Object ref = switchCode_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        switchCode_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int SWITCH_NAME_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object switchName_ = "";
-    /**
-     * <pre>
-     * 开关名称
-     * </pre>
-     *
-     * <code>string switch_name = 3;</code>
-     * @return The switchName.
-     */
-    @java.lang.Override
-    public java.lang.String getSwitchName() {
-      java.lang.Object ref = switchName_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        switchName_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 开关名称
-     * </pre>
-     *
-     * <code>string switch_name = 3;</code>
-     * @return The bytes for switchName.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getSwitchNameBytes() {
-      java.lang.Object ref = switchName_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        switchName_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int STATUS_FIELD_NUMBER = 4;
-    private long status_ = 0L;
-    /**
-     * <pre>
-     * 状态 1开启 -1停用
-     * </pre>
-     *
-     * <code>int64 status = 4;</code>
-     * @return The status.
-     */
-    @java.lang.Override
-    public long getStatus() {
-      return status_;
-    }
-
-    public static final int OPERATOR_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object operator_ = "";
-    /**
-     * <pre>
-     * 操作人
-     * </pre>
-     *
-     * <code>string operator = 5;</code>
-     * @return The operator.
-     */
-    @java.lang.Override
-    public java.lang.String getOperator() {
-      java.lang.Object ref = operator_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        operator_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 操作人
-     * </pre>
-     *
-     * <code>string operator = 5;</code>
-     * @return The bytes for operator.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getOperatorBytes() {
-      java.lang.Object ref = operator_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        operator_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int OPERATION_TIME_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object operationTime_ = "";
-    /**
-     * <pre>
-     * 操作时间
-     * </pre>
-     *
-     * <code>string operation_time = 6;</code>
-     * @return The operationTime.
-     */
-    @java.lang.Override
-    public java.lang.String getOperationTime() {
-      java.lang.Object ref = operationTime_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        operationTime_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 操作时间
-     * </pre>
-     *
-     * <code>string operation_time = 6;</code>
-     * @return The bytes for operationTime.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getOperationTimeBytes() {
-      java.lang.Object ref = operationTime_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        operationTime_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      if (id_ != 0L) {
-        output.writeInt64(1, id_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(switchCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, switchCode_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(switchName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, switchName_);
-      }
-      if (status_ != 0L) {
-        output.writeInt64(4, status_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, operator_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, operationTime_);
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      if (id_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, id_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(switchCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, switchCode_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(switchName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, switchName_);
-      }
-      if (status_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(4, status_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, operator_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, operationTime_);
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig)) {
-        return super.equals(obj);
-      }
-      apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig other = (apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig) obj;
-
-      if (getId()
-          != other.getId()) return false;
-      if (!getSwitchCode()
-          .equals(other.getSwitchCode())) return false;
-      if (!getSwitchName()
-          .equals(other.getSwitchName())) return false;
-      if (getStatus()
-          != other.getStatus()) return false;
-      if (!getOperator()
-          .equals(other.getOperator())) return false;
-      if (!getOperationTime()
-          .equals(other.getOperationTime())) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getId());
-      hash = (37 * hash) + SWITCH_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getSwitchCode().hashCode();
-      hash = (37 * hash) + SWITCH_NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getSwitchName().hashCode();
-      hash = (37 * hash) + STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getStatus());
-      hash = (37 * hash) + OPERATOR_FIELD_NUMBER;
-      hash = (53 * hash) + getOperator().hashCode();
-      hash = (37 * hash) + OPERATION_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getOperationTime().hashCode();
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * <pre>
-     * 全局开关配置表
-     * </pre>
-     *
-     * Protobuf type {@code apollo.config_switch.GlobalSwitchConfig}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.config_switch.GlobalSwitchConfig)
-        apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfigOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_GlobalSwitchConfig_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_GlobalSwitchConfig_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.class, apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.Builder.class);
-      }
-
-      // Construct using apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        id_ = 0L;
-        switchCode_ = "";
-        switchName_ = "";
-        status_ = 0L;
-        operator_ = "";
-        operationTime_ = "";
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_GlobalSwitchConfig_descriptor;
-      }
-
-      @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig getDefaultInstanceForType() {
-        return apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig build() {
-        apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig buildPartial() {
-        apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig result = new apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig(this);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartial0(apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig result) {
-        int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.id_ = id_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.switchCode_ = switchCode_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.switchName_ = switchName_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.status_ = status_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.operator_ = operator_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.operationTime_ = operationTime_;
-        }
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig) {
-          return mergeFrom((apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig other) {
-        if (other == apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig.getDefaultInstance()) return this;
-        if (other.getId() != 0L) {
-          setId(other.getId());
-        }
-        if (!other.getSwitchCode().isEmpty()) {
-          switchCode_ = other.switchCode_;
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        if (!other.getSwitchName().isEmpty()) {
-          switchName_ = other.switchName_;
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        if (other.getStatus() != 0L) {
-          setStatus(other.getStatus());
-        }
-        if (!other.getOperator().isEmpty()) {
-          operator_ = other.operator_;
-          bitField0_ |= 0x00000010;
-          onChanged();
-        }
-        if (!other.getOperationTime().isEmpty()) {
-          operationTime_ = other.operationTime_;
-          bitField0_ |= 0x00000020;
-          onChanged();
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 8: {
-                id_ = input.readInt64();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
-              case 18: {
-                switchCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 18
-              case 26: {
-                switchName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 26
-              case 32: {
-                status_ = input.readInt64();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 32
-              case 42: {
-                operator_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 42
-              case 50: {
-                operationTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 50
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private long id_ ;
-      /**
-       * <code>int64 id = 1;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public long getId() {
-        return id_;
-      }
-      /**
-       * <code>int64 id = 1;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(long value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int64 id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object switchCode_ = "";
-      /**
-       * <pre>
-       * 开关唯一标识
-       * </pre>
-       *
-       * <code>string switch_code = 2;</code>
-       * @return The switchCode.
-       */
-      public java.lang.String getSwitchCode() {
-        java.lang.Object ref = switchCode_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          switchCode_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 开关唯一标识
-       * </pre>
-       *
-       * <code>string switch_code = 2;</code>
-       * @return The bytes for switchCode.
-       */
-      public com.google.protobuf.ByteString
-          getSwitchCodeBytes() {
-        java.lang.Object ref = switchCode_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          switchCode_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 开关唯一标识
-       * </pre>
-       *
-       * <code>string switch_code = 2;</code>
-       * @param value The switchCode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSwitchCode(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        switchCode_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 开关唯一标识
-       * </pre>
-       *
-       * <code>string switch_code = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSwitchCode() {
-        switchCode_ = getDefaultInstance().getSwitchCode();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 开关唯一标识
-       * </pre>
-       *
-       * <code>string switch_code = 2;</code>
-       * @param value The bytes for switchCode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSwitchCodeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        switchCode_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object switchName_ = "";
-      /**
-       * <pre>
-       * 开关名称
-       * </pre>
-       *
-       * <code>string switch_name = 3;</code>
-       * @return The switchName.
-       */
-      public java.lang.String getSwitchName() {
-        java.lang.Object ref = switchName_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          switchName_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 开关名称
-       * </pre>
-       *
-       * <code>string switch_name = 3;</code>
-       * @return The bytes for switchName.
-       */
-      public com.google.protobuf.ByteString
-          getSwitchNameBytes() {
-        java.lang.Object ref = switchName_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          switchName_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 开关名称
-       * </pre>
-       *
-       * <code>string switch_name = 3;</code>
-       * @param value The switchName to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSwitchName(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        switchName_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 开关名称
-       * </pre>
-       *
-       * <code>string switch_name = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSwitchName() {
-        switchName_ = getDefaultInstance().getSwitchName();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 开关名称
-       * </pre>
-       *
-       * <code>string switch_name = 3;</code>
-       * @param value The bytes for switchName to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSwitchNameBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        switchName_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-
-      private long status_ ;
-      /**
-       * <pre>
-       * 状态 1开启 -1停用
-       * </pre>
-       *
-       * <code>int64 status = 4;</code>
-       * @return The status.
-       */
-      @java.lang.Override
-      public long getStatus() {
-        return status_;
-      }
-      /**
-       * <pre>
-       * 状态 1开启 -1停用
-       * </pre>
-       *
-       * <code>int64 status = 4;</code>
-       * @param value The status to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStatus(long value) {
-
-        status_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 状态 1开启 -1停用
-       * </pre>
-       *
-       * <code>int64 status = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStatus() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        status_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object operator_ = "";
-      /**
-       * <pre>
-       * 操作人
-       * </pre>
-       *
-       * <code>string operator = 5;</code>
-       * @return The operator.
-       */
-      public java.lang.String getOperator() {
-        java.lang.Object ref = operator_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          operator_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 操作人
-       * </pre>
-       *
-       * <code>string operator = 5;</code>
-       * @return The bytes for operator.
-       */
-      public com.google.protobuf.ByteString
-          getOperatorBytes() {
-        java.lang.Object ref = operator_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          operator_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 操作人
-       * </pre>
-       *
-       * <code>string operator = 5;</code>
-       * @param value The operator to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOperator(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        operator_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 操作人
-       * </pre>
-       *
-       * <code>string operator = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOperator() {
-        operator_ = getDefaultInstance().getOperator();
-        bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 操作人
-       * </pre>
-       *
-       * <code>string operator = 5;</code>
-       * @param value The bytes for operator to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOperatorBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        operator_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object operationTime_ = "";
-      /**
-       * <pre>
-       * 操作时间
-       * </pre>
-       *
-       * <code>string operation_time = 6;</code>
-       * @return The operationTime.
-       */
-      public java.lang.String getOperationTime() {
-        java.lang.Object ref = operationTime_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          operationTime_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 操作时间
-       * </pre>
-       *
-       * <code>string operation_time = 6;</code>
-       * @return The bytes for operationTime.
-       */
-      public com.google.protobuf.ByteString
-          getOperationTimeBytes() {
-        java.lang.Object ref = operationTime_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          operationTime_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 操作时间
-       * </pre>
-       *
-       * <code>string operation_time = 6;</code>
-       * @param value The operationTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOperationTime(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        operationTime_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 操作时间
-       * </pre>
-       *
-       * <code>string operation_time = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOperationTime() {
-        operationTime_ = getDefaultInstance().getOperationTime();
-        bitField0_ = (bitField0_ & ~0x00000020);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 操作时间
-       * </pre>
-       *
-       * <code>string operation_time = 6;</code>
-       * @param value The bytes for operationTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOperationTimeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        operationTime_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
-
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:apollo.config_switch.GlobalSwitchConfig)
-    }
-
-    // @@protoc_insertion_point(class_scope:apollo.config_switch.GlobalSwitchConfig)
-    private static final apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig();
-    }
-
-    public static apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<GlobalSwitchConfig>
-        PARSER = new com.google.protobuf.AbstractParser<GlobalSwitchConfig>() {
-      @java.lang.Override
-      public GlobalSwitchConfig parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<GlobalSwitchConfig> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<GlobalSwitchConfig> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public apollo.config_switch.ConfigSwitchClass.GlobalSwitchConfig getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
-  public interface PersonalSwitchConfigOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.config_switch.PersonalSwitchConfig)
+  public interface SwitchConfigOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.config_switch.SwitchConfig)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -9548,10 +6268,10 @@ public final class ConfigSwitchClass {
      * 状态 1开启 -1停用
      * </pre>
      *
-     * <code>int64 status = 5;</code>
-     * @return The status.
+     * <code>int64 enable = 5;</code>
+     * @return The enable.
      */
-    long getStatus();
+    long getEnable();
 
     /**
      * <pre>
@@ -9595,21 +6315,21 @@ public final class ConfigSwitchClass {
   }
   /**
    * <pre>
-   * 个人开关配置表
+   * 开关配置表
    * </pre>
    *
-   * Protobuf type {@code apollo.config_switch.PersonalSwitchConfig}
+   * Protobuf type {@code apollo.config_switch.SwitchConfig}
    */
-  public static final class PersonalSwitchConfig extends
+  public static final class SwitchConfig extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.config_switch.PersonalSwitchConfig)
-      PersonalSwitchConfigOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.config_switch.SwitchConfig)
+      SwitchConfigOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use PersonalSwitchConfig.newBuilder() to construct.
-    private PersonalSwitchConfig(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use SwitchConfig.newBuilder() to construct.
+    private SwitchConfig(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private PersonalSwitchConfig() {
+    private SwitchConfig() {
       userid_ = "";
       switchCode_ = "";
       switchName_ = "";
@@ -9621,20 +6341,20 @@ public final class ConfigSwitchClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new PersonalSwitchConfig();
+      return new SwitchConfig();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_PersonalSwitchConfig_descriptor;
+      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_SwitchConfig_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_PersonalSwitchConfig_fieldAccessorTable
+      return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_SwitchConfig_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.class, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder.class);
+              apollo.config_switch.ConfigSwitchClass.SwitchConfig.class, apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder.class);
     }
 
     public static final int ID_FIELD_NUMBER = 1;
@@ -9789,19 +6509,19 @@ public final class ConfigSwitchClass {
       }
     }
 
-    public static final int STATUS_FIELD_NUMBER = 5;
-    private long status_ = 0L;
+    public static final int ENABLE_FIELD_NUMBER = 5;
+    private long enable_ = 0L;
     /**
      * <pre>
      * 状态 1开启 -1停用
      * </pre>
      *
-     * <code>int64 status = 5;</code>
-     * @return The status.
+     * <code>int64 enable = 5;</code>
+     * @return The enable.
      */
     @java.lang.Override
-    public long getStatus() {
-      return status_;
+    public long getEnable() {
+      return enable_;
     }
 
     public static final int OPERATOR_FIELD_NUMBER = 6;
@@ -9924,8 +6644,8 @@ public final class ConfigSwitchClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(switchName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, switchName_);
       }
-      if (status_ != 0L) {
-        output.writeInt64(5, status_);
+      if (enable_ != 0L) {
+        output.writeInt64(5, enable_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, operator_);
@@ -9955,9 +6675,9 @@ public final class ConfigSwitchClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(switchName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, switchName_);
       }
-      if (status_ != 0L) {
+      if (enable_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(5, status_);
+          .computeInt64Size(5, enable_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, operator_);
@@ -9975,10 +6695,10 @@ public final class ConfigSwitchClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig)) {
+      if (!(obj instanceof apollo.config_switch.ConfigSwitchClass.SwitchConfig)) {
         return super.equals(obj);
       }
-      apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig other = (apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig) obj;
+      apollo.config_switch.ConfigSwitchClass.SwitchConfig other = (apollo.config_switch.ConfigSwitchClass.SwitchConfig) obj;
 
       if (getId()
           != other.getId()) return false;
@@ -9988,8 +6708,8 @@ public final class ConfigSwitchClass {
           .equals(other.getSwitchCode())) return false;
       if (!getSwitchName()
           .equals(other.getSwitchName())) return false;
-      if (getStatus()
-          != other.getStatus()) return false;
+      if (getEnable()
+          != other.getEnable()) return false;
       if (!getOperator()
           .equals(other.getOperator())) return false;
       if (!getOperationTime()
@@ -10014,9 +6734,9 @@ public final class ConfigSwitchClass {
       hash = (53 * hash) + getSwitchCode().hashCode();
       hash = (37 * hash) + SWITCH_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getSwitchName().hashCode();
-      hash = (37 * hash) + STATUS_FIELD_NUMBER;
+      hash = (37 * hash) + ENABLE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getStatus());
+          getEnable());
       hash = (37 * hash) + OPERATOR_FIELD_NUMBER;
       hash = (53 * hash) + getOperator().hashCode();
       hash = (37 * hash) + OPERATION_TIME_FIELD_NUMBER;
@@ -10026,44 +6746,44 @@ public final class ConfigSwitchClass {
       return hash;
     }
 
-    public static apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.SwitchConfig parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.SwitchConfig parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.SwitchConfig parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.SwitchConfig parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig parseFrom(byte[] data)
+    public static apollo.config_switch.ConfigSwitchClass.SwitchConfig parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.SwitchConfig parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig parseFrom(java.io.InputStream input)
+    public static apollo.config_switch.ConfigSwitchClass.SwitchConfig parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.SwitchConfig parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -10071,26 +6791,26 @@ public final class ConfigSwitchClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.config_switch.ConfigSwitchClass.SwitchConfig parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig parseDelimitedFrom(
+    public static apollo.config_switch.ConfigSwitchClass.SwitchConfig parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.SwitchConfig parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig parseFrom(
+    public static apollo.config_switch.ConfigSwitchClass.SwitchConfig parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -10103,7 +6823,7 @@ public final class ConfigSwitchClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig prototype) {
+    public static Builder newBuilder(apollo.config_switch.ConfigSwitchClass.SwitchConfig prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -10120,29 +6840,29 @@ public final class ConfigSwitchClass {
     }
     /**
      * <pre>
-     * 个人开关配置表
+     * 开关配置表
      * </pre>
      *
-     * Protobuf type {@code apollo.config_switch.PersonalSwitchConfig}
+     * Protobuf type {@code apollo.config_switch.SwitchConfig}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.config_switch.PersonalSwitchConfig)
-        apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfigOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.config_switch.SwitchConfig)
+        apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_PersonalSwitchConfig_descriptor;
+        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_SwitchConfig_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_PersonalSwitchConfig_fieldAccessorTable
+        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_SwitchConfig_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.class, apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.Builder.class);
+                apollo.config_switch.ConfigSwitchClass.SwitchConfig.class, apollo.config_switch.ConfigSwitchClass.SwitchConfig.Builder.class);
       }
 
-      // Construct using apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.newBuilder()
+      // Construct using apollo.config_switch.ConfigSwitchClass.SwitchConfig.newBuilder()
       private Builder() {
 
       }
@@ -10160,7 +6880,7 @@ public final class ConfigSwitchClass {
         userid_ = "";
         switchCode_ = "";
         switchName_ = "";
-        status_ = 0L;
+        enable_ = 0L;
         operator_ = "";
         operationTime_ = "";
         return this;
@@ -10169,17 +6889,17 @@ public final class ConfigSwitchClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_PersonalSwitchConfig_descriptor;
+        return apollo.config_switch.ConfigSwitchClass.internal_static_apollo_config_switch_SwitchConfig_descriptor;
       }
 
       @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig getDefaultInstanceForType() {
-        return apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.getDefaultInstance();
+      public apollo.config_switch.ConfigSwitchClass.SwitchConfig getDefaultInstanceForType() {
+        return apollo.config_switch.ConfigSwitchClass.SwitchConfig.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig build() {
-        apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig result = buildPartial();
+      public apollo.config_switch.ConfigSwitchClass.SwitchConfig build() {
+        apollo.config_switch.ConfigSwitchClass.SwitchConfig result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -10187,14 +6907,14 @@ public final class ConfigSwitchClass {
       }
 
       @java.lang.Override
-      public apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig buildPartial() {
-        apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig result = new apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig(this);
+      public apollo.config_switch.ConfigSwitchClass.SwitchConfig buildPartial() {
+        apollo.config_switch.ConfigSwitchClass.SwitchConfig result = new apollo.config_switch.ConfigSwitchClass.SwitchConfig(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig result) {
+      private void buildPartial0(apollo.config_switch.ConfigSwitchClass.SwitchConfig result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
@@ -10209,7 +6929,7 @@ public final class ConfigSwitchClass {
           result.switchName_ = switchName_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.status_ = status_;
+          result.enable_ = enable_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.operator_ = operator_;
@@ -10253,16 +6973,16 @@ public final class ConfigSwitchClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig) {
-          return mergeFrom((apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig)other);
+        if (other instanceof apollo.config_switch.ConfigSwitchClass.SwitchConfig) {
+          return mergeFrom((apollo.config_switch.ConfigSwitchClass.SwitchConfig)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig other) {
-        if (other == apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig.getDefaultInstance()) return this;
+      public Builder mergeFrom(apollo.config_switch.ConfigSwitchClass.SwitchConfig other) {
+        if (other == apollo.config_switch.ConfigSwitchClass.SwitchConfig.getDefaultInstance()) return this;
         if (other.getId() != 0L) {
           setId(other.getId());
         }
@@ -10281,8 +7001,8 @@ public final class ConfigSwitchClass {
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (other.getStatus() != 0L) {
-          setStatus(other.getStatus());
+        if (other.getEnable() != 0L) {
+          setEnable(other.getEnable());
         }
         if (!other.getOperator().isEmpty()) {
           operator_ = other.operator_;
@@ -10341,7 +7061,7 @@ public final class ConfigSwitchClass {
                 break;
               } // case 34
               case 40: {
-                status_ = input.readInt64();
+                enable_ = input.readInt64();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 40
@@ -10680,31 +7400,31 @@ public final class ConfigSwitchClass {
         return this;
       }
 
-      private long status_ ;
+      private long enable_ ;
       /**
        * <pre>
        * 状态 1开启 -1停用
        * </pre>
        *
-       * <code>int64 status = 5;</code>
-       * @return The status.
+       * <code>int64 enable = 5;</code>
+       * @return The enable.
        */
       @java.lang.Override
-      public long getStatus() {
-        return status_;
+      public long getEnable() {
+        return enable_;
       }
       /**
        * <pre>
        * 状态 1开启 -1停用
        * </pre>
        *
-       * <code>int64 status = 5;</code>
-       * @param value The status to set.
+       * <code>int64 enable = 5;</code>
+       * @param value The enable to set.
        * @return This builder for chaining.
        */
-      public Builder setStatus(long value) {
+      public Builder setEnable(long value) {
 
-        status_ = value;
+        enable_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
@@ -10714,12 +7434,12 @@ public final class ConfigSwitchClass {
        * 状态 1开启 -1停用
        * </pre>
        *
-       * <code>int64 status = 5;</code>
+       * <code>int64 enable = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearStatus() {
+      public Builder clearEnable() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        status_ = 0L;
+        enable_ = 0L;
         onChanged();
         return this;
       }
@@ -10920,23 +7640,23 @@ public final class ConfigSwitchClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.config_switch.PersonalSwitchConfig)
+      // @@protoc_insertion_point(builder_scope:apollo.config_switch.SwitchConfig)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.config_switch.PersonalSwitchConfig)
-    private static final apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.config_switch.SwitchConfig)
+    private static final apollo.config_switch.ConfigSwitchClass.SwitchConfig DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig();
+      DEFAULT_INSTANCE = new apollo.config_switch.ConfigSwitchClass.SwitchConfig();
     }
 
-    public static apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig getDefaultInstance() {
+    public static apollo.config_switch.ConfigSwitchClass.SwitchConfig getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<PersonalSwitchConfig>
-        PARSER = new com.google.protobuf.AbstractParser<PersonalSwitchConfig>() {
+    private static final com.google.protobuf.Parser<SwitchConfig>
+        PARSER = new com.google.protobuf.AbstractParser<SwitchConfig>() {
       @java.lang.Override
-      public PersonalSwitchConfig parsePartialFrom(
+      public SwitchConfig parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -10955,52 +7675,37 @@ public final class ConfigSwitchClass {
       }
     };
 
-    public static com.google.protobuf.Parser<PersonalSwitchConfig> parser() {
+    public static com.google.protobuf.Parser<SwitchConfig> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<PersonalSwitchConfig> getParserForType() {
+    public com.google.protobuf.Parser<SwitchConfig> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.config_switch.ConfigSwitchClass.PersonalSwitchConfig getDefaultInstanceForType() {
+    public apollo.config_switch.ConfigSwitchClass.SwitchConfig getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_config_switch_ListGlobalRequest_descriptor;
+    internal_static_apollo_config_switch_ListRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_config_switch_ListGlobalRequest_fieldAccessorTable;
+      internal_static_apollo_config_switch_ListRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_config_switch_ListGlobalResponse_descriptor;
+    internal_static_apollo_config_switch_ListResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_config_switch_ListGlobalResponse_fieldAccessorTable;
+      internal_static_apollo_config_switch_ListResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_config_switch_ListPersonalRequest_descriptor;
+    internal_static_apollo_config_switch_CreateUpdateRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_config_switch_ListPersonalRequest_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_config_switch_ListPersonalResponse_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_config_switch_ListPersonalResponse_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_config_switch_CreateUpdatePersonalRequest_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_config_switch_CreateUpdatePersonalRequest_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_config_switch_CreateUpdateGlobalRequest_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_config_switch_CreateUpdateGlobalRequest_fieldAccessorTable;
+      internal_static_apollo_config_switch_CreateUpdateRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_config_switch_ListSwitchRequest_descriptor;
   private static final 
@@ -11022,15 +7727,10 @@ public final class ConfigSwitchClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_config_switch_SwitchItem_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_config_switch_GlobalSwitchConfig_descriptor;
+    internal_static_apollo_config_switch_SwitchConfig_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_config_switch_GlobalSwitchConfig_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_config_switch_PersonalSwitchConfig_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_config_switch_PersonalSwitchConfig_fieldAccessorTable;
+      internal_static_apollo_config_switch_SwitchConfig_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -11043,57 +7743,42 @@ public final class ConfigSwitchClass {
       "\n(apollo/config_switch/config_switch.pro" +
       "to\022\024apollo.config_switch\032\034google/api/ann" +
       "otations.proto\032\033google/protobuf/empty.pr" +
-      "oto\"(\n\021ListGlobalRequest\022\023\n\013switch_code\030" +
-      "\001 \001(\t\"M\n\022ListGlobalResponse\0227\n\005items\030\001 \003" +
-      "(\0132(.apollo.config_switch.GlobalSwitchCo" +
-      "nfig\":\n\023ListPersonalRequest\022\016\n\006userid\030\001 " +
-      "\001(\t\022\023\n\013switch_code\030\002 \001(\t\"Q\n\024ListPersonal" +
-      "Response\0229\n\005items\030\001 \003(\0132*.apollo.config_" +
-      "switch.PersonalSwitchConfig\"X\n\033CreateUpd" +
-      "atePersonalRequest\0229\n\005items\030\001 \003(\0132*.apol" +
-      "lo.config_switch.PersonalSwitchConfig\"T\n" +
-      "\031CreateUpdateGlobalRequest\0227\n\005items\030\001 \003(" +
-      "\0132(.apollo.config_switch.GlobalSwitchCon" +
-      "fig\"d\n\021ListSwitchRequest\022\014\n\004page\030\001 \001(\003\022\021" +
-      "\n\tpage_size\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\020\n\010opera" +
-      "tor\030\004 \001(\t\022\016\n\006status\030\005 \001(\003\"T\n\022ListSwitchR" +
-      "esponse\022/\n\005items\030\001 \003(\0132 .apollo.config_s" +
-      "witch.SwitchItem\022\r\n\005total\030\002 \001(\003\"!\n\023Delet" +
-      "eSwitchRequest\022\n\n\002id\030\001 \001(\003\"n\n\nSwitchItem" +
-      "\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t" +
-      "\022\016\n\006status\030\004 \001(\003\022\020\n\010operator\030\005 \001(\t\022\026\n\016op" +
-      "eration_time\030\006 \001(\t\"\204\001\n\022GlobalSwitchConfi" +
-      "g\022\n\n\002id\030\001 \001(\003\022\023\n\013switch_code\030\002 \001(\t\022\023\n\013sw" +
-      "itch_name\030\003 \001(\t\022\016\n\006status\030\004 \001(\003\022\020\n\010opera" +
-      "tor\030\005 \001(\t\022\026\n\016operation_time\030\006 \001(\t\"\226\001\n\024Pe" +
-      "rsonalSwitchConfig\022\n\n\002id\030\001 \001(\003\022\016\n\006userid" +
+      "oto\"A\n\013ListRequest\022\016\n\006userid\030\001 \001(\t\022\023\n\013sw" +
+      "itch_code\030\002 \001(\t\022\r\n\005scope\030\003 \001(\003\"A\n\014ListRe" +
+      "sponse\0221\n\005items\030\001 \003(\0132\".apollo.config_sw" +
+      "itch.SwitchConfig\"W\n\023CreateUpdateRequest" +
+      "\0221\n\005items\030\001 \003(\0132\".apollo.config_switch.S" +
+      "witchConfig\022\r\n\005scope\030\002 \001(\003\"d\n\021ListSwitch" +
+      "Request\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003" +
+      "\022\014\n\004name\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t\022\016\n\006stat" +
+      "us\030\005 \001(\003\"T\n\022ListSwitchResponse\022/\n\005items\030" +
+      "\001 \003(\0132 .apollo.config_switch.SwitchItem\022" +
+      "\r\n\005total\030\002 \001(\003\"!\n\023DeleteSwitchRequest\022\n\n" +
+      "\002id\030\001 \001(\003\"n\n\nSwitchItem\022\n\n\002id\030\001 \001(\003\022\014\n\004c" +
+      "ode\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\016\n\006status\030\004 \001(\003\022" +
+      "\020\n\010operator\030\005 \001(\t\022\026\n\016operation_time\030\006 \001(" +
+      "\t\"\216\001\n\014SwitchConfig\022\n\n\002id\030\001 \001(\003\022\016\n\006userid" +
       "\030\002 \001(\t\022\023\n\013switch_code\030\003 \001(\t\022\023\n\013switch_na" +
-      "me\030\004 \001(\t\022\016\n\006status\030\005 \001(\003\022\020\n\010operator\030\006 \001" +
-      "(\t\022\026\n\016operation_time\030\007 \001(\t2\324\006\n\023ConfigSwi" +
-      "tchService\022\202\001\n\014ListPersonal\022).apollo.con" +
-      "fig_switch.ListPersonalRequest\032*.apollo." +
-      "config_switch.ListPersonalResponse\"\033\202\323\344\223" +
-      "\002\025\022\023/v1/personal_config\022z\n\nListGlobal\022\'." +
-      "apollo.config_switch.ListGlobalRequest\032(" +
-      ".apollo.config_switch.ListGlobalResponse" +
-      "\"\031\202\323\344\223\002\023\022\021/v1/global_config\022\201\001\n\024CreateUp" +
-      "datePersonal\0221.apollo.config_switch.Crea" +
-      "teUpdatePersonalRequest\032\026.google.protobu" +
-      "f.Empty\"\036\202\323\344\223\002\030\"\023/v1/personal_config:\001*\022" +
-      "{\n\022CreateUpdateGlobal\022/.apollo.config_sw" +
-      "itch.CreateUpdateGlobalRequest\032\026.google." +
-      "protobuf.Empty\"\034\202\323\344\223\002\026\"\021/v1/global_confi" +
-      "g:\001*\022s\n\nListSwitch\022\'.apollo.config_switc" +
-      "h.ListSwitchRequest\032(.apollo.config_swit" +
-      "ch.ListSwitchResponse\"\022\202\323\344\223\002\014\022\n/v1/switc" +
-      "h\022_\n\014CreateUpdate\022 .apollo.config_switch" +
-      ".SwitchItem\032\026.google.protobuf.Empty\"\025\202\323\344" +
-      "\223\002\017\"\n/v1/switch:\001*\022e\n\014DeleteSwitch\022).apo" +
-      "llo.config_switch.DeleteSwitchRequest\032\026." +
-      "google.protobuf.Empty\"\022\202\323\344\223\002\014*\n/v1/switc" +
-      "hBa\n\024apollo.config_switchB\021ConfigSwitchC" +
-      "lassZ6gitlab.yzygs.com/physician/idl/go/" +
-      "apollo/config_switchb\006proto3"
+      "me\030\004 \001(\t\022\016\n\006enable\030\005 \001(\003\022\020\n\010operator\030\006 \001" +
+      "(\t\022\026\n\016operation_time\030\007 \001(\t2\336\004\n\023ConfigSwi" +
+      "tchService\022t\n\020ListSwitchConfig\022!.apollo." +
+      "config_switch.ListRequest\032\".apollo.confi" +
+      "g_switch.ListResponse\"\031\202\323\344\223\002\023\022\021/v1/switc" +
+      "h_config\022{\n\030CreateUpdateSwitchConfig\022).a" +
+      "pollo.config_switch.CreateUpdateRequest\032" +
+      "\026.google.protobuf.Empty\"\034\202\323\344\223\002\026\"\021/v1/swi" +
+      "tch_config:\001*\022x\n\nListSwitch\022\'.apollo.con" +
+      "fig_switch.ListSwitchRequest\032(.apollo.co" +
+      "nfig_switch.ListSwitchResponse\"\027\202\323\344\223\002\021\022\017" +
+      "/v1/switch_item\022n\n\026CreateUpdateSwitchIte" +
+      "m\022 .apollo.config_switch.SwitchItem\032\026.go" +
+      "ogle.protobuf.Empty\"\032\202\323\344\223\002\024\"\017/v1/switch_" +
+      "item:\001*\022j\n\014DeleteSwitch\022).apollo.config_" +
+      "switch.DeleteSwitchRequest\032\026.google.prot" +
+      "obuf.Empty\"\027\202\323\344\223\002\021*\017/v1/switch_itemBa\n\024a" +
+      "pollo.config_switchB\021ConfigSwitchClassZ6" +
+      "gitlab.yzygs.com/physician/idl/go/apollo" +
+      "/config_switchb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11101,78 +7786,54 @@ public final class ConfigSwitchClass {
           com.google.api.AnnotationsProto.getDescriptor(),
           com.google.protobuf.EmptyProto.getDescriptor(),
         });
-    internal_static_apollo_config_switch_ListGlobalRequest_descriptor =
+    internal_static_apollo_config_switch_ListRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
-    internal_static_apollo_config_switch_ListGlobalRequest_fieldAccessorTable = new
+    internal_static_apollo_config_switch_ListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_config_switch_ListGlobalRequest_descriptor,
-        new java.lang.String[] { "SwitchCode", });
-    internal_static_apollo_config_switch_ListGlobalResponse_descriptor =
+        internal_static_apollo_config_switch_ListRequest_descriptor,
+        new java.lang.String[] { "Userid", "SwitchCode", "Scope", });
+    internal_static_apollo_config_switch_ListResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
-    internal_static_apollo_config_switch_ListGlobalResponse_fieldAccessorTable = new
+    internal_static_apollo_config_switch_ListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_config_switch_ListGlobalResponse_descriptor,
+        internal_static_apollo_config_switch_ListResponse_descriptor,
         new java.lang.String[] { "Items", });
-    internal_static_apollo_config_switch_ListPersonalRequest_descriptor =
+    internal_static_apollo_config_switch_CreateUpdateRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
-    internal_static_apollo_config_switch_ListPersonalRequest_fieldAccessorTable = new
+    internal_static_apollo_config_switch_CreateUpdateRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_config_switch_ListPersonalRequest_descriptor,
-        new java.lang.String[] { "Userid", "SwitchCode", });
-    internal_static_apollo_config_switch_ListPersonalResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
-    internal_static_apollo_config_switch_ListPersonalResponse_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_config_switch_ListPersonalResponse_descriptor,
-        new java.lang.String[] { "Items", });
-    internal_static_apollo_config_switch_CreateUpdatePersonalRequest_descriptor =
-      getDescriptor().getMessageTypes().get(4);
-    internal_static_apollo_config_switch_CreateUpdatePersonalRequest_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_config_switch_CreateUpdatePersonalRequest_descriptor,
-        new java.lang.String[] { "Items", });
-    internal_static_apollo_config_switch_CreateUpdateGlobalRequest_descriptor =
-      getDescriptor().getMessageTypes().get(5);
-    internal_static_apollo_config_switch_CreateUpdateGlobalRequest_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_config_switch_CreateUpdateGlobalRequest_descriptor,
-        new java.lang.String[] { "Items", });
+        internal_static_apollo_config_switch_CreateUpdateRequest_descriptor,
+        new java.lang.String[] { "Items", "Scope", });
     internal_static_apollo_config_switch_ListSwitchRequest_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_config_switch_ListSwitchRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_config_switch_ListSwitchRequest_descriptor,
         new java.lang.String[] { "Page", "PageSize", "Name", "Operator", "Status", });
     internal_static_apollo_config_switch_ListSwitchResponse_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_config_switch_ListSwitchResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_config_switch_ListSwitchResponse_descriptor,
         new java.lang.String[] { "Items", "Total", });
     internal_static_apollo_config_switch_DeleteSwitchRequest_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_config_switch_DeleteSwitchRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_config_switch_DeleteSwitchRequest_descriptor,
         new java.lang.String[] { "Id", });
     internal_static_apollo_config_switch_SwitchItem_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_config_switch_SwitchItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_config_switch_SwitchItem_descriptor,
         new java.lang.String[] { "Id", "Code", "Name", "Status", "Operator", "OperationTime", });
-    internal_static_apollo_config_switch_GlobalSwitchConfig_descriptor =
-      getDescriptor().getMessageTypes().get(10);
-    internal_static_apollo_config_switch_GlobalSwitchConfig_fieldAccessorTable = new
+    internal_static_apollo_config_switch_SwitchConfig_descriptor =
+      getDescriptor().getMessageTypes().get(7);
+    internal_static_apollo_config_switch_SwitchConfig_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_config_switch_GlobalSwitchConfig_descriptor,
-        new java.lang.String[] { "Id", "SwitchCode", "SwitchName", "Status", "Operator", "OperationTime", });
-    internal_static_apollo_config_switch_PersonalSwitchConfig_descriptor =
-      getDescriptor().getMessageTypes().get(11);
-    internal_static_apollo_config_switch_PersonalSwitchConfig_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_config_switch_PersonalSwitchConfig_descriptor,
-        new java.lang.String[] { "Id", "Userid", "SwitchCode", "SwitchName", "Status", "Operator", "OperationTime", });
+        internal_static_apollo_config_switch_SwitchConfig_descriptor,
+        new java.lang.String[] { "Id", "Userid", "SwitchCode", "SwitchName", "Enable", "Operator", "OperationTime", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

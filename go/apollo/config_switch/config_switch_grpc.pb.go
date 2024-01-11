@@ -23,18 +23,14 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ConfigSwitchServiceClient interface {
-	// 获取个人配置列表
-	ListPersonal(ctx context.Context, in *ListPersonalRequest, opts ...grpc.CallOption) (*ListPersonalResponse, error)
-	// 获取全局配置列表
-	ListGlobal(ctx context.Context, in *ListGlobalRequest, opts ...grpc.CallOption) (*ListGlobalResponse, error)
-	// 创建更新个人配置
-	CreateUpdatePersonal(ctx context.Context, in *CreateUpdatePersonalRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 创建更新全局配置
-	CreateUpdateGlobal(ctx context.Context, in *CreateUpdateGlobalRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 获取配置列表
+	ListSwitchConfig(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
+	// 创建更新配置
+	CreateUpdateSwitchConfig(ctx context.Context, in *CreateUpdateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取配置项列表
 	ListSwitch(ctx context.Context, in *ListSwitchRequest, opts ...grpc.CallOption) (*ListSwitchResponse, error)
 	// 创建更新配置项
-	CreateUpdate(ctx context.Context, in *SwitchItem, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	CreateUpdateSwitchItem(ctx context.Context, in *SwitchItem, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 删除配置项
 	DeleteSwitch(ctx context.Context, in *DeleteSwitchRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
@@ -47,36 +43,18 @@ func NewConfigSwitchServiceClient(cc grpc.ClientConnInterface) ConfigSwitchServi
 	return &configSwitchServiceClient{cc}
 }
 
-func (c *configSwitchServiceClient) ListPersonal(ctx context.Context, in *ListPersonalRequest, opts ...grpc.CallOption) (*ListPersonalResponse, error) {
-	out := new(ListPersonalResponse)
-	err := c.cc.Invoke(ctx, "/apollo.config_switch.ConfigSwitchService/ListPersonal", in, out, opts...)
+func (c *configSwitchServiceClient) ListSwitchConfig(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
+	out := new(ListResponse)
+	err := c.cc.Invoke(ctx, "/apollo.config_switch.ConfigSwitchService/ListSwitchConfig", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *configSwitchServiceClient) ListGlobal(ctx context.Context, in *ListGlobalRequest, opts ...grpc.CallOption) (*ListGlobalResponse, error) {
-	out := new(ListGlobalResponse)
-	err := c.cc.Invoke(ctx, "/apollo.config_switch.ConfigSwitchService/ListGlobal", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *configSwitchServiceClient) CreateUpdatePersonal(ctx context.Context, in *CreateUpdatePersonalRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *configSwitchServiceClient) CreateUpdateSwitchConfig(ctx context.Context, in *CreateUpdateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/apollo.config_switch.ConfigSwitchService/CreateUpdatePersonal", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *configSwitchServiceClient) CreateUpdateGlobal(ctx context.Context, in *CreateUpdateGlobalRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/apollo.config_switch.ConfigSwitchService/CreateUpdateGlobal", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/apollo.config_switch.ConfigSwitchService/CreateUpdateSwitchConfig", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -92,9 +70,9 @@ func (c *configSwitchServiceClient) ListSwitch(ctx context.Context, in *ListSwit
 	return out, nil
 }
 
-func (c *configSwitchServiceClient) CreateUpdate(ctx context.Context, in *SwitchItem, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *configSwitchServiceClient) CreateUpdateSwitchItem(ctx context.Context, in *SwitchItem, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/apollo.config_switch.ConfigSwitchService/CreateUpdate", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/apollo.config_switch.ConfigSwitchService/CreateUpdateSwitchItem", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -114,18 +92,14 @@ func (c *configSwitchServiceClient) DeleteSwitch(ctx context.Context, in *Delete
 // All implementations must embed UnimplementedConfigSwitchServiceServer
 // for forward compatibility
 type ConfigSwitchServiceServer interface {
-	// 获取个人配置列表
-	ListPersonal(context.Context, *ListPersonalRequest) (*ListPersonalResponse, error)
-	// 获取全局配置列表
-	ListGlobal(context.Context, *ListGlobalRequest) (*ListGlobalResponse, error)
-	// 创建更新个人配置
-	CreateUpdatePersonal(context.Context, *CreateUpdatePersonalRequest) (*emptypb.Empty, error)
-	// 创建更新全局配置
-	CreateUpdateGlobal(context.Context, *CreateUpdateGlobalRequest) (*emptypb.Empty, error)
+	// 获取配置列表
+	ListSwitchConfig(context.Context, *ListRequest) (*ListResponse, error)
+	// 创建更新配置
+	CreateUpdateSwitchConfig(context.Context, *CreateUpdateRequest) (*emptypb.Empty, error)
 	// 获取配置项列表
 	ListSwitch(context.Context, *ListSwitchRequest) (*ListSwitchResponse, error)
 	// 创建更新配置项
-	CreateUpdate(context.Context, *SwitchItem) (*emptypb.Empty, error)
+	CreateUpdateSwitchItem(context.Context, *SwitchItem) (*emptypb.Empty, error)
 	// 删除配置项
 	DeleteSwitch(context.Context, *DeleteSwitchRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedConfigSwitchServiceServer()
@@ -135,23 +109,17 @@ type ConfigSwitchServiceServer interface {
 type UnimplementedConfigSwitchServiceServer struct {
 }
 
-func (UnimplementedConfigSwitchServiceServer) ListPersonal(context.Context, *ListPersonalRequest) (*ListPersonalResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method ListPersonal not implemented")
+func (UnimplementedConfigSwitchServiceServer) ListSwitchConfig(context.Context, *ListRequest) (*ListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ListSwitchConfig not implemented")
 }
-func (UnimplementedConfigSwitchServiceServer) ListGlobal(context.Context, *ListGlobalRequest) (*ListGlobalResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method ListGlobal not implemented")
-}
-func (UnimplementedConfigSwitchServiceServer) CreateUpdatePersonal(context.Context, *CreateUpdatePersonalRequest) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdatePersonal not implemented")
-}
-func (UnimplementedConfigSwitchServiceServer) CreateUpdateGlobal(context.Context, *CreateUpdateGlobalRequest) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdateGlobal not implemented")
+func (UnimplementedConfigSwitchServiceServer) CreateUpdateSwitchConfig(context.Context, *CreateUpdateRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdateSwitchConfig not implemented")
 }
 func (UnimplementedConfigSwitchServiceServer) ListSwitch(context.Context, *ListSwitchRequest) (*ListSwitchResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ListSwitch not implemented")
 }
-func (UnimplementedConfigSwitchServiceServer) CreateUpdate(context.Context, *SwitchItem) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
+func (UnimplementedConfigSwitchServiceServer) CreateUpdateSwitchItem(context.Context, *SwitchItem) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdateSwitchItem not implemented")
 }
 func (UnimplementedConfigSwitchServiceServer) DeleteSwitch(context.Context, *DeleteSwitchRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method DeleteSwitch not implemented")
@@ -169,74 +137,38 @@ func RegisterConfigSwitchServiceServer(s grpc.ServiceRegistrar, srv ConfigSwitch
 	s.RegisterService(&ConfigSwitchService_ServiceDesc, srv)
 }
 
-func _ConfigSwitchService_ListPersonal_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ListPersonalRequest)
+func _ConfigSwitchService_ListSwitchConfig_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ConfigSwitchServiceServer).ListPersonal(ctx, in)
+		return srv.(ConfigSwitchServiceServer).ListSwitchConfig(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.config_switch.ConfigSwitchService/ListPersonal",
+		FullMethod: "/apollo.config_switch.ConfigSwitchService/ListSwitchConfig",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ConfigSwitchServiceServer).ListPersonal(ctx, req.(*ListPersonalRequest))
+		return srv.(ConfigSwitchServiceServer).ListSwitchConfig(ctx, req.(*ListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ConfigSwitchService_ListGlobal_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ListGlobalRequest)
+func _ConfigSwitchService_CreateUpdateSwitchConfig_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CreateUpdateRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ConfigSwitchServiceServer).ListGlobal(ctx, in)
+		return srv.(ConfigSwitchServiceServer).CreateUpdateSwitchConfig(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.config_switch.ConfigSwitchService/ListGlobal",
+		FullMethod: "/apollo.config_switch.ConfigSwitchService/CreateUpdateSwitchConfig",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ConfigSwitchServiceServer).ListGlobal(ctx, req.(*ListGlobalRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _ConfigSwitchService_CreateUpdatePersonal_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CreateUpdatePersonalRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(ConfigSwitchServiceServer).CreateUpdatePersonal(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.config_switch.ConfigSwitchService/CreateUpdatePersonal",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ConfigSwitchServiceServer).CreateUpdatePersonal(ctx, req.(*CreateUpdatePersonalRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _ConfigSwitchService_CreateUpdateGlobal_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CreateUpdateGlobalRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(ConfigSwitchServiceServer).CreateUpdateGlobal(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.config_switch.ConfigSwitchService/CreateUpdateGlobal",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ConfigSwitchServiceServer).CreateUpdateGlobal(ctx, req.(*CreateUpdateGlobalRequest))
+		return srv.(ConfigSwitchServiceServer).CreateUpdateSwitchConfig(ctx, req.(*CreateUpdateRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -259,20 +191,20 @@ func _ConfigSwitchService_ListSwitch_Handler(srv interface{}, ctx context.Contex
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ConfigSwitchService_CreateUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _ConfigSwitchService_CreateUpdateSwitchItem_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(SwitchItem)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ConfigSwitchServiceServer).CreateUpdate(ctx, in)
+		return srv.(ConfigSwitchServiceServer).CreateUpdateSwitchItem(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.config_switch.ConfigSwitchService/CreateUpdate",
+		FullMethod: "/apollo.config_switch.ConfigSwitchService/CreateUpdateSwitchItem",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ConfigSwitchServiceServer).CreateUpdate(ctx, req.(*SwitchItem))
+		return srv.(ConfigSwitchServiceServer).CreateUpdateSwitchItem(ctx, req.(*SwitchItem))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -303,28 +235,20 @@ var ConfigSwitchService_ServiceDesc = grpc.ServiceDesc{
 	HandlerType: (*ConfigSwitchServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
-			MethodName: "ListPersonal",
-			Handler:    _ConfigSwitchService_ListPersonal_Handler,
+			MethodName: "ListSwitchConfig",
+			Handler:    _ConfigSwitchService_ListSwitchConfig_Handler,
 		},
 		{
-			MethodName: "ListGlobal",
-			Handler:    _ConfigSwitchService_ListGlobal_Handler,
-		},
-		{
-			MethodName: "CreateUpdatePersonal",
-			Handler:    _ConfigSwitchService_CreateUpdatePersonal_Handler,
-		},
-		{
-			MethodName: "CreateUpdateGlobal",
-			Handler:    _ConfigSwitchService_CreateUpdateGlobal_Handler,
+			MethodName: "CreateUpdateSwitchConfig",
+			Handler:    _ConfigSwitchService_CreateUpdateSwitchConfig_Handler,
 		},
 		{
 			MethodName: "ListSwitch",
 			Handler:    _ConfigSwitchService_ListSwitch_Handler,
 		},
 		{
-			MethodName: "CreateUpdate",
-			Handler:    _ConfigSwitchService_CreateUpdate_Handler,
+			MethodName: "CreateUpdateSwitchItem",
+			Handler:    _ConfigSwitchService_CreateUpdateSwitchItem_Handler,
 		},
 		{
 			MethodName: "DeleteSwitch",

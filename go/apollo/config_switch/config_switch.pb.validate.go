@@ -35,262 +35,22 @@ var (
 	_ = sort.Sort
 )
 
-// Validate checks the field values on ListGlobalRequest with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// first error encountered is returned, or nil if there are no violations.
-func (m *ListGlobalRequest) Validate() error {
+// Validate checks the field values on ListRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *ListRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on ListGlobalRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// ListGlobalRequestMultiError, or nil if none found.
-func (m *ListGlobalRequest) ValidateAll() error {
+// ValidateAll checks the field values on ListRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in ListRequestMultiError, or
+// nil if none found.
+func (m *ListRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *ListGlobalRequest) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for SwitchCode
-
-	if len(errors) > 0 {
-		return ListGlobalRequestMultiError(errors)
-	}
-
-	return nil
-}
-
-// ListGlobalRequestMultiError is an error wrapping multiple validation errors
-// returned by ListGlobalRequest.ValidateAll() if the designated constraints
-// aren't met.
-type ListGlobalRequestMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m ListGlobalRequestMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m ListGlobalRequestMultiError) AllErrors() []error { return m }
-
-// ListGlobalRequestValidationError is the validation error returned by
-// ListGlobalRequest.Validate if the designated constraints aren't met.
-type ListGlobalRequestValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e ListGlobalRequestValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e ListGlobalRequestValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e ListGlobalRequestValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e ListGlobalRequestValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e ListGlobalRequestValidationError) ErrorName() string {
-	return "ListGlobalRequestValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e ListGlobalRequestValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sListGlobalRequest.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = ListGlobalRequestValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = ListGlobalRequestValidationError{}
-
-// Validate checks the field values on ListGlobalResponse with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *ListGlobalResponse) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on ListGlobalResponse with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// ListGlobalResponseMultiError, or nil if none found.
-func (m *ListGlobalResponse) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *ListGlobalResponse) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	for idx, item := range m.GetItems() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, ListGlobalResponseValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, ListGlobalResponseValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return ListGlobalResponseValidationError{
-					field:  fmt.Sprintf("Items[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	if len(errors) > 0 {
-		return ListGlobalResponseMultiError(errors)
-	}
-
-	return nil
-}
-
-// ListGlobalResponseMultiError is an error wrapping multiple validation errors
-// returned by ListGlobalResponse.ValidateAll() if the designated constraints
-// aren't met.
-type ListGlobalResponseMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m ListGlobalResponseMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m ListGlobalResponseMultiError) AllErrors() []error { return m }
-
-// ListGlobalResponseValidationError is the validation error returned by
-// ListGlobalResponse.Validate if the designated constraints aren't met.
-type ListGlobalResponseValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e ListGlobalResponseValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e ListGlobalResponseValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e ListGlobalResponseValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e ListGlobalResponseValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e ListGlobalResponseValidationError) ErrorName() string {
-	return "ListGlobalResponseValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e ListGlobalResponseValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sListGlobalResponse.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = ListGlobalResponseValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = ListGlobalResponseValidationError{}
-
-// Validate checks the field values on ListPersonalRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *ListPersonalRequest) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on ListPersonalRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// ListPersonalRequestMultiError, or nil if none found.
-func (m *ListPersonalRequest) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *ListPersonalRequest) validate(all bool) error {
+func (m *ListRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -301,20 +61,290 @@ func (m *ListPersonalRequest) validate(all bool) error {
 
 	// no validation rules for SwitchCode
 
+	// no validation rules for Scope
+
 	if len(errors) > 0 {
-		return ListPersonalRequestMultiError(errors)
+		return ListRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// ListPersonalRequestMultiError is an error wrapping multiple validation
-// errors returned by ListPersonalRequest.ValidateAll() if the designated
+// ListRequestMultiError is an error wrapping multiple validation errors
+// returned by ListRequest.ValidateAll() if the designated constraints aren't met.
+type ListRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ListRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ListRequestMultiError) AllErrors() []error { return m }
+
+// ListRequestValidationError is the validation error returned by
+// ListRequest.Validate if the designated constraints aren't met.
+type ListRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ListRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ListRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ListRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ListRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ListRequestValidationError) ErrorName() string { return "ListRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e ListRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sListRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ListRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ListRequestValidationError{}
+
+// Validate checks the field values on ListResponse with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *ListResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ListResponse with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in ListResponseMultiError, or
+// nil if none found.
+func (m *ListResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ListResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ListResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ListResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ListResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return ListResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// ListResponseMultiError is an error wrapping multiple validation errors
+// returned by ListResponse.ValidateAll() if the designated constraints aren't met.
+type ListResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ListResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ListResponseMultiError) AllErrors() []error { return m }
+
+// ListResponseValidationError is the validation error returned by
+// ListResponse.Validate if the designated constraints aren't met.
+type ListResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ListResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ListResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ListResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ListResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ListResponseValidationError) ErrorName() string { return "ListResponseValidationError" }
+
+// Error satisfies the builtin error interface
+func (e ListResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sListResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ListResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ListResponseValidationError{}
+
+// Validate checks the field values on CreateUpdateRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CreateUpdateRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CreateUpdateRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CreateUpdateRequestMultiError, or nil if none found.
+func (m *CreateUpdateRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CreateUpdateRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, CreateUpdateRequestValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, CreateUpdateRequestValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return CreateUpdateRequestValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	// no validation rules for Scope
+
+	if len(errors) > 0 {
+		return CreateUpdateRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CreateUpdateRequestMultiError is an error wrapping multiple validation
+// errors returned by CreateUpdateRequest.ValidateAll() if the designated
 // constraints aren't met.
-type ListPersonalRequestMultiError []error
+type CreateUpdateRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m ListPersonalRequestMultiError) Error() string {
+func (m CreateUpdateRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -323,11 +353,11 @@ func (m ListPersonalRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m ListPersonalRequestMultiError) AllErrors() []error { return m }
+func (m CreateUpdateRequestMultiError) AllErrors() []error { return m }
 
-// ListPersonalRequestValidationError is the validation error returned by
-// ListPersonalRequest.Validate if the designated constraints aren't met.
-type ListPersonalRequestValidationError struct {
+// CreateUpdateRequestValidationError is the validation error returned by
+// CreateUpdateRequest.Validate if the designated constraints aren't met.
+type CreateUpdateRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -335,24 +365,24 @@ type ListPersonalRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e ListPersonalRequestValidationError) Field() string { return e.field }
+func (e CreateUpdateRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e ListPersonalRequestValidationError) Reason() string { return e.reason }
+func (e CreateUpdateRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e ListPersonalRequestValidationError) Cause() error { return e.cause }
+func (e CreateUpdateRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e ListPersonalRequestValidationError) Key() bool { return e.key }
+func (e CreateUpdateRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e ListPersonalRequestValidationError) ErrorName() string {
-	return "ListPersonalRequestValidationError"
+func (e CreateUpdateRequestValidationError) ErrorName() string {
+	return "CreateUpdateRequestValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e ListPersonalRequestValidationError) Error() string {
+func (e CreateUpdateRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -364,14 +394,14 @@ func (e ListPersonalRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sListPersonalRequest.%s: %s%s",
+		"invalid %sCreateUpdateRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = ListPersonalRequestValidationError{}
+var _ error = CreateUpdateRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -379,416 +409,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = ListPersonalRequestValidationError{}
-
-// Validate checks the field values on ListPersonalResponse with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *ListPersonalResponse) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on ListPersonalResponse with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// ListPersonalResponseMultiError, or nil if none found.
-func (m *ListPersonalResponse) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *ListPersonalResponse) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	for idx, item := range m.GetItems() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, ListPersonalResponseValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, ListPersonalResponseValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return ListPersonalResponseValidationError{
-					field:  fmt.Sprintf("Items[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	if len(errors) > 0 {
-		return ListPersonalResponseMultiError(errors)
-	}
-
-	return nil
-}
-
-// ListPersonalResponseMultiError is an error wrapping multiple validation
-// errors returned by ListPersonalResponse.ValidateAll() if the designated
-// constraints aren't met.
-type ListPersonalResponseMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m ListPersonalResponseMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m ListPersonalResponseMultiError) AllErrors() []error { return m }
-
-// ListPersonalResponseValidationError is the validation error returned by
-// ListPersonalResponse.Validate if the designated constraints aren't met.
-type ListPersonalResponseValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e ListPersonalResponseValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e ListPersonalResponseValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e ListPersonalResponseValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e ListPersonalResponseValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e ListPersonalResponseValidationError) ErrorName() string {
-	return "ListPersonalResponseValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e ListPersonalResponseValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sListPersonalResponse.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = ListPersonalResponseValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = ListPersonalResponseValidationError{}
-
-// Validate checks the field values on CreateUpdatePersonalRequest with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *CreateUpdatePersonalRequest) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on CreateUpdatePersonalRequest with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// CreateUpdatePersonalRequestMultiError, or nil if none found.
-func (m *CreateUpdatePersonalRequest) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *CreateUpdatePersonalRequest) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	for idx, item := range m.GetItems() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, CreateUpdatePersonalRequestValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, CreateUpdatePersonalRequestValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return CreateUpdatePersonalRequestValidationError{
-					field:  fmt.Sprintf("Items[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	if len(errors) > 0 {
-		return CreateUpdatePersonalRequestMultiError(errors)
-	}
-
-	return nil
-}
-
-// CreateUpdatePersonalRequestMultiError is an error wrapping multiple
-// validation errors returned by CreateUpdatePersonalRequest.ValidateAll() if
-// the designated constraints aren't met.
-type CreateUpdatePersonalRequestMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m CreateUpdatePersonalRequestMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m CreateUpdatePersonalRequestMultiError) AllErrors() []error { return m }
-
-// CreateUpdatePersonalRequestValidationError is the validation error returned
-// by CreateUpdatePersonalRequest.Validate if the designated constraints
-// aren't met.
-type CreateUpdatePersonalRequestValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e CreateUpdatePersonalRequestValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e CreateUpdatePersonalRequestValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e CreateUpdatePersonalRequestValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e CreateUpdatePersonalRequestValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e CreateUpdatePersonalRequestValidationError) ErrorName() string {
-	return "CreateUpdatePersonalRequestValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e CreateUpdatePersonalRequestValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sCreateUpdatePersonalRequest.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = CreateUpdatePersonalRequestValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = CreateUpdatePersonalRequestValidationError{}
-
-// Validate checks the field values on CreateUpdateGlobalRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *CreateUpdateGlobalRequest) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on CreateUpdateGlobalRequest with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// CreateUpdateGlobalRequestMultiError, or nil if none found.
-func (m *CreateUpdateGlobalRequest) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *CreateUpdateGlobalRequest) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	for idx, item := range m.GetItems() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, CreateUpdateGlobalRequestValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, CreateUpdateGlobalRequestValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return CreateUpdateGlobalRequestValidationError{
-					field:  fmt.Sprintf("Items[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	if len(errors) > 0 {
-		return CreateUpdateGlobalRequestMultiError(errors)
-	}
-
-	return nil
-}
-
-// CreateUpdateGlobalRequestMultiError is an error wrapping multiple validation
-// errors returned by CreateUpdateGlobalRequest.ValidateAll() if the
-// designated constraints aren't met.
-type CreateUpdateGlobalRequestMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m CreateUpdateGlobalRequestMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m CreateUpdateGlobalRequestMultiError) AllErrors() []error { return m }
-
-// CreateUpdateGlobalRequestValidationError is the validation error returned by
-// CreateUpdateGlobalRequest.Validate if the designated constraints aren't met.
-type CreateUpdateGlobalRequestValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e CreateUpdateGlobalRequestValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e CreateUpdateGlobalRequestValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e CreateUpdateGlobalRequestValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e CreateUpdateGlobalRequestValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e CreateUpdateGlobalRequestValidationError) ErrorName() string {
-	return "CreateUpdateGlobalRequestValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e CreateUpdateGlobalRequestValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sCreateUpdateGlobalRequest.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = CreateUpdateGlobalRequestValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = CreateUpdateGlobalRequestValidationError{}
+} = CreateUpdateRequestValidationError{}
 
 // Validate checks the field values on ListSwitchRequest with the rules defined
 // in the proto definition for this message. If any rules are violated, the
@@ -1255,136 +876,22 @@ var _ interface {
 	ErrorName() string
 } = SwitchItemValidationError{}
 
-// Validate checks the field values on GlobalSwitchConfig with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *GlobalSwitchConfig) Validate() error {
+// Validate checks the field values on SwitchConfig with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *SwitchConfig) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on GlobalSwitchConfig with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// GlobalSwitchConfigMultiError, or nil if none found.
-func (m *GlobalSwitchConfig) ValidateAll() error {
+// ValidateAll checks the field values on SwitchConfig with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in SwitchConfigMultiError, or
+// nil if none found.
+func (m *SwitchConfig) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *GlobalSwitchConfig) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Id
-
-	// no validation rules for SwitchCode
-
-	// no validation rules for SwitchName
-
-	// no validation rules for Status
-
-	// no validation rules for Operator
-
-	// no validation rules for OperationTime
-
-	if len(errors) > 0 {
-		return GlobalSwitchConfigMultiError(errors)
-	}
-
-	return nil
-}
-
-// GlobalSwitchConfigMultiError is an error wrapping multiple validation errors
-// returned by GlobalSwitchConfig.ValidateAll() if the designated constraints
-// aren't met.
-type GlobalSwitchConfigMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m GlobalSwitchConfigMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m GlobalSwitchConfigMultiError) AllErrors() []error { return m }
-
-// GlobalSwitchConfigValidationError is the validation error returned by
-// GlobalSwitchConfig.Validate if the designated constraints aren't met.
-type GlobalSwitchConfigValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e GlobalSwitchConfigValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e GlobalSwitchConfigValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e GlobalSwitchConfigValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e GlobalSwitchConfigValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e GlobalSwitchConfigValidationError) ErrorName() string {
-	return "GlobalSwitchConfigValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e GlobalSwitchConfigValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sGlobalSwitchConfig.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = GlobalSwitchConfigValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = GlobalSwitchConfigValidationError{}
-
-// Validate checks the field values on PersonalSwitchConfig with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *PersonalSwitchConfig) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on PersonalSwitchConfig with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// PersonalSwitchConfigMultiError, or nil if none found.
-func (m *PersonalSwitchConfig) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *PersonalSwitchConfig) validate(all bool) error {
+func (m *SwitchConfig) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -1399,26 +906,25 @@ func (m *PersonalSwitchConfig) validate(all bool) error {
 
 	// no validation rules for SwitchName
 
-	// no validation rules for Status
+	// no validation rules for Enable
 
 	// no validation rules for Operator
 
 	// no validation rules for OperationTime
 
 	if len(errors) > 0 {
-		return PersonalSwitchConfigMultiError(errors)
+		return SwitchConfigMultiError(errors)
 	}
 
 	return nil
 }
 
-// PersonalSwitchConfigMultiError is an error wrapping multiple validation
-// errors returned by PersonalSwitchConfig.ValidateAll() if the designated
-// constraints aren't met.
-type PersonalSwitchConfigMultiError []error
+// SwitchConfigMultiError is an error wrapping multiple validation errors
+// returned by SwitchConfig.ValidateAll() if the designated constraints aren't met.
+type SwitchConfigMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m PersonalSwitchConfigMultiError) Error() string {
+func (m SwitchConfigMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -1427,11 +933,11 @@ func (m PersonalSwitchConfigMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m PersonalSwitchConfigMultiError) AllErrors() []error { return m }
+func (m SwitchConfigMultiError) AllErrors() []error { return m }
 
-// PersonalSwitchConfigValidationError is the validation error returned by
-// PersonalSwitchConfig.Validate if the designated constraints aren't met.
-type PersonalSwitchConfigValidationError struct {
+// SwitchConfigValidationError is the validation error returned by
+// SwitchConfig.Validate if the designated constraints aren't met.
+type SwitchConfigValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -1439,24 +945,22 @@ type PersonalSwitchConfigValidationError struct {
 }
 
 // Field function returns field value.
-func (e PersonalSwitchConfigValidationError) Field() string { return e.field }
+func (e SwitchConfigValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e PersonalSwitchConfigValidationError) Reason() string { return e.reason }
+func (e SwitchConfigValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e PersonalSwitchConfigValidationError) Cause() error { return e.cause }
+func (e SwitchConfigValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e PersonalSwitchConfigValidationError) Key() bool { return e.key }
+func (e SwitchConfigValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e PersonalSwitchConfigValidationError) ErrorName() string {
-	return "PersonalSwitchConfigValidationError"
-}
+func (e SwitchConfigValidationError) ErrorName() string { return "SwitchConfigValidationError" }
 
 // Error satisfies the builtin error interface
-func (e PersonalSwitchConfigValidationError) Error() string {
+func (e SwitchConfigValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -1468,14 +972,14 @@ func (e PersonalSwitchConfigValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sPersonalSwitchConfig.%s: %s%s",
+		"invalid %sSwitchConfig.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = PersonalSwitchConfigValidationError{}
+var _ error = SwitchConfigValidationError{}
 
 var _ interface {
 	Field() string
@@ -1483,4 +987,4 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = PersonalSwitchConfigValidationError{}
+} = SwitchConfigValidationError{}

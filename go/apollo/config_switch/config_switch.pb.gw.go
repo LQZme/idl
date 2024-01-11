@@ -32,79 +32,43 @@ var _ = utilities.NewDoubleArray
 var _ = metadata.Join
 
 var (
-	filter_ConfigSwitchService_ListPersonal_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+	filter_ConfigSwitchService_ListSwitchConfig_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
 )
 
-func request_ConfigSwitchService_ListPersonal_0(ctx context.Context, marshaler runtime.Marshaler, client ConfigSwitchServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListPersonalRequest
+func request_ConfigSwitchService_ListSwitchConfig_0(ctx context.Context, marshaler runtime.Marshaler, client ConfigSwitchServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq ListRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ConfigSwitchService_ListPersonal_0); err != nil {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ConfigSwitchService_ListSwitchConfig_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := client.ListPersonal(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	msg, err := client.ListSwitchConfig(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
 }
 
-func local_request_ConfigSwitchService_ListPersonal_0(ctx context.Context, marshaler runtime.Marshaler, server ConfigSwitchServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListPersonalRequest
+func local_request_ConfigSwitchService_ListSwitchConfig_0(ctx context.Context, marshaler runtime.Marshaler, server ConfigSwitchServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq ListRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ConfigSwitchService_ListPersonal_0); err != nil {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ConfigSwitchService_ListSwitchConfig_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := server.ListPersonal(ctx, &protoReq)
+	msg, err := server.ListSwitchConfig(ctx, &protoReq)
 	return msg, metadata, err
 
 }
 
-var (
-	filter_ConfigSwitchService_ListGlobal_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
-)
-
-func request_ConfigSwitchService_ListGlobal_0(ctx context.Context, marshaler runtime.Marshaler, client ConfigSwitchServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListGlobalRequest
-	var metadata runtime.ServerMetadata
-
-	if err := req.ParseForm(); err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
-	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ConfigSwitchService_ListGlobal_0); err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
-
-	msg, err := client.ListGlobal(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
-	return msg, metadata, err
-
-}
-
-func local_request_ConfigSwitchService_ListGlobal_0(ctx context.Context, marshaler runtime.Marshaler, server ConfigSwitchServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListGlobalRequest
-	var metadata runtime.ServerMetadata
-
-	if err := req.ParseForm(); err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
-	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_ConfigSwitchService_ListGlobal_0); err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
-
-	msg, err := server.ListGlobal(ctx, &protoReq)
-	return msg, metadata, err
-
-}
-
-func request_ConfigSwitchService_CreateUpdatePersonal_0(ctx context.Context, marshaler runtime.Marshaler, client ConfigSwitchServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CreateUpdatePersonalRequest
+func request_ConfigSwitchService_CreateUpdateSwitchConfig_0(ctx context.Context, marshaler runtime.Marshaler, client ConfigSwitchServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq CreateUpdateRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -115,13 +79,13 @@ func request_ConfigSwitchService_CreateUpdatePersonal_0(ctx context.Context, mar
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := client.CreateUpdatePersonal(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	msg, err := client.CreateUpdateSwitchConfig(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
 }
 
-func local_request_ConfigSwitchService_CreateUpdatePersonal_0(ctx context.Context, marshaler runtime.Marshaler, server ConfigSwitchServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CreateUpdatePersonalRequest
+func local_request_ConfigSwitchService_CreateUpdateSwitchConfig_0(ctx context.Context, marshaler runtime.Marshaler, server ConfigSwitchServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq CreateUpdateRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -132,41 +96,7 @@ func local_request_ConfigSwitchService_CreateUpdatePersonal_0(ctx context.Contex
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := server.CreateUpdatePersonal(ctx, &protoReq)
-	return msg, metadata, err
-
-}
-
-func request_ConfigSwitchService_CreateUpdateGlobal_0(ctx context.Context, marshaler runtime.Marshaler, client ConfigSwitchServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CreateUpdateGlobalRequest
-	var metadata runtime.ServerMetadata
-
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
-	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
-
-	msg, err := client.CreateUpdateGlobal(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
-	return msg, metadata, err
-
-}
-
-func local_request_ConfigSwitchService_CreateUpdateGlobal_0(ctx context.Context, marshaler runtime.Marshaler, server ConfigSwitchServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CreateUpdateGlobalRequest
-	var metadata runtime.ServerMetadata
-
-	newReader, berr := utilities.IOReaderFactory(req.Body)
-	if berr != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", berr)
-	}
-	if err := marshaler.NewDecoder(newReader()).Decode(&protoReq); err != nil && err != io.EOF {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
-	}
-
-	msg, err := server.CreateUpdateGlobal(ctx, &protoReq)
+	msg, err := server.CreateUpdateSwitchConfig(ctx, &protoReq)
 	return msg, metadata, err
 
 }
@@ -207,7 +137,7 @@ func local_request_ConfigSwitchService_ListSwitch_0(ctx context.Context, marshal
 
 }
 
-func request_ConfigSwitchService_CreateUpdate_0(ctx context.Context, marshaler runtime.Marshaler, client ConfigSwitchServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_ConfigSwitchService_CreateUpdateSwitchItem_0(ctx context.Context, marshaler runtime.Marshaler, client ConfigSwitchServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq SwitchItem
 	var metadata runtime.ServerMetadata
 
@@ -219,12 +149,12 @@ func request_ConfigSwitchService_CreateUpdate_0(ctx context.Context, marshaler r
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := client.CreateUpdate(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	msg, err := client.CreateUpdateSwitchItem(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
 }
 
-func local_request_ConfigSwitchService_CreateUpdate_0(ctx context.Context, marshaler runtime.Marshaler, server ConfigSwitchServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_ConfigSwitchService_CreateUpdateSwitchItem_0(ctx context.Context, marshaler runtime.Marshaler, server ConfigSwitchServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq SwitchItem
 	var metadata runtime.ServerMetadata
 
@@ -236,7 +166,7 @@ func local_request_ConfigSwitchService_CreateUpdate_0(ctx context.Context, marsh
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := server.CreateUpdate(ctx, &protoReq)
+	msg, err := server.CreateUpdateSwitchItem(ctx, &protoReq)
 	return msg, metadata, err
 
 }
@@ -283,7 +213,7 @@ func local_request_ConfigSwitchService_DeleteSwitch_0(ctx context.Context, marsh
 // Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterConfigSwitchServiceHandlerFromEndpoint instead.
 func RegisterConfigSwitchServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server ConfigSwitchServiceServer) error {
 
-	mux.Handle("GET", pattern_ConfigSwitchService_ListPersonal_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_ConfigSwitchService_ListSwitchConfig_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -291,12 +221,12 @@ func RegisterConfigSwitchServiceHandlerServer(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/ListPersonal", runtime.WithHTTPPathPattern("/v1/personal_config"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/ListSwitchConfig", runtime.WithHTTPPathPattern("/v1/switch_config"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ConfigSwitchService_ListPersonal_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ConfigSwitchService_ListSwitchConfig_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -304,11 +234,11 @@ func RegisterConfigSwitchServiceHandlerServer(ctx context.Context, mux *runtime.
 			return
 		}
 
-		forward_ConfigSwitchService_ListPersonal_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ConfigSwitchService_ListSwitchConfig_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("GET", pattern_ConfigSwitchService_ListGlobal_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ConfigSwitchService_CreateUpdateSwitchConfig_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -316,12 +246,12 @@ func RegisterConfigSwitchServiceHandlerServer(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/ListGlobal", runtime.WithHTTPPathPattern("/v1/global_config"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/CreateUpdateSwitchConfig", runtime.WithHTTPPathPattern("/v1/switch_config"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ConfigSwitchService_ListGlobal_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ConfigSwitchService_CreateUpdateSwitchConfig_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -329,57 +259,7 @@ func RegisterConfigSwitchServiceHandlerServer(ctx context.Context, mux *runtime.
 			return
 		}
 
-		forward_ConfigSwitchService_ListGlobal_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
-
-	})
-
-	mux.Handle("POST", pattern_ConfigSwitchService_CreateUpdatePersonal_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
-		ctx, cancel := context.WithCancel(req.Context())
-		defer cancel()
-		var stream runtime.ServerTransportStream
-		ctx = grpc.NewContextWithServerTransportStream(ctx, &stream)
-		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
-		var err error
-		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/CreateUpdatePersonal", runtime.WithHTTPPathPattern("/v1/personal_config"))
-		if err != nil {
-			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
-			return
-		}
-		resp, md, err := local_request_ConfigSwitchService_CreateUpdatePersonal_0(annotatedContext, inboundMarshaler, server, req, pathParams)
-		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
-		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
-		if err != nil {
-			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
-			return
-		}
-
-		forward_ConfigSwitchService_CreateUpdatePersonal_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
-
-	})
-
-	mux.Handle("POST", pattern_ConfigSwitchService_CreateUpdateGlobal_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
-		ctx, cancel := context.WithCancel(req.Context())
-		defer cancel()
-		var stream runtime.ServerTransportStream
-		ctx = grpc.NewContextWithServerTransportStream(ctx, &stream)
-		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
-		var err error
-		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/CreateUpdateGlobal", runtime.WithHTTPPathPattern("/v1/global_config"))
-		if err != nil {
-			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
-			return
-		}
-		resp, md, err := local_request_ConfigSwitchService_CreateUpdateGlobal_0(annotatedContext, inboundMarshaler, server, req, pathParams)
-		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
-		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
-		if err != nil {
-			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
-			return
-		}
-
-		forward_ConfigSwitchService_CreateUpdateGlobal_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ConfigSwitchService_CreateUpdateSwitchConfig_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -391,7 +271,7 @@ func RegisterConfigSwitchServiceHandlerServer(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/ListSwitch", runtime.WithHTTPPathPattern("/v1/switch"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/ListSwitch", runtime.WithHTTPPathPattern("/v1/switch_item"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -408,7 +288,7 @@ func RegisterConfigSwitchServiceHandlerServer(ctx context.Context, mux *runtime.
 
 	})
 
-	mux.Handle("POST", pattern_ConfigSwitchService_CreateUpdate_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ConfigSwitchService_CreateUpdateSwitchItem_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -416,12 +296,12 @@ func RegisterConfigSwitchServiceHandlerServer(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/CreateUpdate", runtime.WithHTTPPathPattern("/v1/switch"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/CreateUpdateSwitchItem", runtime.WithHTTPPathPattern("/v1/switch_item"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_ConfigSwitchService_CreateUpdate_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_ConfigSwitchService_CreateUpdateSwitchItem_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -429,7 +309,7 @@ func RegisterConfigSwitchServiceHandlerServer(ctx context.Context, mux *runtime.
 			return
 		}
 
-		forward_ConfigSwitchService_CreateUpdate_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ConfigSwitchService_CreateUpdateSwitchItem_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -441,7 +321,7 @@ func RegisterConfigSwitchServiceHandlerServer(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/DeleteSwitch", runtime.WithHTTPPathPattern("/v1/switch"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/DeleteSwitch", runtime.WithHTTPPathPattern("/v1/switch_item"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -499,91 +379,47 @@ func RegisterConfigSwitchServiceHandler(ctx context.Context, mux *runtime.ServeM
 // "ConfigSwitchServiceClient" to call the correct interceptors.
 func RegisterConfigSwitchServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client ConfigSwitchServiceClient) error {
 
-	mux.Handle("GET", pattern_ConfigSwitchService_ListPersonal_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_ConfigSwitchService_ListSwitchConfig_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/ListPersonal", runtime.WithHTTPPathPattern("/v1/personal_config"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/ListSwitchConfig", runtime.WithHTTPPathPattern("/v1/switch_config"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ConfigSwitchService_ListPersonal_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ConfigSwitchService_ListSwitchConfig_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ConfigSwitchService_ListPersonal_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ConfigSwitchService_ListSwitchConfig_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("GET", pattern_ConfigSwitchService_ListGlobal_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ConfigSwitchService_CreateUpdateSwitchConfig_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/ListGlobal", runtime.WithHTTPPathPattern("/v1/global_config"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/CreateUpdateSwitchConfig", runtime.WithHTTPPathPattern("/v1/switch_config"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ConfigSwitchService_ListGlobal_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ConfigSwitchService_CreateUpdateSwitchConfig_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ConfigSwitchService_ListGlobal_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
-
-	})
-
-	mux.Handle("POST", pattern_ConfigSwitchService_CreateUpdatePersonal_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
-		ctx, cancel := context.WithCancel(req.Context())
-		defer cancel()
-		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
-		var err error
-		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/CreateUpdatePersonal", runtime.WithHTTPPathPattern("/v1/personal_config"))
-		if err != nil {
-			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
-			return
-		}
-		resp, md, err := request_ConfigSwitchService_CreateUpdatePersonal_0(annotatedContext, inboundMarshaler, client, req, pathParams)
-		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
-		if err != nil {
-			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
-			return
-		}
-
-		forward_ConfigSwitchService_CreateUpdatePersonal_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
-
-	})
-
-	mux.Handle("POST", pattern_ConfigSwitchService_CreateUpdateGlobal_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
-		ctx, cancel := context.WithCancel(req.Context())
-		defer cancel()
-		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
-		var err error
-		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/CreateUpdateGlobal", runtime.WithHTTPPathPattern("/v1/global_config"))
-		if err != nil {
-			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
-			return
-		}
-		resp, md, err := request_ConfigSwitchService_CreateUpdateGlobal_0(annotatedContext, inboundMarshaler, client, req, pathParams)
-		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
-		if err != nil {
-			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
-			return
-		}
-
-		forward_ConfigSwitchService_CreateUpdateGlobal_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ConfigSwitchService_CreateUpdateSwitchConfig_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -593,7 +429,7 @@ func RegisterConfigSwitchServiceHandlerClient(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/ListSwitch", runtime.WithHTTPPathPattern("/v1/switch"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/ListSwitch", runtime.WithHTTPPathPattern("/v1/switch_item"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -609,25 +445,25 @@ func RegisterConfigSwitchServiceHandlerClient(ctx context.Context, mux *runtime.
 
 	})
 
-	mux.Handle("POST", pattern_ConfigSwitchService_CreateUpdate_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_ConfigSwitchService_CreateUpdateSwitchItem_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/CreateUpdate", runtime.WithHTTPPathPattern("/v1/switch"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/CreateUpdateSwitchItem", runtime.WithHTTPPathPattern("/v1/switch_item"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_ConfigSwitchService_CreateUpdate_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_ConfigSwitchService_CreateUpdateSwitchItem_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_ConfigSwitchService_CreateUpdate_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_ConfigSwitchService_CreateUpdateSwitchItem_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -637,7 +473,7 @@ func RegisterConfigSwitchServiceHandlerClient(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/DeleteSwitch", runtime.WithHTTPPathPattern("/v1/switch"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.config_switch.ConfigSwitchService/DeleteSwitch", runtime.WithHTTPPathPattern("/v1/switch_item"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -657,33 +493,25 @@ func RegisterConfigSwitchServiceHandlerClient(ctx context.Context, mux *runtime.
 }
 
 var (
-	pattern_ConfigSwitchService_ListPersonal_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "personal_config"}, ""))
+	pattern_ConfigSwitchService_ListSwitchConfig_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "switch_config"}, ""))
 
-	pattern_ConfigSwitchService_ListGlobal_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "global_config"}, ""))
+	pattern_ConfigSwitchService_CreateUpdateSwitchConfig_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "switch_config"}, ""))
 
-	pattern_ConfigSwitchService_CreateUpdatePersonal_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "personal_config"}, ""))
+	pattern_ConfigSwitchService_ListSwitch_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "switch_item"}, ""))
 
-	pattern_ConfigSwitchService_CreateUpdateGlobal_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "global_config"}, ""))
+	pattern_ConfigSwitchService_CreateUpdateSwitchItem_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "switch_item"}, ""))
 
-	pattern_ConfigSwitchService_ListSwitch_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "switch"}, ""))
-
-	pattern_ConfigSwitchService_CreateUpdate_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "switch"}, ""))
-
-	pattern_ConfigSwitchService_DeleteSwitch_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "switch"}, ""))
+	pattern_ConfigSwitchService_DeleteSwitch_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "switch_item"}, ""))
 )
 
 var (
-	forward_ConfigSwitchService_ListPersonal_0 = runtime.ForwardResponseMessage
+	forward_ConfigSwitchService_ListSwitchConfig_0 = runtime.ForwardResponseMessage
 
-	forward_ConfigSwitchService_ListGlobal_0 = runtime.ForwardResponseMessage
-
-	forward_ConfigSwitchService_CreateUpdatePersonal_0 = runtime.ForwardResponseMessage
-
-	forward_ConfigSwitchService_CreateUpdateGlobal_0 = runtime.ForwardResponseMessage
+	forward_ConfigSwitchService_CreateUpdateSwitchConfig_0 = runtime.ForwardResponseMessage
 
 	forward_ConfigSwitchService_ListSwitch_0 = runtime.ForwardResponseMessage
 
-	forward_ConfigSwitchService_CreateUpdate_0 = runtime.ForwardResponseMessage
+	forward_ConfigSwitchService_CreateUpdateSwitchItem_0 = runtime.ForwardResponseMessage
 
 	forward_ConfigSwitchService_DeleteSwitch_0 = runtime.ForwardResponseMessage
 )
