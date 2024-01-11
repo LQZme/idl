@@ -799,6 +799,8 @@ func (m *SwitchItem) validate(all bool) error {
 
 	// no validation rules for OperationTime
 
+	// no validation rules for UserAllowed
+
 	if len(errors) > 0 {
 		return SwitchItemMultiError(errors)
 	}
@@ -900,7 +902,7 @@ func (m *SwitchConfig) validate(all bool) error {
 
 	// no validation rules for Id
 
-	// no validation rules for Userid
+	// no validation rules for Username
 
 	// no validation rules for SwitchCode
 

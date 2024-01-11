@@ -4978,6 +4978,16 @@ public final class ConfigSwitchClass {
      */
     com.google.protobuf.ByteString
         getOperationTimeBytes();
+
+    /**
+     * <pre>
+     * 是否允许用户配置，1是 -1否
+     * </pre>
+     *
+     * <code>int64 user_allowed = 7;</code>
+     * @return The userAllowed.
+     */
+    long getUserAllowed();
   }
   /**
    * <pre>
@@ -5236,6 +5246,21 @@ public final class ConfigSwitchClass {
       }
     }
 
+    public static final int USER_ALLOWED_FIELD_NUMBER = 7;
+    private long userAllowed_ = 0L;
+    /**
+     * <pre>
+     * 是否允许用户配置，1是 -1否
+     * </pre>
+     *
+     * <code>int64 user_allowed = 7;</code>
+     * @return The userAllowed.
+     */
+    @java.lang.Override
+    public long getUserAllowed() {
+      return userAllowed_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5268,6 +5293,9 @@ public final class ConfigSwitchClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, operationTime_);
       }
+      if (userAllowed_ != 0L) {
+        output.writeInt64(7, userAllowed_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5297,6 +5325,10 @@ public final class ConfigSwitchClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, operationTime_);
       }
+      if (userAllowed_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(7, userAllowed_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -5324,6 +5356,8 @@ public final class ConfigSwitchClass {
           .equals(other.getOperator())) return false;
       if (!getOperationTime()
           .equals(other.getOperationTime())) return false;
+      if (getUserAllowed()
+          != other.getUserAllowed()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5349,6 +5383,9 @@ public final class ConfigSwitchClass {
       hash = (53 * hash) + getOperator().hashCode();
       hash = (37 * hash) + OPERATION_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getOperationTime().hashCode();
+      hash = (37 * hash) + USER_ALLOWED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getUserAllowed());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5490,6 +5527,7 @@ public final class ConfigSwitchClass {
         enabled_ = 0L;
         operator_ = "";
         operationTime_ = "";
+        userAllowed_ = 0L;
         return this;
       }
 
@@ -5540,6 +5578,9 @@ public final class ConfigSwitchClass {
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.operationTime_ = operationTime_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.userAllowed_ = userAllowed_;
         }
       }
 
@@ -5613,6 +5654,9 @@ public final class ConfigSwitchClass {
           bitField0_ |= 0x00000020;
           onChanged();
         }
+        if (other.getUserAllowed() != 0L) {
+          setUserAllowed(other.getUserAllowed());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5669,6 +5713,11 @@ public final class ConfigSwitchClass {
                 bitField0_ |= 0x00000020;
                 break;
               } // case 50
+              case 56: {
+                userAllowed_ = input.readInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6129,6 +6178,50 @@ public final class ConfigSwitchClass {
         onChanged();
         return this;
       }
+
+      private long userAllowed_ ;
+      /**
+       * <pre>
+       * 是否允许用户配置，1是 -1否
+       * </pre>
+       *
+       * <code>int64 user_allowed = 7;</code>
+       * @return The userAllowed.
+       */
+      @java.lang.Override
+      public long getUserAllowed() {
+        return userAllowed_;
+      }
+      /**
+       * <pre>
+       * 是否允许用户配置，1是 -1否
+       * </pre>
+       *
+       * <code>int64 user_allowed = 7;</code>
+       * @param value The userAllowed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserAllowed(long value) {
+
+        userAllowed_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 是否允许用户配置，1是 -1否
+       * </pre>
+       *
+       * <code>int64 user_allowed = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserAllowed() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        userAllowed_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -6205,23 +6298,23 @@ public final class ConfigSwitchClass {
 
     /**
      * <pre>
-     * 用户id
+     * 用户名
      * </pre>
      *
-     * <code>string userid = 2;</code>
-     * @return The userid.
+     * <code>string username = 2;</code>
+     * @return The username.
      */
-    java.lang.String getUserid();
+    java.lang.String getUsername();
     /**
      * <pre>
-     * 用户id
+     * 用户名
      * </pre>
      *
-     * <code>string userid = 2;</code>
-     * @return The bytes for userid.
+     * <code>string username = 2;</code>
+     * @return The bytes for username.
      */
     com.google.protobuf.ByteString
-        getUseridBytes();
+        getUsernameBytes();
 
     /**
      * <pre>
@@ -6330,7 +6423,7 @@ public final class ConfigSwitchClass {
       super(builder);
     }
     private SwitchConfig() {
-      userid_ = "";
+      username_ = "";
       switchCode_ = "";
       switchName_ = "";
       operator_ = "";
@@ -6368,47 +6461,47 @@ public final class ConfigSwitchClass {
       return id_;
     }
 
-    public static final int USERID_FIELD_NUMBER = 2;
+    public static final int USERNAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object userid_ = "";
+    private volatile java.lang.Object username_ = "";
     /**
      * <pre>
-     * 用户id
+     * 用户名
      * </pre>
      *
-     * <code>string userid = 2;</code>
-     * @return The userid.
+     * <code>string username = 2;</code>
+     * @return The username.
      */
     @java.lang.Override
-    public java.lang.String getUserid() {
-      java.lang.Object ref = userid_;
+    public java.lang.String getUsername() {
+      java.lang.Object ref = username_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        userid_ = s;
+        username_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 用户id
+     * 用户名
      * </pre>
      *
-     * <code>string userid = 2;</code>
-     * @return The bytes for userid.
+     * <code>string username = 2;</code>
+     * @return The bytes for username.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getUseridBytes() {
-      java.lang.Object ref = userid_;
+        getUsernameBytes() {
+      java.lang.Object ref = username_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        userid_ = b;
+        username_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -6635,8 +6728,8 @@ public final class ConfigSwitchClass {
       if (id_ != 0L) {
         output.writeInt64(1, id_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userid_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, userid_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(username_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, username_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(switchCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, switchCode_);
@@ -6666,8 +6759,8 @@ public final class ConfigSwitchClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, id_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userid_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, userid_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(username_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, username_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(switchCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, switchCode_);
@@ -6702,8 +6795,8 @@ public final class ConfigSwitchClass {
 
       if (getId()
           != other.getId()) return false;
-      if (!getUserid()
-          .equals(other.getUserid())) return false;
+      if (!getUsername()
+          .equals(other.getUsername())) return false;
       if (!getSwitchCode()
           .equals(other.getSwitchCode())) return false;
       if (!getSwitchName()
@@ -6728,8 +6821,8 @@ public final class ConfigSwitchClass {
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getId());
-      hash = (37 * hash) + USERID_FIELD_NUMBER;
-      hash = (53 * hash) + getUserid().hashCode();
+      hash = (37 * hash) + USERNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getUsername().hashCode();
       hash = (37 * hash) + SWITCH_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getSwitchCode().hashCode();
       hash = (37 * hash) + SWITCH_NAME_FIELD_NUMBER;
@@ -6877,7 +6970,7 @@ public final class ConfigSwitchClass {
         super.clear();
         bitField0_ = 0;
         id_ = 0L;
-        userid_ = "";
+        username_ = "";
         switchCode_ = "";
         switchName_ = "";
         status_ = 0L;
@@ -6920,7 +7013,7 @@ public final class ConfigSwitchClass {
           result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.userid_ = userid_;
+          result.username_ = username_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.switchCode_ = switchCode_;
@@ -6986,8 +7079,8 @@ public final class ConfigSwitchClass {
         if (other.getId() != 0L) {
           setId(other.getId());
         }
-        if (!other.getUserid().isEmpty()) {
-          userid_ = other.userid_;
+        if (!other.getUsername().isEmpty()) {
+          username_ = other.username_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
@@ -7046,7 +7139,7 @@ public final class ConfigSwitchClass {
                 break;
               } // case 8
               case 18: {
-                userid_ = input.readStringRequireUtf8();
+                username_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
@@ -7124,22 +7217,22 @@ public final class ConfigSwitchClass {
         return this;
       }
 
-      private java.lang.Object userid_ = "";
+      private java.lang.Object username_ = "";
       /**
        * <pre>
-       * 用户id
+       * 用户名
        * </pre>
        *
-       * <code>string userid = 2;</code>
-       * @return The userid.
+       * <code>string username = 2;</code>
+       * @return The username.
        */
-      public java.lang.String getUserid() {
-        java.lang.Object ref = userid_;
+      public java.lang.String getUsername() {
+        java.lang.Object ref = username_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          userid_ = s;
+          username_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -7147,20 +7240,20 @@ public final class ConfigSwitchClass {
       }
       /**
        * <pre>
-       * 用户id
+       * 用户名
        * </pre>
        *
-       * <code>string userid = 2;</code>
-       * @return The bytes for userid.
+       * <code>string username = 2;</code>
+       * @return The bytes for username.
        */
       public com.google.protobuf.ByteString
-          getUseridBytes() {
-        java.lang.Object ref = userid_;
+          getUsernameBytes() {
+        java.lang.Object ref = username_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          userid_ = b;
+          username_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -7168,49 +7261,49 @@ public final class ConfigSwitchClass {
       }
       /**
        * <pre>
-       * 用户id
+       * 用户名
        * </pre>
        *
-       * <code>string userid = 2;</code>
-       * @param value The userid to set.
+       * <code>string username = 2;</code>
+       * @param value The username to set.
        * @return This builder for chaining.
        */
-      public Builder setUserid(
+      public Builder setUsername(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        userid_ = value;
+        username_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 用户id
+       * 用户名
        * </pre>
        *
-       * <code>string userid = 2;</code>
+       * <code>string username = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearUserid() {
-        userid_ = getDefaultInstance().getUserid();
+      public Builder clearUsername() {
+        username_ = getDefaultInstance().getUsername();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 用户id
+       * 用户名
        * </pre>
        *
-       * <code>string userid = 2;</code>
-       * @param value The bytes for userid to set.
+       * <code>string username = 2;</code>
+       * @param value The bytes for username to set.
        * @return This builder for chaining.
        */
-      public Builder setUseridBytes(
+      public Builder setUsernameBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        userid_ = value;
+        username_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -7754,31 +7847,32 @@ public final class ConfigSwitchClass {
       "us\030\005 \001(\003\"T\n\022ListSwitchResponse\022/\n\005items\030" +
       "\001 \003(\0132 .apollo.config_switch.SwitchItem\022" +
       "\r\n\005total\030\002 \001(\003\"!\n\023DeleteSwitchRequest\022\n\n" +
-      "\002id\030\001 \001(\003\"o\n\nSwitchItem\022\n\n\002id\030\001 \001(\003\022\014\n\004c" +
-      "ode\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\017\n\007enabled\030\004 \001(\003" +
-      "\022\020\n\010operator\030\005 \001(\t\022\026\n\016operation_time\030\006 \001" +
-      "(\t\"\216\001\n\014SwitchConfig\022\n\n\002id\030\001 \001(\003\022\016\n\006useri" +
-      "d\030\002 \001(\t\022\023\n\013switch_code\030\003 \001(\t\022\023\n\013switch_n" +
-      "ame\030\004 \001(\t\022\016\n\006status\030\005 \001(\003\022\020\n\010operator\030\006 " +
-      "\001(\t\022\026\n\016operation_time\030\007 \001(\t2\336\004\n\023ConfigSw" +
-      "itchService\022t\n\020ListSwitchConfig\022!.apollo" +
-      ".config_switch.ListRequest\032\".apollo.conf" +
-      "ig_switch.ListResponse\"\031\202\323\344\223\002\023\022\021/v1/swit" +
-      "ch_config\022{\n\030CreateUpdateSwitchConfig\022)." +
-      "apollo.config_switch.CreateUpdateRequest" +
-      "\032\026.google.protobuf.Empty\"\034\202\323\344\223\002\026\"\021/v1/sw" +
-      "itch_config:\001*\022x\n\nListSwitch\022\'.apollo.co" +
-      "nfig_switch.ListSwitchRequest\032(.apollo.c" +
-      "onfig_switch.ListSwitchResponse\"\027\202\323\344\223\002\021\022" +
-      "\017/v1/switch_item\022n\n\026CreateUpdateSwitchIt" +
-      "em\022 .apollo.config_switch.SwitchItem\032\026.g" +
-      "oogle.protobuf.Empty\"\032\202\323\344\223\002\024\"\017/v1/switch" +
-      "_item:\001*\022j\n\014DeleteSwitch\022).apollo.config" +
-      "_switch.DeleteSwitchRequest\032\026.google.pro" +
-      "tobuf.Empty\"\027\202\323\344\223\002\021*\017/v1/switch_itemBa\n\024" +
-      "apollo.config_switchB\021ConfigSwitchClassZ" +
-      "6gitlab.yzygs.com/physician/idl/go/apoll" +
-      "o/config_switchb\006proto3"
+      "\002id\030\001 \001(\003\"\205\001\n\nSwitchItem\022\n\n\002id\030\001 \001(\003\022\014\n\004" +
+      "code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\017\n\007enabled\030\004 \001(" +
+      "\003\022\020\n\010operator\030\005 \001(\t\022\026\n\016operation_time\030\006 " +
+      "\001(\t\022\024\n\014user_allowed\030\007 \001(\003\"\220\001\n\014SwitchConf" +
+      "ig\022\n\n\002id\030\001 \001(\003\022\020\n\010username\030\002 \001(\t\022\023\n\013swit" +
+      "ch_code\030\003 \001(\t\022\023\n\013switch_name\030\004 \001(\t\022\016\n\006st" +
+      "atus\030\005 \001(\003\022\020\n\010operator\030\006 \001(\t\022\026\n\016operatio" +
+      "n_time\030\007 \001(\t2\336\004\n\023ConfigSwitchService\022t\n\020" +
+      "ListSwitchConfig\022!.apollo.config_switch." +
+      "ListRequest\032\".apollo.config_switch.ListR" +
+      "esponse\"\031\202\323\344\223\002\023\022\021/v1/switch_config\022{\n\030Cr" +
+      "eateUpdateSwitchConfig\022).apollo.config_s" +
+      "witch.CreateUpdateRequest\032\026.google.proto" +
+      "buf.Empty\"\034\202\323\344\223\002\026\"\021/v1/switch_config:\001*\022" +
+      "x\n\nListSwitch\022\'.apollo.config_switch.Lis" +
+      "tSwitchRequest\032(.apollo.config_switch.Li" +
+      "stSwitchResponse\"\027\202\323\344\223\002\021\022\017/v1/switch_ite" +
+      "m\022n\n\026CreateUpdateSwitchItem\022 .apollo.con" +
+      "fig_switch.SwitchItem\032\026.google.protobuf." +
+      "Empty\"\032\202\323\344\223\002\024\"\017/v1/switch_item:\001*\022j\n\014Del" +
+      "eteSwitch\022).apollo.config_switch.DeleteS" +
+      "witchRequest\032\026.google.protobuf.Empty\"\027\202\323" +
+      "\344\223\002\021*\017/v1/switch_itemBa\n\024apollo.config_s" +
+      "witchB\021ConfigSwitchClassZ6gitlab.yzygs.c" +
+      "om/physician/idl/go/apollo/config_switch" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -7827,13 +7921,13 @@ public final class ConfigSwitchClass {
     internal_static_apollo_config_switch_SwitchItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_config_switch_SwitchItem_descriptor,
-        new java.lang.String[] { "Id", "Code", "Name", "Enabled", "Operator", "OperationTime", });
+        new java.lang.String[] { "Id", "Code", "Name", "Enabled", "Operator", "OperationTime", "UserAllowed", });
     internal_static_apollo_config_switch_SwitchConfig_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_config_switch_SwitchConfig_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_config_switch_SwitchConfig_descriptor,
-        new java.lang.String[] { "Id", "Userid", "SwitchCode", "SwitchName", "Status", "Operator", "OperationTime", });
+        new java.lang.String[] { "Id", "Username", "SwitchCode", "SwitchName", "Status", "Operator", "OperationTime", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

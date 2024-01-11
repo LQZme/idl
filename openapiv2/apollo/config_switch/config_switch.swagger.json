@@ -273,9 +273,9 @@
           "type": "string",
           "format": "int64"
         },
-        "userid": {
+        "username": {
           "type": "string",
-          "title": "用户id"
+          "title": "用户名"
         },
         "switch_code": {
           "type": "string",
@@ -328,6 +328,11 @@
         "operation_time": {
           "type": "string",
           "title": "操作时间"
+        },
+        "user_allowed": {
+          "type": "string",
+          "format": "int64",
+          "title": "是否允许用户配置，1是 -1否"
         }
       },
       "title": "开关配置项表"
