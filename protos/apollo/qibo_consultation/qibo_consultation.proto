@@ -37,7 +37,7 @@ service QiboConsultationService {
     };
   }
   // 点赞/点踩
-  rpc Feedback(FeedbackRecord) returns(FeedbackRecord) {
+  rpc Feedback(QiboFeedbackRecord) returns(QiboFeedbackRecord) {
     option (google.api.http) = {
       post: "/v1/qibo/feedback"
       body: "*"
@@ -130,7 +130,7 @@ message DiagnosisItem {
 }
 
 // 岐伯推荐内容点赞/点踩记录表
-message FeedbackRecord {
+message QiboFeedbackRecord {
   int64 id = 1;
   string content = 2; // 点赞/点踩的内容
   string medical_record_info = 3; // 病历内容
