@@ -4934,10 +4934,10 @@ public final class ConfigSwitchClass {
      * 状态 1启用 -1停用
      * </pre>
      *
-     * <code>int64 status = 4;</code>
-     * @return The status.
+     * <code>int64 enabled = 4;</code>
+     * @return The enabled.
      */
-    long getStatus();
+    long getEnabled();
 
     /**
      * <pre>
@@ -5127,19 +5127,19 @@ public final class ConfigSwitchClass {
       }
     }
 
-    public static final int STATUS_FIELD_NUMBER = 4;
-    private long status_ = 0L;
+    public static final int ENABLED_FIELD_NUMBER = 4;
+    private long enabled_ = 0L;
     /**
      * <pre>
      * 状态 1启用 -1停用
      * </pre>
      *
-     * <code>int64 status = 4;</code>
-     * @return The status.
+     * <code>int64 enabled = 4;</code>
+     * @return The enabled.
      */
     @java.lang.Override
-    public long getStatus() {
-      return status_;
+    public long getEnabled() {
+      return enabled_;
     }
 
     public static final int OPERATOR_FIELD_NUMBER = 5;
@@ -5259,8 +5259,8 @@ public final class ConfigSwitchClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
       }
-      if (status_ != 0L) {
-        output.writeInt64(4, status_);
+      if (enabled_ != 0L) {
+        output.writeInt64(4, enabled_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, operator_);
@@ -5287,9 +5287,9 @@ public final class ConfigSwitchClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
       }
-      if (status_ != 0L) {
+      if (enabled_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(4, status_);
+          .computeInt64Size(4, enabled_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, operator_);
@@ -5318,8 +5318,8 @@ public final class ConfigSwitchClass {
           .equals(other.getCode())) return false;
       if (!getName()
           .equals(other.getName())) return false;
-      if (getStatus()
-          != other.getStatus()) return false;
+      if (getEnabled()
+          != other.getEnabled()) return false;
       if (!getOperator()
           .equals(other.getOperator())) return false;
       if (!getOperationTime()
@@ -5342,9 +5342,9 @@ public final class ConfigSwitchClass {
       hash = (53 * hash) + getCode().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
-      hash = (37 * hash) + STATUS_FIELD_NUMBER;
+      hash = (37 * hash) + ENABLED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getStatus());
+          getEnabled());
       hash = (37 * hash) + OPERATOR_FIELD_NUMBER;
       hash = (53 * hash) + getOperator().hashCode();
       hash = (37 * hash) + OPERATION_TIME_FIELD_NUMBER;
@@ -5487,7 +5487,7 @@ public final class ConfigSwitchClass {
         id_ = 0L;
         code_ = "";
         name_ = "";
-        status_ = 0L;
+        enabled_ = 0L;
         operator_ = "";
         operationTime_ = "";
         return this;
@@ -5533,7 +5533,7 @@ public final class ConfigSwitchClass {
           result.name_ = name_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.status_ = status_;
+          result.enabled_ = enabled_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.operator_ = operator_;
@@ -5600,8 +5600,8 @@ public final class ConfigSwitchClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (other.getStatus() != 0L) {
-          setStatus(other.getStatus());
+        if (other.getEnabled() != 0L) {
+          setEnabled(other.getEnabled());
         }
         if (!other.getOperator().isEmpty()) {
           operator_ = other.operator_;
@@ -5655,7 +5655,7 @@ public final class ConfigSwitchClass {
                 break;
               } // case 26
               case 32: {
-                status_ = input.readInt64();
+                enabled_ = input.readInt64();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
@@ -5902,31 +5902,31 @@ public final class ConfigSwitchClass {
         return this;
       }
 
-      private long status_ ;
+      private long enabled_ ;
       /**
        * <pre>
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 4;</code>
-       * @return The status.
+       * <code>int64 enabled = 4;</code>
+       * @return The enabled.
        */
       @java.lang.Override
-      public long getStatus() {
-        return status_;
+      public long getEnabled() {
+        return enabled_;
       }
       /**
        * <pre>
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 4;</code>
-       * @param value The status to set.
+       * <code>int64 enabled = 4;</code>
+       * @param value The enabled to set.
        * @return This builder for chaining.
        */
-      public Builder setStatus(long value) {
+      public Builder setEnabled(long value) {
 
-        status_ = value;
+        enabled_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -5936,12 +5936,12 @@ public final class ConfigSwitchClass {
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 4;</code>
+       * <code>int64 enabled = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearStatus() {
+      public Builder clearEnabled() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        status_ = 0L;
+        enabled_ = 0L;
         onChanged();
         return this;
       }
@@ -6268,10 +6268,10 @@ public final class ConfigSwitchClass {
      * 状态 1开启 -1停用
      * </pre>
      *
-     * <code>int64 enable = 5;</code>
-     * @return The enable.
+     * <code>int64 status = 5;</code>
+     * @return The status.
      */
-    long getEnable();
+    long getStatus();
 
     /**
      * <pre>
@@ -6509,19 +6509,19 @@ public final class ConfigSwitchClass {
       }
     }
 
-    public static final int ENABLE_FIELD_NUMBER = 5;
-    private long enable_ = 0L;
+    public static final int STATUS_FIELD_NUMBER = 5;
+    private long status_ = 0L;
     /**
      * <pre>
      * 状态 1开启 -1停用
      * </pre>
      *
-     * <code>int64 enable = 5;</code>
-     * @return The enable.
+     * <code>int64 status = 5;</code>
+     * @return The status.
      */
     @java.lang.Override
-    public long getEnable() {
-      return enable_;
+    public long getStatus() {
+      return status_;
     }
 
     public static final int OPERATOR_FIELD_NUMBER = 6;
@@ -6644,8 +6644,8 @@ public final class ConfigSwitchClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(switchName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, switchName_);
       }
-      if (enable_ != 0L) {
-        output.writeInt64(5, enable_);
+      if (status_ != 0L) {
+        output.writeInt64(5, status_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, operator_);
@@ -6675,9 +6675,9 @@ public final class ConfigSwitchClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(switchName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, switchName_);
       }
-      if (enable_ != 0L) {
+      if (status_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(5, enable_);
+          .computeInt64Size(5, status_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, operator_);
@@ -6708,8 +6708,8 @@ public final class ConfigSwitchClass {
           .equals(other.getSwitchCode())) return false;
       if (!getSwitchName()
           .equals(other.getSwitchName())) return false;
-      if (getEnable()
-          != other.getEnable()) return false;
+      if (getStatus()
+          != other.getStatus()) return false;
       if (!getOperator()
           .equals(other.getOperator())) return false;
       if (!getOperationTime()
@@ -6734,9 +6734,9 @@ public final class ConfigSwitchClass {
       hash = (53 * hash) + getSwitchCode().hashCode();
       hash = (37 * hash) + SWITCH_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getSwitchName().hashCode();
-      hash = (37 * hash) + ENABLE_FIELD_NUMBER;
+      hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getEnable());
+          getStatus());
       hash = (37 * hash) + OPERATOR_FIELD_NUMBER;
       hash = (53 * hash) + getOperator().hashCode();
       hash = (37 * hash) + OPERATION_TIME_FIELD_NUMBER;
@@ -6880,7 +6880,7 @@ public final class ConfigSwitchClass {
         userid_ = "";
         switchCode_ = "";
         switchName_ = "";
-        enable_ = 0L;
+        status_ = 0L;
         operator_ = "";
         operationTime_ = "";
         return this;
@@ -6929,7 +6929,7 @@ public final class ConfigSwitchClass {
           result.switchName_ = switchName_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.enable_ = enable_;
+          result.status_ = status_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.operator_ = operator_;
@@ -7001,8 +7001,8 @@ public final class ConfigSwitchClass {
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (other.getEnable() != 0L) {
-          setEnable(other.getEnable());
+        if (other.getStatus() != 0L) {
+          setStatus(other.getStatus());
         }
         if (!other.getOperator().isEmpty()) {
           operator_ = other.operator_;
@@ -7061,7 +7061,7 @@ public final class ConfigSwitchClass {
                 break;
               } // case 34
               case 40: {
-                enable_ = input.readInt64();
+                status_ = input.readInt64();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 40
@@ -7400,31 +7400,31 @@ public final class ConfigSwitchClass {
         return this;
       }
 
-      private long enable_ ;
+      private long status_ ;
       /**
        * <pre>
        * 状态 1开启 -1停用
        * </pre>
        *
-       * <code>int64 enable = 5;</code>
-       * @return The enable.
+       * <code>int64 status = 5;</code>
+       * @return The status.
        */
       @java.lang.Override
-      public long getEnable() {
-        return enable_;
+      public long getStatus() {
+        return status_;
       }
       /**
        * <pre>
        * 状态 1开启 -1停用
        * </pre>
        *
-       * <code>int64 enable = 5;</code>
-       * @param value The enable to set.
+       * <code>int64 status = 5;</code>
+       * @param value The status to set.
        * @return This builder for chaining.
        */
-      public Builder setEnable(long value) {
+      public Builder setStatus(long value) {
 
-        enable_ = value;
+        status_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
@@ -7434,12 +7434,12 @@ public final class ConfigSwitchClass {
        * 状态 1开启 -1停用
        * </pre>
        *
-       * <code>int64 enable = 5;</code>
+       * <code>int64 status = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEnable() {
+      public Builder clearStatus() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        enable_ = 0L;
+        status_ = 0L;
         onChanged();
         return this;
       }
@@ -7754,31 +7754,31 @@ public final class ConfigSwitchClass {
       "us\030\005 \001(\003\"T\n\022ListSwitchResponse\022/\n\005items\030" +
       "\001 \003(\0132 .apollo.config_switch.SwitchItem\022" +
       "\r\n\005total\030\002 \001(\003\"!\n\023DeleteSwitchRequest\022\n\n" +
-      "\002id\030\001 \001(\003\"n\n\nSwitchItem\022\n\n\002id\030\001 \001(\003\022\014\n\004c" +
-      "ode\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\016\n\006status\030\004 \001(\003\022" +
-      "\020\n\010operator\030\005 \001(\t\022\026\n\016operation_time\030\006 \001(" +
-      "\t\"\216\001\n\014SwitchConfig\022\n\n\002id\030\001 \001(\003\022\016\n\006userid" +
-      "\030\002 \001(\t\022\023\n\013switch_code\030\003 \001(\t\022\023\n\013switch_na" +
-      "me\030\004 \001(\t\022\016\n\006enable\030\005 \001(\003\022\020\n\010operator\030\006 \001" +
-      "(\t\022\026\n\016operation_time\030\007 \001(\t2\336\004\n\023ConfigSwi" +
-      "tchService\022t\n\020ListSwitchConfig\022!.apollo." +
-      "config_switch.ListRequest\032\".apollo.confi" +
-      "g_switch.ListResponse\"\031\202\323\344\223\002\023\022\021/v1/switc" +
-      "h_config\022{\n\030CreateUpdateSwitchConfig\022).a" +
-      "pollo.config_switch.CreateUpdateRequest\032" +
-      "\026.google.protobuf.Empty\"\034\202\323\344\223\002\026\"\021/v1/swi" +
-      "tch_config:\001*\022x\n\nListSwitch\022\'.apollo.con" +
-      "fig_switch.ListSwitchRequest\032(.apollo.co" +
-      "nfig_switch.ListSwitchResponse\"\027\202\323\344\223\002\021\022\017" +
-      "/v1/switch_item\022n\n\026CreateUpdateSwitchIte" +
-      "m\022 .apollo.config_switch.SwitchItem\032\026.go" +
-      "ogle.protobuf.Empty\"\032\202\323\344\223\002\024\"\017/v1/switch_" +
-      "item:\001*\022j\n\014DeleteSwitch\022).apollo.config_" +
-      "switch.DeleteSwitchRequest\032\026.google.prot" +
-      "obuf.Empty\"\027\202\323\344\223\002\021*\017/v1/switch_itemBa\n\024a" +
-      "pollo.config_switchB\021ConfigSwitchClassZ6" +
-      "gitlab.yzygs.com/physician/idl/go/apollo" +
-      "/config_switchb\006proto3"
+      "\002id\030\001 \001(\003\"o\n\nSwitchItem\022\n\n\002id\030\001 \001(\003\022\014\n\004c" +
+      "ode\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\017\n\007enabled\030\004 \001(\003" +
+      "\022\020\n\010operator\030\005 \001(\t\022\026\n\016operation_time\030\006 \001" +
+      "(\t\"\216\001\n\014SwitchConfig\022\n\n\002id\030\001 \001(\003\022\016\n\006useri" +
+      "d\030\002 \001(\t\022\023\n\013switch_code\030\003 \001(\t\022\023\n\013switch_n" +
+      "ame\030\004 \001(\t\022\016\n\006status\030\005 \001(\003\022\020\n\010operator\030\006 " +
+      "\001(\t\022\026\n\016operation_time\030\007 \001(\t2\336\004\n\023ConfigSw" +
+      "itchService\022t\n\020ListSwitchConfig\022!.apollo" +
+      ".config_switch.ListRequest\032\".apollo.conf" +
+      "ig_switch.ListResponse\"\031\202\323\344\223\002\023\022\021/v1/swit" +
+      "ch_config\022{\n\030CreateUpdateSwitchConfig\022)." +
+      "apollo.config_switch.CreateUpdateRequest" +
+      "\032\026.google.protobuf.Empty\"\034\202\323\344\223\002\026\"\021/v1/sw" +
+      "itch_config:\001*\022x\n\nListSwitch\022\'.apollo.co" +
+      "nfig_switch.ListSwitchRequest\032(.apollo.c" +
+      "onfig_switch.ListSwitchResponse\"\027\202\323\344\223\002\021\022" +
+      "\017/v1/switch_item\022n\n\026CreateUpdateSwitchIt" +
+      "em\022 .apollo.config_switch.SwitchItem\032\026.g" +
+      "oogle.protobuf.Empty\"\032\202\323\344\223\002\024\"\017/v1/switch" +
+      "_item:\001*\022j\n\014DeleteSwitch\022).apollo.config" +
+      "_switch.DeleteSwitchRequest\032\026.google.pro" +
+      "tobuf.Empty\"\027\202\323\344\223\002\021*\017/v1/switch_itemBa\n\024" +
+      "apollo.config_switchB\021ConfigSwitchClassZ" +
+      "6gitlab.yzygs.com/physician/idl/go/apoll" +
+      "o/config_switchb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -7827,13 +7827,13 @@ public final class ConfigSwitchClass {
     internal_static_apollo_config_switch_SwitchItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_config_switch_SwitchItem_descriptor,
-        new java.lang.String[] { "Id", "Code", "Name", "Status", "Operator", "OperationTime", });
+        new java.lang.String[] { "Id", "Code", "Name", "Enabled", "Operator", "OperationTime", });
     internal_static_apollo_config_switch_SwitchConfig_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_config_switch_SwitchConfig_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_config_switch_SwitchConfig_descriptor,
-        new java.lang.String[] { "Id", "Userid", "SwitchCode", "SwitchName", "Enable", "Operator", "OperationTime", });
+        new java.lang.String[] { "Id", "Userid", "SwitchCode", "SwitchName", "Status", "Operator", "OperationTime", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

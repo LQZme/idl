@@ -793,7 +793,7 @@ func (m *SwitchItem) validate(all bool) error {
 
 	// no validation rules for Name
 
-	// no validation rules for Status
+	// no validation rules for Enabled
 
 	// no validation rules for Operator
 
@@ -906,7 +906,7 @@ func (m *SwitchConfig) validate(all bool) error {
 
 	// no validation rules for SwitchName
 
-	// no validation rules for Enable
+	// no validation rules for Status
 
 	// no validation rules for Operator
 

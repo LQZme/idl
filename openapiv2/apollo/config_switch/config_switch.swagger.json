@@ -285,7 +285,7 @@
           "type": "string",
           "title": "开关名称"
         },
-        "enable": {
+        "status": {
           "type": "string",
           "format": "int64",
           "title": "状态 1开启 -1停用"
@@ -316,7 +316,7 @@
           "type": "string",
           "title": "开关名称"
         },
-        "status": {
+        "enabled": {
           "type": "string",
           "format": "int64",
           "title": "状态 1启用 -1停用"
