@@ -84,6 +84,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "patient_id",
+            "description": "患者id",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
