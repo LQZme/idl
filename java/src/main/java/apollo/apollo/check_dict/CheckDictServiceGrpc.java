@@ -109,28 +109,28 @@ public final class CheckDictServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.CheckDictUpdateRequest,
-      apollo.check_dict.CheckDictClass.CheckDict> getUpdateMethod;
+      com.google.protobuf.Empty> getUpdateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Update",
       requestType = apollo.check_dict.CheckDictClass.CheckDictUpdateRequest.class,
-      responseType = apollo.check_dict.CheckDictClass.CheckDict.class,
+      responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.CheckDictUpdateRequest,
-      apollo.check_dict.CheckDictClass.CheckDict> getUpdateMethod() {
-    io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.CheckDictUpdateRequest, apollo.check_dict.CheckDictClass.CheckDict> getUpdateMethod;
+      com.google.protobuf.Empty> getUpdateMethod() {
+    io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.CheckDictUpdateRequest, com.google.protobuf.Empty> getUpdateMethod;
     if ((getUpdateMethod = CheckDictServiceGrpc.getUpdateMethod) == null) {
       synchronized (CheckDictServiceGrpc.class) {
         if ((getUpdateMethod = CheckDictServiceGrpc.getUpdateMethod) == null) {
           CheckDictServiceGrpc.getUpdateMethod = getUpdateMethod =
-              io.grpc.MethodDescriptor.<apollo.check_dict.CheckDictClass.CheckDictUpdateRequest, apollo.check_dict.CheckDictClass.CheckDict>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.check_dict.CheckDictClass.CheckDictUpdateRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Update"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.check_dict.CheckDictClass.CheckDictUpdateRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.check_dict.CheckDictClass.CheckDict.getDefaultInstance()))
+                  com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new CheckDictServiceMethodDescriptorSupplier("Update"))
               .build();
         }
@@ -254,7 +254,7 @@ public final class CheckDictServiceGrpc {
      * </pre>
      */
     public void update(apollo.check_dict.CheckDictClass.CheckDictUpdateRequest request,
-        io.grpc.stub.StreamObserver<apollo.check_dict.CheckDictClass.CheckDict> responseObserver) {
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateMethod(), responseObserver);
     }
 
@@ -296,7 +296,7 @@ public final class CheckDictServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 apollo.check_dict.CheckDictClass.CheckDictUpdateRequest,
-                apollo.check_dict.CheckDictClass.CheckDict>(
+                com.google.protobuf.Empty>(
                   this, METHODID_UPDATE)))
           .addMethod(
             getDeleteMethod(),
@@ -362,7 +362,7 @@ public final class CheckDictServiceGrpc {
      * </pre>
      */
     public void update(apollo.check_dict.CheckDictClass.CheckDictUpdateRequest request,
-        io.grpc.stub.StreamObserver<apollo.check_dict.CheckDictClass.CheckDict> responseObserver) {
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUpdateMethod(), getCallOptions()), request, responseObserver);
     }
@@ -428,7 +428,7 @@ public final class CheckDictServiceGrpc {
      * 更新
      * </pre>
      */
-    public apollo.check_dict.CheckDictClass.CheckDict update(apollo.check_dict.CheckDictClass.CheckDictUpdateRequest request) {
+    public com.google.protobuf.Empty update(apollo.check_dict.CheckDictClass.CheckDictUpdateRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUpdateMethod(), getCallOptions(), request);
     }
@@ -496,7 +496,7 @@ public final class CheckDictServiceGrpc {
      * 更新
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.check_dict.CheckDictClass.CheckDict> update(
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> update(
         apollo.check_dict.CheckDictClass.CheckDictUpdateRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUpdateMethod(), getCallOptions()), request);
@@ -551,7 +551,7 @@ public final class CheckDictServiceGrpc {
           break;
         case METHODID_UPDATE:
           serviceImpl.update((apollo.check_dict.CheckDictClass.CheckDictUpdateRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.check_dict.CheckDictClass.CheckDict>) responseObserver);
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_DELETE:
           serviceImpl.delete((apollo.check_dict.CheckDictClass.DeleteRequest) request,

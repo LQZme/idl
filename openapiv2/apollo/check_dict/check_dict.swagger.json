@@ -104,7 +104,8 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/check_dictCheckDict"
+              "type": "object",
+              "properties": {}
             }
           },
           "default": {

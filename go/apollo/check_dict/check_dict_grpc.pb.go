@@ -30,7 +30,7 @@ type CheckDictServiceClient interface {
 	// 创建
 	Create(ctx context.Context, in *CheckDict, opts ...grpc.CallOption) (*CheckDict, error)
 	// 更新
-	Update(ctx context.Context, in *CheckDictUpdateRequest, opts ...grpc.CallOption) (*CheckDict, error)
+	Update(ctx context.Context, in *CheckDictUpdateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 删除
 	Delete(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
@@ -70,8 +70,8 @@ func (c *checkDictServiceClient) Create(ctx context.Context, in *CheckDict, opts
 	return out, nil
 }
 
-func (c *checkDictServiceClient) Update(ctx context.Context, in *CheckDictUpdateRequest, opts ...grpc.CallOption) (*CheckDict, error) {
-	out := new(CheckDict)
+func (c *checkDictServiceClient) Update(ctx context.Context, in *CheckDictUpdateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/apollo.check_dict.CheckDictService/Update", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -99,7 +99,7 @@ type CheckDictServiceServer interface {
 	// 创建
 	Create(context.Context, *CheckDict) (*CheckDict, error)
 	// 更新
-	Update(context.Context, *CheckDictUpdateRequest) (*CheckDict, error)
+	Update(context.Context, *CheckDictUpdateRequest) (*emptypb.Empty, error)
 	// 删除
 	Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedCheckDictServiceServer()
@@ -118,7 +118,7 @@ func (UnimplementedCheckDictServiceServer) ChangeStatus(context.Context, *CheckD
 func (UnimplementedCheckDictServiceServer) Create(context.Context, *CheckDict) (*CheckDict, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
-func (UnimplementedCheckDictServiceServer) Update(context.Context, *CheckDictUpdateRequest) (*CheckDict, error) {
+func (UnimplementedCheckDictServiceServer) Update(context.Context, *CheckDictUpdateRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Update not implemented")
 }
 func (UnimplementedCheckDictServiceServer) Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error) {

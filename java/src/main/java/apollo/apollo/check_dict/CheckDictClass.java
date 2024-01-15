@@ -5394,7 +5394,7 @@ public final class CheckDictClass {
       "\022\020\n\010operator\030\004 \001(\t\"S\n\025CheckDictListRespo" +
       "nse\022\r\n\005total\030\001 \001(\003\022+\n\005items\030\002 \003(\0132\034.apol" +
       "lo.check_dict.CheckDict\"\035\n\rDeleteRequest" +
-      "\022\014\n\004code\030\001 \001(\t2\250\004\n\020CheckDictService\022m\n\004L" +
+      "\022\014\n\004code\030\001 \001(\t2\242\004\n\020CheckDictService\022m\n\004L" +
       "ist\022#.apollo.check_dict.CheckDictRequest" +
       "\032(.apollo.check_dict.CheckDictListRespon" +
       "se\"\026\202\323\344\223\002\020\022\016/v1/check_dict\022s\n\014ChangeStat" +
@@ -5403,14 +5403,14 @@ public final class CheckDictClass {
       "v1/check_dict/{code}:\001*\022_\n\006Create\022\034.apol" +
       "lo.check_dict.CheckDict\032\034.apollo.check_d" +
       "ict.CheckDict\"\031\202\323\344\223\002\023\"\016/v1/check_dict:\001*" +
-      "\022l\n\006Update\022).apollo.check_dict.CheckDict" +
-      "UpdateRequest\032\034.apollo.check_dict.CheckD" +
-      "ict\"\031\202\323\344\223\002\023\032\016/v1/check_dict:\001*\022a\n\006Delete" +
-      "\022 .apollo.check_dict.DeleteRequest\032\026.goo" +
-      "gle.protobuf.Empty\"\035\202\323\344\223\002\027*\025/v1/check_di" +
-      "ct/{code}BX\n\021apollo.check_dictB\016CheckDic" +
-      "tClassZ3gitlab.yzygs.com/physician/idl/g" +
-      "o/apollo/check_dictb\006proto3"
+      "\022f\n\006Update\022).apollo.check_dict.CheckDict" +
+      "UpdateRequest\032\026.google.protobuf.Empty\"\031\202" +
+      "\323\344\223\002\023\032\016/v1/check_dict:\001*\022a\n\006Delete\022 .apo" +
+      "llo.check_dict.DeleteRequest\032\026.google.pr" +
+      "otobuf.Empty\"\035\202\323\344\223\002\027*\025/v1/check_dict/{co" +
+      "de}BX\n\021apollo.check_dictB\016CheckDictClass" +
+      "Z3gitlab.yzygs.com/physician/idl/go/apol" +
+      "lo/check_dictb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
