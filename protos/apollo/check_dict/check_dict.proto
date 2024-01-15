@@ -6,6 +6,7 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/check_dict";
 option java_package = "apollo.check_dict";
 option java_outer_classname = "CheckDictClass";
 import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
 
 service CheckDictService {
   // 获取方案列表
