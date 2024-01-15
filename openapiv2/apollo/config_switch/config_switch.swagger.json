@@ -149,6 +149,14 @@
             "required": false,
             "type": "string",
             "format": "int64"
+          },
+          {
+            "name": "source",
+            "description": "1配置项列表 2个人配置列表 3全局配置列表",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
           }
         ],
         "tags": [
@@ -297,6 +305,11 @@
         "operation_time": {
           "type": "string",
           "title": "操作时间"
+        },
+        "scope": {
+          "type": "string",
+          "format": "int64",
+          "title": "范围，1全局 2个人"
         }
       },
       "title": "开关配置表"

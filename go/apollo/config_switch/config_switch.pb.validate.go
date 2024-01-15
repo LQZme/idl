@@ -443,6 +443,8 @@ func (m *ListSwitchRequest) validate(all bool) error {
 
 	// no validation rules for Status
 
+	// no validation rules for Source
+
 	if len(errors) > 0 {
 		return ListSwitchRequestMultiError(errors)
 	}
@@ -913,6 +915,8 @@ func (m *SwitchConfig) validate(all bool) error {
 	// no validation rules for Operator
 
 	// no validation rules for OperationTime
+
+	// no validation rules for Scope
 
 	if len(errors) > 0 {
 		return SwitchConfigMultiError(errors)
