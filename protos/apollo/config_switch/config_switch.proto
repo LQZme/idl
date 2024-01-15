@@ -45,7 +45,7 @@ service ConfigSwitchService {
 }
 
 message ListRequest {
-  string userid = 1; // 用户id
+  string username = 1; // 用户名
   string switch_code = 2; // 开关唯一标识
   int64 scope = 3; // 范围，1全局 2个人
 }
@@ -65,6 +65,7 @@ message ListSwitchRequest {
   string name = 3; // 开关名称
   string operator = 4; // 操作人
   int64 status = 5; // 状态 1启用 -1停用
+  int64 source = 6; // 1配置项列表 2个人配置列表 3全局配置列表
 }
 
 message ListSwitchResponse {
@@ -96,4 +97,5 @@ message SwitchConfig {
   int64 status = 5; // 状态 1开启 -1停用
   string operator = 6; // 操作人
   string operation_time = 7; // 操作时间
+  int64 scope = 8; // 范围，1全局 2个人
 }
