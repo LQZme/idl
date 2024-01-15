@@ -59,7 +59,8 @@ message CheckDictUpdateRequest {
 }
 
 message CheckDictStatusRequest {
-  int64 status = 1; // 状态 1启用 -1停用
+  string code = 1; // 方案编码
+  int64 status = 2; // 状态 1启用 -1停用
 }
 
 message CheckDictRequest {
