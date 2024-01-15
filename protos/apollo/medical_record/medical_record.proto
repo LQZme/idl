@@ -55,6 +55,7 @@ message GetMedicalRecordListRequest {
   string start_time = 5; // 开始时间
   string end_time = 6; // 结束时间
   string mechanism_code = 8; // 机构code
+  string patient_id = 9; // 患者id
 }
 
 message GetMedicalRecordListResponse {
