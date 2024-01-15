@@ -36,8 +36,8 @@
         },
         "parameters": [
           {
-            "name": "userid",
-            "description": "用户id",
+            "name": "username",
+            "description": "用户名",
             "in": "query",
             "required": false,
             "type": "string"
