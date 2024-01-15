@@ -130,6 +130,36 @@
       }
     },
     "/v1/check_dict/{code}": {
+      "delete": {
+        "summary": "删除",
+        "operationId": "CheckDictService_Delete",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "code",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "CheckDictService"
+        ]
+      },
       "put": {
         "summary": "启用、停用",
         "operationId": "CheckDictService_ChangeStatus",
@@ -170,39 +200,6 @@
                 }
               }
             }
-          }
-        ],
-        "tags": [
-          "CheckDictService"
-        ]
-      }
-    },
-    "/v1/check_dict/{id}": {
-      "delete": {
-        "summary": "删除",
-        "operationId": "CheckDictService_Delete",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "type": "object",
-              "properties": {}
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "type": "string",
-            "format": "int64"
           }
         ],
         "tags": [
@@ -265,6 +262,10 @@
         "check_name": {
           "type": "string",
           "title": "检查名称"
+        },
+        "code": {
+          "type": "string",
+          "title": "唯一标识"
         },
         "remark": {
           "type": "string",

@@ -170,6 +170,8 @@ func (m *CheckDictUpdateRequest) validate(all bool) error {
 
 	// no validation rules for CheckName
 
+	// no validation rules for Code
+
 	// no validation rules for Remark
 
 	if len(errors) > 0 {
@@ -626,7 +628,7 @@ func (m *DeleteRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Id
+	// no validation rules for Code
 
 	if len(errors) > 0 {
 		return DeleteRequestMultiError(errors)
