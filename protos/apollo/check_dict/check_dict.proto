@@ -30,7 +30,7 @@ service CheckDictService {
     };
   };
   // 更新
-  rpc Update(CheckDictUpdateRequest) returns(CheckDict) {
+  rpc Update(CheckDictUpdateRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       put: "/v1/check_dict"
       body: "*"
