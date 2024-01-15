@@ -57,7 +57,7 @@ func (m *ListRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Userid
+	// no validation rules for Username
 
 	// no validation rules for SwitchCode
 
