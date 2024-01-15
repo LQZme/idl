@@ -1,0 +1,83 @@
+syntax = "proto3";
+
+package apollo.check_dict;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/check_dict";
+option java_package = "apollo.check_dict";
+option java_outer_classname = "CheckDictClass";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+
+service CheckDictService {
+  // 获取方案列表
+  rpc List(CheckDictRequest) returns(CheckDictListResponse) {
+    option (google.api.http) = {
+      get: "/v1/check_dict"
+    };
+  };
+  // 启用、停用
+  rpc ChangeStatus(CheckDictStatusRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      put: "/v1/check_dict/{code}"
+      body: "*"
+    };
+  };
+  // 创建
+  rpc Create(CheckDict) returns(CheckDict) {
+    option (google.api.http) = {
+      post: "/v1/check_dict"
+      body: "*"
+    };
+  };
+  // 更新
+  rpc Update(CheckDictUpdateRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/check_dict"
+      body: "*"
+    };
+  };
+  // 删除
+  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/check_dict/{code}"
+    };
+  };
+}
+
+message CheckDict {
+  string  code = 1;             //唯一标识
+  int64   enable = 2;           // 状态 1开启 -1停用
+  string  check_name = 3;       // 检查名称
+  string  remark = 4;           //备注
+  string  operator = 5;         //创建人
+  string  operation_time = 6;   //创建时间
+}
+
+message CheckDictUpdateRequest {
+  string  check_name = 1;       // 检查名称
+  string  code = 2;             // 唯一标识
+  string  remark = 3;           //备注
+}
+
+message CheckDictStatusRequest {
+  string  code = 1; // 方案编码
+  int64   status = 2; // 状态 1启用 -1停用
+}
+
+message CheckDictRequest {
+  int64   page = 1;
+  int64   page_size = 2;
+  string  check_name = 3;
+  string  operator = 4;
+}
+
+message CheckDictListResponse {
+  int64 total = 1; // 总数
+  repeated CheckDict items = 2;
+}
+
+message DeleteRequest {
+  string code = 1;
+}
+
+
