@@ -45,7 +45,7 @@ service ConfigSwitchService {
 }
 
 message ListRequest {
-  string userid = 1; // 用户id
+  string username = 1; // 用户名
   string switch_code = 2; // 开关唯一标识
   int64 scope = 3; // 范围，1全局 2个人
 }
