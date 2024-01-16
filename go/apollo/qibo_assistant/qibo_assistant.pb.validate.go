@@ -321,6 +321,8 @@ func (m *AssistantItem) validate(all bool) error {
 
 	// no validation rules for QuoteContent
 
+	// no validation rules for UnixNano
+
 	if len(errors) > 0 {
 		return AssistantItemMultiError(errors)
 	}
