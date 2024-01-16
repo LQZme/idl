@@ -130,7 +130,7 @@
         ]
       }
     },
-    "/v1/check_dict/{code}": {
+    "/v1/check_dict/{check_code}": {
       "delete": {
         "summary": "删除",
         "operationId": "CheckDictService_Delete",
@@ -151,7 +151,7 @@
         },
         "parameters": [
           {
-            "name": "code",
+            "name": "check_code",
             "in": "path",
             "required": true,
             "type": "string"
@@ -181,7 +181,7 @@
         },
         "parameters": [
           {
-            "name": "code",
+            "name": "check_code",
             "description": "方案编码",
             "in": "path",
             "required": true,
@@ -213,7 +213,7 @@
     "check_dictCheckDict": {
       "type": "object",
       "properties": {
-        "code": {
+        "check_code": {
           "type": "string",
           "title": "唯一标识"
         },
@@ -264,7 +264,7 @@
           "type": "string",
           "title": "检查名称"
         },
-        "code": {
+        "check_code": {
           "type": "string",
           "title": "唯一标识"
         },

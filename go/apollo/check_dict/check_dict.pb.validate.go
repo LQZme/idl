@@ -57,7 +57,7 @@ func (m *CheckDict) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Code
+	// no validation rules for CheckCode
 
 	// no validation rules for Enable
 
@@ -170,7 +170,7 @@ func (m *CheckDictUpdateRequest) validate(all bool) error {
 
 	// no validation rules for CheckName
 
-	// no validation rules for Code
+	// no validation rules for CheckCode
 
 	// no validation rules for Remark
 
@@ -276,7 +276,7 @@ func (m *CheckDictStatusRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Code
+	// no validation rules for CheckCode
 
 	// no validation rules for Status
 
@@ -628,7 +628,7 @@ func (m *DeleteRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Code
+	// no validation rules for CheckCode
 
 	if len(errors) > 0 {
 		return DeleteRequestMultiError(errors)

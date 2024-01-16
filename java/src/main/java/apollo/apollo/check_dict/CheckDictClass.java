@@ -23,20 +23,20 @@ public final class CheckDictClass {
      *唯一标识
      * </pre>
      *
-     * <code>string code = 1;</code>
-     * @return The code.
+     * <code>string check_code = 1;</code>
+     * @return The checkCode.
      */
-    java.lang.String getCode();
+    java.lang.String getCheckCode();
     /**
      * <pre>
      *唯一标识
      * </pre>
      *
-     * <code>string code = 1;</code>
-     * @return The bytes for code.
+     * <code>string check_code = 1;</code>
+     * @return The bytes for checkCode.
      */
     com.google.protobuf.ByteString
-        getCodeBytes();
+        getCheckCodeBytes();
 
     /**
      * <pre>
@@ -141,7 +141,7 @@ public final class CheckDictClass {
       super(builder);
     }
     private CheckDict() {
-      code_ = "";
+      checkCode_ = "";
       checkName_ = "";
       remark_ = "";
       operator_ = "";
@@ -168,27 +168,27 @@ public final class CheckDictClass {
               apollo.check_dict.CheckDictClass.CheckDict.class, apollo.check_dict.CheckDictClass.CheckDict.Builder.class);
     }
 
-    public static final int CODE_FIELD_NUMBER = 1;
+    public static final int CHECK_CODE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object code_ = "";
+    private volatile java.lang.Object checkCode_ = "";
     /**
      * <pre>
      *唯一标识
      * </pre>
      *
-     * <code>string code = 1;</code>
-     * @return The code.
+     * <code>string check_code = 1;</code>
+     * @return The checkCode.
      */
     @java.lang.Override
-    public java.lang.String getCode() {
-      java.lang.Object ref = code_;
+    public java.lang.String getCheckCode() {
+      java.lang.Object ref = checkCode_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        code_ = s;
+        checkCode_ = s;
         return s;
       }
     }
@@ -197,18 +197,18 @@ public final class CheckDictClass {
      *唯一标识
      * </pre>
      *
-     * <code>string code = 1;</code>
-     * @return The bytes for code.
+     * <code>string check_code = 1;</code>
+     * @return The bytes for checkCode.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getCodeBytes() {
-      java.lang.Object ref = code_;
+        getCheckCodeBytes() {
+      java.lang.Object ref = checkCode_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        code_ = b;
+        checkCode_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -432,8 +432,8 @@ public final class CheckDictClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkCode_);
       }
       if (enable_ != 0L) {
         output.writeInt64(2, enable_);
@@ -459,8 +459,8 @@ public final class CheckDictClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkCode_);
       }
       if (enable_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -493,8 +493,8 @@ public final class CheckDictClass {
       }
       apollo.check_dict.CheckDictClass.CheckDict other = (apollo.check_dict.CheckDictClass.CheckDict) obj;
 
-      if (!getCode()
-          .equals(other.getCode())) return false;
+      if (!getCheckCode()
+          .equals(other.getCheckCode())) return false;
       if (getEnable()
           != other.getEnable()) return false;
       if (!getCheckName()
@@ -516,8 +516,8 @@ public final class CheckDictClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + CHECK_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckCode().hashCode();
       hash = (37 * hash) + ENABLE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getEnable());
@@ -660,7 +660,7 @@ public final class CheckDictClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        code_ = "";
+        checkCode_ = "";
         enable_ = 0L;
         checkName_ = "";
         remark_ = "";
@@ -700,7 +700,7 @@ public final class CheckDictClass {
       private void buildPartial0(apollo.check_dict.CheckDictClass.CheckDict result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.code_ = code_;
+          result.checkCode_ = checkCode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.enable_ = enable_;
@@ -763,8 +763,8 @@ public final class CheckDictClass {
 
       public Builder mergeFrom(apollo.check_dict.CheckDictClass.CheckDict other) {
         if (other == apollo.check_dict.CheckDictClass.CheckDict.getDefaultInstance()) return this;
-        if (!other.getCode().isEmpty()) {
-          code_ = other.code_;
+        if (!other.getCheckCode().isEmpty()) {
+          checkCode_ = other.checkCode_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
@@ -818,7 +818,7 @@ public final class CheckDictClass {
                 done = true;
                 break;
               case 10: {
-                code_ = input.readStringRequireUtf8();
+                checkCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
@@ -864,22 +864,22 @@ public final class CheckDictClass {
       }
       private int bitField0_;
 
-      private java.lang.Object code_ = "";
+      private java.lang.Object checkCode_ = "";
       /**
        * <pre>
        *唯一标识
        * </pre>
        *
-       * <code>string code = 1;</code>
-       * @return The code.
+       * <code>string check_code = 1;</code>
+       * @return The checkCode.
        */
-      public java.lang.String getCode() {
-        java.lang.Object ref = code_;
+      public java.lang.String getCheckCode() {
+        java.lang.Object ref = checkCode_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          code_ = s;
+          checkCode_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -890,17 +890,17 @@ public final class CheckDictClass {
        *唯一标识
        * </pre>
        *
-       * <code>string code = 1;</code>
-       * @return The bytes for code.
+       * <code>string check_code = 1;</code>
+       * @return The bytes for checkCode.
        */
       public com.google.protobuf.ByteString
-          getCodeBytes() {
-        java.lang.Object ref = code_;
+          getCheckCodeBytes() {
+        java.lang.Object ref = checkCode_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          code_ = b;
+          checkCode_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -911,14 +911,14 @@ public final class CheckDictClass {
        *唯一标识
        * </pre>
        *
-       * <code>string code = 1;</code>
-       * @param value The code to set.
+       * <code>string check_code = 1;</code>
+       * @param value The checkCode to set.
        * @return This builder for chaining.
        */
-      public Builder setCode(
+      public Builder setCheckCode(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        code_ = value;
+        checkCode_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -928,11 +928,11 @@ public final class CheckDictClass {
        *唯一标识
        * </pre>
        *
-       * <code>string code = 1;</code>
+       * <code>string check_code = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCode() {
-        code_ = getDefaultInstance().getCode();
+      public Builder clearCheckCode() {
+        checkCode_ = getDefaultInstance().getCheckCode();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -942,15 +942,15 @@ public final class CheckDictClass {
        *唯一标识
        * </pre>
        *
-       * <code>string code = 1;</code>
-       * @param value The bytes for code to set.
+       * <code>string check_code = 1;</code>
+       * @param value The bytes for checkCode to set.
        * @return This builder for chaining.
        */
-      public Builder setCodeBytes(
+      public Builder setCheckCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        code_ = value;
+        checkCode_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -1460,20 +1460,20 @@ public final class CheckDictClass {
      * 唯一标识
      * </pre>
      *
-     * <code>string code = 2;</code>
-     * @return The code.
+     * <code>string check_code = 2;</code>
+     * @return The checkCode.
      */
-    java.lang.String getCode();
+    java.lang.String getCheckCode();
     /**
      * <pre>
      * 唯一标识
      * </pre>
      *
-     * <code>string code = 2;</code>
-     * @return The bytes for code.
+     * <code>string check_code = 2;</code>
+     * @return The bytes for checkCode.
      */
     com.google.protobuf.ByteString
-        getCodeBytes();
+        getCheckCodeBytes();
 
     /**
      * <pre>
@@ -1509,7 +1509,7 @@ public final class CheckDictClass {
     }
     private CheckDictUpdateRequest() {
       checkName_ = "";
-      code_ = "";
+      checkCode_ = "";
       remark_ = "";
     }
 
@@ -1580,27 +1580,27 @@ public final class CheckDictClass {
       }
     }
 
-    public static final int CODE_FIELD_NUMBER = 2;
+    public static final int CHECK_CODE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object code_ = "";
+    private volatile java.lang.Object checkCode_ = "";
     /**
      * <pre>
      * 唯一标识
      * </pre>
      *
-     * <code>string code = 2;</code>
-     * @return The code.
+     * <code>string check_code = 2;</code>
+     * @return The checkCode.
      */
     @java.lang.Override
-    public java.lang.String getCode() {
-      java.lang.Object ref = code_;
+    public java.lang.String getCheckCode() {
+      java.lang.Object ref = checkCode_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        code_ = s;
+        checkCode_ = s;
         return s;
       }
     }
@@ -1609,18 +1609,18 @@ public final class CheckDictClass {
      * 唯一标识
      * </pre>
      *
-     * <code>string code = 2;</code>
-     * @return The bytes for code.
+     * <code>string check_code = 2;</code>
+     * @return The bytes for checkCode.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getCodeBytes() {
-      java.lang.Object ref = code_;
+        getCheckCodeBytes() {
+      java.lang.Object ref = checkCode_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        code_ = b;
+        checkCode_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -1691,8 +1691,8 @@ public final class CheckDictClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, code_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, checkCode_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, remark_);
@@ -1709,8 +1709,8 @@ public final class CheckDictClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, code_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, checkCode_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, remark_);
@@ -1732,8 +1732,8 @@ public final class CheckDictClass {
 
       if (!getCheckName()
           .equals(other.getCheckName())) return false;
-      if (!getCode()
-          .equals(other.getCode())) return false;
+      if (!getCheckCode()
+          .equals(other.getCheckCode())) return false;
       if (!getRemark()
           .equals(other.getRemark())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -1749,8 +1749,8 @@ public final class CheckDictClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + CHECK_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getCheckName().hashCode();
-      hash = (37 * hash) + CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + CHECK_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckCode().hashCode();
       hash = (37 * hash) + REMARK_FIELD_NUMBER;
       hash = (53 * hash) + getRemark().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -1885,7 +1885,7 @@ public final class CheckDictClass {
         super.clear();
         bitField0_ = 0;
         checkName_ = "";
-        code_ = "";
+        checkCode_ = "";
         remark_ = "";
         return this;
       }
@@ -1924,7 +1924,7 @@ public final class CheckDictClass {
           result.checkName_ = checkName_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.code_ = code_;
+          result.checkCode_ = checkCode_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.remark_ = remark_;
@@ -1980,8 +1980,8 @@ public final class CheckDictClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getCode().isEmpty()) {
-          code_ = other.code_;
+        if (!other.getCheckCode().isEmpty()) {
+          checkCode_ = other.checkCode_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
@@ -2022,7 +2022,7 @@ public final class CheckDictClass {
                 break;
               } // case 10
               case 18: {
-                code_ = input.readStringRequireUtf8();
+                checkCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
@@ -2140,22 +2140,22 @@ public final class CheckDictClass {
         return this;
       }
 
-      private java.lang.Object code_ = "";
+      private java.lang.Object checkCode_ = "";
       /**
        * <pre>
        * 唯一标识
        * </pre>
        *
-       * <code>string code = 2;</code>
-       * @return The code.
+       * <code>string check_code = 2;</code>
+       * @return The checkCode.
        */
-      public java.lang.String getCode() {
-        java.lang.Object ref = code_;
+      public java.lang.String getCheckCode() {
+        java.lang.Object ref = checkCode_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          code_ = s;
+          checkCode_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -2166,17 +2166,17 @@ public final class CheckDictClass {
        * 唯一标识
        * </pre>
        *
-       * <code>string code = 2;</code>
-       * @return The bytes for code.
+       * <code>string check_code = 2;</code>
+       * @return The bytes for checkCode.
        */
       public com.google.protobuf.ByteString
-          getCodeBytes() {
-        java.lang.Object ref = code_;
+          getCheckCodeBytes() {
+        java.lang.Object ref = checkCode_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          code_ = b;
+          checkCode_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -2187,14 +2187,14 @@ public final class CheckDictClass {
        * 唯一标识
        * </pre>
        *
-       * <code>string code = 2;</code>
-       * @param value The code to set.
+       * <code>string check_code = 2;</code>
+       * @param value The checkCode to set.
        * @return This builder for chaining.
        */
-      public Builder setCode(
+      public Builder setCheckCode(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        code_ = value;
+        checkCode_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -2204,11 +2204,11 @@ public final class CheckDictClass {
        * 唯一标识
        * </pre>
        *
-       * <code>string code = 2;</code>
+       * <code>string check_code = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCode() {
-        code_ = getDefaultInstance().getCode();
+      public Builder clearCheckCode() {
+        checkCode_ = getDefaultInstance().getCheckCode();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -2218,15 +2218,15 @@ public final class CheckDictClass {
        * 唯一标识
        * </pre>
        *
-       * <code>string code = 2;</code>
-       * @param value The bytes for code to set.
+       * <code>string check_code = 2;</code>
+       * @param value The bytes for checkCode to set.
        * @return This builder for chaining.
        */
-      public Builder setCodeBytes(
+      public Builder setCheckCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        code_ = value;
+        checkCode_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -2396,20 +2396,20 @@ public final class CheckDictClass {
      * 方案编码
      * </pre>
      *
-     * <code>string code = 1;</code>
-     * @return The code.
+     * <code>string check_code = 1;</code>
+     * @return The checkCode.
      */
-    java.lang.String getCode();
+    java.lang.String getCheckCode();
     /**
      * <pre>
      * 方案编码
      * </pre>
      *
-     * <code>string code = 1;</code>
-     * @return The bytes for code.
+     * <code>string check_code = 1;</code>
+     * @return The bytes for checkCode.
      */
     com.google.protobuf.ByteString
-        getCodeBytes();
+        getCheckCodeBytes();
 
     /**
      * <pre>
@@ -2434,7 +2434,7 @@ public final class CheckDictClass {
       super(builder);
     }
     private CheckDictStatusRequest() {
-      code_ = "";
+      checkCode_ = "";
     }
 
     @java.lang.Override
@@ -2457,27 +2457,27 @@ public final class CheckDictClass {
               apollo.check_dict.CheckDictClass.CheckDictStatusRequest.class, apollo.check_dict.CheckDictClass.CheckDictStatusRequest.Builder.class);
     }
 
-    public static final int CODE_FIELD_NUMBER = 1;
+    public static final int CHECK_CODE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object code_ = "";
+    private volatile java.lang.Object checkCode_ = "";
     /**
      * <pre>
      * 方案编码
      * </pre>
      *
-     * <code>string code = 1;</code>
-     * @return The code.
+     * <code>string check_code = 1;</code>
+     * @return The checkCode.
      */
     @java.lang.Override
-    public java.lang.String getCode() {
-      java.lang.Object ref = code_;
+    public java.lang.String getCheckCode() {
+      java.lang.Object ref = checkCode_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        code_ = s;
+        checkCode_ = s;
         return s;
       }
     }
@@ -2486,18 +2486,18 @@ public final class CheckDictClass {
      * 方案编码
      * </pre>
      *
-     * <code>string code = 1;</code>
-     * @return The bytes for code.
+     * <code>string check_code = 1;</code>
+     * @return The bytes for checkCode.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getCodeBytes() {
-      java.lang.Object ref = code_;
+        getCheckCodeBytes() {
+      java.lang.Object ref = checkCode_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        code_ = b;
+        checkCode_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -2533,8 +2533,8 @@ public final class CheckDictClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkCode_);
       }
       if (status_ != 0L) {
         output.writeInt64(2, status_);
@@ -2548,8 +2548,8 @@ public final class CheckDictClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkCode_);
       }
       if (status_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -2570,8 +2570,8 @@ public final class CheckDictClass {
       }
       apollo.check_dict.CheckDictClass.CheckDictStatusRequest other = (apollo.check_dict.CheckDictClass.CheckDictStatusRequest) obj;
 
-      if (!getCode()
-          .equals(other.getCode())) return false;
+      if (!getCheckCode()
+          .equals(other.getCheckCode())) return false;
       if (getStatus()
           != other.getStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -2585,8 +2585,8 @@ public final class CheckDictClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + CHECK_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckCode().hashCode();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getStatus());
@@ -2721,7 +2721,7 @@ public final class CheckDictClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        code_ = "";
+        checkCode_ = "";
         status_ = 0L;
         return this;
       }
@@ -2757,7 +2757,7 @@ public final class CheckDictClass {
       private void buildPartial0(apollo.check_dict.CheckDictClass.CheckDictStatusRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.code_ = code_;
+          result.checkCode_ = checkCode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.status_ = status_;
@@ -2808,8 +2808,8 @@ public final class CheckDictClass {
 
       public Builder mergeFrom(apollo.check_dict.CheckDictClass.CheckDictStatusRequest other) {
         if (other == apollo.check_dict.CheckDictClass.CheckDictStatusRequest.getDefaultInstance()) return this;
-        if (!other.getCode().isEmpty()) {
-          code_ = other.code_;
+        if (!other.getCheckCode().isEmpty()) {
+          checkCode_ = other.checkCode_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
@@ -2843,7 +2843,7 @@ public final class CheckDictClass {
                 done = true;
                 break;
               case 10: {
-                code_ = input.readStringRequireUtf8();
+                checkCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
@@ -2869,22 +2869,22 @@ public final class CheckDictClass {
       }
       private int bitField0_;
 
-      private java.lang.Object code_ = "";
+      private java.lang.Object checkCode_ = "";
       /**
        * <pre>
        * 方案编码
        * </pre>
        *
-       * <code>string code = 1;</code>
-       * @return The code.
+       * <code>string check_code = 1;</code>
+       * @return The checkCode.
        */
-      public java.lang.String getCode() {
-        java.lang.Object ref = code_;
+      public java.lang.String getCheckCode() {
+        java.lang.Object ref = checkCode_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          code_ = s;
+          checkCode_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -2895,17 +2895,17 @@ public final class CheckDictClass {
        * 方案编码
        * </pre>
        *
-       * <code>string code = 1;</code>
-       * @return The bytes for code.
+       * <code>string check_code = 1;</code>
+       * @return The bytes for checkCode.
        */
       public com.google.protobuf.ByteString
-          getCodeBytes() {
-        java.lang.Object ref = code_;
+          getCheckCodeBytes() {
+        java.lang.Object ref = checkCode_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          code_ = b;
+          checkCode_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -2916,14 +2916,14 @@ public final class CheckDictClass {
        * 方案编码
        * </pre>
        *
-       * <code>string code = 1;</code>
-       * @param value The code to set.
+       * <code>string check_code = 1;</code>
+       * @param value The checkCode to set.
        * @return This builder for chaining.
        */
-      public Builder setCode(
+      public Builder setCheckCode(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        code_ = value;
+        checkCode_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -2933,11 +2933,11 @@ public final class CheckDictClass {
        * 方案编码
        * </pre>
        *
-       * <code>string code = 1;</code>
+       * <code>string check_code = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCode() {
-        code_ = getDefaultInstance().getCode();
+      public Builder clearCheckCode() {
+        checkCode_ = getDefaultInstance().getCheckCode();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -2947,15 +2947,15 @@ public final class CheckDictClass {
        * 方案编码
        * </pre>
        *
-       * <code>string code = 1;</code>
-       * @param value The bytes for code to set.
+       * <code>string check_code = 1;</code>
+       * @param value The bytes for checkCode to set.
        * @return This builder for chaining.
        */
-      public Builder setCodeBytes(
+      public Builder setCheckCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        code_ = value;
+        checkCode_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -4794,16 +4794,16 @@ public final class CheckDictClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string code = 1;</code>
-     * @return The code.
+     * <code>string check_code = 1;</code>
+     * @return The checkCode.
      */
-    java.lang.String getCode();
+    java.lang.String getCheckCode();
     /**
-     * <code>string code = 1;</code>
-     * @return The bytes for code.
+     * <code>string check_code = 1;</code>
+     * @return The bytes for checkCode.
      */
     com.google.protobuf.ByteString
-        getCodeBytes();
+        getCheckCodeBytes();
   }
   /**
    * Protobuf type {@code apollo.check_dict.DeleteRequest}
@@ -4818,7 +4818,7 @@ public final class CheckDictClass {
       super(builder);
     }
     private DeleteRequest() {
-      code_ = "";
+      checkCode_ = "";
     }
 
     @java.lang.Override
@@ -4841,39 +4841,39 @@ public final class CheckDictClass {
               apollo.check_dict.CheckDictClass.DeleteRequest.class, apollo.check_dict.CheckDictClass.DeleteRequest.Builder.class);
     }
 
-    public static final int CODE_FIELD_NUMBER = 1;
+    public static final int CHECK_CODE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object code_ = "";
+    private volatile java.lang.Object checkCode_ = "";
     /**
-     * <code>string code = 1;</code>
-     * @return The code.
+     * <code>string check_code = 1;</code>
+     * @return The checkCode.
      */
     @java.lang.Override
-    public java.lang.String getCode() {
-      java.lang.Object ref = code_;
+    public java.lang.String getCheckCode() {
+      java.lang.Object ref = checkCode_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        code_ = s;
+        checkCode_ = s;
         return s;
       }
     }
     /**
-     * <code>string code = 1;</code>
-     * @return The bytes for code.
+     * <code>string check_code = 1;</code>
+     * @return The bytes for checkCode.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getCodeBytes() {
-      java.lang.Object ref = code_;
+        getCheckCodeBytes() {
+      java.lang.Object ref = checkCode_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        code_ = b;
+        checkCode_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -4894,8 +4894,8 @@ public final class CheckDictClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkCode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -4906,8 +4906,8 @@ public final class CheckDictClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkCode_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -4924,8 +4924,8 @@ public final class CheckDictClass {
       }
       apollo.check_dict.CheckDictClass.DeleteRequest other = (apollo.check_dict.CheckDictClass.DeleteRequest) obj;
 
-      if (!getCode()
-          .equals(other.getCode())) return false;
+      if (!getCheckCode()
+          .equals(other.getCheckCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4937,8 +4937,8 @@ public final class CheckDictClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + CHECK_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5070,7 +5070,7 @@ public final class CheckDictClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        code_ = "";
+        checkCode_ = "";
         return this;
       }
 
@@ -5105,7 +5105,7 @@ public final class CheckDictClass {
       private void buildPartial0(apollo.check_dict.CheckDictClass.DeleteRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.code_ = code_;
+          result.checkCode_ = checkCode_;
         }
       }
 
@@ -5153,8 +5153,8 @@ public final class CheckDictClass {
 
       public Builder mergeFrom(apollo.check_dict.CheckDictClass.DeleteRequest other) {
         if (other == apollo.check_dict.CheckDictClass.DeleteRequest.getDefaultInstance()) return this;
-        if (!other.getCode().isEmpty()) {
-          code_ = other.code_;
+        if (!other.getCheckCode().isEmpty()) {
+          checkCode_ = other.checkCode_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
@@ -5185,7 +5185,7 @@ public final class CheckDictClass {
                 done = true;
                 break;
               case 10: {
-                code_ = input.readStringRequireUtf8();
+                checkCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
@@ -5206,73 +5206,73 @@ public final class CheckDictClass {
       }
       private int bitField0_;
 
-      private java.lang.Object code_ = "";
+      private java.lang.Object checkCode_ = "";
       /**
-       * <code>string code = 1;</code>
-       * @return The code.
+       * <code>string check_code = 1;</code>
+       * @return The checkCode.
        */
-      public java.lang.String getCode() {
-        java.lang.Object ref = code_;
+      public java.lang.String getCheckCode() {
+        java.lang.Object ref = checkCode_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          code_ = s;
+          checkCode_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string code = 1;</code>
-       * @return The bytes for code.
+       * <code>string check_code = 1;</code>
+       * @return The bytes for checkCode.
        */
       public com.google.protobuf.ByteString
-          getCodeBytes() {
-        java.lang.Object ref = code_;
+          getCheckCodeBytes() {
+        java.lang.Object ref = checkCode_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          code_ = b;
+          checkCode_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string code = 1;</code>
-       * @param value The code to set.
+       * <code>string check_code = 1;</code>
+       * @param value The checkCode to set.
        * @return This builder for chaining.
        */
-      public Builder setCode(
+      public Builder setCheckCode(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        code_ = value;
+        checkCode_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>string code = 1;</code>
+       * <code>string check_code = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCode() {
-        code_ = getDefaultInstance().getCode();
+      public Builder clearCheckCode() {
+        checkCode_ = getDefaultInstance().getCheckCode();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
       /**
-       * <code>string code = 1;</code>
-       * @param value The bytes for code to set.
+       * <code>string check_code = 1;</code>
+       * @param value The bytes for checkCode to set.
        * @return This builder for chaining.
        */
-      public Builder setCodeBytes(
+      public Builder setCheckCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        code_ = value;
+        checkCode_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -5382,35 +5382,36 @@ public final class CheckDictClass {
     java.lang.String[] descriptorData = {
       "\n\"apollo/check_dict/check_dict.proto\022\021ap" +
       "ollo.check_dict\032\034google/api/annotations." +
-      "proto\032\033google/protobuf/empty.proto\"w\n\tCh" +
-      "eckDict\022\014\n\004code\030\001 \001(\t\022\016\n\006enable\030\002 \001(\003\022\022\n" +
-      "\ncheck_name\030\003 \001(\t\022\016\n\006remark\030\004 \001(\t\022\020\n\010ope" +
-      "rator\030\005 \001(\t\022\026\n\016operation_time\030\006 \001(\t\"J\n\026C" +
-      "heckDictUpdateRequest\022\022\n\ncheck_name\030\001 \001(" +
-      "\t\022\014\n\004code\030\002 \001(\t\022\016\n\006remark\030\003 \001(\t\"6\n\026Check" +
-      "DictStatusRequest\022\014\n\004code\030\001 \001(\t\022\016\n\006statu" +
-      "s\030\002 \001(\003\"Y\n\020CheckDictRequest\022\014\n\004page\030\001 \001(" +
-      "\003\022\021\n\tpage_size\030\002 \001(\003\022\022\n\ncheck_name\030\003 \001(\t" +
-      "\022\020\n\010operator\030\004 \001(\t\"S\n\025CheckDictListRespo" +
-      "nse\022\r\n\005total\030\001 \001(\003\022+\n\005items\030\002 \003(\0132\034.apol" +
-      "lo.check_dict.CheckDict\"\035\n\rDeleteRequest" +
-      "\022\014\n\004code\030\001 \001(\t2\242\004\n\020CheckDictService\022m\n\004L" +
-      "ist\022#.apollo.check_dict.CheckDictRequest" +
-      "\032(.apollo.check_dict.CheckDictListRespon" +
-      "se\"\026\202\323\344\223\002\020\022\016/v1/check_dict\022s\n\014ChangeStat" +
-      "us\022).apollo.check_dict.CheckDictStatusRe" +
-      "quest\032\026.google.protobuf.Empty\" \202\323\344\223\002\032\032\025/" +
-      "v1/check_dict/{code}:\001*\022_\n\006Create\022\034.apol" +
-      "lo.check_dict.CheckDict\032\034.apollo.check_d" +
-      "ict.CheckDict\"\031\202\323\344\223\002\023\"\016/v1/check_dict:\001*" +
-      "\022f\n\006Update\022).apollo.check_dict.CheckDict" +
-      "UpdateRequest\032\026.google.protobuf.Empty\"\031\202" +
-      "\323\344\223\002\023\032\016/v1/check_dict:\001*\022a\n\006Delete\022 .apo" +
-      "llo.check_dict.DeleteRequest\032\026.google.pr" +
-      "otobuf.Empty\"\035\202\323\344\223\002\027*\025/v1/check_dict/{co" +
-      "de}BX\n\021apollo.check_dictB\016CheckDictClass" +
-      "Z3gitlab.yzygs.com/physician/idl/go/apol" +
-      "lo/check_dictb\006proto3"
+      "proto\032\033google/protobuf/empty.proto\"}\n\tCh" +
+      "eckDict\022\022\n\ncheck_code\030\001 \001(\t\022\016\n\006enable\030\002 " +
+      "\001(\003\022\022\n\ncheck_name\030\003 \001(\t\022\016\n\006remark\030\004 \001(\t\022" +
+      "\020\n\010operator\030\005 \001(\t\022\026\n\016operation_time\030\006 \001(" +
+      "\t\"P\n\026CheckDictUpdateRequest\022\022\n\ncheck_nam" +
+      "e\030\001 \001(\t\022\022\n\ncheck_code\030\002 \001(\t\022\016\n\006remark\030\003 " +
+      "\001(\t\"<\n\026CheckDictStatusRequest\022\022\n\ncheck_c" +
+      "ode\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\"Y\n\020CheckDictRe" +
+      "quest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\022" +
+      "\n\ncheck_name\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t\"S\n\025" +
+      "CheckDictListResponse\022\r\n\005total\030\001 \001(\003\022+\n\005" +
+      "items\030\002 \003(\0132\034.apollo.check_dict.CheckDic" +
+      "t\"#\n\rDeleteRequest\022\022\n\ncheck_code\030\001 \001(\t2\256" +
+      "\004\n\020CheckDictService\022m\n\004List\022#.apollo.che" +
+      "ck_dict.CheckDictRequest\032(.apollo.check_" +
+      "dict.CheckDictListResponse\"\026\202\323\344\223\002\020\022\016/v1/" +
+      "check_dict\022y\n\014ChangeStatus\022).apollo.chec" +
+      "k_dict.CheckDictStatusRequest\032\026.google.p" +
+      "rotobuf.Empty\"&\202\323\344\223\002 \032\033/v1/check_dict/{c" +
+      "heck_code}:\001*\022_\n\006Create\022\034.apollo.check_d" +
+      "ict.CheckDict\032\034.apollo.check_dict.CheckD" +
+      "ict\"\031\202\323\344\223\002\023\"\016/v1/check_dict:\001*\022f\n\006Update" +
+      "\022).apollo.check_dict.CheckDictUpdateRequ" +
+      "est\032\026.google.protobuf.Empty\"\031\202\323\344\223\002\023\032\016/v1" +
+      "/check_dict:\001*\022g\n\006Delete\022 .apollo.check_" +
+      "dict.DeleteRequest\032\026.google.protobuf.Emp" +
+      "ty\"#\202\323\344\223\002\035*\033/v1/check_dict/{check_code}B" +
+      "X\n\021apollo.check_dictB\016CheckDictClassZ3gi" +
+      "tlab.yzygs.com/physician/idl/go/apollo/c" +
+      "heck_dictb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -5423,19 +5424,19 @@ public final class CheckDictClass {
     internal_static_apollo_check_dict_CheckDict_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_check_dict_CheckDict_descriptor,
-        new java.lang.String[] { "Code", "Enable", "CheckName", "Remark", "Operator", "OperationTime", });
+        new java.lang.String[] { "CheckCode", "Enable", "CheckName", "Remark", "Operator", "OperationTime", });
     internal_static_apollo_check_dict_CheckDictUpdateRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_check_dict_CheckDictUpdateRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_check_dict_CheckDictUpdateRequest_descriptor,
-        new java.lang.String[] { "CheckName", "Code", "Remark", });
+        new java.lang.String[] { "CheckName", "CheckCode", "Remark", });
     internal_static_apollo_check_dict_CheckDictStatusRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_check_dict_CheckDictStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_check_dict_CheckDictStatusRequest_descriptor,
-        new java.lang.String[] { "Code", "Status", });
+        new java.lang.String[] { "CheckCode", "Status", });
     internal_static_apollo_check_dict_CheckDictRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_check_dict_CheckDictRequest_fieldAccessorTable = new
@@ -5453,7 +5454,7 @@ public final class CheckDictClass {
     internal_static_apollo_check_dict_DeleteRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_check_dict_DeleteRequest_descriptor,
-        new java.lang.String[] { "Code", });
+        new java.lang.String[] { "CheckCode", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
