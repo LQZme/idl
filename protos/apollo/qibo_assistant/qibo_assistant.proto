@@ -52,6 +52,7 @@ message Question {
   string create_time = 8; //创建时间
   string role = 3;      //消息类型 user 问 ai答
   string content = 9;      //返回内容
+  int64 unix_nano = 10; //排序时间
 }
 
 

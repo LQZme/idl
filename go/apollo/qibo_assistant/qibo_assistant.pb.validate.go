@@ -439,6 +439,8 @@ func (m *Question) validate(all bool) error {
 
 	// no validation rules for Content
 
+	// no validation rules for UnixNano
+
 	if len(errors) > 0 {
 		return QuestionMultiError(errors)
 	}

@@ -86,14 +86,14 @@ func request_CheckDictService_ChangeStatus_0(ctx context.Context, marshaler runt
 		_   = err
 	)
 
-	val, ok = pathParams["code"]
+	val, ok = pathParams["check_code"]
 	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "code")
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "check_code")
 	}
 
-	protoReq.Code, err = runtime.String(val)
+	protoReq.CheckCode, err = runtime.String(val)
 	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "code", err)
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "check_code", err)
 	}
 
 	msg, err := client.ChangeStatus(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
@@ -120,14 +120,14 @@ func local_request_CheckDictService_ChangeStatus_0(ctx context.Context, marshale
 		_   = err
 	)
 
-	val, ok = pathParams["code"]
+	val, ok = pathParams["check_code"]
 	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "code")
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "check_code")
 	}
 
-	protoReq.Code, err = runtime.String(val)
+	protoReq.CheckCode, err = runtime.String(val)
 	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "code", err)
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "check_code", err)
 	}
 
 	msg, err := server.ChangeStatus(ctx, &protoReq)
@@ -214,14 +214,14 @@ func request_CheckDictService_Delete_0(ctx context.Context, marshaler runtime.Ma
 		_   = err
 	)
 
-	val, ok = pathParams["code"]
+	val, ok = pathParams["check_code"]
 	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "code")
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "check_code")
 	}
 
-	protoReq.Code, err = runtime.String(val)
+	protoReq.CheckCode, err = runtime.String(val)
 	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "code", err)
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "check_code", err)
 	}
 
 	msg, err := client.Delete(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
@@ -240,14 +240,14 @@ func local_request_CheckDictService_Delete_0(ctx context.Context, marshaler runt
 		_   = err
 	)
 
-	val, ok = pathParams["code"]
+	val, ok = pathParams["check_code"]
 	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "code")
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "check_code")
 	}
 
-	protoReq.Code, err = runtime.String(val)
+	protoReq.CheckCode, err = runtime.String(val)
 	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "code", err)
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "check_code", err)
 	}
 
 	msg, err := server.Delete(ctx, &protoReq)
@@ -294,7 +294,7 @@ func RegisterCheckDictServiceHandlerServer(ctx context.Context, mux *runtime.Ser
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.check_dict.CheckDictService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/check_dict/{code}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.check_dict.CheckDictService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/check_dict/{check_code}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -369,7 +369,7 @@ func RegisterCheckDictServiceHandlerServer(ctx context.Context, mux *runtime.Ser
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.check_dict.CheckDictService/Delete", runtime.WithHTTPPathPattern("/v1/check_dict/{code}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.check_dict.CheckDictService/Delete", runtime.WithHTTPPathPattern("/v1/check_dict/{check_code}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -455,7 +455,7 @@ func RegisterCheckDictServiceHandlerClient(ctx context.Context, mux *runtime.Ser
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.check_dict.CheckDictService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/check_dict/{code}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.check_dict.CheckDictService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/check_dict/{check_code}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -521,7 +521,7 @@ func RegisterCheckDictServiceHandlerClient(ctx context.Context, mux *runtime.Ser
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.check_dict.CheckDictService/Delete", runtime.WithHTTPPathPattern("/v1/check_dict/{code}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.check_dict.CheckDictService/Delete", runtime.WithHTTPPathPattern("/v1/check_dict/{check_code}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -543,13 +543,13 @@ func RegisterCheckDictServiceHandlerClient(ctx context.Context, mux *runtime.Ser
 var (
 	pattern_CheckDictService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "check_dict"}, ""))
 
-	pattern_CheckDictService_ChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "check_dict", "code"}, ""))
+	pattern_CheckDictService_ChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "check_dict", "check_code"}, ""))
 
 	pattern_CheckDictService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "check_dict"}, ""))
 
 	pattern_CheckDictService_Update_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "check_dict"}, ""))
 
-	pattern_CheckDictService_Delete_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "check_dict", "code"}, ""))
+	pattern_CheckDictService_Delete_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "check_dict", "check_code"}, ""))
 )
 
 var (

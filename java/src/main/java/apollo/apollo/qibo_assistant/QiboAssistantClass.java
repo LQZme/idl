@@ -4053,6 +4053,16 @@ public final class QiboAssistantClass {
      */
     com.google.protobuf.ByteString
         getContentBytes();
+
+    /**
+     * <pre>
+     *排序时间
+     * </pre>
+     *
+     * <code>int64 unix_nano = 10;</code>
+     * @return The unixNano.
+     */
+    long getUnixNano();
   }
   /**
    * Protobuf type {@code apollo.qibo_assistant.Question}
@@ -4521,6 +4531,21 @@ public final class QiboAssistantClass {
       }
     }
 
+    public static final int UNIX_NANO_FIELD_NUMBER = 10;
+    private long unixNano_ = 0L;
+    /**
+     * <pre>
+     *排序时间
+     * </pre>
+     *
+     * <code>int64 unix_nano = 10;</code>
+     * @return The unixNano.
+     */
+    @java.lang.Override
+    public long getUnixNano() {
+      return unixNano_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -4562,6 +4587,9 @@ public final class QiboAssistantClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(content_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, content_);
       }
+      if (unixNano_ != 0L) {
+        output.writeInt64(10, unixNano_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -4598,6 +4626,10 @@ public final class QiboAssistantClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(content_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, content_);
       }
+      if (unixNano_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(10, unixNano_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -4631,6 +4663,8 @@ public final class QiboAssistantClass {
           .equals(other.getRole())) return false;
       if (!getContent()
           .equals(other.getContent())) return false;
+      if (getUnixNano()
+          != other.getUnixNano()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4660,6 +4694,9 @@ public final class QiboAssistantClass {
       hash = (53 * hash) + getRole().hashCode();
       hash = (37 * hash) + CONTENT_FIELD_NUMBER;
       hash = (53 * hash) + getContent().hashCode();
+      hash = (37 * hash) + UNIX_NANO_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getUnixNano());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4800,6 +4837,7 @@ public final class QiboAssistantClass {
         createTime_ = "";
         role_ = "";
         content_ = "";
+        unixNano_ = 0L;
         return this;
       }
 
@@ -4859,6 +4897,9 @@ public final class QiboAssistantClass {
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.content_ = content_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.unixNano_ = unixNano_;
         }
       }
 
@@ -4951,6 +4992,9 @@ public final class QiboAssistantClass {
           bitField0_ |= 0x00000100;
           onChanged();
         }
+        if (other.getUnixNano() != 0L) {
+          setUnixNano(other.getUnixNano());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5022,6 +5066,11 @@ public final class QiboAssistantClass {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
+              case 80: {
+                unixNano_ = input.readInt64();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5866,6 +5915,50 @@ public final class QiboAssistantClass {
         onChanged();
         return this;
       }
+
+      private long unixNano_ ;
+      /**
+       * <pre>
+       *排序时间
+       * </pre>
+       *
+       * <code>int64 unix_nano = 10;</code>
+       * @return The unixNano.
+       */
+      @java.lang.Override
+      public long getUnixNano() {
+        return unixNano_;
+      }
+      /**
+       * <pre>
+       *排序时间
+       * </pre>
+       *
+       * <code>int64 unix_nano = 10;</code>
+       * @param value The unixNano to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUnixNano(long value) {
+
+        unixNano_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *排序时间
+       * </pre>
+       *
+       * <code>int64 unix_nano = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUnixNano() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        unixNano_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -5970,18 +6063,19 @@ public final class QiboAssistantClass {
       "\216\001\n\rAssistantItem\022\017\n\007content\030\001 \001(\t\022\016\n\006do" +
       "ctor\030\002 \001(\t\022\022\n\npatient_id\030\003 \001(\t\022\023\n\013create" +
       "_time\030\004 \001(\t\022\014\n\004role\030\005 \001(\t\022\016\n\006status\030\006 \001(" +
-      "\003\022\025\n\rquote_content\030\007 \001(\t\"\265\001\n\010Question\022\025\n" +
+      "\003\022\025\n\rquote_content\030\007 \001(\t\"\310\001\n\010Question\022\025\n" +
       "\rquestion_type\030\001 \001(\t\022\022\n\nsession_id\030\002 \001(\t" +
       "\022\016\n\006doctor\030\004 \001(\t\022\022\n\npatient_id\030\005 \001(\t\022\022\n\n" +
       "message_id\030\006 \001(\t\022\022\n\nmodel_type\030\007 \001(\t\022\023\n\013" +
       "create_time\030\010 \001(\t\022\014\n\004role\030\003 \001(\t\022\017\n\007conte" +
-      "nt\030\t \001(\t2\217\001\n\024QiboAssistantService\022w\n\010Que" +
-      "stion\022#.apollo.qibo_assistant.QuestionIn" +
-      "fo\032#.apollo.qibo_assistant.AssistantLog\"" +
-      "!\202\323\344\223\002\033\"\026/v1/assistant/question:\001*Bd\n\025ap" +
-      "ollo.qibo_assistantB\022QiboAssistantClassZ" +
-      "7gitlab.yzygs.com/physician/idl/go/apoll" +
-      "o/qibo_assistantb\006proto3"
+      "nt\030\t \001(\t\022\021\n\tunix_nano\030\n \001(\0032\217\001\n\024QiboAssi" +
+      "stantService\022w\n\010Question\022#.apollo.qibo_a" +
+      "ssistant.QuestionInfo\032#.apollo.qibo_assi" +
+      "stant.AssistantLog\"!\202\323\344\223\002\033\"\026/v1/assistan" +
+      "t/question:\001*Bd\n\025apollo.qibo_assistantB\022" +
+      "QiboAssistantClassZ7gitlab.yzygs.com/phy" +
+      "sician/idl/go/apollo/qibo_assistantb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6011,7 +6105,7 @@ public final class QiboAssistantClass {
     internal_static_apollo_qibo_assistant_Question_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_assistant_Question_descriptor,
-        new java.lang.String[] { "QuestionType", "SessionId", "Doctor", "PatientId", "MessageId", "ModelType", "CreateTime", "Role", "Content", });
+        new java.lang.String[] { "QuestionType", "SessionId", "Doctor", "PatientId", "MessageId", "ModelType", "CreateTime", "Role", "Content", "UnixNano", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

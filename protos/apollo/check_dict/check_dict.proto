@@ -18,7 +18,7 @@ service CheckDictService {
   // 启用、停用
   rpc ChangeStatus(CheckDictStatusRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
-      put: "/v1/check_dict/{code}"
+      put: "/v1/check_dict/{check_code}"
       body: "*"
     };
   };
@@ -39,28 +39,29 @@ service CheckDictService {
   // 删除
   rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      delete: "/v1/check_dict/{code}"
+      delete: "/v1/check_dict/{check_code}"
     };
   };
 }
 
 message CheckDict {
-  string  code = 1;             //唯一标识
+  string  check_code = 1;       //唯一标识
   int64   enable = 2;           // 状态 1开启 -1停用
   string  check_name = 3;       // 检查名称
   string  remark = 4;           //备注
   string  operator = 5;         //创建人
   string  operation_time = 6;   //创建时间
+  int64   delete = 7;           //是否删除0正常1删除
 }
 
 message CheckDictUpdateRequest {
   string  check_name = 1;       // 检查名称
-  string  code = 2;             // 唯一标识
+  string  check_code = 2;             // 唯一标识
   string  remark = 3;           //备注
 }
 
 message CheckDictStatusRequest {
-  string  code = 1; // 方案编码
+  string  check_code = 1; // 方案编码
   int64   status = 2; // 状态 1启用 -1停用
 }
 
@@ -77,7 +78,7 @@ message CheckDictListResponse {
 }
 
 message DeleteRequest {
-  string code = 1;
+  string check_code = 1;
 }
 
 

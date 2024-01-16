@@ -1378,6 +1378,84 @@
 				]
 			}
 		},
+		"/v1/check_dict/{check_code}": {
+			"delete": {
+				"operationId": "CheckDictService_Delete",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "check_code",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除",
+				"tags": [
+					"CheckDictService"
+				]
+			},
+			"put": {
+				"operationId": "CheckDictService_ChangeStatus",
+				"parameters": [
+					{
+						"description": "方案编码",
+						"in": "path",
+						"name": "check_code",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"status": {
+									"format": "int64",
+									"title": "状态 1启用 -1停用",
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "启用、停用",
+				"tags": [
+					"CheckDictService"
+				]
+			}
+		},
 		"/v1/check_dict/{code}": {
 			"delete": {
 				"operationId": "CheckDictService_Delete",
