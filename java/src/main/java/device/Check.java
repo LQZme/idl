@@ -25402,6 +25402,44 @@ public final class Check {
      */
     com.google.protobuf.ByteString
         getVisitNoBytes();
+
+    /**
+     * <pre>
+     * 检查类别 1.红外检查 2.舌面检查
+     * </pre>
+     *
+     * <code>optional int32 checkType = 4;</code>
+     * @return Whether the checkType field is set.
+     */
+    boolean hasCheckType();
+    /**
+     * <pre>
+     * 检查类别 1.红外检查 2.舌面检查
+     * </pre>
+     *
+     * <code>optional int32 checkType = 4;</code>
+     * @return The checkType.
+     */
+    int getCheckType();
+
+    /**
+     * <pre>
+     * 检查项目 2舌面检查  5 全身检查 6 头面检查
+     * </pre>
+     *
+     * <code>optional int32 project = 5;</code>
+     * @return Whether the project field is set.
+     */
+    boolean hasProject();
+    /**
+     * <pre>
+     * 检查项目 2舌面检查  5 全身检查 6 头面检查
+     * </pre>
+     *
+     * <code>optional int32 project = 5;</code>
+     * @return The project.
+     */
+    int getProject();
   }
   /**
    * <pre>
@@ -25623,6 +25661,60 @@ public final class Check {
       }
     }
 
+    public static final int CHECKTYPE_FIELD_NUMBER = 4;
+    private int checkType_ = 0;
+    /**
+     * <pre>
+     * 检查类别 1.红外检查 2.舌面检查
+     * </pre>
+     *
+     * <code>optional int32 checkType = 4;</code>
+     * @return Whether the checkType field is set.
+     */
+    @java.lang.Override
+    public boolean hasCheckType() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <pre>
+     * 检查类别 1.红外检查 2.舌面检查
+     * </pre>
+     *
+     * <code>optional int32 checkType = 4;</code>
+     * @return The checkType.
+     */
+    @java.lang.Override
+    public int getCheckType() {
+      return checkType_;
+    }
+
+    public static final int PROJECT_FIELD_NUMBER = 5;
+    private int project_ = 0;
+    /**
+     * <pre>
+     * 检查项目 2舌面检查  5 全身检查 6 头面检查
+     * </pre>
+     *
+     * <code>optional int32 project = 5;</code>
+     * @return Whether the project field is set.
+     */
+    @java.lang.Override
+    public boolean hasProject() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <pre>
+     * 检查项目 2舌面检查  5 全身检查 6 头面检查
+     * </pre>
+     *
+     * <code>optional int32 project = 5;</code>
+     * @return The project.
+     */
+    @java.lang.Override
+    public int getProject() {
+      return project_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -25646,6 +25738,12 @@ public final class Check {
       if (((bitField0_ & 0x00000004) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, visitNo_);
       }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        output.writeInt32(4, checkType_);
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        output.writeInt32(5, project_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -25663,6 +25761,14 @@ public final class Check {
       }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, visitNo_);
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(4, checkType_);
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(5, project_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -25694,6 +25800,16 @@ public final class Check {
         if (!getVisitNo()
             .equals(other.getVisitNo())) return false;
       }
+      if (hasCheckType() != other.hasCheckType()) return false;
+      if (hasCheckType()) {
+        if (getCheckType()
+            != other.getCheckType()) return false;
+      }
+      if (hasProject() != other.hasProject()) return false;
+      if (hasProject()) {
+        if (getProject()
+            != other.getProject()) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -25716,6 +25832,14 @@ public final class Check {
       if (hasVisitNo()) {
         hash = (37 * hash) + VISITNO_FIELD_NUMBER;
         hash = (53 * hash) + getVisitNo().hashCode();
+      }
+      if (hasCheckType()) {
+        hash = (37 * hash) + CHECKTYPE_FIELD_NUMBER;
+        hash = (53 * hash) + getCheckType();
+      }
+      if (hasProject()) {
+        hash = (37 * hash) + PROJECT_FIELD_NUMBER;
+        hash = (53 * hash) + getProject();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -25855,6 +25979,8 @@ public final class Check {
         patientId_ = "";
         clinicCode_ = "";
         visitNo_ = "";
+        checkType_ = 0;
+        project_ = 0;
         return this;
       }
 
@@ -25900,6 +26026,14 @@ public final class Check {
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.visitNo_ = visitNo_;
           to_bitField0_ |= 0x00000004;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.checkType_ = checkType_;
+          to_bitField0_ |= 0x00000008;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.project_ = project_;
+          to_bitField0_ |= 0x00000010;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -25963,6 +26097,12 @@ public final class Check {
           bitField0_ |= 0x00000004;
           onChanged();
         }
+        if (other.hasCheckType()) {
+          setCheckType(other.getCheckType());
+        }
+        if (other.hasProject()) {
+          setProject(other.getProject());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -26004,6 +26144,16 @@ public final class Check {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 32: {
+                checkType_ = input.readInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 40: {
+                project_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -26326,6 +26476,118 @@ public final class Check {
         checkByteStringIsUtf8(value);
         visitNo_ = value;
         bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private int checkType_ ;
+      /**
+       * <pre>
+       * 检查类别 1.红外检查 2.舌面检查
+       * </pre>
+       *
+       * <code>optional int32 checkType = 4;</code>
+       * @return Whether the checkType field is set.
+       */
+      @java.lang.Override
+      public boolean hasCheckType() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * 检查类别 1.红外检查 2.舌面检查
+       * </pre>
+       *
+       * <code>optional int32 checkType = 4;</code>
+       * @return The checkType.
+       */
+      @java.lang.Override
+      public int getCheckType() {
+        return checkType_;
+      }
+      /**
+       * <pre>
+       * 检查类别 1.红外检查 2.舌面检查
+       * </pre>
+       *
+       * <code>optional int32 checkType = 4;</code>
+       * @param value The checkType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckType(int value) {
+
+        checkType_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查类别 1.红外检查 2.舌面检查
+       * </pre>
+       *
+       * <code>optional int32 checkType = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckType() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        checkType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int project_ ;
+      /**
+       * <pre>
+       * 检查项目 2舌面检查  5 全身检查 6 头面检查
+       * </pre>
+       *
+       * <code>optional int32 project = 5;</code>
+       * @return Whether the project field is set.
+       */
+      @java.lang.Override
+      public boolean hasProject() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       * 检查项目 2舌面检查  5 全身检查 6 头面检查
+       * </pre>
+       *
+       * <code>optional int32 project = 5;</code>
+       * @return The project.
+       */
+      @java.lang.Override
+      public int getProject() {
+        return project_;
+      }
+      /**
+       * <pre>
+       * 检查项目 2舌面检查  5 全身检查 6 头面检查
+       * </pre>
+       *
+       * <code>optional int32 project = 5;</code>
+       * @param value The project to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProject(int value) {
+
+        project_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查项目 2舌面检查  5 全身检查 6 头面检查
+       * </pre>
+       *
+       * <code>optional int32 project = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearProject() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        project_ = 0;
         onChanged();
         return this;
       }
@@ -27072,40 +27334,42 @@ public final class Check {
       "\001(\t\022\017\n\007project\030\003 \001(\003\022\023\n\013projectName\030\004 \001(" +
       "\t\022\021\n\taliasCode\030\005 \001(\t\022\021\n\taliasName\030\006 \001(\t\"" +
       "<\n\024CheckIdStatusRequest\022\017\n\007checkId\030\001 \001(\t" +
-      "\022\023\n\013checkStatus\030\002 \001(\003\"\202\001\n\020CheckLastReque" +
+      "\022\023\n\013checkStatus\030\002 \001(\003\"\312\001\n\020CheckLastReque" +
       "st\022\026\n\tpatientId\030\001 \001(\tH\000\210\001\001\022\027\n\nclinicCode" +
-      "\030\002 \001(\tH\001\210\001\001\022\024\n\007visitNo\030\003 \001(\tH\002\210\001\001B\014\n\n_pa" +
-      "tientIdB\r\n\013_clinicCodeB\n\n\010_visitNo\"%\n\025Ch" +
-      "eckIdStatusResponse\022\014\n\004flag\030\001 \001(\0102\266\010\n\014Ch" +
-      "eckService\022u\n\016UploadInfrared\022\033.device.In" +
-      "fraredDataRequest\032\032.device.InfraredVoRes" +
-      "ponse\"*\202\323\344\223\002$\"\037/infrared-check/infrared/" +
-      "upload:\001*\022\214\001\n\024QueryClinicCheckList\022\".dev" +
-      "ice.ClinicCheckQueryDtoRequest\032#.device." +
-      "CheckInfoListVoPageResponse\"+\202\323\344\223\002%\" /in" +
-      "frared-check/clinicCheck/list:\001*\022\214\001\n\024Que" +
-      "ryDeviceCheckList\022\".device.DeviceCheckQu" +
-      "eryDtoRequest\032#.device.CheckInfoListVoPa" +
-      "geResponse\"+\202\323\344\223\002%\" /infrared-check/devi" +
-      "ceCheck/list:\001*\022\200\001\n\027CreateClinicCheckRec" +
-      "ord\022\023.device.CheckRecord\032\033.device.Create" +
-      "CheckResponse\"3\202\323\344\223\002-\"(/infrared-check/c" +
-      "linicCheck/createRecord:\001*\022\220\001\n\027CreateDev" +
-      "iceCheckRecord\022).device.CreateCheckRecor" +
-      "dInsertDtoRequest\032\025.device.CheckRecordVo" +
-      "\"3\202\323\344\223\002-\"(/infrared-check/deviceCheck/cr" +
-      "eateRecord:\001*\022\177\n\023GetDeviceCheckAlias\022\027.d" +
-      "evice.DeviceSnRequest\032\034.device.CheckAlia" +
-      "sVoResponse\"1\202\323\344\223\002+\022)/infrared-check/dev" +
-      "iceCheck/getCheckAlias\022\206\001\n\025UpdateStatusB" +
-      "yCheckId\022\034.device.CheckIdStatusRequest\032\035" +
-      ".device.CheckIdStatusResponse\"0\202\323\344\223\002*\"%/" +
-      "infrared-check/updateStatusByCheckId:\001*\022" +
-      "q\n\014GetLastCheck\022\030.device.CheckLastReques" +
-      "t\032\025.device.CheckRecordVo\"0\202\323\344\223\002*\022(/infra" +
-      "red-check/clinicCheck/getLastCheckB9\n\006de" +
-      "viceB\005CheckZ(gitlab.yzygs.com/physician/" +
-      "idl/go/deviceb\006proto3"
+      "\030\002 \001(\tH\001\210\001\001\022\024\n\007visitNo\030\003 \001(\tH\002\210\001\001\022\026\n\tche" +
+      "ckType\030\004 \001(\005H\003\210\001\001\022\024\n\007project\030\005 \001(\005H\004\210\001\001B" +
+      "\014\n\n_patientIdB\r\n\013_clinicCodeB\n\n\010_visitNo" +
+      "B\014\n\n_checkTypeB\n\n\010_project\"%\n\025CheckIdSta" +
+      "tusResponse\022\014\n\004flag\030\001 \001(\0102\266\010\n\014CheckServi" +
+      "ce\022u\n\016UploadInfrared\022\033.device.InfraredDa" +
+      "taRequest\032\032.device.InfraredVoResponse\"*\202" +
+      "\323\344\223\002$\"\037/infrared-check/infrared/upload:\001" +
+      "*\022\214\001\n\024QueryClinicCheckList\022\".device.Clin" +
+      "icCheckQueryDtoRequest\032#.device.CheckInf" +
+      "oListVoPageResponse\"+\202\323\344\223\002%\" /infrared-c" +
+      "heck/clinicCheck/list:\001*\022\214\001\n\024QueryDevice" +
+      "CheckList\022\".device.DeviceCheckQueryDtoRe" +
+      "quest\032#.device.CheckInfoListVoPageRespon" +
+      "se\"+\202\323\344\223\002%\" /infrared-check/deviceCheck/" +
+      "list:\001*\022\200\001\n\027CreateClinicCheckRecord\022\023.de" +
+      "vice.CheckRecord\032\033.device.CreateCheckRes" +
+      "ponse\"3\202\323\344\223\002-\"(/infrared-check/clinicChe" +
+      "ck/createRecord:\001*\022\220\001\n\027CreateDeviceCheck" +
+      "Record\022).device.CreateCheckRecordInsertD" +
+      "toRequest\032\025.device.CheckRecordVo\"3\202\323\344\223\002-" +
+      "\"(/infrared-check/deviceCheck/createReco" +
+      "rd:\001*\022\177\n\023GetDeviceCheckAlias\022\027.device.De" +
+      "viceSnRequest\032\034.device.CheckAliasVoRespo" +
+      "nse\"1\202\323\344\223\002+\022)/infrared-check/deviceCheck" +
+      "/getCheckAlias\022\206\001\n\025UpdateStatusByCheckId" +
+      "\022\034.device.CheckIdStatusRequest\032\035.device." +
+      "CheckIdStatusResponse\"0\202\323\344\223\002*\"%/infrared" +
+      "-check/updateStatusByCheckId:\001*\022q\n\014GetLa" +
+      "stCheck\022\030.device.CheckLastRequest\032\025.devi" +
+      "ce.CheckRecordVo\"0\202\323\344\223\002*\022(/infrared-chec" +
+      "k/clinicCheck/getLastCheckB9\n\006deviceB\005Ch" +
+      "eckZ(gitlab.yzygs.com/physician/idl/go/d" +
+      "eviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -27201,7 +27465,7 @@ public final class Check {
     internal_static_device_CheckLastRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CheckLastRequest_descriptor,
-        new java.lang.String[] { "PatientId", "ClinicCode", "VisitNo", "PatientId", "ClinicCode", "VisitNo", });
+        new java.lang.String[] { "PatientId", "ClinicCode", "VisitNo", "CheckType", "Project", "PatientId", "ClinicCode", "VisitNo", "CheckType", "Project", });
     internal_static_device_CheckIdStatusResponse_descriptor =
       getDescriptor().getMessageTypes().get(15);
     internal_static_device_CheckIdStatusResponse_fieldAccessorTable = new
