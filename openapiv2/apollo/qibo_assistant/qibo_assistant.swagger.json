@@ -88,11 +88,6 @@
         "quote_content": {
           "type": "string",
           "title": "引用内容"
-        },
-        "unix_nano": {
-          "type": "string",
-          "format": "int64",
-          "title": "排序时间"
         }
       }
     },
