@@ -40,6 +40,7 @@ message AssistantItem {
   string role = 5;
   int64 status = 6; // 状态，1进行中 -1停止
   string quote_content = 7; //引用内容
+  int64 unix_nano = 8; //排序时间
 }
 
 message Question {
