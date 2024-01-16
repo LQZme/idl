@@ -1361,7 +1361,8 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/check_dictCheckDict"
+							"properties": {},
+							"type": "object"
 						}
 					},
 					"default": {
@@ -1378,6 +1379,36 @@
 			}
 		},
 		"/v1/check_dict/{code}": {
+			"delete": {
+				"operationId": "CheckDictService_Delete",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "code",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除",
+				"tags": [
+					"CheckDictService"
+				]
+			},
 			"put": {
 				"operationId": "CheckDictService_ChangeStatus",
 				"parameters": [
@@ -1420,39 +1451,6 @@
 					}
 				},
 				"summary": "启用、停用",
-				"tags": [
-					"CheckDictService"
-				]
-			}
-		},
-		"/v1/check_dict/{id}": {
-			"delete": {
-				"operationId": "CheckDictService_Delete",
-				"parameters": [
-					{
-						"format": "int64",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "删除",
 				"tags": [
 					"CheckDictService"
 				]
@@ -7799,9 +7797,9 @@
 				"operationId": "ConfigSwitchService_ListSwitchConfig",
 				"parameters": [
 					{
-						"description": "用户id",
+						"description": "用户名",
 						"in": "query",
-						"name": "userid",
+						"name": "username",
 						"required": false,
 						"type": "string"
 					},
@@ -7941,6 +7939,14 @@
 						"format": "int64",
 						"in": "query",
 						"name": "status",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "1配置项列表 2个人配置列表 3全局配置列表",
+						"format": "int64",
+						"in": "query",
+						"name": "source",
 						"required": false,
 						"type": "string"
 					}
@@ -9164,6 +9170,10 @@
 					"title": "检查名称",
 					"type": "string"
 				},
+				"code": {
+					"title": "唯一标识",
+					"type": "string"
+				},
 				"remark": {
 					"title": "备注",
 					"type": "string"
@@ -9230,6 +9240,11 @@
 					"title": "操作人",
 					"type": "string"
 				},
+				"scope": {
+					"format": "int64",
+					"title": "范围，1全局 2个人",
+					"type": "string"
+				},
 				"status": {
 					"format": "int64",
 					"title": "状态 1开启 -1停用",
@@ -9243,8 +9258,8 @@
 					"title": "开关名称",
 					"type": "string"
 				},
-				"userid": {
-					"title": "用户id",
+				"username": {
+					"title": "用户名",
 					"type": "string"
 				}
 			},
@@ -9276,6 +9291,11 @@
 				},
 				"operator": {
 					"title": "操作人",
+					"type": "string"
+				},
+				"user_allowed": {
+					"format": "int64",
+					"title": "是否允许用户配置，1是 -1否",
 					"type": "string"
 				}
 			},
