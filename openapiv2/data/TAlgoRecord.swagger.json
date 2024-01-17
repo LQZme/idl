@@ -166,6 +166,7 @@
       "properties": {
         "algo_id": {
           "type": "string",
+          "format": "int64",
           "title": "算法id"
         },
         "checkId": {

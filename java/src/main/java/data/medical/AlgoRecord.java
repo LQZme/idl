@@ -3023,20 +3023,10 @@ public final class AlgoRecord {
      * 算法id
      * </pre>
      *
-     * <code>string algo_id = 1;</code>
+     * <code>int64 algo_id = 1;</code>
      * @return The algoId.
      */
-    java.lang.String getAlgoId();
-    /**
-     * <pre>
-     * 算法id
-     * </pre>
-     *
-     * <code>string algo_id = 1;</code>
-     * @return The bytes for algoId.
-     */
-    com.google.protobuf.ByteString
-        getAlgoIdBytes();
+    long getAlgoId();
 
     /**
      * <pre>
@@ -3131,7 +3121,6 @@ public final class AlgoRecord {
       super(builder);
     }
     private CreateTAlgoRecordRequest() {
-      algoId_ = "";
       checkId_ = "";
       originParam_ = "";
       requestParam_ = "";
@@ -3159,50 +3148,18 @@ public final class AlgoRecord {
     }
 
     public static final int ALGO_ID_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object algoId_ = "";
+    private long algoId_ = 0L;
     /**
      * <pre>
      * 算法id
      * </pre>
      *
-     * <code>string algo_id = 1;</code>
+     * <code>int64 algo_id = 1;</code>
      * @return The algoId.
      */
     @java.lang.Override
-    public java.lang.String getAlgoId() {
-      java.lang.Object ref = algoId_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        algoId_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 算法id
-     * </pre>
-     *
-     * <code>string algo_id = 1;</code>
-     * @return The bytes for algoId.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getAlgoIdBytes() {
-      java.lang.Object ref = algoId_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        algoId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getAlgoId() {
+      return algoId_;
     }
 
     public static final int CHECKID_FIELD_NUMBER = 2;
@@ -3407,8 +3364,8 @@ public final class AlgoRecord {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(algoId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, algoId_);
+      if (algoId_ != 0L) {
+        output.writeInt64(1, algoId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, checkId_);
@@ -3431,8 +3388,9 @@ public final class AlgoRecord {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(algoId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, algoId_);
+      if (algoId_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, algoId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, checkId_);
@@ -3461,8 +3419,8 @@ public final class AlgoRecord {
       }
       data.medical.AlgoRecord.CreateTAlgoRecordRequest other = (data.medical.AlgoRecord.CreateTAlgoRecordRequest) obj;
 
-      if (!getAlgoId()
-          .equals(other.getAlgoId())) return false;
+      if (getAlgoId()
+          != other.getAlgoId()) return false;
       if (!getCheckId()
           .equals(other.getCheckId())) return false;
       if (!getOriginParam()
@@ -3483,7 +3441,8 @@ public final class AlgoRecord {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + ALGO_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getAlgoId().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAlgoId());
       hash = (37 * hash) + CHECKID_FIELD_NUMBER;
       hash = (53 * hash) + getCheckId().hashCode();
       hash = (37 * hash) + ORIGINPARAM_FIELD_NUMBER;
@@ -3623,7 +3582,7 @@ public final class AlgoRecord {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        algoId_ = "";
+        algoId_ = 0L;
         checkId_ = "";
         originParam_ = "";
         requestParam_ = "";
@@ -3722,10 +3681,8 @@ public final class AlgoRecord {
 
       public Builder mergeFrom(data.medical.AlgoRecord.CreateTAlgoRecordRequest other) {
         if (other == data.medical.AlgoRecord.CreateTAlgoRecordRequest.getDefaultInstance()) return this;
-        if (!other.getAlgoId().isEmpty()) {
-          algoId_ = other.algoId_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getAlgoId() != 0L) {
+          setAlgoId(other.getAlgoId());
         }
         if (!other.getCheckId().isEmpty()) {
           checkId_ = other.checkId_;
@@ -3773,11 +3730,11 @@ public final class AlgoRecord {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                algoId_ = input.readStringRequireUtf8();
+              case 8: {
+                algoId_ = input.readInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
+              } // case 8
               case 18: {
                 checkId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
@@ -3815,60 +3772,30 @@ public final class AlgoRecord {
       }
       private int bitField0_;
 
-      private java.lang.Object algoId_ = "";
+      private long algoId_ ;
       /**
        * <pre>
        * 算法id
        * </pre>
        *
-       * <code>string algo_id = 1;</code>
+       * <code>int64 algo_id = 1;</code>
        * @return The algoId.
        */
-      public java.lang.String getAlgoId() {
-        java.lang.Object ref = algoId_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          algoId_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getAlgoId() {
+        return algoId_;
       }
       /**
        * <pre>
        * 算法id
        * </pre>
        *
-       * <code>string algo_id = 1;</code>
-       * @return The bytes for algoId.
-       */
-      public com.google.protobuf.ByteString
-          getAlgoIdBytes() {
-        java.lang.Object ref = algoId_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          algoId_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 算法id
-       * </pre>
-       *
-       * <code>string algo_id = 1;</code>
+       * <code>int64 algo_id = 1;</code>
        * @param value The algoId to set.
        * @return This builder for chaining.
        */
-      public Builder setAlgoId(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setAlgoId(long value) {
+
         algoId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
@@ -3879,30 +3806,12 @@ public final class AlgoRecord {
        * 算法id
        * </pre>
        *
-       * <code>string algo_id = 1;</code>
+       * <code>int64 algo_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearAlgoId() {
-        algoId_ = getDefaultInstance().getAlgoId();
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 算法id
-       * </pre>
-       *
-       * <code>string algo_id = 1;</code>
-       * @param value The bytes for algoId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAlgoIdBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        algoId_ = value;
-        bitField0_ |= 0x00000001;
+        algoId_ = 0L;
         onChanged();
         return this;
       }
@@ -9033,7 +8942,7 @@ public final class AlgoRecord {
       "tatus\030\004 \001(\005\022\017\n\007message\030\005 \001(\t\"=\n\025GetTAlgo" +
       "RecordRequest\022\017\n\007checkId\030\001 \001(\t\022\023\n\013algoVe" +
       "rsion\030\002 \001(\t\"~\n\030CreateTAlgoRecordRequest\022" +
-      "\017\n\007algo_id\030\001 \001(\t\022\017\n\007checkId\030\002 \001(\t\022\023\n\013ori" +
+      "\017\n\007algo_id\030\001 \001(\003\022\017\n\007checkId\030\002 \001(\t\022\023\n\013ori" +
       "ginParam\030\003 \001(\t\022\024\n\014requestParam\030\004 \001(\t\022\025\n\r" +
       "responseParam\030\005 \001(\t\"+\n\031CreateTAlgoRecord" +
       "Response\022\016\n\006result\030\001 \001(\005\"\246\001\n\030UpdateTAlgo" +
