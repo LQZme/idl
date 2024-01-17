@@ -35,6 +35,12 @@ service TonguePulseService {
       delete: "/v1/tongue_pulse/{id}"
     };
   };
+  // 获取AI舌诊
+  rpc GetAiTongue(GetAiTongueRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/tongue_pulse/ai_tongue"
+    };
+  }
 }
 
 // 舌象脉象字典表
@@ -59,4 +65,9 @@ message DeleteRequest {
 
 message ListRequest {
   int64 item_type = 1; // 类型 1舌象 2脉象 3AI
+}
+
+message GetAiTongueRequest {
+  string patient_id = 1; // 患者id
+  string outpatient_no = 2; // 门诊流水号
 }
