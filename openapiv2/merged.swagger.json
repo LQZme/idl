@@ -3917,6 +3917,37 @@
 				]
 			}
 		},
+		"/v1/infrared/medical/report/list/{check_id}": {
+			"get": {
+				"operationId": "InfraredMedicalReportService_GetList",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "check_id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalGetListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据报告id获取报告",
+				"tags": [
+					"InfraredMedicalReportService"
+				]
+			}
+		},
 		"/v1/infrared/medical/report/{check_id}": {
 			"get": {
 				"operationId": "InfraredMedicalReportService_Get",
@@ -4134,6 +4165,43 @@
 					}
 				},
 				"summary": "更新红外医疗报告",
+				"tags": [
+					"InfraredMedicalReportService"
+				]
+			}
+		},
+		"/v1/infrared/medical/report/{check_id}/{type}": {
+			"get": {
+				"operationId": "InfraredMedicalReportService_GetOne",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "check_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "path",
+						"name": "type",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalGetOneResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据报告id及类型获取报告",
 				"tags": [
 					"InfraredMedicalReportService"
 				]
@@ -15343,6 +15411,52 @@
 				}
 			},
 			"title": "环境信息",
+			"type": "object"
+		},
+		"medicalGetListResponse": {
+			"properties": {
+				"check_info": {
+					"items": {
+						"$ref": "#/definitions/medicalInfraredCheckResponse",
+						"type": "object"
+					},
+					"title": "检查信息",
+					"type": "array"
+				},
+				"check_record": {
+					"$ref": "#/definitions/medicalCheckRecordVo",
+					"title": "检查记录"
+				},
+				"report": {
+					"items": {
+						"$ref": "#/definitions/medicalInfraredMedicalReport",
+						"type": "object"
+					},
+					"title": "报告主体",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"medicalGetOneResponse": {
+			"properties": {
+				"check_info": {
+					"items": {
+						"$ref": "#/definitions/medicalInfraredCheckResponse",
+						"type": "object"
+					},
+					"title": "检查信息",
+					"type": "array"
+				},
+				"check_record": {
+					"$ref": "#/definitions/medicalCheckRecordVo",
+					"title": "检查记录"
+				},
+				"report": {
+					"$ref": "#/definitions/medicalInfraredMedicalReport",
+					"title": "报告主体"
+				}
+			},
 			"type": "object"
 		},
 		"medicalGetResponse": {

@@ -46,6 +46,68 @@ public final class InfraredMedicalReportServiceGrpc {
     return getGetMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetOneRequest,
+      data.medical.InfraredMedicalReportClass.GetOneResponse> getGetOneMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetOne",
+      requestType = data.medical.InfraredMedicalReportClass.GetOneRequest.class,
+      responseType = data.medical.InfraredMedicalReportClass.GetOneResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetOneRequest,
+      data.medical.InfraredMedicalReportClass.GetOneResponse> getGetOneMethod() {
+    io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetOneRequest, data.medical.InfraredMedicalReportClass.GetOneResponse> getGetOneMethod;
+    if ((getGetOneMethod = InfraredMedicalReportServiceGrpc.getGetOneMethod) == null) {
+      synchronized (InfraredMedicalReportServiceGrpc.class) {
+        if ((getGetOneMethod = InfraredMedicalReportServiceGrpc.getGetOneMethod) == null) {
+          InfraredMedicalReportServiceGrpc.getGetOneMethod = getGetOneMethod =
+              io.grpc.MethodDescriptor.<data.medical.InfraredMedicalReportClass.GetOneRequest, data.medical.InfraredMedicalReportClass.GetOneResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetOne"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredMedicalReportClass.GetOneRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredMedicalReportClass.GetOneResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new InfraredMedicalReportServiceMethodDescriptorSupplier("GetOne"))
+              .build();
+        }
+      }
+    }
+    return getGetOneMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetListRequest,
+      data.medical.InfraredMedicalReportClass.GetListResponse> getGetListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetList",
+      requestType = data.medical.InfraredMedicalReportClass.GetListRequest.class,
+      responseType = data.medical.InfraredMedicalReportClass.GetListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetListRequest,
+      data.medical.InfraredMedicalReportClass.GetListResponse> getGetListMethod() {
+    io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetListRequest, data.medical.InfraredMedicalReportClass.GetListResponse> getGetListMethod;
+    if ((getGetListMethod = InfraredMedicalReportServiceGrpc.getGetListMethod) == null) {
+      synchronized (InfraredMedicalReportServiceGrpc.class) {
+        if ((getGetListMethod = InfraredMedicalReportServiceGrpc.getGetListMethod) == null) {
+          InfraredMedicalReportServiceGrpc.getGetListMethod = getGetListMethod =
+              io.grpc.MethodDescriptor.<data.medical.InfraredMedicalReportClass.GetListRequest, data.medical.InfraredMedicalReportClass.GetListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredMedicalReportClass.GetListRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredMedicalReportClass.GetListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new InfraredMedicalReportServiceMethodDescriptorSupplier("GetList"))
+              .build();
+        }
+      }
+    }
+    return getGetListMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.InfraredMedicalReport,
       data.medical.InfraredMedicalReportClass.InfraredMedicalReport> getCreateMethod;
 
@@ -168,6 +230,26 @@ public final class InfraredMedicalReportServiceGrpc {
 
     /**
      * <pre>
+     * 根据报告id及类型获取报告
+     * </pre>
+     */
+    public void getOne(data.medical.InfraredMedicalReportClass.GetOneRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetOneResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetOneMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 根据报告id获取报告
+     * </pre>
+     */
+    public void getList(data.medical.InfraredMedicalReportClass.GetListRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 创建红外医疗报告
      * </pre>
      */
@@ -195,6 +277,20 @@ public final class InfraredMedicalReportServiceGrpc {
                 data.medical.InfraredMedicalReportClass.GetRequest,
                 data.medical.InfraredMedicalReportClass.GetResponse>(
                   this, METHODID_GET)))
+          .addMethod(
+            getGetOneMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.InfraredMedicalReportClass.GetOneRequest,
+                data.medical.InfraredMedicalReportClass.GetOneResponse>(
+                  this, METHODID_GET_ONE)))
+          .addMethod(
+            getGetListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.InfraredMedicalReportClass.GetListRequest,
+                data.medical.InfraredMedicalReportClass.GetListResponse>(
+                  this, METHODID_GET_LIST)))
           .addMethod(
             getCreateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -236,6 +332,28 @@ public final class InfraredMedicalReportServiceGrpc {
         io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 根据报告id及类型获取报告
+     * </pre>
+     */
+    public void getOne(data.medical.InfraredMedicalReportClass.GetOneRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetOneResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetOneMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 根据报告id获取报告
+     * </pre>
+     */
+    public void getList(data.medical.InfraredMedicalReportClass.GetListRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetListMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -287,6 +405,26 @@ public final class InfraredMedicalReportServiceGrpc {
 
     /**
      * <pre>
+     * 根据报告id及类型获取报告
+     * </pre>
+     */
+    public data.medical.InfraredMedicalReportClass.GetOneResponse getOne(data.medical.InfraredMedicalReportClass.GetOneRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetOneMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 根据报告id获取报告
+     * </pre>
+     */
+    public data.medical.InfraredMedicalReportClass.GetListResponse getList(data.medical.InfraredMedicalReportClass.GetListRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * 创建红外医疗报告
      * </pre>
      */
@@ -333,6 +471,28 @@ public final class InfraredMedicalReportServiceGrpc {
 
     /**
      * <pre>
+     * 根据报告id及类型获取报告
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.InfraredMedicalReportClass.GetOneResponse> getOne(
+        data.medical.InfraredMedicalReportClass.GetOneRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetOneMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 根据报告id获取报告
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.InfraredMedicalReportClass.GetListResponse> getList(
+        data.medical.InfraredMedicalReportClass.GetListRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 创建红外医疗报告
      * </pre>
      */
@@ -355,8 +515,10 @@ public final class InfraredMedicalReportServiceGrpc {
   }
 
   private static final int METHODID_GET = 0;
-  private static final int METHODID_CREATE = 1;
-  private static final int METHODID_UPDATE = 2;
+  private static final int METHODID_GET_ONE = 1;
+  private static final int METHODID_GET_LIST = 2;
+  private static final int METHODID_CREATE = 3;
+  private static final int METHODID_UPDATE = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -378,6 +540,14 @@ public final class InfraredMedicalReportServiceGrpc {
         case METHODID_GET:
           serviceImpl.get((data.medical.InfraredMedicalReportClass.GetRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetResponse>) responseObserver);
+          break;
+        case METHODID_GET_ONE:
+          serviceImpl.getOne((data.medical.InfraredMedicalReportClass.GetOneRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetOneResponse>) responseObserver);
+          break;
+        case METHODID_GET_LIST:
+          serviceImpl.getList((data.medical.InfraredMedicalReportClass.GetListRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetListResponse>) responseObserver);
           break;
         case METHODID_CREATE:
           serviceImpl.create((data.medical.InfraredMedicalReportClass.InfraredMedicalReport) request,
@@ -449,6 +619,8 @@ public final class InfraredMedicalReportServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new InfraredMedicalReportServiceFileDescriptorSupplier())
               .addMethod(getGetMethod())
+              .addMethod(getGetOneMethod())
+              .addMethod(getGetListMethod())
               .addMethod(getCreateMethod())
               .addMethod(getUpdateMethod())
               .build();

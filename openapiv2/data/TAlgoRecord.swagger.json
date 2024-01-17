@@ -166,7 +166,6 @@
       "properties": {
         "algo_id": {
           "type": "string",
-          "format": "int64",
           "title": "算法id"
         },
         "checkId": {
@@ -213,11 +212,6 @@
     "medicalQueryTAlgoRecordRequest": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64",
-          "title": "主键"
-        },
         "checkId": {
           "type": "string",
           "title": "检查id"
@@ -245,11 +239,6 @@
     "medicalTAlgoRecord": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64",
-          "title": "主键id"
-        },
         "checkId": {
           "type": "string",
           "title": "检查id"
@@ -272,11 +261,6 @@
     "medicalUpdateTAlgoRecordRequest": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64",
-          "title": "主键id"
-        },
         "algo_id": {
           "type": "string",
           "format": "int64",
