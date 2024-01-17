@@ -47,7 +47,6 @@ service ConfigSwitchService {
 message ListRequest {
   string username = 1; // 用户名
   string switch_code = 2; // 开关唯一标识
-  int64 scope = 3; // 范围，1全局 2个人
 }
 
 message ListResponse {
@@ -56,7 +55,6 @@ message ListResponse {
 
 message CreateUpdateRequest {
   repeated SwitchConfig items = 1;
-  int64 scope = 2; // 范围，1全局 2个人
 }
 
 message ListSwitchRequest {
@@ -65,7 +63,7 @@ message ListSwitchRequest {
   string name = 3; // 开关名称
   string operator = 4; // 操作人
   int64 status = 5; // 状态 1启用 -1停用
-  int64 source = 6; // 1配置项列表 2个人配置列表 3全局配置列表
+  int64 source = 6; // 1配置项列表 2个人配置列表
 }
 
 message ListSwitchResponse {
@@ -77,25 +75,28 @@ message DeleteSwitchRequest {
   int64 id = 1;
 }
 
-// 开关配置项表
+// 配置项表
 message SwitchItem {
   int64 id = 1;
   string code = 2; // 唯一标识
-  string name = 3; // 开关名称
+  string name = 3; // 配置名称
   int64 enabled = 4; // 状态 1启用 -1停用
   string operator = 5; // 操作人
   string operation_time = 6; // 操作时间
   int64 user_allowed = 7; // 是否允许用户配置，1是 -1否
+  int64 switch_type = 8; // 类型 1开关 2text
+  string default_value = 9; // 默认值
 }
 
-// 开关配置表
+// 个人配置表
 message SwitchConfig {
   int64 id = 1;
   string username = 2; // 用户名
-  string switch_code = 3; // 开关唯一标识
-  string switch_name = 4; // 开关名称
+  string switch_code = 3; // 配置唯一标识
+  string switch_name = 4; // 配置名称
+  int64 switch_type = 9; // 类型 1开关 2text
   int64 status = 5; // 状态 1开启 -1停用
   string operator = 6; // 操作人
   string operation_time = 7; // 操作时间
-  int64 scope = 8; // 范围，1全局 2个人
+  string value = 8; // 配置值
 }
