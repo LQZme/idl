@@ -399,6 +399,8 @@ func (m *GetMedicalRecordListRequest) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
+	// no validation rules for PatientId
+
 	if len(errors) > 0 {
 		return GetMedicalRecordListRequestMultiError(errors)
 	}
