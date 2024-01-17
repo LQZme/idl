@@ -61,8 +61,6 @@ func (m *ListRequest) validate(all bool) error {
 
 	// no validation rules for SwitchCode
 
-	// no validation rules for Scope
-
 	if len(errors) > 0 {
 		return ListRequestMultiError(errors)
 	}
@@ -328,8 +326,6 @@ func (m *CreateUpdateRequest) validate(all bool) error {
 		}
 
 	}
-
-	// no validation rules for Scope
 
 	if len(errors) > 0 {
 		return CreateUpdateRequestMultiError(errors)
@@ -803,6 +799,10 @@ func (m *SwitchItem) validate(all bool) error {
 
 	// no validation rules for UserAllowed
 
+	// no validation rules for SwitchType
+
+	// no validation rules for DefaultValue
+
 	if len(errors) > 0 {
 		return SwitchItemMultiError(errors)
 	}
@@ -910,13 +910,15 @@ func (m *SwitchConfig) validate(all bool) error {
 
 	// no validation rules for SwitchName
 
+	// no validation rules for SwitchType
+
 	// no validation rules for Status
 
 	// no validation rules for Operator
 
 	// no validation rules for OperationTime
 
-	// no validation rules for Scope
+	// no validation rules for Value
 
 	if len(errors) > 0 {
 		return SwitchConfigMultiError(errors)
