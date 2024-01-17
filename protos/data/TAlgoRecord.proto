@@ -100,6 +100,8 @@ message UpdateTAlgoRecordRequest {
   string createTime = 7;
   // 更新时间
   string updateTime = 8;
+  // 请求id，根据请求id更新
+  string requestId = 9;
 }
 
 message UpdateTAlgoRecordResponse {
