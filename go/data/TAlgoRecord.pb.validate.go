@@ -710,6 +710,8 @@ func (m *UpdateTAlgoRecordRequest) validate(all bool) error {
 
 	// no validation rules for UpdateTime
 
+	// no validation rules for RequestId
+
 	if len(errors) > 0 {
 		return UpdateTAlgoRecordRequestMultiError(errors)
 	}

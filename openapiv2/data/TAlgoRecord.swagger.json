@@ -290,6 +290,10 @@
         "updateTime": {
           "type": "string",
           "title": "更新时间"
+        },
+        "requestId": {
+          "type": "string",
+          "title": "请求id，根据请求id更新"
         }
       }
     },
