@@ -57,6 +57,7 @@ message PrescriptionBasicAndDrugInfo {
   string desc = 8; // 处方说明
   string prescription_no = 11; // 处方编号
   repeated DrugInfo drugs = 9; // 药材信息列表
+  string mechanism_code = 12; // 机构code
 }
 
 // 处方药材信息表（关联表）

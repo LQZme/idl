@@ -611,6 +611,10 @@
             "$ref": "#/definitions/prescriptionDrugInfo"
           },
           "title": "药材信息列表"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
         }
       }
     },
