@@ -1731,20 +1731,10 @@ public final class MechanismConfigClass {
      * 状态 1开启 -1停用
      * </pre>
      *
-     * <code>string status = 3;</code>
+     * <code>int64 status = 3;</code>
      * @return The status.
      */
-    java.lang.String getStatus();
-    /**
-     * <pre>
-     * 状态 1开启 -1停用
-     * </pre>
-     *
-     * <code>string status = 3;</code>
-     * @return The bytes for status.
-     */
-    com.google.protobuf.ByteString
-        getStatusBytes();
+    long getStatus();
 
     /**
      * <pre>
@@ -1804,7 +1794,6 @@ public final class MechanismConfigClass {
     }
     private MechanismAuthorize() {
       mechanismCode_ = "";
-      status_ = "";
       operator_ = "";
       operationTime_ = "";
     }
@@ -1888,50 +1877,18 @@ public final class MechanismConfigClass {
     }
 
     public static final int STATUS_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object status_ = "";
+    private long status_ = 0L;
     /**
      * <pre>
      * 状态 1开启 -1停用
      * </pre>
      *
-     * <code>string status = 3;</code>
+     * <code>int64 status = 3;</code>
      * @return The status.
      */
     @java.lang.Override
-    public java.lang.String getStatus() {
-      java.lang.Object ref = status_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        status_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 状态 1开启 -1停用
-     * </pre>
-     *
-     * <code>string status = 3;</code>
-     * @return The bytes for status.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getStatusBytes() {
-      java.lang.Object ref = status_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        status_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getStatus() {
+      return status_;
     }
 
     public static final int OPERATOR_FIELD_NUMBER = 4;
@@ -2048,8 +2005,8 @@ public final class MechanismConfigClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(status_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, status_);
+      if (status_ != 0L) {
+        output.writeInt64(3, status_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, operator_);
@@ -2073,8 +2030,9 @@ public final class MechanismConfigClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mechanismCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(status_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, status_);
+      if (status_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, status_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, operator_);
@@ -2101,8 +2059,8 @@ public final class MechanismConfigClass {
           != other.getId()) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
-      if (!getStatus()
-          .equals(other.getStatus())) return false;
+      if (getStatus()
+          != other.getStatus()) return false;
       if (!getOperator()
           .equals(other.getOperator())) return false;
       if (!getOperationTime()
@@ -2124,7 +2082,8 @@ public final class MechanismConfigClass {
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getStatus().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getStatus());
       hash = (37 * hash) + OPERATOR_FIELD_NUMBER;
       hash = (53 * hash) + getOperator().hashCode();
       hash = (37 * hash) + OPERATION_TIME_FIELD_NUMBER;
@@ -2266,7 +2225,7 @@ public final class MechanismConfigClass {
         bitField0_ = 0;
         id_ = 0L;
         mechanismCode_ = "";
-        status_ = "";
+        status_ = 0L;
         operator_ = "";
         operationTime_ = "";
         return this;
@@ -2371,10 +2330,8 @@ public final class MechanismConfigClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getStatus().isEmpty()) {
-          status_ = other.status_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (other.getStatus() != 0L) {
+          setStatus(other.getStatus());
         }
         if (!other.getOperator().isEmpty()) {
           operator_ = other.operator_;
@@ -2422,11 +2379,11 @@ public final class MechanismConfigClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 26: {
-                status_ = input.readStringRequireUtf8();
+              case 24: {
+                status_ = input.readInt64();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
+              } // case 24
               case 34: {
                 operator_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
@@ -2578,60 +2535,30 @@ public final class MechanismConfigClass {
         return this;
       }
 
-      private java.lang.Object status_ = "";
+      private long status_ ;
       /**
        * <pre>
        * 状态 1开启 -1停用
        * </pre>
        *
-       * <code>string status = 3;</code>
+       * <code>int64 status = 3;</code>
        * @return The status.
        */
-      public java.lang.String getStatus() {
-        java.lang.Object ref = status_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          status_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getStatus() {
+        return status_;
       }
       /**
        * <pre>
        * 状态 1开启 -1停用
        * </pre>
        *
-       * <code>string status = 3;</code>
-       * @return The bytes for status.
-       */
-      public com.google.protobuf.ByteString
-          getStatusBytes() {
-        java.lang.Object ref = status_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          status_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 状态 1开启 -1停用
-       * </pre>
-       *
-       * <code>string status = 3;</code>
+       * <code>int64 status = 3;</code>
        * @param value The status to set.
        * @return This builder for chaining.
        */
-      public Builder setStatus(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setStatus(long value) {
+
         status_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
@@ -2642,30 +2569,12 @@ public final class MechanismConfigClass {
        * 状态 1开启 -1停用
        * </pre>
        *
-       * <code>string status = 3;</code>
+       * <code>int64 status = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
-        status_ = getDefaultInstance().getStatus();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 状态 1开启 -1停用
-       * </pre>
-       *
-       * <code>string status = 3;</code>
-       * @param value The bytes for status to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStatusBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        status_ = value;
-        bitField0_ |= 0x00000004;
+        status_ = 0L;
         onChanged();
         return this;
       }
@@ -9412,7 +9321,7 @@ public final class MechanismConfigClass {
       "_type\030\005 \001(\t\022\021\n\tdict_type\030\006 \001(\t\022\024\n\014config" +
       "_value\030\007 \001(\t\022\r\n\005scope\030\010 \001(\003\"r\n\022Mechanism" +
       "Authorize\022\n\n\002id\030\001 \001(\003\022\026\n\016mechanism_code\030" +
-      "\002 \001(\t\022\016\n\006status\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t\022" +
+      "\002 \001(\t\022\016\n\006status\030\003 \001(\003\022\020\n\010operator\030\004 \001(\t\022" +
       "\026\n\016operation_time\030\005 \001(\t\"X\n\035GlobalMechani" +
       "smConfigResponse\0227\n\005items\030\001 \003(\0132(.apollo" +
       ".mechanism_config.MechanismConfig\"3\n\031Get" +

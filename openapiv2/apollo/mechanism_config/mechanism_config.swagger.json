@@ -290,6 +290,7 @@
         },
         "status": {
           "type": "string",
+          "format": "int64",
           "title": "状态 1开启 -1停用"
         },
         "operator": {
