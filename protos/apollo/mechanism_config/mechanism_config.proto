@@ -23,9 +23,9 @@ service MechanismConfigService {
     };
   }
   // 授权机构启用停用
-  rpc MechanismAuthorizeChangeStatus(ListMechanismAuthorizeRequest) returns(google.protobuf.Empty) {
+  rpc MechanismAuthorizeChangeStatus(MechanismAuthorizeChangeStatusRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      put: "/v1/mechanism_authorize_check_dict/{check_code}"
+      put: "/v1/mechanism_authorize_change/{mechanism_code}"
       body: "*"
     };
   }
@@ -38,7 +38,7 @@ service MechanismConfigService {
   // 配置项启用、停用
   rpc AuthorizeMechanism(AuthorizeMechanismRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
-      put: "/v1/mechanism_config_check_dict/{check_code}"
+      put: "/v1/mechanism_config_check_dict/{config_code}"
       body: "*"
     };
   };
@@ -61,7 +61,7 @@ message MechanismConfig {
   string config_type = 5; // 配置类型
   string dict_type = 6; // 字典类型
   string config_value = 7; // 配置项序列化
-  int64 scope = 8; //范围，1全局 2个人
+  int64  scope = 8; //范围，1全局 2个人
 }
 
 // 机构授权表
@@ -87,13 +87,18 @@ message GetMechanismConfigResponse {
 }
 message AuthorizeMechanismRequest {
   string  config_code = 1; // 配置唯一标识
-  string mechanism_code = 2; //机构code
+  string  mechanism_code = 2; //机构code
   int64   status = 3; // 状态 1启用 -1停用
 }
 
 message ListMechanismAuthorizeRequest {
   string mechanism_code = 1; // 机构code
   string config_code = 2;
+}
+
+message MechanismAuthorizeChangeStatusRequest {
+  string  mechanism_code = 1; //机构code
+  int64   status = 2; // 状态 1启用 -1停用
 }
 
 message ListMechanismAuthorizeResponse {
