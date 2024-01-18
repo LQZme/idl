@@ -666,7 +666,13 @@ func (m *AuthorizeMechanismRequest) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
-	// no validation rules for Status
+	// no validation rules for ConfigValue
+
+	// no validation rules for ConfigName
+
+	// no validation rules for DictType
+
+	// no validation rules for ConfigType
 
 	if len(errors) > 0 {
 		return AuthorizeMechanismRequestMultiError(errors)

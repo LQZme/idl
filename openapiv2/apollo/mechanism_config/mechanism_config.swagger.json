@@ -227,10 +227,21 @@
                   "type": "string",
                   "title": "机构code"
                 },
-                "status": {
+                "config_value": {
                   "type": "string",
-                  "format": "int64",
                   "title": "状态 1启用 -1停用"
+                },
+                "config_name": {
+                  "type": "string",
+                  "title": "配置名称"
+                },
+                "dict_type": {
+                  "type": "string",
+                  "title": "字典类型  'check' 检查"
+                },
+                "config_type": {
+                  "type": "string",
+                  "title": "配置类型 'switch','select','text'"
                 }
               }
             }
@@ -319,7 +330,7 @@
         },
         "config_code": {
           "type": "string",
-          "title": "配置唯一标识"
+          "title": "配置唯一标识，关联检查项字典唯一标识"
         },
         "config_name": {
           "type": "string",
@@ -327,11 +338,11 @@
         },
         "config_type": {
           "type": "string",
-          "title": "配置类型"
+          "title": "配置类型 'switch','select','text'"
         },
         "dict_type": {
           "type": "string",
-          "title": "字典类型"
+          "title": "字典类型  'check' 检查"
         },
         "config_value": {
           "type": "string",

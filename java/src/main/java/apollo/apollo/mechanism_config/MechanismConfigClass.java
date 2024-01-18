@@ -46,7 +46,7 @@ public final class MechanismConfigClass {
 
     /**
      * <pre>
-     * 配置唯一标识
+     * 配置唯一标识，关联检查项字典唯一标识
      * </pre>
      *
      * <code>string config_code = 3;</code>
@@ -55,7 +55,7 @@ public final class MechanismConfigClass {
     java.lang.String getConfigCode();
     /**
      * <pre>
-     * 配置唯一标识
+     * 配置唯一标识，关联检查项字典唯一标识
      * </pre>
      *
      * <code>string config_code = 3;</code>
@@ -86,7 +86,7 @@ public final class MechanismConfigClass {
 
     /**
      * <pre>
-     * 配置类型
+     * 配置类型 'switch','select','text'
      * </pre>
      *
      * <code>string config_type = 5;</code>
@@ -95,7 +95,7 @@ public final class MechanismConfigClass {
     java.lang.String getConfigType();
     /**
      * <pre>
-     * 配置类型
+     * 配置类型 'switch','select','text'
      * </pre>
      *
      * <code>string config_type = 5;</code>
@@ -106,7 +106,7 @@ public final class MechanismConfigClass {
 
     /**
      * <pre>
-     * 字典类型
+     * 字典类型  'check' 检查
      * </pre>
      *
      * <code>string dict_type = 6;</code>
@@ -115,7 +115,7 @@ public final class MechanismConfigClass {
     java.lang.String getDictType();
     /**
      * <pre>
-     * 字典类型
+     * 字典类型  'check' 检查
      * </pre>
      *
      * <code>string dict_type = 6;</code>
@@ -262,7 +262,7 @@ public final class MechanismConfigClass {
     private volatile java.lang.Object configCode_ = "";
     /**
      * <pre>
-     * 配置唯一标识
+     * 配置唯一标识，关联检查项字典唯一标识
      * </pre>
      *
      * <code>string config_code = 3;</code>
@@ -283,7 +283,7 @@ public final class MechanismConfigClass {
     }
     /**
      * <pre>
-     * 配置唯一标识
+     * 配置唯一标识，关联检查项字典唯一标识
      * </pre>
      *
      * <code>string config_code = 3;</code>
@@ -356,7 +356,7 @@ public final class MechanismConfigClass {
     private volatile java.lang.Object configType_ = "";
     /**
      * <pre>
-     * 配置类型
+     * 配置类型 'switch','select','text'
      * </pre>
      *
      * <code>string config_type = 5;</code>
@@ -377,7 +377,7 @@ public final class MechanismConfigClass {
     }
     /**
      * <pre>
-     * 配置类型
+     * 配置类型 'switch','select','text'
      * </pre>
      *
      * <code>string config_type = 5;</code>
@@ -403,7 +403,7 @@ public final class MechanismConfigClass {
     private volatile java.lang.Object dictType_ = "";
     /**
      * <pre>
-     * 字典类型
+     * 字典类型  'check' 检查
      * </pre>
      *
      * <code>string dict_type = 6;</code>
@@ -424,7 +424,7 @@ public final class MechanismConfigClass {
     }
     /**
      * <pre>
-     * 字典类型
+     * 字典类型  'check' 检查
      * </pre>
      *
      * <code>string dict_type = 6;</code>
@@ -1132,7 +1132,7 @@ public final class MechanismConfigClass {
       private java.lang.Object configCode_ = "";
       /**
        * <pre>
-       * 配置唯一标识
+       * 配置唯一标识，关联检查项字典唯一标识
        * </pre>
        *
        * <code>string config_code = 3;</code>
@@ -1152,7 +1152,7 @@ public final class MechanismConfigClass {
       }
       /**
        * <pre>
-       * 配置唯一标识
+       * 配置唯一标识，关联检查项字典唯一标识
        * </pre>
        *
        * <code>string config_code = 3;</code>
@@ -1173,7 +1173,7 @@ public final class MechanismConfigClass {
       }
       /**
        * <pre>
-       * 配置唯一标识
+       * 配置唯一标识，关联检查项字典唯一标识
        * </pre>
        *
        * <code>string config_code = 3;</code>
@@ -1190,7 +1190,7 @@ public final class MechanismConfigClass {
       }
       /**
        * <pre>
-       * 配置唯一标识
+       * 配置唯一标识，关联检查项字典唯一标识
        * </pre>
        *
        * <code>string config_code = 3;</code>
@@ -1204,7 +1204,7 @@ public final class MechanismConfigClass {
       }
       /**
        * <pre>
-       * 配置唯一标识
+       * 配置唯一标识，关联检查项字典唯一标识
        * </pre>
        *
        * <code>string config_code = 3;</code>
@@ -1316,7 +1316,7 @@ public final class MechanismConfigClass {
       private java.lang.Object configType_ = "";
       /**
        * <pre>
-       * 配置类型
+       * 配置类型 'switch','select','text'
        * </pre>
        *
        * <code>string config_type = 5;</code>
@@ -1336,7 +1336,7 @@ public final class MechanismConfigClass {
       }
       /**
        * <pre>
-       * 配置类型
+       * 配置类型 'switch','select','text'
        * </pre>
        *
        * <code>string config_type = 5;</code>
@@ -1357,7 +1357,7 @@ public final class MechanismConfigClass {
       }
       /**
        * <pre>
-       * 配置类型
+       * 配置类型 'switch','select','text'
        * </pre>
        *
        * <code>string config_type = 5;</code>
@@ -1374,7 +1374,7 @@ public final class MechanismConfigClass {
       }
       /**
        * <pre>
-       * 配置类型
+       * 配置类型 'switch','select','text'
        * </pre>
        *
        * <code>string config_type = 5;</code>
@@ -1388,7 +1388,7 @@ public final class MechanismConfigClass {
       }
       /**
        * <pre>
-       * 配置类型
+       * 配置类型 'switch','select','text'
        * </pre>
        *
        * <code>string config_type = 5;</code>
@@ -1408,7 +1408,7 @@ public final class MechanismConfigClass {
       private java.lang.Object dictType_ = "";
       /**
        * <pre>
-       * 字典类型
+       * 字典类型  'check' 检查
        * </pre>
        *
        * <code>string dict_type = 6;</code>
@@ -1428,7 +1428,7 @@ public final class MechanismConfigClass {
       }
       /**
        * <pre>
-       * 字典类型
+       * 字典类型  'check' 检查
        * </pre>
        *
        * <code>string dict_type = 6;</code>
@@ -1449,7 +1449,7 @@ public final class MechanismConfigClass {
       }
       /**
        * <pre>
-       * 字典类型
+       * 字典类型  'check' 检查
        * </pre>
        *
        * <code>string dict_type = 6;</code>
@@ -1466,7 +1466,7 @@ public final class MechanismConfigClass {
       }
       /**
        * <pre>
-       * 字典类型
+       * 字典类型  'check' 检查
        * </pre>
        *
        * <code>string dict_type = 6;</code>
@@ -1480,7 +1480,7 @@ public final class MechanismConfigClass {
       }
       /**
        * <pre>
-       * 字典类型
+       * 字典类型  'check' 检查
        * </pre>
        *
        * <code>string dict_type = 6;</code>
@@ -5027,10 +5027,80 @@ public final class MechanismConfigClass {
      * 状态 1启用 -1停用
      * </pre>
      *
-     * <code>int64 status = 3;</code>
-     * @return The status.
+     * <code>string config_value = 3;</code>
+     * @return The configValue.
      */
-    long getStatus();
+    java.lang.String getConfigValue();
+    /**
+     * <pre>
+     * 状态 1启用 -1停用
+     * </pre>
+     *
+     * <code>string config_value = 3;</code>
+     * @return The bytes for configValue.
+     */
+    com.google.protobuf.ByteString
+        getConfigValueBytes();
+
+    /**
+     * <pre>
+     *配置名称
+     * </pre>
+     *
+     * <code>string config_name = 4;</code>
+     * @return The configName.
+     */
+    java.lang.String getConfigName();
+    /**
+     * <pre>
+     *配置名称
+     * </pre>
+     *
+     * <code>string config_name = 4;</code>
+     * @return The bytes for configName.
+     */
+    com.google.protobuf.ByteString
+        getConfigNameBytes();
+
+    /**
+     * <pre>
+     *字典类型  'check' 检查
+     * </pre>
+     *
+     * <code>string dict_type = 5;</code>
+     * @return The dictType.
+     */
+    java.lang.String getDictType();
+    /**
+     * <pre>
+     *字典类型  'check' 检查
+     * </pre>
+     *
+     * <code>string dict_type = 5;</code>
+     * @return The bytes for dictType.
+     */
+    com.google.protobuf.ByteString
+        getDictTypeBytes();
+
+    /**
+     * <pre>
+     * 配置类型 'switch','select','text'
+     * </pre>
+     *
+     * <code>string config_type = 6;</code>
+     * @return The configType.
+     */
+    java.lang.String getConfigType();
+    /**
+     * <pre>
+     * 配置类型 'switch','select','text'
+     * </pre>
+     *
+     * <code>string config_type = 6;</code>
+     * @return The bytes for configType.
+     */
+    com.google.protobuf.ByteString
+        getConfigTypeBytes();
   }
   /**
    * Protobuf type {@code apollo.mechanism_config.AuthorizeMechanismRequest}
@@ -5047,6 +5117,10 @@ public final class MechanismConfigClass {
     private AuthorizeMechanismRequest() {
       configCode_ = "";
       mechanismCode_ = "";
+      configValue_ = "";
+      configName_ = "";
+      dictType_ = "";
+      configType_ = "";
     }
 
     @java.lang.Override
@@ -5163,19 +5237,192 @@ public final class MechanismConfigClass {
       }
     }
 
-    public static final int STATUS_FIELD_NUMBER = 3;
-    private long status_ = 0L;
+    public static final int CONFIG_VALUE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object configValue_ = "";
     /**
      * <pre>
      * 状态 1启用 -1停用
      * </pre>
      *
-     * <code>int64 status = 3;</code>
-     * @return The status.
+     * <code>string config_value = 3;</code>
+     * @return The configValue.
      */
     @java.lang.Override
-    public long getStatus() {
-      return status_;
+    public java.lang.String getConfigValue() {
+      java.lang.Object ref = configValue_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        configValue_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 状态 1启用 -1停用
+     * </pre>
+     *
+     * <code>string config_value = 3;</code>
+     * @return The bytes for configValue.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getConfigValueBytes() {
+      java.lang.Object ref = configValue_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        configValue_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CONFIG_NAME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object configName_ = "";
+    /**
+     * <pre>
+     *配置名称
+     * </pre>
+     *
+     * <code>string config_name = 4;</code>
+     * @return The configName.
+     */
+    @java.lang.Override
+    public java.lang.String getConfigName() {
+      java.lang.Object ref = configName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        configName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *配置名称
+     * </pre>
+     *
+     * <code>string config_name = 4;</code>
+     * @return The bytes for configName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getConfigNameBytes() {
+      java.lang.Object ref = configName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        configName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DICT_TYPE_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object dictType_ = "";
+    /**
+     * <pre>
+     *字典类型  'check' 检查
+     * </pre>
+     *
+     * <code>string dict_type = 5;</code>
+     * @return The dictType.
+     */
+    @java.lang.Override
+    public java.lang.String getDictType() {
+      java.lang.Object ref = dictType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        dictType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *字典类型  'check' 检查
+     * </pre>
+     *
+     * <code>string dict_type = 5;</code>
+     * @return The bytes for dictType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDictTypeBytes() {
+      java.lang.Object ref = dictType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        dictType_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CONFIG_TYPE_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object configType_ = "";
+    /**
+     * <pre>
+     * 配置类型 'switch','select','text'
+     * </pre>
+     *
+     * <code>string config_type = 6;</code>
+     * @return The configType.
+     */
+    @java.lang.Override
+    public java.lang.String getConfigType() {
+      java.lang.Object ref = configType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        configType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 配置类型 'switch','select','text'
+     * </pre>
+     *
+     * <code>string config_type = 6;</code>
+     * @return The bytes for configType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getConfigTypeBytes() {
+      java.lang.Object ref = configType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        configType_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -5198,8 +5445,17 @@ public final class MechanismConfigClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismCode_);
       }
-      if (status_ != 0L) {
-        output.writeInt64(3, status_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configValue_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, configValue_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, configName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dictType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, dictType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, configType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -5216,9 +5472,17 @@ public final class MechanismConfigClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mechanismCode_);
       }
-      if (status_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, status_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configValue_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, configValue_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, configName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dictType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, dictType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, configType_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5239,8 +5503,14 @@ public final class MechanismConfigClass {
           .equals(other.getConfigCode())) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
-      if (getStatus()
-          != other.getStatus()) return false;
+      if (!getConfigValue()
+          .equals(other.getConfigValue())) return false;
+      if (!getConfigName()
+          .equals(other.getConfigName())) return false;
+      if (!getDictType()
+          .equals(other.getDictType())) return false;
+      if (!getConfigType()
+          .equals(other.getConfigType())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5256,9 +5526,14 @@ public final class MechanismConfigClass {
       hash = (53 * hash) + getConfigCode().hashCode();
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
-      hash = (37 * hash) + STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getStatus());
+      hash = (37 * hash) + CONFIG_VALUE_FIELD_NUMBER;
+      hash = (53 * hash) + getConfigValue().hashCode();
+      hash = (37 * hash) + CONFIG_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getConfigName().hashCode();
+      hash = (37 * hash) + DICT_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getDictType().hashCode();
+      hash = (37 * hash) + CONFIG_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getConfigType().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5392,7 +5667,10 @@ public final class MechanismConfigClass {
         bitField0_ = 0;
         configCode_ = "";
         mechanismCode_ = "";
-        status_ = 0L;
+        configValue_ = "";
+        configName_ = "";
+        dictType_ = "";
+        configType_ = "";
         return this;
       }
 
@@ -5433,7 +5711,16 @@ public final class MechanismConfigClass {
           result.mechanismCode_ = mechanismCode_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.status_ = status_;
+          result.configValue_ = configValue_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.configName_ = configName_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.dictType_ = dictType_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.configType_ = configType_;
         }
       }
 
@@ -5491,8 +5778,25 @@ public final class MechanismConfigClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (other.getStatus() != 0L) {
-          setStatus(other.getStatus());
+        if (!other.getConfigValue().isEmpty()) {
+          configValue_ = other.configValue_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getConfigName().isEmpty()) {
+          configName_ = other.configName_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.getDictType().isEmpty()) {
+          dictType_ = other.dictType_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (!other.getConfigType().isEmpty()) {
+          configType_ = other.configType_;
+          bitField0_ |= 0x00000020;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -5530,11 +5834,26 @@ public final class MechanismConfigClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 24: {
-                status_ = input.readInt64();
+              case 26: {
+                configValue_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 26
+              case 34: {
+                configName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
+                dictType_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 50: {
+                configType_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5736,31 +6055,61 @@ public final class MechanismConfigClass {
         return this;
       }
 
-      private long status_ ;
+      private java.lang.Object configValue_ = "";
       /**
        * <pre>
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 3;</code>
-       * @return The status.
+       * <code>string config_value = 3;</code>
+       * @return The configValue.
        */
-      @java.lang.Override
-      public long getStatus() {
-        return status_;
+      public java.lang.String getConfigValue() {
+        java.lang.Object ref = configValue_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          configValue_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 3;</code>
-       * @param value The status to set.
+       * <code>string config_value = 3;</code>
+       * @return The bytes for configValue.
+       */
+      public com.google.protobuf.ByteString
+          getConfigValueBytes() {
+        java.lang.Object ref = configValue_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          configValue_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 状态 1启用 -1停用
+       * </pre>
+       *
+       * <code>string config_value = 3;</code>
+       * @param value The configValue to set.
        * @return This builder for chaining.
        */
-      public Builder setStatus(long value) {
-
-        status_ = value;
+      public Builder setConfigValue(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        configValue_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -5770,12 +6119,306 @@ public final class MechanismConfigClass {
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int64 status = 3;</code>
+       * <code>string config_value = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearStatus() {
+      public Builder clearConfigValue() {
+        configValue_ = getDefaultInstance().getConfigValue();
         bitField0_ = (bitField0_ & ~0x00000004);
-        status_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 状态 1启用 -1停用
+       * </pre>
+       *
+       * <code>string config_value = 3;</code>
+       * @param value The bytes for configValue to set.
+       * @return This builder for chaining.
+       */
+      public Builder setConfigValueBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        configValue_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object configName_ = "";
+      /**
+       * <pre>
+       *配置名称
+       * </pre>
+       *
+       * <code>string config_name = 4;</code>
+       * @return The configName.
+       */
+      public java.lang.String getConfigName() {
+        java.lang.Object ref = configName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          configName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *配置名称
+       * </pre>
+       *
+       * <code>string config_name = 4;</code>
+       * @return The bytes for configName.
+       */
+      public com.google.protobuf.ByteString
+          getConfigNameBytes() {
+        java.lang.Object ref = configName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          configName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *配置名称
+       * </pre>
+       *
+       * <code>string config_name = 4;</code>
+       * @param value The configName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setConfigName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        configName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *配置名称
+       * </pre>
+       *
+       * <code>string config_name = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearConfigName() {
+        configName_ = getDefaultInstance().getConfigName();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *配置名称
+       * </pre>
+       *
+       * <code>string config_name = 4;</code>
+       * @param value The bytes for configName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setConfigNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        configName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object dictType_ = "";
+      /**
+       * <pre>
+       *字典类型  'check' 检查
+       * </pre>
+       *
+       * <code>string dict_type = 5;</code>
+       * @return The dictType.
+       */
+      public java.lang.String getDictType() {
+        java.lang.Object ref = dictType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          dictType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *字典类型  'check' 检查
+       * </pre>
+       *
+       * <code>string dict_type = 5;</code>
+       * @return The bytes for dictType.
+       */
+      public com.google.protobuf.ByteString
+          getDictTypeBytes() {
+        java.lang.Object ref = dictType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          dictType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *字典类型  'check' 检查
+       * </pre>
+       *
+       * <code>string dict_type = 5;</code>
+       * @param value The dictType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDictType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        dictType_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *字典类型  'check' 检查
+       * </pre>
+       *
+       * <code>string dict_type = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDictType() {
+        dictType_ = getDefaultInstance().getDictType();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *字典类型  'check' 检查
+       * </pre>
+       *
+       * <code>string dict_type = 5;</code>
+       * @param value The bytes for dictType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDictTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        dictType_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object configType_ = "";
+      /**
+       * <pre>
+       * 配置类型 'switch','select','text'
+       * </pre>
+       *
+       * <code>string config_type = 6;</code>
+       * @return The configType.
+       */
+      public java.lang.String getConfigType() {
+        java.lang.Object ref = configType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          configType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 配置类型 'switch','select','text'
+       * </pre>
+       *
+       * <code>string config_type = 6;</code>
+       * @return The bytes for configType.
+       */
+      public com.google.protobuf.ByteString
+          getConfigTypeBytes() {
+        java.lang.Object ref = configType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          configType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 配置类型 'switch','select','text'
+       * </pre>
+       *
+       * <code>string config_type = 6;</code>
+       * @param value The configType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setConfigType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        configType_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 配置类型 'switch','select','text'
+       * </pre>
+       *
+       * <code>string config_type = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearConfigType() {
+        configType_ = getDefaultInstance().getConfigType();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 配置类型 'switch','select','text'
+       * </pre>
+       *
+       * <code>string config_type = 6;</code>
+       * @param value The bytes for configType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setConfigTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        configType_ = value;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -10014,49 +10657,50 @@ public final class MechanismConfigClass {
       "MechanismConfigRequest\022\026\n\016mechanism_code" +
       "\030\001 \001(\t\"U\n\032GetMechanismConfigResponse\0227\n\005" +
       "items\030\001 \003(\0132(.apollo.mechanism_config.Me" +
-      "chanismConfig\"X\n\031AuthorizeMechanismReque" +
-      "st\022\023\n\013config_code\030\001 \001(\t\022\026\n\016mechanism_cod" +
-      "e\030\002 \001(\t\022\016\n\006status\030\003 \001(\003\"L\n\035ListMechanism" +
-      "AuthorizeRequest\022\026\n\016mechanism_code\030\001 \001(\t" +
-      "\022\023\n\013config_code\030\002 \001(\t\"O\n%MechanismAuthor" +
-      "izeChangeStatusRequest\022\026\n\016mechanism_code" +
-      "\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\"\\\n\036ListMechanismA" +
-      "uthorizeResponse\022:\n\005items\030\001 \003(\0132+.apollo" +
-      ".mechanism_config.MechanismAuthorize\"R\n(" +
-      "MechanismAuthorizeCheckDictStatusRequest" +
-      "\022\026\n\016mechanism_code\030\001 \001(\t\022\016\n\006status\030\002 \001(\003" +
-      "\"4\n\032MechanismConfigListRequest\022\026\n\016mechan" +
-      "ism_code\030\001 \001(\t\"6\n\033MechanismConfigListRes" +
-      "ponse\022\027\n\017MechanismConfig\030\001 \003(\t2\371\007\n\026Mecha" +
-      "nismConfigService\022\214\001\n\025GlobalMechanismCon" +
-      "fig\022\026.google.protobuf.Empty\0326.apollo.mec" +
-      "hanism_config.GlobalMechanismConfigRespo" +
-      "nse\"#\202\323\344\223\002\035\022\033/v1/global_mechanism_config" +
-      "\022\247\001\n\026ListMechanismAuthorize\0226.apollo.mec" +
-      "hanism_config.ListMechanismAuthorizeRequ" +
-      "est\0327.apollo.mechanism_config.ListMechan" +
-      "ismAuthorizeResponse\"\034\202\323\344\223\002\026\022\024/v1/mechan" +
-      "ism_config\022\264\001\n\036MechanismAuthorizeChangeS" +
-      "tatus\022>.apollo.mechanism_config.Mechanis" +
-      "mAuthorizeChangeStatusRequest\032\026.google.p" +
-      "rotobuf.Empty\":\202\323\344\223\0024\032//v1/mechanism_aut" +
-      "horize_change/{mechanism_code}:\001*\022\237\001\n\022Ge" +
-      "tMechanismConfig\0222.apollo.mechanism_conf" +
-      "ig.GetMechanismConfigRequest\0323.apollo.me" +
-      "chanism_config.GetMechanismConfigRespons" +
-      "e\" \202\323\344\223\002\032\022\030/v1/get_mechanism_config\022\232\001\n\022" +
-      "AuthorizeMechanism\0222.apollo.mechanism_co" +
-      "nfig.AuthorizeMechanismRequest\032\026.google." +
-      "protobuf.Empty\"8\202\323\344\223\0022\032-/v1/mechanism_co" +
-      "nfig_check_dict/{config_code}:\001*\022\257\001\n\023Mec" +
-      "hanismConfigList\0223.apollo.mechanism_conf" +
-      "ig.MechanismConfigListRequest\0324.apollo.m" +
-      "echanism_config.MechanismConfigListRespo" +
-      "nse\"-\202\323\344\223\002\'\022%/v1/mechanism_config/{mecha" +
-      "nism_code}Bj\n\027apollo.mechanism_configB\024M" +
-      "echanismConfigClassZ9gitlab.yzygs.com/ph" +
-      "ysician/idl/go/apollo/mechanism_configb\006" +
-      "proto3"
+      "chanismConfig\"\233\001\n\031AuthorizeMechanismRequ" +
+      "est\022\023\n\013config_code\030\001 \001(\t\022\026\n\016mechanism_co" +
+      "de\030\002 \001(\t\022\024\n\014config_value\030\003 \001(\t\022\023\n\013config" +
+      "_name\030\004 \001(\t\022\021\n\tdict_type\030\005 \001(\t\022\023\n\013config" +
+      "_type\030\006 \001(\t\"L\n\035ListMechanismAuthorizeReq" +
+      "uest\022\026\n\016mechanism_code\030\001 \001(\t\022\023\n\013config_c" +
+      "ode\030\002 \001(\t\"O\n%MechanismAuthorizeChangeSta" +
+      "tusRequest\022\026\n\016mechanism_code\030\001 \001(\t\022\016\n\006st" +
+      "atus\030\002 \001(\003\"\\\n\036ListMechanismAuthorizeResp" +
+      "onse\022:\n\005items\030\001 \003(\0132+.apollo.mechanism_c" +
+      "onfig.MechanismAuthorize\"R\n(MechanismAut" +
+      "horizeCheckDictStatusRequest\022\026\n\016mechanis" +
+      "m_code\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\"4\n\032Mechanis" +
+      "mConfigListRequest\022\026\n\016mechanism_code\030\001 \001" +
+      "(\t\"6\n\033MechanismConfigListResponse\022\027\n\017Mec" +
+      "hanismConfig\030\001 \003(\t2\371\007\n\026MechanismConfigSe" +
+      "rvice\022\214\001\n\025GlobalMechanismConfig\022\026.google" +
+      ".protobuf.Empty\0326.apollo.mechanism_confi" +
+      "g.GlobalMechanismConfigResponse\"#\202\323\344\223\002\035\022" +
+      "\033/v1/global_mechanism_config\022\247\001\n\026ListMec" +
+      "hanismAuthorize\0226.apollo.mechanism_confi" +
+      "g.ListMechanismAuthorizeRequest\0327.apollo" +
+      ".mechanism_config.ListMechanismAuthorize" +
+      "Response\"\034\202\323\344\223\002\026\022\024/v1/mechanism_config\022\264" +
+      "\001\n\036MechanismAuthorizeChangeStatus\022>.apol" +
+      "lo.mechanism_config.MechanismAuthorizeCh" +
+      "angeStatusRequest\032\026.google.protobuf.Empt" +
+      "y\":\202\323\344\223\0024\032//v1/mechanism_authorize_chang" +
+      "e/{mechanism_code}:\001*\022\237\001\n\022GetMechanismCo" +
+      "nfig\0222.apollo.mechanism_config.GetMechan" +
+      "ismConfigRequest\0323.apollo.mechanism_conf" +
+      "ig.GetMechanismConfigResponse\" \202\323\344\223\002\032\022\030/" +
+      "v1/get_mechanism_config\022\232\001\n\022AuthorizeMec" +
+      "hanism\0222.apollo.mechanism_config.Authori" +
+      "zeMechanismRequest\032\026.google.protobuf.Emp" +
+      "ty\"8\202\323\344\223\0022\032-/v1/mechanism_config_check_d" +
+      "ict/{config_code}:\001*\022\257\001\n\023MechanismConfig" +
+      "List\0223.apollo.mechanism_config.Mechanism" +
+      "ConfigListRequest\0324.apollo.mechanism_con" +
+      "fig.MechanismConfigListResponse\"-\202\323\344\223\002\'\022" +
+      "%/v1/mechanism_config/{mechanism_code}Bj" +
+      "\n\027apollo.mechanism_configB\024MechanismConf" +
+      "igClassZ9gitlab.yzygs.com/physician/idl/" +
+      "go/apollo/mechanism_configb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10099,7 +10743,7 @@ public final class MechanismConfigClass {
     internal_static_apollo_mechanism_config_AuthorizeMechanismRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_AuthorizeMechanismRequest_descriptor,
-        new java.lang.String[] { "ConfigCode", "MechanismCode", "Status", });
+        new java.lang.String[] { "ConfigCode", "MechanismCode", "ConfigValue", "ConfigName", "DictType", "ConfigType", });
     internal_static_apollo_mechanism_config_ListMechanismAuthorizeRequest_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_mechanism_config_ListMechanismAuthorizeRequest_fieldAccessorTable = new
