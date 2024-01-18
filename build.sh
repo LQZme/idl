@@ -6,6 +6,8 @@ GO_OUT_DIR=go
 OPENAPI_V2_OUT_DIR=openapiv2
 
 rm -rf ${JAVA_OUT_DIR}/* ${GO_OUT_DIR}/*
+find ./openapiv2 -mindepth 1 -type d -exec rm -r {} +
+rm ./openapiv2/merged.swagger.json
 
 mkdir -p "${GO_OUT_DIR}"
 mkdir -p ./openapiv2
