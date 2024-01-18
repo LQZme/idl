@@ -88,12 +88,13 @@ message GetMechanismConfigResponse {
   repeated MechanismConfig items = 1;
 }
 message CheckDictStatusRequest {
-  string  config_code = 1; // 配置唯一标识
+  string  check_code = 1; // 配置唯一标识
   int64   status = 2; // 状态 1启用 -1停用
 }
 
 message ListMechanismAuthorizeRequest {
   string mechanism_code = 1; // 机构code
+  string check_code = 2;
 }
 
 message ListMechanismAuthorizeResponse {
