@@ -10,6 +10,20 @@ import "google/protobuf/empty.proto";
 
 
 service MechanismConfigService {
+  // 机构配置项启用、停用
+  rpc AuthorizeMechanism(AuthorizeMechanismRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      put: "/v1/mechanism_config_check_dict/{config_code}"
+      body: "*"
+    };
+  };
+  // 机构配置项启用、停用
+  rpc GlobalAuthorizeMechanism(AuthorizeMechanismRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      put: "/v1/global_config_change"
+      body: "*"
+    };
+  };
   // 获取全局配置列表
   rpc GlobalMechanismConfig(google.protobuf.Empty) returns(GlobalMechanismConfigResponse) {
     option (google.api.http) = {
@@ -32,23 +46,10 @@ service MechanismConfigService {
   // 获取机构配置项
   rpc GetMechanismConfig(GetMechanismConfigRequest) returns(GetMechanismConfigResponse) {
     option (google.api.http) = {
-      get: "/v1/get_mechanism_config"
+      get: "/v1/mechanism_authorize_change"
     };
   }
-  // 机构配置项启用、停用
-  rpc AuthorizeMechanism(AuthorizeMechanismRequest) returns(google.protobuf.Empty){
-    option (google.api.http) = {
-      put: "/v1/mechanism_config_check_dict/{config_code}"
-      body: "*"
-    };
-  };
-  // 机构配置项启用、停用
-  rpc GlobalAuthorizeMechanism(AuthorizeMechanismRequest) returns(google.protobuf.Empty){
-    option (google.api.http) = {
-      put: "/v1/mechanism_config_check_dict/{config_code}"
-      body: "*"
-    };
-  };
+
 
   //前端使用机构配置
   rpc MechanismConfigList(MechanismConfigListRequest) returns(MechanismConfigListResponse) {
