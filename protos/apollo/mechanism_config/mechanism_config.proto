@@ -35,8 +35,15 @@ service MechanismConfigService {
       get: "/v1/get_mechanism_config"
     };
   }
-  // 配置项启用、停用
+  // 机构配置项启用、停用
   rpc AuthorizeMechanism(AuthorizeMechanismRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      put: "/v1/mechanism_config_check_dict/{config_code}"
+      body: "*"
+    };
+  };
+  // 机构配置项启用、停用
+  rpc GlobalAuthorizeMechanism(AuthorizeMechanismRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
       put: "/v1/mechanism_config_check_dict/{config_code}"
       body: "*"
@@ -61,7 +68,7 @@ message MechanismConfig {
   string config_type = 5; // 配置类型 'switch','select','text'
   string dict_type = 6; // 字典类型  'check' 检查
   string config_value = 7; // 配置项序列化
-  int64  scope = 8; //范围，1全局 2个人
+  int64  scope = 8; //范围，1全局 2机构
 }
 
 // 机构授权表
