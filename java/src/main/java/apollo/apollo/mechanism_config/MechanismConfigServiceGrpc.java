@@ -15,6 +15,68 @@ public final class MechanismConfigServiceGrpc {
   public static final String SERVICE_NAME = "apollo.mechanism_config.MechanismConfigService";
 
   // Static method descriptors that strictly reflect the proto.
+  private static volatile io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest,
+      com.google.protobuf.Empty> getAuthorizeMechanismMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "AuthorizeMechanism",
+      requestType = apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest,
+      com.google.protobuf.Empty> getAuthorizeMechanismMethod() {
+    io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest, com.google.protobuf.Empty> getAuthorizeMechanismMethod;
+    if ((getAuthorizeMechanismMethod = MechanismConfigServiceGrpc.getAuthorizeMechanismMethod) == null) {
+      synchronized (MechanismConfigServiceGrpc.class) {
+        if ((getAuthorizeMechanismMethod = MechanismConfigServiceGrpc.getAuthorizeMechanismMethod) == null) {
+          MechanismConfigServiceGrpc.getAuthorizeMechanismMethod = getAuthorizeMechanismMethod =
+              io.grpc.MethodDescriptor.<apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "AuthorizeMechanism"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new MechanismConfigServiceMethodDescriptorSupplier("AuthorizeMechanism"))
+              .build();
+        }
+      }
+    }
+    return getAuthorizeMechanismMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest,
+      com.google.protobuf.Empty> getGlobalAuthorizeMechanismMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GlobalAuthorizeMechanism",
+      requestType = apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest,
+      com.google.protobuf.Empty> getGlobalAuthorizeMechanismMethod() {
+    io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest, com.google.protobuf.Empty> getGlobalAuthorizeMechanismMethod;
+    if ((getGlobalAuthorizeMechanismMethod = MechanismConfigServiceGrpc.getGlobalAuthorizeMechanismMethod) == null) {
+      synchronized (MechanismConfigServiceGrpc.class) {
+        if ((getGlobalAuthorizeMechanismMethod = MechanismConfigServiceGrpc.getGlobalAuthorizeMechanismMethod) == null) {
+          MechanismConfigServiceGrpc.getGlobalAuthorizeMechanismMethod = getGlobalAuthorizeMechanismMethod =
+              io.grpc.MethodDescriptor.<apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GlobalAuthorizeMechanism"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new MechanismConfigServiceMethodDescriptorSupplier("GlobalAuthorizeMechanism"))
+              .build();
+        }
+      }
+    }
+    return getGlobalAuthorizeMechanismMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
       apollo.mechanism_config.MechanismConfigClass.GlobalMechanismConfigResponse> getGlobalMechanismConfigMethod;
 
@@ -139,37 +201,6 @@ public final class MechanismConfigServiceGrpc {
     return getGetMechanismConfigMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest,
-      com.google.protobuf.Empty> getAuthorizeMechanismMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "AuthorizeMechanism",
-      requestType = apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest.class,
-      responseType = com.google.protobuf.Empty.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest,
-      com.google.protobuf.Empty> getAuthorizeMechanismMethod() {
-    io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest, com.google.protobuf.Empty> getAuthorizeMechanismMethod;
-    if ((getAuthorizeMechanismMethod = MechanismConfigServiceGrpc.getAuthorizeMechanismMethod) == null) {
-      synchronized (MechanismConfigServiceGrpc.class) {
-        if ((getAuthorizeMechanismMethod = MechanismConfigServiceGrpc.getAuthorizeMechanismMethod) == null) {
-          MechanismConfigServiceGrpc.getAuthorizeMechanismMethod = getAuthorizeMechanismMethod =
-              io.grpc.MethodDescriptor.<apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest, com.google.protobuf.Empty>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "AuthorizeMechanism"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
-              .setSchemaDescriptor(new MechanismConfigServiceMethodDescriptorSupplier("AuthorizeMechanism"))
-              .build();
-        }
-      }
-    }
-    return getAuthorizeMechanismMethod;
-  }
-
   private static volatile io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest,
       apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse> getMechanismConfigListMethod;
 
@@ -251,6 +282,26 @@ public final class MechanismConfigServiceGrpc {
 
     /**
      * <pre>
+     * 机构配置项启用、停用
+     * </pre>
+     */
+    public void authorizeMechanism(apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getAuthorizeMechanismMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 机构配置项启用、停用
+     * </pre>
+     */
+    public void globalAuthorizeMechanism(apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGlobalAuthorizeMechanismMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 获取全局配置列表
      * </pre>
      */
@@ -291,16 +342,6 @@ public final class MechanismConfigServiceGrpc {
 
     /**
      * <pre>
-     * 配置项启用、停用
-     * </pre>
-     */
-    public void authorizeMechanism(apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getAuthorizeMechanismMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
      *前端使用机构配置
      * </pre>
      */
@@ -311,6 +352,20 @@ public final class MechanismConfigServiceGrpc {
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
+          .addMethod(
+            getAuthorizeMechanismMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_AUTHORIZE_MECHANISM)))
+          .addMethod(
+            getGlobalAuthorizeMechanismMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_GLOBAL_AUTHORIZE_MECHANISM)))
           .addMethod(
             getGlobalMechanismConfigMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -340,13 +395,6 @@ public final class MechanismConfigServiceGrpc {
                 apollo.mechanism_config.MechanismConfigClass.GetMechanismConfigResponse>(
                   this, METHODID_GET_MECHANISM_CONFIG)))
           .addMethod(
-            getAuthorizeMechanismMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest,
-                com.google.protobuf.Empty>(
-                  this, METHODID_AUTHORIZE_MECHANISM)))
-          .addMethod(
             getMechanismConfigListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
@@ -369,6 +417,28 @@ public final class MechanismConfigServiceGrpc {
     protected MechanismConfigServiceStub build(
         io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
       return new MechanismConfigServiceStub(channel, callOptions);
+    }
+
+    /**
+     * <pre>
+     * 机构配置项启用、停用
+     * </pre>
+     */
+    public void authorizeMechanism(apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getAuthorizeMechanismMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 机构配置项启用、停用
+     * </pre>
+     */
+    public void globalAuthorizeMechanism(apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGlobalAuthorizeMechanismMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -417,17 +487,6 @@ public final class MechanismConfigServiceGrpc {
 
     /**
      * <pre>
-     * 配置项启用、停用
-     * </pre>
-     */
-    public void authorizeMechanism(apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getAuthorizeMechanismMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     * <pre>
      *前端使用机构配置
      * </pre>
      */
@@ -450,6 +509,26 @@ public final class MechanismConfigServiceGrpc {
     protected MechanismConfigServiceBlockingStub build(
         io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
       return new MechanismConfigServiceBlockingStub(channel, callOptions);
+    }
+
+    /**
+     * <pre>
+     * 机构配置项启用、停用
+     * </pre>
+     */
+    public com.google.protobuf.Empty authorizeMechanism(apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getAuthorizeMechanismMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 机构配置项启用、停用
+     * </pre>
+     */
+    public com.google.protobuf.Empty globalAuthorizeMechanism(apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGlobalAuthorizeMechanismMethod(), getCallOptions(), request);
     }
 
     /**
@@ -494,16 +573,6 @@ public final class MechanismConfigServiceGrpc {
 
     /**
      * <pre>
-     * 配置项启用、停用
-     * </pre>
-     */
-    public com.google.protobuf.Empty authorizeMechanism(apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getAuthorizeMechanismMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
      *前端使用机构配置
      * </pre>
      */
@@ -525,6 +594,28 @@ public final class MechanismConfigServiceGrpc {
     protected MechanismConfigServiceFutureStub build(
         io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
       return new MechanismConfigServiceFutureStub(channel, callOptions);
+    }
+
+    /**
+     * <pre>
+     * 机构配置项启用、停用
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> authorizeMechanism(
+        apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getAuthorizeMechanismMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 机构配置项启用、停用
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> globalAuthorizeMechanism(
+        apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGlobalAuthorizeMechanismMethod(), getCallOptions()), request);
     }
 
     /**
@@ -573,17 +664,6 @@ public final class MechanismConfigServiceGrpc {
 
     /**
      * <pre>
-     * 配置项启用、停用
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> authorizeMechanism(
-        apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getAuthorizeMechanismMethod(), getCallOptions()), request);
-    }
-
-    /**
-     * <pre>
      *前端使用机构配置
      * </pre>
      */
@@ -594,12 +674,13 @@ public final class MechanismConfigServiceGrpc {
     }
   }
 
-  private static final int METHODID_GLOBAL_MECHANISM_CONFIG = 0;
-  private static final int METHODID_LIST_MECHANISM_AUTHORIZE = 1;
-  private static final int METHODID_MECHANISM_AUTHORIZE_CHANGE_STATUS = 2;
-  private static final int METHODID_GET_MECHANISM_CONFIG = 3;
-  private static final int METHODID_AUTHORIZE_MECHANISM = 4;
-  private static final int METHODID_MECHANISM_CONFIG_LIST = 5;
+  private static final int METHODID_AUTHORIZE_MECHANISM = 0;
+  private static final int METHODID_GLOBAL_AUTHORIZE_MECHANISM = 1;
+  private static final int METHODID_GLOBAL_MECHANISM_CONFIG = 2;
+  private static final int METHODID_LIST_MECHANISM_AUTHORIZE = 3;
+  private static final int METHODID_MECHANISM_AUTHORIZE_CHANGE_STATUS = 4;
+  private static final int METHODID_GET_MECHANISM_CONFIG = 5;
+  private static final int METHODID_MECHANISM_CONFIG_LIST = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -618,6 +699,14 @@ public final class MechanismConfigServiceGrpc {
     @java.lang.SuppressWarnings("unchecked")
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
+        case METHODID_AUTHORIZE_MECHANISM:
+          serviceImpl.authorizeMechanism((apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_GLOBAL_AUTHORIZE_MECHANISM:
+          serviceImpl.globalAuthorizeMechanism((apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
         case METHODID_GLOBAL_MECHANISM_CONFIG:
           serviceImpl.globalMechanismConfig((com.google.protobuf.Empty) request,
               (io.grpc.stub.StreamObserver<apollo.mechanism_config.MechanismConfigClass.GlobalMechanismConfigResponse>) responseObserver);
@@ -633,10 +722,6 @@ public final class MechanismConfigServiceGrpc {
         case METHODID_GET_MECHANISM_CONFIG:
           serviceImpl.getMechanismConfig((apollo.mechanism_config.MechanismConfigClass.GetMechanismConfigRequest) request,
               (io.grpc.stub.StreamObserver<apollo.mechanism_config.MechanismConfigClass.GetMechanismConfigResponse>) responseObserver);
-          break;
-        case METHODID_AUTHORIZE_MECHANISM:
-          serviceImpl.authorizeMechanism((apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_MECHANISM_CONFIG_LIST:
           serviceImpl.mechanismConfigList((apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest) request,
@@ -703,11 +788,12 @@ public final class MechanismConfigServiceGrpc {
         if (result == null) {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new MechanismConfigServiceFileDescriptorSupplier())
+              .addMethod(getAuthorizeMechanismMethod())
+              .addMethod(getGlobalAuthorizeMechanismMethod())
               .addMethod(getGlobalMechanismConfigMethod())
               .addMethod(getListMechanismAuthorizeMethod())
               .addMethod(getMechanismAuthorizeChangeStatusMethod())
               .addMethod(getGetMechanismConfigMethod())
-              .addMethod(getAuthorizeMechanismMethod())
               .addMethod(getMechanismConfigListMethod())
               .build();
         }

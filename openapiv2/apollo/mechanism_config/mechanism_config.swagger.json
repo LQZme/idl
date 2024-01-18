@@ -16,7 +16,64 @@
     "application/json"
   ],
   "paths": {
-    "/v1/get_mechanism_config": {
+    "/v1/global_config_change": {
+      "put": {
+        "summary": "机构配置项启用、停用",
+        "operationId": "MechanismConfigService_GlobalAuthorizeMechanism",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mechanism_configAuthorizeMechanismRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MechanismConfigService"
+        ]
+      }
+    },
+    "/v1/global_mechanism_config": {
+      "get": {
+        "summary": "获取全局配置列表",
+        "operationId": "MechanismConfigService_GlobalMechanismConfig",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mechanism_configGlobalMechanismConfigResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "MechanismConfigService"
+        ]
+      }
+    },
+    "/v1/mechanism_authorize_change": {
       "get": {
         "summary": "获取机构配置项",
         "operationId": "MechanismConfigService_GetMechanismConfig",
@@ -43,29 +100,6 @@
             "type": "string"
           }
         ],
-        "tags": [
-          "MechanismConfigService"
-        ]
-      }
-    },
-    "/v1/global_mechanism_config": {
-      "get": {
-        "summary": "获取全局配置列表",
-        "operationId": "MechanismConfigService_GlobalMechanismConfig",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/mechanism_configGlobalMechanismConfigResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
         "tags": [
           "MechanismConfigService"
         ]
@@ -191,7 +225,7 @@
     },
     "/v1/mechanism_config_check_dict/{config_code}": {
       "put": {
-        "summary": "配置项启用、停用",
+        "summary": "机构配置项启用、停用",
         "operationId": "MechanismConfigService_AuthorizeMechanism",
         "responses": {
           "200": {
@@ -254,6 +288,35 @@
     }
   },
   "definitions": {
+    "mechanism_configAuthorizeMechanismRequest": {
+      "type": "object",
+      "properties": {
+        "config_code": {
+          "type": "string",
+          "title": "配置唯一标识"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "config_value": {
+          "type": "string",
+          "title": "状态 1启用 -1停用"
+        },
+        "config_name": {
+          "type": "string",
+          "title": "配置名称"
+        },
+        "dict_type": {
+          "type": "string",
+          "title": "字典类型  'check' 检查"
+        },
+        "config_type": {
+          "type": "string",
+          "title": "配置类型 'switch','select','text'"
+        }
+      }
+    },
     "mechanism_configGetMechanismConfigResponse": {
       "type": "object",
       "properties": {
@@ -351,7 +414,7 @@
         "scope": {
           "type": "string",
           "format": "int64",
-          "title": "范围，1全局 2个人"
+          "title": "范围，1全局 2机构"
         }
       },
       "title": "机构配置表"
