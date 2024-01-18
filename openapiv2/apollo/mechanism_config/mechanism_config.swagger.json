@@ -190,7 +190,7 @@
     "/v1/mechanism_config_check_dict/{check_code}": {
       "put": {
         "summary": "配置项启用、停用",
-        "operationId": "MechanismConfigService_MechanismConfigChangeStatus",
+        "operationId": "MechanismConfigService_AuthorizeMechanism",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -221,6 +221,10 @@
             "schema": {
               "type": "object",
               "properties": {
+                "mechanism_code": {
+                  "type": "string",
+                  "title": "机构code"
+                },
                 "status": {
                   "type": "string",
                   "format": "int64",
@@ -329,14 +333,6 @@
         "config_value": {
           "type": "string",
           "title": "配置项序列化"
-        },
-        "operator": {
-          "type": "string",
-          "title": "操作人"
-        },
-        "operation_time": {
-          "type": "string",
-          "title": "操作时间"
         },
         "scope": {
           "type": "string",

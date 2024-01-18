@@ -71,10 +71,6 @@ func (m *MechanismConfig) validate(all bool) error {
 
 	// no validation rules for ConfigValue
 
-	// no validation rules for Operator
-
-	// no validation rules for OperationTime
-
 	// no validation rules for Scope
 
 	if len(errors) > 0 {
@@ -644,22 +640,22 @@ var _ interface {
 	ErrorName() string
 } = GetMechanismConfigResponseValidationError{}
 
-// Validate checks the field values on CheckDictStatusRequest with the rules
+// Validate checks the field values on AuthorizeMechanismRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
-func (m *CheckDictStatusRequest) Validate() error {
+func (m *AuthorizeMechanismRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on CheckDictStatusRequest with the rules
-// defined in the proto definition for this message. If any rules are
+// ValidateAll checks the field values on AuthorizeMechanismRequest with the
+// rules defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// CheckDictStatusRequestMultiError, or nil if none found.
-func (m *CheckDictStatusRequest) ValidateAll() error {
+// AuthorizeMechanismRequestMultiError, or nil if none found.
+func (m *AuthorizeMechanismRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *CheckDictStatusRequest) validate(all bool) error {
+func (m *AuthorizeMechanismRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -668,22 +664,24 @@ func (m *CheckDictStatusRequest) validate(all bool) error {
 
 	// no validation rules for CheckCode
 
+	// no validation rules for MechanismCode
+
 	// no validation rules for Status
 
 	if len(errors) > 0 {
-		return CheckDictStatusRequestMultiError(errors)
+		return AuthorizeMechanismRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// CheckDictStatusRequestMultiError is an error wrapping multiple validation
-// errors returned by CheckDictStatusRequest.ValidateAll() if the designated
-// constraints aren't met.
-type CheckDictStatusRequestMultiError []error
+// AuthorizeMechanismRequestMultiError is an error wrapping multiple validation
+// errors returned by AuthorizeMechanismRequest.ValidateAll() if the
+// designated constraints aren't met.
+type AuthorizeMechanismRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m CheckDictStatusRequestMultiError) Error() string {
+func (m AuthorizeMechanismRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -692,11 +690,11 @@ func (m CheckDictStatusRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m CheckDictStatusRequestMultiError) AllErrors() []error { return m }
+func (m AuthorizeMechanismRequestMultiError) AllErrors() []error { return m }
 
-// CheckDictStatusRequestValidationError is the validation error returned by
-// CheckDictStatusRequest.Validate if the designated constraints aren't met.
-type CheckDictStatusRequestValidationError struct {
+// AuthorizeMechanismRequestValidationError is the validation error returned by
+// AuthorizeMechanismRequest.Validate if the designated constraints aren't met.
+type AuthorizeMechanismRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -704,24 +702,24 @@ type CheckDictStatusRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e CheckDictStatusRequestValidationError) Field() string { return e.field }
+func (e AuthorizeMechanismRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e CheckDictStatusRequestValidationError) Reason() string { return e.reason }
+func (e AuthorizeMechanismRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e CheckDictStatusRequestValidationError) Cause() error { return e.cause }
+func (e AuthorizeMechanismRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e CheckDictStatusRequestValidationError) Key() bool { return e.key }
+func (e AuthorizeMechanismRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e CheckDictStatusRequestValidationError) ErrorName() string {
-	return "CheckDictStatusRequestValidationError"
+func (e AuthorizeMechanismRequestValidationError) ErrorName() string {
+	return "AuthorizeMechanismRequestValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e CheckDictStatusRequestValidationError) Error() string {
+func (e AuthorizeMechanismRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -733,14 +731,14 @@ func (e CheckDictStatusRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sCheckDictStatusRequest.%s: %s%s",
+		"invalid %sAuthorizeMechanismRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = CheckDictStatusRequestValidationError{}
+var _ error = AuthorizeMechanismRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -748,7 +746,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = CheckDictStatusRequestValidationError{}
+} = AuthorizeMechanismRequestValidationError{}
 
 // Validate checks the field values on ListMechanismAuthorizeRequest with the
 // rules defined in the proto definition for this message. If any rules are

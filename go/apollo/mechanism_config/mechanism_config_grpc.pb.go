@@ -32,7 +32,7 @@ type MechanismConfigServiceClient interface {
 	// 获取机构配置项
 	GetMechanismConfig(ctx context.Context, in *GetMechanismConfigRequest, opts ...grpc.CallOption) (*GetMechanismConfigResponse, error)
 	// 配置项启用、停用
-	MechanismConfigChangeStatus(ctx context.Context, in *CheckDictStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	AuthorizeMechanism(ctx context.Context, in *AuthorizeMechanismRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 前端使用机构配置
 	MechanismConfigList(ctx context.Context, in *MechanismConfigListRequest, opts ...grpc.CallOption) (*MechanismConfigListResponse, error)
 }
@@ -81,9 +81,9 @@ func (c *mechanismConfigServiceClient) GetMechanismConfig(ctx context.Context, i
 	return out, nil
 }
 
-func (c *mechanismConfigServiceClient) MechanismConfigChangeStatus(ctx context.Context, in *CheckDictStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *mechanismConfigServiceClient) AuthorizeMechanism(ctx context.Context, in *AuthorizeMechanismRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/apollo.mechanism_config.MechanismConfigService/MechanismConfigChangeStatus", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/apollo.mechanism_config.MechanismConfigService/AuthorizeMechanism", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -112,7 +112,7 @@ type MechanismConfigServiceServer interface {
 	// 获取机构配置项
 	GetMechanismConfig(context.Context, *GetMechanismConfigRequest) (*GetMechanismConfigResponse, error)
 	// 配置项启用、停用
-	MechanismConfigChangeStatus(context.Context, *CheckDictStatusRequest) (*emptypb.Empty, error)
+	AuthorizeMechanism(context.Context, *AuthorizeMechanismRequest) (*emptypb.Empty, error)
 	// 前端使用机构配置
 	MechanismConfigList(context.Context, *MechanismConfigListRequest) (*MechanismConfigListResponse, error)
 	mustEmbedUnimplementedMechanismConfigServiceServer()
@@ -134,8 +134,8 @@ func (UnimplementedMechanismConfigServiceServer) MechanismAuthorizeChangeStatus(
 func (UnimplementedMechanismConfigServiceServer) GetMechanismConfig(context.Context, *GetMechanismConfigRequest) (*GetMechanismConfigResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetMechanismConfig not implemented")
 }
-func (UnimplementedMechanismConfigServiceServer) MechanismConfigChangeStatus(context.Context, *CheckDictStatusRequest) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method MechanismConfigChangeStatus not implemented")
+func (UnimplementedMechanismConfigServiceServer) AuthorizeMechanism(context.Context, *AuthorizeMechanismRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method AuthorizeMechanism not implemented")
 }
 func (UnimplementedMechanismConfigServiceServer) MechanismConfigList(context.Context, *MechanismConfigListRequest) (*MechanismConfigListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MechanismConfigList not implemented")
@@ -226,20 +226,20 @@ func _MechanismConfigService_GetMechanismConfig_Handler(srv interface{}, ctx con
 	return interceptor(ctx, in, info, handler)
 }
 
-func _MechanismConfigService_MechanismConfigChangeStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CheckDictStatusRequest)
+func _MechanismConfigService_AuthorizeMechanism_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(AuthorizeMechanismRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(MechanismConfigServiceServer).MechanismConfigChangeStatus(ctx, in)
+		return srv.(MechanismConfigServiceServer).AuthorizeMechanism(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.mechanism_config.MechanismConfigService/MechanismConfigChangeStatus",
+		FullMethod: "/apollo.mechanism_config.MechanismConfigService/AuthorizeMechanism",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MechanismConfigServiceServer).MechanismConfigChangeStatus(ctx, req.(*CheckDictStatusRequest))
+		return srv.(MechanismConfigServiceServer).AuthorizeMechanism(ctx, req.(*AuthorizeMechanismRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -286,8 +286,8 @@ var MechanismConfigService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _MechanismConfigService_GetMechanismConfig_Handler,
 		},
 		{
-			MethodName: "MechanismConfigChangeStatus",
-			Handler:    _MechanismConfigService_MechanismConfigChangeStatus_Handler,
+			MethodName: "AuthorizeMechanism",
+			Handler:    _MechanismConfigService_AuthorizeMechanism_Handler,
 		},
 		{
 			MethodName: "MechanismConfigList",
