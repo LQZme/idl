@@ -4987,20 +4987,20 @@ public final class MechanismConfigClass {
      * 配置唯一标识
      * </pre>
      *
-     * <code>string check_code = 1;</code>
-     * @return The checkCode.
+     * <code>string config_code = 1;</code>
+     * @return The configCode.
      */
-    java.lang.String getCheckCode();
+    java.lang.String getConfigCode();
     /**
      * <pre>
      * 配置唯一标识
      * </pre>
      *
-     * <code>string check_code = 1;</code>
-     * @return The bytes for checkCode.
+     * <code>string config_code = 1;</code>
+     * @return The bytes for configCode.
      */
     com.google.protobuf.ByteString
-        getCheckCodeBytes();
+        getConfigCodeBytes();
 
     /**
      * <pre>
@@ -5045,7 +5045,7 @@ public final class MechanismConfigClass {
       super(builder);
     }
     private AuthorizeMechanismRequest() {
-      checkCode_ = "";
+      configCode_ = "";
       mechanismCode_ = "";
     }
 
@@ -5069,27 +5069,27 @@ public final class MechanismConfigClass {
               apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest.class, apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest.Builder.class);
     }
 
-    public static final int CHECK_CODE_FIELD_NUMBER = 1;
+    public static final int CONFIG_CODE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object checkCode_ = "";
+    private volatile java.lang.Object configCode_ = "";
     /**
      * <pre>
      * 配置唯一标识
      * </pre>
      *
-     * <code>string check_code = 1;</code>
-     * @return The checkCode.
+     * <code>string config_code = 1;</code>
+     * @return The configCode.
      */
     @java.lang.Override
-    public java.lang.String getCheckCode() {
-      java.lang.Object ref = checkCode_;
+    public java.lang.String getConfigCode() {
+      java.lang.Object ref = configCode_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        checkCode_ = s;
+        configCode_ = s;
         return s;
       }
     }
@@ -5098,18 +5098,18 @@ public final class MechanismConfigClass {
      * 配置唯一标识
      * </pre>
      *
-     * <code>string check_code = 1;</code>
-     * @return The bytes for checkCode.
+     * <code>string config_code = 1;</code>
+     * @return The bytes for configCode.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getCheckCodeBytes() {
-      java.lang.Object ref = checkCode_;
+        getConfigCodeBytes() {
+      java.lang.Object ref = configCode_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        checkCode_ = b;
+        configCode_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -5192,8 +5192,8 @@ public final class MechanismConfigClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, configCode_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismCode_);
@@ -5210,8 +5210,8 @@ public final class MechanismConfigClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, configCode_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mechanismCode_);
@@ -5235,8 +5235,8 @@ public final class MechanismConfigClass {
       }
       apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest other = (apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest) obj;
 
-      if (!getCheckCode()
-          .equals(other.getCheckCode())) return false;
+      if (!getConfigCode()
+          .equals(other.getConfigCode())) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
       if (getStatus()
@@ -5252,8 +5252,8 @@ public final class MechanismConfigClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CHECK_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getCheckCode().hashCode();
+      hash = (37 * hash) + CONFIG_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getConfigCode().hashCode();
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
@@ -5390,7 +5390,7 @@ public final class MechanismConfigClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        checkCode_ = "";
+        configCode_ = "";
         mechanismCode_ = "";
         status_ = 0L;
         return this;
@@ -5427,7 +5427,7 @@ public final class MechanismConfigClass {
       private void buildPartial0(apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.checkCode_ = checkCode_;
+          result.configCode_ = configCode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.mechanismCode_ = mechanismCode_;
@@ -5481,8 +5481,8 @@ public final class MechanismConfigClass {
 
       public Builder mergeFrom(apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest other) {
         if (other == apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest.getDefaultInstance()) return this;
-        if (!other.getCheckCode().isEmpty()) {
-          checkCode_ = other.checkCode_;
+        if (!other.getConfigCode().isEmpty()) {
+          configCode_ = other.configCode_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
@@ -5521,7 +5521,7 @@ public final class MechanismConfigClass {
                 done = true;
                 break;
               case 10: {
-                checkCode_ = input.readStringRequireUtf8();
+                configCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
@@ -5552,22 +5552,22 @@ public final class MechanismConfigClass {
       }
       private int bitField0_;
 
-      private java.lang.Object checkCode_ = "";
+      private java.lang.Object configCode_ = "";
       /**
        * <pre>
        * 配置唯一标识
        * </pre>
        *
-       * <code>string check_code = 1;</code>
-       * @return The checkCode.
+       * <code>string config_code = 1;</code>
+       * @return The configCode.
        */
-      public java.lang.String getCheckCode() {
-        java.lang.Object ref = checkCode_;
+      public java.lang.String getConfigCode() {
+        java.lang.Object ref = configCode_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          checkCode_ = s;
+          configCode_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -5578,17 +5578,17 @@ public final class MechanismConfigClass {
        * 配置唯一标识
        * </pre>
        *
-       * <code>string check_code = 1;</code>
-       * @return The bytes for checkCode.
+       * <code>string config_code = 1;</code>
+       * @return The bytes for configCode.
        */
       public com.google.protobuf.ByteString
-          getCheckCodeBytes() {
-        java.lang.Object ref = checkCode_;
+          getConfigCodeBytes() {
+        java.lang.Object ref = configCode_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          checkCode_ = b;
+          configCode_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -5599,14 +5599,14 @@ public final class MechanismConfigClass {
        * 配置唯一标识
        * </pre>
        *
-       * <code>string check_code = 1;</code>
-       * @param value The checkCode to set.
+       * <code>string config_code = 1;</code>
+       * @param value The configCode to set.
        * @return This builder for chaining.
        */
-      public Builder setCheckCode(
+      public Builder setConfigCode(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        checkCode_ = value;
+        configCode_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -5616,11 +5616,11 @@ public final class MechanismConfigClass {
        * 配置唯一标识
        * </pre>
        *
-       * <code>string check_code = 1;</code>
+       * <code>string config_code = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCheckCode() {
-        checkCode_ = getDefaultInstance().getCheckCode();
+      public Builder clearConfigCode() {
+        configCode_ = getDefaultInstance().getConfigCode();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -5630,15 +5630,15 @@ public final class MechanismConfigClass {
        * 配置唯一标识
        * </pre>
        *
-       * <code>string check_code = 1;</code>
-       * @param value The bytes for checkCode to set.
+       * <code>string config_code = 1;</code>
+       * @param value The bytes for configCode to set.
        * @return This builder for chaining.
        */
-      public Builder setCheckCodeBytes(
+      public Builder setConfigCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        checkCode_ = value;
+        configCode_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -5868,16 +5868,16 @@ public final class MechanismConfigClass {
         getMechanismCodeBytes();
 
     /**
-     * <code>string check_code = 2;</code>
-     * @return The checkCode.
+     * <code>string config_code = 2;</code>
+     * @return The configCode.
      */
-    java.lang.String getCheckCode();
+    java.lang.String getConfigCode();
     /**
-     * <code>string check_code = 2;</code>
-     * @return The bytes for checkCode.
+     * <code>string config_code = 2;</code>
+     * @return The bytes for configCode.
      */
     com.google.protobuf.ByteString
-        getCheckCodeBytes();
+        getConfigCodeBytes();
   }
   /**
    * Protobuf type {@code apollo.mechanism_config.ListMechanismAuthorizeRequest}
@@ -5893,7 +5893,7 @@ public final class MechanismConfigClass {
     }
     private ListMechanismAuthorizeRequest() {
       mechanismCode_ = "";
-      checkCode_ = "";
+      configCode_ = "";
     }
 
     @java.lang.Override
@@ -5963,39 +5963,39 @@ public final class MechanismConfigClass {
       }
     }
 
-    public static final int CHECK_CODE_FIELD_NUMBER = 2;
+    public static final int CONFIG_CODE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object checkCode_ = "";
+    private volatile java.lang.Object configCode_ = "";
     /**
-     * <code>string check_code = 2;</code>
-     * @return The checkCode.
+     * <code>string config_code = 2;</code>
+     * @return The configCode.
      */
     @java.lang.Override
-    public java.lang.String getCheckCode() {
-      java.lang.Object ref = checkCode_;
+    public java.lang.String getConfigCode() {
+      java.lang.Object ref = configCode_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        checkCode_ = s;
+        configCode_ = s;
         return s;
       }
     }
     /**
-     * <code>string check_code = 2;</code>
-     * @return The bytes for checkCode.
+     * <code>string config_code = 2;</code>
+     * @return The bytes for configCode.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getCheckCodeBytes() {
-      java.lang.Object ref = checkCode_;
+        getConfigCodeBytes() {
+      java.lang.Object ref = configCode_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        checkCode_ = b;
+        configCode_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -6019,8 +6019,8 @@ public final class MechanismConfigClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, checkCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, configCode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -6034,8 +6034,8 @@ public final class MechanismConfigClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, mechanismCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, checkCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, configCode_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -6054,8 +6054,8 @@ public final class MechanismConfigClass {
 
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
-      if (!getCheckCode()
-          .equals(other.getCheckCode())) return false;
+      if (!getConfigCode()
+          .equals(other.getConfigCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -6069,8 +6069,8 @@ public final class MechanismConfigClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
-      hash = (37 * hash) + CHECK_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getCheckCode().hashCode();
+      hash = (37 * hash) + CONFIG_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getConfigCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -6203,7 +6203,7 @@ public final class MechanismConfigClass {
         super.clear();
         bitField0_ = 0;
         mechanismCode_ = "";
-        checkCode_ = "";
+        configCode_ = "";
         return this;
       }
 
@@ -6241,7 +6241,7 @@ public final class MechanismConfigClass {
           result.mechanismCode_ = mechanismCode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.checkCode_ = checkCode_;
+          result.configCode_ = configCode_;
         }
       }
 
@@ -6294,8 +6294,8 @@ public final class MechanismConfigClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getCheckCode().isEmpty()) {
-          checkCode_ = other.checkCode_;
+        if (!other.getConfigCode().isEmpty()) {
+          configCode_ = other.configCode_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
@@ -6331,7 +6331,7 @@ public final class MechanismConfigClass {
                 break;
               } // case 10
               case 18: {
-                checkCode_ = input.readStringRequireUtf8();
+                configCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
@@ -6444,73 +6444,73 @@ public final class MechanismConfigClass {
         return this;
       }
 
-      private java.lang.Object checkCode_ = "";
+      private java.lang.Object configCode_ = "";
       /**
-       * <code>string check_code = 2;</code>
-       * @return The checkCode.
+       * <code>string config_code = 2;</code>
+       * @return The configCode.
        */
-      public java.lang.String getCheckCode() {
-        java.lang.Object ref = checkCode_;
+      public java.lang.String getConfigCode() {
+        java.lang.Object ref = configCode_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          checkCode_ = s;
+          configCode_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string check_code = 2;</code>
-       * @return The bytes for checkCode.
+       * <code>string config_code = 2;</code>
+       * @return The bytes for configCode.
        */
       public com.google.protobuf.ByteString
-          getCheckCodeBytes() {
-        java.lang.Object ref = checkCode_;
+          getConfigCodeBytes() {
+        java.lang.Object ref = configCode_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          checkCode_ = b;
+          configCode_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string check_code = 2;</code>
-       * @param value The checkCode to set.
+       * <code>string config_code = 2;</code>
+       * @param value The configCode to set.
        * @return This builder for chaining.
        */
-      public Builder setCheckCode(
+      public Builder setConfigCode(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        checkCode_ = value;
+        configCode_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string check_code = 2;</code>
+       * <code>string config_code = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCheckCode() {
-        checkCode_ = getDefaultInstance().getCheckCode();
+      public Builder clearConfigCode() {
+        configCode_ = getDefaultInstance().getConfigCode();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
       /**
-       * <code>string check_code = 2;</code>
-       * @param value The bytes for checkCode to set.
+       * <code>string config_code = 2;</code>
+       * @param value The bytes for configCode to set.
        * @return This builder for chaining.
        */
-      public Builder setCheckCodeBytes(
+      public Builder setConfigCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        checkCode_ = value;
+        configCode_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -6574,6 +6574,687 @@ public final class MechanismConfigClass {
 
     @java.lang.Override
     public apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface MechanismAuthorizeChangeStatusRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.mechanism_config.MechanismAuthorizeChangeStatusRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     * 状态 1启用 -1停用
+     * </pre>
+     *
+     * <code>int64 status = 2;</code>
+     * @return The status.
+     */
+    long getStatus();
+  }
+  /**
+   * Protobuf type {@code apollo.mechanism_config.MechanismAuthorizeChangeStatusRequest}
+   */
+  public static final class MechanismAuthorizeChangeStatusRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.mechanism_config.MechanismAuthorizeChangeStatusRequest)
+      MechanismAuthorizeChangeStatusRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use MechanismAuthorizeChangeStatusRequest.newBuilder() to construct.
+    private MechanismAuthorizeChangeStatusRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private MechanismAuthorizeChangeStatusRequest() {
+      mechanismCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new MechanismAuthorizeChangeStatusRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismAuthorizeChangeStatusRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismAuthorizeChangeStatusRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest.class, apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest.Builder.class);
+    }
+
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int STATUS_FIELD_NUMBER = 2;
+    private long status_ = 0L;
+    /**
+     * <pre>
+     * 状态 1启用 -1停用
+     * </pre>
+     *
+     * <code>int64 status = 2;</code>
+     * @return The status.
+     */
+    @java.lang.Override
+    public long getStatus() {
+      return status_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismCode_);
+      }
+      if (status_ != 0L) {
+        output.writeInt64(2, status_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, mechanismCode_);
+      }
+      if (status_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, status_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest)) {
+        return super.equals(obj);
+      }
+      apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest other = (apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest) obj;
+
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (getStatus()
+          != other.getStatus()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getStatus());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.mechanism_config.MechanismAuthorizeChangeStatusRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.mechanism_config.MechanismAuthorizeChangeStatusRequest)
+        apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismAuthorizeChangeStatusRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismAuthorizeChangeStatusRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest.class, apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest.Builder.class);
+      }
+
+      // Construct using apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        mechanismCode_ = "";
+        status_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismAuthorizeChangeStatusRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest getDefaultInstanceForType() {
+        return apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest build() {
+        apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest buildPartial() {
+        apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest result = new apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.status_ = status_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest) {
+          return mergeFrom((apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest other) {
+        if (other == apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest.getDefaultInstance()) return this;
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (other.getStatus() != 0L) {
+          setStatus(other.getStatus());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 16: {
+                status_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private long status_ ;
+      /**
+       * <pre>
+       * 状态 1启用 -1停用
+       * </pre>
+       *
+       * <code>int64 status = 2;</code>
+       * @return The status.
+       */
+      @java.lang.Override
+      public long getStatus() {
+        return status_;
+      }
+      /**
+       * <pre>
+       * 状态 1启用 -1停用
+       * </pre>
+       *
+       * <code>int64 status = 2;</code>
+       * @param value The status to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStatus(long value) {
+
+        status_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 状态 1启用 -1停用
+       * </pre>
+       *
+       * <code>int64 status = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStatus() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        status_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.mechanism_config.MechanismAuthorizeChangeStatusRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.mechanism_config.MechanismAuthorizeChangeStatusRequest)
+    private static final apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest();
+    }
+
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<MechanismAuthorizeChangeStatusRequest>
+        PARSER = new com.google.protobuf.AbstractParser<MechanismAuthorizeChangeStatusRequest>() {
+      @java.lang.Override
+      public MechanismAuthorizeChangeStatusRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<MechanismAuthorizeChangeStatusRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<MechanismAuthorizeChangeStatusRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -9284,6 +9965,11 @@ public final class MechanismConfigClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_mechanism_config_ListMechanismAuthorizeRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_mechanism_config_MechanismAuthorizeChangeStatusRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_mechanism_config_MechanismAuthorizeChangeStatusRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_mechanism_config_ListMechanismAuthorizeResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -9328,46 +10014,49 @@ public final class MechanismConfigClass {
       "MechanismConfigRequest\022\026\n\016mechanism_code" +
       "\030\001 \001(\t\"U\n\032GetMechanismConfigResponse\0227\n\005" +
       "items\030\001 \003(\0132(.apollo.mechanism_config.Me" +
-      "chanismConfig\"W\n\031AuthorizeMechanismReque" +
-      "st\022\022\n\ncheck_code\030\001 \001(\t\022\026\n\016mechanism_code" +
-      "\030\002 \001(\t\022\016\n\006status\030\003 \001(\003\"K\n\035ListMechanismA" +
-      "uthorizeRequest\022\026\n\016mechanism_code\030\001 \001(\t\022" +
-      "\022\n\ncheck_code\030\002 \001(\t\"\\\n\036ListMechanismAuth" +
-      "orizeResponse\022:\n\005items\030\001 \003(\0132+.apollo.me" +
-      "chanism_config.MechanismAuthorize\"R\n(Mec" +
-      "hanismAuthorizeCheckDictStatusRequest\022\026\n" +
-      "\016mechanism_code\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\"4\n" +
-      "\032MechanismConfigListRequest\022\026\n\016mechanism" +
-      "_code\030\001 \001(\t\"6\n\033MechanismConfigListRespon" +
-      "se\022\027\n\017MechanismConfig\030\001 \003(\t2\360\007\n\026Mechanis" +
-      "mConfigService\022\214\001\n\025GlobalMechanismConfig" +
-      "\022\026.google.protobuf.Empty\0326.apollo.mechan" +
-      "ism_config.GlobalMechanismConfigResponse" +
-      "\"#\202\323\344\223\002\035\022\033/v1/global_mechanism_config\022\247\001" +
-      "\n\026ListMechanismAuthorize\0226.apollo.mechan" +
-      "ism_config.ListMechanismAuthorizeRequest" +
-      "\0327.apollo.mechanism_config.ListMechanism" +
-      "AuthorizeResponse\"\034\202\323\344\223\002\026\022\024/v1/mechanism" +
-      "_config\022\254\001\n\036MechanismAuthorizeChangeStat" +
-      "us\0226.apollo.mechanism_config.ListMechani" +
-      "smAuthorizeRequest\032\026.google.protobuf.Emp" +
-      "ty\":\202\323\344\223\0024\032//v1/mechanism_authorize_chec" +
-      "k_dict/{check_code}:\001*\022\237\001\n\022GetMechanismC" +
-      "onfig\0222.apollo.mechanism_config.GetMecha" +
-      "nismConfigRequest\0323.apollo.mechanism_con" +
-      "fig.GetMechanismConfigResponse\" \202\323\344\223\002\032\022\030" +
-      "/v1/get_mechanism_config\022\231\001\n\022AuthorizeMe" +
-      "chanism\0222.apollo.mechanism_config.Author" +
-      "izeMechanismRequest\032\026.google.protobuf.Em" +
-      "pty\"7\202\323\344\223\0021\032,/v1/mechanism_config_check_" +
-      "dict/{check_code}:\001*\022\257\001\n\023MechanismConfig" +
-      "List\0223.apollo.mechanism_config.Mechanism" +
-      "ConfigListRequest\0324.apollo.mechanism_con" +
-      "fig.MechanismConfigListResponse\"-\202\323\344\223\002\'\022" +
-      "%/v1/mechanism_config/{mechanism_code}Bj" +
-      "\n\027apollo.mechanism_configB\024MechanismConf" +
-      "igClassZ9gitlab.yzygs.com/physician/idl/" +
-      "go/apollo/mechanism_configb\006proto3"
+      "chanismConfig\"X\n\031AuthorizeMechanismReque" +
+      "st\022\023\n\013config_code\030\001 \001(\t\022\026\n\016mechanism_cod" +
+      "e\030\002 \001(\t\022\016\n\006status\030\003 \001(\003\"L\n\035ListMechanism" +
+      "AuthorizeRequest\022\026\n\016mechanism_code\030\001 \001(\t" +
+      "\022\023\n\013config_code\030\002 \001(\t\"O\n%MechanismAuthor" +
+      "izeChangeStatusRequest\022\026\n\016mechanism_code" +
+      "\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\"\\\n\036ListMechanismA" +
+      "uthorizeResponse\022:\n\005items\030\001 \003(\0132+.apollo" +
+      ".mechanism_config.MechanismAuthorize\"R\n(" +
+      "MechanismAuthorizeCheckDictStatusRequest" +
+      "\022\026\n\016mechanism_code\030\001 \001(\t\022\016\n\006status\030\002 \001(\003" +
+      "\"4\n\032MechanismConfigListRequest\022\026\n\016mechan" +
+      "ism_code\030\001 \001(\t\"6\n\033MechanismConfigListRes" +
+      "ponse\022\027\n\017MechanismConfig\030\001 \003(\t2\371\007\n\026Mecha" +
+      "nismConfigService\022\214\001\n\025GlobalMechanismCon" +
+      "fig\022\026.google.protobuf.Empty\0326.apollo.mec" +
+      "hanism_config.GlobalMechanismConfigRespo" +
+      "nse\"#\202\323\344\223\002\035\022\033/v1/global_mechanism_config" +
+      "\022\247\001\n\026ListMechanismAuthorize\0226.apollo.mec" +
+      "hanism_config.ListMechanismAuthorizeRequ" +
+      "est\0327.apollo.mechanism_config.ListMechan" +
+      "ismAuthorizeResponse\"\034\202\323\344\223\002\026\022\024/v1/mechan" +
+      "ism_config\022\264\001\n\036MechanismAuthorizeChangeS" +
+      "tatus\022>.apollo.mechanism_config.Mechanis" +
+      "mAuthorizeChangeStatusRequest\032\026.google.p" +
+      "rotobuf.Empty\":\202\323\344\223\0024\032//v1/mechanism_aut" +
+      "horize_change/{mechanism_code}:\001*\022\237\001\n\022Ge" +
+      "tMechanismConfig\0222.apollo.mechanism_conf" +
+      "ig.GetMechanismConfigRequest\0323.apollo.me" +
+      "chanism_config.GetMechanismConfigRespons" +
+      "e\" \202\323\344\223\002\032\022\030/v1/get_mechanism_config\022\232\001\n\022" +
+      "AuthorizeMechanism\0222.apollo.mechanism_co" +
+      "nfig.AuthorizeMechanismRequest\032\026.google." +
+      "protobuf.Empty\"8\202\323\344\223\0022\032-/v1/mechanism_co" +
+      "nfig_check_dict/{config_code}:\001*\022\257\001\n\023Mec" +
+      "hanismConfigList\0223.apollo.mechanism_conf" +
+      "ig.MechanismConfigListRequest\0324.apollo.m" +
+      "echanism_config.MechanismConfigListRespo" +
+      "nse\"-\202\323\344\223\002\'\022%/v1/mechanism_config/{mecha" +
+      "nism_code}Bj\n\027apollo.mechanism_configB\024M" +
+      "echanismConfigClassZ9gitlab.yzygs.com/ph" +
+      "ysician/idl/go/apollo/mechanism_configb\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -9410,33 +10099,39 @@ public final class MechanismConfigClass {
     internal_static_apollo_mechanism_config_AuthorizeMechanismRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_AuthorizeMechanismRequest_descriptor,
-        new java.lang.String[] { "CheckCode", "MechanismCode", "Status", });
+        new java.lang.String[] { "ConfigCode", "MechanismCode", "Status", });
     internal_static_apollo_mechanism_config_ListMechanismAuthorizeRequest_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_mechanism_config_ListMechanismAuthorizeRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_ListMechanismAuthorizeRequest_descriptor,
-        new java.lang.String[] { "MechanismCode", "CheckCode", });
-    internal_static_apollo_mechanism_config_ListMechanismAuthorizeResponse_descriptor =
+        new java.lang.String[] { "MechanismCode", "ConfigCode", });
+    internal_static_apollo_mechanism_config_MechanismAuthorizeChangeStatusRequest_descriptor =
       getDescriptor().getMessageTypes().get(7);
+    internal_static_apollo_mechanism_config_MechanismAuthorizeChangeStatusRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_mechanism_config_MechanismAuthorizeChangeStatusRequest_descriptor,
+        new java.lang.String[] { "MechanismCode", "Status", });
+    internal_static_apollo_mechanism_config_ListMechanismAuthorizeResponse_descriptor =
+      getDescriptor().getMessageTypes().get(8);
     internal_static_apollo_mechanism_config_ListMechanismAuthorizeResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_ListMechanismAuthorizeResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_apollo_mechanism_config_MechanismAuthorizeCheckDictStatusRequest_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_mechanism_config_MechanismAuthorizeCheckDictStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_MechanismAuthorizeCheckDictStatusRequest_descriptor,
         new java.lang.String[] { "MechanismCode", "Status", });
     internal_static_apollo_mechanism_config_MechanismConfigListRequest_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_apollo_mechanism_config_MechanismConfigListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_MechanismConfigListRequest_descriptor,
         new java.lang.String[] { "MechanismCode", });
     internal_static_apollo_mechanism_config_MechanismConfigListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_apollo_mechanism_config_MechanismConfigListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_MechanismConfigListResponse_descriptor,

@@ -662,7 +662,7 @@ func (m *AuthorizeMechanismRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for CheckCode
+	// no validation rules for ConfigCode
 
 	// no validation rules for MechanismCode
 
@@ -772,7 +772,7 @@ func (m *ListMechanismAuthorizeRequest) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
-	// no validation rules for CheckCode
+	// no validation rules for ConfigCode
 
 	if len(errors) > 0 {
 		return ListMechanismAuthorizeRequestMultiError(errors)
@@ -854,6 +854,115 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ListMechanismAuthorizeRequestValidationError{}
+
+// Validate checks the field values on MechanismAuthorizeChangeStatusRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the first error encountered is returned, or nil if
+// there are no violations.
+func (m *MechanismAuthorizeChangeStatusRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MechanismAuthorizeChangeStatusRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// MechanismAuthorizeChangeStatusRequestMultiError, or nil if none found.
+func (m *MechanismAuthorizeChangeStatusRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MechanismAuthorizeChangeStatusRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for Status
+
+	if len(errors) > 0 {
+		return MechanismAuthorizeChangeStatusRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// MechanismAuthorizeChangeStatusRequestMultiError is an error wrapping
+// multiple validation errors returned by
+// MechanismAuthorizeChangeStatusRequest.ValidateAll() if the designated
+// constraints aren't met.
+type MechanismAuthorizeChangeStatusRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MechanismAuthorizeChangeStatusRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MechanismAuthorizeChangeStatusRequestMultiError) AllErrors() []error { return m }
+
+// MechanismAuthorizeChangeStatusRequestValidationError is the validation error
+// returned by MechanismAuthorizeChangeStatusRequest.Validate if the
+// designated constraints aren't met.
+type MechanismAuthorizeChangeStatusRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MechanismAuthorizeChangeStatusRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MechanismAuthorizeChangeStatusRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MechanismAuthorizeChangeStatusRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MechanismAuthorizeChangeStatusRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MechanismAuthorizeChangeStatusRequestValidationError) ErrorName() string {
+	return "MechanismAuthorizeChangeStatusRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e MechanismAuthorizeChangeStatusRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMechanismAuthorizeChangeStatusRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MechanismAuthorizeChangeStatusRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MechanismAuthorizeChangeStatusRequestValidationError{}
 
 // Validate checks the field values on ListMechanismAuthorizeResponse with the
 // rules defined in the proto definition for this message. If any rules are

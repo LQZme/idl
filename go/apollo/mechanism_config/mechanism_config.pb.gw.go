@@ -87,7 +87,7 @@ func local_request_MechanismConfigService_ListMechanismAuthorize_0(ctx context.C
 }
 
 func request_MechanismConfigService_MechanismAuthorizeChangeStatus_0(ctx context.Context, marshaler runtime.Marshaler, client MechanismConfigServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListMechanismAuthorizeRequest
+	var protoReq MechanismAuthorizeChangeStatusRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -105,14 +105,14 @@ func request_MechanismConfigService_MechanismAuthorizeChangeStatus_0(ctx context
 		_   = err
 	)
 
-	val, ok = pathParams["check_code"]
+	val, ok = pathParams["mechanism_code"]
 	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "check_code")
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "mechanism_code")
 	}
 
-	protoReq.CheckCode, err = runtime.String(val)
+	protoReq.MechanismCode, err = runtime.String(val)
 	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "check_code", err)
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "mechanism_code", err)
 	}
 
 	msg, err := client.MechanismAuthorizeChangeStatus(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
@@ -121,7 +121,7 @@ func request_MechanismConfigService_MechanismAuthorizeChangeStatus_0(ctx context
 }
 
 func local_request_MechanismConfigService_MechanismAuthorizeChangeStatus_0(ctx context.Context, marshaler runtime.Marshaler, server MechanismConfigServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListMechanismAuthorizeRequest
+	var protoReq MechanismAuthorizeChangeStatusRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -139,14 +139,14 @@ func local_request_MechanismConfigService_MechanismAuthorizeChangeStatus_0(ctx c
 		_   = err
 	)
 
-	val, ok = pathParams["check_code"]
+	val, ok = pathParams["mechanism_code"]
 	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "check_code")
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "mechanism_code")
 	}
 
-	protoReq.CheckCode, err = runtime.String(val)
+	protoReq.MechanismCode, err = runtime.String(val)
 	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "check_code", err)
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "mechanism_code", err)
 	}
 
 	msg, err := server.MechanismAuthorizeChangeStatus(ctx, &protoReq)
@@ -209,14 +209,14 @@ func request_MechanismConfigService_AuthorizeMechanism_0(ctx context.Context, ma
 		_   = err
 	)
 
-	val, ok = pathParams["check_code"]
+	val, ok = pathParams["config_code"]
 	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "check_code")
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "config_code")
 	}
 
-	protoReq.CheckCode, err = runtime.String(val)
+	protoReq.ConfigCode, err = runtime.String(val)
 	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "check_code", err)
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "config_code", err)
 	}
 
 	msg, err := client.AuthorizeMechanism(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
@@ -243,14 +243,14 @@ func local_request_MechanismConfigService_AuthorizeMechanism_0(ctx context.Conte
 		_   = err
 	)
 
-	val, ok = pathParams["check_code"]
+	val, ok = pathParams["config_code"]
 	if !ok {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "check_code")
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "config_code")
 	}
 
-	protoReq.CheckCode, err = runtime.String(val)
+	protoReq.ConfigCode, err = runtime.String(val)
 	if err != nil {
-		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "check_code", err)
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "config_code", err)
 	}
 
 	msg, err := server.AuthorizeMechanism(ctx, &protoReq)
@@ -374,7 +374,7 @@ func RegisterMechanismConfigServiceHandlerServer(ctx context.Context, mux *runti
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/MechanismAuthorizeChangeStatus", runtime.WithHTTPPathPattern("/v1/mechanism_authorize_check_dict/{check_code}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/MechanismAuthorizeChangeStatus", runtime.WithHTTPPathPattern("/v1/mechanism_authorize_change/{mechanism_code}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -424,7 +424,7 @@ func RegisterMechanismConfigServiceHandlerServer(ctx context.Context, mux *runti
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/AuthorizeMechanism", runtime.WithHTTPPathPattern("/v1/mechanism_config_check_dict/{check_code}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/AuthorizeMechanism", runtime.WithHTTPPathPattern("/v1/mechanism_config_check_dict/{config_code}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -557,7 +557,7 @@ func RegisterMechanismConfigServiceHandlerClient(ctx context.Context, mux *runti
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/MechanismAuthorizeChangeStatus", runtime.WithHTTPPathPattern("/v1/mechanism_authorize_check_dict/{check_code}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/MechanismAuthorizeChangeStatus", runtime.WithHTTPPathPattern("/v1/mechanism_authorize_change/{mechanism_code}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -601,7 +601,7 @@ func RegisterMechanismConfigServiceHandlerClient(ctx context.Context, mux *runti
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/AuthorizeMechanism", runtime.WithHTTPPathPattern("/v1/mechanism_config_check_dict/{check_code}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/AuthorizeMechanism", runtime.WithHTTPPathPattern("/v1/mechanism_config_check_dict/{config_code}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -647,11 +647,11 @@ var (
 
 	pattern_MechanismConfigService_ListMechanismAuthorize_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "mechanism_config"}, ""))
 
-	pattern_MechanismConfigService_MechanismAuthorizeChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "mechanism_authorize_check_dict", "check_code"}, ""))
+	pattern_MechanismConfigService_MechanismAuthorizeChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "mechanism_authorize_change", "mechanism_code"}, ""))
 
 	pattern_MechanismConfigService_GetMechanismConfig_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "get_mechanism_config"}, ""))
 
-	pattern_MechanismConfigService_AuthorizeMechanism_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "mechanism_config_check_dict", "check_code"}, ""))
+	pattern_MechanismConfigService_AuthorizeMechanism_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "mechanism_config_check_dict", "config_code"}, ""))
 
 	pattern_MechanismConfigService_MechanismConfigList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "mechanism_config", "mechanism_code"}, ""))
 )

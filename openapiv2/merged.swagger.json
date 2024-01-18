@@ -4378,6 +4378,54 @@
 				]
 			}
 		},
+		"/v1/mechanism_authorize_change/{mechanism_code}": {
+			"put": {
+				"operationId": "MechanismConfigService_MechanismAuthorizeChangeStatus",
+				"parameters": [
+					{
+						"description": "机构code",
+						"in": "path",
+						"name": "mechanism_code",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"status": {
+									"format": "int64",
+									"title": "状态 1启用 -1停用",
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "授权机构启用停用",
+				"tags": [
+					"MechanismConfigService"
+				]
+			}
+		},
 		"/v1/mechanism_authorize_check_dict/{check_code}": {
 			"put": {
 				"operationId": "MechanismConfigService_MechanismAuthorizeChangeStatus",
@@ -4511,6 +4559,58 @@
 						"required": true,
 						"schema": {
 							"properties": {
+								"status": {
+									"format": "int64",
+									"title": "状态 1启用 -1停用",
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "配置项启用、停用",
+				"tags": [
+					"MechanismConfigService"
+				]
+			}
+		},
+		"/v1/mechanism_config_check_dict/{config_code}": {
+			"put": {
+				"operationId": "MechanismConfigService_AuthorizeMechanism",
+				"parameters": [
+					{
+						"description": "配置唯一标识",
+						"in": "path",
+						"name": "config_code",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"mechanism_code": {
+									"title": "机构code",
+									"type": "string"
+								},
 								"status": {
 									"format": "int64",
 									"title": "状态 1启用 -1停用",

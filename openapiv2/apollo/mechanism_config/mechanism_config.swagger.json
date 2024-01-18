@@ -71,7 +71,7 @@
         ]
       }
     },
-    "/v1/mechanism_authorize_check_dict/{check_code}": {
+    "/v1/mechanism_authorize_change/{mechanism_code}": {
       "put": {
         "summary": "授权机构启用停用",
         "operationId": "MechanismConfigService_MechanismAuthorizeChangeStatus",
@@ -92,7 +92,8 @@
         },
         "parameters": [
           {
-            "name": "check_code",
+            "name": "mechanism_code",
+            "description": "机构code",
             "in": "path",
             "required": true,
             "type": "string"
@@ -104,9 +105,10 @@
             "schema": {
               "type": "object",
               "properties": {
-                "mechanism_code": {
+                "status": {
                   "type": "string",
-                  "title": "机构code"
+                  "format": "int64",
+                  "title": "状态 1启用 -1停用"
                 }
               }
             }
@@ -144,7 +146,7 @@
             "type": "string"
           },
           {
-            "name": "check_code",
+            "name": "config_code",
             "in": "query",
             "required": false,
             "type": "string"
@@ -187,7 +189,7 @@
         ]
       }
     },
-    "/v1/mechanism_config_check_dict/{check_code}": {
+    "/v1/mechanism_config_check_dict/{config_code}": {
       "put": {
         "summary": "配置项启用、停用",
         "operationId": "MechanismConfigService_AuthorizeMechanism",
@@ -208,7 +210,7 @@
         },
         "parameters": [
           {
-            "name": "check_code",
+            "name": "config_code",
             "description": "配置唯一标识",
             "in": "path",
             "required": true,

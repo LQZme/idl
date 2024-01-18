@@ -28,7 +28,7 @@ type MechanismConfigServiceClient interface {
 	// 获取机构配置授权列表
 	ListMechanismAuthorize(ctx context.Context, in *ListMechanismAuthorizeRequest, opts ...grpc.CallOption) (*ListMechanismAuthorizeResponse, error)
 	// 授权机构启用停用
-	MechanismAuthorizeChangeStatus(ctx context.Context, in *ListMechanismAuthorizeRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	MechanismAuthorizeChangeStatus(ctx context.Context, in *MechanismAuthorizeChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取机构配置项
 	GetMechanismConfig(ctx context.Context, in *GetMechanismConfigRequest, opts ...grpc.CallOption) (*GetMechanismConfigResponse, error)
 	// 配置项启用、停用
@@ -63,7 +63,7 @@ func (c *mechanismConfigServiceClient) ListMechanismAuthorize(ctx context.Contex
 	return out, nil
 }
 
-func (c *mechanismConfigServiceClient) MechanismAuthorizeChangeStatus(ctx context.Context, in *ListMechanismAuthorizeRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *mechanismConfigServiceClient) MechanismAuthorizeChangeStatus(ctx context.Context, in *MechanismAuthorizeChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/apollo.mechanism_config.MechanismConfigService/MechanismAuthorizeChangeStatus", in, out, opts...)
 	if err != nil {
@@ -108,7 +108,7 @@ type MechanismConfigServiceServer interface {
 	// 获取机构配置授权列表
 	ListMechanismAuthorize(context.Context, *ListMechanismAuthorizeRequest) (*ListMechanismAuthorizeResponse, error)
 	// 授权机构启用停用
-	MechanismAuthorizeChangeStatus(context.Context, *ListMechanismAuthorizeRequest) (*emptypb.Empty, error)
+	MechanismAuthorizeChangeStatus(context.Context, *MechanismAuthorizeChangeStatusRequest) (*emptypb.Empty, error)
 	// 获取机构配置项
 	GetMechanismConfig(context.Context, *GetMechanismConfigRequest) (*GetMechanismConfigResponse, error)
 	// 配置项启用、停用
@@ -128,7 +128,7 @@ func (UnimplementedMechanismConfigServiceServer) GlobalMechanismConfig(context.C
 func (UnimplementedMechanismConfigServiceServer) ListMechanismAuthorize(context.Context, *ListMechanismAuthorizeRequest) (*ListMechanismAuthorizeResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ListMechanismAuthorize not implemented")
 }
-func (UnimplementedMechanismConfigServiceServer) MechanismAuthorizeChangeStatus(context.Context, *ListMechanismAuthorizeRequest) (*emptypb.Empty, error) {
+func (UnimplementedMechanismConfigServiceServer) MechanismAuthorizeChangeStatus(context.Context, *MechanismAuthorizeChangeStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MechanismAuthorizeChangeStatus not implemented")
 }
 func (UnimplementedMechanismConfigServiceServer) GetMechanismConfig(context.Context, *GetMechanismConfigRequest) (*GetMechanismConfigResponse, error) {
@@ -191,7 +191,7 @@ func _MechanismConfigService_ListMechanismAuthorize_Handler(srv interface{}, ctx
 }
 
 func _MechanismConfigService_MechanismAuthorizeChangeStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ListMechanismAuthorizeRequest)
+	in := new(MechanismAuthorizeChangeStatusRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -203,7 +203,7 @@ func _MechanismConfigService_MechanismAuthorizeChangeStatus_Handler(srv interfac
 		FullMethod: "/apollo.mechanism_config.MechanismConfigService/MechanismAuthorizeChangeStatus",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MechanismConfigServiceServer).MechanismAuthorizeChangeStatus(ctx, req.(*ListMechanismAuthorizeRequest))
+		return srv.(MechanismConfigServiceServer).MechanismAuthorizeChangeStatus(ctx, req.(*MechanismAuthorizeChangeStatusRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

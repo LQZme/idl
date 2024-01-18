@@ -77,27 +77,27 @@ public final class MechanismConfigServiceGrpc {
     return getListMechanismAuthorizeMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest,
+  private static volatile io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest,
       com.google.protobuf.Empty> getMechanismAuthorizeChangeStatusMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "MechanismAuthorizeChangeStatus",
-      requestType = apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest.class,
+      requestType = apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest,
+  public static io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest,
       com.google.protobuf.Empty> getMechanismAuthorizeChangeStatusMethod() {
-    io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest, com.google.protobuf.Empty> getMechanismAuthorizeChangeStatusMethod;
+    io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest, com.google.protobuf.Empty> getMechanismAuthorizeChangeStatusMethod;
     if ((getMechanismAuthorizeChangeStatusMethod = MechanismConfigServiceGrpc.getMechanismAuthorizeChangeStatusMethod) == null) {
       synchronized (MechanismConfigServiceGrpc.class) {
         if ((getMechanismAuthorizeChangeStatusMethod = MechanismConfigServiceGrpc.getMechanismAuthorizeChangeStatusMethod) == null) {
           MechanismConfigServiceGrpc.getMechanismAuthorizeChangeStatusMethod = getMechanismAuthorizeChangeStatusMethod =
-              io.grpc.MethodDescriptor.<apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "MechanismAuthorizeChangeStatus"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest.getDefaultInstance()))
+                  apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new MechanismConfigServiceMethodDescriptorSupplier("MechanismAuthorizeChangeStatus"))
@@ -274,7 +274,7 @@ public final class MechanismConfigServiceGrpc {
      * 授权机构启用停用
      * </pre>
      */
-    public void mechanismAuthorizeChangeStatus(apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest request,
+    public void mechanismAuthorizeChangeStatus(apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getMechanismAuthorizeChangeStatusMethod(), responseObserver);
     }
@@ -329,7 +329,7 @@ public final class MechanismConfigServiceGrpc {
             getMechanismAuthorizeChangeStatusMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest,
+                apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_MECHANISM_AUTHORIZE_CHANGE_STATUS)))
           .addMethod(
@@ -398,7 +398,7 @@ public final class MechanismConfigServiceGrpc {
      * 授权机构启用停用
      * </pre>
      */
-    public void mechanismAuthorizeChangeStatus(apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest request,
+    public void mechanismAuthorizeChangeStatus(apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getMechanismAuthorizeChangeStatusMethod(), getCallOptions()), request, responseObserver);
@@ -477,7 +477,7 @@ public final class MechanismConfigServiceGrpc {
      * 授权机构启用停用
      * </pre>
      */
-    public com.google.protobuf.Empty mechanismAuthorizeChangeStatus(apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest request) {
+    public com.google.protobuf.Empty mechanismAuthorizeChangeStatus(apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getMechanismAuthorizeChangeStatusMethod(), getCallOptions(), request);
     }
@@ -555,7 +555,7 @@ public final class MechanismConfigServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> mechanismAuthorizeChangeStatus(
-        apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest request) {
+        apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getMechanismAuthorizeChangeStatusMethod(), getCallOptions()), request);
     }
@@ -627,7 +627,7 @@ public final class MechanismConfigServiceGrpc {
               (io.grpc.stub.StreamObserver<apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse>) responseObserver);
           break;
         case METHODID_MECHANISM_AUTHORIZE_CHANGE_STATUS:
-          serviceImpl.mechanismAuthorizeChangeStatus((apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest) request,
+          serviceImpl.mechanismAuthorizeChangeStatus((apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeChangeStatusRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_GET_MECHANISM_CONFIG:
