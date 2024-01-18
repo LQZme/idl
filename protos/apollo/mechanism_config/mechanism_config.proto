@@ -17,8 +17,8 @@ service MechanismConfigService {
       body: "*"
     };
   };
-  // 机构配置项启用、停用
-  rpc GlobalAuthorizeMechanism(AuthorizeMechanismRequest) returns(google.protobuf.Empty){
+  // 全局机构配置项启用、停用
+  rpc GlobalConfig(AuthorizeMechanismRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
       put: "/v1/global_config_change"
       body: "*"
