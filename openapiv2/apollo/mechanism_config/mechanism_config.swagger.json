@@ -18,8 +18,8 @@
   "paths": {
     "/v1/global_config_change": {
       "put": {
-        "summary": "机构配置项启用、停用",
-        "operationId": "MechanismConfigService_GlobalAuthorizeMechanism",
+        "summary": "全局机构配置项启用、停用",
+        "operationId": "MechanismConfigService_GlobalConfig",
         "responses": {
           "200": {
             "description": "A successful response.",
