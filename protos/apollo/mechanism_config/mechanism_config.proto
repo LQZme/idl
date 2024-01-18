@@ -56,10 +56,10 @@ service MechanismConfigService {
 message MechanismConfig {
   int64 id = 1;
   string mechanism_code = 2; // 机构code
-  string config_code = 3; // 配置唯一标识
+  string config_code = 3; // 配置唯一标识，关联检查项字典唯一标识
   string config_name = 4; // 配置名称
-  string config_type = 5; // 配置类型
-  string dict_type = 6; // 字典类型
+  string config_type = 5; // 配置类型 'switch','select','text'
+  string dict_type = 6; // 字典类型  'check' 检查
   string config_value = 7; // 配置项序列化
   int64  scope = 8; //范围，1全局 2个人
 }
@@ -88,7 +88,10 @@ message GetMechanismConfigResponse {
 message AuthorizeMechanismRequest {
   string  config_code = 1; // 配置唯一标识
   string  mechanism_code = 2; //机构code
-  int64   status = 3; // 状态 1启用 -1停用
+  string   config_value = 3; // 状态 1启用 -1停用
+  string config_name = 4; //配置名称
+  string dict_type = 5; //字典类型  'check' 检查
+  string config_type = 6; // 配置类型 'switch','select','text'
 }
 
 message ListMechanismAuthorizeRequest {
