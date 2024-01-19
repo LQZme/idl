@@ -317,6 +317,18 @@
         }
       }
     },
+    "mechanism_configConfigItem": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configMechanismConfig"
+          }
+        }
+      }
+    },
     "mechanism_configGetMechanismConfigResponse": {
       "type": "object",
       "properties": {
@@ -332,10 +344,10 @@
     "mechanism_configGlobalMechanismConfigResponse": {
       "type": "object",
       "properties": {
-        "MechanismConfig": {
-          "type": "array",
-          "items": {
-            "type": "string"
+        "item": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/definitions/mechanism_configConfigItem"
           }
         }
       }

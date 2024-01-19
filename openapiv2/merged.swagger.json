@@ -12929,6 +12929,18 @@
 			},
 			"type": "object"
 		},
+		"mechanism_configConfigItem": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/mechanism_configMechanismConfig",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"mechanism_configGetMechanismConfigResponse": {
 			"properties": {
 				"items": {
