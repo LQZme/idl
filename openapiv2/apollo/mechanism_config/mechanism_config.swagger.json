@@ -317,18 +317,6 @@
         }
       }
     },
-    "mechanism_configConfigItem": {
-      "type": "object",
-      "properties": {
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/mechanism_configMechanismConfig"
-          }
-        }
-      }
-    },
     "mechanism_configGetMechanismConfigResponse": {
       "type": "object",
       "properties": {
@@ -347,7 +335,10 @@
         "item": {
           "type": "object",
           "additionalProperties": {
-            "$ref": "#/definitions/mechanism_configConfigItem"
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
           }
         }
       }
@@ -449,6 +440,14 @@
         }
       },
       "additionalProperties": {}
+    },
+    "protobufNullValue": {
+      "type": "string",
+      "enum": [
+        "NULL_VALUE"
+      ],
+      "default": "NULL_VALUE",
+      "description": "`NullValue` is a singleton enumeration to represent the null value for the\n`Value` type union.\n\nThe JSON representation for `NullValue` is JSON `null`.\n\n - NULL_VALUE: Null value."
     },
     "rpcStatus": {
       "type": "object",

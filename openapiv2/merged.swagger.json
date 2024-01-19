@@ -24476,6 +24476,14 @@
 			},
 			"type": "object"
 		},
+		"protobufNullValue": {
+			"default": "NULL_VALUE",
+			"description": "`NullValue` is a singleton enumeration to represent the null value for the\n`Value` type union.\n\nThe JSON representation for `NullValue` is JSON `null`.\n\n - NULL_VALUE: Null value.",
+			"enum": [
+				"NULL_VALUE"
+			],
+			"type": "string"
+		},
 		"qibo_assistantAssistantItem": {
 			"properties": {
 				"content": {
