@@ -3114,38 +3114,6 @@
 				]
 			}
 		},
-		"/v1/get_mechanism_config": {
-			"get": {
-				"operationId": "MechanismConfigService_GetMechanismConfig",
-				"parameters": [
-					{
-						"description": "机构code",
-						"in": "query",
-						"name": "mechanism_code",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/mechanism_configGetMechanismConfigResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取机构配置项",
-				"tags": [
-					"MechanismConfigService"
-				]
-			}
-		},
 		"/v1/global/agency_push_switch": {
 			"get": {
 				"operationId": "GlobalAgencyPushSwitchService_List",
@@ -3759,7 +3727,7 @@
 		},
 		"/v1/global_config_change": {
 			"put": {
-				"operationId": "MechanismConfigService_GlobalAuthorizeMechanism",
+				"operationId": "MechanismConfigService_GlobalConfig",
 				"parameters": [
 					{
 						"in": "body",
@@ -3785,7 +3753,7 @@
 						}
 					}
 				},
-				"summary": "机构配置项启用、停用",
+				"summary": "全局机构配置项启用、停用",
 				"tags": [
 					"MechanismConfigService"
 				]
@@ -3794,29 +3762,6 @@
 		"/v1/global_config_list": {
 			"get": {
 				"operationId": "MechanismConfigService_GlobalConfigList",
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/mechanism_configGlobalMechanismConfigResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取全局配置列表",
-				"tags": [
-					"MechanismConfigService"
-				]
-			}
-		},
-		"/v1/global_mechanism_config": {
-			"get": {
-				"operationId": "MechanismConfigService_GlobalMechanismConfig",
 				"responses": {
 					"200": {
 						"description": "A successful response.",
@@ -4453,38 +4398,6 @@
 				]
 			}
 		},
-		"/v1/mechanism_authorize_change": {
-			"get": {
-				"operationId": "MechanismConfigService_GetMechanismConfig",
-				"parameters": [
-					{
-						"description": "机构code",
-						"in": "query",
-						"name": "mechanism_code",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/mechanism_configGetMechanismConfigResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取机构配置项",
-				"tags": [
-					"MechanismConfigService"
-				]
-			}
-		},
 		"/v1/mechanism_authorize_change/{mechanism_code}": {
 			"put": {
 				"operationId": "MechanismConfigService_MechanismAuthorizeChangeStatus",
@@ -4505,52 +4418,6 @@
 								"status": {
 									"format": "int64",
 									"title": "状态 1启用 -1停用",
-									"type": "string"
-								}
-							},
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "授权机构启用停用",
-				"tags": [
-					"MechanismConfigService"
-				]
-			}
-		},
-		"/v1/mechanism_authorize_check_dict/{check_code}": {
-			"put": {
-				"operationId": "MechanismConfigService_MechanismAuthorizeChangeStatus",
-				"parameters": [
-					{
-						"in": "path",
-						"name": "check_code",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"mechanism_code": {
-									"title": "机构code",
 									"type": "string"
 								}
 							},
@@ -4602,44 +4469,6 @@
 						"description": "A successful response.",
 						"schema": {
 							"$ref": "#/definitions/mechanism_configMechanismAuthorizeListResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取机构配置授权列表",
-				"tags": [
-					"MechanismConfigService"
-				]
-			}
-		},
-		"/v1/mechanism_config": {
-			"get": {
-				"operationId": "MechanismConfigService_ListMechanismAuthorize",
-				"parameters": [
-					{
-						"description": "机构code",
-						"in": "query",
-						"name": "mechanism_code",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"in": "query",
-						"name": "check_code",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/mechanism_configListMechanismAuthorizeResponse"
 						}
 					},
 					"default": {
@@ -4745,106 +4574,6 @@
 					}
 				},
 				"summary": "机构配置项启用、停用",
-				"tags": [
-					"MechanismConfigService"
-				]
-			}
-		},
-		"/v1/mechanism_config_check_dict/{check_code}": {
-			"put": {
-				"operationId": "MechanismConfigService_MechanismConfigChangeStatus",
-				"parameters": [
-					{
-						"description": "配置唯一标识",
-						"in": "path",
-						"name": "check_code",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"status": {
-									"format": "int64",
-									"title": "状态 1启用 -1停用",
-									"type": "string"
-								}
-							},
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "配置项启用、停用",
-				"tags": [
-					"MechanismConfigService"
-				]
-			}
-		},
-		"/v1/mechanism_config_check_dict/{config_code}": {
-			"put": {
-				"operationId": "MechanismConfigService_AuthorizeMechanism",
-				"parameters": [
-					{
-						"description": "配置唯一标识",
-						"in": "path",
-						"name": "config_code",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"mechanism_code": {
-									"title": "机构code",
-									"type": "string"
-								},
-								"status": {
-									"format": "int64",
-									"title": "状态 1启用 -1停用",
-									"type": "string"
-								}
-							},
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "配置项启用、停用",
 				"tags": [
 					"MechanismConfigService"
 				]
@@ -12914,18 +12643,6 @@
 			},
 			"type": "object"
 		},
-		"mechanism_configConfigItem": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/mechanism_configMechanismConfig",
-						"type": "object"
-					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
 		"mechanism_configGetMechanismConfigResponse": {
 			"properties": {
 				"items": {
@@ -12940,24 +12657,11 @@
 		},
 		"mechanism_configGlobalMechanismConfigResponse": {
 			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/mechanism_configMechanismConfig",
-						"type": "object"
+				"item": {
+					"additionalProperties": {
+						"type": "string"
 					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"mechanism_configListMechanismAuthorizeResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/mechanism_configMechanismAuthorize",
-						"type": "object"
-					},
-					"type": "array"
+					"type": "object"
 				}
 			},
 			"type": "object"
@@ -12981,6 +12685,7 @@
 					"type": "string"
 				},
 				"status": {
+					"format": "int64",
 					"title": "状态 1开启 -1停用",
 					"type": "string"
 				}
@@ -13003,7 +12708,7 @@
 		"mechanism_configMechanismConfig": {
 			"properties": {
 				"config_code": {
-					"title": "配置唯一标识",
+					"title": "配置唯一标识，关联检查项字典唯一标识",
 					"type": "string"
 				},
 				"config_name": {
@@ -13011,7 +12716,7 @@
 					"type": "string"
 				},
 				"config_type": {
-					"title": "配置类型",
+					"title": "配置类型 'switch','select','text'",
 					"type": "string"
 				},
 				"config_value": {
@@ -13019,7 +12724,7 @@
 					"type": "string"
 				},
 				"dict_type": {
-					"title": "字典类型",
+					"title": "字典类型  'check' 检查",
 					"type": "string"
 				},
 				"id": {
@@ -13030,17 +12735,9 @@
 					"title": "机构code",
 					"type": "string"
 				},
-				"operation_time": {
-					"title": "操作时间",
-					"type": "string"
-				},
-				"operator": {
-					"title": "操作人",
-					"type": "string"
-				},
 				"scope": {
 					"format": "int64",
-					"title": "范围，1全局 2个人",
+					"title": "范围，1全局 2机构",
 					"type": "string"
 				}
 			},
@@ -13049,11 +12746,11 @@
 		},
 		"mechanism_configMechanismConfigListResponse": {
 			"properties": {
-				"MechanismConfig": {
-					"items": {
+				"items": {
+					"additionalProperties": {
 						"type": "string"
 					},
-					"type": "array"
+					"type": "object"
 				}
 			},
 			"type": "object"
@@ -24511,14 +24208,6 @@
 				}
 			},
 			"type": "object"
-		},
-		"protobufNullValue": {
-			"default": "NULL_VALUE",
-			"description": "`NullValue` is a singleton enumeration to represent the null value for the\n`Value` type union.\n\nThe JSON representation for `NullValue` is JSON `null`.\n\n - NULL_VALUE: Null value.",
-			"enum": [
-				"NULL_VALUE"
-			],
-			"type": "string"
 		},
 		"qibo_assistantAssistantItem": {
 			"properties": {
