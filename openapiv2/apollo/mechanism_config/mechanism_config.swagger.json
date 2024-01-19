@@ -332,11 +332,10 @@
     "mechanism_configGlobalMechanismConfigResponse": {
       "type": "object",
       "properties": {
-        "items": {
+        "MechanismConfig": {
           "type": "array",
           "items": {
-            "type": "object",
-            "$ref": "#/definitions/mechanism_configMechanismConfig"
+            "type": "string"
           }
         }
       }
