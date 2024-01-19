@@ -57,6 +57,8 @@ func (m *CheckDict) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for Id
+
 	// no validation rules for CheckCode
 
 	// no validation rules for Enable

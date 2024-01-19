@@ -19,6 +19,12 @@ public final class CheckDictClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>int64 id = 8;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
      * <pre>
      *唯一标识
      * </pre>
@@ -176,6 +182,17 @@ public final class CheckDictClass {
       return apollo.check_dict.CheckDictClass.internal_static_apollo_check_dict_CheckDict_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               apollo.check_dict.CheckDictClass.CheckDict.class, apollo.check_dict.CheckDictClass.CheckDict.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 8;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 8;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
     }
 
     public static final int CHECK_CODE_FIELD_NUMBER = 1;
@@ -478,6 +495,9 @@ public final class CheckDictClass {
       if (isDelete_ != 0L) {
         output.writeInt64(7, isDelete_);
       }
+      if (id_ != 0L) {
+        output.writeInt64(8, id_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -510,6 +530,10 @@ public final class CheckDictClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(7, isDelete_);
       }
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(8, id_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -525,6 +549,8 @@ public final class CheckDictClass {
       }
       apollo.check_dict.CheckDictClass.CheckDict other = (apollo.check_dict.CheckDictClass.CheckDict) obj;
 
+      if (getId()
+          != other.getId()) return false;
       if (!getCheckCode()
           .equals(other.getCheckCode())) return false;
       if (getEnable()
@@ -550,6 +576,9 @@ public final class CheckDictClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
       hash = (37 * hash) + CHECK_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getCheckCode().hashCode();
       hash = (37 * hash) + ENABLE_FIELD_NUMBER;
@@ -697,6 +726,7 @@ public final class CheckDictClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        id_ = 0L;
         checkCode_ = "";
         enable_ = 0L;
         checkName_ = "";
@@ -738,24 +768,27 @@ public final class CheckDictClass {
       private void buildPartial0(apollo.check_dict.CheckDictClass.CheckDict result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.checkCode_ = checkCode_;
+          result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.enable_ = enable_;
+          result.checkCode_ = checkCode_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.checkName_ = checkName_;
+          result.enable_ = enable_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.remark_ = remark_;
+          result.checkName_ = checkName_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.operator_ = operator_;
+          result.remark_ = remark_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.operationTime_ = operationTime_;
+          result.operator_ = operator_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.operationTime_ = operationTime_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.isDelete_ = isDelete_;
         }
       }
@@ -804,9 +837,12 @@ public final class CheckDictClass {
 
       public Builder mergeFrom(apollo.check_dict.CheckDictClass.CheckDict other) {
         if (other == apollo.check_dict.CheckDictClass.CheckDict.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
         if (!other.getCheckCode().isEmpty()) {
           checkCode_ = other.checkCode_;
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         if (other.getEnable() != 0L) {
@@ -814,22 +850,22 @@ public final class CheckDictClass {
         }
         if (!other.getCheckName().isEmpty()) {
           checkName_ = other.checkName_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         if (!other.getRemark().isEmpty()) {
           remark_ = other.remark_;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         if (!other.getOperator().isEmpty()) {
           operator_ = other.operator_;
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         if (!other.getOperationTime().isEmpty()) {
           operationTime_ = other.operationTime_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         if (other.getIsDelete() != 0L) {
@@ -863,39 +899,44 @@ public final class CheckDictClass {
                 break;
               case 10: {
                 checkCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 10
               case 16: {
                 enable_ = input.readInt64();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 16
               case 26: {
                 checkName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 26
               case 34: {
                 remark_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 34
               case 42: {
                 operator_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 42
               case 50: {
                 operationTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 50
               case 56: {
                 isDelete_ = input.readInt64();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 56
+              case 64: {
+                id_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -912,6 +953,38 @@ public final class CheckDictClass {
         return this;
       }
       private int bitField0_;
+
+      private long id_ ;
+      /**
+       * <code>int64 id = 8;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 8;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
 
       private java.lang.Object checkCode_ = "";
       /**
@@ -968,7 +1041,7 @@ public final class CheckDictClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         checkCode_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -982,7 +1055,7 @@ public final class CheckDictClass {
        */
       public Builder clearCheckCode() {
         checkCode_ = getDefaultInstance().getCheckCode();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -1000,7 +1073,7 @@ public final class CheckDictClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         checkCode_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1030,7 +1103,7 @@ public final class CheckDictClass {
       public Builder setEnable(long value) {
 
         enable_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -1043,7 +1116,7 @@ public final class CheckDictClass {
        * @return This builder for chaining.
        */
       public Builder clearEnable() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         enable_ = 0L;
         onChanged();
         return this;
@@ -1104,7 +1177,7 @@ public final class CheckDictClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         checkName_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1118,7 +1191,7 @@ public final class CheckDictClass {
        */
       public Builder clearCheckName() {
         checkName_ = getDefaultInstance().getCheckName();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -1136,7 +1209,7 @@ public final class CheckDictClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         checkName_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1196,7 +1269,7 @@ public final class CheckDictClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         remark_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1210,7 +1283,7 @@ public final class CheckDictClass {
        */
       public Builder clearRemark() {
         remark_ = getDefaultInstance().getRemark();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
@@ -1228,7 +1301,7 @@ public final class CheckDictClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         remark_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1288,7 +1361,7 @@ public final class CheckDictClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         operator_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -1302,7 +1375,7 @@ public final class CheckDictClass {
        */
       public Builder clearOperator() {
         operator_ = getDefaultInstance().getOperator();
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -1320,7 +1393,7 @@ public final class CheckDictClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         operator_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -1380,7 +1453,7 @@ public final class CheckDictClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         operationTime_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -1394,7 +1467,7 @@ public final class CheckDictClass {
        */
       public Builder clearOperationTime() {
         operationTime_ = getDefaultInstance().getOperationTime();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -1412,7 +1485,7 @@ public final class CheckDictClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         operationTime_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -1442,7 +1515,7 @@ public final class CheckDictClass {
       public Builder setIsDelete(long value) {
 
         isDelete_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1455,7 +1528,7 @@ public final class CheckDictClass {
        * @return This builder for chaining.
        */
       public Builder clearIsDelete() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         isDelete_ = 0L;
         onChanged();
         return this;
@@ -5475,36 +5548,37 @@ public final class CheckDictClass {
     java.lang.String[] descriptorData = {
       "\n\"apollo/check_dict/check_dict.proto\022\021ap" +
       "ollo.check_dict\032\034google/api/annotations." +
-      "proto\032\033google/protobuf/empty.proto\"\220\001\n\tC" +
-      "heckDict\022\022\n\ncheck_code\030\001 \001(\t\022\016\n\006enable\030\002" +
-      " \001(\003\022\022\n\ncheck_name\030\003 \001(\t\022\016\n\006remark\030\004 \001(\t" +
-      "\022\020\n\010operator\030\005 \001(\t\022\026\n\016operation_time\030\006 \001" +
-      "(\t\022\021\n\tis_delete\030\007 \001(\003\"P\n\026CheckDictUpdate" +
-      "Request\022\022\n\ncheck_name\030\001 \001(\t\022\022\n\ncheck_cod" +
-      "e\030\002 \001(\t\022\016\n\006remark\030\003 \001(\t\"<\n\026CheckDictStat" +
-      "usRequest\022\022\n\ncheck_code\030\001 \001(\t\022\016\n\006status\030" +
-      "\002 \001(\003\"Y\n\020CheckDictRequest\022\014\n\004page\030\001 \001(\003\022" +
-      "\021\n\tpage_size\030\002 \001(\003\022\022\n\ncheck_name\030\003 \001(\t\022\020" +
-      "\n\010operator\030\004 \001(\t\"S\n\025CheckDictListRespons" +
-      "e\022\r\n\005total\030\001 \001(\003\022+\n\005items\030\002 \003(\0132\034.apollo" +
-      ".check_dict.CheckDict\"#\n\rDeleteRequest\022\022" +
-      "\n\ncheck_code\030\001 \001(\t2\256\004\n\020CheckDictService\022" +
-      "m\n\004List\022#.apollo.check_dict.CheckDictReq" +
-      "uest\032(.apollo.check_dict.CheckDictListRe" +
-      "sponse\"\026\202\323\344\223\002\020\022\016/v1/check_dict\022y\n\014Change" +
-      "Status\022).apollo.check_dict.CheckDictStat" +
-      "usRequest\032\026.google.protobuf.Empty\"&\202\323\344\223\002" +
-      " \032\033/v1/check_dict/{check_code}:\001*\022_\n\006Cre" +
-      "ate\022\034.apollo.check_dict.CheckDict\032\034.apol" +
-      "lo.check_dict.CheckDict\"\031\202\323\344\223\002\023\"\016/v1/che" +
-      "ck_dict:\001*\022f\n\006Update\022).apollo.check_dict" +
-      ".CheckDictUpdateRequest\032\026.google.protobu" +
-      "f.Empty\"\031\202\323\344\223\002\023\032\016/v1/check_dict:\001*\022g\n\006De" +
-      "lete\022 .apollo.check_dict.DeleteRequest\032\026" +
-      ".google.protobuf.Empty\"#\202\323\344\223\002\035*\033/v1/chec" +
-      "k_dict/{check_code}BX\n\021apollo.check_dict" +
-      "B\016CheckDictClassZ3gitlab.yzygs.com/physi" +
-      "cian/idl/go/apollo/check_dictb\006proto3"
+      "proto\032\033google/protobuf/empty.proto\"\234\001\n\tC" +
+      "heckDict\022\n\n\002id\030\010 \001(\003\022\022\n\ncheck_code\030\001 \001(\t" +
+      "\022\016\n\006enable\030\002 \001(\003\022\022\n\ncheck_name\030\003 \001(\t\022\016\n\006" +
+      "remark\030\004 \001(\t\022\020\n\010operator\030\005 \001(\t\022\026\n\016operat" +
+      "ion_time\030\006 \001(\t\022\021\n\tis_delete\030\007 \001(\003\"P\n\026Che" +
+      "ckDictUpdateRequest\022\022\n\ncheck_name\030\001 \001(\t\022" +
+      "\022\n\ncheck_code\030\002 \001(\t\022\016\n\006remark\030\003 \001(\t\"<\n\026C" +
+      "heckDictStatusRequest\022\022\n\ncheck_code\030\001 \001(" +
+      "\t\022\016\n\006status\030\002 \001(\003\"Y\n\020CheckDictRequest\022\014\n" +
+      "\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\022\n\ncheck_" +
+      "name\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t\"S\n\025CheckDic" +
+      "tListResponse\022\r\n\005total\030\001 \001(\003\022+\n\005items\030\002 " +
+      "\003(\0132\034.apollo.check_dict.CheckDict\"#\n\rDel" +
+      "eteRequest\022\022\n\ncheck_code\030\001 \001(\t2\256\004\n\020Check" +
+      "DictService\022m\n\004List\022#.apollo.check_dict." +
+      "CheckDictRequest\032(.apollo.check_dict.Che" +
+      "ckDictListResponse\"\026\202\323\344\223\002\020\022\016/v1/check_di" +
+      "ct\022y\n\014ChangeStatus\022).apollo.check_dict.C" +
+      "heckDictStatusRequest\032\026.google.protobuf." +
+      "Empty\"&\202\323\344\223\002 \032\033/v1/check_dict/{check_cod" +
+      "e}:\001*\022_\n\006Create\022\034.apollo.check_dict.Chec" +
+      "kDict\032\034.apollo.check_dict.CheckDict\"\031\202\323\344" +
+      "\223\002\023\"\016/v1/check_dict:\001*\022f\n\006Update\022).apoll" +
+      "o.check_dict.CheckDictUpdateRequest\032\026.go" +
+      "ogle.protobuf.Empty\"\031\202\323\344\223\002\023\032\016/v1/check_d" +
+      "ict:\001*\022g\n\006Delete\022 .apollo.check_dict.Del" +
+      "eteRequest\032\026.google.protobuf.Empty\"#\202\323\344\223" +
+      "\002\035*\033/v1/check_dict/{check_code}BX\n\021apoll" +
+      "o.check_dictB\016CheckDictClassZ3gitlab.yzy" +
+      "gs.com/physician/idl/go/apollo/check_dic" +
+      "tb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -5517,7 +5591,7 @@ public final class CheckDictClass {
     internal_static_apollo_check_dict_CheckDict_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_check_dict_CheckDict_descriptor,
-        new java.lang.String[] { "CheckCode", "Enable", "CheckName", "Remark", "Operator", "OperationTime", "IsDelete", });
+        new java.lang.String[] { "Id", "CheckCode", "Enable", "CheckName", "Remark", "Operator", "OperationTime", "IsDelete", });
     internal_static_apollo_check_dict_CheckDictUpdateRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_check_dict_CheckDictUpdateRequest_fieldAccessorTable = new

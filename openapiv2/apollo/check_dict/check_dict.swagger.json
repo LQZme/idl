@@ -213,6 +213,10 @@
     "check_dictCheckDict": {
       "type": "object",
       "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
         "check_code": {
           "type": "string",
           "title": "唯一标识"
