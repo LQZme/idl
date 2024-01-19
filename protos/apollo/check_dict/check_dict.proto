@@ -45,6 +45,7 @@ service CheckDictService {
 }
 
 message CheckDict {
+  int64   id = 8;
   string  check_code = 1;       //唯一标识
   int64   enable = 2;           // 状态 1开启 -1停用
   string  check_name = 3;       // 检查名称
