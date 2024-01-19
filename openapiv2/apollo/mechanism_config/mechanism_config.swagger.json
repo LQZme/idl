@@ -73,38 +73,6 @@
         ]
       }
     },
-    "/v1/mechanism_authorize_change": {
-      "get": {
-        "summary": "获取机构配置项",
-        "operationId": "MechanismConfigService_GetMechanismConfig",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/mechanism_configGetMechanismConfigResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "mechanism_code",
-            "description": "机构code",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          }
-        ],
-        "tags": [
-          "MechanismConfigService"
-        ]
-      }
-    },
     "/v1/mechanism_authorize_change/{mechanism_code}": {
       "put": {
         "summary": "授权机构启用停用",
@@ -285,6 +253,38 @@
           "MechanismConfigService"
         ]
       }
+    },
+    "/v1/mechanism_config_list": {
+      "get": {
+        "summary": "获取机构配置项",
+        "operationId": "MechanismConfigService_GetMechanismConfig",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mechanism_configGetMechanismConfigResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MechanismConfigService"
+        ]
+      }
     }
   },
   "definitions": {
@@ -421,9 +421,9 @@
     "mechanism_configMechanismConfigListResponse": {
       "type": "object",
       "properties": {
-        "MechanismConfig": {
-          "type": "array",
-          "items": {
+        "items": {
+          "type": "object",
+          "additionalProperties": {
             "type": "string"
           }
         }

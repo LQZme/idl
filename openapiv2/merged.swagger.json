@@ -4832,6 +4832,38 @@
 				]
 			}
 		},
+		"/v1/mechanism_config_list": {
+			"get": {
+				"operationId": "MechanismConfigService_GetMechanismConfig",
+				"parameters": [
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mechanism_configGetMechanismConfigResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取机构配置项",
+				"tags": [
+					"MechanismConfigService"
+				]
+			}
+		},
 		"/v1/medical/institution/info": {
 			"post": {
 				"operationId": "MedicalInstitutionInfoService_CreateTMedicalInstitutionInfo",

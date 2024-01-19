@@ -9894,29 +9894,38 @@ java.lang.String defaultValue) {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated string MechanismConfig = 1;</code>
-     * @return A list containing the mechanismConfig.
+     * <code>map&lt;string, string&gt; items = 1;</code>
      */
-    java.util.List<java.lang.String>
-        getMechanismConfigList();
+    int getItemsCount();
     /**
-     * <code>repeated string MechanismConfig = 1;</code>
-     * @return The count of mechanismConfig.
+     * <code>map&lt;string, string&gt; items = 1;</code>
      */
-    int getMechanismConfigCount();
+    boolean containsItems(
+        java.lang.String key);
     /**
-     * <code>repeated string MechanismConfig = 1;</code>
-     * @param index The index of the element to return.
-     * @return The mechanismConfig at the given index.
+     * Use {@link #getItemsMap()} instead.
      */
-    java.lang.String getMechanismConfig(int index);
+    @java.lang.Deprecated
+    java.util.Map<java.lang.String, java.lang.String>
+    getItems();
     /**
-     * <code>repeated string MechanismConfig = 1;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the mechanismConfig at the given index.
+     * <code>map&lt;string, string&gt; items = 1;</code>
      */
-    com.google.protobuf.ByteString
-        getMechanismConfigBytes(int index);
+    java.util.Map<java.lang.String, java.lang.String>
+    getItemsMap();
+    /**
+     * <code>map&lt;string, string&gt; items = 1;</code>
+     */
+    /* nullable */
+java.lang.String getItemsOrDefault(
+        java.lang.String key,
+        /* nullable */
+java.lang.String defaultValue);
+    /**
+     * <code>map&lt;string, string&gt; items = 1;</code>
+     */
+    java.lang.String getItemsOrThrow(
+        java.lang.String key);
   }
   /**
    * Protobuf type {@code apollo.mechanism_config.MechanismConfigListResponse}
@@ -9931,8 +9940,6 @@ java.lang.String defaultValue) {
       super(builder);
     }
     private MechanismConfigListResponse() {
-      mechanismConfig_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
     @java.lang.Override
@@ -9947,6 +9954,18 @@ java.lang.String defaultValue) {
       return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismConfigListResponse_descriptor;
     }
 
+    @SuppressWarnings({"rawtypes"})
+    @java.lang.Override
+    protected com.google.protobuf.MapField internalGetMapField(
+        int number) {
+      switch (number) {
+        case 1:
+          return internalGetItems();
+        default:
+          throw new RuntimeException(
+              "Invalid map field number: " + number);
+      }
+    }
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
@@ -9955,41 +9974,83 @@ java.lang.String defaultValue) {
               apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.class, apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Builder.class);
     }
 
-    public static final int MECHANISMCONFIG_FIELD_NUMBER = 1;
+    public static final int ITEMS_FIELD_NUMBER = 1;
+    private static final class ItemsDefaultEntryHolder {
+      static final com.google.protobuf.MapEntry<
+          java.lang.String, java.lang.String> defaultEntry =
+              com.google.protobuf.MapEntry
+              .<java.lang.String, java.lang.String>newDefaultInstance(
+                  apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismConfigListResponse_ItemsEntry_descriptor, 
+                  com.google.protobuf.WireFormat.FieldType.STRING,
+                  "",
+                  com.google.protobuf.WireFormat.FieldType.STRING,
+                  "");
+    }
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList mechanismConfig_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-    /**
-     * <code>repeated string MechanismConfig = 1;</code>
-     * @return A list containing the mechanismConfig.
-     */
-    public com.google.protobuf.ProtocolStringList
-        getMechanismConfigList() {
-      return mechanismConfig_;
+    private com.google.protobuf.MapField<
+        java.lang.String, java.lang.String> items_;
+    private com.google.protobuf.MapField<java.lang.String, java.lang.String>
+    internalGetItems() {
+      if (items_ == null) {
+        return com.google.protobuf.MapField.emptyMapField(
+            ItemsDefaultEntryHolder.defaultEntry);
+      }
+      return items_;
+    }
+    public int getItemsCount() {
+      return internalGetItems().getMap().size();
     }
     /**
-     * <code>repeated string MechanismConfig = 1;</code>
-     * @return The count of mechanismConfig.
+     * <code>map&lt;string, string&gt; items = 1;</code>
      */
-    public int getMechanismConfigCount() {
-      return mechanismConfig_.size();
+    @java.lang.Override
+    public boolean containsItems(
+        java.lang.String key) {
+      if (key == null) { throw new NullPointerException("map key"); }
+      return internalGetItems().getMap().containsKey(key);
     }
     /**
-     * <code>repeated string MechanismConfig = 1;</code>
-     * @param index The index of the element to return.
-     * @return The mechanismConfig at the given index.
+     * Use {@link #getItemsMap()} instead.
      */
-    public java.lang.String getMechanismConfig(int index) {
-      return mechanismConfig_.get(index);
+    @java.lang.Override
+    @java.lang.Deprecated
+    public java.util.Map<java.lang.String, java.lang.String> getItems() {
+      return getItemsMap();
     }
     /**
-     * <code>repeated string MechanismConfig = 1;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the mechanismConfig at the given index.
+     * <code>map&lt;string, string&gt; items = 1;</code>
      */
-    public com.google.protobuf.ByteString
-        getMechanismConfigBytes(int index) {
-      return mechanismConfig_.getByteString(index);
+    @java.lang.Override
+    public java.util.Map<java.lang.String, java.lang.String> getItemsMap() {
+      return internalGetItems().getMap();
+    }
+    /**
+     * <code>map&lt;string, string&gt; items = 1;</code>
+     */
+    @java.lang.Override
+    public /* nullable */
+java.lang.String getItemsOrDefault(
+        java.lang.String key,
+        /* nullable */
+java.lang.String defaultValue) {
+      if (key == null) { throw new NullPointerException("map key"); }
+      java.util.Map<java.lang.String, java.lang.String> map =
+          internalGetItems().getMap();
+      return map.containsKey(key) ? map.get(key) : defaultValue;
+    }
+    /**
+     * <code>map&lt;string, string&gt; items = 1;</code>
+     */
+    @java.lang.Override
+    public java.lang.String getItemsOrThrow(
+        java.lang.String key) {
+      if (key == null) { throw new NullPointerException("map key"); }
+      java.util.Map<java.lang.String, java.lang.String> map =
+          internalGetItems().getMap();
+      if (!map.containsKey(key)) {
+        throw new java.lang.IllegalArgumentException();
+      }
+      return map.get(key);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -10006,9 +10067,12 @@ java.lang.String defaultValue) {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < mechanismConfig_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismConfig_.getRaw(i));
-      }
+      com.google.protobuf.GeneratedMessageV3
+        .serializeStringMapTo(
+          output,
+          internalGetItems(),
+          ItemsDefaultEntryHolder.defaultEntry,
+          1);
       getUnknownFields().writeTo(output);
     }
 
@@ -10018,13 +10082,15 @@ java.lang.String defaultValue) {
       if (size != -1) return size;
 
       size = 0;
-      {
-        int dataSize = 0;
-        for (int i = 0; i < mechanismConfig_.size(); i++) {
-          dataSize += computeStringSizeNoTag(mechanismConfig_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getMechanismConfigList().size();
+      for (java.util.Map.Entry<java.lang.String, java.lang.String> entry
+           : internalGetItems().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
+        items__ = ItemsDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .build();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(1, items__);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -10041,8 +10107,8 @@ java.lang.String defaultValue) {
       }
       apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse other = (apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse) obj;
 
-      if (!getMechanismConfigList()
-          .equals(other.getMechanismConfigList())) return false;
+      if (!internalGetItems().equals(
+          other.internalGetItems())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -10054,9 +10120,9 @@ java.lang.String defaultValue) {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getMechanismConfigCount() > 0) {
-        hash = (37 * hash) + MECHANISMCONFIG_FIELD_NUMBER;
-        hash = (53 * hash) + getMechanismConfigList().hashCode();
+      if (!internalGetItems().getMap().isEmpty()) {
+        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetItems().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -10167,6 +10233,28 @@ java.lang.String defaultValue) {
         return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismConfigListResponse_descriptor;
       }
 
+      @SuppressWarnings({"rawtypes"})
+      protected com.google.protobuf.MapField internalGetMapField(
+          int number) {
+        switch (number) {
+          case 1:
+            return internalGetItems();
+          default:
+            throw new RuntimeException(
+                "Invalid map field number: " + number);
+        }
+      }
+      @SuppressWarnings({"rawtypes"})
+      protected com.google.protobuf.MapField internalGetMutableMapField(
+          int number) {
+        switch (number) {
+          case 1:
+            return internalGetMutableItems();
+          default:
+            throw new RuntimeException(
+                "Invalid map field number: " + number);
+        }
+      }
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
@@ -10189,8 +10277,7 @@ java.lang.String defaultValue) {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        mechanismConfig_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+        internalGetMutableItems().clear();
         return this;
       }
 
@@ -10225,8 +10312,8 @@ java.lang.String defaultValue) {
       private void buildPartial0(apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          mechanismConfig_.makeImmutable();
-          result.mechanismConfig_ = mechanismConfig_;
+          result.items_ = internalGetItems();
+          result.items_.makeImmutable();
         }
       }
 
@@ -10274,16 +10361,9 @@ java.lang.String defaultValue) {
 
       public Builder mergeFrom(apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse other) {
         if (other == apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.getDefaultInstance()) return this;
-        if (!other.mechanismConfig_.isEmpty()) {
-          if (mechanismConfig_.isEmpty()) {
-            mechanismConfig_ = other.mechanismConfig_;
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureMechanismConfigIsMutable();
-            mechanismConfig_.addAll(other.mechanismConfig_);
-          }
-          onChanged();
-        }
+        internalGetMutableItems().mergeFrom(
+            other.internalGetItems());
+        bitField0_ |= 0x00000001;
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -10311,9 +10391,12 @@ java.lang.String defaultValue) {
                 done = true;
                 break;
               case 10: {
-                java.lang.String s = input.readStringRequireUtf8();
-                ensureMechanismConfigIsMutable();
-                mechanismConfig_.add(s);
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
+                items__ = input.readMessage(
+                    ItemsDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableItems().getMutableMap().put(
+                    items__.getKey(), items__.getValue());
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
               default: {
@@ -10333,114 +10416,130 @@ java.lang.String defaultValue) {
       }
       private int bitField0_;
 
-      private com.google.protobuf.LazyStringArrayList mechanismConfig_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureMechanismConfigIsMutable() {
-        if (!mechanismConfig_.isModifiable()) {
-          mechanismConfig_ = new com.google.protobuf.LazyStringArrayList(mechanismConfig_);
+      private com.google.protobuf.MapField<
+          java.lang.String, java.lang.String> items_;
+      private com.google.protobuf.MapField<java.lang.String, java.lang.String>
+          internalGetItems() {
+        if (items_ == null) {
+          return com.google.protobuf.MapField.emptyMapField(
+              ItemsDefaultEntryHolder.defaultEntry);
+        }
+        return items_;
+      }
+      private com.google.protobuf.MapField<java.lang.String, java.lang.String>
+          internalGetMutableItems() {
+        if (items_ == null) {
+          items_ = com.google.protobuf.MapField.newMapField(
+              ItemsDefaultEntryHolder.defaultEntry);
+        }
+        if (!items_.isMutable()) {
+          items_ = items_.copy();
         }
         bitField0_ |= 0x00000001;
-      }
-      /**
-       * <code>repeated string MechanismConfig = 1;</code>
-       * @return A list containing the mechanismConfig.
-       */
-      public com.google.protobuf.ProtocolStringList
-          getMechanismConfigList() {
-        mechanismConfig_.makeImmutable();
-        return mechanismConfig_;
-      }
-      /**
-       * <code>repeated string MechanismConfig = 1;</code>
-       * @return The count of mechanismConfig.
-       */
-      public int getMechanismConfigCount() {
-        return mechanismConfig_.size();
-      }
-      /**
-       * <code>repeated string MechanismConfig = 1;</code>
-       * @param index The index of the element to return.
-       * @return The mechanismConfig at the given index.
-       */
-      public java.lang.String getMechanismConfig(int index) {
-        return mechanismConfig_.get(index);
-      }
-      /**
-       * <code>repeated string MechanismConfig = 1;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the mechanismConfig at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getMechanismConfigBytes(int index) {
-        return mechanismConfig_.getByteString(index);
-      }
-      /**
-       * <code>repeated string MechanismConfig = 1;</code>
-       * @param index The index to set the value at.
-       * @param value The mechanismConfig to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMechanismConfig(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureMechanismConfigIsMutable();
-        mechanismConfig_.set(index, value);
-        bitField0_ |= 0x00000001;
         onChanged();
+        return items_;
+      }
+      public int getItemsCount() {
+        return internalGetItems().getMap().size();
+      }
+      /**
+       * <code>map&lt;string, string&gt; items = 1;</code>
+       */
+      @java.lang.Override
+      public boolean containsItems(
+          java.lang.String key) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        return internalGetItems().getMap().containsKey(key);
+      }
+      /**
+       * Use {@link #getItemsMap()} instead.
+       */
+      @java.lang.Override
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.String, java.lang.String> getItems() {
+        return getItemsMap();
+      }
+      /**
+       * <code>map&lt;string, string&gt; items = 1;</code>
+       */
+      @java.lang.Override
+      public java.util.Map<java.lang.String, java.lang.String> getItemsMap() {
+        return internalGetItems().getMap();
+      }
+      /**
+       * <code>map&lt;string, string&gt; items = 1;</code>
+       */
+      @java.lang.Override
+      public /* nullable */
+java.lang.String getItemsOrDefault(
+          java.lang.String key,
+          /* nullable */
+java.lang.String defaultValue) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        java.util.Map<java.lang.String, java.lang.String> map =
+            internalGetItems().getMap();
+        return map.containsKey(key) ? map.get(key) : defaultValue;
+      }
+      /**
+       * <code>map&lt;string, string&gt; items = 1;</code>
+       */
+      @java.lang.Override
+      public java.lang.String getItemsOrThrow(
+          java.lang.String key) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        java.util.Map<java.lang.String, java.lang.String> map =
+            internalGetItems().getMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return map.get(key);
+      }
+      public Builder clearItems() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        internalGetMutableItems().getMutableMap()
+            .clear();
         return this;
       }
       /**
-       * <code>repeated string MechanismConfig = 1;</code>
-       * @param value The mechanismConfig to add.
-       * @return This builder for chaining.
+       * <code>map&lt;string, string&gt; items = 1;</code>
        */
-      public Builder addMechanismConfig(
+      public Builder removeItems(
+          java.lang.String key) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        internalGetMutableItems().getMutableMap()
+            .remove(key);
+        return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.String, java.lang.String>
+          getMutableItems() {
+        bitField0_ |= 0x00000001;
+        return internalGetMutableItems().getMutableMap();
+      }
+      /**
+       * <code>map&lt;string, string&gt; items = 1;</code>
+       */
+      public Builder putItems(
+          java.lang.String key,
           java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureMechanismConfigIsMutable();
-        mechanismConfig_.add(value);
+        if (key == null) { throw new NullPointerException("map key"); }
+        if (value == null) { throw new NullPointerException("map value"); }
+        internalGetMutableItems().getMutableMap()
+            .put(key, value);
         bitField0_ |= 0x00000001;
-        onChanged();
         return this;
       }
       /**
-       * <code>repeated string MechanismConfig = 1;</code>
-       * @param values The mechanismConfig to add.
-       * @return This builder for chaining.
+       * <code>map&lt;string, string&gt; items = 1;</code>
        */
-      public Builder addAllMechanismConfig(
-          java.lang.Iterable<java.lang.String> values) {
-        ensureMechanismConfigIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, mechanismConfig_);
+      public Builder putAllItems(
+          java.util.Map<java.lang.String, java.lang.String> values) {
+        internalGetMutableItems().getMutableMap()
+            .putAll(values);
         bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated string MechanismConfig = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMechanismConfig() {
-        mechanismConfig_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000001);;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated string MechanismConfig = 1;</code>
-       * @param value The bytes of the mechanismConfig to add.
-       * @return This builder for chaining.
-       */
-      public Builder addMechanismConfigBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        ensureMechanismConfigIsMutable();
-        mechanismConfig_.add(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
         return this;
       }
       @java.lang.Override
@@ -10572,6 +10671,11 @@ java.lang.String defaultValue) {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_mechanism_config_MechanismConfigListResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_mechanism_config_MechanismConfigListResponse_ItemsEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_mechanism_config_MechanismConfigListResponse_ItemsEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -10613,40 +10717,42 @@ java.lang.String defaultValue) {
       "ize\"R\n(MechanismAuthorizeCheckDictStatus" +
       "Request\022\026\n\016mechanism_code\030\001 \001(\t\022\016\n\006statu" +
       "s\030\002 \001(\003\"4\n\032MechanismConfigListRequest\022\026\n" +
-      "\016mechanism_code\030\001 \001(\t\"6\n\033MechanismConfig" +
-      "ListResponse\022\027\n\017MechanismConfig\030\001 \003(\t2\372\010" +
-      "\n\026MechanismConfigService\022\226\001\n\022AuthorizeMe" +
-      "chanism\0222.apollo.mechanism_config.Author" +
-      "izeMechanismRequest\032\026.google.protobuf.Em" +
-      "pty\"4\202\323\344\223\002.\032)/v1/mechanism_config_change" +
-      "/{config_code}:\001*\022\177\n\014GlobalConfig\0222.apol" +
-      "lo.mechanism_config.AuthorizeMechanismRe" +
-      "quest\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\032\030/" +
-      "v1/global_config_change:\001*\022\202\001\n\020GlobalCon" +
-      "figList\022\026.google.protobuf.Empty\0326.apollo" +
-      ".mechanism_config.GlobalMechanismConfigR" +
-      "esponse\"\036\202\323\344\223\002\030\022\026/v1/global_config_list\022" +
-      "\257\001\n\026MechanismAuthorizeList\0226.apollo.mech" +
-      "anism_config.MechanismAuthorizeListReque" +
-      "st\0327.apollo.mechanism_config.MechanismAu" +
-      "thorizeListResponse\"$\202\323\344\223\002\036\022\034/v1/mechani" +
-      "sm_authorize_list\022\264\001\n\036MechanismAuthorize" +
-      "ChangeStatus\022>.apollo.mechanism_config.M" +
-      "echanismAuthorizeChangeStatusRequest\032\026.g" +
-      "oogle.protobuf.Empty\":\202\323\344\223\0024\032//v1/mechan" +
-      "ism_authorize_change/{mechanism_code}:\001*" +
-      "\022\245\001\n\022GetMechanismConfig\0222.apollo.mechani" +
-      "sm_config.GetMechanismConfigRequest\0323.ap" +
-      "ollo.mechanism_config.GetMechanismConfig" +
-      "Response\"&\202\323\344\223\002 \022\036/v1/mechanism_authoriz" +
-      "e_change\022\257\001\n\023MechanismConfigList\0223.apoll" +
-      "o.mechanism_config.MechanismConfigListRe" +
-      "quest\0324.apollo.mechanism_config.Mechanis" +
-      "mConfigListResponse\"-\202\323\344\223\002\'\022%/v1/mechani" +
-      "sm_config/{mechanism_code}Bj\n\027apollo.mec" +
-      "hanism_configB\024MechanismConfigClassZ9git" +
-      "lab.yzygs.com/physician/idl/go/apollo/me" +
-      "chanism_configb\006proto3"
+      "\016mechanism_code\030\001 \001(\t\"\233\001\n\033MechanismConfi" +
+      "gListResponse\022N\n\005items\030\001 \003(\0132?.apollo.me" +
+      "chanism_config.MechanismConfigListRespon" +
+      "se.ItemsEntry\032,\n\nItemsEntry\022\013\n\003key\030\001 \001(\t" +
+      "\022\r\n\005value\030\002 \001(\t:\0028\0012\365\010\n\026MechanismConfigS" +
+      "ervice\022\226\001\n\022AuthorizeMechanism\0222.apollo.m" +
+      "echanism_config.AuthorizeMechanismReques" +
+      "t\032\026.google.protobuf.Empty\"4\202\323\344\223\002.\032)/v1/m" +
+      "echanism_config_change/{config_code}:\001*\022" +
+      "\177\n\014GlobalConfig\0222.apollo.mechanism_confi" +
+      "g.AuthorizeMechanismRequest\032\026.google.pro" +
+      "tobuf.Empty\"#\202\323\344\223\002\035\032\030/v1/global_config_c" +
+      "hange:\001*\022\202\001\n\020GlobalConfigList\022\026.google.p" +
+      "rotobuf.Empty\0326.apollo.mechanism_config." +
+      "GlobalMechanismConfigResponse\"\036\202\323\344\223\002\030\022\026/" +
+      "v1/global_config_list\022\257\001\n\026MechanismAutho" +
+      "rizeList\0226.apollo.mechanism_config.Mecha" +
+      "nismAuthorizeListRequest\0327.apollo.mechan" +
+      "ism_config.MechanismAuthorizeListRespons" +
+      "e\"$\202\323\344\223\002\036\022\034/v1/mechanism_authorize_list\022" +
+      "\264\001\n\036MechanismAuthorizeChangeStatus\022>.apo" +
+      "llo.mechanism_config.MechanismAuthorizeC" +
+      "hangeStatusRequest\032\026.google.protobuf.Emp" +
+      "ty\":\202\323\344\223\0024\032//v1/mechanism_authorize_chan" +
+      "ge/{mechanism_code}:\001*\022\240\001\n\022GetMechanismC" +
+      "onfig\0222.apollo.mechanism_config.GetMecha" +
+      "nismConfigRequest\0323.apollo.mechanism_con" +
+      "fig.GetMechanismConfigResponse\"!\202\323\344\223\002\033\022\031" +
+      "/v1/mechanism_config_list\022\257\001\n\023MechanismC" +
+      "onfigList\0223.apollo.mechanism_config.Mech" +
+      "anismConfigListRequest\0324.apollo.mechanis" +
+      "m_config.MechanismConfigListResponse\"-\202\323" +
+      "\344\223\002\'\022%/v1/mechanism_config/{mechanism_co" +
+      "de}Bj\n\027apollo.mechanism_configB\024Mechanis" +
+      "mConfigClassZ9gitlab.yzygs.com/physician" +
+      "/idl/go/apollo/mechanism_configb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10732,7 +10838,13 @@ java.lang.String defaultValue) {
     internal_static_apollo_mechanism_config_MechanismConfigListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_MechanismConfigListResponse_descriptor,
-        new java.lang.String[] { "MechanismConfig", });
+        new java.lang.String[] { "Items", });
+    internal_static_apollo_mechanism_config_MechanismConfigListResponse_ItemsEntry_descriptor =
+      internal_static_apollo_mechanism_config_MechanismConfigListResponse_descriptor.getNestedTypes().get(0);
+    internal_static_apollo_mechanism_config_MechanismConfigListResponse_ItemsEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_mechanism_config_MechanismConfigListResponse_ItemsEntry_descriptor,
+        new java.lang.String[] { "Key", "Value", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

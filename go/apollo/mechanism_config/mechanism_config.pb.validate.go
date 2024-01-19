@@ -1311,6 +1311,8 @@ func (m *MechanismConfigListResponse) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for Items
+
 	if len(errors) > 0 {
 		return MechanismConfigListResponseMultiError(errors)
 	}
