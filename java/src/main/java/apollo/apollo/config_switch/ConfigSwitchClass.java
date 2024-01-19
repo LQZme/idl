@@ -57,16 +57,6 @@ public final class ConfigSwitchClass {
      */
     com.google.protobuf.ByteString
         getSwitchCodeBytes();
-
-    /**
-     * <pre>
-     * 范围，1全局 2个人
-     * </pre>
-     *
-     * <code>int64 scope = 3;</code>
-     * @return The scope.
-     */
-    long getScope();
   }
   /**
    * Protobuf type {@code apollo.config_switch.ListRequest}
@@ -199,21 +189,6 @@ public final class ConfigSwitchClass {
       }
     }
 
-    public static final int SCOPE_FIELD_NUMBER = 3;
-    private long scope_ = 0L;
-    /**
-     * <pre>
-     * 范围，1全局 2个人
-     * </pre>
-     *
-     * <code>int64 scope = 3;</code>
-     * @return The scope.
-     */
-    @java.lang.Override
-    public long getScope() {
-      return scope_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -234,9 +209,6 @@ public final class ConfigSwitchClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(switchCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, switchCode_);
       }
-      if (scope_ != 0L) {
-        output.writeInt64(3, scope_);
-      }
       getUnknownFields().writeTo(output);
     }
 
@@ -251,10 +223,6 @@ public final class ConfigSwitchClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(switchCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, switchCode_);
-      }
-      if (scope_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, scope_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -275,8 +243,6 @@ public final class ConfigSwitchClass {
           .equals(other.getUsername())) return false;
       if (!getSwitchCode()
           .equals(other.getSwitchCode())) return false;
-      if (getScope()
-          != other.getScope()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -292,9 +258,6 @@ public final class ConfigSwitchClass {
       hash = (53 * hash) + getUsername().hashCode();
       hash = (37 * hash) + SWITCH_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getSwitchCode().hashCode();
-      hash = (37 * hash) + SCOPE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getScope());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -428,7 +391,6 @@ public final class ConfigSwitchClass {
         bitField0_ = 0;
         username_ = "";
         switchCode_ = "";
-        scope_ = 0L;
         return this;
       }
 
@@ -467,9 +429,6 @@ public final class ConfigSwitchClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.switchCode_ = switchCode_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.scope_ = scope_;
         }
       }
 
@@ -527,9 +486,6 @@ public final class ConfigSwitchClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (other.getScope() != 0L) {
-          setScope(other.getScope());
-        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -566,11 +522,6 @@ public final class ConfigSwitchClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 24: {
-                scope_ = input.readInt64();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -768,50 +719,6 @@ public final class ConfigSwitchClass {
         checkByteStringIsUtf8(value);
         switchCode_ = value;
         bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-
-      private long scope_ ;
-      /**
-       * <pre>
-       * 范围，1全局 2个人
-       * </pre>
-       *
-       * <code>int64 scope = 3;</code>
-       * @return The scope.
-       */
-      @java.lang.Override
-      public long getScope() {
-        return scope_;
-      }
-      /**
-       * <pre>
-       * 范围，1全局 2个人
-       * </pre>
-       *
-       * <code>int64 scope = 3;</code>
-       * @param value The scope to set.
-       * @return This builder for chaining.
-       */
-      public Builder setScope(long value) {
-
-        scope_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 范围，1全局 2个人
-       * </pre>
-       *
-       * <code>int64 scope = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearScope() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        scope_ = 0L;
         onChanged();
         return this;
       }
@@ -1688,16 +1595,6 @@ public final class ConfigSwitchClass {
      */
     apollo.config_switch.ConfigSwitchClass.SwitchConfigOrBuilder getItemsOrBuilder(
         int index);
-
-    /**
-     * <pre>
-     * 范围，1全局 2个人
-     * </pre>
-     *
-     * <code>int64 scope = 2;</code>
-     * @return The scope.
-     */
-    long getScope();
   }
   /**
    * Protobuf type {@code apollo.config_switch.CreateUpdateRequest}
@@ -1776,21 +1673,6 @@ public final class ConfigSwitchClass {
       return items_.get(index);
     }
 
-    public static final int SCOPE_FIELD_NUMBER = 2;
-    private long scope_ = 0L;
-    /**
-     * <pre>
-     * 范围，1全局 2个人
-     * </pre>
-     *
-     * <code>int64 scope = 2;</code>
-     * @return The scope.
-     */
-    @java.lang.Override
-    public long getScope() {
-      return scope_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1808,9 +1690,6 @@ public final class ConfigSwitchClass {
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(1, items_.get(i));
       }
-      if (scope_ != 0L) {
-        output.writeInt64(2, scope_);
-      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1823,10 +1702,6 @@ public final class ConfigSwitchClass {
       for (int i = 0; i < items_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, items_.get(i));
-      }
-      if (scope_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, scope_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1845,8 +1720,6 @@ public final class ConfigSwitchClass {
 
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
-      if (getScope()
-          != other.getScope()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1862,9 +1735,6 @@ public final class ConfigSwitchClass {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
       }
-      hash = (37 * hash) + SCOPE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getScope());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2003,7 +1873,6 @@ public final class ConfigSwitchClass {
           itemsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
-        scope_ = 0L;
         return this;
       }
 
@@ -2050,9 +1919,6 @@ public final class ConfigSwitchClass {
 
       private void buildPartial0(apollo.config_switch.ConfigSwitchClass.CreateUpdateRequest result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.scope_ = scope_;
-        }
       }
 
       @java.lang.Override
@@ -2125,9 +1991,6 @@ public final class ConfigSwitchClass {
             }
           }
         }
-        if (other.getScope() != 0L) {
-          setScope(other.getScope());
-        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -2167,11 +2030,6 @@ public final class ConfigSwitchClass {
                 }
                 break;
               } // case 10
-              case 16: {
-                scope_ = input.readInt64();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2428,50 +2286,6 @@ public final class ConfigSwitchClass {
         }
         return itemsBuilder_;
       }
-
-      private long scope_ ;
-      /**
-       * <pre>
-       * 范围，1全局 2个人
-       * </pre>
-       *
-       * <code>int64 scope = 2;</code>
-       * @return The scope.
-       */
-      @java.lang.Override
-      public long getScope() {
-        return scope_;
-      }
-      /**
-       * <pre>
-       * 范围，1全局 2个人
-       * </pre>
-       *
-       * <code>int64 scope = 2;</code>
-       * @param value The scope to set.
-       * @return This builder for chaining.
-       */
-      public Builder setScope(long value) {
-
-        scope_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 范围，1全局 2个人
-       * </pre>
-       *
-       * <code>int64 scope = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearScope() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        scope_ = 0L;
-        onChanged();
-        return this;
-      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -2604,7 +2418,7 @@ public final class ConfigSwitchClass {
 
     /**
      * <pre>
-     * 1配置项列表 2个人配置列表 3全局配置列表
+     * 1配置项列表 2个人配置列表
      * </pre>
      *
      * <code>int64 source = 6;</code>
@@ -2784,7 +2598,7 @@ public final class ConfigSwitchClass {
     private long source_ = 0L;
     /**
      * <pre>
-     * 1配置项列表 2个人配置列表 3全局配置列表
+     * 1配置项列表 2个人配置列表
      * </pre>
      *
      * <code>int64 source = 6;</code>
@@ -3536,7 +3350,7 @@ public final class ConfigSwitchClass {
       private long source_ ;
       /**
        * <pre>
-       * 1配置项列表 2个人配置列表 3全局配置列表
+       * 1配置项列表 2个人配置列表
        * </pre>
        *
        * <code>int64 source = 6;</code>
@@ -3548,7 +3362,7 @@ public final class ConfigSwitchClass {
       }
       /**
        * <pre>
-       * 1配置项列表 2个人配置列表 3全局配置列表
+       * 1配置项列表 2个人配置列表
        * </pre>
        *
        * <code>int64 source = 6;</code>
@@ -3564,7 +3378,7 @@ public final class ConfigSwitchClass {
       }
       /**
        * <pre>
-       * 1配置项列表 2个人配置列表 3全局配置列表
+       * 1配置项列表 2个人配置列表
        * </pre>
        *
        * <code>int64 source = 6;</code>
@@ -5004,7 +4818,7 @@ public final class ConfigSwitchClass {
 
     /**
      * <pre>
-     * 开关名称
+     * 配置名称
      * </pre>
      *
      * <code>string name = 3;</code>
@@ -5013,7 +4827,7 @@ public final class ConfigSwitchClass {
     java.lang.String getName();
     /**
      * <pre>
-     * 开关名称
+     * 配置名称
      * </pre>
      *
      * <code>string name = 3;</code>
@@ -5081,10 +4895,40 @@ public final class ConfigSwitchClass {
      * @return The userAllowed.
      */
     long getUserAllowed();
+
+    /**
+     * <pre>
+     * 类型 1开关 2text
+     * </pre>
+     *
+     * <code>int64 switch_type = 8;</code>
+     * @return The switchType.
+     */
+    long getSwitchType();
+
+    /**
+     * <pre>
+     * 默认值
+     * </pre>
+     *
+     * <code>string default_value = 9;</code>
+     * @return The defaultValue.
+     */
+    java.lang.String getDefaultValue();
+    /**
+     * <pre>
+     * 默认值
+     * </pre>
+     *
+     * <code>string default_value = 9;</code>
+     * @return The bytes for defaultValue.
+     */
+    com.google.protobuf.ByteString
+        getDefaultValueBytes();
   }
   /**
    * <pre>
-   * 开关配置项表
+   * 配置项表
    * </pre>
    *
    * Protobuf type {@code apollo.config_switch.SwitchItem}
@@ -5103,6 +4947,7 @@ public final class ConfigSwitchClass {
       name_ = "";
       operator_ = "";
       operationTime_ = "";
+      defaultValue_ = "";
     }
 
     @java.lang.Override
@@ -5188,7 +5033,7 @@ public final class ConfigSwitchClass {
     private volatile java.lang.Object name_ = "";
     /**
      * <pre>
-     * 开关名称
+     * 配置名称
      * </pre>
      *
      * <code>string name = 3;</code>
@@ -5209,7 +5054,7 @@ public final class ConfigSwitchClass {
     }
     /**
      * <pre>
-     * 开关名称
+     * 配置名称
      * </pre>
      *
      * <code>string name = 3;</code>
@@ -5354,6 +5199,68 @@ public final class ConfigSwitchClass {
       return userAllowed_;
     }
 
+    public static final int SWITCH_TYPE_FIELD_NUMBER = 8;
+    private long switchType_ = 0L;
+    /**
+     * <pre>
+     * 类型 1开关 2text
+     * </pre>
+     *
+     * <code>int64 switch_type = 8;</code>
+     * @return The switchType.
+     */
+    @java.lang.Override
+    public long getSwitchType() {
+      return switchType_;
+    }
+
+    public static final int DEFAULT_VALUE_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object defaultValue_ = "";
+    /**
+     * <pre>
+     * 默认值
+     * </pre>
+     *
+     * <code>string default_value = 9;</code>
+     * @return The defaultValue.
+     */
+    @java.lang.Override
+    public java.lang.String getDefaultValue() {
+      java.lang.Object ref = defaultValue_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        defaultValue_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 默认值
+     * </pre>
+     *
+     * <code>string default_value = 9;</code>
+     * @return The bytes for defaultValue.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDefaultValueBytes() {
+      java.lang.Object ref = defaultValue_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        defaultValue_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5389,6 +5296,12 @@ public final class ConfigSwitchClass {
       if (userAllowed_ != 0L) {
         output.writeInt64(7, userAllowed_);
       }
+      if (switchType_ != 0L) {
+        output.writeInt64(8, switchType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(defaultValue_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, defaultValue_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5422,6 +5335,13 @@ public final class ConfigSwitchClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(7, userAllowed_);
       }
+      if (switchType_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(8, switchType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(defaultValue_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, defaultValue_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -5451,6 +5371,10 @@ public final class ConfigSwitchClass {
           .equals(other.getOperationTime())) return false;
       if (getUserAllowed()
           != other.getUserAllowed()) return false;
+      if (getSwitchType()
+          != other.getSwitchType()) return false;
+      if (!getDefaultValue()
+          .equals(other.getDefaultValue())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5479,6 +5403,11 @@ public final class ConfigSwitchClass {
       hash = (37 * hash) + USER_ALLOWED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getUserAllowed());
+      hash = (37 * hash) + SWITCH_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getSwitchType());
+      hash = (37 * hash) + DEFAULT_VALUE_FIELD_NUMBER;
+      hash = (53 * hash) + getDefaultValue().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5578,7 +5507,7 @@ public final class ConfigSwitchClass {
     }
     /**
      * <pre>
-     * 开关配置项表
+     * 配置项表
      * </pre>
      *
      * Protobuf type {@code apollo.config_switch.SwitchItem}
@@ -5621,6 +5550,8 @@ public final class ConfigSwitchClass {
         operator_ = "";
         operationTime_ = "";
         userAllowed_ = 0L;
+        switchType_ = 0L;
+        defaultValue_ = "";
         return this;
       }
 
@@ -5674,6 +5605,12 @@ public final class ConfigSwitchClass {
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.userAllowed_ = userAllowed_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.switchType_ = switchType_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.defaultValue_ = defaultValue_;
         }
       }
 
@@ -5750,6 +5687,14 @@ public final class ConfigSwitchClass {
         if (other.getUserAllowed() != 0L) {
           setUserAllowed(other.getUserAllowed());
         }
+        if (other.getSwitchType() != 0L) {
+          setSwitchType(other.getSwitchType());
+        }
+        if (!other.getDefaultValue().isEmpty()) {
+          defaultValue_ = other.defaultValue_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5811,6 +5756,16 @@ public final class ConfigSwitchClass {
                 bitField0_ |= 0x00000040;
                 break;
               } // case 56
+              case 64: {
+                switchType_ = input.readInt64();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 64
+              case 74: {
+                defaultValue_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5955,7 +5910,7 @@ public final class ConfigSwitchClass {
       private java.lang.Object name_ = "";
       /**
        * <pre>
-       * 开关名称
+       * 配置名称
        * </pre>
        *
        * <code>string name = 3;</code>
@@ -5975,7 +5930,7 @@ public final class ConfigSwitchClass {
       }
       /**
        * <pre>
-       * 开关名称
+       * 配置名称
        * </pre>
        *
        * <code>string name = 3;</code>
@@ -5996,7 +5951,7 @@ public final class ConfigSwitchClass {
       }
       /**
        * <pre>
-       * 开关名称
+       * 配置名称
        * </pre>
        *
        * <code>string name = 3;</code>
@@ -6013,7 +5968,7 @@ public final class ConfigSwitchClass {
       }
       /**
        * <pre>
-       * 开关名称
+       * 配置名称
        * </pre>
        *
        * <code>string name = 3;</code>
@@ -6027,7 +5982,7 @@ public final class ConfigSwitchClass {
       }
       /**
        * <pre>
-       * 开关名称
+       * 配置名称
        * </pre>
        *
        * <code>string name = 3;</code>
@@ -6315,6 +6270,142 @@ public final class ConfigSwitchClass {
         onChanged();
         return this;
       }
+
+      private long switchType_ ;
+      /**
+       * <pre>
+       * 类型 1开关 2text
+       * </pre>
+       *
+       * <code>int64 switch_type = 8;</code>
+       * @return The switchType.
+       */
+      @java.lang.Override
+      public long getSwitchType() {
+        return switchType_;
+      }
+      /**
+       * <pre>
+       * 类型 1开关 2text
+       * </pre>
+       *
+       * <code>int64 switch_type = 8;</code>
+       * @param value The switchType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSwitchType(long value) {
+
+        switchType_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 类型 1开关 2text
+       * </pre>
+       *
+       * <code>int64 switch_type = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSwitchType() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        switchType_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object defaultValue_ = "";
+      /**
+       * <pre>
+       * 默认值
+       * </pre>
+       *
+       * <code>string default_value = 9;</code>
+       * @return The defaultValue.
+       */
+      public java.lang.String getDefaultValue() {
+        java.lang.Object ref = defaultValue_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          defaultValue_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 默认值
+       * </pre>
+       *
+       * <code>string default_value = 9;</code>
+       * @return The bytes for defaultValue.
+       */
+      public com.google.protobuf.ByteString
+          getDefaultValueBytes() {
+        java.lang.Object ref = defaultValue_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          defaultValue_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 默认值
+       * </pre>
+       *
+       * <code>string default_value = 9;</code>
+       * @param value The defaultValue to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDefaultValue(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        defaultValue_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 默认值
+       * </pre>
+       *
+       * <code>string default_value = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDefaultValue() {
+        defaultValue_ = getDefaultInstance().getDefaultValue();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 默认值
+       * </pre>
+       *
+       * <code>string default_value = 9;</code>
+       * @param value The bytes for defaultValue to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDefaultValueBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        defaultValue_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -6411,7 +6502,7 @@ public final class ConfigSwitchClass {
 
     /**
      * <pre>
-     * 开关唯一标识
+     * 配置唯一标识
      * </pre>
      *
      * <code>string switch_code = 3;</code>
@@ -6420,7 +6511,7 @@ public final class ConfigSwitchClass {
     java.lang.String getSwitchCode();
     /**
      * <pre>
-     * 开关唯一标识
+     * 配置唯一标识
      * </pre>
      *
      * <code>string switch_code = 3;</code>
@@ -6431,7 +6522,7 @@ public final class ConfigSwitchClass {
 
     /**
      * <pre>
-     * 开关名称
+     * 配置名称
      * </pre>
      *
      * <code>string switch_name = 4;</code>
@@ -6440,7 +6531,7 @@ public final class ConfigSwitchClass {
     java.lang.String getSwitchName();
     /**
      * <pre>
-     * 开关名称
+     * 配置名称
      * </pre>
      *
      * <code>string switch_name = 4;</code>
@@ -6448,6 +6539,16 @@ public final class ConfigSwitchClass {
      */
     com.google.protobuf.ByteString
         getSwitchNameBytes();
+
+    /**
+     * <pre>
+     * 类型 1开关 2text
+     * </pre>
+     *
+     * <code>int64 switch_type = 9;</code>
+     * @return The switchType.
+     */
+    long getSwitchType();
 
     /**
      * <pre>
@@ -6501,17 +6602,27 @@ public final class ConfigSwitchClass {
 
     /**
      * <pre>
-     * 范围，1全局 2个人
+     * 配置值
      * </pre>
      *
-     * <code>int64 scope = 8;</code>
-     * @return The scope.
+     * <code>string value = 8;</code>
+     * @return The value.
      */
-    long getScope();
+    java.lang.String getValue();
+    /**
+     * <pre>
+     * 配置值
+     * </pre>
+     *
+     * <code>string value = 8;</code>
+     * @return The bytes for value.
+     */
+    com.google.protobuf.ByteString
+        getValueBytes();
   }
   /**
    * <pre>
-   * 开关配置表
+   * 个人配置表
    * </pre>
    *
    * Protobuf type {@code apollo.config_switch.SwitchConfig}
@@ -6531,6 +6642,7 @@ public final class ConfigSwitchClass {
       switchName_ = "";
       operator_ = "";
       operationTime_ = "";
+      value_ = "";
     }
 
     @java.lang.Override
@@ -6616,7 +6728,7 @@ public final class ConfigSwitchClass {
     private volatile java.lang.Object switchCode_ = "";
     /**
      * <pre>
-     * 开关唯一标识
+     * 配置唯一标识
      * </pre>
      *
      * <code>string switch_code = 3;</code>
@@ -6637,7 +6749,7 @@ public final class ConfigSwitchClass {
     }
     /**
      * <pre>
-     * 开关唯一标识
+     * 配置唯一标识
      * </pre>
      *
      * <code>string switch_code = 3;</code>
@@ -6663,7 +6775,7 @@ public final class ConfigSwitchClass {
     private volatile java.lang.Object switchName_ = "";
     /**
      * <pre>
-     * 开关名称
+     * 配置名称
      * </pre>
      *
      * <code>string switch_name = 4;</code>
@@ -6684,7 +6796,7 @@ public final class ConfigSwitchClass {
     }
     /**
      * <pre>
-     * 开关名称
+     * 配置名称
      * </pre>
      *
      * <code>string switch_name = 4;</code>
@@ -6703,6 +6815,21 @@ public final class ConfigSwitchClass {
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
+    }
+
+    public static final int SWITCH_TYPE_FIELD_NUMBER = 9;
+    private long switchType_ = 0L;
+    /**
+     * <pre>
+     * 类型 1开关 2text
+     * </pre>
+     *
+     * <code>int64 switch_type = 9;</code>
+     * @return The switchType.
+     */
+    @java.lang.Override
+    public long getSwitchType() {
+      return switchType_;
     }
 
     public static final int STATUS_FIELD_NUMBER = 5;
@@ -6814,19 +6941,51 @@ public final class ConfigSwitchClass {
       }
     }
 
-    public static final int SCOPE_FIELD_NUMBER = 8;
-    private long scope_ = 0L;
+    public static final int VALUE_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object value_ = "";
     /**
      * <pre>
-     * 范围，1全局 2个人
+     * 配置值
      * </pre>
      *
-     * <code>int64 scope = 8;</code>
-     * @return The scope.
+     * <code>string value = 8;</code>
+     * @return The value.
      */
     @java.lang.Override
-    public long getScope() {
-      return scope_;
+    public java.lang.String getValue() {
+      java.lang.Object ref = value_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        value_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 配置值
+     * </pre>
+     *
+     * <code>string value = 8;</code>
+     * @return The bytes for value.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getValueBytes() {
+      java.lang.Object ref = value_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        value_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -6864,8 +7023,11 @@ public final class ConfigSwitchClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, operationTime_);
       }
-      if (scope_ != 0L) {
-        output.writeInt64(8, scope_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(value_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, value_);
+      }
+      if (switchType_ != 0L) {
+        output.writeInt64(9, switchType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -6899,9 +7061,12 @@ public final class ConfigSwitchClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, operationTime_);
       }
-      if (scope_ != 0L) {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(value_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, value_);
+      }
+      if (switchType_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(8, scope_);
+          .computeInt64Size(9, switchType_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -6926,14 +7091,16 @@ public final class ConfigSwitchClass {
           .equals(other.getSwitchCode())) return false;
       if (!getSwitchName()
           .equals(other.getSwitchName())) return false;
+      if (getSwitchType()
+          != other.getSwitchType()) return false;
       if (getStatus()
           != other.getStatus()) return false;
       if (!getOperator()
           .equals(other.getOperator())) return false;
       if (!getOperationTime()
           .equals(other.getOperationTime())) return false;
-      if (getScope()
-          != other.getScope()) return false;
+      if (!getValue()
+          .equals(other.getValue())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -6954,6 +7121,9 @@ public final class ConfigSwitchClass {
       hash = (53 * hash) + getSwitchCode().hashCode();
       hash = (37 * hash) + SWITCH_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getSwitchName().hashCode();
+      hash = (37 * hash) + SWITCH_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getSwitchType());
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getStatus());
@@ -6961,9 +7131,8 @@ public final class ConfigSwitchClass {
       hash = (53 * hash) + getOperator().hashCode();
       hash = (37 * hash) + OPERATION_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getOperationTime().hashCode();
-      hash = (37 * hash) + SCOPE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getScope());
+      hash = (37 * hash) + VALUE_FIELD_NUMBER;
+      hash = (53 * hash) + getValue().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7063,7 +7232,7 @@ public final class ConfigSwitchClass {
     }
     /**
      * <pre>
-     * 开关配置表
+     * 个人配置表
      * </pre>
      *
      * Protobuf type {@code apollo.config_switch.SwitchConfig}
@@ -7103,10 +7272,11 @@ public final class ConfigSwitchClass {
         username_ = "";
         switchCode_ = "";
         switchName_ = "";
+        switchType_ = 0L;
         status_ = 0L;
         operator_ = "";
         operationTime_ = "";
-        scope_ = 0L;
+        value_ = "";
         return this;
       }
 
@@ -7153,16 +7323,19 @@ public final class ConfigSwitchClass {
           result.switchName_ = switchName_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.status_ = status_;
+          result.switchType_ = switchType_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.operator_ = operator_;
+          result.status_ = status_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.operationTime_ = operationTime_;
+          result.operator_ = operator_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.scope_ = scope_;
+          result.operationTime_ = operationTime_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.value_ = value_;
         }
       }
 
@@ -7228,21 +7401,26 @@ public final class ConfigSwitchClass {
           bitField0_ |= 0x00000008;
           onChanged();
         }
+        if (other.getSwitchType() != 0L) {
+          setSwitchType(other.getSwitchType());
+        }
         if (other.getStatus() != 0L) {
           setStatus(other.getStatus());
         }
         if (!other.getOperator().isEmpty()) {
           operator_ = other.operator_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         if (!other.getOperationTime().isEmpty()) {
           operationTime_ = other.operationTime_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
-        if (other.getScope() != 0L) {
-          setScope(other.getScope());
+        if (!other.getValue().isEmpty()) {
+          value_ = other.value_;
+          bitField0_ |= 0x00000100;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -7292,24 +7470,29 @@ public final class ConfigSwitchClass {
               } // case 34
               case 40: {
                 status_ = input.readInt64();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 40
               case 50: {
                 operator_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 50
               case 58: {
                 operationTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 58
-              case 64: {
-                scope_ = input.readInt64();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 64
+              } // case 58
+              case 66: {
+                value_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 66
+              case 72: {
+                switchType_ = input.readInt64();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -7454,7 +7637,7 @@ public final class ConfigSwitchClass {
       private java.lang.Object switchCode_ = "";
       /**
        * <pre>
-       * 开关唯一标识
+       * 配置唯一标识
        * </pre>
        *
        * <code>string switch_code = 3;</code>
@@ -7474,7 +7657,7 @@ public final class ConfigSwitchClass {
       }
       /**
        * <pre>
-       * 开关唯一标识
+       * 配置唯一标识
        * </pre>
        *
        * <code>string switch_code = 3;</code>
@@ -7495,7 +7678,7 @@ public final class ConfigSwitchClass {
       }
       /**
        * <pre>
-       * 开关唯一标识
+       * 配置唯一标识
        * </pre>
        *
        * <code>string switch_code = 3;</code>
@@ -7512,7 +7695,7 @@ public final class ConfigSwitchClass {
       }
       /**
        * <pre>
-       * 开关唯一标识
+       * 配置唯一标识
        * </pre>
        *
        * <code>string switch_code = 3;</code>
@@ -7526,7 +7709,7 @@ public final class ConfigSwitchClass {
       }
       /**
        * <pre>
-       * 开关唯一标识
+       * 配置唯一标识
        * </pre>
        *
        * <code>string switch_code = 3;</code>
@@ -7546,7 +7729,7 @@ public final class ConfigSwitchClass {
       private java.lang.Object switchName_ = "";
       /**
        * <pre>
-       * 开关名称
+       * 配置名称
        * </pre>
        *
        * <code>string switch_name = 4;</code>
@@ -7566,7 +7749,7 @@ public final class ConfigSwitchClass {
       }
       /**
        * <pre>
-       * 开关名称
+       * 配置名称
        * </pre>
        *
        * <code>string switch_name = 4;</code>
@@ -7587,7 +7770,7 @@ public final class ConfigSwitchClass {
       }
       /**
        * <pre>
-       * 开关名称
+       * 配置名称
        * </pre>
        *
        * <code>string switch_name = 4;</code>
@@ -7604,7 +7787,7 @@ public final class ConfigSwitchClass {
       }
       /**
        * <pre>
-       * 开关名称
+       * 配置名称
        * </pre>
        *
        * <code>string switch_name = 4;</code>
@@ -7618,7 +7801,7 @@ public final class ConfigSwitchClass {
       }
       /**
        * <pre>
-       * 开关名称
+       * 配置名称
        * </pre>
        *
        * <code>string switch_name = 4;</code>
@@ -7631,6 +7814,50 @@ public final class ConfigSwitchClass {
         checkByteStringIsUtf8(value);
         switchName_ = value;
         bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private long switchType_ ;
+      /**
+       * <pre>
+       * 类型 1开关 2text
+       * </pre>
+       *
+       * <code>int64 switch_type = 9;</code>
+       * @return The switchType.
+       */
+      @java.lang.Override
+      public long getSwitchType() {
+        return switchType_;
+      }
+      /**
+       * <pre>
+       * 类型 1开关 2text
+       * </pre>
+       *
+       * <code>int64 switch_type = 9;</code>
+       * @param value The switchType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSwitchType(long value) {
+
+        switchType_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 类型 1开关 2text
+       * </pre>
+       *
+       * <code>int64 switch_type = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSwitchType() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        switchType_ = 0L;
         onChanged();
         return this;
       }
@@ -7660,7 +7887,7 @@ public final class ConfigSwitchClass {
       public Builder setStatus(long value) {
 
         status_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -7673,7 +7900,7 @@ public final class ConfigSwitchClass {
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         status_ = 0L;
         onChanged();
         return this;
@@ -7734,7 +7961,7 @@ public final class ConfigSwitchClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         operator_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -7748,7 +7975,7 @@ public final class ConfigSwitchClass {
        */
       public Builder clearOperator() {
         operator_ = getDefaultInstance().getOperator();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -7766,7 +7993,7 @@ public final class ConfigSwitchClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         operator_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -7826,7 +8053,7 @@ public final class ConfigSwitchClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         operationTime_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -7840,7 +8067,7 @@ public final class ConfigSwitchClass {
        */
       public Builder clearOperationTime() {
         operationTime_ = getDefaultInstance().getOperationTime();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -7858,51 +8085,99 @@ public final class ConfigSwitchClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         operationTime_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-
-      private long scope_ ;
-      /**
-       * <pre>
-       * 范围，1全局 2个人
-       * </pre>
-       *
-       * <code>int64 scope = 8;</code>
-       * @return The scope.
-       */
-      @java.lang.Override
-      public long getScope() {
-        return scope_;
-      }
-      /**
-       * <pre>
-       * 范围，1全局 2个人
-       * </pre>
-       *
-       * <code>int64 scope = 8;</code>
-       * @param value The scope to set.
-       * @return This builder for chaining.
-       */
-      public Builder setScope(long value) {
-
-        scope_ = value;
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
+
+      private java.lang.Object value_ = "";
       /**
        * <pre>
-       * 范围，1全局 2个人
+       * 配置值
        * </pre>
        *
-       * <code>int64 scope = 8;</code>
+       * <code>string value = 8;</code>
+       * @return The value.
+       */
+      public java.lang.String getValue() {
+        java.lang.Object ref = value_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          value_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 配置值
+       * </pre>
+       *
+       * <code>string value = 8;</code>
+       * @return The bytes for value.
+       */
+      public com.google.protobuf.ByteString
+          getValueBytes() {
+        java.lang.Object ref = value_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          value_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 配置值
+       * </pre>
+       *
+       * <code>string value = 8;</code>
+       * @param value The value to set.
        * @return This builder for chaining.
        */
-      public Builder clearScope() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        scope_ = 0L;
+      public Builder setValue(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        value_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 配置值
+       * </pre>
+       *
+       * <code>string value = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearValue() {
+        value_ = getDefaultInstance().getValue();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 配置值
+       * </pre>
+       *
+       * <code>string value = 8;</code>
+       * @param value The bytes for value to set.
+       * @return This builder for chaining.
+       */
+      public Builder setValueBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        value_ = value;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -8022,44 +8297,44 @@ public final class ConfigSwitchClass {
       "\n(apollo/config_switch/config_switch.pro" +
       "to\022\024apollo.config_switch\032\034google/api/ann" +
       "otations.proto\032\033google/protobuf/empty.pr" +
-      "oto\"C\n\013ListRequest\022\020\n\010username\030\001 \001(\t\022\023\n\013" +
-      "switch_code\030\002 \001(\t\022\r\n\005scope\030\003 \001(\003\"A\n\014List" +
-      "Response\0221\n\005items\030\001 \003(\0132\".apollo.config_" +
-      "switch.SwitchConfig\"W\n\023CreateUpdateReque" +
-      "st\0221\n\005items\030\001 \003(\0132\".apollo.config_switch" +
-      ".SwitchConfig\022\r\n\005scope\030\002 \001(\003\"t\n\021ListSwit" +
-      "chRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001" +
-      "(\003\022\014\n\004name\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t\022\016\n\006st" +
-      "atus\030\005 \001(\003\022\016\n\006source\030\006 \001(\003\"T\n\022ListSwitch" +
-      "Response\022/\n\005items\030\001 \003(\0132 .apollo.config_" +
-      "switch.SwitchItem\022\r\n\005total\030\002 \001(\003\"!\n\023Dele" +
-      "teSwitchRequest\022\n\n\002id\030\001 \001(\003\"\205\001\n\nSwitchIt" +
-      "em\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001" +
-      "(\t\022\017\n\007enabled\030\004 \001(\003\022\020\n\010operator\030\005 \001(\t\022\026\n" +
-      "\016operation_time\030\006 \001(\t\022\024\n\014user_allowed\030\007 " +
-      "\001(\003\"\237\001\n\014SwitchConfig\022\n\n\002id\030\001 \001(\003\022\020\n\010user" +
-      "name\030\002 \001(\t\022\023\n\013switch_code\030\003 \001(\t\022\023\n\013switc" +
-      "h_name\030\004 \001(\t\022\016\n\006status\030\005 \001(\003\022\020\n\010operator" +
-      "\030\006 \001(\t\022\026\n\016operation_time\030\007 \001(\t\022\r\n\005scope\030" +
-      "\010 \001(\0032\336\004\n\023ConfigSwitchService\022t\n\020ListSwi" +
-      "tchConfig\022!.apollo.config_switch.ListReq" +
-      "uest\032\".apollo.config_switch.ListResponse" +
-      "\"\031\202\323\344\223\002\023\022\021/v1/switch_config\022{\n\030CreateUpd" +
-      "ateSwitchConfig\022).apollo.config_switch.C" +
-      "reateUpdateRequest\032\026.google.protobuf.Emp" +
-      "ty\"\034\202\323\344\223\002\026\"\021/v1/switch_config:\001*\022x\n\nList" +
-      "Switch\022\'.apollo.config_switch.ListSwitch" +
-      "Request\032(.apollo.config_switch.ListSwitc" +
-      "hResponse\"\027\202\323\344\223\002\021\022\017/v1/switch_item\022n\n\026Cr" +
-      "eateUpdateSwitchItem\022 .apollo.config_swi" +
-      "tch.SwitchItem\032\026.google.protobuf.Empty\"\032" +
-      "\202\323\344\223\002\024\"\017/v1/switch_item:\001*\022j\n\014DeleteSwit" +
-      "ch\022).apollo.config_switch.DeleteSwitchRe" +
-      "quest\032\026.google.protobuf.Empty\"\027\202\323\344\223\002\021*\017/" +
-      "v1/switch_itemBa\n\024apollo.config_switchB\021" +
-      "ConfigSwitchClassZ6gitlab.yzygs.com/phys" +
-      "ician/idl/go/apollo/config_switchb\006proto" +
-      "3"
+      "oto\"4\n\013ListRequest\022\020\n\010username\030\001 \001(\t\022\023\n\013" +
+      "switch_code\030\002 \001(\t\"A\n\014ListResponse\0221\n\005ite" +
+      "ms\030\001 \003(\0132\".apollo.config_switch.SwitchCo" +
+      "nfig\"H\n\023CreateUpdateRequest\0221\n\005items\030\001 \003" +
+      "(\0132\".apollo.config_switch.SwitchConfig\"t" +
+      "\n\021ListSwitchRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpag" +
+      "e_size\030\002 \001(\003\022\014\n\004name\030\003 \001(\t\022\020\n\010operator\030\004" +
+      " \001(\t\022\016\n\006status\030\005 \001(\003\022\016\n\006source\030\006 \001(\003\"T\n\022" +
+      "ListSwitchResponse\022/\n\005items\030\001 \003(\0132 .apol" +
+      "lo.config_switch.SwitchItem\022\r\n\005total\030\002 \001" +
+      "(\003\"!\n\023DeleteSwitchRequest\022\n\n\002id\030\001 \001(\003\"\261\001" +
+      "\n\nSwitchItem\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\014" +
+      "\n\004name\030\003 \001(\t\022\017\n\007enabled\030\004 \001(\003\022\020\n\010operato" +
+      "r\030\005 \001(\t\022\026\n\016operation_time\030\006 \001(\t\022\024\n\014user_" +
+      "allowed\030\007 \001(\003\022\023\n\013switch_type\030\010 \001(\003\022\025\n\rde" +
+      "fault_value\030\t \001(\t\"\264\001\n\014SwitchConfig\022\n\n\002id" +
+      "\030\001 \001(\003\022\020\n\010username\030\002 \001(\t\022\023\n\013switch_code\030" +
+      "\003 \001(\t\022\023\n\013switch_name\030\004 \001(\t\022\023\n\013switch_typ" +
+      "e\030\t \001(\003\022\016\n\006status\030\005 \001(\003\022\020\n\010operator\030\006 \001(" +
+      "\t\022\026\n\016operation_time\030\007 \001(\t\022\r\n\005value\030\010 \001(\t" +
+      "2\336\004\n\023ConfigSwitchService\022t\n\020ListSwitchCo" +
+      "nfig\022!.apollo.config_switch.ListRequest\032" +
+      "\".apollo.config_switch.ListResponse\"\031\202\323\344" +
+      "\223\002\023\022\021/v1/switch_config\022{\n\030CreateUpdateSw" +
+      "itchConfig\022).apollo.config_switch.Create" +
+      "UpdateRequest\032\026.google.protobuf.Empty\"\034\202" +
+      "\323\344\223\002\026\"\021/v1/switch_config:\001*\022x\n\nListSwitc" +
+      "h\022\'.apollo.config_switch.ListSwitchReque" +
+      "st\032(.apollo.config_switch.ListSwitchResp" +
+      "onse\"\027\202\323\344\223\002\021\022\017/v1/switch_item\022n\n\026CreateU" +
+      "pdateSwitchItem\022 .apollo.config_switch.S" +
+      "witchItem\032\026.google.protobuf.Empty\"\032\202\323\344\223\002" +
+      "\024\"\017/v1/switch_item:\001*\022j\n\014DeleteSwitch\022)." +
+      "apollo.config_switch.DeleteSwitchRequest" +
+      "\032\026.google.protobuf.Empty\"\027\202\323\344\223\002\021*\017/v1/sw" +
+      "itch_itemBa\n\024apollo.config_switchB\021Confi" +
+      "gSwitchClassZ6gitlab.yzygs.com/physician" +
+      "/idl/go/apollo/config_switchb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -8072,7 +8347,7 @@ public final class ConfigSwitchClass {
     internal_static_apollo_config_switch_ListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_config_switch_ListRequest_descriptor,
-        new java.lang.String[] { "Username", "SwitchCode", "Scope", });
+        new java.lang.String[] { "Username", "SwitchCode", });
     internal_static_apollo_config_switch_ListResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_config_switch_ListResponse_fieldAccessorTable = new
@@ -8084,7 +8359,7 @@ public final class ConfigSwitchClass {
     internal_static_apollo_config_switch_CreateUpdateRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_config_switch_CreateUpdateRequest_descriptor,
-        new java.lang.String[] { "Items", "Scope", });
+        new java.lang.String[] { "Items", });
     internal_static_apollo_config_switch_ListSwitchRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_config_switch_ListSwitchRequest_fieldAccessorTable = new
@@ -8108,13 +8383,13 @@ public final class ConfigSwitchClass {
     internal_static_apollo_config_switch_SwitchItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_config_switch_SwitchItem_descriptor,
-        new java.lang.String[] { "Id", "Code", "Name", "Enabled", "Operator", "OperationTime", "UserAllowed", });
+        new java.lang.String[] { "Id", "Code", "Name", "Enabled", "Operator", "OperationTime", "UserAllowed", "SwitchType", "DefaultValue", });
     internal_static_apollo_config_switch_SwitchConfig_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_config_switch_SwitchConfig_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_config_switch_SwitchConfig_descriptor,
-        new java.lang.String[] { "Id", "Username", "SwitchCode", "SwitchName", "Status", "Operator", "OperationTime", "Scope", });
+        new java.lang.String[] { "Id", "Username", "SwitchCode", "SwitchName", "SwitchType", "Status", "Operator", "OperationTime", "Value", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

@@ -541,6 +541,22 @@
 						"name": "visitNo",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "检查类别 1.红外检查 2.舌面检查",
+						"format": "int32",
+						"in": "query",
+						"name": "checkType",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "检查项目 2舌面检查  5 全身检查 6 头面检查",
+						"format": "int32",
+						"in": "query",
+						"name": "project",
+						"required": false,
+						"type": "integer"
 					}
 				],
 				"responses": {
@@ -1416,84 +1432,6 @@
 						"description": "方案编码",
 						"in": "path",
 						"name": "check_code",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"status": {
-									"format": "int64",
-									"title": "状态 1启用 -1停用",
-									"type": "string"
-								}
-							},
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "启用、停用",
-				"tags": [
-					"CheckDictService"
-				]
-			}
-		},
-		"/v1/check_dict/{code}": {
-			"delete": {
-				"operationId": "CheckDictService_Delete",
-				"parameters": [
-					{
-						"in": "path",
-						"name": "code",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "删除",
-				"tags": [
-					"CheckDictService"
-				]
-			},
-			"put": {
-				"operationId": "CheckDictService_ChangeStatus",
-				"parameters": [
-					{
-						"description": "方案编码",
-						"in": "path",
-						"name": "code",
 						"required": true,
 						"type": "string"
 					},
@@ -6455,12 +6393,12 @@
 		},
 		"/v1/medicine_fried": {
 			"get": {
-				"operationId": "MedicineFriedService_GetMedicineFriedList",
+				"operationId": "MedicineFriedService_List",
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/apollomedicine_friedListResponse"
+							"$ref": "#/definitions/medicine_friedListResponse"
 						}
 					},
 					"default": {
@@ -6470,13 +6408,13 @@
 						}
 					}
 				},
-				"summary": "中药煎法列表",
+				"summary": "获取列表",
 				"tags": [
 					"MedicineFriedService"
 				]
 			},
 			"post": {
-				"operationId": "MedicineFriedService_CreateMedicineFried",
+				"operationId": "MedicineFriedService_Create",
 				"parameters": [
 					{
 						"in": "body",
@@ -6501,7 +6439,38 @@
 						}
 					}
 				},
-				"summary": "新建中药煎法",
+				"summary": "创建",
+				"tags": [
+					"MedicineFriedService"
+				]
+			},
+			"put": {
+				"operationId": "MedicineFriedService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicine_friedMedicineFried"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicine_friedMedicineFried"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
 				"tags": [
 					"MedicineFriedService"
 				]
@@ -6509,7 +6478,7 @@
 		},
 		"/v1/medicine_fried/{id}": {
 			"delete": {
-				"operationId": "MedicineFriedService_DelMedicineFried",
+				"operationId": "MedicineFriedService_Delete",
 				"parameters": [
 					{
 						"format": "int64",
@@ -6534,61 +6503,7 @@
 						}
 					}
 				},
-				"summary": "删除中药煎法详情",
-				"tags": [
-					"MedicineFriedService"
-				]
-			},
-			"put": {
-				"operationId": "MedicineFriedService_UpdateMedicineFried",
-				"parameters": [
-					{
-						"format": "int64",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"create_time": {
-									"title": "创建时间",
-									"type": "string"
-								},
-								"fried_id": {
-									"title": "id",
-									"type": "string"
-								},
-								"fried_name": {
-									"title": "名称",
-									"type": "string"
-								}
-							},
-							"title": "中药煎法表",
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "更新中药煎法",
+				"summary": "删除",
 				"tags": [
 					"MedicineFriedService"
 				]
@@ -6596,12 +6511,12 @@
 		},
 		"/v1/medicine_oral": {
 			"get": {
-				"operationId": "MedicineOralService_GetMedicineOralList",
+				"operationId": "MedicineOralService_List",
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/apollomedicine_oralListResponse"
+							"$ref": "#/definitions/medicine_oralListResponse"
 						}
 					},
 					"default": {
@@ -6611,13 +6526,13 @@
 						}
 					}
 				},
-				"summary": "中药煎法列表",
+				"summary": "获取列表",
 				"tags": [
 					"MedicineOralService"
 				]
 			},
 			"post": {
-				"operationId": "MedicineOralService_CreateMedicineOral",
+				"operationId": "MedicineOralService_Create",
 				"parameters": [
 					{
 						"in": "body",
@@ -6642,7 +6557,38 @@
 						}
 					}
 				},
-				"summary": "新建中药煎法",
+				"summary": "创建",
+				"tags": [
+					"MedicineOralService"
+				]
+			},
+			"put": {
+				"operationId": "MedicineOralService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicine_oralMedicineOral"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicine_oralMedicineOral"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
 				"tags": [
 					"MedicineOralService"
 				]
@@ -6650,7 +6596,7 @@
 		},
 		"/v1/medicine_oral/{id}": {
 			"delete": {
-				"operationId": "MedicineOralService_DelMedicineOral",
+				"operationId": "MedicineOralService_Delete",
 				"parameters": [
 					{
 						"format": "int64",
@@ -6675,61 +6621,7 @@
 						}
 					}
 				},
-				"summary": "删除中药煎法详情",
-				"tags": [
-					"MedicineOralService"
-				]
-			},
-			"put": {
-				"operationId": "MedicineOralService_UpdateMedicineOral",
-				"parameters": [
-					{
-						"format": "int64",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"create_time": {
-									"title": "创建时间",
-									"type": "string"
-								},
-								"oral_id": {
-									"title": "id",
-									"type": "string"
-								},
-								"oral_name": {
-									"title": "名称",
-									"type": "string"
-								}
-							},
-							"title": "中药服法表",
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "更新中药煎法",
+				"summary": "删除",
 				"tags": [
 					"MedicineOralService"
 				]
@@ -7962,14 +7854,6 @@
 						"name": "switch_code",
 						"required": false,
 						"type": "string"
-					},
-					{
-						"description": "范围，1全局 2个人",
-						"format": "int64",
-						"in": "query",
-						"name": "scope",
-						"required": false,
-						"type": "string"
 					}
 				],
 				"responses": {
@@ -8096,7 +7980,7 @@
 						"type": "string"
 					},
 					{
-						"description": "1配置项列表 2个人配置列表 3全局配置列表",
+						"description": "1配置项列表 2个人配置列表",
 						"format": "int64",
 						"in": "query",
 						"name": "source",
@@ -8831,30 +8715,6 @@
 			},
 			"type": "object"
 		},
-		"apollomedicine_friedListResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/medicine_friedMedicineFried",
-						"type": "object"
-					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"apollomedicine_oralListResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/medicine_oralMedicineOral",
-						"type": "object"
-					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
 		"apolloprescriptionCreateUpdateResponse": {
 			"properties": {
 				"create_time": {
@@ -9311,12 +9171,17 @@
 		},
 		"check_dictCheckDict": {
 			"properties": {
+				"check_code": {
+					"title": "唯一标识",
+					"type": "string"
+				},
 				"check_name": {
 					"title": "检查名称",
 					"type": "string"
 				},
-				"code": {
-					"title": "唯一标识",
+				"delete": {
+					"format": "int64",
+					"title": "是否删除0正常1删除",
 					"type": "string"
 				},
 				"enable": {
@@ -9358,12 +9223,12 @@
 		},
 		"check_dictCheckDictUpdateRequest": {
 			"properties": {
-				"check_name": {
-					"title": "检查名称",
+				"check_code": {
+					"title": "唯一标识",
 					"type": "string"
 				},
-				"code": {
-					"title": "唯一标识",
+				"check_name": {
+					"title": "检查名称",
 					"type": "string"
 				},
 				"remark": {
@@ -9381,11 +9246,6 @@
 						"type": "object"
 					},
 					"type": "array"
-				},
-				"scope": {
-					"format": "int64",
-					"title": "范围，1全局 2个人",
-					"type": "string"
 				}
 			},
 			"type": "object"
@@ -9432,36 +9292,44 @@
 					"title": "操作人",
 					"type": "string"
 				},
-				"scope": {
-					"format": "int64",
-					"title": "范围，1全局 2个人",
-					"type": "string"
-				},
 				"status": {
 					"format": "int64",
 					"title": "状态 1开启 -1停用",
 					"type": "string"
 				},
 				"switch_code": {
-					"title": "开关唯一标识",
+					"title": "配置唯一标识",
 					"type": "string"
 				},
 				"switch_name": {
-					"title": "开关名称",
+					"title": "配置名称",
+					"type": "string"
+				},
+				"switch_type": {
+					"format": "int64",
+					"title": "类型 1开关 2text",
 					"type": "string"
 				},
 				"username": {
 					"title": "用户名",
 					"type": "string"
+				},
+				"value": {
+					"title": "配置值",
+					"type": "string"
 				}
 			},
-			"title": "开关配置表",
+			"title": "个人配置表",
 			"type": "object"
 		},
 		"config_switchSwitchItem": {
 			"properties": {
 				"code": {
 					"title": "唯一标识",
+					"type": "string"
+				},
+				"default_value": {
+					"title": "默认值",
 					"type": "string"
 				},
 				"enabled": {
@@ -9474,7 +9342,7 @@
 					"type": "string"
 				},
 				"name": {
-					"title": "开关名称",
+					"title": "配置名称",
 					"type": "string"
 				},
 				"operation_time": {
@@ -9485,13 +9353,18 @@
 					"title": "操作人",
 					"type": "string"
 				},
+				"switch_type": {
+					"format": "int64",
+					"title": "类型 1开关 2text",
+					"type": "string"
+				},
 				"user_allowed": {
 					"format": "int64",
 					"title": "是否允许用户配置，1是 -1否",
 					"type": "string"
 				}
 			},
-			"title": "开关配置项表",
+			"title": "配置项表",
 			"type": "object"
 		},
 		"datamedicalSyndrome": {
@@ -23273,7 +23146,7 @@
 			"properties": {
 				"patients": {
 					"items": {
-						"$ref": "#/definitions/patientPatient",
+						"$ref": "#/definitions/patientPatientResponse",
 						"type": "object"
 					},
 					"title": "患者列表",
@@ -23881,6 +23754,10 @@
 				},
 				"machining_type": {
 					"title": "加工类型，中药服法id",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
 					"type": "string"
 				},
 				"medical_record_id": {
@@ -24653,92 +24530,6 @@
 				}
 			},
 			"title": "舌象脉象字典表",
-			"type": "object"
-		},
-		"userDepartment": {
-			"properties": {
-				"code": {
-					"title": "部门编码",
-					"type": "string"
-				},
-				"name": {
-					"title": "部门名称",
-					"type": "string"
-				}
-			},
-			"title": "部门",
-			"type": "object"
-		},
-		"userInfo": {
-			"properties": {
-				"access_token": {
-					"title": "访问令牌",
-					"type": "string"
-				},
-				"avatar": {
-					"title": "头像",
-					"type": "string"
-				},
-				"departments": {
-					"items": {
-						"$ref": "#/definitions/userDepartment",
-						"type": "object"
-					},
-					"title": "部门",
-					"type": "array"
-				},
-				"email": {
-					"title": "邮箱",
-					"type": "string"
-				},
-				"expires_at": {
-					"title": "过期时间",
-					"type": "string"
-				},
-				"name": {
-					"title": "姓名",
-					"type": "string"
-				},
-				"roles": {
-					"items": {
-						"$ref": "#/definitions/userRole",
-						"type": "object"
-					},
-					"title": "角色",
-					"type": "array"
-				},
-				"username": {
-					"title": "用户名/登录账号",
-					"type": "string"
-				}
-			},
-			"title": "用户信息",
-			"type": "object"
-		},
-		"userPasswordLoginRequest": {
-			"properties": {
-				"password": {
-					"type": "string"
-				},
-				"username": {
-					"type": "string"
-				}
-			},
-			"title": "账号密码登录请求",
-			"type": "object"
-		},
-		"userRole": {
-			"properties": {
-				"code": {
-					"title": "角色编码",
-					"type": "string"
-				},
-				"name": {
-					"title": "角色名称",
-					"type": "string"
-				}
-			},
-			"title": "角色",
 			"type": "object"
 		},
 		"western_algorithmCheckListItem": {
