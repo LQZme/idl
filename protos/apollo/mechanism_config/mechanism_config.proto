@@ -13,7 +13,7 @@ service MechanismConfigService {
   // 机构配置项启用、停用
   rpc AuthorizeMechanism(AuthorizeMechanismRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
-      put: "/v1/mechanism_config_check_dict/{config_code}"
+      put: "/v1/mechanism_config_change/{config_code}"
       body: "*"
     };
   };
@@ -25,15 +25,15 @@ service MechanismConfigService {
     };
   };
   // 获取全局配置列表
-  rpc GlobalMechanismConfig(google.protobuf.Empty) returns(GlobalMechanismConfigResponse) {
+  rpc GlobalConfigList(google.protobuf.Empty) returns(GlobalMechanismConfigResponse) {
     option (google.api.http) = {
-      get: "/v1/global_mechanism_config"
+      get: "/v1/global_config_list"
     };
   }
   // 获取机构配置授权列表
-  rpc ListMechanismAuthorize(ListMechanismAuthorizeRequest) returns(ListMechanismAuthorizeResponse) {
+  rpc MechanismAuthorizeList(MechanismAuthorizeListRequest) returns(MechanismAuthorizeListResponse) {
     option (google.api.http) = {
-      get: "/v1/mechanism_config"
+      get: "/v1/mechanism_authorize_list"
     };
   }
   // 授权机构启用停用
@@ -102,7 +102,7 @@ message AuthorizeMechanismRequest {
   string config_type = 6; // 配置类型 'switch','select','text'
 }
 
-message ListMechanismAuthorizeRequest {
+message MechanismAuthorizeListRequest {
   string mechanism_code = 1; // 机构code
   string config_code = 2;
 }
@@ -112,7 +112,7 @@ message MechanismAuthorizeChangeStatusRequest {
   int64   status = 2; // 状态 1启用 -1停用
 }
 
-message ListMechanismAuthorizeResponse {
+message MechanismAuthorizeListResponse {
   repeated MechanismAuthorize items = 1;
 }
 
