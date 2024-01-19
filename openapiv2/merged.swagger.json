@@ -3989,6 +3989,14 @@
 									"title": "体质信息集合(可以修改)",
 									"type": "array"
 								},
+								"content": {
+									"title": "报告内容（json）",
+									"type": "string"
+								},
+								"display_name": {
+									"title": "报告显示名称，eg：红外检查报告1.0",
+									"type": "string"
+								},
 								"doctor_id": {
 									"title": "医生id",
 									"type": "string"
@@ -4005,10 +4013,6 @@
 									},
 									"title": "中医脏腑经络分区温度",
 									"type": "array"
-								},
-								"id": {
-									"format": "int64",
-									"type": "string"
 								},
 								"last_update_time": {
 									"title": "最后更新时间",
@@ -4081,6 +4085,14 @@
 									},
 									"title": "红外检查中医提示",
 									"type": "array"
+								},
+								"type": {
+									"title": "报告类型",
+									"type": "string"
+								},
+								"version": {
+									"title": "报告版本号，eg：哈希值",
+									"type": "string"
 								}
 							},
 							"title": "报告主体",
@@ -15541,6 +15553,14 @@
 					"title": "体质信息集合(可以修改)",
 					"type": "array"
 				},
+				"content": {
+					"title": "报告内容（json）",
+					"type": "string"
+				},
+				"display_name": {
+					"title": "报告显示名称，eg：红外检查报告1.0",
+					"type": "string"
+				},
 				"doctor_id": {
 					"title": "医生id",
 					"type": "string"
@@ -15557,10 +15577,6 @@
 					},
 					"title": "中医脏腑经络分区温度",
 					"type": "array"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
 				},
 				"last_update_time": {
 					"title": "最后更新时间",
@@ -15633,6 +15649,14 @@
 					},
 					"title": "红外检查中医提示",
 					"type": "array"
+				},
+				"type": {
+					"title": "报告类型",
+					"type": "string"
+				},
+				"version": {
+					"title": "报告版本号，eg：哈希值",
+					"type": "string"
 				}
 			},
 			"title": "报告主体",
@@ -15934,11 +15958,6 @@
 				},
 				"endTime": {
 					"title": "创建日期-结束时间 yyyy-MM-dd HH:mm:ss",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"title": "主键",
 					"type": "string"
 				},
 				"pageNum": {
@@ -16507,11 +16526,6 @@
 			"properties": {
 				"checkId": {
 					"title": "检查id",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"title": "主键id",
 					"type": "string"
 				},
 				"message": {
@@ -19560,13 +19574,12 @@
 					"title": "创建时间",
 					"type": "string"
 				},
-				"id": {
-					"format": "int64",
-					"title": "主键id",
-					"type": "string"
-				},
 				"originParam": {
 					"title": "原始请求参数",
+					"type": "string"
+				},
+				"requestId": {
+					"title": "请求id，根据请求id更新",
 					"type": "string"
 				},
 				"requestParam": {
