@@ -23,7 +23,7 @@ service CheckDictService {
     };
   };
   // 创建
-  rpc Create(CheckDict) returns(CheckDict) {
+  rpc Create(CheckDictCreateRequest) returns(CheckDict) {
     option (google.api.http) = {
       post: "/v1/check_dict"
       body: "*"
@@ -45,13 +45,18 @@ service CheckDictService {
 }
 
 message CheckDict {
+  int64   id = 8;
   string  check_code = 1;       //唯一标识
   int64   enable = 2;           // 状态 1开启 -1停用
   string  check_name = 3;       // 检查名称
   string  remark = 4;           //备注
   string  operator = 5;         //创建人
   string  operation_time = 6;   //创建时间
-  int64   delete = 7;           //是否删除0正常1删除
+}
+
+message CheckDictCreateRequest {
+  string  check_name = 1;       // 检查名称
+  string  remark = 2;           //备注
 }
 
 message CheckDictUpdateRequest {

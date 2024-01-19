@@ -77,27 +77,27 @@ public final class CheckDictServiceGrpc {
     return getChangeStatusMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.CheckDict,
+  private static volatile io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.CheckDictCreateRequest,
       apollo.check_dict.CheckDictClass.CheckDict> getCreateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Create",
-      requestType = apollo.check_dict.CheckDictClass.CheckDict.class,
+      requestType = apollo.check_dict.CheckDictClass.CheckDictCreateRequest.class,
       responseType = apollo.check_dict.CheckDictClass.CheckDict.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.CheckDict,
+  public static io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.CheckDictCreateRequest,
       apollo.check_dict.CheckDictClass.CheckDict> getCreateMethod() {
-    io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.CheckDict, apollo.check_dict.CheckDictClass.CheckDict> getCreateMethod;
+    io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.CheckDictCreateRequest, apollo.check_dict.CheckDictClass.CheckDict> getCreateMethod;
     if ((getCreateMethod = CheckDictServiceGrpc.getCreateMethod) == null) {
       synchronized (CheckDictServiceGrpc.class) {
         if ((getCreateMethod = CheckDictServiceGrpc.getCreateMethod) == null) {
           CheckDictServiceGrpc.getCreateMethod = getCreateMethod =
-              io.grpc.MethodDescriptor.<apollo.check_dict.CheckDictClass.CheckDict, apollo.check_dict.CheckDictClass.CheckDict>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.check_dict.CheckDictClass.CheckDictCreateRequest, apollo.check_dict.CheckDictClass.CheckDict>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Create"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.check_dict.CheckDictClass.CheckDict.getDefaultInstance()))
+                  apollo.check_dict.CheckDictClass.CheckDictCreateRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.check_dict.CheckDictClass.CheckDict.getDefaultInstance()))
               .setSchemaDescriptor(new CheckDictServiceMethodDescriptorSupplier("Create"))
@@ -243,7 +243,7 @@ public final class CheckDictServiceGrpc {
      * 创建
      * </pre>
      */
-    public void create(apollo.check_dict.CheckDictClass.CheckDict request,
+    public void create(apollo.check_dict.CheckDictClass.CheckDictCreateRequest request,
         io.grpc.stub.StreamObserver<apollo.check_dict.CheckDictClass.CheckDict> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateMethod(), responseObserver);
     }
@@ -288,7 +288,7 @@ public final class CheckDictServiceGrpc {
             getCreateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.check_dict.CheckDictClass.CheckDict,
+                apollo.check_dict.CheckDictClass.CheckDictCreateRequest,
                 apollo.check_dict.CheckDictClass.CheckDict>(
                   this, METHODID_CREATE)))
           .addMethod(
@@ -350,7 +350,7 @@ public final class CheckDictServiceGrpc {
      * 创建
      * </pre>
      */
-    public void create(apollo.check_dict.CheckDictClass.CheckDict request,
+    public void create(apollo.check_dict.CheckDictClass.CheckDictCreateRequest request,
         io.grpc.stub.StreamObserver<apollo.check_dict.CheckDictClass.CheckDict> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request, responseObserver);
@@ -418,7 +418,7 @@ public final class CheckDictServiceGrpc {
      * 创建
      * </pre>
      */
-    public apollo.check_dict.CheckDictClass.CheckDict create(apollo.check_dict.CheckDictClass.CheckDict request) {
+    public apollo.check_dict.CheckDictClass.CheckDict create(apollo.check_dict.CheckDictClass.CheckDictCreateRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateMethod(), getCallOptions(), request);
     }
@@ -486,7 +486,7 @@ public final class CheckDictServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.check_dict.CheckDictClass.CheckDict> create(
-        apollo.check_dict.CheckDictClass.CheckDict request) {
+        apollo.check_dict.CheckDictClass.CheckDictCreateRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request);
     }
@@ -546,7 +546,7 @@ public final class CheckDictServiceGrpc {
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_CREATE:
-          serviceImpl.create((apollo.check_dict.CheckDictClass.CheckDict) request,
+          serviceImpl.create((apollo.check_dict.CheckDictClass.CheckDictCreateRequest) request,
               (io.grpc.stub.StreamObserver<apollo.check_dict.CheckDictClass.CheckDict>) responseObserver);
           break;
         case METHODID_UPDATE:

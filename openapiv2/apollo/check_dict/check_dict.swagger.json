@@ -89,7 +89,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/check_dictCheckDict"
+              "$ref": "#/definitions/check_dictCheckDictCreateRequest"
             }
           }
         ],
@@ -213,6 +213,10 @@
     "check_dictCheckDict": {
       "type": "object",
       "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
         "check_code": {
           "type": "string",
           "title": "唯一标识"
@@ -237,11 +241,19 @@
         "operation_time": {
           "type": "string",
           "title": "创建时间"
-        },
-        "delete": {
+        }
+      }
+    },
+    "check_dictCheckDictCreateRequest": {
+      "type": "object",
+      "properties": {
+        "check_name": {
           "type": "string",
-          "format": "int64",
-          "title": "是否删除0正常1删除"
+          "title": "检查名称"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
         }
       }
     },

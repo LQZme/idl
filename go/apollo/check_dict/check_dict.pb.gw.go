@@ -136,7 +136,7 @@ func local_request_CheckDictService_ChangeStatus_0(ctx context.Context, marshale
 }
 
 func request_CheckDictService_Create_0(ctx context.Context, marshaler runtime.Marshaler, client CheckDictServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CheckDict
+	var protoReq CheckDictCreateRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -153,7 +153,7 @@ func request_CheckDictService_Create_0(ctx context.Context, marshaler runtime.Ma
 }
 
 func local_request_CheckDictService_Create_0(ctx context.Context, marshaler runtime.Marshaler, server CheckDictServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq CheckDict
+	var protoReq CheckDictCreateRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
