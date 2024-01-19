@@ -5,8 +5,8 @@ package apollo.mechanism_config;
 option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_config";
 option java_package = "apollo.mechanism_config";
 option java_outer_classname = "MechanismConfigClass";
-import "google/api/annotations.proto";
 import "google/protobuf/empty.proto";
+import "google/protobuf/struct.proto";
 
 
 service MechanismConfigService {
@@ -82,11 +82,8 @@ message MechanismAuthorize {
 }
 
 message GlobalMechanismConfigResponse {
-  map<string, ConfigItem> item = 1;
-}
+  map<string, google.protobuf.ListValue> item = 1;
 
-message ConfigItem {
-  repeated MechanismConfig items= 1;
 }
 
 message GetMechanismConfigRequest {
