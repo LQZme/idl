@@ -9441,11 +9441,6 @@
 					"format": "int64",
 					"type": "string"
 				},
-				"is_delete": {
-					"format": "int64",
-					"title": "是否删除0正常1删除",
-					"type": "string"
-				},
 				"operation_time": {
 					"title": "创建时间",
 					"type": "string"

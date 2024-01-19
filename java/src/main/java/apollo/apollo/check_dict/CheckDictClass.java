@@ -133,16 +133,6 @@ public final class CheckDictClass {
      */
     com.google.protobuf.ByteString
         getOperationTimeBytes();
-
-    /**
-     * <pre>
-     *是否删除0正常1删除
-     * </pre>
-     *
-     * <code>int64 is_delete = 7;</code>
-     * @return The isDelete.
-     */
-    long getIsDelete();
   }
   /**
    * Protobuf type {@code apollo.check_dict.CheckDict}
@@ -445,21 +435,6 @@ public final class CheckDictClass {
       }
     }
 
-    public static final int IS_DELETE_FIELD_NUMBER = 7;
-    private long isDelete_ = 0L;
-    /**
-     * <pre>
-     *是否删除0正常1删除
-     * </pre>
-     *
-     * <code>int64 is_delete = 7;</code>
-     * @return The isDelete.
-     */
-    @java.lang.Override
-    public long getIsDelete() {
-      return isDelete_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -492,9 +467,6 @@ public final class CheckDictClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, operationTime_);
       }
-      if (isDelete_ != 0L) {
-        output.writeInt64(7, isDelete_);
-      }
       if (id_ != 0L) {
         output.writeInt64(8, id_);
       }
@@ -525,10 +497,6 @@ public final class CheckDictClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, operationTime_);
-      }
-      if (isDelete_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(7, isDelete_);
       }
       if (id_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -563,8 +531,6 @@ public final class CheckDictClass {
           .equals(other.getOperator())) return false;
       if (!getOperationTime()
           .equals(other.getOperationTime())) return false;
-      if (getIsDelete()
-          != other.getIsDelete()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -592,9 +558,6 @@ public final class CheckDictClass {
       hash = (53 * hash) + getOperator().hashCode();
       hash = (37 * hash) + OPERATION_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getOperationTime().hashCode();
-      hash = (37 * hash) + IS_DELETE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getIsDelete());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -733,7 +696,6 @@ public final class CheckDictClass {
         remark_ = "";
         operator_ = "";
         operationTime_ = "";
-        isDelete_ = 0L;
         return this;
       }
 
@@ -787,9 +749,6 @@ public final class CheckDictClass {
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.operationTime_ = operationTime_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.isDelete_ = isDelete_;
         }
       }
 
@@ -868,9 +827,6 @@ public final class CheckDictClass {
           bitField0_ |= 0x00000040;
           onChanged();
         }
-        if (other.getIsDelete() != 0L) {
-          setIsDelete(other.getIsDelete());
-        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -927,11 +883,6 @@ public final class CheckDictClass {
                 bitField0_ |= 0x00000040;
                 break;
               } // case 50
-              case 56: {
-                isDelete_ = input.readInt64();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 56
               case 64: {
                 id_ = input.readInt64();
                 bitField0_ |= 0x00000001;
@@ -1486,50 +1437,6 @@ public final class CheckDictClass {
         checkByteStringIsUtf8(value);
         operationTime_ = value;
         bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-
-      private long isDelete_ ;
-      /**
-       * <pre>
-       *是否删除0正常1删除
-       * </pre>
-       *
-       * <code>int64 is_delete = 7;</code>
-       * @return The isDelete.
-       */
-      @java.lang.Override
-      public long getIsDelete() {
-        return isDelete_;
-      }
-      /**
-       * <pre>
-       *是否删除0正常1删除
-       * </pre>
-       *
-       * <code>int64 is_delete = 7;</code>
-       * @param value The isDelete to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsDelete(long value) {
-
-        isDelete_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *是否删除0正常1删除
-       * </pre>
-       *
-       * <code>int64 is_delete = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsDelete() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        isDelete_ = 0L;
         onChanged();
         return this;
       }
@@ -6325,39 +6232,38 @@ public final class CheckDictClass {
     java.lang.String[] descriptorData = {
       "\n\"apollo/check_dict/check_dict.proto\022\021ap" +
       "ollo.check_dict\032\034google/api/annotations." +
-      "proto\032\033google/protobuf/empty.proto\"\234\001\n\tC" +
+      "proto\032\033google/protobuf/empty.proto\"\211\001\n\tC" +
       "heckDict\022\n\n\002id\030\010 \001(\003\022\022\n\ncheck_code\030\001 \001(\t" +
       "\022\016\n\006enable\030\002 \001(\003\022\022\n\ncheck_name\030\003 \001(\t\022\016\n\006" +
       "remark\030\004 \001(\t\022\020\n\010operator\030\005 \001(\t\022\026\n\016operat" +
-      "ion_time\030\006 \001(\t\022\021\n\tis_delete\030\007 \001(\003\"<\n\026Che" +
-      "ckDictCreateRequest\022\022\n\ncheck_name\030\001 \001(\t\022" +
-      "\016\n\006remark\030\002 \001(\t\"P\n\026CheckDictUpdateReques" +
-      "t\022\022\n\ncheck_name\030\001 \001(\t\022\022\n\ncheck_code\030\002 \001(" +
-      "\t\022\016\n\006remark\030\003 \001(\t\"<\n\026CheckDictStatusRequ" +
-      "est\022\022\n\ncheck_code\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\"" +
-      "Y\n\020CheckDictRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpag" +
-      "e_size\030\002 \001(\003\022\022\n\ncheck_name\030\003 \001(\t\022\020\n\010oper" +
-      "ator\030\004 \001(\t\"S\n\025CheckDictListResponse\022\r\n\005t" +
-      "otal\030\001 \001(\003\022+\n\005items\030\002 \003(\0132\034.apollo.check" +
-      "_dict.CheckDict\"#\n\rDeleteRequest\022\022\n\nchec" +
-      "k_code\030\001 \001(\t2\273\004\n\020CheckDictService\022m\n\004Lis" +
-      "t\022#.apollo.check_dict.CheckDictRequest\032(" +
-      ".apollo.check_dict.CheckDictListResponse" +
-      "\"\026\202\323\344\223\002\020\022\016/v1/check_dict\022y\n\014ChangeStatus" +
-      "\022).apollo.check_dict.CheckDictStatusRequ" +
-      "est\032\026.google.protobuf.Empty\"&\202\323\344\223\002 \032\033/v1" +
-      "/check_dict/{check_code}:\001*\022l\n\006Create\022)." +
-      "apollo.check_dict.CheckDictCreateRequest" +
-      "\032\034.apollo.check_dict.CheckDict\"\031\202\323\344\223\002\023\"\016" +
-      "/v1/check_dict:\001*\022f\n\006Update\022).apollo.che" +
-      "ck_dict.CheckDictUpdateRequest\032\026.google." +
-      "protobuf.Empty\"\031\202\323\344\223\002\023\032\016/v1/check_dict:\001" +
-      "*\022g\n\006Delete\022 .apollo.check_dict.DeleteRe" +
-      "quest\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035*\033/" +
-      "v1/check_dict/{check_code}BX\n\021apollo.che" +
-      "ck_dictB\016CheckDictClassZ3gitlab.yzygs.co" +
-      "m/physician/idl/go/apollo/check_dictb\006pr" +
-      "oto3"
+      "ion_time\030\006 \001(\t\"<\n\026CheckDictCreateRequest" +
+      "\022\022\n\ncheck_name\030\001 \001(\t\022\016\n\006remark\030\002 \001(\t\"P\n\026" +
+      "CheckDictUpdateRequest\022\022\n\ncheck_name\030\001 \001" +
+      "(\t\022\022\n\ncheck_code\030\002 \001(\t\022\016\n\006remark\030\003 \001(\t\"<" +
+      "\n\026CheckDictStatusRequest\022\022\n\ncheck_code\030\001" +
+      " \001(\t\022\016\n\006status\030\002 \001(\003\"Y\n\020CheckDictRequest" +
+      "\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\022\n\nche" +
+      "ck_name\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t\"S\n\025Check" +
+      "DictListResponse\022\r\n\005total\030\001 \001(\003\022+\n\005items" +
+      "\030\002 \003(\0132\034.apollo.check_dict.CheckDict\"#\n\r" +
+      "DeleteRequest\022\022\n\ncheck_code\030\001 \001(\t2\273\004\n\020Ch" +
+      "eckDictService\022m\n\004List\022#.apollo.check_di" +
+      "ct.CheckDictRequest\032(.apollo.check_dict." +
+      "CheckDictListResponse\"\026\202\323\344\223\002\020\022\016/v1/check" +
+      "_dict\022y\n\014ChangeStatus\022).apollo.check_dic" +
+      "t.CheckDictStatusRequest\032\026.google.protob" +
+      "uf.Empty\"&\202\323\344\223\002 \032\033/v1/check_dict/{check_" +
+      "code}:\001*\022l\n\006Create\022).apollo.check_dict.C" +
+      "heckDictCreateRequest\032\034.apollo.check_dic" +
+      "t.CheckDict\"\031\202\323\344\223\002\023\"\016/v1/check_dict:\001*\022f" +
+      "\n\006Update\022).apollo.check_dict.CheckDictUp" +
+      "dateRequest\032\026.google.protobuf.Empty\"\031\202\323\344" +
+      "\223\002\023\032\016/v1/check_dict:\001*\022g\n\006Delete\022 .apoll" +
+      "o.check_dict.DeleteRequest\032\026.google.prot" +
+      "obuf.Empty\"#\202\323\344\223\002\035*\033/v1/check_dict/{chec" +
+      "k_code}BX\n\021apollo.check_dictB\016CheckDictC" +
+      "lassZ3gitlab.yzygs.com/physician/idl/go/" +
+      "apollo/check_dictb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6370,7 +6276,7 @@ public final class CheckDictClass {
     internal_static_apollo_check_dict_CheckDict_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_check_dict_CheckDict_descriptor,
-        new java.lang.String[] { "Id", "CheckCode", "Enable", "CheckName", "Remark", "Operator", "OperationTime", "IsDelete", });
+        new java.lang.String[] { "Id", "CheckCode", "Enable", "CheckName", "Remark", "Operator", "OperationTime", });
     internal_static_apollo_check_dict_CheckDictCreateRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_check_dict_CheckDictCreateRequest_fieldAccessorTable = new

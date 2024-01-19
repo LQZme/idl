@@ -241,11 +241,6 @@
         "operation_time": {
           "type": "string",
           "title": "创建时间"
-        },
-        "is_delete": {
-          "type": "string",
-          "format": "int64",
-          "title": "是否删除0正常1删除"
         }
       }
     },
