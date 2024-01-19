@@ -238,7 +238,7 @@
           "type": "string",
           "title": "创建时间"
         },
-        "delete": {
+        "is_delete": {
           "type": "string",
           "format": "int64",
           "title": "是否删除0正常1删除"
