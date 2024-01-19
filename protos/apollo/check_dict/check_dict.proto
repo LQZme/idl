@@ -51,7 +51,7 @@ message CheckDict {
   string  remark = 4;           //备注
   string  operator = 5;         //创建人
   string  operation_time = 6;   //创建时间
-  int64   delete = 7;           //是否删除0正常1删除
+  int64   is_delete = 7;           //是否删除0正常1删除
 }
 
 message CheckDictUpdateRequest {
