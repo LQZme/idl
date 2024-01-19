@@ -4669,6 +4669,40 @@
 				]
 			}
 		},
+		"/v1/mechanism_config_change": {
+			"put": {
+				"operationId": "MechanismConfigService_AuthorizeMechanism",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/mechanism_configAuthorizeMechanismRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "机构配置项启用、停用",
+				"tags": [
+					"MechanismConfigService"
+				]
+			}
+		},
 		"/v1/mechanism_config_change/{config_code}": {
 			"put": {
 				"operationId": "MechanismConfigService_AuthorizeMechanism",

@@ -10721,38 +10721,38 @@ java.lang.String defaultValue) {
       "gListResponse\022N\n\005items\030\001 \003(\0132?.apollo.me" +
       "chanism_config.MechanismConfigListRespon" +
       "se.ItemsEntry\032,\n\nItemsEntry\022\013\n\003key\030\001 \001(\t" +
-      "\022\r\n\005value\030\002 \001(\t:\0028\0012\365\010\n\026MechanismConfigS" +
-      "ervice\022\226\001\n\022AuthorizeMechanism\0222.apollo.m" +
+      "\022\r\n\005value\030\002 \001(\t:\0028\0012\347\010\n\026MechanismConfigS" +
+      "ervice\022\210\001\n\022AuthorizeMechanism\0222.apollo.m" +
       "echanism_config.AuthorizeMechanismReques" +
-      "t\032\026.google.protobuf.Empty\"4\202\323\344\223\002.\032)/v1/m" +
-      "echanism_config_change/{config_code}:\001*\022" +
-      "\177\n\014GlobalConfig\0222.apollo.mechanism_confi" +
-      "g.AuthorizeMechanismRequest\032\026.google.pro" +
-      "tobuf.Empty\"#\202\323\344\223\002\035\032\030/v1/global_config_c" +
-      "hange:\001*\022\202\001\n\020GlobalConfigList\022\026.google.p" +
-      "rotobuf.Empty\0326.apollo.mechanism_config." +
-      "GlobalMechanismConfigResponse\"\036\202\323\344\223\002\030\022\026/" +
-      "v1/global_config_list\022\257\001\n\026MechanismAutho" +
-      "rizeList\0226.apollo.mechanism_config.Mecha" +
-      "nismAuthorizeListRequest\0327.apollo.mechan" +
-      "ism_config.MechanismAuthorizeListRespons" +
-      "e\"$\202\323\344\223\002\036\022\034/v1/mechanism_authorize_list\022" +
-      "\264\001\n\036MechanismAuthorizeChangeStatus\022>.apo" +
-      "llo.mechanism_config.MechanismAuthorizeC" +
-      "hangeStatusRequest\032\026.google.protobuf.Emp" +
-      "ty\":\202\323\344\223\0024\032//v1/mechanism_authorize_chan" +
-      "ge/{mechanism_code}:\001*\022\240\001\n\022GetMechanismC" +
-      "onfig\0222.apollo.mechanism_config.GetMecha" +
-      "nismConfigRequest\0323.apollo.mechanism_con" +
-      "fig.GetMechanismConfigResponse\"!\202\323\344\223\002\033\022\031" +
-      "/v1/mechanism_config_list\022\257\001\n\023MechanismC" +
-      "onfigList\0223.apollo.mechanism_config.Mech" +
-      "anismConfigListRequest\0324.apollo.mechanis" +
-      "m_config.MechanismConfigListResponse\"-\202\323" +
-      "\344\223\002\'\022%/v1/mechanism_config/{mechanism_co" +
-      "de}Bj\n\027apollo.mechanism_configB\024Mechanis" +
-      "mConfigClassZ9gitlab.yzygs.com/physician" +
-      "/idl/go/apollo/mechanism_configb\006proto3"
+      "t\032\026.google.protobuf.Empty\"&\202\323\344\223\002 \032\033/v1/m" +
+      "echanism_config_change:\001*\022\177\n\014GlobalConfi" +
+      "g\0222.apollo.mechanism_config.AuthorizeMec" +
+      "hanismRequest\032\026.google.protobuf.Empty\"#\202" +
+      "\323\344\223\002\035\032\030/v1/global_config_change:\001*\022\202\001\n\020G" +
+      "lobalConfigList\022\026.google.protobuf.Empty\032" +
+      "6.apollo.mechanism_config.GlobalMechanis" +
+      "mConfigResponse\"\036\202\323\344\223\002\030\022\026/v1/global_conf" +
+      "ig_list\022\257\001\n\026MechanismAuthorizeList\0226.apo" +
+      "llo.mechanism_config.MechanismAuthorizeL" +
+      "istRequest\0327.apollo.mechanism_config.Mec" +
+      "hanismAuthorizeListResponse\"$\202\323\344\223\002\036\022\034/v1" +
+      "/mechanism_authorize_list\022\264\001\n\036MechanismA" +
+      "uthorizeChangeStatus\022>.apollo.mechanism_" +
+      "config.MechanismAuthorizeChangeStatusReq" +
+      "uest\032\026.google.protobuf.Empty\":\202\323\344\223\0024\032//v" +
+      "1/mechanism_authorize_change/{mechanism_" +
+      "code}:\001*\022\240\001\n\022GetMechanismConfig\0222.apollo" +
+      ".mechanism_config.GetMechanismConfigRequ" +
+      "est\0323.apollo.mechanism_config.GetMechani" +
+      "smConfigResponse\"!\202\323\344\223\002\033\022\031/v1/mechanism_" +
+      "config_list\022\257\001\n\023MechanismConfigList\0223.ap" +
+      "ollo.mechanism_config.MechanismConfigLis" +
+      "tRequest\0324.apollo.mechanism_config.Mecha" +
+      "nismConfigListResponse\"-\202\323\344\223\002\'\022%/v1/mech" +
+      "anism_config/{mechanism_code}Bj\n\027apollo." +
+      "mechanism_configB\024MechanismConfigClassZ9" +
+      "gitlab.yzygs.com/physician/idl/go/apollo" +
+      "/mechanism_configb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

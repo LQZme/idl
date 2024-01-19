@@ -191,7 +191,7 @@
         ]
       }
     },
-    "/v1/mechanism_config_change/{config_code}": {
+    "/v1/mechanism_config_change": {
       "put": {
         "summary": "机构配置项启用、停用",
         "operationId": "MechanismConfigService_AuthorizeMechanism",
@@ -212,40 +212,11 @@
         },
         "parameters": [
           {
-            "name": "config_code",
-            "description": "配置唯一标识",
-            "in": "path",
-            "required": true,
-            "type": "string"
-          },
-          {
             "name": "body",
             "in": "body",
             "required": true,
             "schema": {
-              "type": "object",
-              "properties": {
-                "mechanism_code": {
-                  "type": "string",
-                  "title": "机构code"
-                },
-                "config_value": {
-                  "type": "string",
-                  "title": "状态 1启用 -1停用"
-                },
-                "config_name": {
-                  "type": "string",
-                  "title": "配置名称"
-                },
-                "dict_type": {
-                  "type": "string",
-                  "title": "字典类型  'check' 检查"
-                },
-                "config_type": {
-                  "type": "string",
-                  "title": "配置类型 'switch','select','text'"
-                }
-              }
+              "$ref": "#/definitions/mechanism_configAuthorizeMechanismRequest"
             }
           }
         ],
