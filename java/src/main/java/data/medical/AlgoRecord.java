@@ -1272,16 +1272,6 @@ public final class AlgoRecord {
 
     /**
      * <pre>
-     *主键id
-     * </pre>
-     *
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    long getId();
-
-    /**
-     * <pre>
      * 检查id
      * </pre>
      *
@@ -1386,21 +1376,6 @@ public final class AlgoRecord {
       return data.medical.AlgoRecord.internal_static_data_medical_TAlgoRecord_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               data.medical.AlgoRecord.TAlgoRecord.class, data.medical.AlgoRecord.TAlgoRecord.Builder.class);
-    }
-
-    public static final int ID_FIELD_NUMBER = 1;
-    private long id_ = 0L;
-    /**
-     * <pre>
-     *主键id
-     * </pre>
-     *
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    @java.lang.Override
-    public long getId() {
-      return id_;
     }
 
     public static final int CHECKID_FIELD_NUMBER = 2;
@@ -1573,9 +1548,6 @@ public final class AlgoRecord {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (id_ != 0L) {
-        output.writeInt64(1, id_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, checkId_);
       }
@@ -1597,10 +1569,6 @@ public final class AlgoRecord {
       if (size != -1) return size;
 
       size = 0;
-      if (id_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, id_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, checkId_);
       }
@@ -1629,8 +1597,6 @@ public final class AlgoRecord {
       }
       data.medical.AlgoRecord.TAlgoRecord other = (data.medical.AlgoRecord.TAlgoRecord) obj;
 
-      if (getId()
-          != other.getId()) return false;
       if (!getCheckId()
           .equals(other.getCheckId())) return false;
       if (!getResponseParam()
@@ -1650,9 +1616,6 @@ public final class AlgoRecord {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getId());
       hash = (37 * hash) + CHECKID_FIELD_NUMBER;
       hash = (53 * hash) + getCheckId().hashCode();
       hash = (37 * hash) + RESPONSEPARAM_FIELD_NUMBER;
@@ -1792,7 +1755,6 @@ public final class AlgoRecord {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        id_ = 0L;
         checkId_ = "";
         responseParam_ = "";
         status_ = 0;
@@ -1831,18 +1793,15 @@ public final class AlgoRecord {
       private void buildPartial0(data.medical.AlgoRecord.TAlgoRecord result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.id_ = id_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.checkId_ = checkId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.responseParam_ = responseParam_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.status_ = status_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.message_ = message_;
         }
       }
@@ -1891,17 +1850,14 @@ public final class AlgoRecord {
 
       public Builder mergeFrom(data.medical.AlgoRecord.TAlgoRecord other) {
         if (other == data.medical.AlgoRecord.TAlgoRecord.getDefaultInstance()) return this;
-        if (other.getId() != 0L) {
-          setId(other.getId());
-        }
         if (!other.getCheckId().isEmpty()) {
           checkId_ = other.checkId_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         if (!other.getResponseParam().isEmpty()) {
           responseParam_ = other.responseParam_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         if (other.getStatus() != 0) {
@@ -1909,7 +1865,7 @@ public final class AlgoRecord {
         }
         if (!other.getMessage().isEmpty()) {
           message_ = other.message_;
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -1938,29 +1894,24 @@ public final class AlgoRecord {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                id_ = input.readInt64();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
               case 18: {
                 checkId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 18
               case 26: {
                 responseParam_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 26
               case 32: {
                 status_ = input.readInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 32
               case 42: {
                 message_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 42
               default: {
@@ -1979,50 +1930,6 @@ public final class AlgoRecord {
         return this;
       }
       private int bitField0_;
-
-      private long id_ ;
-      /**
-       * <pre>
-       *主键id
-       * </pre>
-       *
-       * <code>int64 id = 1;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public long getId() {
-        return id_;
-      }
-      /**
-       * <pre>
-       *主键id
-       * </pre>
-       *
-       * <code>int64 id = 1;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(long value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *主键id
-       * </pre>
-       *
-       * <code>int64 id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0L;
-        onChanged();
-        return this;
-      }
 
       private java.lang.Object checkId_ = "";
       /**
@@ -2079,7 +1986,7 @@ public final class AlgoRecord {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         checkId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -2093,7 +2000,7 @@ public final class AlgoRecord {
        */
       public Builder clearCheckId() {
         checkId_ = getDefaultInstance().getCheckId();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
@@ -2111,7 +2018,7 @@ public final class AlgoRecord {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         checkId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -2171,7 +2078,7 @@ public final class AlgoRecord {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         responseParam_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -2185,7 +2092,7 @@ public final class AlgoRecord {
        */
       public Builder clearResponseParam() {
         responseParam_ = getDefaultInstance().getResponseParam();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -2203,7 +2110,7 @@ public final class AlgoRecord {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         responseParam_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -2233,7 +2140,7 @@ public final class AlgoRecord {
       public Builder setStatus(int value) {
 
         status_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -2246,7 +2153,7 @@ public final class AlgoRecord {
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         status_ = 0;
         onChanged();
         return this;
@@ -2307,7 +2214,7 @@ public final class AlgoRecord {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         message_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -2321,7 +2228,7 @@ public final class AlgoRecord {
        */
       public Builder clearMessage() {
         message_ = getDefaultInstance().getMessage();
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -2339,7 +2246,7 @@ public final class AlgoRecord {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         message_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -4842,16 +4749,6 @@ public final class AlgoRecord {
 
     /**
      * <pre>
-     *主键id
-     * </pre>
-     *
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    long getId();
-
-    /**
-     * <pre>
      * 算法id
      * </pre>
      *
@@ -4979,6 +4876,26 @@ public final class AlgoRecord {
      */
     com.google.protobuf.ByteString
         getUpdateTimeBytes();
+
+    /**
+     * <pre>
+     * 请求id，根据请求id更新
+     * </pre>
+     *
+     * <code>string requestId = 9;</code>
+     * @return The requestId.
+     */
+    java.lang.String getRequestId();
+    /**
+     * <pre>
+     * 请求id，根据请求id更新
+     * </pre>
+     *
+     * <code>string requestId = 9;</code>
+     * @return The bytes for requestId.
+     */
+    com.google.protobuf.ByteString
+        getRequestIdBytes();
   }
   /**
    * Protobuf type {@code data.medical.UpdateTAlgoRecordRequest}
@@ -4999,6 +4916,7 @@ public final class AlgoRecord {
       responseParam_ = "";
       createTime_ = "";
       updateTime_ = "";
+      requestId_ = "";
     }
 
     @java.lang.Override
@@ -5019,21 +4937,6 @@ public final class AlgoRecord {
       return data.medical.AlgoRecord.internal_static_data_medical_UpdateTAlgoRecordRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               data.medical.AlgoRecord.UpdateTAlgoRecordRequest.class, data.medical.AlgoRecord.UpdateTAlgoRecordRequest.Builder.class);
-    }
-
-    public static final int ID_FIELD_NUMBER = 1;
-    private long id_ = 0L;
-    /**
-     * <pre>
-     *主键id
-     * </pre>
-     *
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    @java.lang.Override
-    public long getId() {
-      return id_;
     }
 
     public static final int ALGO_ID_FIELD_NUMBER = 2;
@@ -5333,6 +5236,53 @@ public final class AlgoRecord {
       }
     }
 
+    public static final int REQUESTID_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object requestId_ = "";
+    /**
+     * <pre>
+     * 请求id，根据请求id更新
+     * </pre>
+     *
+     * <code>string requestId = 9;</code>
+     * @return The requestId.
+     */
+    @java.lang.Override
+    public java.lang.String getRequestId() {
+      java.lang.Object ref = requestId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        requestId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 请求id，根据请求id更新
+     * </pre>
+     *
+     * <code>string requestId = 9;</code>
+     * @return The bytes for requestId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRequestIdBytes() {
+      java.lang.Object ref = requestId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        requestId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5347,9 +5297,6 @@ public final class AlgoRecord {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (id_ != 0L) {
-        output.writeInt64(1, id_);
-      }
       if (algoId_ != 0L) {
         output.writeInt64(2, algoId_);
       }
@@ -5371,6 +5318,9 @@ public final class AlgoRecord {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, updateTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(requestId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, requestId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5380,10 +5330,6 @@ public final class AlgoRecord {
       if (size != -1) return size;
 
       size = 0;
-      if (id_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, id_);
-      }
       if (algoId_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(2, algoId_);
@@ -5406,6 +5352,9 @@ public final class AlgoRecord {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, updateTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(requestId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, requestId_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -5421,8 +5370,6 @@ public final class AlgoRecord {
       }
       data.medical.AlgoRecord.UpdateTAlgoRecordRequest other = (data.medical.AlgoRecord.UpdateTAlgoRecordRequest) obj;
 
-      if (getId()
-          != other.getId()) return false;
       if (getAlgoId()
           != other.getAlgoId()) return false;
       if (!getCheckId()
@@ -5437,6 +5384,8 @@ public final class AlgoRecord {
           .equals(other.getCreateTime())) return false;
       if (!getUpdateTime()
           .equals(other.getUpdateTime())) return false;
+      if (!getRequestId()
+          .equals(other.getRequestId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5448,9 +5397,6 @@ public final class AlgoRecord {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getId());
       hash = (37 * hash) + ALGO_ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAlgoId());
@@ -5466,6 +5412,8 @@ public final class AlgoRecord {
       hash = (53 * hash) + getCreateTime().hashCode();
       hash = (37 * hash) + UPDATETIME_FIELD_NUMBER;
       hash = (53 * hash) + getUpdateTime().hashCode();
+      hash = (37 * hash) + REQUESTID_FIELD_NUMBER;
+      hash = (53 * hash) + getRequestId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5597,7 +5545,6 @@ public final class AlgoRecord {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        id_ = 0L;
         algoId_ = 0L;
         checkId_ = "";
         originParam_ = "";
@@ -5605,6 +5552,7 @@ public final class AlgoRecord {
         responseParam_ = "";
         createTime_ = "";
         updateTime_ = "";
+        requestId_ = "";
         return this;
       }
 
@@ -5639,28 +5587,28 @@ public final class AlgoRecord {
       private void buildPartial0(data.medical.AlgoRecord.UpdateTAlgoRecordRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.id_ = id_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.algoId_ = algoId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.checkId_ = checkId_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.originParam_ = originParam_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.requestParam_ = requestParam_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.responseParam_ = responseParam_;
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.createTime_ = createTime_;
         }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
+        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.updateTime_ = updateTime_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.requestId_ = requestId_;
         }
       }
 
@@ -5708,39 +5656,41 @@ public final class AlgoRecord {
 
       public Builder mergeFrom(data.medical.AlgoRecord.UpdateTAlgoRecordRequest other) {
         if (other == data.medical.AlgoRecord.UpdateTAlgoRecordRequest.getDefaultInstance()) return this;
-        if (other.getId() != 0L) {
-          setId(other.getId());
-        }
         if (other.getAlgoId() != 0L) {
           setAlgoId(other.getAlgoId());
         }
         if (!other.getCheckId().isEmpty()) {
           checkId_ = other.checkId_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         if (!other.getOriginParam().isEmpty()) {
           originParam_ = other.originParam_;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         if (!other.getRequestParam().isEmpty()) {
           requestParam_ = other.requestParam_;
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         if (!other.getResponseParam().isEmpty()) {
           responseParam_ = other.responseParam_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         if (!other.getUpdateTime().isEmpty()) {
           updateTime_ = other.updateTime_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getRequestId().isEmpty()) {
+          requestId_ = other.requestId_;
           bitField0_ |= 0x00000080;
           onChanged();
         }
@@ -5770,46 +5720,46 @@ public final class AlgoRecord {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                id_ = input.readInt64();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
               case 16: {
                 algoId_ = input.readInt64();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 16
               case 26: {
                 checkId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 26
               case 34: {
                 originParam_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 34
               case 42: {
                 requestParam_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 42
               case 50: {
                 responseParam_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 50
               case 58: {
                 createTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 58
               case 66: {
                 updateTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 66
+              case 74: {
+                requestId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5826,50 +5776,6 @@ public final class AlgoRecord {
         return this;
       }
       private int bitField0_;
-
-      private long id_ ;
-      /**
-       * <pre>
-       *主键id
-       * </pre>
-       *
-       * <code>int64 id = 1;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public long getId() {
-        return id_;
-      }
-      /**
-       * <pre>
-       *主键id
-       * </pre>
-       *
-       * <code>int64 id = 1;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(long value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *主键id
-       * </pre>
-       *
-       * <code>int64 id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0L;
-        onChanged();
-        return this;
-      }
 
       private long algoId_ ;
       /**
@@ -5896,7 +5802,7 @@ public final class AlgoRecord {
       public Builder setAlgoId(long value) {
 
         algoId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -5909,7 +5815,7 @@ public final class AlgoRecord {
        * @return This builder for chaining.
        */
       public Builder clearAlgoId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         algoId_ = 0L;
         onChanged();
         return this;
@@ -5970,7 +5876,7 @@ public final class AlgoRecord {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         checkId_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -5984,7 +5890,7 @@ public final class AlgoRecord {
        */
       public Builder clearCheckId() {
         checkId_ = getDefaultInstance().getCheckId();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -6002,7 +5908,7 @@ public final class AlgoRecord {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         checkId_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -6062,7 +5968,7 @@ public final class AlgoRecord {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         originParam_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -6076,7 +5982,7 @@ public final class AlgoRecord {
        */
       public Builder clearOriginParam() {
         originParam_ = getDefaultInstance().getOriginParam();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -6094,7 +6000,7 @@ public final class AlgoRecord {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         originParam_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -6154,7 +6060,7 @@ public final class AlgoRecord {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         requestParam_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -6168,7 +6074,7 @@ public final class AlgoRecord {
        */
       public Builder clearRequestParam() {
         requestParam_ = getDefaultInstance().getRequestParam();
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -6186,7 +6092,7 @@ public final class AlgoRecord {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         requestParam_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -6246,7 +6152,7 @@ public final class AlgoRecord {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         responseParam_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -6260,7 +6166,7 @@ public final class AlgoRecord {
        */
       public Builder clearResponseParam() {
         responseParam_ = getDefaultInstance().getResponseParam();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
@@ -6278,7 +6184,7 @@ public final class AlgoRecord {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         responseParam_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -6338,7 +6244,7 @@ public final class AlgoRecord {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         createTime_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -6352,7 +6258,7 @@ public final class AlgoRecord {
        */
       public Builder clearCreateTime() {
         createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -6370,7 +6276,7 @@ public final class AlgoRecord {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         createTime_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -6430,7 +6336,7 @@ public final class AlgoRecord {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updateTime_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -6444,7 +6350,7 @@ public final class AlgoRecord {
        */
       public Builder clearUpdateTime() {
         updateTime_ = getDefaultInstance().getUpdateTime();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -6462,6 +6368,98 @@ public final class AlgoRecord {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updateTime_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object requestId_ = "";
+      /**
+       * <pre>
+       * 请求id，根据请求id更新
+       * </pre>
+       *
+       * <code>string requestId = 9;</code>
+       * @return The requestId.
+       */
+      public java.lang.String getRequestId() {
+        java.lang.Object ref = requestId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          requestId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 请求id，根据请求id更新
+       * </pre>
+       *
+       * <code>string requestId = 9;</code>
+       * @return The bytes for requestId.
+       */
+      public com.google.protobuf.ByteString
+          getRequestIdBytes() {
+        java.lang.Object ref = requestId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          requestId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 请求id，根据请求id更新
+       * </pre>
+       *
+       * <code>string requestId = 9;</code>
+       * @param value The requestId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRequestId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        requestId_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求id，根据请求id更新
+       * </pre>
+       *
+       * <code>string requestId = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRequestId() {
+        requestId_ = getDefaultInstance().getRequestId();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 请求id，根据请求id更新
+       * </pre>
+       *
+       * <code>string requestId = 9;</code>
+       * @param value The bytes for requestId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRequestIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        requestId_ = value;
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
@@ -7032,16 +7030,6 @@ public final class AlgoRecord {
 
     /**
      * <pre>
-     *主键
-     * </pre>
-     *
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    long getId();
-
-    /**
-     * <pre>
      *检查id
      * </pre>
      *
@@ -7156,21 +7144,6 @@ public final class AlgoRecord {
       return data.medical.AlgoRecord.internal_static_data_medical_QueryTAlgoRecordRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               data.medical.AlgoRecord.QueryTAlgoRecordRequest.class, data.medical.AlgoRecord.QueryTAlgoRecordRequest.Builder.class);
-    }
-
-    public static final int ID_FIELD_NUMBER = 1;
-    private long id_ = 0L;
-    /**
-     * <pre>
-     *主键
-     * </pre>
-     *
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    @java.lang.Override
-    public long getId() {
-      return id_;
     }
 
     public static final int CHECKID_FIELD_NUMBER = 2;
@@ -7358,9 +7331,6 @@ public final class AlgoRecord {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (id_ != 0L) {
-        output.writeInt64(1, id_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, checkId_);
       }
@@ -7385,10 +7355,6 @@ public final class AlgoRecord {
       if (size != -1) return size;
 
       size = 0;
-      if (id_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, id_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, checkId_);
       }
@@ -7421,8 +7387,6 @@ public final class AlgoRecord {
       }
       data.medical.AlgoRecord.QueryTAlgoRecordRequest other = (data.medical.AlgoRecord.QueryTAlgoRecordRequest) obj;
 
-      if (getId()
-          != other.getId()) return false;
       if (!getCheckId()
           .equals(other.getCheckId())) return false;
       if (!getStartTime()
@@ -7444,9 +7408,6 @@ public final class AlgoRecord {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getId());
       hash = (37 * hash) + CHECKID_FIELD_NUMBER;
       hash = (53 * hash) + getCheckId().hashCode();
       hash = (37 * hash) + STARTTIME_FIELD_NUMBER;
@@ -7588,7 +7549,6 @@ public final class AlgoRecord {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        id_ = 0L;
         checkId_ = "";
         startTime_ = "";
         endTime_ = "";
@@ -7628,21 +7588,18 @@ public final class AlgoRecord {
       private void buildPartial0(data.medical.AlgoRecord.QueryTAlgoRecordRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.id_ = id_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.checkId_ = checkId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.startTime_ = startTime_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.endTime_ = endTime_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.pageNum_ = pageNum_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.pageSize_ = pageSize_;
         }
       }
@@ -7691,22 +7648,19 @@ public final class AlgoRecord {
 
       public Builder mergeFrom(data.medical.AlgoRecord.QueryTAlgoRecordRequest other) {
         if (other == data.medical.AlgoRecord.QueryTAlgoRecordRequest.getDefaultInstance()) return this;
-        if (other.getId() != 0L) {
-          setId(other.getId());
-        }
         if (!other.getCheckId().isEmpty()) {
           checkId_ = other.checkId_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         if (!other.getStartTime().isEmpty()) {
           startTime_ = other.startTime_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         if (!other.getEndTime().isEmpty()) {
           endTime_ = other.endTime_;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         if (other.getPageNum() != 0) {
@@ -7741,34 +7695,29 @@ public final class AlgoRecord {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                id_ = input.readInt64();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
               case 18: {
                 checkId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 18
               case 26: {
                 startTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 26
               case 34: {
                 endTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 34
               case 40: {
                 pageNum_ = input.readInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 40
               case 48: {
                 pageSize_ = input.readInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 48
               default: {
@@ -7787,50 +7736,6 @@ public final class AlgoRecord {
         return this;
       }
       private int bitField0_;
-
-      private long id_ ;
-      /**
-       * <pre>
-       *主键
-       * </pre>
-       *
-       * <code>int64 id = 1;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public long getId() {
-        return id_;
-      }
-      /**
-       * <pre>
-       *主键
-       * </pre>
-       *
-       * <code>int64 id = 1;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(long value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *主键
-       * </pre>
-       *
-       * <code>int64 id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0L;
-        onChanged();
-        return this;
-      }
 
       private java.lang.Object checkId_ = "";
       /**
@@ -7887,7 +7792,7 @@ public final class AlgoRecord {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         checkId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -7901,7 +7806,7 @@ public final class AlgoRecord {
        */
       public Builder clearCheckId() {
         checkId_ = getDefaultInstance().getCheckId();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
@@ -7919,7 +7824,7 @@ public final class AlgoRecord {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         checkId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -7979,7 +7884,7 @@ public final class AlgoRecord {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         startTime_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -7993,7 +7898,7 @@ public final class AlgoRecord {
        */
       public Builder clearStartTime() {
         startTime_ = getDefaultInstance().getStartTime();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -8011,7 +7916,7 @@ public final class AlgoRecord {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         startTime_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -8071,7 +7976,7 @@ public final class AlgoRecord {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         endTime_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -8085,7 +7990,7 @@ public final class AlgoRecord {
        */
       public Builder clearEndTime() {
         endTime_ = getDefaultInstance().getEndTime();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -8103,7 +8008,7 @@ public final class AlgoRecord {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         endTime_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -8133,7 +8038,7 @@ public final class AlgoRecord {
       public Builder setPageNum(int value) {
 
         pageNum_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -8146,7 +8051,7 @@ public final class AlgoRecord {
        * @return This builder for chaining.
        */
       public Builder clearPageNum() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         pageNum_ = 0;
         onChanged();
         return this;
@@ -8177,7 +8082,7 @@ public final class AlgoRecord {
       public Builder setPageSize(int value) {
 
         pageSize_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -8190,7 +8095,7 @@ public final class AlgoRecord {
        * @return This builder for chaining.
        */
       public Builder clearPageSize() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000010);
         pageSize_ = 0;
         onChanged();
         return this;
@@ -9216,44 +9121,43 @@ public final class AlgoRecord {
       "google/api/annotations.proto\"+\n\030AlgoRece" +
       "iveFinishRequest\022\017\n\007thirdId\030\001 \001(\t\"A\n\031Alg" +
       "oReceiveFinishResponse\022\017\n\007checkId\030\001 \001(\t\022" +
-      "\023\n\013algoVersion\030\002 \001(\t\"b\n\013TAlgoRecord\022\n\n\002i" +
-      "d\030\001 \001(\003\022\017\n\007checkId\030\002 \001(\t\022\025\n\rresponsePara" +
-      "m\030\003 \001(\t\022\016\n\006status\030\004 \001(\005\022\017\n\007message\030\005 \001(\t" +
-      "\"=\n\025GetTAlgoRecordRequest\022\017\n\007checkId\030\001 \001" +
-      "(\t\022\023\n\013algoVersion\030\002 \001(\t\"~\n\030CreateTAlgoRe" +
-      "cordRequest\022\017\n\007algo_id\030\001 \001(\003\022\017\n\007checkId\030" +
-      "\002 \001(\t\022\023\n\013originParam\030\003 \001(\t\022\024\n\014requestPar" +
-      "am\030\004 \001(\t\022\025\n\rresponseParam\030\005 \001(\t\"+\n\031Creat" +
-      "eTAlgoRecordResponse\022\016\n\006result\030\001 \001(\005\"\262\001\n" +
-      "\030UpdateTAlgoRecordRequest\022\n\n\002id\030\001 \001(\003\022\017\n" +
-      "\007algo_id\030\002 \001(\003\022\017\n\007checkId\030\003 \001(\t\022\023\n\013origi" +
-      "nParam\030\004 \001(\t\022\024\n\014requestParam\030\005 \001(\t\022\025\n\rre" +
-      "sponseParam\030\006 \001(\t\022\022\n\ncreateTime\030\007 \001(\t\022\022\n" +
-      "\nupdateTime\030\010 \001(\t\"+\n\031UpdateTAlgoRecordRe" +
-      "sponse\022\016\n\006result\030\001 \001(\005\"}\n\027QueryTAlgoReco" +
-      "rdRequest\022\n\n\002id\030\001 \001(\003\022\017\n\007checkId\030\002 \001(\t\022\021" +
-      "\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pa" +
-      "geNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"B\n\026ListAlg" +
-      "oRecordResponse\022(\n\005items\030\001 \003(\0132\031.data.me" +
-      "dical.TAlgoRecord2\370\004\n\021AlgoRecordService\022" +
-      "i\n\016GetTAlgoRecord\022#.data.medical.GetTAlg" +
-      "oRecordRequest\032\031.data.medical.TAlgoRecor" +
-      "d\"\027\202\323\344\223\002\021\022\017/v1/algo/record\022\200\001\n\021CreateTAl" +
-      "goRecord\022&.data.medical.CreateTAlgoRecor" +
-      "dRequest\032\'.data.medical.CreateTAlgoRecor" +
-      "dResponse\"\032\202\323\344\223\002\024\"\017/v1/algo/record:\001*\022\200\001" +
-      "\n\021UpdateTAlgoRecord\022&.data.medical.Updat" +
-      "eTAlgoRecordRequest\032\'.data.medical.Updat" +
-      "eTAlgoRecordResponse\"\032\202\323\344\223\002\024\032\017/v1/algo/r" +
-      "ecord:\001*\022\204\001\n\024QueryTAlgoRecordInfo\022%.data" +
-      ".medical.QueryTAlgoRecordRequest\032$.data." +
-      "medical.ListAlgoRecordResponse\"\037\202\323\344\223\002\031\"\024" +
-      "/v1/algo/record/list:\001*\022k\n\024subAlgoReceiv" +
-      "eFinish\022&.data.medical.AlgoReceiveFinish" +
-      "Request\032\'.data.medical.AlgoReceiveFinish" +
-      "Response\"\0000\001BB\n\014data.medicalB\nAlgoRecord" +
-      "Z&gitlab.yzygs.com/physician/idl/go/data" +
-      "b\006proto3"
+      "\023\n\013algoVersion\030\002 \001(\t\"V\n\013TAlgoRecord\022\017\n\007c" +
+      "heckId\030\002 \001(\t\022\025\n\rresponseParam\030\003 \001(\t\022\016\n\006s" +
+      "tatus\030\004 \001(\005\022\017\n\007message\030\005 \001(\t\"=\n\025GetTAlgo" +
+      "RecordRequest\022\017\n\007checkId\030\001 \001(\t\022\023\n\013algoVe" +
+      "rsion\030\002 \001(\t\"~\n\030CreateTAlgoRecordRequest\022" +
+      "\017\n\007algo_id\030\001 \001(\003\022\017\n\007checkId\030\002 \001(\t\022\023\n\013ori" +
+      "ginParam\030\003 \001(\t\022\024\n\014requestParam\030\004 \001(\t\022\025\n\r" +
+      "responseParam\030\005 \001(\t\"+\n\031CreateTAlgoRecord" +
+      "Response\022\016\n\006result\030\001 \001(\005\"\271\001\n\030UpdateTAlgo" +
+      "RecordRequest\022\017\n\007algo_id\030\002 \001(\003\022\017\n\007checkI" +
+      "d\030\003 \001(\t\022\023\n\013originParam\030\004 \001(\t\022\024\n\014requestP" +
+      "aram\030\005 \001(\t\022\025\n\rresponseParam\030\006 \001(\t\022\022\n\ncre" +
+      "ateTime\030\007 \001(\t\022\022\n\nupdateTime\030\010 \001(\t\022\021\n\treq" +
+      "uestId\030\t \001(\t\"+\n\031UpdateTAlgoRecordRespons" +
+      "e\022\016\n\006result\030\001 \001(\005\"q\n\027QueryTAlgoRecordReq" +
+      "uest\022\017\n\007checkId\030\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t" +
+      "\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pa" +
+      "geSize\030\006 \001(\005\"B\n\026ListAlgoRecordResponse\022(" +
+      "\n\005items\030\001 \003(\0132\031.data.medical.TAlgoRecord" +
+      "2\370\004\n\021AlgoRecordService\022i\n\016GetTAlgoRecord" +
+      "\022#.data.medical.GetTAlgoRecordRequest\032\031." +
+      "data.medical.TAlgoRecord\"\027\202\323\344\223\002\021\022\017/v1/al" +
+      "go/record\022\200\001\n\021CreateTAlgoRecord\022&.data.m" +
+      "edical.CreateTAlgoRecordRequest\032\'.data.m" +
+      "edical.CreateTAlgoRecordResponse\"\032\202\323\344\223\002\024" +
+      "\"\017/v1/algo/record:\001*\022\200\001\n\021UpdateTAlgoReco" +
+      "rd\022&.data.medical.UpdateTAlgoRecordReque" +
+      "st\032\'.data.medical.UpdateTAlgoRecordRespo" +
+      "nse\"\032\202\323\344\223\002\024\032\017/v1/algo/record:\001*\022\204\001\n\024Quer" +
+      "yTAlgoRecordInfo\022%.data.medical.QueryTAl" +
+      "goRecordRequest\032$.data.medical.ListAlgoR" +
+      "ecordResponse\"\037\202\323\344\223\002\031\"\024/v1/algo/record/l" +
+      "ist:\001*\022k\n\024subAlgoReceiveFinish\022&.data.me" +
+      "dical.AlgoReceiveFinishRequest\032\'.data.me" +
+      "dical.AlgoReceiveFinishResponse\"\0000\001BB\n\014d" +
+      "ata.medicalB\nAlgoRecordZ&gitlab.yzygs.co" +
+      "m/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -9277,7 +9181,7 @@ public final class AlgoRecord {
     internal_static_data_medical_TAlgoRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TAlgoRecord_descriptor,
-        new java.lang.String[] { "Id", "CheckId", "ResponseParam", "Status", "Message", });
+        new java.lang.String[] { "CheckId", "ResponseParam", "Status", "Message", });
     internal_static_data_medical_GetTAlgoRecordRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_data_medical_GetTAlgoRecordRequest_fieldAccessorTable = new
@@ -9301,7 +9205,7 @@ public final class AlgoRecord {
     internal_static_data_medical_UpdateTAlgoRecordRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTAlgoRecordRequest_descriptor,
-        new java.lang.String[] { "Id", "AlgoId", "CheckId", "OriginParam", "RequestParam", "ResponseParam", "CreateTime", "UpdateTime", });
+        new java.lang.String[] { "AlgoId", "CheckId", "OriginParam", "RequestParam", "ResponseParam", "CreateTime", "UpdateTime", "RequestId", });
     internal_static_data_medical_UpdateTAlgoRecordResponse_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_UpdateTAlgoRecordResponse_fieldAccessorTable = new
@@ -9313,7 +9217,7 @@ public final class AlgoRecord {
     internal_static_data_medical_QueryTAlgoRecordRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_QueryTAlgoRecordRequest_descriptor,
-        new java.lang.String[] { "Id", "CheckId", "StartTime", "EndTime", "PageNum", "PageSize", });
+        new java.lang.String[] { "CheckId", "StartTime", "EndTime", "PageNum", "PageSize", });
     internal_static_data_medical_ListAlgoRecordResponse_descriptor =
       getDescriptor().getMessageTypes().get(9);
     internal_static_data_medical_ListAlgoRecordResponse_fieldAccessorTable = new

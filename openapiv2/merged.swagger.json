@@ -3855,6 +3855,37 @@
 				]
 			}
 		},
+		"/v1/infrared/medical/report/list/{check_id}": {
+			"get": {
+				"operationId": "InfraredMedicalReportService_GetList",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "check_id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalGetListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据报告id获取报告",
+				"tags": [
+					"InfraredMedicalReportService"
+				]
+			}
+		},
 		"/v1/infrared/medical/report/{check_id}": {
 			"get": {
 				"operationId": "InfraredMedicalReportService_Get",
@@ -3958,6 +3989,14 @@
 									"title": "体质信息集合(可以修改)",
 									"type": "array"
 								},
+								"content": {
+									"title": "报告内容（json）",
+									"type": "string"
+								},
+								"display_name": {
+									"title": "报告显示名称，eg：红外检查报告1.0",
+									"type": "string"
+								},
 								"doctor_id": {
 									"title": "医生id",
 									"type": "string"
@@ -3974,10 +4013,6 @@
 									},
 									"title": "中医脏腑经络分区温度",
 									"type": "array"
-								},
-								"id": {
-									"format": "int64",
-									"type": "string"
 								},
 								"last_update_time": {
 									"title": "最后更新时间",
@@ -4050,6 +4085,14 @@
 									},
 									"title": "红外检查中医提示",
 									"type": "array"
+								},
+								"type": {
+									"title": "报告类型",
+									"type": "string"
+								},
+								"version": {
+									"title": "报告版本号，eg：哈希值",
+									"type": "string"
 								}
 							},
 							"title": "报告主体",
@@ -4072,6 +4115,43 @@
 					}
 				},
 				"summary": "更新红外医疗报告",
+				"tags": [
+					"InfraredMedicalReportService"
+				]
+			}
+		},
+		"/v1/infrared/medical/report/{check_id}/{type}": {
+			"get": {
+				"operationId": "InfraredMedicalReportService_GetOne",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "check_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "path",
+						"name": "type",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalGetOneResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据报告id及类型获取报告",
 				"tags": [
 					"InfraredMedicalReportService"
 				]
@@ -15218,6 +15298,52 @@
 			"title": "环境信息",
 			"type": "object"
 		},
+		"medicalGetListResponse": {
+			"properties": {
+				"check_info": {
+					"items": {
+						"$ref": "#/definitions/medicalInfraredCheckResponse",
+						"type": "object"
+					},
+					"title": "检查信息",
+					"type": "array"
+				},
+				"check_record": {
+					"$ref": "#/definitions/medicalCheckRecordVo",
+					"title": "检查记录"
+				},
+				"report": {
+					"items": {
+						"$ref": "#/definitions/medicalInfraredMedicalReport",
+						"type": "object"
+					},
+					"title": "报告主体",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"medicalGetOneResponse": {
+			"properties": {
+				"check_info": {
+					"items": {
+						"$ref": "#/definitions/medicalInfraredCheckResponse",
+						"type": "object"
+					},
+					"title": "检查信息",
+					"type": "array"
+				},
+				"check_record": {
+					"$ref": "#/definitions/medicalCheckRecordVo",
+					"title": "检查记录"
+				},
+				"report": {
+					"$ref": "#/definitions/medicalInfraredMedicalReport",
+					"title": "报告主体"
+				}
+			},
+			"type": "object"
+		},
 		"medicalGetResponse": {
 			"properties": {
 				"check_info": {
@@ -15427,6 +15553,14 @@
 					"title": "体质信息集合(可以修改)",
 					"type": "array"
 				},
+				"content": {
+					"title": "报告内容（json）",
+					"type": "string"
+				},
+				"display_name": {
+					"title": "报告显示名称，eg：红外检查报告1.0",
+					"type": "string"
+				},
 				"doctor_id": {
 					"title": "医生id",
 					"type": "string"
@@ -15443,10 +15577,6 @@
 					},
 					"title": "中医脏腑经络分区温度",
 					"type": "array"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
 				},
 				"last_update_time": {
 					"title": "最后更新时间",
@@ -15519,6 +15649,14 @@
 					},
 					"title": "红外检查中医提示",
 					"type": "array"
+				},
+				"type": {
+					"title": "报告类型",
+					"type": "string"
+				},
+				"version": {
+					"title": "报告版本号，eg：哈希值",
+					"type": "string"
 				}
 			},
 			"title": "报告主体",
@@ -15820,11 +15958,6 @@
 				},
 				"endTime": {
 					"title": "创建日期-结束时间 yyyy-MM-dd HH:mm:ss",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"title": "主键",
 					"type": "string"
 				},
 				"pageNum": {
@@ -16393,11 +16526,6 @@
 			"properties": {
 				"checkId": {
 					"title": "检查id",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"title": "主键id",
 					"type": "string"
 				},
 				"message": {
@@ -19446,13 +19574,12 @@
 					"title": "创建时间",
 					"type": "string"
 				},
-				"id": {
-					"format": "int64",
-					"title": "主键id",
-					"type": "string"
-				},
 				"originParam": {
 					"title": "原始请求参数",
+					"type": "string"
+				},
+				"requestId": {
+					"title": "请求id，根据请求id更新",
 					"type": "string"
 				},
 				"requestParam": {
