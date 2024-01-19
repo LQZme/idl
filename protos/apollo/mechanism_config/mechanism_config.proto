@@ -46,7 +46,7 @@ service MechanismConfigService {
   // 获取机构配置项
   rpc GetMechanismConfig(GetMechanismConfigRequest) returns(GetMechanismConfigResponse) {
     option (google.api.http) = {
-      get: "/v1/mechanism_authorize_change"
+      get: "/v1/mechanism_config_list"
     };
   }
 
@@ -126,5 +126,5 @@ message MechanismConfigListRequest {
 }
 
 message MechanismConfigListResponse {
-  repeated string MechanismConfig = 1;
+  map<string, string> items = 1;
 }
