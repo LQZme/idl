@@ -48,14 +48,6 @@
             "in": "query",
             "required": false,
             "type": "string"
-          },
-          {
-            "name": "scope",
-            "description": "范围，1全局 2个人",
-            "in": "query",
-            "required": false,
-            "type": "string",
-            "format": "int64"
           }
         ],
         "tags": [
@@ -152,7 +144,7 @@
           },
           {
             "name": "source",
-            "description": "1配置项列表 2个人配置列表 3全局配置列表",
+            "description": "1配置项列表 2个人配置列表",
             "in": "query",
             "required": false,
             "type": "string",
@@ -238,11 +230,6 @@
             "type": "object",
             "$ref": "#/definitions/config_switchSwitchConfig"
           }
-        },
-        "scope": {
-          "type": "string",
-          "format": "int64",
-          "title": "范围，1全局 2个人"
         }
       }
     },
@@ -287,11 +274,16 @@
         },
         "switch_code": {
           "type": "string",
-          "title": "开关唯一标识"
+          "title": "配置唯一标识"
         },
         "switch_name": {
           "type": "string",
-          "title": "开关名称"
+          "title": "配置名称"
+        },
+        "switch_type": {
+          "type": "string",
+          "format": "int64",
+          "title": "类型 1开关 2text"
         },
         "status": {
           "type": "string",
@@ -306,13 +298,12 @@
           "type": "string",
           "title": "操作时间"
         },
-        "scope": {
+        "value": {
           "type": "string",
-          "format": "int64",
-          "title": "范围，1全局 2个人"
+          "title": "配置值"
         }
       },
-      "title": "开关配置表"
+      "title": "个人配置表"
     },
     "config_switchSwitchItem": {
       "type": "object",
@@ -327,7 +318,7 @@
         },
         "name": {
           "type": "string",
-          "title": "开关名称"
+          "title": "配置名称"
         },
         "enabled": {
           "type": "string",
@@ -346,9 +337,18 @@
           "type": "string",
           "format": "int64",
           "title": "是否允许用户配置，1是 -1否"
+        },
+        "switch_type": {
+          "type": "string",
+          "format": "int64",
+          "title": "类型 1开关 2text"
+        },
+        "default_value": {
+          "type": "string",
+          "title": "默认值"
         }
       },
-      "title": "开关配置项表"
+      "title": "配置项表"
     },
     "protobufAny": {
       "type": "object",

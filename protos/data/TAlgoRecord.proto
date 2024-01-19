@@ -50,8 +50,6 @@ message AlgoReceiveFinishResponse {
 
 }
 message TAlgoRecord {
-  //主键id
-  int64 id = 1;
   // 检查id
   string checkId = 2;
   // 响应参数
@@ -88,8 +86,6 @@ message CreateTAlgoRecordResponse {
 }
 
 message UpdateTAlgoRecordRequest {
-  //主键id
-  int64 id = 1;
   // 算法id
   int64 algo_id = 2;
   // 检查id
@@ -104,6 +100,8 @@ message UpdateTAlgoRecordRequest {
   string createTime = 7;
   // 更新时间
   string updateTime = 8;
+  // 请求id，根据请求id更新
+  string requestId = 9;
 }
 
 message UpdateTAlgoRecordResponse {
@@ -112,8 +110,6 @@ message UpdateTAlgoRecordResponse {
 }
 
 message QueryTAlgoRecordRequest {
-  //主键
-  int64 id = 1;
   //检查id
   string checkId = 2;
   //创建日期-开始时间 yyyy-MM-dd HH:mm:ss

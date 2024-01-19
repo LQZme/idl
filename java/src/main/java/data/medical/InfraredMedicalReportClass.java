@@ -566,6 +566,1258 @@ public final class InfraredMedicalReportClass {
 
   }
 
+  public interface GetOneRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.GetOneRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The checkId.
+     */
+    java.lang.String getCheckId();
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The bytes for checkId.
+     */
+    com.google.protobuf.ByteString
+        getCheckIdBytes();
+
+    /**
+     * <code>string type = 2;</code>
+     * @return The type.
+     */
+    java.lang.String getType();
+    /**
+     * <code>string type = 2;</code>
+     * @return The bytes for type.
+     */
+    com.google.protobuf.ByteString
+        getTypeBytes();
+  }
+  /**
+   * Protobuf type {@code data.medical.GetOneRequest}
+   */
+  public static final class GetOneRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.GetOneRequest)
+      GetOneRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetOneRequest.newBuilder() to construct.
+    private GetOneRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetOneRequest() {
+      checkId_ = "";
+      type_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetOneRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetOneRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetOneRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.InfraredMedicalReportClass.GetOneRequest.class, data.medical.InfraredMedicalReportClass.GetOneRequest.Builder.class);
+    }
+
+    public static final int CHECK_ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkId_ = "";
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The checkId.
+     */
+    @java.lang.Override
+    public java.lang.String getCheckId() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The bytes for checkId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckIdBytes() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TYPE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object type_ = "";
+    /**
+     * <code>string type = 2;</code>
+     * @return The type.
+     */
+    @java.lang.Override
+    public java.lang.String getType() {
+      java.lang.Object ref = type_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        type_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string type = 2;</code>
+     * @return The bytes for type.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTypeBytes() {
+      java.lang.Object ref = type_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        type_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, type_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, type_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.InfraredMedicalReportClass.GetOneRequest)) {
+        return super.equals(obj);
+      }
+      data.medical.InfraredMedicalReportClass.GetOneRequest other = (data.medical.InfraredMedicalReportClass.GetOneRequest) obj;
+
+      if (!getCheckId()
+          .equals(other.getCheckId())) return false;
+      if (!getType()
+          .equals(other.getType())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckId().hashCode();
+      hash = (37 * hash) + TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getType().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.InfraredMedicalReportClass.GetOneRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetOneRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetOneRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetOneRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetOneRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetOneRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetOneRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetOneRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.InfraredMedicalReportClass.GetOneRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.InfraredMedicalReportClass.GetOneRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetOneRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetOneRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.InfraredMedicalReportClass.GetOneRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.GetOneRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.GetOneRequest)
+        data.medical.InfraredMedicalReportClass.GetOneRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetOneRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetOneRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.InfraredMedicalReportClass.GetOneRequest.class, data.medical.InfraredMedicalReportClass.GetOneRequest.Builder.class);
+      }
+
+      // Construct using data.medical.InfraredMedicalReportClass.GetOneRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        checkId_ = "";
+        type_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetOneRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.GetOneRequest getDefaultInstanceForType() {
+        return data.medical.InfraredMedicalReportClass.GetOneRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.GetOneRequest build() {
+        data.medical.InfraredMedicalReportClass.GetOneRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.GetOneRequest buildPartial() {
+        data.medical.InfraredMedicalReportClass.GetOneRequest result = new data.medical.InfraredMedicalReportClass.GetOneRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(data.medical.InfraredMedicalReportClass.GetOneRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.checkId_ = checkId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.type_ = type_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.InfraredMedicalReportClass.GetOneRequest) {
+          return mergeFrom((data.medical.InfraredMedicalReportClass.GetOneRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.InfraredMedicalReportClass.GetOneRequest other) {
+        if (other == data.medical.InfraredMedicalReportClass.GetOneRequest.getDefaultInstance()) return this;
+        if (!other.getCheckId().isEmpty()) {
+          checkId_ = other.checkId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getType().isEmpty()) {
+          type_ = other.type_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                checkId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                type_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object checkId_ = "";
+      /**
+       * <code>string check_id = 1;</code>
+       * @return The checkId.
+       */
+      public java.lang.String getCheckId() {
+        java.lang.Object ref = checkId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @return The bytes for checkId.
+       */
+      public com.google.protobuf.ByteString
+          getCheckIdBytes() {
+        java.lang.Object ref = checkId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @param value The checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckId() {
+        checkId_ = getDefaultInstance().getCheckId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @param value The bytes for checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object type_ = "";
+      /**
+       * <code>string type = 2;</code>
+       * @return The type.
+       */
+      public java.lang.String getType() {
+        java.lang.Object ref = type_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          type_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string type = 2;</code>
+       * @return The bytes for type.
+       */
+      public com.google.protobuf.ByteString
+          getTypeBytes() {
+        java.lang.Object ref = type_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          type_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string type = 2;</code>
+       * @param value The type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        type_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string type = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearType() {
+        type_ = getDefaultInstance().getType();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string type = 2;</code>
+       * @param value The bytes for type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        type_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.GetOneRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.GetOneRequest)
+    private static final data.medical.InfraredMedicalReportClass.GetOneRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.InfraredMedicalReportClass.GetOneRequest();
+    }
+
+    public static data.medical.InfraredMedicalReportClass.GetOneRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetOneRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetOneRequest>() {
+      @java.lang.Override
+      public GetOneRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetOneRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetOneRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.InfraredMedicalReportClass.GetOneRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetListRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.GetListRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The checkId.
+     */
+    java.lang.String getCheckId();
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The bytes for checkId.
+     */
+    com.google.protobuf.ByteString
+        getCheckIdBytes();
+  }
+  /**
+   * Protobuf type {@code data.medical.GetListRequest}
+   */
+  public static final class GetListRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.GetListRequest)
+      GetListRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetListRequest.newBuilder() to construct.
+    private GetListRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetListRequest() {
+      checkId_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetListRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetListRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetListRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.InfraredMedicalReportClass.GetListRequest.class, data.medical.InfraredMedicalReportClass.GetListRequest.Builder.class);
+    }
+
+    public static final int CHECK_ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkId_ = "";
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The checkId.
+     */
+    @java.lang.Override
+    public java.lang.String getCheckId() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string check_id = 1;</code>
+     * @return The bytes for checkId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckIdBytes() {
+      java.lang.Object ref = checkId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, checkId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, checkId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.InfraredMedicalReportClass.GetListRequest)) {
+        return super.equals(obj);
+      }
+      data.medical.InfraredMedicalReportClass.GetListRequest other = (data.medical.InfraredMedicalReportClass.GetListRequest) obj;
+
+      if (!getCheckId()
+          .equals(other.getCheckId())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckId().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.InfraredMedicalReportClass.GetListRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetListRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetListRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetListRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetListRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetListRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetListRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetListRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.InfraredMedicalReportClass.GetListRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.InfraredMedicalReportClass.GetListRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetListRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetListRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.InfraredMedicalReportClass.GetListRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.GetListRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.GetListRequest)
+        data.medical.InfraredMedicalReportClass.GetListRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetListRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetListRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.InfraredMedicalReportClass.GetListRequest.class, data.medical.InfraredMedicalReportClass.GetListRequest.Builder.class);
+      }
+
+      // Construct using data.medical.InfraredMedicalReportClass.GetListRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        checkId_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetListRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.GetListRequest getDefaultInstanceForType() {
+        return data.medical.InfraredMedicalReportClass.GetListRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.GetListRequest build() {
+        data.medical.InfraredMedicalReportClass.GetListRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.GetListRequest buildPartial() {
+        data.medical.InfraredMedicalReportClass.GetListRequest result = new data.medical.InfraredMedicalReportClass.GetListRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(data.medical.InfraredMedicalReportClass.GetListRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.checkId_ = checkId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.InfraredMedicalReportClass.GetListRequest) {
+          return mergeFrom((data.medical.InfraredMedicalReportClass.GetListRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.InfraredMedicalReportClass.GetListRequest other) {
+        if (other == data.medical.InfraredMedicalReportClass.GetListRequest.getDefaultInstance()) return this;
+        if (!other.getCheckId().isEmpty()) {
+          checkId_ = other.checkId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                checkId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object checkId_ = "";
+      /**
+       * <code>string check_id = 1;</code>
+       * @return The checkId.
+       */
+      public java.lang.String getCheckId() {
+        java.lang.Object ref = checkId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @return The bytes for checkId.
+       */
+      public com.google.protobuf.ByteString
+          getCheckIdBytes() {
+        java.lang.Object ref = checkId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @param value The checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckId() {
+        checkId_ = getDefaultInstance().getCheckId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string check_id = 1;</code>
+       * @param value The bytes for checkId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.GetListRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.GetListRequest)
+    private static final data.medical.InfraredMedicalReportClass.GetListRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.InfraredMedicalReportClass.GetListRequest();
+    }
+
+    public static data.medical.InfraredMedicalReportClass.GetListRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetListRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetListRequest>() {
+      @java.lang.Override
+      public GetListRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetListRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetListRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.InfraredMedicalReportClass.GetListRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface GetResponseOrBuilder extends
       // @@protoc_insertion_point(interface_extends:data.medical.GetResponse)
       com.google.protobuf.MessageOrBuilder {
@@ -1972,15 +3224,3051 @@ public final class InfraredMedicalReportClass {
 
   }
 
-  public interface InfraredMedicalReportOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:data.medical.InfraredMedicalReport)
+  public interface GetOneResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.GetOneResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
+     * <pre>
+     *报告主体
+     * </pre>
+     *
+     * <code>.data.medical.InfraredMedicalReport report = 1;</code>
+     * @return Whether the report field is set.
      */
-    long getId();
+    boolean hasReport();
+    /**
+     * <pre>
+     *报告主体
+     * </pre>
+     *
+     * <code>.data.medical.InfraredMedicalReport report = 1;</code>
+     * @return The report.
+     */
+    data.medical.InfraredMedicalReportClass.InfraredMedicalReport getReport();
+    /**
+     * <pre>
+     *报告主体
+     * </pre>
+     *
+     * <code>.data.medical.InfraredMedicalReport report = 1;</code>
+     */
+    data.medical.InfraredMedicalReportClass.InfraredMedicalReportOrBuilder getReportOrBuilder();
+
+    /**
+     * <pre>
+     *检查记录
+     * </pre>
+     *
+     * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+     * @return Whether the checkRecord field is set.
+     */
+    boolean hasCheckRecord();
+    /**
+     * <pre>
+     *检查记录
+     * </pre>
+     *
+     * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+     * @return The checkRecord.
+     */
+    data.medical.InfraredCheck.CheckRecordVo getCheckRecord();
+    /**
+     * <pre>
+     *检查记录
+     * </pre>
+     *
+     * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+     */
+    data.medical.InfraredCheck.CheckRecordVoOrBuilder getCheckRecordOrBuilder();
+
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    java.util.List<data.medical.InfraredCheck.InfraredCheckResponse> 
+        getCheckInfoList();
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    data.medical.InfraredCheck.InfraredCheckResponse getCheckInfo(int index);
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    int getCheckInfoCount();
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    java.util.List<? extends data.medical.InfraredCheck.InfraredCheckResponseOrBuilder> 
+        getCheckInfoOrBuilderList();
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    data.medical.InfraredCheck.InfraredCheckResponseOrBuilder getCheckInfoOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code data.medical.GetOneResponse}
+   */
+  public static final class GetOneResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.GetOneResponse)
+      GetOneResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetOneResponse.newBuilder() to construct.
+    private GetOneResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetOneResponse() {
+      checkInfo_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetOneResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetOneResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetOneResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.InfraredMedicalReportClass.GetOneResponse.class, data.medical.InfraredMedicalReportClass.GetOneResponse.Builder.class);
+    }
+
+    public static final int REPORT_FIELD_NUMBER = 1;
+    private data.medical.InfraredMedicalReportClass.InfraredMedicalReport report_;
+    /**
+     * <pre>
+     *报告主体
+     * </pre>
+     *
+     * <code>.data.medical.InfraredMedicalReport report = 1;</code>
+     * @return Whether the report field is set.
+     */
+    @java.lang.Override
+    public boolean hasReport() {
+      return report_ != null;
+    }
+    /**
+     * <pre>
+     *报告主体
+     * </pre>
+     *
+     * <code>.data.medical.InfraredMedicalReport report = 1;</code>
+     * @return The report.
+     */
+    @java.lang.Override
+    public data.medical.InfraredMedicalReportClass.InfraredMedicalReport getReport() {
+      return report_ == null ? data.medical.InfraredMedicalReportClass.InfraredMedicalReport.getDefaultInstance() : report_;
+    }
+    /**
+     * <pre>
+     *报告主体
+     * </pre>
+     *
+     * <code>.data.medical.InfraredMedicalReport report = 1;</code>
+     */
+    @java.lang.Override
+    public data.medical.InfraredMedicalReportClass.InfraredMedicalReportOrBuilder getReportOrBuilder() {
+      return report_ == null ? data.medical.InfraredMedicalReportClass.InfraredMedicalReport.getDefaultInstance() : report_;
+    }
+
+    public static final int CHECK_RECORD_FIELD_NUMBER = 2;
+    private data.medical.InfraredCheck.CheckRecordVo checkRecord_;
+    /**
+     * <pre>
+     *检查记录
+     * </pre>
+     *
+     * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+     * @return Whether the checkRecord field is set.
+     */
+    @java.lang.Override
+    public boolean hasCheckRecord() {
+      return checkRecord_ != null;
+    }
+    /**
+     * <pre>
+     *检查记录
+     * </pre>
+     *
+     * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+     * @return The checkRecord.
+     */
+    @java.lang.Override
+    public data.medical.InfraredCheck.CheckRecordVo getCheckRecord() {
+      return checkRecord_ == null ? data.medical.InfraredCheck.CheckRecordVo.getDefaultInstance() : checkRecord_;
+    }
+    /**
+     * <pre>
+     *检查记录
+     * </pre>
+     *
+     * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+     */
+    @java.lang.Override
+    public data.medical.InfraredCheck.CheckRecordVoOrBuilder getCheckRecordOrBuilder() {
+      return checkRecord_ == null ? data.medical.InfraredCheck.CheckRecordVo.getDefaultInstance() : checkRecord_;
+    }
+
+    public static final int CHECK_INFO_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private java.util.List<data.medical.InfraredCheck.InfraredCheckResponse> checkInfo_;
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<data.medical.InfraredCheck.InfraredCheckResponse> getCheckInfoList() {
+      return checkInfo_;
+    }
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends data.medical.InfraredCheck.InfraredCheckResponseOrBuilder> 
+        getCheckInfoOrBuilderList() {
+      return checkInfo_;
+    }
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    @java.lang.Override
+    public int getCheckInfoCount() {
+      return checkInfo_.size();
+    }
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    @java.lang.Override
+    public data.medical.InfraredCheck.InfraredCheckResponse getCheckInfo(int index) {
+      return checkInfo_.get(index);
+    }
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    @java.lang.Override
+    public data.medical.InfraredCheck.InfraredCheckResponseOrBuilder getCheckInfoOrBuilder(
+        int index) {
+      return checkInfo_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (report_ != null) {
+        output.writeMessage(1, getReport());
+      }
+      if (checkRecord_ != null) {
+        output.writeMessage(2, getCheckRecord());
+      }
+      for (int i = 0; i < checkInfo_.size(); i++) {
+        output.writeMessage(3, checkInfo_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (report_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getReport());
+      }
+      if (checkRecord_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, getCheckRecord());
+      }
+      for (int i = 0; i < checkInfo_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, checkInfo_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.InfraredMedicalReportClass.GetOneResponse)) {
+        return super.equals(obj);
+      }
+      data.medical.InfraredMedicalReportClass.GetOneResponse other = (data.medical.InfraredMedicalReportClass.GetOneResponse) obj;
+
+      if (hasReport() != other.hasReport()) return false;
+      if (hasReport()) {
+        if (!getReport()
+            .equals(other.getReport())) return false;
+      }
+      if (hasCheckRecord() != other.hasCheckRecord()) return false;
+      if (hasCheckRecord()) {
+        if (!getCheckRecord()
+            .equals(other.getCheckRecord())) return false;
+      }
+      if (!getCheckInfoList()
+          .equals(other.getCheckInfoList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasReport()) {
+        hash = (37 * hash) + REPORT_FIELD_NUMBER;
+        hash = (53 * hash) + getReport().hashCode();
+      }
+      if (hasCheckRecord()) {
+        hash = (37 * hash) + CHECK_RECORD_FIELD_NUMBER;
+        hash = (53 * hash) + getCheckRecord().hashCode();
+      }
+      if (getCheckInfoCount() > 0) {
+        hash = (37 * hash) + CHECK_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getCheckInfoList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.InfraredMedicalReportClass.GetOneResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetOneResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetOneResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetOneResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetOneResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetOneResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetOneResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetOneResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.InfraredMedicalReportClass.GetOneResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.InfraredMedicalReportClass.GetOneResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetOneResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetOneResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.InfraredMedicalReportClass.GetOneResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.GetOneResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.GetOneResponse)
+        data.medical.InfraredMedicalReportClass.GetOneResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetOneResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetOneResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.InfraredMedicalReportClass.GetOneResponse.class, data.medical.InfraredMedicalReportClass.GetOneResponse.Builder.class);
+      }
+
+      // Construct using data.medical.InfraredMedicalReportClass.GetOneResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        report_ = null;
+        if (reportBuilder_ != null) {
+          reportBuilder_.dispose();
+          reportBuilder_ = null;
+        }
+        checkRecord_ = null;
+        if (checkRecordBuilder_ != null) {
+          checkRecordBuilder_.dispose();
+          checkRecordBuilder_ = null;
+        }
+        if (checkInfoBuilder_ == null) {
+          checkInfo_ = java.util.Collections.emptyList();
+        } else {
+          checkInfo_ = null;
+          checkInfoBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000004);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetOneResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.GetOneResponse getDefaultInstanceForType() {
+        return data.medical.InfraredMedicalReportClass.GetOneResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.GetOneResponse build() {
+        data.medical.InfraredMedicalReportClass.GetOneResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.GetOneResponse buildPartial() {
+        data.medical.InfraredMedicalReportClass.GetOneResponse result = new data.medical.InfraredMedicalReportClass.GetOneResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(data.medical.InfraredMedicalReportClass.GetOneResponse result) {
+        if (checkInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0)) {
+            checkInfo_ = java.util.Collections.unmodifiableList(checkInfo_);
+            bitField0_ = (bitField0_ & ~0x00000004);
+          }
+          result.checkInfo_ = checkInfo_;
+        } else {
+          result.checkInfo_ = checkInfoBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(data.medical.InfraredMedicalReportClass.GetOneResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.report_ = reportBuilder_ == null
+              ? report_
+              : reportBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.checkRecord_ = checkRecordBuilder_ == null
+              ? checkRecord_
+              : checkRecordBuilder_.build();
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.InfraredMedicalReportClass.GetOneResponse) {
+          return mergeFrom((data.medical.InfraredMedicalReportClass.GetOneResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.InfraredMedicalReportClass.GetOneResponse other) {
+        if (other == data.medical.InfraredMedicalReportClass.GetOneResponse.getDefaultInstance()) return this;
+        if (other.hasReport()) {
+          mergeReport(other.getReport());
+        }
+        if (other.hasCheckRecord()) {
+          mergeCheckRecord(other.getCheckRecord());
+        }
+        if (checkInfoBuilder_ == null) {
+          if (!other.checkInfo_.isEmpty()) {
+            if (checkInfo_.isEmpty()) {
+              checkInfo_ = other.checkInfo_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+            } else {
+              ensureCheckInfoIsMutable();
+              checkInfo_.addAll(other.checkInfo_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.checkInfo_.isEmpty()) {
+            if (checkInfoBuilder_.isEmpty()) {
+              checkInfoBuilder_.dispose();
+              checkInfoBuilder_ = null;
+              checkInfo_ = other.checkInfo_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+              checkInfoBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getCheckInfoFieldBuilder() : null;
+            } else {
+              checkInfoBuilder_.addAllMessages(other.checkInfo_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                input.readMessage(
+                    getReportFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                input.readMessage(
+                    getCheckRecordFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                data.medical.InfraredCheck.InfraredCheckResponse m =
+                    input.readMessage(
+                        data.medical.InfraredCheck.InfraredCheckResponse.parser(),
+                        extensionRegistry);
+                if (checkInfoBuilder_ == null) {
+                  ensureCheckInfoIsMutable();
+                  checkInfo_.add(m);
+                } else {
+                  checkInfoBuilder_.addMessage(m);
+                }
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private data.medical.InfraredMedicalReportClass.InfraredMedicalReport report_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.InfraredMedicalReportClass.InfraredMedicalReport, data.medical.InfraredMedicalReportClass.InfraredMedicalReport.Builder, data.medical.InfraredMedicalReportClass.InfraredMedicalReportOrBuilder> reportBuilder_;
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>.data.medical.InfraredMedicalReport report = 1;</code>
+       * @return Whether the report field is set.
+       */
+      public boolean hasReport() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>.data.medical.InfraredMedicalReport report = 1;</code>
+       * @return The report.
+       */
+      public data.medical.InfraredMedicalReportClass.InfraredMedicalReport getReport() {
+        if (reportBuilder_ == null) {
+          return report_ == null ? data.medical.InfraredMedicalReportClass.InfraredMedicalReport.getDefaultInstance() : report_;
+        } else {
+          return reportBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>.data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public Builder setReport(data.medical.InfraredMedicalReportClass.InfraredMedicalReport value) {
+        if (reportBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          report_ = value;
+        } else {
+          reportBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>.data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public Builder setReport(
+          data.medical.InfraredMedicalReportClass.InfraredMedicalReport.Builder builderForValue) {
+        if (reportBuilder_ == null) {
+          report_ = builderForValue.build();
+        } else {
+          reportBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>.data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public Builder mergeReport(data.medical.InfraredMedicalReportClass.InfraredMedicalReport value) {
+        if (reportBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            report_ != null &&
+            report_ != data.medical.InfraredMedicalReportClass.InfraredMedicalReport.getDefaultInstance()) {
+            getReportBuilder().mergeFrom(value);
+          } else {
+            report_ = value;
+          }
+        } else {
+          reportBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>.data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public Builder clearReport() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        report_ = null;
+        if (reportBuilder_ != null) {
+          reportBuilder_.dispose();
+          reportBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>.data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public data.medical.InfraredMedicalReportClass.InfraredMedicalReport.Builder getReportBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return getReportFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>.data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public data.medical.InfraredMedicalReportClass.InfraredMedicalReportOrBuilder getReportOrBuilder() {
+        if (reportBuilder_ != null) {
+          return reportBuilder_.getMessageOrBuilder();
+        } else {
+          return report_ == null ?
+              data.medical.InfraredMedicalReportClass.InfraredMedicalReport.getDefaultInstance() : report_;
+        }
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>.data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.InfraredMedicalReportClass.InfraredMedicalReport, data.medical.InfraredMedicalReportClass.InfraredMedicalReport.Builder, data.medical.InfraredMedicalReportClass.InfraredMedicalReportOrBuilder> 
+          getReportFieldBuilder() {
+        if (reportBuilder_ == null) {
+          reportBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              data.medical.InfraredMedicalReportClass.InfraredMedicalReport, data.medical.InfraredMedicalReportClass.InfraredMedicalReport.Builder, data.medical.InfraredMedicalReportClass.InfraredMedicalReportOrBuilder>(
+                  getReport(),
+                  getParentForChildren(),
+                  isClean());
+          report_ = null;
+        }
+        return reportBuilder_;
+      }
+
+      private data.medical.InfraredCheck.CheckRecordVo checkRecord_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.InfraredCheck.CheckRecordVo, data.medical.InfraredCheck.CheckRecordVo.Builder, data.medical.InfraredCheck.CheckRecordVoOrBuilder> checkRecordBuilder_;
+      /**
+       * <pre>
+       *检查记录
+       * </pre>
+       *
+       * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+       * @return Whether the checkRecord field is set.
+       */
+      public boolean hasCheckRecord() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       *检查记录
+       * </pre>
+       *
+       * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+       * @return The checkRecord.
+       */
+      public data.medical.InfraredCheck.CheckRecordVo getCheckRecord() {
+        if (checkRecordBuilder_ == null) {
+          return checkRecord_ == null ? data.medical.InfraredCheck.CheckRecordVo.getDefaultInstance() : checkRecord_;
+        } else {
+          return checkRecordBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       *检查记录
+       * </pre>
+       *
+       * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+       */
+      public Builder setCheckRecord(data.medical.InfraredCheck.CheckRecordVo value) {
+        if (checkRecordBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          checkRecord_ = value;
+        } else {
+          checkRecordBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查记录
+       * </pre>
+       *
+       * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+       */
+      public Builder setCheckRecord(
+          data.medical.InfraredCheck.CheckRecordVo.Builder builderForValue) {
+        if (checkRecordBuilder_ == null) {
+          checkRecord_ = builderForValue.build();
+        } else {
+          checkRecordBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查记录
+       * </pre>
+       *
+       * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+       */
+      public Builder mergeCheckRecord(data.medical.InfraredCheck.CheckRecordVo value) {
+        if (checkRecordBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0) &&
+            checkRecord_ != null &&
+            checkRecord_ != data.medical.InfraredCheck.CheckRecordVo.getDefaultInstance()) {
+            getCheckRecordBuilder().mergeFrom(value);
+          } else {
+            checkRecord_ = value;
+          }
+        } else {
+          checkRecordBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查记录
+       * </pre>
+       *
+       * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+       */
+      public Builder clearCheckRecord() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        checkRecord_ = null;
+        if (checkRecordBuilder_ != null) {
+          checkRecordBuilder_.dispose();
+          checkRecordBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查记录
+       * </pre>
+       *
+       * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+       */
+      public data.medical.InfraredCheck.CheckRecordVo.Builder getCheckRecordBuilder() {
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return getCheckRecordFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       *检查记录
+       * </pre>
+       *
+       * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+       */
+      public data.medical.InfraredCheck.CheckRecordVoOrBuilder getCheckRecordOrBuilder() {
+        if (checkRecordBuilder_ != null) {
+          return checkRecordBuilder_.getMessageOrBuilder();
+        } else {
+          return checkRecord_ == null ?
+              data.medical.InfraredCheck.CheckRecordVo.getDefaultInstance() : checkRecord_;
+        }
+      }
+      /**
+       * <pre>
+       *检查记录
+       * </pre>
+       *
+       * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.InfraredCheck.CheckRecordVo, data.medical.InfraredCheck.CheckRecordVo.Builder, data.medical.InfraredCheck.CheckRecordVoOrBuilder> 
+          getCheckRecordFieldBuilder() {
+        if (checkRecordBuilder_ == null) {
+          checkRecordBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              data.medical.InfraredCheck.CheckRecordVo, data.medical.InfraredCheck.CheckRecordVo.Builder, data.medical.InfraredCheck.CheckRecordVoOrBuilder>(
+                  getCheckRecord(),
+                  getParentForChildren(),
+                  isClean());
+          checkRecord_ = null;
+        }
+        return checkRecordBuilder_;
+      }
+
+      private java.util.List<data.medical.InfraredCheck.InfraredCheckResponse> checkInfo_ =
+        java.util.Collections.emptyList();
+      private void ensureCheckInfoIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          checkInfo_ = new java.util.ArrayList<data.medical.InfraredCheck.InfraredCheckResponse>(checkInfo_);
+          bitField0_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.InfraredCheck.InfraredCheckResponse, data.medical.InfraredCheck.InfraredCheckResponse.Builder, data.medical.InfraredCheck.InfraredCheckResponseOrBuilder> checkInfoBuilder_;
+
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public java.util.List<data.medical.InfraredCheck.InfraredCheckResponse> getCheckInfoList() {
+        if (checkInfoBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(checkInfo_);
+        } else {
+          return checkInfoBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public int getCheckInfoCount() {
+        if (checkInfoBuilder_ == null) {
+          return checkInfo_.size();
+        } else {
+          return checkInfoBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public data.medical.InfraredCheck.InfraredCheckResponse getCheckInfo(int index) {
+        if (checkInfoBuilder_ == null) {
+          return checkInfo_.get(index);
+        } else {
+          return checkInfoBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public Builder setCheckInfo(
+          int index, data.medical.InfraredCheck.InfraredCheckResponse value) {
+        if (checkInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCheckInfoIsMutable();
+          checkInfo_.set(index, value);
+          onChanged();
+        } else {
+          checkInfoBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public Builder setCheckInfo(
+          int index, data.medical.InfraredCheck.InfraredCheckResponse.Builder builderForValue) {
+        if (checkInfoBuilder_ == null) {
+          ensureCheckInfoIsMutable();
+          checkInfo_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          checkInfoBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public Builder addCheckInfo(data.medical.InfraredCheck.InfraredCheckResponse value) {
+        if (checkInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCheckInfoIsMutable();
+          checkInfo_.add(value);
+          onChanged();
+        } else {
+          checkInfoBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public Builder addCheckInfo(
+          int index, data.medical.InfraredCheck.InfraredCheckResponse value) {
+        if (checkInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCheckInfoIsMutable();
+          checkInfo_.add(index, value);
+          onChanged();
+        } else {
+          checkInfoBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public Builder addCheckInfo(
+          data.medical.InfraredCheck.InfraredCheckResponse.Builder builderForValue) {
+        if (checkInfoBuilder_ == null) {
+          ensureCheckInfoIsMutable();
+          checkInfo_.add(builderForValue.build());
+          onChanged();
+        } else {
+          checkInfoBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public Builder addCheckInfo(
+          int index, data.medical.InfraredCheck.InfraredCheckResponse.Builder builderForValue) {
+        if (checkInfoBuilder_ == null) {
+          ensureCheckInfoIsMutable();
+          checkInfo_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          checkInfoBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public Builder addAllCheckInfo(
+          java.lang.Iterable<? extends data.medical.InfraredCheck.InfraredCheckResponse> values) {
+        if (checkInfoBuilder_ == null) {
+          ensureCheckInfoIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, checkInfo_);
+          onChanged();
+        } else {
+          checkInfoBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public Builder clearCheckInfo() {
+        if (checkInfoBuilder_ == null) {
+          checkInfo_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          checkInfoBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public Builder removeCheckInfo(int index) {
+        if (checkInfoBuilder_ == null) {
+          ensureCheckInfoIsMutable();
+          checkInfo_.remove(index);
+          onChanged();
+        } else {
+          checkInfoBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public data.medical.InfraredCheck.InfraredCheckResponse.Builder getCheckInfoBuilder(
+          int index) {
+        return getCheckInfoFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public data.medical.InfraredCheck.InfraredCheckResponseOrBuilder getCheckInfoOrBuilder(
+          int index) {
+        if (checkInfoBuilder_ == null) {
+          return checkInfo_.get(index);  } else {
+          return checkInfoBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public java.util.List<? extends data.medical.InfraredCheck.InfraredCheckResponseOrBuilder> 
+           getCheckInfoOrBuilderList() {
+        if (checkInfoBuilder_ != null) {
+          return checkInfoBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(checkInfo_);
+        }
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public data.medical.InfraredCheck.InfraredCheckResponse.Builder addCheckInfoBuilder() {
+        return getCheckInfoFieldBuilder().addBuilder(
+            data.medical.InfraredCheck.InfraredCheckResponse.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public data.medical.InfraredCheck.InfraredCheckResponse.Builder addCheckInfoBuilder(
+          int index) {
+        return getCheckInfoFieldBuilder().addBuilder(
+            index, data.medical.InfraredCheck.InfraredCheckResponse.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public java.util.List<data.medical.InfraredCheck.InfraredCheckResponse.Builder> 
+           getCheckInfoBuilderList() {
+        return getCheckInfoFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.InfraredCheck.InfraredCheckResponse, data.medical.InfraredCheck.InfraredCheckResponse.Builder, data.medical.InfraredCheck.InfraredCheckResponseOrBuilder> 
+          getCheckInfoFieldBuilder() {
+        if (checkInfoBuilder_ == null) {
+          checkInfoBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              data.medical.InfraredCheck.InfraredCheckResponse, data.medical.InfraredCheck.InfraredCheckResponse.Builder, data.medical.InfraredCheck.InfraredCheckResponseOrBuilder>(
+                  checkInfo_,
+                  ((bitField0_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          checkInfo_ = null;
+        }
+        return checkInfoBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.GetOneResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.GetOneResponse)
+    private static final data.medical.InfraredMedicalReportClass.GetOneResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.InfraredMedicalReportClass.GetOneResponse();
+    }
+
+    public static data.medical.InfraredMedicalReportClass.GetOneResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetOneResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetOneResponse>() {
+      @java.lang.Override
+      public GetOneResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetOneResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetOneResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.InfraredMedicalReportClass.GetOneResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetListResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.GetListResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *报告主体
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+     */
+    java.util.List<data.medical.InfraredMedicalReportClass.InfraredMedicalReport> 
+        getReportList();
+    /**
+     * <pre>
+     *报告主体
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+     */
+    data.medical.InfraredMedicalReportClass.InfraredMedicalReport getReport(int index);
+    /**
+     * <pre>
+     *报告主体
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+     */
+    int getReportCount();
+    /**
+     * <pre>
+     *报告主体
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+     */
+    java.util.List<? extends data.medical.InfraredMedicalReportClass.InfraredMedicalReportOrBuilder> 
+        getReportOrBuilderList();
+    /**
+     * <pre>
+     *报告主体
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+     */
+    data.medical.InfraredMedicalReportClass.InfraredMedicalReportOrBuilder getReportOrBuilder(
+        int index);
+
+    /**
+     * <pre>
+     *检查记录
+     * </pre>
+     *
+     * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+     * @return Whether the checkRecord field is set.
+     */
+    boolean hasCheckRecord();
+    /**
+     * <pre>
+     *检查记录
+     * </pre>
+     *
+     * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+     * @return The checkRecord.
+     */
+    data.medical.InfraredCheck.CheckRecordVo getCheckRecord();
+    /**
+     * <pre>
+     *检查记录
+     * </pre>
+     *
+     * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+     */
+    data.medical.InfraredCheck.CheckRecordVoOrBuilder getCheckRecordOrBuilder();
+
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    java.util.List<data.medical.InfraredCheck.InfraredCheckResponse> 
+        getCheckInfoList();
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    data.medical.InfraredCheck.InfraredCheckResponse getCheckInfo(int index);
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    int getCheckInfoCount();
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    java.util.List<? extends data.medical.InfraredCheck.InfraredCheckResponseOrBuilder> 
+        getCheckInfoOrBuilderList();
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    data.medical.InfraredCheck.InfraredCheckResponseOrBuilder getCheckInfoOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code data.medical.GetListResponse}
+   */
+  public static final class GetListResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.GetListResponse)
+      GetListResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetListResponse.newBuilder() to construct.
+    private GetListResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetListResponse() {
+      report_ = java.util.Collections.emptyList();
+      checkInfo_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetListResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetListResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetListResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.InfraredMedicalReportClass.GetListResponse.class, data.medical.InfraredMedicalReportClass.GetListResponse.Builder.class);
+    }
+
+    public static final int REPORT_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<data.medical.InfraredMedicalReportClass.InfraredMedicalReport> report_;
+    /**
+     * <pre>
+     *报告主体
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<data.medical.InfraredMedicalReportClass.InfraredMedicalReport> getReportList() {
+      return report_;
+    }
+    /**
+     * <pre>
+     *报告主体
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends data.medical.InfraredMedicalReportClass.InfraredMedicalReportOrBuilder> 
+        getReportOrBuilderList() {
+      return report_;
+    }
+    /**
+     * <pre>
+     *报告主体
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+     */
+    @java.lang.Override
+    public int getReportCount() {
+      return report_.size();
+    }
+    /**
+     * <pre>
+     *报告主体
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+     */
+    @java.lang.Override
+    public data.medical.InfraredMedicalReportClass.InfraredMedicalReport getReport(int index) {
+      return report_.get(index);
+    }
+    /**
+     * <pre>
+     *报告主体
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+     */
+    @java.lang.Override
+    public data.medical.InfraredMedicalReportClass.InfraredMedicalReportOrBuilder getReportOrBuilder(
+        int index) {
+      return report_.get(index);
+    }
+
+    public static final int CHECK_RECORD_FIELD_NUMBER = 2;
+    private data.medical.InfraredCheck.CheckRecordVo checkRecord_;
+    /**
+     * <pre>
+     *检查记录
+     * </pre>
+     *
+     * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+     * @return Whether the checkRecord field is set.
+     */
+    @java.lang.Override
+    public boolean hasCheckRecord() {
+      return checkRecord_ != null;
+    }
+    /**
+     * <pre>
+     *检查记录
+     * </pre>
+     *
+     * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+     * @return The checkRecord.
+     */
+    @java.lang.Override
+    public data.medical.InfraredCheck.CheckRecordVo getCheckRecord() {
+      return checkRecord_ == null ? data.medical.InfraredCheck.CheckRecordVo.getDefaultInstance() : checkRecord_;
+    }
+    /**
+     * <pre>
+     *检查记录
+     * </pre>
+     *
+     * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+     */
+    @java.lang.Override
+    public data.medical.InfraredCheck.CheckRecordVoOrBuilder getCheckRecordOrBuilder() {
+      return checkRecord_ == null ? data.medical.InfraredCheck.CheckRecordVo.getDefaultInstance() : checkRecord_;
+    }
+
+    public static final int CHECK_INFO_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private java.util.List<data.medical.InfraredCheck.InfraredCheckResponse> checkInfo_;
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<data.medical.InfraredCheck.InfraredCheckResponse> getCheckInfoList() {
+      return checkInfo_;
+    }
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends data.medical.InfraredCheck.InfraredCheckResponseOrBuilder> 
+        getCheckInfoOrBuilderList() {
+      return checkInfo_;
+    }
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    @java.lang.Override
+    public int getCheckInfoCount() {
+      return checkInfo_.size();
+    }
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    @java.lang.Override
+    public data.medical.InfraredCheck.InfraredCheckResponse getCheckInfo(int index) {
+      return checkInfo_.get(index);
+    }
+    /**
+     * <pre>
+     *检查信息
+     * </pre>
+     *
+     * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+     */
+    @java.lang.Override
+    public data.medical.InfraredCheck.InfraredCheckResponseOrBuilder getCheckInfoOrBuilder(
+        int index) {
+      return checkInfo_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < report_.size(); i++) {
+        output.writeMessage(1, report_.get(i));
+      }
+      if (checkRecord_ != null) {
+        output.writeMessage(2, getCheckRecord());
+      }
+      for (int i = 0; i < checkInfo_.size(); i++) {
+        output.writeMessage(3, checkInfo_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < report_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, report_.get(i));
+      }
+      if (checkRecord_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, getCheckRecord());
+      }
+      for (int i = 0; i < checkInfo_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, checkInfo_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.InfraredMedicalReportClass.GetListResponse)) {
+        return super.equals(obj);
+      }
+      data.medical.InfraredMedicalReportClass.GetListResponse other = (data.medical.InfraredMedicalReportClass.GetListResponse) obj;
+
+      if (!getReportList()
+          .equals(other.getReportList())) return false;
+      if (hasCheckRecord() != other.hasCheckRecord()) return false;
+      if (hasCheckRecord()) {
+        if (!getCheckRecord()
+            .equals(other.getCheckRecord())) return false;
+      }
+      if (!getCheckInfoList()
+          .equals(other.getCheckInfoList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getReportCount() > 0) {
+        hash = (37 * hash) + REPORT_FIELD_NUMBER;
+        hash = (53 * hash) + getReportList().hashCode();
+      }
+      if (hasCheckRecord()) {
+        hash = (37 * hash) + CHECK_RECORD_FIELD_NUMBER;
+        hash = (53 * hash) + getCheckRecord().hashCode();
+      }
+      if (getCheckInfoCount() > 0) {
+        hash = (37 * hash) + CHECK_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getCheckInfoList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.InfraredMedicalReportClass.GetListResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetListResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetListResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetListResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetListResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetListResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetListResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetListResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.InfraredMedicalReportClass.GetListResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.InfraredMedicalReportClass.GetListResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetListResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.InfraredMedicalReportClass.GetListResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.InfraredMedicalReportClass.GetListResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.GetListResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.GetListResponse)
+        data.medical.InfraredMedicalReportClass.GetListResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetListResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetListResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.InfraredMedicalReportClass.GetListResponse.class, data.medical.InfraredMedicalReportClass.GetListResponse.Builder.class);
+      }
+
+      // Construct using data.medical.InfraredMedicalReportClass.GetListResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (reportBuilder_ == null) {
+          report_ = java.util.Collections.emptyList();
+        } else {
+          report_ = null;
+          reportBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        checkRecord_ = null;
+        if (checkRecordBuilder_ != null) {
+          checkRecordBuilder_.dispose();
+          checkRecordBuilder_ = null;
+        }
+        if (checkInfoBuilder_ == null) {
+          checkInfo_ = java.util.Collections.emptyList();
+        } else {
+          checkInfo_ = null;
+          checkInfoBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000004);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_GetListResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.GetListResponse getDefaultInstanceForType() {
+        return data.medical.InfraredMedicalReportClass.GetListResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.GetListResponse build() {
+        data.medical.InfraredMedicalReportClass.GetListResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.GetListResponse buildPartial() {
+        data.medical.InfraredMedicalReportClass.GetListResponse result = new data.medical.InfraredMedicalReportClass.GetListResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(data.medical.InfraredMedicalReportClass.GetListResponse result) {
+        if (reportBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            report_ = java.util.Collections.unmodifiableList(report_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.report_ = report_;
+        } else {
+          result.report_ = reportBuilder_.build();
+        }
+        if (checkInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0)) {
+            checkInfo_ = java.util.Collections.unmodifiableList(checkInfo_);
+            bitField0_ = (bitField0_ & ~0x00000004);
+          }
+          result.checkInfo_ = checkInfo_;
+        } else {
+          result.checkInfo_ = checkInfoBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(data.medical.InfraredMedicalReportClass.GetListResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.checkRecord_ = checkRecordBuilder_ == null
+              ? checkRecord_
+              : checkRecordBuilder_.build();
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.InfraredMedicalReportClass.GetListResponse) {
+          return mergeFrom((data.medical.InfraredMedicalReportClass.GetListResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.InfraredMedicalReportClass.GetListResponse other) {
+        if (other == data.medical.InfraredMedicalReportClass.GetListResponse.getDefaultInstance()) return this;
+        if (reportBuilder_ == null) {
+          if (!other.report_.isEmpty()) {
+            if (report_.isEmpty()) {
+              report_ = other.report_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureReportIsMutable();
+              report_.addAll(other.report_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.report_.isEmpty()) {
+            if (reportBuilder_.isEmpty()) {
+              reportBuilder_.dispose();
+              reportBuilder_ = null;
+              report_ = other.report_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              reportBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getReportFieldBuilder() : null;
+            } else {
+              reportBuilder_.addAllMessages(other.report_);
+            }
+          }
+        }
+        if (other.hasCheckRecord()) {
+          mergeCheckRecord(other.getCheckRecord());
+        }
+        if (checkInfoBuilder_ == null) {
+          if (!other.checkInfo_.isEmpty()) {
+            if (checkInfo_.isEmpty()) {
+              checkInfo_ = other.checkInfo_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+            } else {
+              ensureCheckInfoIsMutable();
+              checkInfo_.addAll(other.checkInfo_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.checkInfo_.isEmpty()) {
+            if (checkInfoBuilder_.isEmpty()) {
+              checkInfoBuilder_.dispose();
+              checkInfoBuilder_ = null;
+              checkInfo_ = other.checkInfo_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+              checkInfoBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getCheckInfoFieldBuilder() : null;
+            } else {
+              checkInfoBuilder_.addAllMessages(other.checkInfo_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                data.medical.InfraredMedicalReportClass.InfraredMedicalReport m =
+                    input.readMessage(
+                        data.medical.InfraredMedicalReportClass.InfraredMedicalReport.parser(),
+                        extensionRegistry);
+                if (reportBuilder_ == null) {
+                  ensureReportIsMutable();
+                  report_.add(m);
+                } else {
+                  reportBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              case 18: {
+                input.readMessage(
+                    getCheckRecordFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                data.medical.InfraredCheck.InfraredCheckResponse m =
+                    input.readMessage(
+                        data.medical.InfraredCheck.InfraredCheckResponse.parser(),
+                        extensionRegistry);
+                if (checkInfoBuilder_ == null) {
+                  ensureCheckInfoIsMutable();
+                  checkInfo_.add(m);
+                } else {
+                  checkInfoBuilder_.addMessage(m);
+                }
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<data.medical.InfraredMedicalReportClass.InfraredMedicalReport> report_ =
+        java.util.Collections.emptyList();
+      private void ensureReportIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          report_ = new java.util.ArrayList<data.medical.InfraredMedicalReportClass.InfraredMedicalReport>(report_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.InfraredMedicalReportClass.InfraredMedicalReport, data.medical.InfraredMedicalReportClass.InfraredMedicalReport.Builder, data.medical.InfraredMedicalReportClass.InfraredMedicalReportOrBuilder> reportBuilder_;
+
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public java.util.List<data.medical.InfraredMedicalReportClass.InfraredMedicalReport> getReportList() {
+        if (reportBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(report_);
+        } else {
+          return reportBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public int getReportCount() {
+        if (reportBuilder_ == null) {
+          return report_.size();
+        } else {
+          return reportBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public data.medical.InfraredMedicalReportClass.InfraredMedicalReport getReport(int index) {
+        if (reportBuilder_ == null) {
+          return report_.get(index);
+        } else {
+          return reportBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public Builder setReport(
+          int index, data.medical.InfraredMedicalReportClass.InfraredMedicalReport value) {
+        if (reportBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureReportIsMutable();
+          report_.set(index, value);
+          onChanged();
+        } else {
+          reportBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public Builder setReport(
+          int index, data.medical.InfraredMedicalReportClass.InfraredMedicalReport.Builder builderForValue) {
+        if (reportBuilder_ == null) {
+          ensureReportIsMutable();
+          report_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          reportBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public Builder addReport(data.medical.InfraredMedicalReportClass.InfraredMedicalReport value) {
+        if (reportBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureReportIsMutable();
+          report_.add(value);
+          onChanged();
+        } else {
+          reportBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public Builder addReport(
+          int index, data.medical.InfraredMedicalReportClass.InfraredMedicalReport value) {
+        if (reportBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureReportIsMutable();
+          report_.add(index, value);
+          onChanged();
+        } else {
+          reportBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public Builder addReport(
+          data.medical.InfraredMedicalReportClass.InfraredMedicalReport.Builder builderForValue) {
+        if (reportBuilder_ == null) {
+          ensureReportIsMutable();
+          report_.add(builderForValue.build());
+          onChanged();
+        } else {
+          reportBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public Builder addReport(
+          int index, data.medical.InfraredMedicalReportClass.InfraredMedicalReport.Builder builderForValue) {
+        if (reportBuilder_ == null) {
+          ensureReportIsMutable();
+          report_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          reportBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public Builder addAllReport(
+          java.lang.Iterable<? extends data.medical.InfraredMedicalReportClass.InfraredMedicalReport> values) {
+        if (reportBuilder_ == null) {
+          ensureReportIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, report_);
+          onChanged();
+        } else {
+          reportBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public Builder clearReport() {
+        if (reportBuilder_ == null) {
+          report_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          reportBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public Builder removeReport(int index) {
+        if (reportBuilder_ == null) {
+          ensureReportIsMutable();
+          report_.remove(index);
+          onChanged();
+        } else {
+          reportBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public data.medical.InfraredMedicalReportClass.InfraredMedicalReport.Builder getReportBuilder(
+          int index) {
+        return getReportFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public data.medical.InfraredMedicalReportClass.InfraredMedicalReportOrBuilder getReportOrBuilder(
+          int index) {
+        if (reportBuilder_ == null) {
+          return report_.get(index);  } else {
+          return reportBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public java.util.List<? extends data.medical.InfraredMedicalReportClass.InfraredMedicalReportOrBuilder> 
+           getReportOrBuilderList() {
+        if (reportBuilder_ != null) {
+          return reportBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(report_);
+        }
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public data.medical.InfraredMedicalReportClass.InfraredMedicalReport.Builder addReportBuilder() {
+        return getReportFieldBuilder().addBuilder(
+            data.medical.InfraredMedicalReportClass.InfraredMedicalReport.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public data.medical.InfraredMedicalReportClass.InfraredMedicalReport.Builder addReportBuilder(
+          int index) {
+        return getReportFieldBuilder().addBuilder(
+            index, data.medical.InfraredMedicalReportClass.InfraredMedicalReport.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *报告主体
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredMedicalReport report = 1;</code>
+       */
+      public java.util.List<data.medical.InfraredMedicalReportClass.InfraredMedicalReport.Builder> 
+           getReportBuilderList() {
+        return getReportFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.InfraredMedicalReportClass.InfraredMedicalReport, data.medical.InfraredMedicalReportClass.InfraredMedicalReport.Builder, data.medical.InfraredMedicalReportClass.InfraredMedicalReportOrBuilder> 
+          getReportFieldBuilder() {
+        if (reportBuilder_ == null) {
+          reportBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              data.medical.InfraredMedicalReportClass.InfraredMedicalReport, data.medical.InfraredMedicalReportClass.InfraredMedicalReport.Builder, data.medical.InfraredMedicalReportClass.InfraredMedicalReportOrBuilder>(
+                  report_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          report_ = null;
+        }
+        return reportBuilder_;
+      }
+
+      private data.medical.InfraredCheck.CheckRecordVo checkRecord_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.InfraredCheck.CheckRecordVo, data.medical.InfraredCheck.CheckRecordVo.Builder, data.medical.InfraredCheck.CheckRecordVoOrBuilder> checkRecordBuilder_;
+      /**
+       * <pre>
+       *检查记录
+       * </pre>
+       *
+       * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+       * @return Whether the checkRecord field is set.
+       */
+      public boolean hasCheckRecord() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       *检查记录
+       * </pre>
+       *
+       * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+       * @return The checkRecord.
+       */
+      public data.medical.InfraredCheck.CheckRecordVo getCheckRecord() {
+        if (checkRecordBuilder_ == null) {
+          return checkRecord_ == null ? data.medical.InfraredCheck.CheckRecordVo.getDefaultInstance() : checkRecord_;
+        } else {
+          return checkRecordBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       *检查记录
+       * </pre>
+       *
+       * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+       */
+      public Builder setCheckRecord(data.medical.InfraredCheck.CheckRecordVo value) {
+        if (checkRecordBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          checkRecord_ = value;
+        } else {
+          checkRecordBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查记录
+       * </pre>
+       *
+       * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+       */
+      public Builder setCheckRecord(
+          data.medical.InfraredCheck.CheckRecordVo.Builder builderForValue) {
+        if (checkRecordBuilder_ == null) {
+          checkRecord_ = builderForValue.build();
+        } else {
+          checkRecordBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查记录
+       * </pre>
+       *
+       * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+       */
+      public Builder mergeCheckRecord(data.medical.InfraredCheck.CheckRecordVo value) {
+        if (checkRecordBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0) &&
+            checkRecord_ != null &&
+            checkRecord_ != data.medical.InfraredCheck.CheckRecordVo.getDefaultInstance()) {
+            getCheckRecordBuilder().mergeFrom(value);
+          } else {
+            checkRecord_ = value;
+          }
+        } else {
+          checkRecordBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查记录
+       * </pre>
+       *
+       * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+       */
+      public Builder clearCheckRecord() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        checkRecord_ = null;
+        if (checkRecordBuilder_ != null) {
+          checkRecordBuilder_.dispose();
+          checkRecordBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查记录
+       * </pre>
+       *
+       * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+       */
+      public data.medical.InfraredCheck.CheckRecordVo.Builder getCheckRecordBuilder() {
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return getCheckRecordFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       *检查记录
+       * </pre>
+       *
+       * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+       */
+      public data.medical.InfraredCheck.CheckRecordVoOrBuilder getCheckRecordOrBuilder() {
+        if (checkRecordBuilder_ != null) {
+          return checkRecordBuilder_.getMessageOrBuilder();
+        } else {
+          return checkRecord_ == null ?
+              data.medical.InfraredCheck.CheckRecordVo.getDefaultInstance() : checkRecord_;
+        }
+      }
+      /**
+       * <pre>
+       *检查记录
+       * </pre>
+       *
+       * <code>.data.medical.CheckRecordVo check_record = 2;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.InfraredCheck.CheckRecordVo, data.medical.InfraredCheck.CheckRecordVo.Builder, data.medical.InfraredCheck.CheckRecordVoOrBuilder> 
+          getCheckRecordFieldBuilder() {
+        if (checkRecordBuilder_ == null) {
+          checkRecordBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              data.medical.InfraredCheck.CheckRecordVo, data.medical.InfraredCheck.CheckRecordVo.Builder, data.medical.InfraredCheck.CheckRecordVoOrBuilder>(
+                  getCheckRecord(),
+                  getParentForChildren(),
+                  isClean());
+          checkRecord_ = null;
+        }
+        return checkRecordBuilder_;
+      }
+
+      private java.util.List<data.medical.InfraredCheck.InfraredCheckResponse> checkInfo_ =
+        java.util.Collections.emptyList();
+      private void ensureCheckInfoIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          checkInfo_ = new java.util.ArrayList<data.medical.InfraredCheck.InfraredCheckResponse>(checkInfo_);
+          bitField0_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.InfraredCheck.InfraredCheckResponse, data.medical.InfraredCheck.InfraredCheckResponse.Builder, data.medical.InfraredCheck.InfraredCheckResponseOrBuilder> checkInfoBuilder_;
+
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public java.util.List<data.medical.InfraredCheck.InfraredCheckResponse> getCheckInfoList() {
+        if (checkInfoBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(checkInfo_);
+        } else {
+          return checkInfoBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public int getCheckInfoCount() {
+        if (checkInfoBuilder_ == null) {
+          return checkInfo_.size();
+        } else {
+          return checkInfoBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public data.medical.InfraredCheck.InfraredCheckResponse getCheckInfo(int index) {
+        if (checkInfoBuilder_ == null) {
+          return checkInfo_.get(index);
+        } else {
+          return checkInfoBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public Builder setCheckInfo(
+          int index, data.medical.InfraredCheck.InfraredCheckResponse value) {
+        if (checkInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCheckInfoIsMutable();
+          checkInfo_.set(index, value);
+          onChanged();
+        } else {
+          checkInfoBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public Builder setCheckInfo(
+          int index, data.medical.InfraredCheck.InfraredCheckResponse.Builder builderForValue) {
+        if (checkInfoBuilder_ == null) {
+          ensureCheckInfoIsMutable();
+          checkInfo_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          checkInfoBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public Builder addCheckInfo(data.medical.InfraredCheck.InfraredCheckResponse value) {
+        if (checkInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCheckInfoIsMutable();
+          checkInfo_.add(value);
+          onChanged();
+        } else {
+          checkInfoBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public Builder addCheckInfo(
+          int index, data.medical.InfraredCheck.InfraredCheckResponse value) {
+        if (checkInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCheckInfoIsMutable();
+          checkInfo_.add(index, value);
+          onChanged();
+        } else {
+          checkInfoBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public Builder addCheckInfo(
+          data.medical.InfraredCheck.InfraredCheckResponse.Builder builderForValue) {
+        if (checkInfoBuilder_ == null) {
+          ensureCheckInfoIsMutable();
+          checkInfo_.add(builderForValue.build());
+          onChanged();
+        } else {
+          checkInfoBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public Builder addCheckInfo(
+          int index, data.medical.InfraredCheck.InfraredCheckResponse.Builder builderForValue) {
+        if (checkInfoBuilder_ == null) {
+          ensureCheckInfoIsMutable();
+          checkInfo_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          checkInfoBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public Builder addAllCheckInfo(
+          java.lang.Iterable<? extends data.medical.InfraredCheck.InfraredCheckResponse> values) {
+        if (checkInfoBuilder_ == null) {
+          ensureCheckInfoIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, checkInfo_);
+          onChanged();
+        } else {
+          checkInfoBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public Builder clearCheckInfo() {
+        if (checkInfoBuilder_ == null) {
+          checkInfo_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          checkInfoBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public Builder removeCheckInfo(int index) {
+        if (checkInfoBuilder_ == null) {
+          ensureCheckInfoIsMutable();
+          checkInfo_.remove(index);
+          onChanged();
+        } else {
+          checkInfoBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public data.medical.InfraredCheck.InfraredCheckResponse.Builder getCheckInfoBuilder(
+          int index) {
+        return getCheckInfoFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public data.medical.InfraredCheck.InfraredCheckResponseOrBuilder getCheckInfoOrBuilder(
+          int index) {
+        if (checkInfoBuilder_ == null) {
+          return checkInfo_.get(index);  } else {
+          return checkInfoBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public java.util.List<? extends data.medical.InfraredCheck.InfraredCheckResponseOrBuilder> 
+           getCheckInfoOrBuilderList() {
+        if (checkInfoBuilder_ != null) {
+          return checkInfoBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(checkInfo_);
+        }
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public data.medical.InfraredCheck.InfraredCheckResponse.Builder addCheckInfoBuilder() {
+        return getCheckInfoFieldBuilder().addBuilder(
+            data.medical.InfraredCheck.InfraredCheckResponse.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public data.medical.InfraredCheck.InfraredCheckResponse.Builder addCheckInfoBuilder(
+          int index) {
+        return getCheckInfoFieldBuilder().addBuilder(
+            index, data.medical.InfraredCheck.InfraredCheckResponse.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *检查信息
+       * </pre>
+       *
+       * <code>repeated .data.medical.InfraredCheckResponse check_info = 3;</code>
+       */
+      public java.util.List<data.medical.InfraredCheck.InfraredCheckResponse.Builder> 
+           getCheckInfoBuilderList() {
+        return getCheckInfoFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.InfraredCheck.InfraredCheckResponse, data.medical.InfraredCheck.InfraredCheckResponse.Builder, data.medical.InfraredCheck.InfraredCheckResponseOrBuilder> 
+          getCheckInfoFieldBuilder() {
+        if (checkInfoBuilder_ == null) {
+          checkInfoBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              data.medical.InfraredCheck.InfraredCheckResponse, data.medical.InfraredCheck.InfraredCheckResponse.Builder, data.medical.InfraredCheck.InfraredCheckResponseOrBuilder>(
+                  checkInfo_,
+                  ((bitField0_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          checkInfo_ = null;
+        }
+        return checkInfoBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.GetListResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.GetListResponse)
+    private static final data.medical.InfraredMedicalReportClass.GetListResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.InfraredMedicalReportClass.GetListResponse();
+    }
+
+    public static data.medical.InfraredMedicalReportClass.GetListResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetListResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetListResponse>() {
+      @java.lang.Override
+      public GetListResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetListResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetListResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.InfraredMedicalReportClass.GetListResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface InfraredMedicalReportOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.InfraredMedicalReport)
+      com.google.protobuf.MessageOrBuilder {
 
     /**
      * <pre>
@@ -2711,6 +6999,86 @@ public final class InfraredMedicalReportClass {
      */
     western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder getSubHealthListOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     * 报告类型
+     * </pre>
+     *
+     * <code>string type = 28;</code>
+     * @return The type.
+     */
+    java.lang.String getType();
+    /**
+     * <pre>
+     * 报告类型
+     * </pre>
+     *
+     * <code>string type = 28;</code>
+     * @return The bytes for type.
+     */
+    com.google.protobuf.ByteString
+        getTypeBytes();
+
+    /**
+     * <pre>
+     * 报告版本号，eg：哈希值
+     * </pre>
+     *
+     * <code>string version = 29;</code>
+     * @return The version.
+     */
+    java.lang.String getVersion();
+    /**
+     * <pre>
+     * 报告版本号，eg：哈希值
+     * </pre>
+     *
+     * <code>string version = 29;</code>
+     * @return The bytes for version.
+     */
+    com.google.protobuf.ByteString
+        getVersionBytes();
+
+    /**
+     * <pre>
+     * 报告显示名称，eg：红外检查报告1.0
+     * </pre>
+     *
+     * <code>string display_name = 30;</code>
+     * @return The displayName.
+     */
+    java.lang.String getDisplayName();
+    /**
+     * <pre>
+     * 报告显示名称，eg：红外检查报告1.0
+     * </pre>
+     *
+     * <code>string display_name = 30;</code>
+     * @return The bytes for displayName.
+     */
+    com.google.protobuf.ByteString
+        getDisplayNameBytes();
+
+    /**
+     * <pre>
+     * 报告内容（json）
+     * </pre>
+     *
+     * <code>string content = 31;</code>
+     * @return The content.
+     */
+    java.lang.String getContent();
+    /**
+     * <pre>
+     * 报告内容（json）
+     * </pre>
+     *
+     * <code>string content = 31;</code>
+     * @return The bytes for content.
+     */
+    com.google.protobuf.ByteString
+        getContentBytes();
   }
   /**
    * <pre>
@@ -2752,6 +7120,10 @@ public final class InfraredMedicalReportClass {
       applicationTime_ = "";
       checkTime_ = "";
       subHealthList_ = java.util.Collections.emptyList();
+      type_ = "";
+      version_ = "";
+      displayName_ = "";
+      content_ = "";
     }
 
     @java.lang.Override
@@ -2772,17 +7144,6 @@ public final class InfraredMedicalReportClass {
       return data.medical.InfraredMedicalReportClass.internal_static_data_medical_InfraredMedicalReport_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               data.medical.InfraredMedicalReportClass.InfraredMedicalReport.class, data.medical.InfraredMedicalReportClass.InfraredMedicalReport.Builder.class);
-    }
-
-    public static final int ID_FIELD_NUMBER = 1;
-    private long id_ = 0L;
-    /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    @java.lang.Override
-    public long getId() {
-      return id_;
     }
 
     public static final int REPORT_ID_FIELD_NUMBER = 2;
@@ -4051,6 +8412,194 @@ public final class InfraredMedicalReportClass {
       return subHealthList_.get(index);
     }
 
+    public static final int TYPE_FIELD_NUMBER = 28;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object type_ = "";
+    /**
+     * <pre>
+     * 报告类型
+     * </pre>
+     *
+     * <code>string type = 28;</code>
+     * @return The type.
+     */
+    @java.lang.Override
+    public java.lang.String getType() {
+      java.lang.Object ref = type_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        type_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 报告类型
+     * </pre>
+     *
+     * <code>string type = 28;</code>
+     * @return The bytes for type.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTypeBytes() {
+      java.lang.Object ref = type_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        type_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int VERSION_FIELD_NUMBER = 29;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object version_ = "";
+    /**
+     * <pre>
+     * 报告版本号，eg：哈希值
+     * </pre>
+     *
+     * <code>string version = 29;</code>
+     * @return The version.
+     */
+    @java.lang.Override
+    public java.lang.String getVersion() {
+      java.lang.Object ref = version_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        version_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 报告版本号，eg：哈希值
+     * </pre>
+     *
+     * <code>string version = 29;</code>
+     * @return The bytes for version.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getVersionBytes() {
+      java.lang.Object ref = version_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        version_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DISPLAY_NAME_FIELD_NUMBER = 30;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object displayName_ = "";
+    /**
+     * <pre>
+     * 报告显示名称，eg：红外检查报告1.0
+     * </pre>
+     *
+     * <code>string display_name = 30;</code>
+     * @return The displayName.
+     */
+    @java.lang.Override
+    public java.lang.String getDisplayName() {
+      java.lang.Object ref = displayName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        displayName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 报告显示名称，eg：红外检查报告1.0
+     * </pre>
+     *
+     * <code>string display_name = 30;</code>
+     * @return The bytes for displayName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDisplayNameBytes() {
+      java.lang.Object ref = displayName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        displayName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CONTENT_FIELD_NUMBER = 31;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object content_ = "";
+    /**
+     * <pre>
+     * 报告内容（json）
+     * </pre>
+     *
+     * <code>string content = 31;</code>
+     * @return The content.
+     */
+    @java.lang.Override
+    public java.lang.String getContent() {
+      java.lang.Object ref = content_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        content_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 报告内容（json）
+     * </pre>
+     *
+     * <code>string content = 31;</code>
+     * @return The bytes for content.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getContentBytes() {
+      java.lang.Object ref = content_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        content_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -4065,9 +8614,6 @@ public final class InfraredMedicalReportClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (id_ != 0L) {
-        output.writeInt64(1, id_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, reportId_);
       }
@@ -4146,6 +8692,18 @@ public final class InfraredMedicalReportClass {
       for (int i = 0; i < subHealthList_.size(); i++) {
         output.writeMessage(27, subHealthList_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 28, type_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(version_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 29, version_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(displayName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 30, displayName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(content_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 31, content_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -4155,10 +8713,6 @@ public final class InfraredMedicalReportClass {
       if (size != -1) return size;
 
       size = 0;
-      if (id_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, id_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, reportId_);
       }
@@ -4250,6 +8804,18 @@ public final class InfraredMedicalReportClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(27, subHealthList_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(28, type_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(version_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(29, version_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(displayName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(30, displayName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(content_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(31, content_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -4265,8 +8831,6 @@ public final class InfraredMedicalReportClass {
       }
       data.medical.InfraredMedicalReportClass.InfraredMedicalReport other = (data.medical.InfraredMedicalReportClass.InfraredMedicalReport) obj;
 
-      if (getId()
-          != other.getId()) return false;
       if (!getReportId()
           .equals(other.getReportId())) return false;
       if (!getCheckId()
@@ -4319,6 +8883,14 @@ public final class InfraredMedicalReportClass {
           .equals(other.getCheckTime())) return false;
       if (!getSubHealthListList()
           .equals(other.getSubHealthListList())) return false;
+      if (!getType()
+          .equals(other.getType())) return false;
+      if (!getVersion()
+          .equals(other.getVersion())) return false;
+      if (!getDisplayName()
+          .equals(other.getDisplayName())) return false;
+      if (!getContent()
+          .equals(other.getContent())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4330,9 +8902,6 @@ public final class InfraredMedicalReportClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getId());
       hash = (37 * hash) + REPORT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getReportId().hashCode();
       hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
@@ -4408,6 +8977,14 @@ public final class InfraredMedicalReportClass {
         hash = (37 * hash) + SUB_HEALTH_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getSubHealthListList().hashCode();
       }
+      hash = (37 * hash) + TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getType().hashCode();
+      hash = (37 * hash) + VERSION_FIELD_NUMBER;
+      hash = (53 * hash) + getVersion().hashCode();
+      hash = (37 * hash) + DISPLAY_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getDisplayName().hashCode();
+      hash = (37 * hash) + CONTENT_FIELD_NUMBER;
+      hash = (53 * hash) + getContent().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4543,7 +9120,6 @@ public final class InfraredMedicalReportClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        id_ = 0L;
         reportId_ = "";
         checkId_ = "";
         reportTime_ = "";
@@ -4561,63 +9137,63 @@ public final class InfraredMedicalReportClass {
           checkList_ = null;
           checkListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00000800);
         if (positiveListBuilder_ == null) {
           positiveList_ = java.util.Collections.emptyList();
         } else {
           positiveList_ = null;
           positiveListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00002000);
+        bitField0_ = (bitField0_ & ~0x00001000);
         if (algPositiveListBuilder_ == null) {
           algPositiveList_ = java.util.Collections.emptyList();
         } else {
           algPositiveList_ = null;
           algPositiveListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00004000);
+        bitField0_ = (bitField0_ & ~0x00002000);
         if (hbTempsBuilder_ == null) {
           hbTemps_ = java.util.Collections.emptyList();
         } else {
           hbTemps_ = null;
           hbTempsBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00008000);
+        bitField0_ = (bitField0_ & ~0x00004000);
         if (renDuTemperatureBuilder_ == null) {
           renDuTemperature_ = java.util.Collections.emptyList();
         } else {
           renDuTemperature_ = null;
           renDuTemperatureBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00010000);
+        bitField0_ = (bitField0_ & ~0x00008000);
         if (symptonListBuilder_ == null) {
           symptonList_ = java.util.Collections.emptyList();
         } else {
           symptonList_ = null;
           symptonListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00020000);
+        bitField0_ = (bitField0_ & ~0x00010000);
         if (algSymptonListBuilder_ == null) {
           algSymptonList_ = java.util.Collections.emptyList();
         } else {
           algSymptonList_ = null;
           algSymptonListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00040000);
+        bitField0_ = (bitField0_ & ~0x00020000);
         if (constitutionBuilder_ == null) {
           constitution_ = java.util.Collections.emptyList();
         } else {
           constitution_ = null;
           constitutionBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00080000);
+        bitField0_ = (bitField0_ & ~0x00040000);
         if (algConstitutionBuilder_ == null) {
           algConstitution_ = java.util.Collections.emptyList();
         } else {
           algConstitution_ = null;
           algConstitutionBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00100000);
+        bitField0_ = (bitField0_ & ~0x00080000);
         status_ = 0L;
         clinicCode_ = "";
         clinicName_ = "";
@@ -4629,7 +9205,11 @@ public final class InfraredMedicalReportClass {
           subHealthList_ = null;
           subHealthListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x04000000);
+        bitField0_ = (bitField0_ & ~0x02000000);
+        type_ = "";
+        version_ = "";
+        displayName_ = "";
+        content_ = "";
         return this;
       }
 
@@ -4664,90 +9244,90 @@ public final class InfraredMedicalReportClass {
 
       private void buildPartialRepeatedFields(data.medical.InfraredMedicalReportClass.InfraredMedicalReport result) {
         if (checkListBuilder_ == null) {
-          if (((bitField0_ & 0x00001000) != 0)) {
+          if (((bitField0_ & 0x00000800) != 0)) {
             checkList_ = java.util.Collections.unmodifiableList(checkList_);
-            bitField0_ = (bitField0_ & ~0x00001000);
+            bitField0_ = (bitField0_ & ~0x00000800);
           }
           result.checkList_ = checkList_;
         } else {
           result.checkList_ = checkListBuilder_.build();
         }
         if (positiveListBuilder_ == null) {
-          if (((bitField0_ & 0x00002000) != 0)) {
+          if (((bitField0_ & 0x00001000) != 0)) {
             positiveList_ = java.util.Collections.unmodifiableList(positiveList_);
-            bitField0_ = (bitField0_ & ~0x00002000);
+            bitField0_ = (bitField0_ & ~0x00001000);
           }
           result.positiveList_ = positiveList_;
         } else {
           result.positiveList_ = positiveListBuilder_.build();
         }
         if (algPositiveListBuilder_ == null) {
-          if (((bitField0_ & 0x00004000) != 0)) {
+          if (((bitField0_ & 0x00002000) != 0)) {
             algPositiveList_ = java.util.Collections.unmodifiableList(algPositiveList_);
-            bitField0_ = (bitField0_ & ~0x00004000);
+            bitField0_ = (bitField0_ & ~0x00002000);
           }
           result.algPositiveList_ = algPositiveList_;
         } else {
           result.algPositiveList_ = algPositiveListBuilder_.build();
         }
         if (hbTempsBuilder_ == null) {
-          if (((bitField0_ & 0x00008000) != 0)) {
+          if (((bitField0_ & 0x00004000) != 0)) {
             hbTemps_ = java.util.Collections.unmodifiableList(hbTemps_);
-            bitField0_ = (bitField0_ & ~0x00008000);
+            bitField0_ = (bitField0_ & ~0x00004000);
           }
           result.hbTemps_ = hbTemps_;
         } else {
           result.hbTemps_ = hbTempsBuilder_.build();
         }
         if (renDuTemperatureBuilder_ == null) {
-          if (((bitField0_ & 0x00010000) != 0)) {
+          if (((bitField0_ & 0x00008000) != 0)) {
             renDuTemperature_ = java.util.Collections.unmodifiableList(renDuTemperature_);
-            bitField0_ = (bitField0_ & ~0x00010000);
+            bitField0_ = (bitField0_ & ~0x00008000);
           }
           result.renDuTemperature_ = renDuTemperature_;
         } else {
           result.renDuTemperature_ = renDuTemperatureBuilder_.build();
         }
         if (symptonListBuilder_ == null) {
-          if (((bitField0_ & 0x00020000) != 0)) {
+          if (((bitField0_ & 0x00010000) != 0)) {
             symptonList_ = java.util.Collections.unmodifiableList(symptonList_);
-            bitField0_ = (bitField0_ & ~0x00020000);
+            bitField0_ = (bitField0_ & ~0x00010000);
           }
           result.symptonList_ = symptonList_;
         } else {
           result.symptonList_ = symptonListBuilder_.build();
         }
         if (algSymptonListBuilder_ == null) {
-          if (((bitField0_ & 0x00040000) != 0)) {
+          if (((bitField0_ & 0x00020000) != 0)) {
             algSymptonList_ = java.util.Collections.unmodifiableList(algSymptonList_);
-            bitField0_ = (bitField0_ & ~0x00040000);
+            bitField0_ = (bitField0_ & ~0x00020000);
           }
           result.algSymptonList_ = algSymptonList_;
         } else {
           result.algSymptonList_ = algSymptonListBuilder_.build();
         }
         if (constitutionBuilder_ == null) {
-          if (((bitField0_ & 0x00080000) != 0)) {
+          if (((bitField0_ & 0x00040000) != 0)) {
             constitution_ = java.util.Collections.unmodifiableList(constitution_);
-            bitField0_ = (bitField0_ & ~0x00080000);
+            bitField0_ = (bitField0_ & ~0x00040000);
           }
           result.constitution_ = constitution_;
         } else {
           result.constitution_ = constitutionBuilder_.build();
         }
         if (algConstitutionBuilder_ == null) {
-          if (((bitField0_ & 0x00100000) != 0)) {
+          if (((bitField0_ & 0x00080000) != 0)) {
             algConstitution_ = java.util.Collections.unmodifiableList(algConstitution_);
-            bitField0_ = (bitField0_ & ~0x00100000);
+            bitField0_ = (bitField0_ & ~0x00080000);
           }
           result.algConstitution_ = algConstitution_;
         } else {
           result.algConstitution_ = algConstitutionBuilder_.build();
         }
         if (subHealthListBuilder_ == null) {
-          if (((bitField0_ & 0x04000000) != 0)) {
+          if (((bitField0_ & 0x02000000) != 0)) {
             subHealthList_ = java.util.Collections.unmodifiableList(subHealthList_);
-            bitField0_ = (bitField0_ & ~0x04000000);
+            bitField0_ = (bitField0_ & ~0x02000000);
           }
           result.subHealthList_ = subHealthList_;
         } else {
@@ -4758,55 +9338,64 @@ public final class InfraredMedicalReportClass {
       private void buildPartial0(data.medical.InfraredMedicalReportClass.InfraredMedicalReport result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.id_ = id_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.reportId_ = reportId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.checkId_ = checkId_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.reportTime_ = reportTime_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.doctorId_ = doctorId_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.doctorName_ = doctorName_;
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.lastUpdateTime_ = lastUpdateTime_;
         }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
+        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.reportRecommendations_ = reportRecommendations_;
         }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.patientId_ = patientId_;
         }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
+        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.patientName_ = patientName_;
         }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           result.patientAge_ = patientAge_;
         }
-        if (((from_bitField0_ & 0x00000800) != 0)) {
+        if (((from_bitField0_ & 0x00000400) != 0)) {
           result.patientSex_ = patientSex_;
         }
-        if (((from_bitField0_ & 0x00200000) != 0)) {
+        if (((from_bitField0_ & 0x00100000) != 0)) {
           result.status_ = status_;
         }
-        if (((from_bitField0_ & 0x00400000) != 0)) {
+        if (((from_bitField0_ & 0x00200000) != 0)) {
           result.clinicCode_ = clinicCode_;
         }
-        if (((from_bitField0_ & 0x00800000) != 0)) {
+        if (((from_bitField0_ & 0x00400000) != 0)) {
           result.clinicName_ = clinicName_;
         }
-        if (((from_bitField0_ & 0x01000000) != 0)) {
+        if (((from_bitField0_ & 0x00800000) != 0)) {
           result.applicationTime_ = applicationTime_;
         }
-        if (((from_bitField0_ & 0x02000000) != 0)) {
+        if (((from_bitField0_ & 0x01000000) != 0)) {
           result.checkTime_ = checkTime_;
+        }
+        if (((from_bitField0_ & 0x04000000) != 0)) {
+          result.type_ = type_;
+        }
+        if (((from_bitField0_ & 0x08000000) != 0)) {
+          result.version_ = version_;
+        }
+        if (((from_bitField0_ & 0x10000000) != 0)) {
+          result.displayName_ = displayName_;
+        }
+        if (((from_bitField0_ & 0x20000000) != 0)) {
+          result.content_ = content_;
         }
       }
 
@@ -4854,52 +9443,49 @@ public final class InfraredMedicalReportClass {
 
       public Builder mergeFrom(data.medical.InfraredMedicalReportClass.InfraredMedicalReport other) {
         if (other == data.medical.InfraredMedicalReportClass.InfraredMedicalReport.getDefaultInstance()) return this;
-        if (other.getId() != 0L) {
-          setId(other.getId());
-        }
         if (!other.getReportId().isEmpty()) {
           reportId_ = other.reportId_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         if (!other.getCheckId().isEmpty()) {
           checkId_ = other.checkId_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         if (!other.getReportTime().isEmpty()) {
           reportTime_ = other.reportTime_;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         if (!other.getDoctorId().isEmpty()) {
           doctorId_ = other.doctorId_;
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         if (!other.getDoctorName().isEmpty()) {
           doctorName_ = other.doctorName_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         if (!other.getLastUpdateTime().isEmpty()) {
           lastUpdateTime_ = other.lastUpdateTime_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         if (!other.getReportRecommendations().isEmpty()) {
           reportRecommendations_ = other.reportRecommendations_;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         if (!other.getPatientId().isEmpty()) {
           patientId_ = other.patientId_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         if (!other.getPatientName().isEmpty()) {
           patientName_ = other.patientName_;
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         if (other.getPatientAge() != 0L) {
@@ -4912,7 +9498,7 @@ public final class InfraredMedicalReportClass {
           if (!other.checkList_.isEmpty()) {
             if (checkList_.isEmpty()) {
               checkList_ = other.checkList_;
-              bitField0_ = (bitField0_ & ~0x00001000);
+              bitField0_ = (bitField0_ & ~0x00000800);
             } else {
               ensureCheckListIsMutable();
               checkList_.addAll(other.checkList_);
@@ -4925,7 +9511,7 @@ public final class InfraredMedicalReportClass {
               checkListBuilder_.dispose();
               checkListBuilder_ = null;
               checkList_ = other.checkList_;
-              bitField0_ = (bitField0_ & ~0x00001000);
+              bitField0_ = (bitField0_ & ~0x00000800);
               checkListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getCheckListFieldBuilder() : null;
@@ -4938,7 +9524,7 @@ public final class InfraredMedicalReportClass {
           if (!other.positiveList_.isEmpty()) {
             if (positiveList_.isEmpty()) {
               positiveList_ = other.positiveList_;
-              bitField0_ = (bitField0_ & ~0x00002000);
+              bitField0_ = (bitField0_ & ~0x00001000);
             } else {
               ensurePositiveListIsMutable();
               positiveList_.addAll(other.positiveList_);
@@ -4951,7 +9537,7 @@ public final class InfraredMedicalReportClass {
               positiveListBuilder_.dispose();
               positiveListBuilder_ = null;
               positiveList_ = other.positiveList_;
-              bitField0_ = (bitField0_ & ~0x00002000);
+              bitField0_ = (bitField0_ & ~0x00001000);
               positiveListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getPositiveListFieldBuilder() : null;
@@ -4964,7 +9550,7 @@ public final class InfraredMedicalReportClass {
           if (!other.algPositiveList_.isEmpty()) {
             if (algPositiveList_.isEmpty()) {
               algPositiveList_ = other.algPositiveList_;
-              bitField0_ = (bitField0_ & ~0x00004000);
+              bitField0_ = (bitField0_ & ~0x00002000);
             } else {
               ensureAlgPositiveListIsMutable();
               algPositiveList_.addAll(other.algPositiveList_);
@@ -4977,7 +9563,7 @@ public final class InfraredMedicalReportClass {
               algPositiveListBuilder_.dispose();
               algPositiveListBuilder_ = null;
               algPositiveList_ = other.algPositiveList_;
-              bitField0_ = (bitField0_ & ~0x00004000);
+              bitField0_ = (bitField0_ & ~0x00002000);
               algPositiveListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getAlgPositiveListFieldBuilder() : null;
@@ -4990,7 +9576,7 @@ public final class InfraredMedicalReportClass {
           if (!other.hbTemps_.isEmpty()) {
             if (hbTemps_.isEmpty()) {
               hbTemps_ = other.hbTemps_;
-              bitField0_ = (bitField0_ & ~0x00008000);
+              bitField0_ = (bitField0_ & ~0x00004000);
             } else {
               ensureHbTempsIsMutable();
               hbTemps_.addAll(other.hbTemps_);
@@ -5003,7 +9589,7 @@ public final class InfraredMedicalReportClass {
               hbTempsBuilder_.dispose();
               hbTempsBuilder_ = null;
               hbTemps_ = other.hbTemps_;
-              bitField0_ = (bitField0_ & ~0x00008000);
+              bitField0_ = (bitField0_ & ~0x00004000);
               hbTempsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getHbTempsFieldBuilder() : null;
@@ -5016,7 +9602,7 @@ public final class InfraredMedicalReportClass {
           if (!other.renDuTemperature_.isEmpty()) {
             if (renDuTemperature_.isEmpty()) {
               renDuTemperature_ = other.renDuTemperature_;
-              bitField0_ = (bitField0_ & ~0x00010000);
+              bitField0_ = (bitField0_ & ~0x00008000);
             } else {
               ensureRenDuTemperatureIsMutable();
               renDuTemperature_.addAll(other.renDuTemperature_);
@@ -5029,7 +9615,7 @@ public final class InfraredMedicalReportClass {
               renDuTemperatureBuilder_.dispose();
               renDuTemperatureBuilder_ = null;
               renDuTemperature_ = other.renDuTemperature_;
-              bitField0_ = (bitField0_ & ~0x00010000);
+              bitField0_ = (bitField0_ & ~0x00008000);
               renDuTemperatureBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getRenDuTemperatureFieldBuilder() : null;
@@ -5042,7 +9628,7 @@ public final class InfraredMedicalReportClass {
           if (!other.symptonList_.isEmpty()) {
             if (symptonList_.isEmpty()) {
               symptonList_ = other.symptonList_;
-              bitField0_ = (bitField0_ & ~0x00020000);
+              bitField0_ = (bitField0_ & ~0x00010000);
             } else {
               ensureSymptonListIsMutable();
               symptonList_.addAll(other.symptonList_);
@@ -5055,7 +9641,7 @@ public final class InfraredMedicalReportClass {
               symptonListBuilder_.dispose();
               symptonListBuilder_ = null;
               symptonList_ = other.symptonList_;
-              bitField0_ = (bitField0_ & ~0x00020000);
+              bitField0_ = (bitField0_ & ~0x00010000);
               symptonListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getSymptonListFieldBuilder() : null;
@@ -5068,7 +9654,7 @@ public final class InfraredMedicalReportClass {
           if (!other.algSymptonList_.isEmpty()) {
             if (algSymptonList_.isEmpty()) {
               algSymptonList_ = other.algSymptonList_;
-              bitField0_ = (bitField0_ & ~0x00040000);
+              bitField0_ = (bitField0_ & ~0x00020000);
             } else {
               ensureAlgSymptonListIsMutable();
               algSymptonList_.addAll(other.algSymptonList_);
@@ -5081,7 +9667,7 @@ public final class InfraredMedicalReportClass {
               algSymptonListBuilder_.dispose();
               algSymptonListBuilder_ = null;
               algSymptonList_ = other.algSymptonList_;
-              bitField0_ = (bitField0_ & ~0x00040000);
+              bitField0_ = (bitField0_ & ~0x00020000);
               algSymptonListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getAlgSymptonListFieldBuilder() : null;
@@ -5094,7 +9680,7 @@ public final class InfraredMedicalReportClass {
           if (!other.constitution_.isEmpty()) {
             if (constitution_.isEmpty()) {
               constitution_ = other.constitution_;
-              bitField0_ = (bitField0_ & ~0x00080000);
+              bitField0_ = (bitField0_ & ~0x00040000);
             } else {
               ensureConstitutionIsMutable();
               constitution_.addAll(other.constitution_);
@@ -5107,7 +9693,7 @@ public final class InfraredMedicalReportClass {
               constitutionBuilder_.dispose();
               constitutionBuilder_ = null;
               constitution_ = other.constitution_;
-              bitField0_ = (bitField0_ & ~0x00080000);
+              bitField0_ = (bitField0_ & ~0x00040000);
               constitutionBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getConstitutionFieldBuilder() : null;
@@ -5120,7 +9706,7 @@ public final class InfraredMedicalReportClass {
           if (!other.algConstitution_.isEmpty()) {
             if (algConstitution_.isEmpty()) {
               algConstitution_ = other.algConstitution_;
-              bitField0_ = (bitField0_ & ~0x00100000);
+              bitField0_ = (bitField0_ & ~0x00080000);
             } else {
               ensureAlgConstitutionIsMutable();
               algConstitution_.addAll(other.algConstitution_);
@@ -5133,7 +9719,7 @@ public final class InfraredMedicalReportClass {
               algConstitutionBuilder_.dispose();
               algConstitutionBuilder_ = null;
               algConstitution_ = other.algConstitution_;
-              bitField0_ = (bitField0_ & ~0x00100000);
+              bitField0_ = (bitField0_ & ~0x00080000);
               algConstitutionBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getAlgConstitutionFieldBuilder() : null;
@@ -5147,29 +9733,29 @@ public final class InfraredMedicalReportClass {
         }
         if (!other.getClinicCode().isEmpty()) {
           clinicCode_ = other.clinicCode_;
-          bitField0_ |= 0x00400000;
+          bitField0_ |= 0x00200000;
           onChanged();
         }
         if (!other.getClinicName().isEmpty()) {
           clinicName_ = other.clinicName_;
-          bitField0_ |= 0x00800000;
+          bitField0_ |= 0x00400000;
           onChanged();
         }
         if (!other.getApplicationTime().isEmpty()) {
           applicationTime_ = other.applicationTime_;
-          bitField0_ |= 0x01000000;
+          bitField0_ |= 0x00800000;
           onChanged();
         }
         if (!other.getCheckTime().isEmpty()) {
           checkTime_ = other.checkTime_;
-          bitField0_ |= 0x02000000;
+          bitField0_ |= 0x01000000;
           onChanged();
         }
         if (subHealthListBuilder_ == null) {
           if (!other.subHealthList_.isEmpty()) {
             if (subHealthList_.isEmpty()) {
               subHealthList_ = other.subHealthList_;
-              bitField0_ = (bitField0_ & ~0x04000000);
+              bitField0_ = (bitField0_ & ~0x02000000);
             } else {
               ensureSubHealthListIsMutable();
               subHealthList_.addAll(other.subHealthList_);
@@ -5182,7 +9768,7 @@ public final class InfraredMedicalReportClass {
               subHealthListBuilder_.dispose();
               subHealthListBuilder_ = null;
               subHealthList_ = other.subHealthList_;
-              bitField0_ = (bitField0_ & ~0x04000000);
+              bitField0_ = (bitField0_ & ~0x02000000);
               subHealthListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getSubHealthListFieldBuilder() : null;
@@ -5190,6 +9776,26 @@ public final class InfraredMedicalReportClass {
               subHealthListBuilder_.addAllMessages(other.subHealthList_);
             }
           }
+        }
+        if (!other.getType().isEmpty()) {
+          type_ = other.type_;
+          bitField0_ |= 0x04000000;
+          onChanged();
+        }
+        if (!other.getVersion().isEmpty()) {
+          version_ = other.version_;
+          bitField0_ |= 0x08000000;
+          onChanged();
+        }
+        if (!other.getDisplayName().isEmpty()) {
+          displayName_ = other.displayName_;
+          bitField0_ |= 0x10000000;
+          onChanged();
+        }
+        if (!other.getContent().isEmpty()) {
+          content_ = other.content_;
+          bitField0_ |= 0x20000000;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -5217,64 +9823,59 @@ public final class InfraredMedicalReportClass {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                id_ = input.readInt64();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
               case 18: {
                 reportId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 18
               case 26: {
                 checkId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 26
               case 34: {
                 reportTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 34
               case 42: {
                 doctorId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 42
               case 50: {
                 doctorName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 50
               case 58: {
                 lastUpdateTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 58
               case 66: {
                 reportRecommendations_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 66
               case 74: {
                 patientId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 74
               case 82: {
                 patientName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 82
               case 88: {
                 patientAge_ = input.readInt64();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 88
               case 96: {
                 patientSex_ = input.readInt64();
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 96
               case 106: {
@@ -5396,27 +9997,27 @@ public final class InfraredMedicalReportClass {
               } // case 170
               case 176: {
                 status_ = input.readInt64();
-                bitField0_ |= 0x00200000;
+                bitField0_ |= 0x00100000;
                 break;
               } // case 176
               case 186: {
                 clinicCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00400000;
+                bitField0_ |= 0x00200000;
                 break;
               } // case 186
               case 194: {
                 clinicName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00800000;
+                bitField0_ |= 0x00400000;
                 break;
               } // case 194
               case 202: {
                 applicationTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x01000000;
+                bitField0_ |= 0x00800000;
                 break;
               } // case 202
               case 210: {
                 checkTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x02000000;
+                bitField0_ |= 0x01000000;
                 break;
               } // case 210
               case 218: {
@@ -5432,6 +10033,26 @@ public final class InfraredMedicalReportClass {
                 }
                 break;
               } // case 218
+              case 226: {
+                type_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x04000000;
+                break;
+              } // case 226
+              case 234: {
+                version_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x08000000;
+                break;
+              } // case 234
+              case 242: {
+                displayName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x10000000;
+                break;
+              } // case 242
+              case 250: {
+                content_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x20000000;
+                break;
+              } // case 250
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5448,38 +10069,6 @@ public final class InfraredMedicalReportClass {
         return this;
       }
       private int bitField0_;
-
-      private long id_ ;
-      /**
-       * <code>int64 id = 1;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public long getId() {
-        return id_;
-      }
-      /**
-       * <code>int64 id = 1;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(long value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int64 id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0L;
-        onChanged();
-        return this;
-      }
 
       private java.lang.Object reportId_ = "";
       /**
@@ -5536,7 +10125,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         reportId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -5550,7 +10139,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearReportId() {
         reportId_ = getDefaultInstance().getReportId();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
@@ -5568,7 +10157,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         reportId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -5628,7 +10217,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         checkId_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -5642,7 +10231,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearCheckId() {
         checkId_ = getDefaultInstance().getCheckId();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -5660,7 +10249,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         checkId_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -5720,7 +10309,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         reportTime_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -5734,7 +10323,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearReportTime() {
         reportTime_ = getDefaultInstance().getReportTime();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -5752,7 +10341,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         reportTime_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -5812,7 +10401,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         doctorId_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -5826,7 +10415,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearDoctorId() {
         doctorId_ = getDefaultInstance().getDoctorId();
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -5844,7 +10433,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         doctorId_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -5904,7 +10493,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         doctorName_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -5918,7 +10507,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearDoctorName() {
         doctorName_ = getDefaultInstance().getDoctorName();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
@@ -5936,7 +10525,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         doctorName_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -5996,7 +10585,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         lastUpdateTime_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -6010,7 +10599,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearLastUpdateTime() {
         lastUpdateTime_ = getDefaultInstance().getLastUpdateTime();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -6028,7 +10617,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         lastUpdateTime_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -6088,7 +10677,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         reportRecommendations_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -6102,7 +10691,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearReportRecommendations() {
         reportRecommendations_ = getDefaultInstance().getReportRecommendations();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -6120,7 +10709,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         reportRecommendations_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -6180,7 +10769,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         patientId_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -6194,7 +10783,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearPatientId() {
         patientId_ = getDefaultInstance().getPatientId();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -6212,7 +10801,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         patientId_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -6272,7 +10861,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         patientName_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -6286,7 +10875,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearPatientName() {
         patientName_ = getDefaultInstance().getPatientName();
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -6304,7 +10893,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         patientName_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -6334,7 +10923,7 @@ public final class InfraredMedicalReportClass {
       public Builder setPatientAge(long value) {
 
         patientAge_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -6347,7 +10936,7 @@ public final class InfraredMedicalReportClass {
        * @return This builder for chaining.
        */
       public Builder clearPatientAge() {
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000200);
         patientAge_ = 0L;
         onChanged();
         return this;
@@ -6378,7 +10967,7 @@ public final class InfraredMedicalReportClass {
       public Builder setPatientSex(long value) {
 
         patientSex_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -6391,7 +10980,7 @@ public final class InfraredMedicalReportClass {
        * @return This builder for chaining.
        */
       public Builder clearPatientSex() {
-        bitField0_ = (bitField0_ & ~0x00000800);
+        bitField0_ = (bitField0_ & ~0x00000400);
         patientSex_ = 0L;
         onChanged();
         return this;
@@ -6400,9 +10989,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<western_algorithm.WesternAlgorithmClass.CheckListItem> checkList_ =
         java.util.Collections.emptyList();
       private void ensureCheckListIsMutable() {
-        if (!((bitField0_ & 0x00001000) != 0)) {
+        if (!((bitField0_ & 0x00000800) != 0)) {
           checkList_ = new java.util.ArrayList<western_algorithm.WesternAlgorithmClass.CheckListItem>(checkList_);
-          bitField0_ |= 0x00001000;
+          bitField0_ |= 0x00000800;
          }
       }
 
@@ -6596,7 +11185,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearCheckList() {
         if (checkListBuilder_ == null) {
           checkList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00001000);
+          bitField0_ = (bitField0_ & ~0x00000800);
           onChanged();
         } else {
           checkListBuilder_.clear();
@@ -6701,7 +11290,7 @@ public final class InfraredMedicalReportClass {
           checkListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               western_algorithm.WesternAlgorithmClass.CheckListItem, western_algorithm.WesternAlgorithmClass.CheckListItem.Builder, western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder>(
                   checkList_,
-                  ((bitField0_ & 0x00001000) != 0),
+                  ((bitField0_ & 0x00000800) != 0),
                   getParentForChildren(),
                   isClean());
           checkList_ = null;
@@ -6712,9 +11301,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> positiveList_ =
         java.util.Collections.emptyList();
       private void ensurePositiveListIsMutable() {
-        if (!((bitField0_ & 0x00002000) != 0)) {
+        if (!((bitField0_ & 0x00001000) != 0)) {
           positiveList_ = new java.util.ArrayList<western_algorithm.WesternAlgorithmClass.PositiveListItem>(positiveList_);
-          bitField0_ |= 0x00002000;
+          bitField0_ |= 0x00001000;
          }
       }
 
@@ -6908,7 +11497,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearPositiveList() {
         if (positiveListBuilder_ == null) {
           positiveList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00002000);
+          bitField0_ = (bitField0_ & ~0x00001000);
           onChanged();
         } else {
           positiveListBuilder_.clear();
@@ -7013,7 +11602,7 @@ public final class InfraredMedicalReportClass {
           positiveListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               western_algorithm.WesternAlgorithmClass.PositiveListItem, western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder, western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder>(
                   positiveList_,
-                  ((bitField0_ & 0x00002000) != 0),
+                  ((bitField0_ & 0x00001000) != 0),
                   getParentForChildren(),
                   isClean());
           positiveList_ = null;
@@ -7024,9 +11613,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> algPositiveList_ =
         java.util.Collections.emptyList();
       private void ensureAlgPositiveListIsMutable() {
-        if (!((bitField0_ & 0x00004000) != 0)) {
+        if (!((bitField0_ & 0x00002000) != 0)) {
           algPositiveList_ = new java.util.ArrayList<western_algorithm.WesternAlgorithmClass.PositiveListItem>(algPositiveList_);
-          bitField0_ |= 0x00004000;
+          bitField0_ |= 0x00002000;
          }
       }
 
@@ -7220,7 +11809,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearAlgPositiveList() {
         if (algPositiveListBuilder_ == null) {
           algPositiveList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00004000);
+          bitField0_ = (bitField0_ & ~0x00002000);
           onChanged();
         } else {
           algPositiveListBuilder_.clear();
@@ -7325,7 +11914,7 @@ public final class InfraredMedicalReportClass {
           algPositiveListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               western_algorithm.WesternAlgorithmClass.PositiveListItem, western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder, western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder>(
                   algPositiveList_,
-                  ((bitField0_ & 0x00004000) != 0),
+                  ((bitField0_ & 0x00002000) != 0),
                   getParentForChildren(),
                   isClean());
           algPositiveList_ = null;
@@ -7336,9 +11925,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> hbTemps_ =
         java.util.Collections.emptyList();
       private void ensureHbTempsIsMutable() {
-        if (!((bitField0_ & 0x00008000) != 0)) {
+        if (!((bitField0_ & 0x00004000) != 0)) {
           hbTemps_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps>(hbTemps_);
-          bitField0_ |= 0x00008000;
+          bitField0_ |= 0x00004000;
          }
       }
 
@@ -7532,7 +12121,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearHbTemps() {
         if (hbTempsBuilder_ == null) {
           hbTemps_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00008000);
+          bitField0_ = (bitField0_ & ~0x00004000);
           onChanged();
         } else {
           hbTempsBuilder_.clear();
@@ -7637,7 +12226,7 @@ public final class InfraredMedicalReportClass {
           hbTempsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder>(
                   hbTemps_,
-                  ((bitField0_ & 0x00008000) != 0),
+                  ((bitField0_ & 0x00004000) != 0),
                   getParentForChildren(),
                   isClean());
           hbTemps_ = null;
@@ -7648,9 +12237,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> renDuTemperature_ =
         java.util.Collections.emptyList();
       private void ensureRenDuTemperatureIsMutable() {
-        if (!((bitField0_ & 0x00010000) != 0)) {
+        if (!((bitField0_ & 0x00008000) != 0)) {
           renDuTemperature_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps>(renDuTemperature_);
-          bitField0_ |= 0x00010000;
+          bitField0_ |= 0x00008000;
          }
       }
 
@@ -7844,7 +12433,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearRenDuTemperature() {
         if (renDuTemperatureBuilder_ == null) {
           renDuTemperature_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00010000);
+          bitField0_ = (bitField0_ & ~0x00008000);
           onChanged();
         } else {
           renDuTemperatureBuilder_.clear();
@@ -7949,7 +12538,7 @@ public final class InfraredMedicalReportClass {
           renDuTemperatureBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder>(
                   renDuTemperature_,
-                  ((bitField0_ & 0x00010000) != 0),
+                  ((bitField0_ & 0x00008000) != 0),
                   getParentForChildren(),
                   isClean());
           renDuTemperature_ = null;
@@ -7960,9 +12549,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<data.medical.InfraredMedicalReportClass.Syndrome> symptonList_ =
         java.util.Collections.emptyList();
       private void ensureSymptonListIsMutable() {
-        if (!((bitField0_ & 0x00020000) != 0)) {
+        if (!((bitField0_ & 0x00010000) != 0)) {
           symptonList_ = new java.util.ArrayList<data.medical.InfraredMedicalReportClass.Syndrome>(symptonList_);
-          bitField0_ |= 0x00020000;
+          bitField0_ |= 0x00010000;
          }
       }
 
@@ -8156,7 +12745,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearSymptonList() {
         if (symptonListBuilder_ == null) {
           symptonList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00020000);
+          bitField0_ = (bitField0_ & ~0x00010000);
           onChanged();
         } else {
           symptonListBuilder_.clear();
@@ -8261,7 +12850,7 @@ public final class InfraredMedicalReportClass {
           symptonListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               data.medical.InfraredMedicalReportClass.Syndrome, data.medical.InfraredMedicalReportClass.Syndrome.Builder, data.medical.InfraredMedicalReportClass.SyndromeOrBuilder>(
                   symptonList_,
-                  ((bitField0_ & 0x00020000) != 0),
+                  ((bitField0_ & 0x00010000) != 0),
                   getParentForChildren(),
                   isClean());
           symptonList_ = null;
@@ -8272,9 +12861,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome> algSymptonList_ =
         java.util.Collections.emptyList();
       private void ensureAlgSymptonListIsMutable() {
-        if (!((bitField0_ & 0x00040000) != 0)) {
+        if (!((bitField0_ & 0x00020000) != 0)) {
           algSymptonList_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome>(algSymptonList_);
-          bitField0_ |= 0x00040000;
+          bitField0_ |= 0x00020000;
          }
       }
 
@@ -8468,7 +13057,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearAlgSymptonList() {
         if (algSymptonListBuilder_ == null) {
           algSymptonList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00040000);
+          bitField0_ = (bitField0_ & ~0x00020000);
           onChanged();
         } else {
           algSymptonListBuilder_.clear();
@@ -8573,7 +13162,7 @@ public final class InfraredMedicalReportClass {
           algSymptonListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome, infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder>(
                   algSymptonList_,
-                  ((bitField0_ & 0x00040000) != 0),
+                  ((bitField0_ & 0x00020000) != 0),
                   getParentForChildren(),
                   isClean());
           algSymptonList_ = null;
@@ -8584,9 +13173,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution> constitution_ =
         java.util.Collections.emptyList();
       private void ensureConstitutionIsMutable() {
-        if (!((bitField0_ & 0x00080000) != 0)) {
+        if (!((bitField0_ & 0x00040000) != 0)) {
           constitution_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution>(constitution_);
-          bitField0_ |= 0x00080000;
+          bitField0_ |= 0x00040000;
          }
       }
 
@@ -8780,7 +13369,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearConstitution() {
         if (constitutionBuilder_ == null) {
           constitution_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00080000);
+          bitField0_ = (bitField0_ & ~0x00040000);
           onChanged();
         } else {
           constitutionBuilder_.clear();
@@ -8885,7 +13474,7 @@ public final class InfraredMedicalReportClass {
           constitutionBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder>(
                   constitution_,
-                  ((bitField0_ & 0x00080000) != 0),
+                  ((bitField0_ & 0x00040000) != 0),
                   getParentForChildren(),
                   isClean());
           constitution_ = null;
@@ -8896,9 +13485,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution> algConstitution_ =
         java.util.Collections.emptyList();
       private void ensureAlgConstitutionIsMutable() {
-        if (!((bitField0_ & 0x00100000) != 0)) {
+        if (!((bitField0_ & 0x00080000) != 0)) {
           algConstitution_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution>(algConstitution_);
-          bitField0_ |= 0x00100000;
+          bitField0_ |= 0x00080000;
          }
       }
 
@@ -9092,7 +13681,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearAlgConstitution() {
         if (algConstitutionBuilder_ == null) {
           algConstitution_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00100000);
+          bitField0_ = (bitField0_ & ~0x00080000);
           onChanged();
         } else {
           algConstitutionBuilder_.clear();
@@ -9197,7 +13786,7 @@ public final class InfraredMedicalReportClass {
           algConstitutionBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder>(
                   algConstitution_,
-                  ((bitField0_ & 0x00100000) != 0),
+                  ((bitField0_ & 0x00080000) != 0),
                   getParentForChildren(),
                   isClean());
           algConstitution_ = null;
@@ -9230,7 +13819,7 @@ public final class InfraredMedicalReportClass {
       public Builder setStatus(long value) {
 
         status_ = value;
-        bitField0_ |= 0x00200000;
+        bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
@@ -9243,7 +13832,7 @@ public final class InfraredMedicalReportClass {
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
-        bitField0_ = (bitField0_ & ~0x00200000);
+        bitField0_ = (bitField0_ & ~0x00100000);
         status_ = 0L;
         onChanged();
         return this;
@@ -9304,7 +13893,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         clinicCode_ = value;
-        bitField0_ |= 0x00400000;
+        bitField0_ |= 0x00200000;
         onChanged();
         return this;
       }
@@ -9318,7 +13907,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearClinicCode() {
         clinicCode_ = getDefaultInstance().getClinicCode();
-        bitField0_ = (bitField0_ & ~0x00400000);
+        bitField0_ = (bitField0_ & ~0x00200000);
         onChanged();
         return this;
       }
@@ -9336,7 +13925,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         clinicCode_ = value;
-        bitField0_ |= 0x00400000;
+        bitField0_ |= 0x00200000;
         onChanged();
         return this;
       }
@@ -9396,7 +13985,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         clinicName_ = value;
-        bitField0_ |= 0x00800000;
+        bitField0_ |= 0x00400000;
         onChanged();
         return this;
       }
@@ -9410,7 +13999,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearClinicName() {
         clinicName_ = getDefaultInstance().getClinicName();
-        bitField0_ = (bitField0_ & ~0x00800000);
+        bitField0_ = (bitField0_ & ~0x00400000);
         onChanged();
         return this;
       }
@@ -9428,7 +14017,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         clinicName_ = value;
-        bitField0_ |= 0x00800000;
+        bitField0_ |= 0x00400000;
         onChanged();
         return this;
       }
@@ -9488,7 +14077,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         applicationTime_ = value;
-        bitField0_ |= 0x01000000;
+        bitField0_ |= 0x00800000;
         onChanged();
         return this;
       }
@@ -9502,7 +14091,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearApplicationTime() {
         applicationTime_ = getDefaultInstance().getApplicationTime();
-        bitField0_ = (bitField0_ & ~0x01000000);
+        bitField0_ = (bitField0_ & ~0x00800000);
         onChanged();
         return this;
       }
@@ -9520,7 +14109,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         applicationTime_ = value;
-        bitField0_ |= 0x01000000;
+        bitField0_ |= 0x00800000;
         onChanged();
         return this;
       }
@@ -9580,7 +14169,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         checkTime_ = value;
-        bitField0_ |= 0x02000000;
+        bitField0_ |= 0x01000000;
         onChanged();
         return this;
       }
@@ -9594,7 +14183,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearCheckTime() {
         checkTime_ = getDefaultInstance().getCheckTime();
-        bitField0_ = (bitField0_ & ~0x02000000);
+        bitField0_ = (bitField0_ & ~0x01000000);
         onChanged();
         return this;
       }
@@ -9612,7 +14201,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         checkTime_ = value;
-        bitField0_ |= 0x02000000;
+        bitField0_ |= 0x01000000;
         onChanged();
         return this;
       }
@@ -9620,9 +14209,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<western_algorithm.WesternAlgorithmClass.SubHealthListItem> subHealthList_ =
         java.util.Collections.emptyList();
       private void ensureSubHealthListIsMutable() {
-        if (!((bitField0_ & 0x04000000) != 0)) {
+        if (!((bitField0_ & 0x02000000) != 0)) {
           subHealthList_ = new java.util.ArrayList<western_algorithm.WesternAlgorithmClass.SubHealthListItem>(subHealthList_);
-          bitField0_ |= 0x04000000;
+          bitField0_ |= 0x02000000;
          }
       }
 
@@ -9816,7 +14405,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearSubHealthList() {
         if (subHealthListBuilder_ == null) {
           subHealthList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x04000000);
+          bitField0_ = (bitField0_ & ~0x02000000);
           onChanged();
         } else {
           subHealthListBuilder_.clear();
@@ -9921,12 +14510,380 @@ public final class InfraredMedicalReportClass {
           subHealthListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               western_algorithm.WesternAlgorithmClass.SubHealthListItem, western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder, western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder>(
                   subHealthList_,
-                  ((bitField0_ & 0x04000000) != 0),
+                  ((bitField0_ & 0x02000000) != 0),
                   getParentForChildren(),
                   isClean());
           subHealthList_ = null;
         }
         return subHealthListBuilder_;
+      }
+
+      private java.lang.Object type_ = "";
+      /**
+       * <pre>
+       * 报告类型
+       * </pre>
+       *
+       * <code>string type = 28;</code>
+       * @return The type.
+       */
+      public java.lang.String getType() {
+        java.lang.Object ref = type_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          type_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 报告类型
+       * </pre>
+       *
+       * <code>string type = 28;</code>
+       * @return The bytes for type.
+       */
+      public com.google.protobuf.ByteString
+          getTypeBytes() {
+        java.lang.Object ref = type_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          type_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 报告类型
+       * </pre>
+       *
+       * <code>string type = 28;</code>
+       * @param value The type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        type_ = value;
+        bitField0_ |= 0x04000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 报告类型
+       * </pre>
+       *
+       * <code>string type = 28;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearType() {
+        type_ = getDefaultInstance().getType();
+        bitField0_ = (bitField0_ & ~0x04000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 报告类型
+       * </pre>
+       *
+       * <code>string type = 28;</code>
+       * @param value The bytes for type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        type_ = value;
+        bitField0_ |= 0x04000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object version_ = "";
+      /**
+       * <pre>
+       * 报告版本号，eg：哈希值
+       * </pre>
+       *
+       * <code>string version = 29;</code>
+       * @return The version.
+       */
+      public java.lang.String getVersion() {
+        java.lang.Object ref = version_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          version_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 报告版本号，eg：哈希值
+       * </pre>
+       *
+       * <code>string version = 29;</code>
+       * @return The bytes for version.
+       */
+      public com.google.protobuf.ByteString
+          getVersionBytes() {
+        java.lang.Object ref = version_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          version_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 报告版本号，eg：哈希值
+       * </pre>
+       *
+       * <code>string version = 29;</code>
+       * @param value The version to set.
+       * @return This builder for chaining.
+       */
+      public Builder setVersion(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        version_ = value;
+        bitField0_ |= 0x08000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 报告版本号，eg：哈希值
+       * </pre>
+       *
+       * <code>string version = 29;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearVersion() {
+        version_ = getDefaultInstance().getVersion();
+        bitField0_ = (bitField0_ & ~0x08000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 报告版本号，eg：哈希值
+       * </pre>
+       *
+       * <code>string version = 29;</code>
+       * @param value The bytes for version to set.
+       * @return This builder for chaining.
+       */
+      public Builder setVersionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        version_ = value;
+        bitField0_ |= 0x08000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object displayName_ = "";
+      /**
+       * <pre>
+       * 报告显示名称，eg：红外检查报告1.0
+       * </pre>
+       *
+       * <code>string display_name = 30;</code>
+       * @return The displayName.
+       */
+      public java.lang.String getDisplayName() {
+        java.lang.Object ref = displayName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          displayName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 报告显示名称，eg：红外检查报告1.0
+       * </pre>
+       *
+       * <code>string display_name = 30;</code>
+       * @return The bytes for displayName.
+       */
+      public com.google.protobuf.ByteString
+          getDisplayNameBytes() {
+        java.lang.Object ref = displayName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          displayName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 报告显示名称，eg：红外检查报告1.0
+       * </pre>
+       *
+       * <code>string display_name = 30;</code>
+       * @param value The displayName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDisplayName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        displayName_ = value;
+        bitField0_ |= 0x10000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 报告显示名称，eg：红外检查报告1.0
+       * </pre>
+       *
+       * <code>string display_name = 30;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDisplayName() {
+        displayName_ = getDefaultInstance().getDisplayName();
+        bitField0_ = (bitField0_ & ~0x10000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 报告显示名称，eg：红外检查报告1.0
+       * </pre>
+       *
+       * <code>string display_name = 30;</code>
+       * @param value The bytes for displayName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDisplayNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        displayName_ = value;
+        bitField0_ |= 0x10000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object content_ = "";
+      /**
+       * <pre>
+       * 报告内容（json）
+       * </pre>
+       *
+       * <code>string content = 31;</code>
+       * @return The content.
+       */
+      public java.lang.String getContent() {
+        java.lang.Object ref = content_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          content_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 报告内容（json）
+       * </pre>
+       *
+       * <code>string content = 31;</code>
+       * @return The bytes for content.
+       */
+      public com.google.protobuf.ByteString
+          getContentBytes() {
+        java.lang.Object ref = content_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          content_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 报告内容（json）
+       * </pre>
+       *
+       * <code>string content = 31;</code>
+       * @param value The content to set.
+       * @return This builder for chaining.
+       */
+      public Builder setContent(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        content_ = value;
+        bitField0_ |= 0x20000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 报告内容（json）
+       * </pre>
+       *
+       * <code>string content = 31;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearContent() {
+        content_ = getDefaultInstance().getContent();
+        bitField0_ = (bitField0_ & ~0x20000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 报告内容（json）
+       * </pre>
+       *
+       * <code>string content = 31;</code>
+       * @param value The bytes for content to set.
+       * @return This builder for chaining.
+       */
+      public Builder setContentBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        content_ = value;
+        bitField0_ |= 0x20000000;
+        onChanged();
+        return this;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -11138,10 +16095,30 @@ public final class InfraredMedicalReportClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_data_medical_GetRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_GetOneRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_GetOneRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_GetListRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_GetListRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_GetResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_data_medical_GetResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_GetOneResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_GetOneResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_GetListResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_GetListResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_InfraredMedicalReport_descriptor;
   private static final 
@@ -11167,49 +16144,68 @@ public final class InfraredMedicalReportClass {
       "_algorithm/western_algorithm.proto\0326algo" +
       "/infrared_v2_algorithm/infrared_v2_algor" +
       "ithm.proto\"\036\n\nGetRequest\022\020\n\010check_id\030\001 \001" +
-      "(\t\"\256\001\n\013GetResponse\0223\n\006report\030\001 \001(\0132#.dat" +
-      "a.medical.InfraredMedicalReport\0221\n\014check" +
-      "_record\030\002 \001(\0132\033.data.medical.CheckRecord" +
-      "Vo\0227\n\ncheck_info\030\003 \003(\0132#.data.medical.In" +
-      "fraredCheckResponse\"\275\007\n\025InfraredMedicalR" +
-      "eport\022\n\n\002id\030\001 \001(\003\022\021\n\treport_id\030\002 \001(\t\022\020\n\010" +
-      "check_id\030\003 \001(\t\022\023\n\013report_time\030\004 \001(\t\022\021\n\td" +
-      "octor_id\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001(\t\022\030\n\020l" +
-      "ast_update_time\030\007 \001(\t\022\036\n\026report_recommen" +
-      "dations\030\010 \001(\t\022\022\n\npatient_id\030\t \001(\t\022\024\n\014pat" +
-      "ient_name\030\n \001(\t\022\023\n\013patient_age\030\013 \001(\003\022\023\n\013" +
-      "patient_sex\030\014 \001(\003\0224\n\ncheck_list\030\r \003(\0132 ." +
-      "western_algorithm.CheckListItem\022:\n\rposit" +
-      "ive_list\030\016 \003(\0132#.western_algorithm.Posit" +
-      "iveListItem\022>\n\021alg_positive_list\030\023 \003(\0132#" +
-      ".western_algorithm.PositiveListItem\0220\n\010h" +
-      "b_temps\030\017 \003(\0132\036.infrared_v2_algorithm.Hb" +
-      "Temps\022:\n\022ren_du_temperature\030\020 \003(\0132\036.infr" +
-      "ared_v2_algorithm.HbTemps\022,\n\014sympton_lis" +
-      "t\030\021 \003(\0132\026.data.medical.Syndrome\0229\n\020alg_s" +
-      "ympton_list\030\024 \003(\0132\037.infrared_v2_algorith" +
-      "m.Syndrome\0229\n\014constitution\030\022 \003(\0132#.infra" +
-      "red_v2_algorithm.Constitution\022=\n\020alg_con" +
-      "stitution\030\025 \003(\0132#.infrared_v2_algorithm." +
-      "Constitution\022\016\n\006status\030\026 \001(\003\022\023\n\013clinic_c" +
-      "ode\030\027 \001(\t\022\023\n\013clinic_name\030\030 \001(\t\022\030\n\020applic" +
-      "ation_time\030\031 \001(\t\022\022\n\ncheck_time\030\032 \001(\t\022=\n\017" +
-      "sub_health_list\030\033 \003(\0132$.western_algorith" +
-      "m.SubHealthListItem\"K\n\010Syndrome\022\014\n\004name\030" +
-      "\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013performance\030\003 \001(\t" +
-      "\022\016\n\006notice\030\004 \001(\t2\216\003\n\034InfraredMedicalRepo" +
-      "rtService\022j\n\003Get\022\030.data.medical.GetReque" +
-      "st\032\031.data.medical.GetResponse\".\202\323\344\223\002(\022&/" +
-      "v1/infrared/medical/report/{check_id}\022z\n" +
-      "\006Create\022#.data.medical.InfraredMedicalRe" +
-      "port\032#.data.medical.InfraredMedicalRepor" +
-      "t\"&\202\323\344\223\002 \"\033/v1/infrared/medical/report:\001" +
-      "*\022\205\001\n\006Update\022#.data.medical.InfraredMedi" +
-      "calReport\032#.data.medical.InfraredMedical" +
-      "Report\"1\202\323\344\223\002+\"&/v1/infrared/medical/rep" +
-      "ort/{check_id}:\001*BR\n\014data.medicalB\032Infra" +
-      "redMedicalReportClassZ&gitlab.yzygs.com/" +
-      "physician/idl/go/datab\006proto3"
+      "(\t\"/\n\rGetOneRequest\022\020\n\010check_id\030\001 \001(\t\022\014\n" +
+      "\004type\030\002 \001(\t\"\"\n\016GetListRequest\022\020\n\010check_i" +
+      "d\030\001 \001(\t\"\256\001\n\013GetResponse\0223\n\006report\030\001 \001(\0132" +
+      "#.data.medical.InfraredMedicalReport\0221\n\014" +
+      "check_record\030\002 \001(\0132\033.data.medical.CheckR" +
+      "ecordVo\0227\n\ncheck_info\030\003 \003(\0132#.data.medic" +
+      "al.InfraredCheckResponse\"\261\001\n\016GetOneRespo" +
+      "nse\0223\n\006report\030\001 \001(\0132#.data.medical.Infra" +
+      "redMedicalReport\0221\n\014check_record\030\002 \001(\0132\033" +
+      ".data.medical.CheckRecordVo\0227\n\ncheck_inf" +
+      "o\030\003 \003(\0132#.data.medical.InfraredCheckResp" +
+      "onse\"\262\001\n\017GetListResponse\0223\n\006report\030\001 \003(\013" +
+      "2#.data.medical.InfraredMedicalReport\0221\n" +
+      "\014check_record\030\002 \001(\0132\033.data.medical.Check" +
+      "RecordVo\0227\n\ncheck_info\030\003 \003(\0132#.data.medi" +
+      "cal.InfraredCheckResponse\"\367\007\n\025InfraredMe" +
+      "dicalReport\022\021\n\treport_id\030\002 \001(\t\022\020\n\010check_" +
+      "id\030\003 \001(\t\022\023\n\013report_time\030\004 \001(\t\022\021\n\tdoctor_" +
+      "id\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001(\t\022\030\n\020last_up" +
+      "date_time\030\007 \001(\t\022\036\n\026report_recommendation" +
+      "s\030\010 \001(\t\022\022\n\npatient_id\030\t \001(\t\022\024\n\014patient_n" +
+      "ame\030\n \001(\t\022\023\n\013patient_age\030\013 \001(\003\022\023\n\013patien" +
+      "t_sex\030\014 \001(\003\0224\n\ncheck_list\030\r \003(\0132 .wester" +
+      "n_algorithm.CheckListItem\022:\n\rpositive_li" +
+      "st\030\016 \003(\0132#.western_algorithm.PositiveLis" +
+      "tItem\022>\n\021alg_positive_list\030\023 \003(\0132#.weste" +
+      "rn_algorithm.PositiveListItem\0220\n\010hb_temp" +
+      "s\030\017 \003(\0132\036.infrared_v2_algorithm.HbTemps\022" +
+      ":\n\022ren_du_temperature\030\020 \003(\0132\036.infrared_v" +
+      "2_algorithm.HbTemps\022,\n\014sympton_list\030\021 \003(" +
+      "\0132\026.data.medical.Syndrome\0229\n\020alg_sympton" +
+      "_list\030\024 \003(\0132\037.infrared_v2_algorithm.Synd" +
+      "rome\0229\n\014constitution\030\022 \003(\0132#.infrared_v2" +
+      "_algorithm.Constitution\022=\n\020alg_constitut" +
+      "ion\030\025 \003(\0132#.infrared_v2_algorithm.Consti" +
+      "tution\022\016\n\006status\030\026 \001(\003\022\023\n\013clinic_code\030\027 " +
+      "\001(\t\022\023\n\013clinic_name\030\030 \001(\t\022\030\n\020application_" +
+      "time\030\031 \001(\t\022\022\n\ncheck_time\030\032 \001(\t\022=\n\017sub_he" +
+      "alth_list\030\033 \003(\0132$.western_algorithm.SubH" +
+      "ealthListItem\022\014\n\004type\030\034 \001(\t\022\017\n\007version\030\035" +
+      " \001(\t\022\024\n\014display_name\030\036 \001(\t\022\017\n\007content\030\037 " +
+      "\001(\t\"K\n\010Syndrome\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 " +
+      "\001(\t\022\023\n\013performance\030\003 \001(\t\022\016\n\006notice\030\004 \001(\t" +
+      "2\207\005\n\034InfraredMedicalReportService\022j\n\003Get" +
+      "\022\030.data.medical.GetRequest\032\031.data.medica" +
+      "l.GetResponse\".\202\323\344\223\002(\022&/v1/infrared/medi" +
+      "cal/report/{check_id}\022z\n\006GetOne\022\033.data.m" +
+      "edical.GetOneRequest\032\034.data.medical.GetO" +
+      "neResponse\"5\202\323\344\223\002/\022-/v1/infrared/medical" +
+      "/report/{check_id}/{type}\022{\n\007GetList\022\034.d" +
+      "ata.medical.GetListRequest\032\035.data.medica" +
+      "l.GetListResponse\"3\202\323\344\223\002-\022+/v1/infrared/" +
+      "medical/report/list/{check_id}\022z\n\006Create" +
+      "\022#.data.medical.InfraredMedicalReport\032#." +
+      "data.medical.InfraredMedicalReport\"&\202\323\344\223" +
+      "\002 \"\033/v1/infrared/medical/report:\001*\022\205\001\n\006U" +
+      "pdate\022#.data.medical.InfraredMedicalRepo" +
+      "rt\032#.data.medical.InfraredMedicalReport\"" +
+      "1\202\323\344\223\002+\"&/v1/infrared/medical/report/{ch" +
+      "eck_id}:\001*BR\n\014data.medicalB\032InfraredMedi" +
+      "calReportClassZ&gitlab.yzygs.com/physici" +
+      "an/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11225,20 +16221,44 @@ public final class InfraredMedicalReportClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetRequest_descriptor,
         new java.lang.String[] { "CheckId", });
-    internal_static_data_medical_GetResponse_descriptor =
+    internal_static_data_medical_GetOneRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
+    internal_static_data_medical_GetOneRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_GetOneRequest_descriptor,
+        new java.lang.String[] { "CheckId", "Type", });
+    internal_static_data_medical_GetListRequest_descriptor =
+      getDescriptor().getMessageTypes().get(2);
+    internal_static_data_medical_GetListRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_GetListRequest_descriptor,
+        new java.lang.String[] { "CheckId", });
+    internal_static_data_medical_GetResponse_descriptor =
+      getDescriptor().getMessageTypes().get(3);
     internal_static_data_medical_GetResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetResponse_descriptor,
         new java.lang.String[] { "Report", "CheckRecord", "CheckInfo", });
+    internal_static_data_medical_GetOneResponse_descriptor =
+      getDescriptor().getMessageTypes().get(4);
+    internal_static_data_medical_GetOneResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_GetOneResponse_descriptor,
+        new java.lang.String[] { "Report", "CheckRecord", "CheckInfo", });
+    internal_static_data_medical_GetListResponse_descriptor =
+      getDescriptor().getMessageTypes().get(5);
+    internal_static_data_medical_GetListResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_GetListResponse_descriptor,
+        new java.lang.String[] { "Report", "CheckRecord", "CheckInfo", });
     internal_static_data_medical_InfraredMedicalReport_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_data_medical_InfraredMedicalReport_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_InfraredMedicalReport_descriptor,
-        new java.lang.String[] { "Id", "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", "ClinicCode", "ClinicName", "ApplicationTime", "CheckTime", "SubHealthList", });
+        new java.lang.String[] { "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", "ClinicCode", "ClinicName", "ApplicationTime", "CheckTime", "SubHealthList", "Type", "Version", "DisplayName", "Content", });
     internal_static_data_medical_Syndrome_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_Syndrome_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_Syndrome_descriptor,

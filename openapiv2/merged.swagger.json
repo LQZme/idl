@@ -541,6 +541,22 @@
 						"name": "visitNo",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "检查类别 1.红外检查 2.舌面检查",
+						"format": "int32",
+						"in": "query",
+						"name": "checkType",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "检查项目 2舌面检查  5 全身检查 6 头面检查",
+						"format": "int32",
+						"in": "query",
+						"name": "project",
+						"required": false,
+						"type": "integer"
 					}
 				],
 				"responses": {
@@ -1416,84 +1432,6 @@
 						"description": "方案编码",
 						"in": "path",
 						"name": "check_code",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"status": {
-									"format": "int64",
-									"title": "状态 1启用 -1停用",
-									"type": "string"
-								}
-							},
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "启用、停用",
-				"tags": [
-					"CheckDictService"
-				]
-			}
-		},
-		"/v1/check_dict/{code}": {
-			"delete": {
-				"operationId": "CheckDictService_Delete",
-				"parameters": [
-					{
-						"in": "path",
-						"name": "code",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "删除",
-				"tags": [
-					"CheckDictService"
-				]
-			},
-			"put": {
-				"operationId": "CheckDictService_ChangeStatus",
-				"parameters": [
-					{
-						"description": "方案编码",
-						"in": "path",
-						"name": "code",
 						"required": true,
 						"type": "string"
 					},
@@ -3176,38 +3114,6 @@
 				]
 			}
 		},
-		"/v1/get_mechanism_config": {
-			"get": {
-				"operationId": "MechanismConfigService_GetMechanismConfig",
-				"parameters": [
-					{
-						"description": "机构code",
-						"in": "query",
-						"name": "mechanism_code",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/mechanism_configGetMechanismConfigResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取机构配置项",
-				"tags": [
-					"MechanismConfigService"
-				]
-			}
-		},
 		"/v1/global/agency_push_switch": {
 			"get": {
 				"operationId": "GlobalAgencyPushSwitchService_List",
@@ -3821,7 +3727,7 @@
 		},
 		"/v1/global_config_change": {
 			"put": {
-				"operationId": "MechanismConfigService_GlobalAuthorizeMechanism",
+				"operationId": "MechanismConfigService_GlobalConfig",
 				"parameters": [
 					{
 						"in": "body",
@@ -3847,7 +3753,7 @@
 						}
 					}
 				},
-				"summary": "机构配置项启用、停用",
+				"summary": "全局机构配置项启用、停用",
 				"tags": [
 					"MechanismConfigService"
 				]
@@ -3856,29 +3762,6 @@
 		"/v1/global_config_list": {
 			"get": {
 				"operationId": "MechanismConfigService_GlobalConfigList",
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/mechanism_configGlobalMechanismConfigResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取全局配置列表",
-				"tags": [
-					"MechanismConfigService"
-				]
-			}
-		},
-		"/v1/global_mechanism_config": {
-			"get": {
-				"operationId": "MechanismConfigService_GlobalMechanismConfig",
 				"responses": {
 					"200": {
 						"description": "A successful response.",
@@ -4029,6 +3912,37 @@
 				]
 			}
 		},
+		"/v1/infrared/medical/report/list/{check_id}": {
+			"get": {
+				"operationId": "InfraredMedicalReportService_GetList",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "check_id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalGetListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据报告id获取报告",
+				"tags": [
+					"InfraredMedicalReportService"
+				]
+			}
+		},
 		"/v1/infrared/medical/report/{check_id}": {
 			"get": {
 				"operationId": "InfraredMedicalReportService_Get",
@@ -4132,6 +4046,14 @@
 									"title": "体质信息集合(可以修改)",
 									"type": "array"
 								},
+								"content": {
+									"title": "报告内容（json）",
+									"type": "string"
+								},
+								"display_name": {
+									"title": "报告显示名称，eg：红外检查报告1.0",
+									"type": "string"
+								},
 								"doctor_id": {
 									"title": "医生id",
 									"type": "string"
@@ -4148,10 +4070,6 @@
 									},
 									"title": "中医脏腑经络分区温度",
 									"type": "array"
-								},
-								"id": {
-									"format": "int64",
-									"type": "string"
 								},
 								"last_update_time": {
 									"title": "最后更新时间",
@@ -4224,6 +4142,14 @@
 									},
 									"title": "红外检查中医提示",
 									"type": "array"
+								},
+								"type": {
+									"title": "报告类型",
+									"type": "string"
+								},
+								"version": {
+									"title": "报告版本号，eg：哈希值",
+									"type": "string"
 								}
 							},
 							"title": "报告主体",
@@ -4246,6 +4172,43 @@
 					}
 				},
 				"summary": "更新红外医疗报告",
+				"tags": [
+					"InfraredMedicalReportService"
+				]
+			}
+		},
+		"/v1/infrared/medical/report/{check_id}/{type}": {
+			"get": {
+				"operationId": "InfraredMedicalReportService_GetOne",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "check_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "path",
+						"name": "type",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalGetOneResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据报告id及类型获取报告",
 				"tags": [
 					"InfraredMedicalReportService"
 				]
@@ -4435,38 +4398,6 @@
 				]
 			}
 		},
-		"/v1/mechanism_authorize_change": {
-			"get": {
-				"operationId": "MechanismConfigService_GetMechanismConfig",
-				"parameters": [
-					{
-						"description": "机构code",
-						"in": "query",
-						"name": "mechanism_code",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/mechanism_configGetMechanismConfigResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取机构配置项",
-				"tags": [
-					"MechanismConfigService"
-				]
-			}
-		},
 		"/v1/mechanism_authorize_change/{mechanism_code}": {
 			"put": {
 				"operationId": "MechanismConfigService_MechanismAuthorizeChangeStatus",
@@ -4487,52 +4418,6 @@
 								"status": {
 									"format": "int64",
 									"title": "状态 1启用 -1停用",
-									"type": "string"
-								}
-							},
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "授权机构启用停用",
-				"tags": [
-					"MechanismConfigService"
-				]
-			}
-		},
-		"/v1/mechanism_authorize_check_dict/{check_code}": {
-			"put": {
-				"operationId": "MechanismConfigService_MechanismAuthorizeChangeStatus",
-				"parameters": [
-					{
-						"in": "path",
-						"name": "check_code",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"mechanism_code": {
-									"title": "机构code",
 									"type": "string"
 								}
 							},
@@ -4584,44 +4469,6 @@
 						"description": "A successful response.",
 						"schema": {
 							"$ref": "#/definitions/mechanism_configMechanismAuthorizeListResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取机构配置授权列表",
-				"tags": [
-					"MechanismConfigService"
-				]
-			}
-		},
-		"/v1/mechanism_config": {
-			"get": {
-				"operationId": "MechanismConfigService_ListMechanismAuthorize",
-				"parameters": [
-					{
-						"description": "机构code",
-						"in": "query",
-						"name": "mechanism_code",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"in": "query",
-						"name": "check_code",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/mechanism_configListMechanismAuthorizeResponse"
 						}
 					},
 					"default": {
@@ -4761,106 +4608,6 @@
 					}
 				},
 				"summary": "机构配置项启用、停用",
-				"tags": [
-					"MechanismConfigService"
-				]
-			}
-		},
-		"/v1/mechanism_config_check_dict/{check_code}": {
-			"put": {
-				"operationId": "MechanismConfigService_MechanismConfigChangeStatus",
-				"parameters": [
-					{
-						"description": "配置唯一标识",
-						"in": "path",
-						"name": "check_code",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"status": {
-									"format": "int64",
-									"title": "状态 1启用 -1停用",
-									"type": "string"
-								}
-							},
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "配置项启用、停用",
-				"tags": [
-					"MechanismConfigService"
-				]
-			}
-		},
-		"/v1/mechanism_config_check_dict/{config_code}": {
-			"put": {
-				"operationId": "MechanismConfigService_AuthorizeMechanism",
-				"parameters": [
-					{
-						"description": "配置唯一标识",
-						"in": "path",
-						"name": "config_code",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"mechanism_code": {
-									"title": "机构code",
-									"type": "string"
-								},
-								"status": {
-									"format": "int64",
-									"title": "状态 1启用 -1停用",
-									"type": "string"
-								}
-							},
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "配置项启用、停用",
 				"tags": [
 					"MechanismConfigService"
 				]
@@ -6962,12 +6709,12 @@
 		},
 		"/v1/medicine_fried": {
 			"get": {
-				"operationId": "MedicineFriedService_GetMedicineFriedList",
+				"operationId": "MedicineFriedService_List",
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/apollomedicine_friedListResponse"
+							"$ref": "#/definitions/medicine_friedListResponse"
 						}
 					},
 					"default": {
@@ -6977,13 +6724,13 @@
 						}
 					}
 				},
-				"summary": "中药煎法列表",
+				"summary": "获取列表",
 				"tags": [
 					"MedicineFriedService"
 				]
 			},
 			"post": {
-				"operationId": "MedicineFriedService_CreateMedicineFried",
+				"operationId": "MedicineFriedService_Create",
 				"parameters": [
 					{
 						"in": "body",
@@ -7008,7 +6755,38 @@
 						}
 					}
 				},
-				"summary": "新建中药煎法",
+				"summary": "创建",
+				"tags": [
+					"MedicineFriedService"
+				]
+			},
+			"put": {
+				"operationId": "MedicineFriedService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicine_friedMedicineFried"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicine_friedMedicineFried"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
 				"tags": [
 					"MedicineFriedService"
 				]
@@ -7016,7 +6794,7 @@
 		},
 		"/v1/medicine_fried/{id}": {
 			"delete": {
-				"operationId": "MedicineFriedService_DelMedicineFried",
+				"operationId": "MedicineFriedService_Delete",
 				"parameters": [
 					{
 						"format": "int64",
@@ -7041,61 +6819,7 @@
 						}
 					}
 				},
-				"summary": "删除中药煎法详情",
-				"tags": [
-					"MedicineFriedService"
-				]
-			},
-			"put": {
-				"operationId": "MedicineFriedService_UpdateMedicineFried",
-				"parameters": [
-					{
-						"format": "int64",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"create_time": {
-									"title": "创建时间",
-									"type": "string"
-								},
-								"fried_id": {
-									"title": "id",
-									"type": "string"
-								},
-								"fried_name": {
-									"title": "名称",
-									"type": "string"
-								}
-							},
-							"title": "中药煎法表",
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "更新中药煎法",
+				"summary": "删除",
 				"tags": [
 					"MedicineFriedService"
 				]
@@ -7103,12 +6827,12 @@
 		},
 		"/v1/medicine_oral": {
 			"get": {
-				"operationId": "MedicineOralService_GetMedicineOralList",
+				"operationId": "MedicineOralService_List",
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/apollomedicine_oralListResponse"
+							"$ref": "#/definitions/medicine_oralListResponse"
 						}
 					},
 					"default": {
@@ -7118,13 +6842,13 @@
 						}
 					}
 				},
-				"summary": "中药煎法列表",
+				"summary": "获取列表",
 				"tags": [
 					"MedicineOralService"
 				]
 			},
 			"post": {
-				"operationId": "MedicineOralService_CreateMedicineOral",
+				"operationId": "MedicineOralService_Create",
 				"parameters": [
 					{
 						"in": "body",
@@ -7149,7 +6873,38 @@
 						}
 					}
 				},
-				"summary": "新建中药煎法",
+				"summary": "创建",
+				"tags": [
+					"MedicineOralService"
+				]
+			},
+			"put": {
+				"operationId": "MedicineOralService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicine_oralMedicineOral"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicine_oralMedicineOral"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
 				"tags": [
 					"MedicineOralService"
 				]
@@ -7157,7 +6912,7 @@
 		},
 		"/v1/medicine_oral/{id}": {
 			"delete": {
-				"operationId": "MedicineOralService_DelMedicineOral",
+				"operationId": "MedicineOralService_Delete",
 				"parameters": [
 					{
 						"format": "int64",
@@ -7182,61 +6937,7 @@
 						}
 					}
 				},
-				"summary": "删除中药煎法详情",
-				"tags": [
-					"MedicineOralService"
-				]
-			},
-			"put": {
-				"operationId": "MedicineOralService_UpdateMedicineOral",
-				"parameters": [
-					{
-						"format": "int64",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"create_time": {
-									"title": "创建时间",
-									"type": "string"
-								},
-								"oral_id": {
-									"title": "id",
-									"type": "string"
-								},
-								"oral_name": {
-									"title": "名称",
-									"type": "string"
-								}
-							},
-							"title": "中药服法表",
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "更新中药煎法",
+				"summary": "删除",
 				"tags": [
 					"MedicineOralService"
 				]
@@ -8469,14 +8170,6 @@
 						"name": "switch_code",
 						"required": false,
 						"type": "string"
-					},
-					{
-						"description": "范围，1全局 2个人",
-						"format": "int64",
-						"in": "query",
-						"name": "scope",
-						"required": false,
-						"type": "string"
 					}
 				],
 				"responses": {
@@ -8603,7 +8296,7 @@
 						"type": "string"
 					},
 					{
-						"description": "1配置项列表 2个人配置列表 3全局配置列表",
+						"description": "1配置项列表 2个人配置列表",
 						"format": "int64",
 						"in": "query",
 						"name": "source",
@@ -9338,30 +9031,6 @@
 			},
 			"type": "object"
 		},
-		"apollomedicine_friedListResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/medicine_friedMedicineFried",
-						"type": "object"
-					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"apollomedicine_oralListResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/medicine_oralMedicineOral",
-						"type": "object"
-					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
 		"apolloprescriptionCreateUpdateResponse": {
 			"properties": {
 				"create_time": {
@@ -9818,12 +9487,17 @@
 		},
 		"check_dictCheckDict": {
 			"properties": {
+				"check_code": {
+					"title": "唯一标识",
+					"type": "string"
+				},
 				"check_name": {
 					"title": "检查名称",
 					"type": "string"
 				},
-				"code": {
-					"title": "唯一标识",
+				"delete": {
+					"format": "int64",
+					"title": "是否删除0正常1删除",
 					"type": "string"
 				},
 				"enable": {
@@ -9865,12 +9539,12 @@
 		},
 		"check_dictCheckDictUpdateRequest": {
 			"properties": {
-				"check_name": {
-					"title": "检查名称",
+				"check_code": {
+					"title": "唯一标识",
 					"type": "string"
 				},
-				"code": {
-					"title": "唯一标识",
+				"check_name": {
+					"title": "检查名称",
 					"type": "string"
 				},
 				"remark": {
@@ -9888,11 +9562,6 @@
 						"type": "object"
 					},
 					"type": "array"
-				},
-				"scope": {
-					"format": "int64",
-					"title": "范围，1全局 2个人",
-					"type": "string"
 				}
 			},
 			"type": "object"
@@ -9939,36 +9608,44 @@
 					"title": "操作人",
 					"type": "string"
 				},
-				"scope": {
-					"format": "int64",
-					"title": "范围，1全局 2个人",
-					"type": "string"
-				},
 				"status": {
 					"format": "int64",
 					"title": "状态 1开启 -1停用",
 					"type": "string"
 				},
 				"switch_code": {
-					"title": "开关唯一标识",
+					"title": "配置唯一标识",
 					"type": "string"
 				},
 				"switch_name": {
-					"title": "开关名称",
+					"title": "配置名称",
+					"type": "string"
+				},
+				"switch_type": {
+					"format": "int64",
+					"title": "类型 1开关 2text",
 					"type": "string"
 				},
 				"username": {
 					"title": "用户名",
 					"type": "string"
+				},
+				"value": {
+					"title": "配置值",
+					"type": "string"
 				}
 			},
-			"title": "开关配置表",
+			"title": "个人配置表",
 			"type": "object"
 		},
 		"config_switchSwitchItem": {
 			"properties": {
 				"code": {
 					"title": "唯一标识",
+					"type": "string"
+				},
+				"default_value": {
+					"title": "默认值",
 					"type": "string"
 				},
 				"enabled": {
@@ -9981,7 +9658,7 @@
 					"type": "string"
 				},
 				"name": {
-					"title": "开关名称",
+					"title": "配置名称",
 					"type": "string"
 				},
 				"operation_time": {
@@ -9992,13 +9669,18 @@
 					"title": "操作人",
 					"type": "string"
 				},
+				"switch_type": {
+					"format": "int64",
+					"title": "类型 1开关 2text",
+					"type": "string"
+				},
 				"user_allowed": {
 					"format": "int64",
 					"title": "是否允许用户配置，1是 -1否",
 					"type": "string"
 				}
 			},
-			"title": "开关配置项表",
+			"title": "配置项表",
 			"type": "object"
 		},
 		"datamedicalSyndrome": {
@@ -12995,18 +12677,6 @@
 			},
 			"type": "object"
 		},
-		"mechanism_configConfigItem": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/mechanism_configMechanismConfig",
-						"type": "object"
-					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
 		"mechanism_configGetMechanismConfigResponse": {
 			"properties": {
 				"items": {
@@ -13021,24 +12691,11 @@
 		},
 		"mechanism_configGlobalMechanismConfigResponse": {
 			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/mechanism_configMechanismConfig",
-						"type": "object"
+				"item": {
+					"additionalProperties": {
+						"type": "string"
 					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"mechanism_configListMechanismAuthorizeResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/mechanism_configMechanismAuthorize",
-						"type": "object"
-					},
-					"type": "array"
+					"type": "object"
 				}
 			},
 			"type": "object"
@@ -13062,6 +12719,7 @@
 					"type": "string"
 				},
 				"status": {
+					"format": "int64",
 					"title": "状态 1开启 -1停用",
 					"type": "string"
 				}
@@ -13084,7 +12742,7 @@
 		"mechanism_configMechanismConfig": {
 			"properties": {
 				"config_code": {
-					"title": "配置唯一标识",
+					"title": "配置唯一标识，关联检查项字典唯一标识",
 					"type": "string"
 				},
 				"config_name": {
@@ -13092,7 +12750,7 @@
 					"type": "string"
 				},
 				"config_type": {
-					"title": "配置类型",
+					"title": "配置类型 'switch','select','text'",
 					"type": "string"
 				},
 				"config_value": {
@@ -13100,7 +12758,7 @@
 					"type": "string"
 				},
 				"dict_type": {
-					"title": "字典类型",
+					"title": "字典类型  'check' 检查",
 					"type": "string"
 				},
 				"id": {
@@ -13111,17 +12769,9 @@
 					"title": "机构code",
 					"type": "string"
 				},
-				"operation_time": {
-					"title": "操作时间",
-					"type": "string"
-				},
-				"operator": {
-					"title": "操作人",
-					"type": "string"
-				},
 				"scope": {
 					"format": "int64",
-					"title": "范围，1全局 2个人",
+					"title": "范围，1全局 2机构",
 					"type": "string"
 				}
 			},
@@ -13130,11 +12780,11 @@
 		},
 		"mechanism_configMechanismConfigListResponse": {
 			"properties": {
-				"MechanismConfig": {
-					"items": {
+				"items": {
+					"additionalProperties": {
 						"type": "string"
 					},
-					"type": "array"
+					"type": "object"
 				}
 			},
 			"type": "object"
@@ -16093,6 +15743,52 @@
 			"title": "环境信息",
 			"type": "object"
 		},
+		"medicalGetListResponse": {
+			"properties": {
+				"check_info": {
+					"items": {
+						"$ref": "#/definitions/medicalInfraredCheckResponse",
+						"type": "object"
+					},
+					"title": "检查信息",
+					"type": "array"
+				},
+				"check_record": {
+					"$ref": "#/definitions/medicalCheckRecordVo",
+					"title": "检查记录"
+				},
+				"report": {
+					"items": {
+						"$ref": "#/definitions/medicalInfraredMedicalReport",
+						"type": "object"
+					},
+					"title": "报告主体",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"medicalGetOneResponse": {
+			"properties": {
+				"check_info": {
+					"items": {
+						"$ref": "#/definitions/medicalInfraredCheckResponse",
+						"type": "object"
+					},
+					"title": "检查信息",
+					"type": "array"
+				},
+				"check_record": {
+					"$ref": "#/definitions/medicalCheckRecordVo",
+					"title": "检查记录"
+				},
+				"report": {
+					"$ref": "#/definitions/medicalInfraredMedicalReport",
+					"title": "报告主体"
+				}
+			},
+			"type": "object"
+		},
 		"medicalGetResponse": {
 			"properties": {
 				"check_info": {
@@ -16302,6 +15998,14 @@
 					"title": "体质信息集合(可以修改)",
 					"type": "array"
 				},
+				"content": {
+					"title": "报告内容（json）",
+					"type": "string"
+				},
+				"display_name": {
+					"title": "报告显示名称，eg：红外检查报告1.0",
+					"type": "string"
+				},
 				"doctor_id": {
 					"title": "医生id",
 					"type": "string"
@@ -16318,10 +16022,6 @@
 					},
 					"title": "中医脏腑经络分区温度",
 					"type": "array"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
 				},
 				"last_update_time": {
 					"title": "最后更新时间",
@@ -16394,6 +16094,14 @@
 					},
 					"title": "红外检查中医提示",
 					"type": "array"
+				},
+				"type": {
+					"title": "报告类型",
+					"type": "string"
+				},
+				"version": {
+					"title": "报告版本号，eg：哈希值",
+					"type": "string"
 				}
 			},
 			"title": "报告主体",
@@ -16695,11 +16403,6 @@
 				},
 				"endTime": {
 					"title": "创建日期-结束时间 yyyy-MM-dd HH:mm:ss",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"title": "主键",
 					"type": "string"
 				},
 				"pageNum": {
@@ -17268,11 +16971,6 @@
 			"properties": {
 				"checkId": {
 					"title": "检查id",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"title": "主键id",
 					"type": "string"
 				},
 				"message": {
@@ -20321,13 +20019,12 @@
 					"title": "创建时间",
 					"type": "string"
 				},
-				"id": {
-					"format": "int64",
-					"title": "主键id",
-					"type": "string"
-				},
 				"originParam": {
 					"title": "原始请求参数",
+					"type": "string"
+				},
+				"requestId": {
+					"title": "请求id，根据请求id更新",
 					"type": "string"
 				},
 				"requestParam": {
@@ -23907,7 +23604,7 @@
 			"properties": {
 				"patients": {
 					"items": {
-						"$ref": "#/definitions/patientPatient",
+						"$ref": "#/definitions/patientPatientResponse",
 						"type": "object"
 					},
 					"title": "患者列表",
@@ -24517,6 +24214,10 @@
 					"title": "加工类型，中药服法id",
 					"type": "string"
 				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
 				"medical_record_id": {
 					"format": "int64",
 					"title": "病历id",
@@ -24541,14 +24242,6 @@
 				}
 			},
 			"type": "object"
-		},
-		"protobufNullValue": {
-			"default": "NULL_VALUE",
-			"description": "`NullValue` is a singleton enumeration to represent the null value for the\n`Value` type union.\n\nThe JSON representation for `NullValue` is JSON `null`.\n\n - NULL_VALUE: Null value.",
-			"enum": [
-				"NULL_VALUE"
-			],
-			"type": "string"
 		},
 		"qibo_assistantAssistantItem": {
 			"properties": {
@@ -25295,92 +24988,6 @@
 				}
 			},
 			"title": "舌象脉象字典表",
-			"type": "object"
-		},
-		"userDepartment": {
-			"properties": {
-				"code": {
-					"title": "部门编码",
-					"type": "string"
-				},
-				"name": {
-					"title": "部门名称",
-					"type": "string"
-				}
-			},
-			"title": "部门",
-			"type": "object"
-		},
-		"userInfo": {
-			"properties": {
-				"access_token": {
-					"title": "访问令牌",
-					"type": "string"
-				},
-				"avatar": {
-					"title": "头像",
-					"type": "string"
-				},
-				"departments": {
-					"items": {
-						"$ref": "#/definitions/userDepartment",
-						"type": "object"
-					},
-					"title": "部门",
-					"type": "array"
-				},
-				"email": {
-					"title": "邮箱",
-					"type": "string"
-				},
-				"expires_at": {
-					"title": "过期时间",
-					"type": "string"
-				},
-				"name": {
-					"title": "姓名",
-					"type": "string"
-				},
-				"roles": {
-					"items": {
-						"$ref": "#/definitions/userRole",
-						"type": "object"
-					},
-					"title": "角色",
-					"type": "array"
-				},
-				"username": {
-					"title": "用户名/登录账号",
-					"type": "string"
-				}
-			},
-			"title": "用户信息",
-			"type": "object"
-		},
-		"userPasswordLoginRequest": {
-			"properties": {
-				"password": {
-					"type": "string"
-				},
-				"username": {
-					"type": "string"
-				}
-			},
-			"title": "账号密码登录请求",
-			"type": "object"
-		},
-		"userRole": {
-			"properties": {
-				"code": {
-					"title": "角色编码",
-					"type": "string"
-				},
-				"name": {
-					"title": "角色名称",
-					"type": "string"
-				}
-			},
-			"title": "角色",
 			"type": "object"
 		},
 		"western_algorithmCheckListItem": {
