@@ -4550,69 +4550,6 @@
 				]
 			}
 		},
-		"/v1/mechanism_config_change/{config_code}": {
-			"put": {
-				"operationId": "MechanismConfigService_AuthorizeMechanism",
-				"parameters": [
-					{
-						"description": "配置唯一标识",
-						"in": "path",
-						"name": "config_code",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"config_name": {
-									"title": "配置名称",
-									"type": "string"
-								},
-								"config_type": {
-									"title": "配置类型 'switch','select','text'",
-									"type": "string"
-								},
-								"config_value": {
-									"title": "状态 1启用 -1停用",
-									"type": "string"
-								},
-								"dict_type": {
-									"title": "字典类型  'check' 检查",
-									"type": "string"
-								},
-								"mechanism_code": {
-									"title": "机构code",
-									"type": "string"
-								}
-							},
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "机构配置项启用、停用",
-				"tags": [
-					"MechanismConfigService"
-				]
-			}
-		},
 		"/v1/mechanism_config_list": {
 			"get": {
 				"operationId": "MechanismConfigService_GetMechanismConfig",
@@ -9495,14 +9432,18 @@
 					"title": "检查名称",
 					"type": "string"
 				},
-				"delete": {
-					"format": "int64",
-					"title": "是否删除0正常1删除",
-					"type": "string"
-				},
 				"enable": {
 					"format": "int64",
 					"title": "状态 1开启 -1停用",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"is_delete": {
+					"format": "int64",
+					"title": "是否删除0正常1删除",
 					"type": "string"
 				},
 				"operation_time": {
