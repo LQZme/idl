@@ -13,7 +13,7 @@ service MechanismConfigService {
   // 机构配置项启用、停用
   rpc AuthorizeMechanism(AuthorizeMechanismRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
-      put: "/v1/mechanism_config_change/{config_code}"
+      put: "/v1/mechanism_config_change"
       body: "*"
     };
   };
