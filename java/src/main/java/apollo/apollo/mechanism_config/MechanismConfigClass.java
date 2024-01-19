@@ -6486,8 +6486,8 @@ public final class MechanismConfigClass {
 
   }
 
-  public interface ListMechanismAuthorizeRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.mechanism_config.ListMechanismAuthorizeRequest)
+  public interface MechanismAuthorizeListRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.mechanism_config.MechanismAuthorizeListRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -6523,18 +6523,18 @@ public final class MechanismConfigClass {
         getConfigCodeBytes();
   }
   /**
-   * Protobuf type {@code apollo.mechanism_config.ListMechanismAuthorizeRequest}
+   * Protobuf type {@code apollo.mechanism_config.MechanismAuthorizeListRequest}
    */
-  public static final class ListMechanismAuthorizeRequest extends
+  public static final class MechanismAuthorizeListRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.mechanism_config.ListMechanismAuthorizeRequest)
-      ListMechanismAuthorizeRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.mechanism_config.MechanismAuthorizeListRequest)
+      MechanismAuthorizeListRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use ListMechanismAuthorizeRequest.newBuilder() to construct.
-    private ListMechanismAuthorizeRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use MechanismAuthorizeListRequest.newBuilder() to construct.
+    private MechanismAuthorizeListRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private ListMechanismAuthorizeRequest() {
+    private MechanismAuthorizeListRequest() {
       mechanismCode_ = "";
       configCode_ = "";
     }
@@ -6543,20 +6543,20 @@ public final class MechanismConfigClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new ListMechanismAuthorizeRequest();
+      return new MechanismAuthorizeListRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_ListMechanismAuthorizeRequest_descriptor;
+      return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismAuthorizeListRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_ListMechanismAuthorizeRequest_fieldAccessorTable
+      return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismAuthorizeListRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest.class, apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest.Builder.class);
+              apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest.class, apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest.Builder.class);
     }
 
     public static final int MECHANISM_CODE_FIELD_NUMBER = 1;
@@ -6690,10 +6690,10 @@ public final class MechanismConfigClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest)) {
+      if (!(obj instanceof apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest)) {
         return super.equals(obj);
       }
-      apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest other = (apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest) obj;
+      apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest other = (apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest) obj;
 
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
@@ -6719,44 +6719,44 @@ public final class MechanismConfigClass {
       return hash;
     }
 
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest parseFrom(byte[] data)
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest parseFrom(java.io.InputStream input)
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -6764,26 +6764,26 @@ public final class MechanismConfigClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest parseDelimitedFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -6796,7 +6796,7 @@ public final class MechanismConfigClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest prototype) {
+    public static Builder newBuilder(apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -6812,26 +6812,26 @@ public final class MechanismConfigClass {
       return builder;
     }
     /**
-     * Protobuf type {@code apollo.mechanism_config.ListMechanismAuthorizeRequest}
+     * Protobuf type {@code apollo.mechanism_config.MechanismAuthorizeListRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.mechanism_config.ListMechanismAuthorizeRequest)
-        apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.mechanism_config.MechanismAuthorizeListRequest)
+        apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_ListMechanismAuthorizeRequest_descriptor;
+        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismAuthorizeListRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_ListMechanismAuthorizeRequest_fieldAccessorTable
+        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismAuthorizeListRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest.class, apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest.Builder.class);
+                apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest.class, apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest.Builder.class);
       }
 
-      // Construct using apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest.newBuilder()
+      // Construct using apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest.newBuilder()
       private Builder() {
 
       }
@@ -6853,17 +6853,17 @@ public final class MechanismConfigClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_ListMechanismAuthorizeRequest_descriptor;
+        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismAuthorizeListRequest_descriptor;
       }
 
       @java.lang.Override
-      public apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest getDefaultInstanceForType() {
-        return apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest.getDefaultInstance();
+      public apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest getDefaultInstanceForType() {
+        return apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest build() {
-        apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest result = buildPartial();
+      public apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest build() {
+        apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -6871,14 +6871,14 @@ public final class MechanismConfigClass {
       }
 
       @java.lang.Override
-      public apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest buildPartial() {
-        apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest result = new apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest(this);
+      public apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest buildPartial() {
+        apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest result = new apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest result) {
+      private void buildPartial0(apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.mechanismCode_ = mechanismCode_;
@@ -6922,16 +6922,16 @@ public final class MechanismConfigClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest) {
-          return mergeFrom((apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest)other);
+        if (other instanceof apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest) {
+          return mergeFrom((apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest other) {
-        if (other == apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest other) {
+        if (other == apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest.getDefaultInstance()) return this;
         if (!other.getMechanismCode().isEmpty()) {
           mechanismCode_ = other.mechanismCode_;
           bitField0_ |= 0x00000001;
@@ -7171,23 +7171,23 @@ public final class MechanismConfigClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.mechanism_config.ListMechanismAuthorizeRequest)
+      // @@protoc_insertion_point(builder_scope:apollo.mechanism_config.MechanismAuthorizeListRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.mechanism_config.ListMechanismAuthorizeRequest)
-    private static final apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.mechanism_config.MechanismAuthorizeListRequest)
+    private static final apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest();
+      DEFAULT_INSTANCE = new apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest();
     }
 
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest getDefaultInstance() {
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<ListMechanismAuthorizeRequest>
-        PARSER = new com.google.protobuf.AbstractParser<ListMechanismAuthorizeRequest>() {
+    private static final com.google.protobuf.Parser<MechanismAuthorizeListRequest>
+        PARSER = new com.google.protobuf.AbstractParser<MechanismAuthorizeListRequest>() {
       @java.lang.Override
-      public ListMechanismAuthorizeRequest parsePartialFrom(
+      public MechanismAuthorizeListRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -7206,17 +7206,17 @@ public final class MechanismConfigClass {
       }
     };
 
-    public static com.google.protobuf.Parser<ListMechanismAuthorizeRequest> parser() {
+    public static com.google.protobuf.Parser<MechanismAuthorizeListRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<ListMechanismAuthorizeRequest> getParserForType() {
+    public com.google.protobuf.Parser<MechanismAuthorizeListRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeRequest getDefaultInstanceForType() {
+    public apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -7903,8 +7903,8 @@ public final class MechanismConfigClass {
 
   }
 
-  public interface ListMechanismAuthorizeResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.mechanism_config.ListMechanismAuthorizeResponse)
+  public interface MechanismAuthorizeListResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.mechanism_config.MechanismAuthorizeListResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -7932,18 +7932,18 @@ public final class MechanismConfigClass {
         int index);
   }
   /**
-   * Protobuf type {@code apollo.mechanism_config.ListMechanismAuthorizeResponse}
+   * Protobuf type {@code apollo.mechanism_config.MechanismAuthorizeListResponse}
    */
-  public static final class ListMechanismAuthorizeResponse extends
+  public static final class MechanismAuthorizeListResponse extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.mechanism_config.ListMechanismAuthorizeResponse)
-      ListMechanismAuthorizeResponseOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.mechanism_config.MechanismAuthorizeListResponse)
+      MechanismAuthorizeListResponseOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use ListMechanismAuthorizeResponse.newBuilder() to construct.
-    private ListMechanismAuthorizeResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use MechanismAuthorizeListResponse.newBuilder() to construct.
+    private MechanismAuthorizeListResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private ListMechanismAuthorizeResponse() {
+    private MechanismAuthorizeListResponse() {
       items_ = java.util.Collections.emptyList();
     }
 
@@ -7951,20 +7951,20 @@ public final class MechanismConfigClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new ListMechanismAuthorizeResponse();
+      return new MechanismAuthorizeListResponse();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_ListMechanismAuthorizeResponse_descriptor;
+      return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismAuthorizeListResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_ListMechanismAuthorizeResponse_fieldAccessorTable
+      return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismAuthorizeListResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse.class, apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse.Builder.class);
+              apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse.class, apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse.Builder.class);
     }
 
     public static final int ITEMS_FIELD_NUMBER = 1;
@@ -8048,10 +8048,10 @@ public final class MechanismConfigClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse)) {
+      if (!(obj instanceof apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse)) {
         return super.equals(obj);
       }
-      apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse other = (apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse) obj;
+      apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse other = (apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse) obj;
 
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
@@ -8075,44 +8075,44 @@ public final class MechanismConfigClass {
       return hash;
     }
 
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse parseFrom(byte[] data)
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse parseFrom(java.io.InputStream input)
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -8120,26 +8120,26 @@ public final class MechanismConfigClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse parseDelimitedFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -8152,7 +8152,7 @@ public final class MechanismConfigClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse prototype) {
+    public static Builder newBuilder(apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -8168,26 +8168,26 @@ public final class MechanismConfigClass {
       return builder;
     }
     /**
-     * Protobuf type {@code apollo.mechanism_config.ListMechanismAuthorizeResponse}
+     * Protobuf type {@code apollo.mechanism_config.MechanismAuthorizeListResponse}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.mechanism_config.ListMechanismAuthorizeResponse)
-        apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponseOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.mechanism_config.MechanismAuthorizeListResponse)
+        apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_ListMechanismAuthorizeResponse_descriptor;
+        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismAuthorizeListResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_ListMechanismAuthorizeResponse_fieldAccessorTable
+        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismAuthorizeListResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse.class, apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse.Builder.class);
+                apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse.class, apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse.Builder.class);
       }
 
-      // Construct using apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse.newBuilder()
+      // Construct using apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse.newBuilder()
       private Builder() {
 
       }
@@ -8214,17 +8214,17 @@ public final class MechanismConfigClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_ListMechanismAuthorizeResponse_descriptor;
+        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismAuthorizeListResponse_descriptor;
       }
 
       @java.lang.Override
-      public apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse getDefaultInstanceForType() {
-        return apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse.getDefaultInstance();
+      public apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse getDefaultInstanceForType() {
+        return apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse build() {
-        apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse result = buildPartial();
+      public apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse build() {
+        apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -8232,15 +8232,15 @@ public final class MechanismConfigClass {
       }
 
       @java.lang.Override
-      public apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse buildPartial() {
-        apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse result = new apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse(this);
+      public apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse buildPartial() {
+        apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse result = new apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse(this);
         buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse result) {
+      private void buildPartialRepeatedFields(apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse result) {
         if (itemsBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
             items_ = java.util.Collections.unmodifiableList(items_);
@@ -8252,7 +8252,7 @@ public final class MechanismConfigClass {
         }
       }
 
-      private void buildPartial0(apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse result) {
+      private void buildPartial0(apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse result) {
         int from_bitField0_ = bitField0_;
       }
 
@@ -8290,16 +8290,16 @@ public final class MechanismConfigClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse) {
-          return mergeFrom((apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse)other);
+        if (other instanceof apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse) {
+          return mergeFrom((apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse other) {
-        if (other == apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse.getDefaultInstance()) return this;
+      public Builder mergeFrom(apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse other) {
+        if (other == apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse.getDefaultInstance()) return this;
         if (itemsBuilder_ == null) {
           if (!other.items_.isEmpty()) {
             if (items_.isEmpty()) {
@@ -8634,23 +8634,23 @@ public final class MechanismConfigClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.mechanism_config.ListMechanismAuthorizeResponse)
+      // @@protoc_insertion_point(builder_scope:apollo.mechanism_config.MechanismAuthorizeListResponse)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.mechanism_config.ListMechanismAuthorizeResponse)
-    private static final apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.mechanism_config.MechanismAuthorizeListResponse)
+    private static final apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse();
+      DEFAULT_INSTANCE = new apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse();
     }
 
-    public static apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse getDefaultInstance() {
+    public static apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<ListMechanismAuthorizeResponse>
-        PARSER = new com.google.protobuf.AbstractParser<ListMechanismAuthorizeResponse>() {
+    private static final com.google.protobuf.Parser<MechanismAuthorizeListResponse>
+        PARSER = new com.google.protobuf.AbstractParser<MechanismAuthorizeListResponse>() {
       @java.lang.Override
-      public ListMechanismAuthorizeResponse parsePartialFrom(
+      public MechanismAuthorizeListResponse parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -8669,17 +8669,17 @@ public final class MechanismConfigClass {
       }
     };
 
-    public static com.google.protobuf.Parser<ListMechanismAuthorizeResponse> parser() {
+    public static com.google.protobuf.Parser<MechanismAuthorizeListResponse> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<ListMechanismAuthorizeResponse> getParserForType() {
+    public com.google.protobuf.Parser<MechanismAuthorizeListResponse> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.mechanism_config.MechanismConfigClass.ListMechanismAuthorizeResponse getDefaultInstanceForType() {
+    public apollo.mechanism_config.MechanismConfigClass.MechanismAuthorizeListResponse getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -10603,20 +10603,20 @@ public final class MechanismConfigClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_mechanism_config_AuthorizeMechanismRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_mechanism_config_ListMechanismAuthorizeRequest_descriptor;
+    internal_static_apollo_mechanism_config_MechanismAuthorizeListRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_mechanism_config_ListMechanismAuthorizeRequest_fieldAccessorTable;
+      internal_static_apollo_mechanism_config_MechanismAuthorizeListRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_mechanism_config_MechanismAuthorizeChangeStatusRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_mechanism_config_MechanismAuthorizeChangeStatusRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_mechanism_config_ListMechanismAuthorizeResponse_descriptor;
+    internal_static_apollo_mechanism_config_MechanismAuthorizeListResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_mechanism_config_ListMechanismAuthorizeResponse_fieldAccessorTable;
+      internal_static_apollo_mechanism_config_MechanismAuthorizeListResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_mechanism_config_MechanismAuthorizeCheckDictStatusRequest_descriptor;
   private static final 
@@ -10661,50 +10661,50 @@ public final class MechanismConfigClass {
       "est\022\023\n\013config_code\030\001 \001(\t\022\026\n\016mechanism_co" +
       "de\030\002 \001(\t\022\024\n\014config_value\030\003 \001(\t\022\023\n\013config" +
       "_name\030\004 \001(\t\022\021\n\tdict_type\030\005 \001(\t\022\023\n\013config" +
-      "_type\030\006 \001(\t\"L\n\035ListMechanismAuthorizeReq" +
+      "_type\030\006 \001(\t\"L\n\035MechanismAuthorizeListReq" +
       "uest\022\026\n\016mechanism_code\030\001 \001(\t\022\023\n\013config_c" +
       "ode\030\002 \001(\t\"O\n%MechanismAuthorizeChangeSta" +
       "tusRequest\022\026\n\016mechanism_code\030\001 \001(\t\022\016\n\006st" +
-      "atus\030\002 \001(\003\"\\\n\036ListMechanismAuthorizeResp" +
+      "atus\030\002 \001(\003\"\\\n\036MechanismAuthorizeListResp" +
       "onse\022:\n\005items\030\001 \003(\0132+.apollo.mechanism_c" +
       "onfig.MechanismAuthorize\"R\n(MechanismAut" +
       "horizeCheckDictStatusRequest\022\026\n\016mechanis" +
       "m_code\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\"4\n\032Mechanis" +
       "mConfigListRequest\022\026\n\016mechanism_code\030\001 \001" +
       "(\t\"6\n\033MechanismConfigListResponse\022\027\n\017Mec" +
-      "hanismConfig\030\001 \003(\t2\200\t\n\026MechanismConfigSe" +
-      "rvice\022\232\001\n\022AuthorizeMechanism\0222.apollo.me" +
+      "hanismConfig\030\001 \003(\t2\372\010\n\026MechanismConfigSe" +
+      "rvice\022\226\001\n\022AuthorizeMechanism\0222.apollo.me" +
       "chanism_config.AuthorizeMechanismRequest" +
-      "\032\026.google.protobuf.Empty\"8\202\323\344\223\0022\032-/v1/me" +
-      "chanism_config_check_dict/{config_code}:" +
-      "\001*\022\177\n\014GlobalConfig\0222.apollo.mechanism_co" +
-      "nfig.AuthorizeMechanismRequest\032\026.google." +
-      "protobuf.Empty\"#\202\323\344\223\002\035\032\030/v1/global_confi" +
-      "g_change:\001*\022\214\001\n\025GlobalMechanismConfig\022\026." +
-      "google.protobuf.Empty\0326.apollo.mechanism" +
-      "_config.GlobalMechanismConfigResponse\"#\202" +
-      "\323\344\223\002\035\022\033/v1/global_mechanism_config\022\247\001\n\026L" +
-      "istMechanismAuthorize\0226.apollo.mechanism" +
-      "_config.ListMechanismAuthorizeRequest\0327." +
-      "apollo.mechanism_config.ListMechanismAut" +
-      "horizeResponse\"\034\202\323\344\223\002\026\022\024/v1/mechanism_co" +
-      "nfig\022\264\001\n\036MechanismAuthorizeChangeStatus\022" +
-      ">.apollo.mechanism_config.MechanismAutho" +
-      "rizeChangeStatusRequest\032\026.google.protobu" +
-      "f.Empty\":\202\323\344\223\0024\032//v1/mechanism_authorize" +
-      "_change/{mechanism_code}:\001*\022\245\001\n\022GetMecha" +
-      "nismConfig\0222.apollo.mechanism_config.Get" +
-      "MechanismConfigRequest\0323.apollo.mechanis" +
-      "m_config.GetMechanismConfigResponse\"&\202\323\344" +
-      "\223\002 \022\036/v1/mechanism_authorize_change\022\257\001\n\023" +
-      "MechanismConfigList\0223.apollo.mechanism_c" +
-      "onfig.MechanismConfigListRequest\0324.apoll" +
-      "o.mechanism_config.MechanismConfigListRe" +
-      "sponse\"-\202\323\344\223\002\'\022%/v1/mechanism_config/{me" +
-      "chanism_code}Bj\n\027apollo.mechanism_config" +
-      "B\024MechanismConfigClassZ9gitlab.yzygs.com" +
-      "/physician/idl/go/apollo/mechanism_confi" +
-      "gb\006proto3"
+      "\032\026.google.protobuf.Empty\"4\202\323\344\223\002.\032)/v1/me" +
+      "chanism_config_change/{config_code}:\001*\022\177" +
+      "\n\014GlobalConfig\0222.apollo.mechanism_config" +
+      ".AuthorizeMechanismRequest\032\026.google.prot" +
+      "obuf.Empty\"#\202\323\344\223\002\035\032\030/v1/global_config_ch" +
+      "ange:\001*\022\202\001\n\020GlobalConfigList\022\026.google.pr" +
+      "otobuf.Empty\0326.apollo.mechanism_config.G" +
+      "lobalMechanismConfigResponse\"\036\202\323\344\223\002\030\022\026/v" +
+      "1/global_config_list\022\257\001\n\026MechanismAuthor" +
+      "izeList\0226.apollo.mechanism_config.Mechan" +
+      "ismAuthorizeListRequest\0327.apollo.mechani" +
+      "sm_config.MechanismAuthorizeListResponse" +
+      "\"$\202\323\344\223\002\036\022\034/v1/mechanism_authorize_list\022\264" +
+      "\001\n\036MechanismAuthorizeChangeStatus\022>.apol" +
+      "lo.mechanism_config.MechanismAuthorizeCh" +
+      "angeStatusRequest\032\026.google.protobuf.Empt" +
+      "y\":\202\323\344\223\0024\032//v1/mechanism_authorize_chang" +
+      "e/{mechanism_code}:\001*\022\245\001\n\022GetMechanismCo" +
+      "nfig\0222.apollo.mechanism_config.GetMechan" +
+      "ismConfigRequest\0323.apollo.mechanism_conf" +
+      "ig.GetMechanismConfigResponse\"&\202\323\344\223\002 \022\036/" +
+      "v1/mechanism_authorize_change\022\257\001\n\023Mechan" +
+      "ismConfigList\0223.apollo.mechanism_config." +
+      "MechanismConfigListRequest\0324.apollo.mech" +
+      "anism_config.MechanismConfigListResponse" +
+      "\"-\202\323\344\223\002\'\022%/v1/mechanism_config/{mechanis" +
+      "m_code}Bj\n\027apollo.mechanism_configB\024Mech" +
+      "anismConfigClassZ9gitlab.yzygs.com/physi" +
+      "cian/idl/go/apollo/mechanism_configb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10748,11 +10748,11 @@ public final class MechanismConfigClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_AuthorizeMechanismRequest_descriptor,
         new java.lang.String[] { "ConfigCode", "MechanismCode", "ConfigValue", "ConfigName", "DictType", "ConfigType", });
-    internal_static_apollo_mechanism_config_ListMechanismAuthorizeRequest_descriptor =
+    internal_static_apollo_mechanism_config_MechanismAuthorizeListRequest_descriptor =
       getDescriptor().getMessageTypes().get(6);
-    internal_static_apollo_mechanism_config_ListMechanismAuthorizeRequest_fieldAccessorTable = new
+    internal_static_apollo_mechanism_config_MechanismAuthorizeListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_mechanism_config_ListMechanismAuthorizeRequest_descriptor,
+        internal_static_apollo_mechanism_config_MechanismAuthorizeListRequest_descriptor,
         new java.lang.String[] { "MechanismCode", "ConfigCode", });
     internal_static_apollo_mechanism_config_MechanismAuthorizeChangeStatusRequest_descriptor =
       getDescriptor().getMessageTypes().get(7);
@@ -10760,11 +10760,11 @@ public final class MechanismConfigClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_MechanismAuthorizeChangeStatusRequest_descriptor,
         new java.lang.String[] { "MechanismCode", "Status", });
-    internal_static_apollo_mechanism_config_ListMechanismAuthorizeResponse_descriptor =
+    internal_static_apollo_mechanism_config_MechanismAuthorizeListResponse_descriptor =
       getDescriptor().getMessageTypes().get(8);
-    internal_static_apollo_mechanism_config_ListMechanismAuthorizeResponse_fieldAccessorTable = new
+    internal_static_apollo_mechanism_config_MechanismAuthorizeListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_mechanism_config_ListMechanismAuthorizeResponse_descriptor,
+        internal_static_apollo_mechanism_config_MechanismAuthorizeListResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_apollo_mechanism_config_MechanismAuthorizeCheckDictStatusRequest_descriptor =
       getDescriptor().getMessageTypes().get(9);

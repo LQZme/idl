@@ -50,10 +50,10 @@
         ]
       }
     },
-    "/v1/global_mechanism_config": {
+    "/v1/global_config_list": {
       "get": {
         "summary": "获取全局配置列表",
-        "operationId": "MechanismConfigService_GlobalMechanismConfig",
+        "operationId": "MechanismConfigService_GlobalConfigList",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -153,15 +153,15 @@
         ]
       }
     },
-    "/v1/mechanism_config": {
+    "/v1/mechanism_authorize_list": {
       "get": {
         "summary": "获取机构配置授权列表",
-        "operationId": "MechanismConfigService_ListMechanismAuthorize",
+        "operationId": "MechanismConfigService_MechanismAuthorizeList",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/mechanism_configListMechanismAuthorizeResponse"
+              "$ref": "#/definitions/mechanism_configMechanismAuthorizeListResponse"
             }
           },
           "default": {
@@ -223,7 +223,7 @@
         ]
       }
     },
-    "/v1/mechanism_config_check_dict/{config_code}": {
+    "/v1/mechanism_config_change/{config_code}": {
       "put": {
         "summary": "机构配置项启用、停用",
         "operationId": "MechanismConfigService_AuthorizeMechanism",
@@ -341,18 +341,6 @@
         }
       }
     },
-    "mechanism_configListMechanismAuthorizeResponse": {
-      "type": "object",
-      "properties": {
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/mechanism_configMechanismAuthorize"
-          }
-        }
-      }
-    },
     "mechanism_configMechanismAuthorize": {
       "type": "object",
       "properties": {
@@ -379,6 +367,18 @@
         }
       },
       "title": "机构授权表"
+    },
+    "mechanism_configMechanismAuthorizeListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configMechanismAuthorize"
+          }
+        }
+      }
     },
     "mechanism_configMechanismConfig": {
       "type": "object",

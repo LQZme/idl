@@ -134,56 +134,56 @@ func local_request_MechanismConfigService_GlobalConfig_0(ctx context.Context, ma
 
 }
 
-func request_MechanismConfigService_GlobalMechanismConfig_0(ctx context.Context, marshaler runtime.Marshaler, client MechanismConfigServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func request_MechanismConfigService_GlobalConfigList_0(ctx context.Context, marshaler runtime.Marshaler, client MechanismConfigServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq emptypb.Empty
 	var metadata runtime.ServerMetadata
 
-	msg, err := client.GlobalMechanismConfig(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	msg, err := client.GlobalConfigList(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
 }
 
-func local_request_MechanismConfigService_GlobalMechanismConfig_0(ctx context.Context, marshaler runtime.Marshaler, server MechanismConfigServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+func local_request_MechanismConfigService_GlobalConfigList_0(ctx context.Context, marshaler runtime.Marshaler, server MechanismConfigServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq emptypb.Empty
 	var metadata runtime.ServerMetadata
 
-	msg, err := server.GlobalMechanismConfig(ctx, &protoReq)
+	msg, err := server.GlobalConfigList(ctx, &protoReq)
 	return msg, metadata, err
 
 }
 
 var (
-	filter_MechanismConfigService_ListMechanismAuthorize_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+	filter_MechanismConfigService_MechanismAuthorizeList_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
 )
 
-func request_MechanismConfigService_ListMechanismAuthorize_0(ctx context.Context, marshaler runtime.Marshaler, client MechanismConfigServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListMechanismAuthorizeRequest
+func request_MechanismConfigService_MechanismAuthorizeList_0(ctx context.Context, marshaler runtime.Marshaler, client MechanismConfigServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq MechanismAuthorizeListRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_MechanismConfigService_ListMechanismAuthorize_0); err != nil {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_MechanismConfigService_MechanismAuthorizeList_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := client.ListMechanismAuthorize(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	msg, err := client.MechanismAuthorizeList(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
 }
 
-func local_request_MechanismConfigService_ListMechanismAuthorize_0(ctx context.Context, marshaler runtime.Marshaler, server MechanismConfigServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListMechanismAuthorizeRequest
+func local_request_MechanismConfigService_MechanismAuthorizeList_0(ctx context.Context, marshaler runtime.Marshaler, server MechanismConfigServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq MechanismAuthorizeListRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_MechanismConfigService_ListMechanismAuthorize_0); err != nil {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_MechanismConfigService_MechanismAuthorizeList_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := server.ListMechanismAuthorize(ctx, &protoReq)
+	msg, err := server.MechanismAuthorizeList(ctx, &protoReq)
 	return msg, metadata, err
 
 }
@@ -358,7 +358,7 @@ func RegisterMechanismConfigServiceHandlerServer(ctx context.Context, mux *runti
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/AuthorizeMechanism", runtime.WithHTTPPathPattern("/v1/mechanism_config_check_dict/{config_code}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/AuthorizeMechanism", runtime.WithHTTPPathPattern("/v1/mechanism_config_change/{config_code}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -400,7 +400,7 @@ func RegisterMechanismConfigServiceHandlerServer(ctx context.Context, mux *runti
 
 	})
 
-	mux.Handle("GET", pattern_MechanismConfigService_GlobalMechanismConfig_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_MechanismConfigService_GlobalConfigList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -408,12 +408,12 @@ func RegisterMechanismConfigServiceHandlerServer(ctx context.Context, mux *runti
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/GlobalMechanismConfig", runtime.WithHTTPPathPattern("/v1/global_mechanism_config"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/GlobalConfigList", runtime.WithHTTPPathPattern("/v1/global_config_list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_MechanismConfigService_GlobalMechanismConfig_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_MechanismConfigService_GlobalConfigList_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -421,11 +421,11 @@ func RegisterMechanismConfigServiceHandlerServer(ctx context.Context, mux *runti
 			return
 		}
 
-		forward_MechanismConfigService_GlobalMechanismConfig_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_MechanismConfigService_GlobalConfigList_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("GET", pattern_MechanismConfigService_ListMechanismAuthorize_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_MechanismConfigService_MechanismAuthorizeList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -433,12 +433,12 @@ func RegisterMechanismConfigServiceHandlerServer(ctx context.Context, mux *runti
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/ListMechanismAuthorize", runtime.WithHTTPPathPattern("/v1/mechanism_config"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/MechanismAuthorizeList", runtime.WithHTTPPathPattern("/v1/mechanism_authorize_list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_MechanismConfigService_ListMechanismAuthorize_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_MechanismConfigService_MechanismAuthorizeList_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -446,7 +446,7 @@ func RegisterMechanismConfigServiceHandlerServer(ctx context.Context, mux *runti
 			return
 		}
 
-		forward_MechanismConfigService_ListMechanismAuthorize_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_MechanismConfigService_MechanismAuthorizeList_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -572,7 +572,7 @@ func RegisterMechanismConfigServiceHandlerClient(ctx context.Context, mux *runti
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/AuthorizeMechanism", runtime.WithHTTPPathPattern("/v1/mechanism_config_check_dict/{config_code}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/AuthorizeMechanism", runtime.WithHTTPPathPattern("/v1/mechanism_config_change/{config_code}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -610,47 +610,47 @@ func RegisterMechanismConfigServiceHandlerClient(ctx context.Context, mux *runti
 
 	})
 
-	mux.Handle("GET", pattern_MechanismConfigService_GlobalMechanismConfig_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_MechanismConfigService_GlobalConfigList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/GlobalMechanismConfig", runtime.WithHTTPPathPattern("/v1/global_mechanism_config"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/GlobalConfigList", runtime.WithHTTPPathPattern("/v1/global_config_list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_MechanismConfigService_GlobalMechanismConfig_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_MechanismConfigService_GlobalConfigList_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_MechanismConfigService_GlobalMechanismConfig_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_MechanismConfigService_GlobalConfigList_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
-	mux.Handle("GET", pattern_MechanismConfigService_ListMechanismAuthorize_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_MechanismConfigService_MechanismAuthorizeList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/ListMechanismAuthorize", runtime.WithHTTPPathPattern("/v1/mechanism_config"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.mechanism_config.MechanismConfigService/MechanismAuthorizeList", runtime.WithHTTPPathPattern("/v1/mechanism_authorize_list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_MechanismConfigService_ListMechanismAuthorize_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_MechanismConfigService_MechanismAuthorizeList_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_MechanismConfigService_ListMechanismAuthorize_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_MechanismConfigService_MechanismAuthorizeList_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -724,13 +724,13 @@ func RegisterMechanismConfigServiceHandlerClient(ctx context.Context, mux *runti
 }
 
 var (
-	pattern_MechanismConfigService_AuthorizeMechanism_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "mechanism_config_check_dict", "config_code"}, ""))
+	pattern_MechanismConfigService_AuthorizeMechanism_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "mechanism_config_change", "config_code"}, ""))
 
 	pattern_MechanismConfigService_GlobalConfig_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "global_config_change"}, ""))
 
-	pattern_MechanismConfigService_GlobalMechanismConfig_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "global_mechanism_config"}, ""))
+	pattern_MechanismConfigService_GlobalConfigList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "global_config_list"}, ""))
 
-	pattern_MechanismConfigService_ListMechanismAuthorize_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "mechanism_config"}, ""))
+	pattern_MechanismConfigService_MechanismAuthorizeList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "mechanism_authorize_list"}, ""))
 
 	pattern_MechanismConfigService_MechanismAuthorizeChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "mechanism_authorize_change", "mechanism_code"}, ""))
 
@@ -744,9 +744,9 @@ var (
 
 	forward_MechanismConfigService_GlobalConfig_0 = runtime.ForwardResponseMessage
 
-	forward_MechanismConfigService_GlobalMechanismConfig_0 = runtime.ForwardResponseMessage
+	forward_MechanismConfigService_GlobalConfigList_0 = runtime.ForwardResponseMessage
 
-	forward_MechanismConfigService_ListMechanismAuthorize_0 = runtime.ForwardResponseMessage
+	forward_MechanismConfigService_MechanismAuthorizeList_0 = runtime.ForwardResponseMessage
 
 	forward_MechanismConfigService_MechanismAuthorizeChangeStatus_0 = runtime.ForwardResponseMessage
 

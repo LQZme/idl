@@ -754,22 +754,22 @@ var _ interface {
 	ErrorName() string
 } = AuthorizeMechanismRequestValidationError{}
 
-// Validate checks the field values on ListMechanismAuthorizeRequest with the
+// Validate checks the field values on MechanismAuthorizeListRequest with the
 // rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
-func (m *ListMechanismAuthorizeRequest) Validate() error {
+func (m *MechanismAuthorizeListRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on ListMechanismAuthorizeRequest with
+// ValidateAll checks the field values on MechanismAuthorizeListRequest with
 // the rules defined in the proto definition for this message. If any rules
 // are violated, the result is a list of violation errors wrapped in
-// ListMechanismAuthorizeRequestMultiError, or nil if none found.
-func (m *ListMechanismAuthorizeRequest) ValidateAll() error {
+// MechanismAuthorizeListRequestMultiError, or nil if none found.
+func (m *MechanismAuthorizeListRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *ListMechanismAuthorizeRequest) validate(all bool) error {
+func (m *MechanismAuthorizeListRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -781,19 +781,19 @@ func (m *ListMechanismAuthorizeRequest) validate(all bool) error {
 	// no validation rules for ConfigCode
 
 	if len(errors) > 0 {
-		return ListMechanismAuthorizeRequestMultiError(errors)
+		return MechanismAuthorizeListRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// ListMechanismAuthorizeRequestMultiError is an error wrapping multiple
-// validation errors returned by ListMechanismAuthorizeRequest.ValidateAll()
+// MechanismAuthorizeListRequestMultiError is an error wrapping multiple
+// validation errors returned by MechanismAuthorizeListRequest.ValidateAll()
 // if the designated constraints aren't met.
-type ListMechanismAuthorizeRequestMultiError []error
+type MechanismAuthorizeListRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m ListMechanismAuthorizeRequestMultiError) Error() string {
+func (m MechanismAuthorizeListRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -802,12 +802,12 @@ func (m ListMechanismAuthorizeRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m ListMechanismAuthorizeRequestMultiError) AllErrors() []error { return m }
+func (m MechanismAuthorizeListRequestMultiError) AllErrors() []error { return m }
 
-// ListMechanismAuthorizeRequestValidationError is the validation error
-// returned by ListMechanismAuthorizeRequest.Validate if the designated
+// MechanismAuthorizeListRequestValidationError is the validation error
+// returned by MechanismAuthorizeListRequest.Validate if the designated
 // constraints aren't met.
-type ListMechanismAuthorizeRequestValidationError struct {
+type MechanismAuthorizeListRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -815,24 +815,24 @@ type ListMechanismAuthorizeRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e ListMechanismAuthorizeRequestValidationError) Field() string { return e.field }
+func (e MechanismAuthorizeListRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e ListMechanismAuthorizeRequestValidationError) Reason() string { return e.reason }
+func (e MechanismAuthorizeListRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e ListMechanismAuthorizeRequestValidationError) Cause() error { return e.cause }
+func (e MechanismAuthorizeListRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e ListMechanismAuthorizeRequestValidationError) Key() bool { return e.key }
+func (e MechanismAuthorizeListRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e ListMechanismAuthorizeRequestValidationError) ErrorName() string {
-	return "ListMechanismAuthorizeRequestValidationError"
+func (e MechanismAuthorizeListRequestValidationError) ErrorName() string {
+	return "MechanismAuthorizeListRequestValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e ListMechanismAuthorizeRequestValidationError) Error() string {
+func (e MechanismAuthorizeListRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -844,14 +844,14 @@ func (e ListMechanismAuthorizeRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sListMechanismAuthorizeRequest.%s: %s%s",
+		"invalid %sMechanismAuthorizeListRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = ListMechanismAuthorizeRequestValidationError{}
+var _ error = MechanismAuthorizeListRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -859,7 +859,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = ListMechanismAuthorizeRequestValidationError{}
+} = MechanismAuthorizeListRequestValidationError{}
 
 // Validate checks the field values on MechanismAuthorizeChangeStatusRequest
 // with the rules defined in the proto definition for this message. If any
@@ -970,22 +970,22 @@ var _ interface {
 	ErrorName() string
 } = MechanismAuthorizeChangeStatusRequestValidationError{}
 
-// Validate checks the field values on ListMechanismAuthorizeResponse with the
+// Validate checks the field values on MechanismAuthorizeListResponse with the
 // rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
-func (m *ListMechanismAuthorizeResponse) Validate() error {
+func (m *MechanismAuthorizeListResponse) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on ListMechanismAuthorizeResponse with
+// ValidateAll checks the field values on MechanismAuthorizeListResponse with
 // the rules defined in the proto definition for this message. If any rules
 // are violated, the result is a list of violation errors wrapped in
-// ListMechanismAuthorizeResponseMultiError, or nil if none found.
-func (m *ListMechanismAuthorizeResponse) ValidateAll() error {
+// MechanismAuthorizeListResponseMultiError, or nil if none found.
+func (m *MechanismAuthorizeListResponse) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *ListMechanismAuthorizeResponse) validate(all bool) error {
+func (m *MechanismAuthorizeListResponse) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -999,7 +999,7 @@ func (m *ListMechanismAuthorizeResponse) validate(all bool) error {
 			switch v := interface{}(item).(type) {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, ListMechanismAuthorizeResponseValidationError{
+					errors = append(errors, MechanismAuthorizeListResponseValidationError{
 						field:  fmt.Sprintf("Items[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -1007,7 +1007,7 @@ func (m *ListMechanismAuthorizeResponse) validate(all bool) error {
 				}
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
-					errors = append(errors, ListMechanismAuthorizeResponseValidationError{
+					errors = append(errors, MechanismAuthorizeListResponseValidationError{
 						field:  fmt.Sprintf("Items[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -1016,7 +1016,7 @@ func (m *ListMechanismAuthorizeResponse) validate(all bool) error {
 			}
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				return ListMechanismAuthorizeResponseValidationError{
+				return MechanismAuthorizeListResponseValidationError{
 					field:  fmt.Sprintf("Items[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -1027,19 +1027,19 @@ func (m *ListMechanismAuthorizeResponse) validate(all bool) error {
 	}
 
 	if len(errors) > 0 {
-		return ListMechanismAuthorizeResponseMultiError(errors)
+		return MechanismAuthorizeListResponseMultiError(errors)
 	}
 
 	return nil
 }
 
-// ListMechanismAuthorizeResponseMultiError is an error wrapping multiple
-// validation errors returned by ListMechanismAuthorizeResponse.ValidateAll()
+// MechanismAuthorizeListResponseMultiError is an error wrapping multiple
+// validation errors returned by MechanismAuthorizeListResponse.ValidateAll()
 // if the designated constraints aren't met.
-type ListMechanismAuthorizeResponseMultiError []error
+type MechanismAuthorizeListResponseMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m ListMechanismAuthorizeResponseMultiError) Error() string {
+func (m MechanismAuthorizeListResponseMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -1048,12 +1048,12 @@ func (m ListMechanismAuthorizeResponseMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m ListMechanismAuthorizeResponseMultiError) AllErrors() []error { return m }
+func (m MechanismAuthorizeListResponseMultiError) AllErrors() []error { return m }
 
-// ListMechanismAuthorizeResponseValidationError is the validation error
-// returned by ListMechanismAuthorizeResponse.Validate if the designated
+// MechanismAuthorizeListResponseValidationError is the validation error
+// returned by MechanismAuthorizeListResponse.Validate if the designated
 // constraints aren't met.
-type ListMechanismAuthorizeResponseValidationError struct {
+type MechanismAuthorizeListResponseValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -1061,24 +1061,24 @@ type ListMechanismAuthorizeResponseValidationError struct {
 }
 
 // Field function returns field value.
-func (e ListMechanismAuthorizeResponseValidationError) Field() string { return e.field }
+func (e MechanismAuthorizeListResponseValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e ListMechanismAuthorizeResponseValidationError) Reason() string { return e.reason }
+func (e MechanismAuthorizeListResponseValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e ListMechanismAuthorizeResponseValidationError) Cause() error { return e.cause }
+func (e MechanismAuthorizeListResponseValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e ListMechanismAuthorizeResponseValidationError) Key() bool { return e.key }
+func (e MechanismAuthorizeListResponseValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e ListMechanismAuthorizeResponseValidationError) ErrorName() string {
-	return "ListMechanismAuthorizeResponseValidationError"
+func (e MechanismAuthorizeListResponseValidationError) ErrorName() string {
+	return "MechanismAuthorizeListResponseValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e ListMechanismAuthorizeResponseValidationError) Error() string {
+func (e MechanismAuthorizeListResponseValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -1090,14 +1090,14 @@ func (e ListMechanismAuthorizeResponseValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sListMechanismAuthorizeResponse.%s: %s%s",
+		"invalid %sMechanismAuthorizeListResponse.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = ListMechanismAuthorizeResponseValidationError{}
+var _ error = MechanismAuthorizeListResponseValidationError{}
 
 var _ interface {
 	Field() string
@@ -1105,7 +1105,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = ListMechanismAuthorizeResponseValidationError{}
+} = MechanismAuthorizeListResponseValidationError{}
 
 // Validate checks the field values on MechanismAuthorizeCheckDictStatusRequest
 // with the rules defined in the proto definition for this message. If any
