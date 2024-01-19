@@ -82,8 +82,7 @@ message MechanismAuthorize {
 }
 
 message GlobalMechanismConfigResponse {
-  map<string, google.protobuf.ListValue> item = 1;
-
+  map<string, string> item = 1;
 }
 
 message GetMechanismConfigRequest {
