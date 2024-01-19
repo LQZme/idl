@@ -2831,11 +2831,11 @@ public final class MechanismConfigClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;string, .google.protobuf.ListValue&gt; item = 1;</code>
+     * <code>map&lt;string, string&gt; item = 1;</code>
      */
     int getItemCount();
     /**
-     * <code>map&lt;string, .google.protobuf.ListValue&gt; item = 1;</code>
+     * <code>map&lt;string, string&gt; item = 1;</code>
      */
     boolean containsItem(
         java.lang.String key);
@@ -2843,25 +2843,25 @@ public final class MechanismConfigClass {
      * Use {@link #getItemMap()} instead.
      */
     @java.lang.Deprecated
-    java.util.Map<java.lang.String, com.google.protobuf.ListValue>
+    java.util.Map<java.lang.String, java.lang.String>
     getItem();
     /**
-     * <code>map&lt;string, .google.protobuf.ListValue&gt; item = 1;</code>
+     * <code>map&lt;string, string&gt; item = 1;</code>
      */
-    java.util.Map<java.lang.String, com.google.protobuf.ListValue>
+    java.util.Map<java.lang.String, java.lang.String>
     getItemMap();
     /**
-     * <code>map&lt;string, .google.protobuf.ListValue&gt; item = 1;</code>
+     * <code>map&lt;string, string&gt; item = 1;</code>
      */
     /* nullable */
-com.google.protobuf.ListValue getItemOrDefault(
+java.lang.String getItemOrDefault(
         java.lang.String key,
         /* nullable */
-com.google.protobuf.ListValue defaultValue);
+java.lang.String defaultValue);
     /**
-     * <code>map&lt;string, .google.protobuf.ListValue&gt; item = 1;</code>
+     * <code>map&lt;string, string&gt; item = 1;</code>
      */
-    com.google.protobuf.ListValue getItemOrThrow(
+    java.lang.String getItemOrThrow(
         java.lang.String key);
   }
   /**
@@ -2914,19 +2914,19 @@ com.google.protobuf.ListValue defaultValue);
     public static final int ITEM_FIELD_NUMBER = 1;
     private static final class ItemDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
-          java.lang.String, com.google.protobuf.ListValue> defaultEntry =
+          java.lang.String, java.lang.String> defaultEntry =
               com.google.protobuf.MapEntry
-              .<java.lang.String, com.google.protobuf.ListValue>newDefaultInstance(
+              .<java.lang.String, java.lang.String>newDefaultInstance(
                   apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_GlobalMechanismConfigResponse_ItemEntry_descriptor, 
                   com.google.protobuf.WireFormat.FieldType.STRING,
                   "",
-                  com.google.protobuf.WireFormat.FieldType.MESSAGE,
-                  com.google.protobuf.ListValue.getDefaultInstance());
+                  com.google.protobuf.WireFormat.FieldType.STRING,
+                  "");
     }
     @SuppressWarnings("serial")
     private com.google.protobuf.MapField<
-        java.lang.String, com.google.protobuf.ListValue> item_;
-    private com.google.protobuf.MapField<java.lang.String, com.google.protobuf.ListValue>
+        java.lang.String, java.lang.String> item_;
+    private com.google.protobuf.MapField<java.lang.String, java.lang.String>
     internalGetItem() {
       if (item_ == null) {
         return com.google.protobuf.MapField.emptyMapField(
@@ -2938,7 +2938,7 @@ com.google.protobuf.ListValue defaultValue);
       return internalGetItem().getMap().size();
     }
     /**
-     * <code>map&lt;string, .google.protobuf.ListValue&gt; item = 1;</code>
+     * <code>map&lt;string, string&gt; item = 1;</code>
      */
     @java.lang.Override
     public boolean containsItem(
@@ -2951,38 +2951,38 @@ com.google.protobuf.ListValue defaultValue);
      */
     @java.lang.Override
     @java.lang.Deprecated
-    public java.util.Map<java.lang.String, com.google.protobuf.ListValue> getItem() {
+    public java.util.Map<java.lang.String, java.lang.String> getItem() {
       return getItemMap();
     }
     /**
-     * <code>map&lt;string, .google.protobuf.ListValue&gt; item = 1;</code>
+     * <code>map&lt;string, string&gt; item = 1;</code>
      */
     @java.lang.Override
-    public java.util.Map<java.lang.String, com.google.protobuf.ListValue> getItemMap() {
+    public java.util.Map<java.lang.String, java.lang.String> getItemMap() {
       return internalGetItem().getMap();
     }
     /**
-     * <code>map&lt;string, .google.protobuf.ListValue&gt; item = 1;</code>
+     * <code>map&lt;string, string&gt; item = 1;</code>
      */
     @java.lang.Override
     public /* nullable */
-com.google.protobuf.ListValue getItemOrDefault(
+java.lang.String getItemOrDefault(
         java.lang.String key,
         /* nullable */
-com.google.protobuf.ListValue defaultValue) {
+java.lang.String defaultValue) {
       if (key == null) { throw new NullPointerException("map key"); }
-      java.util.Map<java.lang.String, com.google.protobuf.ListValue> map =
+      java.util.Map<java.lang.String, java.lang.String> map =
           internalGetItem().getMap();
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;string, .google.protobuf.ListValue&gt; item = 1;</code>
+     * <code>map&lt;string, string&gt; item = 1;</code>
      */
     @java.lang.Override
-    public com.google.protobuf.ListValue getItemOrThrow(
+    public java.lang.String getItemOrThrow(
         java.lang.String key) {
       if (key == null) { throw new NullPointerException("map key"); }
-      java.util.Map<java.lang.String, com.google.protobuf.ListValue> map =
+      java.util.Map<java.lang.String, java.lang.String> map =
           internalGetItem().getMap();
       if (!map.containsKey(key)) {
         throw new java.lang.IllegalArgumentException();
@@ -3019,9 +3019,9 @@ com.google.protobuf.ListValue defaultValue) {
       if (size != -1) return size;
 
       size = 0;
-      for (java.util.Map.Entry<java.lang.String, com.google.protobuf.ListValue> entry
+      for (java.util.Map.Entry<java.lang.String, java.lang.String> entry
            : internalGetItem().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.String, com.google.protobuf.ListValue>
+        com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
         item__ = ItemDefaultEntryHolder.defaultEntry.newBuilderForType()
             .setKey(entry.getKey())
             .setValue(entry.getValue())
@@ -3328,7 +3328,7 @@ com.google.protobuf.ListValue defaultValue) {
                 done = true;
                 break;
               case 10: {
-                com.google.protobuf.MapEntry<java.lang.String, com.google.protobuf.ListValue>
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
                 item__ = input.readMessage(
                     ItemDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableItem().getMutableMap().put(
@@ -3354,8 +3354,8 @@ com.google.protobuf.ListValue defaultValue) {
       private int bitField0_;
 
       private com.google.protobuf.MapField<
-          java.lang.String, com.google.protobuf.ListValue> item_;
-      private com.google.protobuf.MapField<java.lang.String, com.google.protobuf.ListValue>
+          java.lang.String, java.lang.String> item_;
+      private com.google.protobuf.MapField<java.lang.String, java.lang.String>
           internalGetItem() {
         if (item_ == null) {
           return com.google.protobuf.MapField.emptyMapField(
@@ -3363,7 +3363,7 @@ com.google.protobuf.ListValue defaultValue) {
         }
         return item_;
       }
-      private com.google.protobuf.MapField<java.lang.String, com.google.protobuf.ListValue>
+      private com.google.protobuf.MapField<java.lang.String, java.lang.String>
           internalGetMutableItem() {
         if (item_ == null) {
           item_ = com.google.protobuf.MapField.newMapField(
@@ -3380,7 +3380,7 @@ com.google.protobuf.ListValue defaultValue) {
         return internalGetItem().getMap().size();
       }
       /**
-       * <code>map&lt;string, .google.protobuf.ListValue&gt; item = 1;</code>
+       * <code>map&lt;string, string&gt; item = 1;</code>
        */
       @java.lang.Override
       public boolean containsItem(
@@ -3393,38 +3393,38 @@ com.google.protobuf.ListValue defaultValue) {
        */
       @java.lang.Override
       @java.lang.Deprecated
-      public java.util.Map<java.lang.String, com.google.protobuf.ListValue> getItem() {
+      public java.util.Map<java.lang.String, java.lang.String> getItem() {
         return getItemMap();
       }
       /**
-       * <code>map&lt;string, .google.protobuf.ListValue&gt; item = 1;</code>
+       * <code>map&lt;string, string&gt; item = 1;</code>
        */
       @java.lang.Override
-      public java.util.Map<java.lang.String, com.google.protobuf.ListValue> getItemMap() {
+      public java.util.Map<java.lang.String, java.lang.String> getItemMap() {
         return internalGetItem().getMap();
       }
       /**
-       * <code>map&lt;string, .google.protobuf.ListValue&gt; item = 1;</code>
+       * <code>map&lt;string, string&gt; item = 1;</code>
        */
       @java.lang.Override
       public /* nullable */
-com.google.protobuf.ListValue getItemOrDefault(
+java.lang.String getItemOrDefault(
           java.lang.String key,
           /* nullable */
-com.google.protobuf.ListValue defaultValue) {
+java.lang.String defaultValue) {
         if (key == null) { throw new NullPointerException("map key"); }
-        java.util.Map<java.lang.String, com.google.protobuf.ListValue> map =
+        java.util.Map<java.lang.String, java.lang.String> map =
             internalGetItem().getMap();
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;string, .google.protobuf.ListValue&gt; item = 1;</code>
+       * <code>map&lt;string, string&gt; item = 1;</code>
        */
       @java.lang.Override
-      public com.google.protobuf.ListValue getItemOrThrow(
+      public java.lang.String getItemOrThrow(
           java.lang.String key) {
         if (key == null) { throw new NullPointerException("map key"); }
-        java.util.Map<java.lang.String, com.google.protobuf.ListValue> map =
+        java.util.Map<java.lang.String, java.lang.String> map =
             internalGetItem().getMap();
         if (!map.containsKey(key)) {
           throw new java.lang.IllegalArgumentException();
@@ -3438,7 +3438,7 @@ com.google.protobuf.ListValue defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;string, .google.protobuf.ListValue&gt; item = 1;</code>
+       * <code>map&lt;string, string&gt; item = 1;</code>
        */
       public Builder removeItem(
           java.lang.String key) {
@@ -3451,17 +3451,17 @@ com.google.protobuf.ListValue defaultValue) {
        * Use alternate mutation accessors instead.
        */
       @java.lang.Deprecated
-      public java.util.Map<java.lang.String, com.google.protobuf.ListValue>
+      public java.util.Map<java.lang.String, java.lang.String>
           getMutableItem() {
         bitField0_ |= 0x00000001;
         return internalGetMutableItem().getMutableMap();
       }
       /**
-       * <code>map&lt;string, .google.protobuf.ListValue&gt; item = 1;</code>
+       * <code>map&lt;string, string&gt; item = 1;</code>
        */
       public Builder putItem(
           java.lang.String key,
-          com.google.protobuf.ListValue value) {
+          java.lang.String value) {
         if (key == null) { throw new NullPointerException("map key"); }
         if (value == null) { throw new NullPointerException("map value"); }
         internalGetMutableItem().getMutableMap()
@@ -3470,10 +3470,10 @@ com.google.protobuf.ListValue defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;string, .google.protobuf.ListValue&gt; item = 1;</code>
+       * <code>map&lt;string, string&gt; item = 1;</code>
        */
       public Builder putAllItem(
-          java.util.Map<java.lang.String, com.google.protobuf.ListValue> values) {
+          java.util.Map<java.lang.String, java.lang.String> values) {
         internalGetMutableItem().getMutableMap()
             .putAll(values);
         bitField0_ |= 0x00000001;
@@ -10592,62 +10592,61 @@ com.google.protobuf.ListValue defaultValue) {
       "(\t\022\r\n\005scope\030\010 \001(\003\"r\n\022MechanismAuthorize\022" +
       "\n\n\002id\030\001 \001(\003\022\026\n\016mechanism_code\030\002 \001(\t\022\016\n\006s" +
       "tatus\030\003 \001(\003\022\020\n\010operator\030\004 \001(\t\022\026\n\016operati" +
-      "on_time\030\005 \001(\t\"\270\001\n\035GlobalMechanismConfigR" +
+      "on_time\030\005 \001(\t\"\234\001\n\035GlobalMechanismConfigR" +
       "esponse\022N\n\004item\030\001 \003(\0132@.apollo.mechanism" +
       "_config.GlobalMechanismConfigResponse.It" +
-      "emEntry\032G\n\tItemEntry\022\013\n\003key\030\001 \001(\t\022)\n\005val" +
-      "ue\030\002 \001(\0132\032.google.protobuf.ListValue:\0028\001" +
-      "\"3\n\031GetMechanismConfigRequest\022\026\n\016mechani" +
-      "sm_code\030\001 \001(\t\"U\n\032GetMechanismConfigRespo" +
-      "nse\0227\n\005items\030\001 \003(\0132(.apollo.mechanism_co" +
-      "nfig.MechanismConfig\"\233\001\n\031AuthorizeMechan" +
-      "ismRequest\022\023\n\013config_code\030\001 \001(\t\022\026\n\016mecha" +
-      "nism_code\030\002 \001(\t\022\024\n\014config_value\030\003 \001(\t\022\023\n" +
-      "\013config_name\030\004 \001(\t\022\021\n\tdict_type\030\005 \001(\t\022\023\n" +
-      "\013config_type\030\006 \001(\t\"L\n\035MechanismAuthorize" +
-      "ListRequest\022\026\n\016mechanism_code\030\001 \001(\t\022\023\n\013c" +
-      "onfig_code\030\002 \001(\t\"O\n%MechanismAuthorizeCh" +
-      "angeStatusRequest\022\026\n\016mechanism_code\030\001 \001(" +
-      "\t\022\016\n\006status\030\002 \001(\003\"\\\n\036MechanismAuthorizeL" +
-      "istResponse\022:\n\005items\030\001 \003(\0132+.apollo.mech" +
-      "anism_config.MechanismAuthorize\"R\n(Mecha" +
-      "nismAuthorizeCheckDictStatusRequest\022\026\n\016m" +
-      "echanism_code\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\"4\n\032M" +
-      "echanismConfigListRequest\022\026\n\016mechanism_c" +
-      "ode\030\001 \001(\t\"6\n\033MechanismConfigListResponse" +
-      "\022\027\n\017MechanismConfig\030\001 \003(\t2\372\010\n\026MechanismC" +
-      "onfigService\022\226\001\n\022AuthorizeMechanism\0222.ap" +
-      "ollo.mechanism_config.AuthorizeMechanism" +
-      "Request\032\026.google.protobuf.Empty\"4\202\323\344\223\002.\032" +
-      ")/v1/mechanism_config_change/{config_cod" +
-      "e}:\001*\022\177\n\014GlobalConfig\0222.apollo.mechanism" +
-      "_config.AuthorizeMechanismRequest\032\026.goog" +
-      "le.protobuf.Empty\"#\202\323\344\223\002\035\032\030/v1/global_co" +
-      "nfig_change:\001*\022\202\001\n\020GlobalConfigList\022\026.go" +
-      "ogle.protobuf.Empty\0326.apollo.mechanism_c" +
-      "onfig.GlobalMechanismConfigResponse\"\036\202\323\344" +
-      "\223\002\030\022\026/v1/global_config_list\022\257\001\n\026Mechanis" +
-      "mAuthorizeList\0226.apollo.mechanism_config" +
-      ".MechanismAuthorizeListRequest\0327.apollo." +
-      "mechanism_config.MechanismAuthorizeListR" +
-      "esponse\"$\202\323\344\223\002\036\022\034/v1/mechanism_authorize" +
-      "_list\022\264\001\n\036MechanismAuthorizeChangeStatus" +
-      "\022>.apollo.mechanism_config.MechanismAuth" +
-      "orizeChangeStatusRequest\032\026.google.protob" +
-      "uf.Empty\":\202\323\344\223\0024\032//v1/mechanism_authoriz" +
-      "e_change/{mechanism_code}:\001*\022\245\001\n\022GetMech" +
-      "anismConfig\0222.apollo.mechanism_config.Ge" +
-      "tMechanismConfigRequest\0323.apollo.mechani" +
-      "sm_config.GetMechanismConfigResponse\"&\202\323" +
-      "\344\223\002 \022\036/v1/mechanism_authorize_change\022\257\001\n" +
-      "\023MechanismConfigList\0223.apollo.mechanism_" +
-      "config.MechanismConfigListRequest\0324.apol" +
-      "lo.mechanism_config.MechanismConfigListR" +
-      "esponse\"-\202\323\344\223\002\'\022%/v1/mechanism_config/{m" +
-      "echanism_code}Bj\n\027apollo.mechanism_confi" +
-      "gB\024MechanismConfigClassZ9gitlab.yzygs.co" +
-      "m/physician/idl/go/apollo/mechanism_conf" +
-      "igb\006proto3"
+      "emEntry\032+\n\tItemEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005val" +
+      "ue\030\002 \001(\t:\0028\001\"3\n\031GetMechanismConfigReques" +
+      "t\022\026\n\016mechanism_code\030\001 \001(\t\"U\n\032GetMechanis" +
+      "mConfigResponse\0227\n\005items\030\001 \003(\0132(.apollo." +
+      "mechanism_config.MechanismConfig\"\233\001\n\031Aut" +
+      "horizeMechanismRequest\022\023\n\013config_code\030\001 " +
+      "\001(\t\022\026\n\016mechanism_code\030\002 \001(\t\022\024\n\014config_va" +
+      "lue\030\003 \001(\t\022\023\n\013config_name\030\004 \001(\t\022\021\n\tdict_t" +
+      "ype\030\005 \001(\t\022\023\n\013config_type\030\006 \001(\t\"L\n\035Mechan" +
+      "ismAuthorizeListRequest\022\026\n\016mechanism_cod" +
+      "e\030\001 \001(\t\022\023\n\013config_code\030\002 \001(\t\"O\n%Mechanis" +
+      "mAuthorizeChangeStatusRequest\022\026\n\016mechani" +
+      "sm_code\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\"\\\n\036Mechani" +
+      "smAuthorizeListResponse\022:\n\005items\030\001 \003(\0132+" +
+      ".apollo.mechanism_config.MechanismAuthor" +
+      "ize\"R\n(MechanismAuthorizeCheckDictStatus" +
+      "Request\022\026\n\016mechanism_code\030\001 \001(\t\022\016\n\006statu" +
+      "s\030\002 \001(\003\"4\n\032MechanismConfigListRequest\022\026\n" +
+      "\016mechanism_code\030\001 \001(\t\"6\n\033MechanismConfig" +
+      "ListResponse\022\027\n\017MechanismConfig\030\001 \003(\t2\372\010" +
+      "\n\026MechanismConfigService\022\226\001\n\022AuthorizeMe" +
+      "chanism\0222.apollo.mechanism_config.Author" +
+      "izeMechanismRequest\032\026.google.protobuf.Em" +
+      "pty\"4\202\323\344\223\002.\032)/v1/mechanism_config_change" +
+      "/{config_code}:\001*\022\177\n\014GlobalConfig\0222.apol" +
+      "lo.mechanism_config.AuthorizeMechanismRe" +
+      "quest\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\032\030/" +
+      "v1/global_config_change:\001*\022\202\001\n\020GlobalCon" +
+      "figList\022\026.google.protobuf.Empty\0326.apollo" +
+      ".mechanism_config.GlobalMechanismConfigR" +
+      "esponse\"\036\202\323\344\223\002\030\022\026/v1/global_config_list\022" +
+      "\257\001\n\026MechanismAuthorizeList\0226.apollo.mech" +
+      "anism_config.MechanismAuthorizeListReque" +
+      "st\0327.apollo.mechanism_config.MechanismAu" +
+      "thorizeListResponse\"$\202\323\344\223\002\036\022\034/v1/mechani" +
+      "sm_authorize_list\022\264\001\n\036MechanismAuthorize" +
+      "ChangeStatus\022>.apollo.mechanism_config.M" +
+      "echanismAuthorizeChangeStatusRequest\032\026.g" +
+      "oogle.protobuf.Empty\":\202\323\344\223\0024\032//v1/mechan" +
+      "ism_authorize_change/{mechanism_code}:\001*" +
+      "\022\245\001\n\022GetMechanismConfig\0222.apollo.mechani" +
+      "sm_config.GetMechanismConfigRequest\0323.ap" +
+      "ollo.mechanism_config.GetMechanismConfig" +
+      "Response\"&\202\323\344\223\002 \022\036/v1/mechanism_authoriz" +
+      "e_change\022\257\001\n\023MechanismConfigList\0223.apoll" +
+      "o.mechanism_config.MechanismConfigListRe" +
+      "quest\0324.apollo.mechanism_config.Mechanis" +
+      "mConfigListResponse\"-\202\323\344\223\002\'\022%/v1/mechani" +
+      "sm_config/{mechanism_code}Bj\n\027apollo.mec" +
+      "hanism_configB\024MechanismConfigClassZ9git" +
+      "lab.yzygs.com/physician/idl/go/apollo/me" +
+      "chanism_configb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
