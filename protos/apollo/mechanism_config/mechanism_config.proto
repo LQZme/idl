@@ -82,7 +82,11 @@ message MechanismAuthorize {
 }
 
 message GlobalMechanismConfigResponse {
-  repeated string MechanismConfig = 1;
+  map<string, ConfigItem> item = 1;
+}
+
+message ConfigItem {
+  repeated MechanismConfig items= 1;
 }
 
 message GetMechanismConfigRequest {
