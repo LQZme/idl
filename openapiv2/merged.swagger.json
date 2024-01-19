@@ -1338,7 +1338,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/check_dictCheckDict"
+							"$ref": "#/definitions/check_dictCheckDictCreateRequest"
 						}
 					}
 				],
@@ -9452,6 +9452,19 @@
 				},
 				"operator": {
 					"title": "创建人",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"check_dictCheckDictCreateRequest": {
+			"properties": {
+				"check_name": {
+					"title": "检查名称",
 					"type": "string"
 				},
 				"remark": {

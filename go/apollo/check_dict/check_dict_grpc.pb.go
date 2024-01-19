@@ -28,7 +28,7 @@ type CheckDictServiceClient interface {
 	// 启用、停用
 	ChangeStatus(ctx context.Context, in *CheckDictStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 创建
-	Create(ctx context.Context, in *CheckDict, opts ...grpc.CallOption) (*CheckDict, error)
+	Create(ctx context.Context, in *CheckDictCreateRequest, opts ...grpc.CallOption) (*CheckDict, error)
 	// 更新
 	Update(ctx context.Context, in *CheckDictUpdateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 删除
@@ -61,7 +61,7 @@ func (c *checkDictServiceClient) ChangeStatus(ctx context.Context, in *CheckDict
 	return out, nil
 }
 
-func (c *checkDictServiceClient) Create(ctx context.Context, in *CheckDict, opts ...grpc.CallOption) (*CheckDict, error) {
+func (c *checkDictServiceClient) Create(ctx context.Context, in *CheckDictCreateRequest, opts ...grpc.CallOption) (*CheckDict, error) {
 	out := new(CheckDict)
 	err := c.cc.Invoke(ctx, "/apollo.check_dict.CheckDictService/Create", in, out, opts...)
 	if err != nil {
@@ -97,7 +97,7 @@ type CheckDictServiceServer interface {
 	// 启用、停用
 	ChangeStatus(context.Context, *CheckDictStatusRequest) (*emptypb.Empty, error)
 	// 创建
-	Create(context.Context, *CheckDict) (*CheckDict, error)
+	Create(context.Context, *CheckDictCreateRequest) (*CheckDict, error)
 	// 更新
 	Update(context.Context, *CheckDictUpdateRequest) (*emptypb.Empty, error)
 	// 删除
@@ -115,7 +115,7 @@ func (UnimplementedCheckDictServiceServer) List(context.Context, *CheckDictReque
 func (UnimplementedCheckDictServiceServer) ChangeStatus(context.Context, *CheckDictStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
 }
-func (UnimplementedCheckDictServiceServer) Create(context.Context, *CheckDict) (*CheckDict, error) {
+func (UnimplementedCheckDictServiceServer) Create(context.Context, *CheckDictCreateRequest) (*CheckDict, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
 func (UnimplementedCheckDictServiceServer) Update(context.Context, *CheckDictUpdateRequest) (*emptypb.Empty, error) {
@@ -174,7 +174,7 @@ func _CheckDictService_ChangeStatus_Handler(srv interface{}, ctx context.Context
 }
 
 func _CheckDictService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CheckDict)
+	in := new(CheckDictCreateRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -186,7 +186,7 @@ func _CheckDictService_Create_Handler(srv interface{}, ctx context.Context, dec 
 		FullMethod: "/apollo.check_dict.CheckDictService/Create",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(CheckDictServiceServer).Create(ctx, req.(*CheckDict))
+		return srv.(CheckDictServiceServer).Create(ctx, req.(*CheckDictCreateRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
