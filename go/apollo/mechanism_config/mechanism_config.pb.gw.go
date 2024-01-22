@@ -67,7 +67,7 @@ func local_request_MechanismConfigService_AuthorizeMechanism_0(ctx context.Conte
 }
 
 func request_MechanismConfigService_GlobalConfig_0(ctx context.Context, marshaler runtime.Marshaler, client MechanismConfigServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq AuthorizeGlobalConfigResponse
+	var protoReq AuthorizeGlobalConfigRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -84,7 +84,7 @@ func request_MechanismConfigService_GlobalConfig_0(ctx context.Context, marshale
 }
 
 func local_request_MechanismConfigService_GlobalConfig_0(ctx context.Context, marshaler runtime.Marshaler, server MechanismConfigServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq AuthorizeGlobalConfigResponse
+	var protoReq AuthorizeGlobalConfigRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
