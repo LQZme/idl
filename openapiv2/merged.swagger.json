@@ -1309,6 +1309,13 @@
 						"name": "operator",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "enable",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
