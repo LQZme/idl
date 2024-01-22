@@ -18,7 +18,7 @@ service MechanismConfigService {
     };
   };
   // 全局机构配置项启用、停用
-  rpc GlobalConfig(AuthorizeGlobalConfigResponse) returns(google.protobuf.Empty){
+  rpc GlobalConfig(AuthorizeGlobalConfigRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
       put: "/v1/global_config_change"
       body: "*"
@@ -99,7 +99,7 @@ message GetMechanismConfigResponse {
   repeated SystemConfig items = 1;
 }
 
-message AuthorizeGlobalConfigResponse {
+message AuthorizeGlobalConfigRequest {
   message Nested {
     string dict_type    = 1; //字典类型  'check' 检查
     string dict_name    = 2; //字典名称
