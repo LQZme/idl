@@ -18,7 +18,7 @@ service MechanismConfigService {
     };
   };
   // 全局机构配置项启用、停用
-  rpc GlobalConfig(AuthorizeMechanismRequest) returns(google.protobuf.Empty){
+  rpc GlobalConfig(AuthorizeGlobalConfigResponse) returns(google.protobuf.Empty){
     option (google.api.http) = {
       put: "/v1/global_config_change"
       body: "*"
@@ -60,8 +60,8 @@ service MechanismConfigService {
 
 }
 
-// 机构配置表
-message MechanismConfig {
+// 系统配置表
+message SystemConfig {
   int64 id = 1;
   string mechanism_code = 2; // 机构code
   string config_code = 3; // 配置唯一标识，关联检查项字典唯一标识
@@ -82,7 +82,12 @@ message MechanismAuthorize {
 }
 
 message GlobalMechanismConfigResponse {
-  map<string, string> item = 1;
+  message Nested {
+    string dict_type    = 1; //字典类型  'check' 检查
+    string dict_name    = 2; //字典名称
+    repeated ConfigItems config_items = 3; //配置列表
+  }
+  repeated Nested items = 1;
 }
 
 message GetMechanismConfigRequest {
@@ -91,15 +96,28 @@ message GetMechanismConfigRequest {
 
 
 message GetMechanismConfigResponse {
-  repeated MechanismConfig items = 1;
+  repeated SystemConfig items = 1;
 }
-message AuthorizeMechanismRequest {
+
+message AuthorizeGlobalConfigResponse {
+
+}
+
+message ConfigItems {
   string  config_code = 1; // 配置唯一标识
-  string  mechanism_code = 2; //机构code
-  string   config_value = 3; // 状态 1启用 -1停用
-  string config_name = 4; //配置名称
-  string dict_type = 5; //字典类型  'check' 检查
-  string config_type = 6; // 配置类型 'switch','select','text'
+  string  config_type  = 2; //配置类型 'switch','select','text'
+  string  config_name = 3; //配置名称
+  string  config_value = 4; // 配置值
+}
+
+message AuthorizeMechanismRequest {
+  message Nested {
+    string dict_type    = 1; //字典类型  'check' 检查
+    string dict_name    = 2; //字典名称
+    string mechanism_code = 3; //机构code
+    repeated ConfigItems config_items = 4; //配置列表
+  }
+  repeated Nested items = 1;
 }
 
 message MechanismAuthorizeListRequest {
@@ -113,7 +131,13 @@ message MechanismAuthorizeChangeStatusRequest {
 }
 
 message MechanismAuthorizeListResponse {
-  repeated MechanismAuthorize items = 1;
+  message Nested {
+    string dict_type    = 1; //字典类型  'check' 检查
+    string dict_name    = 2; //字典名称
+    string mechanism_code = 3; //机构code
+    repeated ConfigItems config_items = 4; //配置列表
+  }
+  repeated Nested items = 1;
 }
 
 message MechanismAuthorizeCheckDictStatusRequest {
