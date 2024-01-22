@@ -1441,6 +1441,10 @@
 						"required": true,
 						"schema": {
 							"properties": {
+								"operator": {
+									"title": "创建人",
+									"type": "string"
+								},
 								"status": {
 									"format": "int64",
 									"title": "状态 1启用 -1停用",
@@ -9462,6 +9466,10 @@
 					"title": "检查名称",
 					"type": "string"
 				},
+				"operator": {
+					"title": "创建人",
+					"type": "string"
+				},
 				"remark": {
 					"title": "备注",
 					"type": "string"
@@ -9494,6 +9502,10 @@
 				},
 				"check_name": {
 					"title": "检查名称",
+					"type": "string"
+				},
+				"operator": {
+					"title": "创建人",
 					"type": "string"
 				},
 				"remark": {

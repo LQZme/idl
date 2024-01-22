@@ -174,6 +174,8 @@ func (m *CheckDictCreateRequest) validate(all bool) error {
 
 	// no validation rules for Remark
 
+	// no validation rules for Operator
+
 	if len(errors) > 0 {
 		return CheckDictCreateRequestMultiError(errors)
 	}
@@ -282,6 +284,8 @@ func (m *CheckDictUpdateRequest) validate(all bool) error {
 
 	// no validation rules for Remark
 
+	// no validation rules for Operator
+
 	if len(errors) > 0 {
 		return CheckDictUpdateRequestMultiError(errors)
 	}
@@ -387,6 +391,8 @@ func (m *CheckDictStatusRequest) validate(all bool) error {
 	// no validation rules for CheckCode
 
 	// no validation rules for Status
+
+	// no validation rules for Operator
 
 	if len(errors) > 0 {
 		return CheckDictStatusRequestMultiError(errors)

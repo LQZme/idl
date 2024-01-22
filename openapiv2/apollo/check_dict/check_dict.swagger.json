@@ -198,6 +198,10 @@
                   "type": "string",
                   "format": "int64",
                   "title": "状态 1启用 -1停用"
+                },
+                "operator": {
+                  "type": "string",
+                  "title": "创建人"
                 }
               }
             }
@@ -254,6 +258,10 @@
         "remark": {
           "type": "string",
           "title": "备注"
+        },
+        "operator": {
+          "type": "string",
+          "title": "创建人"
         }
       }
     },
@@ -288,6 +296,10 @@
         "remark": {
           "type": "string",
           "title": "备注"
+        },
+        "operator": {
+          "type": "string",
+          "title": "创建人"
         }
       }
     },
