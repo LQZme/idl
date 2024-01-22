@@ -100,7 +100,12 @@ message GetMechanismConfigResponse {
 }
 
 message AuthorizeGlobalConfigResponse {
-
+  message Nested {
+    string dict_type    = 1; //字典类型  'check' 检查
+    string dict_name    = 2; //字典名称
+    repeated ConfigItems config_items = 4; //配置列表
+  }
+  repeated Nested items = 1;
 }
 
 message ConfigItems {
