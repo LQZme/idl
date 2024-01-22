@@ -198,6 +198,10 @@
                   "type": "string",
                   "format": "int64",
                   "title": "状态 1启用 -1停用"
+                },
+                "operator": {
+                  "type": "string",
+                  "title": "创建人"
                 }
               }
             }
@@ -241,11 +245,6 @@
         "operation_time": {
           "type": "string",
           "title": "创建时间"
-        },
-        "is_delete": {
-          "type": "string",
-          "format": "int64",
-          "title": "是否删除0正常1删除"
         }
       }
     },
@@ -259,6 +258,10 @@
         "remark": {
           "type": "string",
           "title": "备注"
+        },
+        "operator": {
+          "type": "string",
+          "title": "创建人"
         }
       }
     },
@@ -293,6 +296,10 @@
         "remark": {
           "type": "string",
           "title": "备注"
+        },
+        "operator": {
+          "type": "string",
+          "title": "创建人"
         }
       }
     },
