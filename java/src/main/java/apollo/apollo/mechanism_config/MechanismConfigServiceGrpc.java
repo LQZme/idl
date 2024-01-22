@@ -46,27 +46,27 @@ public final class MechanismConfigServiceGrpc {
     return getAuthorizeMechanismMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest,
+  private static volatile io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse,
       com.google.protobuf.Empty> getGlobalConfigMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "GlobalConfig",
-      requestType = apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest.class,
+      requestType = apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest,
+  public static io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse,
       com.google.protobuf.Empty> getGlobalConfigMethod() {
-    io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest, com.google.protobuf.Empty> getGlobalConfigMethod;
+    io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse, com.google.protobuf.Empty> getGlobalConfigMethod;
     if ((getGlobalConfigMethod = MechanismConfigServiceGrpc.getGlobalConfigMethod) == null) {
       synchronized (MechanismConfigServiceGrpc.class) {
         if ((getGlobalConfigMethod = MechanismConfigServiceGrpc.getGlobalConfigMethod) == null) {
           MechanismConfigServiceGrpc.getGlobalConfigMethod = getGlobalConfigMethod =
-              io.grpc.MethodDescriptor.<apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GlobalConfig"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest.getDefaultInstance()))
+                  apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new MechanismConfigServiceMethodDescriptorSupplier("GlobalConfig"))
@@ -295,7 +295,7 @@ public final class MechanismConfigServiceGrpc {
      * 全局机构配置项启用、停用
      * </pre>
      */
-    public void globalConfig(apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest request,
+    public void globalConfig(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGlobalConfigMethod(), responseObserver);
     }
@@ -363,7 +363,7 @@ public final class MechanismConfigServiceGrpc {
             getGlobalConfigMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest,
+                apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse,
                 com.google.protobuf.Empty>(
                   this, METHODID_GLOBAL_CONFIG)))
           .addMethod(
@@ -435,7 +435,7 @@ public final class MechanismConfigServiceGrpc {
      * 全局机构配置项启用、停用
      * </pre>
      */
-    public void globalConfig(apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest request,
+    public void globalConfig(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGlobalConfigMethod(), getCallOptions()), request, responseObserver);
@@ -526,7 +526,7 @@ public final class MechanismConfigServiceGrpc {
      * 全局机构配置项启用、停用
      * </pre>
      */
-    public com.google.protobuf.Empty globalConfig(apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest request) {
+    public com.google.protobuf.Empty globalConfig(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGlobalConfigMethod(), getCallOptions(), request);
     }
@@ -613,7 +613,7 @@ public final class MechanismConfigServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> globalConfig(
-        apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest request) {
+        apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGlobalConfigMethod(), getCallOptions()), request);
     }
@@ -704,7 +704,7 @@ public final class MechanismConfigServiceGrpc {
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_GLOBAL_CONFIG:
-          serviceImpl.globalConfig((apollo.mechanism_config.MechanismConfigClass.AuthorizeMechanismRequest) request,
+          serviceImpl.globalConfig((apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_GLOBAL_CONFIG_LIST:
