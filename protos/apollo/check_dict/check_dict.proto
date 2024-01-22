@@ -78,6 +78,7 @@ message CheckDictRequest {
   int64   page_size = 2;
   string  check_name = 3;
   string  operator = 4;
+  int64  enable = 5;
 }
 
 message CheckDictListResponse {
