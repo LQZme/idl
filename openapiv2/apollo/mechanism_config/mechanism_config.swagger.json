@@ -260,7 +260,37 @@
   },
   "definitions": {
     "mechanism_configAuthorizeGlobalConfigResponse": {
-      "type": "object"
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigResponseNested"
+          }
+        }
+      }
+    },
+    "mechanism_configAuthorizeGlobalConfigResponseNested": {
+      "type": "object",
+      "properties": {
+        "dict_type": {
+          "type": "string",
+          "title": "字典类型  'check' 检查"
+        },
+        "dict_name": {
+          "type": "string",
+          "title": "字典名称"
+        },
+        "config_items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configConfigItems"
+          },
+          "title": "配置列表"
+        }
+      }
     },
     "mechanism_configAuthorizeMechanismRequest": {
       "type": "object",

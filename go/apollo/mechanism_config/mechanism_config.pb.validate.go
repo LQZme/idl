@@ -661,6 +661,40 @@ func (m *AuthorizeGlobalConfigResponse) validate(all bool) error {
 
 	var errors []error
 
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AuthorizeGlobalConfigResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AuthorizeGlobalConfigResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AuthorizeGlobalConfigResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
 	if len(errors) > 0 {
 		return AuthorizeGlobalConfigResponseMultiError(errors)
 	}
@@ -1799,6 +1833,149 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = GlobalMechanismConfigResponse_NestedValidationError{}
+
+// Validate checks the field values on AuthorizeGlobalConfigResponse_Nested
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the first error encountered is returned, or nil if
+// there are no violations.
+func (m *AuthorizeGlobalConfigResponse_Nested) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on AuthorizeGlobalConfigResponse_Nested
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// AuthorizeGlobalConfigResponse_NestedMultiError, or nil if none found.
+func (m *AuthorizeGlobalConfigResponse_Nested) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AuthorizeGlobalConfigResponse_Nested) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for DictType
+
+	// no validation rules for DictName
+
+	for idx, item := range m.GetConfigItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, AuthorizeGlobalConfigResponse_NestedValidationError{
+						field:  fmt.Sprintf("ConfigItems[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, AuthorizeGlobalConfigResponse_NestedValidationError{
+						field:  fmt.Sprintf("ConfigItems[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return AuthorizeGlobalConfigResponse_NestedValidationError{
+					field:  fmt.Sprintf("ConfigItems[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return AuthorizeGlobalConfigResponse_NestedMultiError(errors)
+	}
+
+	return nil
+}
+
+// AuthorizeGlobalConfigResponse_NestedMultiError is an error wrapping multiple
+// validation errors returned by
+// AuthorizeGlobalConfigResponse_Nested.ValidateAll() if the designated
+// constraints aren't met.
+type AuthorizeGlobalConfigResponse_NestedMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AuthorizeGlobalConfigResponse_NestedMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AuthorizeGlobalConfigResponse_NestedMultiError) AllErrors() []error { return m }
+
+// AuthorizeGlobalConfigResponse_NestedValidationError is the validation error
+// returned by AuthorizeGlobalConfigResponse_Nested.Validate if the designated
+// constraints aren't met.
+type AuthorizeGlobalConfigResponse_NestedValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AuthorizeGlobalConfigResponse_NestedValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AuthorizeGlobalConfigResponse_NestedValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AuthorizeGlobalConfigResponse_NestedValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AuthorizeGlobalConfigResponse_NestedValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AuthorizeGlobalConfigResponse_NestedValidationError) ErrorName() string {
+	return "AuthorizeGlobalConfigResponse_NestedValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e AuthorizeGlobalConfigResponse_NestedValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAuthorizeGlobalConfigResponse_Nested.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AuthorizeGlobalConfigResponse_NestedValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AuthorizeGlobalConfigResponse_NestedValidationError{}
 
 // Validate checks the field values on AuthorizeMechanismRequest_Nested with
 // the rules defined in the proto definition for this message. If any rules

@@ -12658,6 +12658,36 @@
 			"type": "object"
 		},
 		"mechanism_configAuthorizeGlobalConfigResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigResponseNested",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_configAuthorizeGlobalConfigResponseNested": {
+			"properties": {
+				"config_items": {
+					"items": {
+						"$ref": "#/definitions/mechanism_configConfigItems",
+						"type": "object"
+					},
+					"title": "配置列表",
+					"type": "array"
+				},
+				"dict_name": {
+					"title": "字典名称",
+					"type": "string"
+				},
+				"dict_type": {
+					"title": "字典类型  'check' 检查",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"mechanism_configAuthorizeMechanismRequest": {
