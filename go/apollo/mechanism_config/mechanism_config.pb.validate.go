@@ -1608,7 +1608,39 @@ func (m *MechanismConfigListResponse) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Items
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, MechanismConfigListResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, MechanismConfigListResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return MechanismConfigListResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
 
 	if len(errors) > 0 {
 		return MechanismConfigListResponseMultiError(errors)
@@ -1833,6 +1865,151 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = GlobalMechanismConfigResponse_NestedValidationError{}
+
+// Validate checks the field values on GetMechanismConfigResponse_Nested with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *GetMechanismConfigResponse_Nested) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetMechanismConfigResponse_Nested
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// GetMechanismConfigResponse_NestedMultiError, or nil if none found.
+func (m *GetMechanismConfigResponse_Nested) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetMechanismConfigResponse_Nested) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for DictType
+
+	// no validation rules for DictName
+
+	// no validation rules for MechanismCode
+
+	for idx, item := range m.GetConfigItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetMechanismConfigResponse_NestedValidationError{
+						field:  fmt.Sprintf("ConfigItems[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetMechanismConfigResponse_NestedValidationError{
+						field:  fmt.Sprintf("ConfigItems[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetMechanismConfigResponse_NestedValidationError{
+					field:  fmt.Sprintf("ConfigItems[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetMechanismConfigResponse_NestedMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetMechanismConfigResponse_NestedMultiError is an error wrapping multiple
+// validation errors returned by
+// GetMechanismConfigResponse_Nested.ValidateAll() if the designated
+// constraints aren't met.
+type GetMechanismConfigResponse_NestedMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetMechanismConfigResponse_NestedMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetMechanismConfigResponse_NestedMultiError) AllErrors() []error { return m }
+
+// GetMechanismConfigResponse_NestedValidationError is the validation error
+// returned by GetMechanismConfigResponse_Nested.Validate if the designated
+// constraints aren't met.
+type GetMechanismConfigResponse_NestedValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetMechanismConfigResponse_NestedValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetMechanismConfigResponse_NestedValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetMechanismConfigResponse_NestedValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetMechanismConfigResponse_NestedValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetMechanismConfigResponse_NestedValidationError) ErrorName() string {
+	return "GetMechanismConfigResponse_NestedValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetMechanismConfigResponse_NestedValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetMechanismConfigResponse_Nested.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetMechanismConfigResponse_NestedValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetMechanismConfigResponse_NestedValidationError{}
 
 // Validate checks the field values on AuthorizeGlobalConfigRequest_Nested with
 // the rules defined in the proto definition for this message. If any rules
@@ -2122,23 +2299,23 @@ var _ interface {
 	ErrorName() string
 } = AuthorizeMechanismRequest_NestedValidationError{}
 
-// Validate checks the field values on MechanismAuthorizeListResponse_Nested
-// with the rules defined in the proto definition for this message. If any
-// rules are violated, the first error encountered is returned, or nil if
-// there are no violations.
-func (m *MechanismAuthorizeListResponse_Nested) Validate() error {
+// Validate checks the field values on MechanismConfigListResponse_Nested with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *MechanismConfigListResponse_Nested) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on MechanismAuthorizeListResponse_Nested
+// ValidateAll checks the field values on MechanismConfigListResponse_Nested
 // with the rules defined in the proto definition for this message. If any
 // rules are violated, the result is a list of violation errors wrapped in
-// MechanismAuthorizeListResponse_NestedMultiError, or nil if none found.
-func (m *MechanismAuthorizeListResponse_Nested) ValidateAll() error {
+// MechanismConfigListResponse_NestedMultiError, or nil if none found.
+func (m *MechanismConfigListResponse_Nested) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *MechanismAuthorizeListResponse_Nested) validate(all bool) error {
+func (m *MechanismConfigListResponse_Nested) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -2158,7 +2335,7 @@ func (m *MechanismAuthorizeListResponse_Nested) validate(all bool) error {
 			switch v := interface{}(item).(type) {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, MechanismAuthorizeListResponse_NestedValidationError{
+					errors = append(errors, MechanismConfigListResponse_NestedValidationError{
 						field:  fmt.Sprintf("ConfigItems[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -2166,7 +2343,7 @@ func (m *MechanismAuthorizeListResponse_Nested) validate(all bool) error {
 				}
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
-					errors = append(errors, MechanismAuthorizeListResponse_NestedValidationError{
+					errors = append(errors, MechanismConfigListResponse_NestedValidationError{
 						field:  fmt.Sprintf("ConfigItems[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -2175,7 +2352,7 @@ func (m *MechanismAuthorizeListResponse_Nested) validate(all bool) error {
 			}
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				return MechanismAuthorizeListResponse_NestedValidationError{
+				return MechanismConfigListResponse_NestedValidationError{
 					field:  fmt.Sprintf("ConfigItems[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -2186,20 +2363,20 @@ func (m *MechanismAuthorizeListResponse_Nested) validate(all bool) error {
 	}
 
 	if len(errors) > 0 {
-		return MechanismAuthorizeListResponse_NestedMultiError(errors)
+		return MechanismConfigListResponse_NestedMultiError(errors)
 	}
 
 	return nil
 }
 
-// MechanismAuthorizeListResponse_NestedMultiError is an error wrapping
-// multiple validation errors returned by
-// MechanismAuthorizeListResponse_Nested.ValidateAll() if the designated
+// MechanismConfigListResponse_NestedMultiError is an error wrapping multiple
+// validation errors returned by
+// MechanismConfigListResponse_Nested.ValidateAll() if the designated
 // constraints aren't met.
-type MechanismAuthorizeListResponse_NestedMultiError []error
+type MechanismConfigListResponse_NestedMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m MechanismAuthorizeListResponse_NestedMultiError) Error() string {
+func (m MechanismConfigListResponse_NestedMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -2208,12 +2385,12 @@ func (m MechanismAuthorizeListResponse_NestedMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m MechanismAuthorizeListResponse_NestedMultiError) AllErrors() []error { return m }
+func (m MechanismConfigListResponse_NestedMultiError) AllErrors() []error { return m }
 
-// MechanismAuthorizeListResponse_NestedValidationError is the validation error
-// returned by MechanismAuthorizeListResponse_Nested.Validate if the
-// designated constraints aren't met.
-type MechanismAuthorizeListResponse_NestedValidationError struct {
+// MechanismConfigListResponse_NestedValidationError is the validation error
+// returned by MechanismConfigListResponse_Nested.Validate if the designated
+// constraints aren't met.
+type MechanismConfigListResponse_NestedValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -2221,24 +2398,24 @@ type MechanismAuthorizeListResponse_NestedValidationError struct {
 }
 
 // Field function returns field value.
-func (e MechanismAuthorizeListResponse_NestedValidationError) Field() string { return e.field }
+func (e MechanismConfigListResponse_NestedValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e MechanismAuthorizeListResponse_NestedValidationError) Reason() string { return e.reason }
+func (e MechanismConfigListResponse_NestedValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e MechanismAuthorizeListResponse_NestedValidationError) Cause() error { return e.cause }
+func (e MechanismConfigListResponse_NestedValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e MechanismAuthorizeListResponse_NestedValidationError) Key() bool { return e.key }
+func (e MechanismConfigListResponse_NestedValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e MechanismAuthorizeListResponse_NestedValidationError) ErrorName() string {
-	return "MechanismAuthorizeListResponse_NestedValidationError"
+func (e MechanismConfigListResponse_NestedValidationError) ErrorName() string {
+	return "MechanismConfigListResponse_NestedValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e MechanismAuthorizeListResponse_NestedValidationError) Error() string {
+func (e MechanismConfigListResponse_NestedValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -2250,14 +2427,14 @@ func (e MechanismAuthorizeListResponse_NestedValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sMechanismAuthorizeListResponse_Nested.%s: %s%s",
+		"invalid %sMechanismConfigListResponse_Nested.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = MechanismAuthorizeListResponse_NestedValidationError{}
+var _ error = MechanismConfigListResponse_NestedValidationError{}
 
 var _ interface {
 	Field() string
@@ -2265,4 +2442,4 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = MechanismAuthorizeListResponse_NestedValidationError{}
+} = MechanismConfigListResponse_NestedValidationError{}
