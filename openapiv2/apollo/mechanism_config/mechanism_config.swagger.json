@@ -146,12 +146,6 @@
             "in": "query",
             "required": false,
             "type": "string"
-          },
-          {
-            "name": "config_code",
-            "in": "query",
-            "required": false,
-            "type": "string"
           }
         ],
         "tags": [
@@ -301,6 +295,10 @@
             "type": "object",
             "$ref": "#/definitions/mechanism_configAuthorizeMechanismRequestNested"
           }
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
         }
       }
     },
@@ -314,10 +312,6 @@
         "dict_name": {
           "type": "string",
           "title": "字典名称"
-        },
-        "mechanism_code": {
-          "type": "string",
-          "title": "机构code"
         },
         "config_items": {
           "type": "array",

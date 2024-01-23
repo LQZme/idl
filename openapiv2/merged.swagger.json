@@ -4467,12 +4467,6 @@
 						"name": "mechanism_code",
 						"required": false,
 						"type": "string"
-					},
-					{
-						"in": "query",
-						"name": "config_code",
-						"required": false,
-						"type": "string"
 					}
 				],
 				"responses": {
@@ -12698,6 +12692,10 @@
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -12718,10 +12716,6 @@
 				},
 				"dict_type": {
 					"title": "字典类型  'check' 检查",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构code",
 					"type": "string"
 				}
 			},

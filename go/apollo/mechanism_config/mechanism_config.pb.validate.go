@@ -939,6 +939,8 @@ func (m *AuthorizeMechanismRequest) validate(all bool) error {
 
 	}
 
+	// no validation rules for MechanismCode
+
 	if len(errors) > 0 {
 		return AuthorizeMechanismRequestMultiError(errors)
 	}
@@ -1042,8 +1044,6 @@ func (m *MechanismAuthorizeListRequest) validate(all bool) error {
 	var errors []error
 
 	// no validation rules for MechanismCode
-
-	// no validation rules for ConfigCode
 
 	if len(errors) > 0 {
 		return MechanismAuthorizeListRequestMultiError(errors)
@@ -2180,8 +2180,6 @@ func (m *AuthorizeMechanismRequest_Nested) validate(all bool) error {
 	// no validation rules for DictType
 
 	// no validation rules for DictName
-
-	// no validation rules for MechanismCode
 
 	for idx, item := range m.GetConfigItems() {
 		_, _ = idx, item
