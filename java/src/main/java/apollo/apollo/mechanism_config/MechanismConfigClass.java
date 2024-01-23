@@ -6240,47 +6240,47 @@ public final class MechanismConfigClass {
 
   }
 
-  public interface AuthorizeGlobalConfigResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.mechanism_config.AuthorizeGlobalConfigResponse)
+  public interface AuthorizeGlobalConfigRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.mechanism_config.AuthorizeGlobalConfigRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
      */
-    java.util.List<apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested> 
+    java.util.List<apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested> 
         getItemsList();
     /**
-     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
      */
-    apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested getItems(int index);
+    apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested getItems(int index);
     /**
-     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
      */
     int getItemsCount();
     /**
-     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
      */
-    java.util.List<? extends apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.NestedOrBuilder> 
+    java.util.List<? extends apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.NestedOrBuilder> 
         getItemsOrBuilderList();
     /**
-     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
      */
-    apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.NestedOrBuilder getItemsOrBuilder(
+    apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.NestedOrBuilder getItemsOrBuilder(
         int index);
   }
   /**
-   * Protobuf type {@code apollo.mechanism_config.AuthorizeGlobalConfigResponse}
+   * Protobuf type {@code apollo.mechanism_config.AuthorizeGlobalConfigRequest}
    */
-  public static final class AuthorizeGlobalConfigResponse extends
+  public static final class AuthorizeGlobalConfigRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.mechanism_config.AuthorizeGlobalConfigResponse)
-      AuthorizeGlobalConfigResponseOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.mechanism_config.AuthorizeGlobalConfigRequest)
+      AuthorizeGlobalConfigRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use AuthorizeGlobalConfigResponse.newBuilder() to construct.
-    private AuthorizeGlobalConfigResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use AuthorizeGlobalConfigRequest.newBuilder() to construct.
+    private AuthorizeGlobalConfigRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private AuthorizeGlobalConfigResponse() {
+    private AuthorizeGlobalConfigRequest() {
       items_ = java.util.Collections.emptyList();
     }
 
@@ -6288,24 +6288,24 @@ public final class MechanismConfigClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new AuthorizeGlobalConfigResponse();
+      return new AuthorizeGlobalConfigRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_descriptor;
+      return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_fieldAccessorTable
+      return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.class, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Builder.class);
+              apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.class, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Builder.class);
     }
 
     public interface NestedOrBuilder extends
-        // @@protoc_insertion_point(interface_extends:apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested)
+        // @@protoc_insertion_point(interface_extends:apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested)
         com.google.protobuf.MessageOrBuilder {
 
       /**
@@ -6393,11 +6393,11 @@ public final class MechanismConfigClass {
           int index);
     }
     /**
-     * Protobuf type {@code apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested}
+     * Protobuf type {@code apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested}
      */
     public static final class Nested extends
         com.google.protobuf.GeneratedMessageV3 implements
-        // @@protoc_insertion_point(message_implements:apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested)
+        // @@protoc_insertion_point(message_implements:apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested)
         NestedOrBuilder {
     private static final long serialVersionUID = 0L;
       // Use Nested.newBuilder() to construct.
@@ -6419,15 +6419,15 @@ public final class MechanismConfigClass {
 
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_Nested_descriptor;
+        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_Nested_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_Nested_fieldAccessorTable
+        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_Nested_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.class, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.Builder.class);
+                apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.class, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.Builder.class);
       }
 
       public static final int DICT_TYPE_FIELD_NUMBER = 1;
@@ -6637,10 +6637,10 @@ public final class MechanismConfigClass {
         if (obj == this) {
          return true;
         }
-        if (!(obj instanceof apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested)) {
+        if (!(obj instanceof apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested)) {
           return super.equals(obj);
         }
-        apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested other = (apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested) obj;
+        apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested other = (apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested) obj;
 
         if (!getDictType()
             .equals(other.getDictType())) return false;
@@ -6672,44 +6672,44 @@ public final class MechanismConfigClass {
         return hash;
       }
 
-      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested parseFrom(
+      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested parseFrom(
           java.nio.ByteBuffer data)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data);
       }
-      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested parseFrom(
+      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested parseFrom(
           java.nio.ByteBuffer data,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data, extensionRegistry);
       }
-      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested parseFrom(
+      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested parseFrom(
           com.google.protobuf.ByteString data)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data);
       }
-      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested parseFrom(
+      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested parseFrom(
           com.google.protobuf.ByteString data,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data, extensionRegistry);
       }
-      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested parseFrom(byte[] data)
+      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested parseFrom(byte[] data)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data);
       }
-      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested parseFrom(
+      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested parseFrom(
           byte[] data,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data, extensionRegistry);
       }
-      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested parseFrom(java.io.InputStream input)
+      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested parseFrom(java.io.InputStream input)
           throws java.io.IOException {
         return com.google.protobuf.GeneratedMessageV3
             .parseWithIOException(PARSER, input);
       }
-      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested parseFrom(
+      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested parseFrom(
           java.io.InputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws java.io.IOException {
@@ -6717,26 +6717,26 @@ public final class MechanismConfigClass {
             .parseWithIOException(PARSER, input, extensionRegistry);
       }
 
-      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested parseDelimitedFrom(java.io.InputStream input)
+      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested parseDelimitedFrom(java.io.InputStream input)
           throws java.io.IOException {
         return com.google.protobuf.GeneratedMessageV3
             .parseDelimitedWithIOException(PARSER, input);
       }
 
-      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested parseDelimitedFrom(
+      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested parseDelimitedFrom(
           java.io.InputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws java.io.IOException {
         return com.google.protobuf.GeneratedMessageV3
             .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
       }
-      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested parseFrom(
+      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested parseFrom(
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         return com.google.protobuf.GeneratedMessageV3
             .parseWithIOException(PARSER, input);
       }
-      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested parseFrom(
+      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested parseFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws java.io.IOException {
@@ -6749,7 +6749,7 @@ public final class MechanismConfigClass {
       public static Builder newBuilder() {
         return DEFAULT_INSTANCE.toBuilder();
       }
-      public static Builder newBuilder(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested prototype) {
+      public static Builder newBuilder(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested prototype) {
         return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
       }
       @java.lang.Override
@@ -6765,26 +6765,26 @@ public final class MechanismConfigClass {
         return builder;
       }
       /**
-       * Protobuf type {@code apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested}
+       * Protobuf type {@code apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested}
        */
       public static final class Builder extends
           com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-          // @@protoc_insertion_point(builder_implements:apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested)
-          apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.NestedOrBuilder {
+          // @@protoc_insertion_point(builder_implements:apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested)
+          apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.NestedOrBuilder {
         public static final com.google.protobuf.Descriptors.Descriptor
             getDescriptor() {
-          return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_Nested_descriptor;
+          return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_Nested_descriptor;
         }
 
         @java.lang.Override
         protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
             internalGetFieldAccessorTable() {
-          return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_Nested_fieldAccessorTable
+          return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_Nested_fieldAccessorTable
               .ensureFieldAccessorsInitialized(
-                  apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.class, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.Builder.class);
+                  apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.class, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.Builder.class);
         }
 
-        // Construct using apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.newBuilder()
+        // Construct using apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.newBuilder()
         private Builder() {
 
         }
@@ -6813,17 +6813,17 @@ public final class MechanismConfigClass {
         @java.lang.Override
         public com.google.protobuf.Descriptors.Descriptor
             getDescriptorForType() {
-          return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_Nested_descriptor;
+          return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_Nested_descriptor;
         }
 
         @java.lang.Override
-        public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested getDefaultInstanceForType() {
-          return apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.getDefaultInstance();
+        public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested getDefaultInstanceForType() {
+          return apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.getDefaultInstance();
         }
 
         @java.lang.Override
-        public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested build() {
-          apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested result = buildPartial();
+        public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested build() {
+          apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested result = buildPartial();
           if (!result.isInitialized()) {
             throw newUninitializedMessageException(result);
           }
@@ -6831,15 +6831,15 @@ public final class MechanismConfigClass {
         }
 
         @java.lang.Override
-        public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested buildPartial() {
-          apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested result = new apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested(this);
+        public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested buildPartial() {
+          apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested result = new apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested(this);
           buildPartialRepeatedFields(result);
           if (bitField0_ != 0) { buildPartial0(result); }
           onBuilt();
           return result;
         }
 
-        private void buildPartialRepeatedFields(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested result) {
+        private void buildPartialRepeatedFields(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested result) {
           if (configItemsBuilder_ == null) {
             if (((bitField0_ & 0x00000004) != 0)) {
               configItems_ = java.util.Collections.unmodifiableList(configItems_);
@@ -6851,7 +6851,7 @@ public final class MechanismConfigClass {
           }
         }
 
-        private void buildPartial0(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested result) {
+        private void buildPartial0(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested result) {
           int from_bitField0_ = bitField0_;
           if (((from_bitField0_ & 0x00000001) != 0)) {
             result.dictType_ = dictType_;
@@ -6895,16 +6895,16 @@ public final class MechanismConfigClass {
         }
         @java.lang.Override
         public Builder mergeFrom(com.google.protobuf.Message other) {
-          if (other instanceof apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested) {
-            return mergeFrom((apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested)other);
+          if (other instanceof apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested) {
+            return mergeFrom((apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested)other);
           } else {
             super.mergeFrom(other);
             return this;
           }
         }
 
-        public Builder mergeFrom(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested other) {
-          if (other == apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.getDefaultInstance()) return this;
+        public Builder mergeFrom(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested other) {
+          if (other == apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.getDefaultInstance()) return this;
           if (!other.getDictType().isEmpty()) {
             dictType_ = other.dictType_;
             bitField0_ |= 0x00000001;
@@ -7515,16 +7515,16 @@ public final class MechanismConfigClass {
         }
 
 
-        // @@protoc_insertion_point(builder_scope:apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested)
+        // @@protoc_insertion_point(builder_scope:apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested)
       }
 
-      // @@protoc_insertion_point(class_scope:apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested)
-      private static final apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested DEFAULT_INSTANCE;
+      // @@protoc_insertion_point(class_scope:apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested)
+      private static final apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested DEFAULT_INSTANCE;
       static {
-        DEFAULT_INSTANCE = new apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested();
+        DEFAULT_INSTANCE = new apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested();
       }
 
-      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested getDefaultInstance() {
+      public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested getDefaultInstance() {
         return DEFAULT_INSTANCE;
       }
 
@@ -7560,7 +7560,7 @@ public final class MechanismConfigClass {
       }
 
       @java.lang.Override
-      public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested getDefaultInstanceForType() {
+      public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested getDefaultInstanceForType() {
         return DEFAULT_INSTANCE;
       }
 
@@ -7568,41 +7568,41 @@ public final class MechanismConfigClass {
 
     public static final int ITEMS_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested> items_;
+    private java.util.List<apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested> items_;
     /**
-     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested> getItemsList() {
+    public java.util.List<apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested> getItemsList() {
       return items_;
     }
     /**
-     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.NestedOrBuilder> 
+    public java.util.List<? extends apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.NestedOrBuilder> 
         getItemsOrBuilderList() {
       return items_;
     }
     /**
-     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
      */
     @java.lang.Override
     public int getItemsCount() {
       return items_.size();
     }
     /**
-     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
      */
     @java.lang.Override
-    public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested getItems(int index) {
+    public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested getItems(int index) {
       return items_.get(index);
     }
     /**
-     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
      */
     @java.lang.Override
-    public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.NestedOrBuilder getItemsOrBuilder(
+    public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.NestedOrBuilder getItemsOrBuilder(
         int index) {
       return items_.get(index);
     }
@@ -7647,10 +7647,10 @@ public final class MechanismConfigClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse)) {
+      if (!(obj instanceof apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest)) {
         return super.equals(obj);
       }
-      apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse other = (apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse) obj;
+      apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest other = (apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest) obj;
 
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
@@ -7674,44 +7674,44 @@ public final class MechanismConfigClass {
       return hash;
     }
 
-    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse parseFrom(byte[] data)
+    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse parseFrom(java.io.InputStream input)
+    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -7719,26 +7719,26 @@ public final class MechanismConfigClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse parseDelimitedFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse parseFrom(
+    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -7751,7 +7751,7 @@ public final class MechanismConfigClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse prototype) {
+    public static Builder newBuilder(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -7767,26 +7767,26 @@ public final class MechanismConfigClass {
       return builder;
     }
     /**
-     * Protobuf type {@code apollo.mechanism_config.AuthorizeGlobalConfigResponse}
+     * Protobuf type {@code apollo.mechanism_config.AuthorizeGlobalConfigRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.mechanism_config.AuthorizeGlobalConfigResponse)
-        apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponseOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.mechanism_config.AuthorizeGlobalConfigRequest)
+        apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_descriptor;
+        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_fieldAccessorTable
+        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.class, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Builder.class);
+                apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.class, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Builder.class);
       }
 
-      // Construct using apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.newBuilder()
+      // Construct using apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.newBuilder()
       private Builder() {
 
       }
@@ -7813,17 +7813,17 @@ public final class MechanismConfigClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_descriptor;
+        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_descriptor;
       }
 
       @java.lang.Override
-      public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse getDefaultInstanceForType() {
-        return apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.getDefaultInstance();
+      public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest getDefaultInstanceForType() {
+        return apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse build() {
-        apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse result = buildPartial();
+      public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest build() {
+        apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -7831,15 +7831,15 @@ public final class MechanismConfigClass {
       }
 
       @java.lang.Override
-      public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse buildPartial() {
-        apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse result = new apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse(this);
+      public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest buildPartial() {
+        apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest result = new apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest(this);
         buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse result) {
+      private void buildPartialRepeatedFields(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest result) {
         if (itemsBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
             items_ = java.util.Collections.unmodifiableList(items_);
@@ -7851,7 +7851,7 @@ public final class MechanismConfigClass {
         }
       }
 
-      private void buildPartial0(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse result) {
+      private void buildPartial0(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest result) {
         int from_bitField0_ = bitField0_;
       }
 
@@ -7889,16 +7889,16 @@ public final class MechanismConfigClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse) {
-          return mergeFrom((apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse)other);
+        if (other instanceof apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest) {
+          return mergeFrom((apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse other) {
-        if (other == apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.getDefaultInstance()) return this;
+      public Builder mergeFrom(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest other) {
+        if (other == apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.getDefaultInstance()) return this;
         if (itemsBuilder_ == null) {
           if (!other.items_.isEmpty()) {
             if (items_.isEmpty()) {
@@ -7952,9 +7952,9 @@ public final class MechanismConfigClass {
                 done = true;
                 break;
               case 10: {
-                apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested m =
+                apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested m =
                     input.readMessage(
-                        apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.parser(),
+                        apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.parser(),
                         extensionRegistry);
                 if (itemsBuilder_ == null) {
                   ensureItemsIsMutable();
@@ -7981,22 +7981,22 @@ public final class MechanismConfigClass {
       }
       private int bitField0_;
 
-      private java.util.List<apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested> items_ =
+      private java.util.List<apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested> items_ =
         java.util.Collections.emptyList();
       private void ensureItemsIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          items_ = new java.util.ArrayList<apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested>(items_);
+          items_ = new java.util.ArrayList<apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested>(items_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.Builder, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.NestedOrBuilder> itemsBuilder_;
+          apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.Builder, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.NestedOrBuilder> itemsBuilder_;
 
       /**
-       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
        */
-      public java.util.List<apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested> getItemsList() {
+      public java.util.List<apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested> getItemsList() {
         if (itemsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(items_);
         } else {
@@ -8004,7 +8004,7 @@ public final class MechanismConfigClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
        */
       public int getItemsCount() {
         if (itemsBuilder_ == null) {
@@ -8014,9 +8014,9 @@ public final class MechanismConfigClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
        */
-      public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested getItems(int index) {
+      public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested getItems(int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);
         } else {
@@ -8024,10 +8024,10 @@ public final class MechanismConfigClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
        */
       public Builder setItems(
-          int index, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested value) {
+          int index, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -8041,10 +8041,10 @@ public final class MechanismConfigClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
        */
       public Builder setItems(
-          int index, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.Builder builderForValue) {
+          int index, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.set(index, builderForValue.build());
@@ -8055,9 +8055,9 @@ public final class MechanismConfigClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
        */
-      public Builder addItems(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested value) {
+      public Builder addItems(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -8071,10 +8071,10 @@ public final class MechanismConfigClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
        */
       public Builder addItems(
-          int index, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested value) {
+          int index, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -8088,10 +8088,10 @@ public final class MechanismConfigClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
        */
       public Builder addItems(
-          apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.Builder builderForValue) {
+          apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(builderForValue.build());
@@ -8102,10 +8102,10 @@ public final class MechanismConfigClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
        */
       public Builder addItems(
-          int index, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.Builder builderForValue) {
+          int index, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(index, builderForValue.build());
@@ -8116,10 +8116,10 @@ public final class MechanismConfigClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
        */
       public Builder addAllItems(
-          java.lang.Iterable<? extends apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested> values) {
+          java.lang.Iterable<? extends apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested> values) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -8131,7 +8131,7 @@ public final class MechanismConfigClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
        */
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
@@ -8144,7 +8144,7 @@ public final class MechanismConfigClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
        */
       public Builder removeItems(int index) {
         if (itemsBuilder_ == null) {
@@ -8157,16 +8157,16 @@ public final class MechanismConfigClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
        */
-      public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.Builder getItemsBuilder(
+      public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.Builder getItemsBuilder(
           int index) {
         return getItemsFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
        */
-      public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.NestedOrBuilder getItemsOrBuilder(
+      public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.NestedOrBuilder getItemsOrBuilder(
           int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);  } else {
@@ -8174,9 +8174,9 @@ public final class MechanismConfigClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
        */
-      public java.util.List<? extends apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.NestedOrBuilder> 
+      public java.util.List<? extends apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.NestedOrBuilder> 
            getItemsOrBuilderList() {
         if (itemsBuilder_ != null) {
           return itemsBuilder_.getMessageOrBuilderList();
@@ -8185,33 +8185,33 @@ public final class MechanismConfigClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
        */
-      public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.Builder addItemsBuilder() {
+      public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.Builder addItemsBuilder() {
         return getItemsFieldBuilder().addBuilder(
-            apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.getDefaultInstance());
+            apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
        */
-      public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.Builder addItemsBuilder(
+      public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.Builder addItemsBuilder(
           int index) {
         return getItemsFieldBuilder().addBuilder(
-            index, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.getDefaultInstance());
+            index, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.AuthorizeGlobalConfigRequest.Nested items = 1;</code>
        */
-      public java.util.List<apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.Builder> 
+      public java.util.List<apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.Builder> 
            getItemsBuilderList() {
         return getItemsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.Builder, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.NestedOrBuilder> 
+          apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.Builder, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.NestedOrBuilder> 
           getItemsFieldBuilder() {
         if (itemsBuilder_ == null) {
           itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.Nested.Builder, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse.NestedOrBuilder>(
+              apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.Nested.Builder, apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.NestedOrBuilder>(
                   items_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -8233,23 +8233,23 @@ public final class MechanismConfigClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.mechanism_config.AuthorizeGlobalConfigResponse)
+      // @@protoc_insertion_point(builder_scope:apollo.mechanism_config.AuthorizeGlobalConfigRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.mechanism_config.AuthorizeGlobalConfigResponse)
-    private static final apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.mechanism_config.AuthorizeGlobalConfigRequest)
+    private static final apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse();
+      DEFAULT_INSTANCE = new apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest();
     }
 
-    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse getDefaultInstance() {
+    public static apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<AuthorizeGlobalConfigResponse>
-        PARSER = new com.google.protobuf.AbstractParser<AuthorizeGlobalConfigResponse>() {
+    private static final com.google.protobuf.Parser<AuthorizeGlobalConfigRequest>
+        PARSER = new com.google.protobuf.AbstractParser<AuthorizeGlobalConfigRequest>() {
       @java.lang.Override
-      public AuthorizeGlobalConfigResponse parsePartialFrom(
+      public AuthorizeGlobalConfigRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -8268,17 +8268,17 @@ public final class MechanismConfigClass {
       }
     };
 
-    public static com.google.protobuf.Parser<AuthorizeGlobalConfigResponse> parser() {
+    public static com.google.protobuf.Parser<AuthorizeGlobalConfigRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<AuthorizeGlobalConfigResponse> getParserForType() {
+    public com.google.protobuf.Parser<AuthorizeGlobalConfigRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigResponse getDefaultInstanceForType() {
+    public apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -17314,15 +17314,15 @@ java.lang.String defaultValue) {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_mechanism_config_GetMechanismConfigResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_descriptor;
+    internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_fieldAccessorTable;
+      internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_Nested_descriptor;
+    internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_Nested_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_Nested_fieldAccessorTable;
+      internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_Nested_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_mechanism_config_ConfigItems_descriptor;
   private static final 
@@ -17407,69 +17407,69 @@ java.lang.String defaultValue) {
       "hanismConfigRequest\022\026\n\016mechanism_code\030\001 " +
       "\001(\t\"R\n\032GetMechanismConfigResponse\0224\n\005ite" +
       "ms\030\001 \003(\0132%.apollo.mechanism_config.Syste" +
-      "mConfig\"\331\001\n\035AuthorizeGlobalConfigRespons" +
-      "e\022L\n\005items\030\001 \003(\0132=.apollo.mechanism_conf" +
-      "ig.AuthorizeGlobalConfigResponse.Nested\032" +
-      "j\n\006Nested\022\021\n\tdict_type\030\001 \001(\t\022\021\n\tdict_nam" +
-      "e\030\002 \001(\t\022:\n\014config_items\030\004 \003(\0132$.apollo.m" +
-      "echanism_config.ConfigItems\"b\n\013ConfigIte" +
-      "ms\022\023\n\013config_code\030\001 \001(\t\022\023\n\013config_type\030\002" +
-      " \001(\t\022\023\n\013config_name\030\003 \001(\t\022\024\n\014config_valu" +
-      "e\030\004 \001(\t\"\352\001\n\031AuthorizeMechanismRequest\022H\n" +
-      "\005items\030\001 \003(\01329.apollo.mechanism_config.A" +
-      "uthorizeMechanismRequest.Nested\032\202\001\n\006Nest" +
-      "ed\022\021\n\tdict_type\030\001 \001(\t\022\021\n\tdict_name\030\002 \001(\t" +
-      "\022\026\n\016mechanism_code\030\003 \001(\t\022:\n\014config_items" +
-      "\030\004 \003(\0132$.apollo.mechanism_config.ConfigI" +
-      "tems\"L\n\035MechanismAuthorizeListRequest\022\026\n" +
-      "\016mechanism_code\030\001 \001(\t\022\023\n\013config_code\030\002 \001" +
-      "(\t\"O\n%MechanismAuthorizeChangeStatusRequ" +
-      "est\022\026\n\016mechanism_code\030\001 \001(\t\022\016\n\006status\030\002 " +
-      "\001(\003\"\364\001\n\036MechanismAuthorizeListResponse\022M" +
-      "\n\005items\030\001 \003(\0132>.apollo.mechanism_config." +
-      "MechanismAuthorizeListResponse.Nested\032\202\001" +
-      "\n\006Nested\022\021\n\tdict_type\030\001 \001(\t\022\021\n\tdict_name" +
-      "\030\002 \001(\t\022\026\n\016mechanism_code\030\003 \001(\t\022:\n\014config" +
-      "_items\030\004 \003(\0132$.apollo.mechanism_config.C" +
-      "onfigItems\"R\n(MechanismAuthorizeCheckDic" +
-      "tStatusRequest\022\026\n\016mechanism_code\030\001 \001(\t\022\016" +
-      "\n\006status\030\002 \001(\003\"4\n\032MechanismConfigListReq" +
-      "uest\022\026\n\016mechanism_code\030\001 \001(\t\"\233\001\n\033Mechani" +
-      "smConfigListResponse\022N\n\005items\030\001 \003(\0132?.ap" +
-      "ollo.mechanism_config.MechanismConfigLis" +
-      "tResponse.ItemsEntry\032,\n\nItemsEntry\022\013\n\003ke" +
-      "y\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\0028\0012\354\010\n\026Mechanism" +
-      "ConfigService\022\210\001\n\022AuthorizeMechanism\0222.a" +
-      "pollo.mechanism_config.AuthorizeMechanis" +
-      "mRequest\032\026.google.protobuf.Empty\"&\202\323\344\223\002 " +
-      "\032\033/v1/mechanism_config_change:\001*\022\203\001\n\014Glo" +
-      "balConfig\0226.apollo.mechanism_config.Auth" +
-      "orizeGlobalConfigResponse\032\026.google.proto" +
-      "buf.Empty\"#\202\323\344\223\002\035\032\030/v1/global_config_cha" +
-      "nge:\001*\022\202\001\n\020GlobalConfigList\022\026.google.pro" +
-      "tobuf.Empty\0326.apollo.mechanism_config.Gl" +
-      "obalMechanismConfigResponse\"\036\202\323\344\223\002\030\022\026/v1" +
-      "/global_config_list\022\257\001\n\026MechanismAuthori" +
-      "zeList\0226.apollo.mechanism_config.Mechani" +
-      "smAuthorizeListRequest\0327.apollo.mechanis" +
-      "m_config.MechanismAuthorizeListResponse\"" +
-      "$\202\323\344\223\002\036\022\034/v1/mechanism_authorize_list\022\264\001" +
-      "\n\036MechanismAuthorizeChangeStatus\022>.apoll" +
-      "o.mechanism_config.MechanismAuthorizeCha" +
-      "ngeStatusRequest\032\026.google.protobuf.Empty" +
-      "\":\202\323\344\223\0024\032//v1/mechanism_authorize_change" +
-      "/{mechanism_code}:\001*\022\240\001\n\022GetMechanismCon" +
-      "fig\0222.apollo.mechanism_config.GetMechani" +
-      "smConfigRequest\0323.apollo.mechanism_confi" +
-      "g.GetMechanismConfigResponse\"!\202\323\344\223\002\033\022\031/v" +
-      "1/mechanism_config_list\022\257\001\n\023MechanismCon" +
-      "figList\0223.apollo.mechanism_config.Mechan" +
-      "ismConfigListRequest\0324.apollo.mechanism_" +
-      "config.MechanismConfigListResponse\"-\202\323\344\223" +
-      "\002\'\022%/v1/mechanism_config/{mechanism_code" +
-      "}Bj\n\027apollo.mechanism_configB\024MechanismC" +
-      "onfigClassZ9gitlab.yzygs.com/physician/i" +
-      "dl/go/apollo/mechanism_configb\006proto3"
+      "mConfig\"\327\001\n\034AuthorizeGlobalConfigRequest" +
+      "\022K\n\005items\030\001 \003(\0132<.apollo.mechanism_confi" +
+      "g.AuthorizeGlobalConfigRequest.Nested\032j\n" +
+      "\006Nested\022\021\n\tdict_type\030\001 \001(\t\022\021\n\tdict_name\030" +
+      "\002 \001(\t\022:\n\014config_items\030\004 \003(\0132$.apollo.mec" +
+      "hanism_config.ConfigItems\"b\n\013ConfigItems" +
+      "\022\023\n\013config_code\030\001 \001(\t\022\023\n\013config_type\030\002 \001" +
+      "(\t\022\023\n\013config_name\030\003 \001(\t\022\024\n\014config_value\030" +
+      "\004 \001(\t\"\352\001\n\031AuthorizeMechanismRequest\022H\n\005i" +
+      "tems\030\001 \003(\01329.apollo.mechanism_config.Aut" +
+      "horizeMechanismRequest.Nested\032\202\001\n\006Nested" +
+      "\022\021\n\tdict_type\030\001 \001(\t\022\021\n\tdict_name\030\002 \001(\t\022\026" +
+      "\n\016mechanism_code\030\003 \001(\t\022:\n\014config_items\030\004" +
+      " \003(\0132$.apollo.mechanism_config.ConfigIte" +
+      "ms\"L\n\035MechanismAuthorizeListRequest\022\026\n\016m" +
+      "echanism_code\030\001 \001(\t\022\023\n\013config_code\030\002 \001(\t" +
+      "\"O\n%MechanismAuthorizeChangeStatusReques" +
+      "t\022\026\n\016mechanism_code\030\001 \001(\t\022\016\n\006status\030\002 \001(" +
+      "\003\"\364\001\n\036MechanismAuthorizeListResponse\022M\n\005" +
+      "items\030\001 \003(\0132>.apollo.mechanism_config.Me" +
+      "chanismAuthorizeListResponse.Nested\032\202\001\n\006" +
+      "Nested\022\021\n\tdict_type\030\001 \001(\t\022\021\n\tdict_name\030\002" +
+      " \001(\t\022\026\n\016mechanism_code\030\003 \001(\t\022:\n\014config_i" +
+      "tems\030\004 \003(\0132$.apollo.mechanism_config.Con" +
+      "figItems\"R\n(MechanismAuthorizeCheckDictS" +
+      "tatusRequest\022\026\n\016mechanism_code\030\001 \001(\t\022\016\n\006" +
+      "status\030\002 \001(\003\"4\n\032MechanismConfigListReque" +
+      "st\022\026\n\016mechanism_code\030\001 \001(\t\"\233\001\n\033Mechanism" +
+      "ConfigListResponse\022N\n\005items\030\001 \003(\0132?.apol" +
+      "lo.mechanism_config.MechanismConfigListR" +
+      "esponse.ItemsEntry\032,\n\nItemsEntry\022\013\n\003key\030" +
+      "\001 \001(\t\022\r\n\005value\030\002 \001(\t:\0028\0012\353\010\n\026MechanismCo" +
+      "nfigService\022\210\001\n\022AuthorizeMechanism\0222.apo" +
+      "llo.mechanism_config.AuthorizeMechanismR" +
+      "equest\032\026.google.protobuf.Empty\"&\202\323\344\223\002 \032\033" +
+      "/v1/mechanism_config_change:\001*\022\202\001\n\014Globa" +
+      "lConfig\0225.apollo.mechanism_config.Author" +
+      "izeGlobalConfigRequest\032\026.google.protobuf" +
+      ".Empty\"#\202\323\344\223\002\035\032\030/v1/global_config_change" +
+      ":\001*\022\202\001\n\020GlobalConfigList\022\026.google.protob" +
+      "uf.Empty\0326.apollo.mechanism_config.Globa" +
+      "lMechanismConfigResponse\"\036\202\323\344\223\002\030\022\026/v1/gl" +
+      "obal_config_list\022\257\001\n\026MechanismAuthorizeL" +
+      "ist\0226.apollo.mechanism_config.MechanismA" +
+      "uthorizeListRequest\0327.apollo.mechanism_c" +
+      "onfig.MechanismAuthorizeListResponse\"$\202\323" +
+      "\344\223\002\036\022\034/v1/mechanism_authorize_list\022\264\001\n\036M" +
+      "echanismAuthorizeChangeStatus\022>.apollo.m" +
+      "echanism_config.MechanismAuthorizeChange" +
+      "StatusRequest\032\026.google.protobuf.Empty\":\202" +
+      "\323\344\223\0024\032//v1/mechanism_authorize_change/{m" +
+      "echanism_code}:\001*\022\240\001\n\022GetMechanismConfig" +
+      "\0222.apollo.mechanism_config.GetMechanismC" +
+      "onfigRequest\0323.apollo.mechanism_config.G" +
+      "etMechanismConfigResponse\"!\202\323\344\223\002\033\022\031/v1/m" +
+      "echanism_config_list\022\257\001\n\023MechanismConfig" +
+      "List\0223.apollo.mechanism_config.Mechanism" +
+      "ConfigListRequest\0324.apollo.mechanism_con" +
+      "fig.MechanismConfigListResponse\"-\202\323\344\223\002\'\022" +
+      "%/v1/mechanism_config/{mechanism_code}Bj" +
+      "\n\027apollo.mechanism_configB\024MechanismConf" +
+      "igClassZ9gitlab.yzygs.com/physician/idl/" +
+      "go/apollo/mechanism_configb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -17514,17 +17514,17 @@ java.lang.String defaultValue) {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_GetMechanismConfigResponse_descriptor,
         new java.lang.String[] { "Items", });
-    internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_descriptor =
+    internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_descriptor =
       getDescriptor().getMessageTypes().get(5);
-    internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_fieldAccessorTable = new
+    internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_descriptor,
+        internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_descriptor,
         new java.lang.String[] { "Items", });
-    internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_Nested_descriptor =
-      internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_descriptor.getNestedTypes().get(0);
-    internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_Nested_fieldAccessorTable = new
+    internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_Nested_descriptor =
+      internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_descriptor.getNestedTypes().get(0);
+    internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_Nested_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_mechanism_config_AuthorizeGlobalConfigResponse_Nested_descriptor,
+        internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_Nested_descriptor,
         new java.lang.String[] { "DictType", "DictName", "ConfigItems", });
     internal_static_apollo_mechanism_config_ConfigItems_descriptor =
       getDescriptor().getMessageTypes().get(6);

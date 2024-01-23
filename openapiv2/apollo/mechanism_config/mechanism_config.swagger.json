@@ -41,7 +41,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigResponse"
+              "$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigRequest"
             }
           }
         ],
@@ -259,19 +259,19 @@
     }
   },
   "definitions": {
-    "mechanism_configAuthorizeGlobalConfigResponse": {
+    "mechanism_configAuthorizeGlobalConfigRequest": {
       "type": "object",
       "properties": {
         "items": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigResponseNested"
+            "$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigRequestNested"
           }
         }
       }
     },
-    "mechanism_configAuthorizeGlobalConfigResponseNested": {
+    "mechanism_configAuthorizeGlobalConfigRequestNested": {
       "type": "object",
       "properties": {
         "dict_type": {

@@ -3745,7 +3745,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigResponse"
+							"$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigRequest"
 						}
 					}
 				],
@@ -12657,11 +12657,11 @@
 			},
 			"type": "object"
 		},
-		"mechanism_configAuthorizeGlobalConfigResponse": {
+		"mechanism_configAuthorizeGlobalConfigRequest": {
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigResponseNested",
+						"$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigRequestNested",
 						"type": "object"
 					},
 					"type": "array"
@@ -12669,7 +12669,7 @@
 			},
 			"type": "object"
 		},
-		"mechanism_configAuthorizeGlobalConfigResponseNested": {
+		"mechanism_configAuthorizeGlobalConfigRequestNested": {
 			"properties": {
 				"config_items": {
 					"items": {
