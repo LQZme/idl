@@ -1642,6 +1642,8 @@ func (m *MechanismConfigListResponse) validate(all bool) error {
 
 	}
 
+	// no validation rules for MechanismCode
+
 	if len(errors) > 0 {
 		return MechanismConfigListResponseMultiError(errors)
 	}
@@ -2323,8 +2325,6 @@ func (m *MechanismConfigListResponse_Nested) validate(all bool) error {
 	// no validation rules for DictType
 
 	// no validation rules for DictName
-
-	// no validation rules for MechanismCode
 
 	for idx, item := range m.GetConfigItems() {
 		_, _ = idx, item

@@ -462,6 +462,10 @@
             "type": "object",
             "$ref": "#/definitions/mechanism_configMechanismConfigListResponseNested"
           }
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
         }
       }
     },
@@ -475,10 +479,6 @@
         "dict_name": {
           "type": "string",
           "title": "字典名称"
-        },
-        "mechanism_code": {
-          "type": "string",
-          "title": "机构code"
         },
         "config_items": {
           "type": "array",
