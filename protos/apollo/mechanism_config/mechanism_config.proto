@@ -96,7 +96,13 @@ message GetMechanismConfigRequest {
 
 
 message GetMechanismConfigResponse {
-  repeated SystemConfig items = 1;
+  message Nested {
+    string dict_type    = 1; //字典类型  'check' 检查
+    string dict_name    = 2; //字典名称
+    string mechanism_code = 3; //机构code
+    repeated ConfigItems config_items = 4; //配置列表
+  }
+  repeated Nested items = 1;
 }
 
 message AuthorizeGlobalConfigRequest {
@@ -136,13 +142,7 @@ message MechanismAuthorizeChangeStatusRequest {
 }
 
 message MechanismAuthorizeListResponse {
-  message Nested {
-    string dict_type    = 1; //字典类型  'check' 检查
-    string dict_name    = 2; //字典名称
-    string mechanism_code = 3; //机构code
-    repeated ConfigItems config_items = 4; //配置列表
-  }
-  repeated Nested items = 1;
+  repeated MechanismAuthorize items = 1;
 }
 
 message MechanismAuthorizeCheckDictStatusRequest {
@@ -155,5 +155,11 @@ message MechanismConfigListRequest {
 }
 
 message MechanismConfigListResponse {
-  map<string, string> items = 1;
+  message Nested {
+    string dict_type    = 1; //字典类型  'check' 检查
+    string dict_name    = 2; //字典名称
+    string mechanism_code = 3; //机构code
+    repeated ConfigItems config_items = 4; //配置列表
+  }
+  repeated Nested items = 1;
 }
