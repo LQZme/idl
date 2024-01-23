@@ -1309,6 +1309,13 @@
 						"name": "operator",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "enable",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -3738,7 +3745,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/mechanism_configAuthorizeMechanismRequest"
+							"$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigRequest"
 						}
 					}
 				],
@@ -4458,12 +4465,6 @@
 						"description": "机构code",
 						"in": "query",
 						"name": "mechanism_code",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"in": "query",
-						"name": "config_code",
 						"required": false,
 						"type": "string"
 					}
@@ -8492,6 +8493,29 @@
 				]
 			}
 		},
+		"/v1/system_dict": {
+			"get": {
+				"operationId": "SystemDictService_List",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/system_dictSystemDictResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取配置项字典列表",
+				"tags": [
+					"SystemDictService"
+				]
+			}
+		},
 		"/v1/therapeutic_method": {
 			"get": {
 				"operationId": "TherapeuticMethodService_List",
@@ -8872,6 +8896,24 @@
 		}
 	},
 	"definitions": {
+		"SystemDictResponseNested": {
+			"properties": {
+				"dict_items": {
+					"items": {
+						"$ref": "#/definitions/system_dictDictItem",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"dict_type": {
+					"type": "string"
+				},
+				"type_name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"agency_push_switchAgencyPushSwitch": {
 			"properties": {
 				"agency_code": {
@@ -12609,7 +12651,77 @@
 			},
 			"type": "object"
 		},
+		"mechanism_configAuthorizeGlobalConfigRequest": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigRequestNested",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_configAuthorizeGlobalConfigRequestNested": {
+			"properties": {
+				"config_items": {
+					"items": {
+						"$ref": "#/definitions/mechanism_configConfigItems",
+						"type": "object"
+					},
+					"title": "配置列表",
+					"type": "array"
+				},
+				"dict_name": {
+					"title": "字典名称",
+					"type": "string"
+				},
+				"dict_type": {
+					"title": "字典类型  'check' 检查",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"mechanism_configAuthorizeMechanismRequest": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/mechanism_configAuthorizeMechanismRequestNested",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_configAuthorizeMechanismRequestNested": {
+			"properties": {
+				"config_items": {
+					"items": {
+						"$ref": "#/definitions/mechanism_configConfigItems",
+						"type": "object"
+					},
+					"title": "配置列表",
+					"type": "array"
+				},
+				"dict_name": {
+					"title": "字典名称",
+					"type": "string"
+				},
+				"dict_type": {
+					"title": "字典类型  'check' 检查",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_configConfigItems": {
 			"properties": {
 				"config_code": {
 					"title": "配置唯一标识",
@@ -12624,7 +12736,36 @@
 					"type": "string"
 				},
 				"config_value": {
-					"title": "状态 1启用 -1停用",
+					"title": "配置值",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_configGetMechanismConfigResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/mechanism_configGetMechanismConfigResponseNested",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_configGetMechanismConfigResponseNested": {
+			"properties": {
+				"config_items": {
+					"items": {
+						"$ref": "#/definitions/mechanism_configConfigItems",
+						"type": "object"
+					},
+					"title": "配置列表",
+					"type": "array"
+				},
+				"dict_name": {
+					"title": "字典名称",
 					"type": "string"
 				},
 				"dict_type": {
@@ -12638,11 +12779,11 @@
 			},
 			"type": "object"
 		},
-		"mechanism_configGetMechanismConfigResponse": {
+		"mechanism_configGlobalMechanismConfigResponse": {
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/mechanism_configMechanismConfig",
+						"$ref": "#/definitions/mechanism_configGlobalMechanismConfigResponseNested",
 						"type": "object"
 					},
 					"type": "array"
@@ -12650,13 +12791,23 @@
 			},
 			"type": "object"
 		},
-		"mechanism_configGlobalMechanismConfigResponse": {
+		"mechanism_configGlobalMechanismConfigResponseNested": {
 			"properties": {
-				"item": {
-					"additionalProperties": {
-						"type": "string"
+				"config_items": {
+					"items": {
+						"$ref": "#/definitions/mechanism_configConfigItems",
+						"type": "object"
 					},
-					"type": "object"
+					"title": "配置列表",
+					"type": "array"
+				},
+				"dict_name": {
+					"title": "字典名称",
+					"type": "string"
+				},
+				"dict_type": {
+					"title": "字典类型  'check' 检查",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -12700,52 +12851,39 @@
 			},
 			"type": "object"
 		},
-		"mechanism_configMechanismConfig": {
+		"mechanism_configMechanismConfigListResponse": {
 			"properties": {
-				"config_code": {
-					"title": "配置唯一标识，关联检查项字典唯一标识",
-					"type": "string"
+				"items": {
+					"items": {
+						"$ref": "#/definitions/mechanism_configMechanismConfigListResponseNested",
+						"type": "object"
+					},
+					"type": "array"
 				},
-				"config_name": {
-					"title": "配置名称",
+				"mechanism_code": {
+					"title": "机构code",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_configMechanismConfigListResponseNested": {
+			"properties": {
+				"config_items": {
+					"items": {
+						"$ref": "#/definitions/mechanism_configConfigItems",
+						"type": "object"
+					},
+					"title": "配置列表",
+					"type": "array"
 				},
-				"config_type": {
-					"title": "配置类型 'switch','select','text'",
-					"type": "string"
-				},
-				"config_value": {
-					"title": "配置项序列化",
+				"dict_name": {
+					"title": "字典名称",
 					"type": "string"
 				},
 				"dict_type": {
 					"title": "字典类型  'check' 检查",
 					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"scope": {
-					"format": "int64",
-					"title": "范围，1全局 2机构",
-					"type": "string"
-				}
-			},
-			"title": "机构配置表",
-			"type": "object"
-		},
-		"mechanism_configMechanismConfigListResponse": {
-			"properties": {
-				"items": {
-					"additionalProperties": {
-						"type": "string"
-					},
-					"type": "object"
 				}
 			},
 			"type": "object"
@@ -24843,6 +24981,32 @@
 				}
 			},
 			"title": "证候字典表",
+			"type": "object"
+		},
+		"system_dictDictItem": {
+			"properties": {
+				"dict_code": {
+					"type": "string"
+				},
+				"dict_name": {
+					"type": "string"
+				},
+				"remark": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_dictSystemDictResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/SystemDictResponseNested",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
 			"type": "object"
 		},
 		"therapeutic_methodListResponse": {

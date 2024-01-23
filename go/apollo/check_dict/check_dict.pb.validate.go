@@ -504,6 +504,8 @@ func (m *CheckDictRequest) validate(all bool) error {
 
 	// no validation rules for Operator
 
+	// no validation rules for Enable
+
 	if len(errors) > 0 {
 		return CheckDictRequestMultiError(errors)
 	}

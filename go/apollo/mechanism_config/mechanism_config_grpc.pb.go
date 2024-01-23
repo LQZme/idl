@@ -26,7 +26,7 @@ type MechanismConfigServiceClient interface {
 	// 机构配置项启用、停用
 	AuthorizeMechanism(ctx context.Context, in *AuthorizeMechanismRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 全局机构配置项启用、停用
-	GlobalConfig(ctx context.Context, in *AuthorizeMechanismRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	GlobalConfig(ctx context.Context, in *AuthorizeGlobalConfigRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取全局配置列表
 	GlobalConfigList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*GlobalMechanismConfigResponse, error)
 	// 获取机构配置授权列表
@@ -56,7 +56,7 @@ func (c *mechanismConfigServiceClient) AuthorizeMechanism(ctx context.Context, i
 	return out, nil
 }
 
-func (c *mechanismConfigServiceClient) GlobalConfig(ctx context.Context, in *AuthorizeMechanismRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *mechanismConfigServiceClient) GlobalConfig(ctx context.Context, in *AuthorizeGlobalConfigRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/apollo.mechanism_config.MechanismConfigService/GlobalConfig", in, out, opts...)
 	if err != nil {
@@ -117,7 +117,7 @@ type MechanismConfigServiceServer interface {
 	// 机构配置项启用、停用
 	AuthorizeMechanism(context.Context, *AuthorizeMechanismRequest) (*emptypb.Empty, error)
 	// 全局机构配置项启用、停用
-	GlobalConfig(context.Context, *AuthorizeMechanismRequest) (*emptypb.Empty, error)
+	GlobalConfig(context.Context, *AuthorizeGlobalConfigRequest) (*emptypb.Empty, error)
 	// 获取全局配置列表
 	GlobalConfigList(context.Context, *emptypb.Empty) (*GlobalMechanismConfigResponse, error)
 	// 获取机构配置授权列表
@@ -138,7 +138,7 @@ type UnimplementedMechanismConfigServiceServer struct {
 func (UnimplementedMechanismConfigServiceServer) AuthorizeMechanism(context.Context, *AuthorizeMechanismRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method AuthorizeMechanism not implemented")
 }
-func (UnimplementedMechanismConfigServiceServer) GlobalConfig(context.Context, *AuthorizeMechanismRequest) (*emptypb.Empty, error) {
+func (UnimplementedMechanismConfigServiceServer) GlobalConfig(context.Context, *AuthorizeGlobalConfigRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GlobalConfig not implemented")
 }
 func (UnimplementedMechanismConfigServiceServer) GlobalConfigList(context.Context, *emptypb.Empty) (*GlobalMechanismConfigResponse, error) {
@@ -189,7 +189,7 @@ func _MechanismConfigService_AuthorizeMechanism_Handler(srv interface{}, ctx con
 }
 
 func _MechanismConfigService_GlobalConfig_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(AuthorizeMechanismRequest)
+	in := new(AuthorizeGlobalConfigRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -201,7 +201,7 @@ func _MechanismConfigService_GlobalConfig_Handler(srv interface{}, ctx context.C
 		FullMethod: "/apollo.mechanism_config.MechanismConfigService/GlobalConfig",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MechanismConfigServiceServer).GlobalConfig(ctx, req.(*AuthorizeMechanismRequest))
+		return srv.(MechanismConfigServiceServer).GlobalConfig(ctx, req.(*AuthorizeGlobalConfigRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

@@ -4504,6 +4504,12 @@ public final class CheckDictClass {
      */
     com.google.protobuf.ByteString
         getOperatorBytes();
+
+    /**
+     * <code>int64 enable = 5;</code>
+     * @return The enable.
+     */
+    long getEnable();
   }
   /**
    * Protobuf type {@code apollo.check_dict.CheckDictRequest}
@@ -4642,6 +4648,17 @@ public final class CheckDictClass {
       }
     }
 
+    public static final int ENABLE_FIELD_NUMBER = 5;
+    private long enable_ = 0L;
+    /**
+     * <code>int64 enable = 5;</code>
+     * @return The enable.
+     */
+    @java.lang.Override
+    public long getEnable() {
+      return enable_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -4668,6 +4685,9 @@ public final class CheckDictClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, operator_);
       }
+      if (enable_ != 0L) {
+        output.writeInt64(5, enable_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -4690,6 +4710,10 @@ public final class CheckDictClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, operator_);
+      }
+      if (enable_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, enable_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -4714,6 +4738,8 @@ public final class CheckDictClass {
           .equals(other.getCheckName())) return false;
       if (!getOperator()
           .equals(other.getOperator())) return false;
+      if (getEnable()
+          != other.getEnable()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4735,6 +4761,9 @@ public final class CheckDictClass {
       hash = (53 * hash) + getCheckName().hashCode();
       hash = (37 * hash) + OPERATOR_FIELD_NUMBER;
       hash = (53 * hash) + getOperator().hashCode();
+      hash = (37 * hash) + ENABLE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getEnable());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4870,6 +4899,7 @@ public final class CheckDictClass {
         pageSize_ = 0L;
         checkName_ = "";
         operator_ = "";
+        enable_ = 0L;
         return this;
       }
 
@@ -4914,6 +4944,9 @@ public final class CheckDictClass {
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.operator_ = operator_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.enable_ = enable_;
         }
       }
 
@@ -4977,6 +5010,9 @@ public final class CheckDictClass {
           bitField0_ |= 0x00000008;
           onChanged();
         }
+        if (other.getEnable() != 0L) {
+          setEnable(other.getEnable());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5023,6 +5059,11 @@ public final class CheckDictClass {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
+              case 40: {
+                enable_ = input.readInt64();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5244,6 +5285,38 @@ public final class CheckDictClass {
         checkByteStringIsUtf8(value);
         operator_ = value;
         bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private long enable_ ;
+      /**
+       * <code>int64 enable = 5;</code>
+       * @return The enable.
+       */
+      @java.lang.Override
+      public long getEnable() {
+        return enable_;
+      }
+      /**
+       * <code>int64 enable = 5;</code>
+       * @param value The enable to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEnable(long value) {
+
+        enable_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 enable = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEnable() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        enable_ = 0L;
         onChanged();
         return this;
       }
@@ -6794,29 +6867,30 @@ public final class CheckDictClass {
       "\022\022\n\ncheck_name\030\001 \001(\t\022\022\n\ncheck_code\030\002 \001(\t" +
       "\022\016\n\006remark\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t\"N\n\026Ch" +
       "eckDictStatusRequest\022\022\n\ncheck_code\030\001 \001(\t" +
-      "\022\016\n\006status\030\002 \001(\003\022\020\n\010operator\030\003 \001(\t\"Y\n\020Ch" +
+      "\022\016\n\006status\030\002 \001(\003\022\020\n\010operator\030\003 \001(\t\"i\n\020Ch" +
       "eckDictRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_siz" +
       "e\030\002 \001(\003\022\022\n\ncheck_name\030\003 \001(\t\022\020\n\010operator\030" +
-      "\004 \001(\t\"S\n\025CheckDictListResponse\022\r\n\005total\030" +
-      "\001 \001(\003\022+\n\005items\030\002 \003(\0132\034.apollo.check_dict" +
-      ".CheckDict\"#\n\rDeleteRequest\022\022\n\ncheck_cod" +
-      "e\030\001 \001(\t2\273\004\n\020CheckDictService\022m\n\004List\022#.a" +
-      "pollo.check_dict.CheckDictRequest\032(.apol" +
-      "lo.check_dict.CheckDictListResponse\"\026\202\323\344" +
-      "\223\002\020\022\016/v1/check_dict\022y\n\014ChangeStatus\022).ap" +
-      "ollo.check_dict.CheckDictStatusRequest\032\026" +
-      ".google.protobuf.Empty\"&\202\323\344\223\002 \032\033/v1/chec" +
-      "k_dict/{check_code}:\001*\022l\n\006Create\022).apoll" +
-      "o.check_dict.CheckDictCreateRequest\032\034.ap" +
-      "ollo.check_dict.CheckDict\"\031\202\323\344\223\002\023\"\016/v1/c" +
-      "heck_dict:\001*\022f\n\006Update\022).apollo.check_di" +
-      "ct.CheckDictUpdateRequest\032\026.google.proto" +
-      "buf.Empty\"\031\202\323\344\223\002\023\032\016/v1/check_dict:\001*\022g\n\006" +
-      "Delete\022 .apollo.check_dict.DeleteRequest" +
-      "\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035*\033/v1/ch" +
-      "eck_dict/{check_code}BX\n\021apollo.check_di" +
-      "ctB\016CheckDictClassZ3gitlab.yzygs.com/phy" +
-      "sician/idl/go/apollo/check_dictb\006proto3"
+      "\004 \001(\t\022\016\n\006enable\030\005 \001(\003\"S\n\025CheckDictListRe" +
+      "sponse\022\r\n\005total\030\001 \001(\003\022+\n\005items\030\002 \003(\0132\034.a" +
+      "pollo.check_dict.CheckDict\"#\n\rDeleteRequ" +
+      "est\022\022\n\ncheck_code\030\001 \001(\t2\273\004\n\020CheckDictSer" +
+      "vice\022m\n\004List\022#.apollo.check_dict.CheckDi" +
+      "ctRequest\032(.apollo.check_dict.CheckDictL" +
+      "istResponse\"\026\202\323\344\223\002\020\022\016/v1/check_dict\022y\n\014C" +
+      "hangeStatus\022).apollo.check_dict.CheckDic" +
+      "tStatusRequest\032\026.google.protobuf.Empty\"&" +
+      "\202\323\344\223\002 \032\033/v1/check_dict/{check_code}:\001*\022l" +
+      "\n\006Create\022).apollo.check_dict.CheckDictCr" +
+      "eateRequest\032\034.apollo.check_dict.CheckDic" +
+      "t\"\031\202\323\344\223\002\023\"\016/v1/check_dict:\001*\022f\n\006Update\022)" +
+      ".apollo.check_dict.CheckDictUpdateReques" +
+      "t\032\026.google.protobuf.Empty\"\031\202\323\344\223\002\023\032\016/v1/c" +
+      "heck_dict:\001*\022g\n\006Delete\022 .apollo.check_di" +
+      "ct.DeleteRequest\032\026.google.protobuf.Empty" +
+      "\"#\202\323\344\223\002\035*\033/v1/check_dict/{check_code}BX\n" +
+      "\021apollo.check_dictB\016CheckDictClassZ3gitl" +
+      "ab.yzygs.com/physician/idl/go/apollo/che" +
+      "ck_dictb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6853,7 +6927,7 @@ public final class CheckDictClass {
     internal_static_apollo_check_dict_CheckDictRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_check_dict_CheckDictRequest_descriptor,
-        new java.lang.String[] { "Page", "PageSize", "CheckName", "Operator", });
+        new java.lang.String[] { "Page", "PageSize", "CheckName", "Operator", "Enable", });
     internal_static_apollo_check_dict_CheckDictListResponse_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_check_dict_CheckDictListResponse_fieldAccessorTable = new

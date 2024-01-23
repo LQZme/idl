@@ -41,7 +41,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/mechanism_configAuthorizeMechanismRequest"
+              "$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigRequest"
             }
           }
         ],
@@ -143,12 +143,6 @@
           {
             "name": "mechanism_code",
             "description": "机构code",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "config_code",
             "in": "query",
             "required": false,
             "type": "string"
@@ -259,32 +253,94 @@
     }
   },
   "definitions": {
+    "mechanism_configAuthorizeGlobalConfigRequest": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigRequestNested"
+          }
+        }
+      }
+    },
+    "mechanism_configAuthorizeGlobalConfigRequestNested": {
+      "type": "object",
+      "properties": {
+        "dict_type": {
+          "type": "string",
+          "title": "字典类型  'check' 检查"
+        },
+        "dict_name": {
+          "type": "string",
+          "title": "字典名称"
+        },
+        "config_items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configConfigItems"
+          },
+          "title": "配置列表"
+        }
+      }
+    },
     "mechanism_configAuthorizeMechanismRequest": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configAuthorizeMechanismRequestNested"
+          }
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        }
+      }
+    },
+    "mechanism_configAuthorizeMechanismRequestNested": {
+      "type": "object",
+      "properties": {
+        "dict_type": {
+          "type": "string",
+          "title": "字典类型  'check' 检查"
+        },
+        "dict_name": {
+          "type": "string",
+          "title": "字典名称"
+        },
+        "config_items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configConfigItems"
+          },
+          "title": "配置列表"
+        }
+      }
+    },
+    "mechanism_configConfigItems": {
       "type": "object",
       "properties": {
         "config_code": {
           "type": "string",
           "title": "配置唯一标识"
         },
-        "mechanism_code": {
+        "config_type": {
           "type": "string",
-          "title": "机构code"
-        },
-        "config_value": {
-          "type": "string",
-          "title": "状态 1启用 -1停用"
+          "title": "配置类型 'switch','select','text'"
         },
         "config_name": {
           "type": "string",
           "title": "配置名称"
         },
-        "dict_type": {
+        "config_value": {
           "type": "string",
-          "title": "字典类型  'check' 检查"
-        },
-        "config_type": {
-          "type": "string",
-          "title": "配置类型 'switch','select','text'"
+          "title": "配置值"
         }
       }
     },
@@ -295,19 +351,66 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/mechanism_configMechanismConfig"
+            "$ref": "#/definitions/mechanism_configGetMechanismConfigResponseNested"
           }
+        }
+      }
+    },
+    "mechanism_configGetMechanismConfigResponseNested": {
+      "type": "object",
+      "properties": {
+        "dict_type": {
+          "type": "string",
+          "title": "字典类型  'check' 检查"
+        },
+        "dict_name": {
+          "type": "string",
+          "title": "字典名称"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "config_items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configConfigItems"
+          },
+          "title": "配置列表"
         }
       }
     },
     "mechanism_configGlobalMechanismConfigResponse": {
       "type": "object",
       "properties": {
-        "item": {
-          "type": "object",
-          "additionalProperties": {
-            "type": "string"
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configGlobalMechanismConfigResponseNested"
           }
+        }
+      }
+    },
+    "mechanism_configGlobalMechanismConfigResponseNested": {
+      "type": "object",
+      "properties": {
+        "dict_type": {
+          "type": "string",
+          "title": "字典类型  'check' 检查"
+        },
+        "dict_name": {
+          "type": "string",
+          "title": "字典名称"
+        },
+        "config_items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configConfigItems"
+          },
+          "title": "配置列表"
         }
       }
     },
@@ -350,53 +453,40 @@
         }
       }
     },
-    "mechanism_configMechanismConfig": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "mechanism_code": {
-          "type": "string",
-          "title": "机构code"
-        },
-        "config_code": {
-          "type": "string",
-          "title": "配置唯一标识，关联检查项字典唯一标识"
-        },
-        "config_name": {
-          "type": "string",
-          "title": "配置名称"
-        },
-        "config_type": {
-          "type": "string",
-          "title": "配置类型 'switch','select','text'"
-        },
-        "dict_type": {
-          "type": "string",
-          "title": "字典类型  'check' 检查"
-        },
-        "config_value": {
-          "type": "string",
-          "title": "配置项序列化"
-        },
-        "scope": {
-          "type": "string",
-          "format": "int64",
-          "title": "范围，1全局 2机构"
-        }
-      },
-      "title": "机构配置表"
-    },
     "mechanism_configMechanismConfigListResponse": {
       "type": "object",
       "properties": {
         "items": {
-          "type": "object",
-          "additionalProperties": {
-            "type": "string"
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configMechanismConfigListResponseNested"
           }
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        }
+      }
+    },
+    "mechanism_configMechanismConfigListResponseNested": {
+      "type": "object",
+      "properties": {
+        "dict_type": {
+          "type": "string",
+          "title": "字典类型  'check' 检查"
+        },
+        "dict_name": {
+          "type": "string",
+          "title": "字典名称"
+        },
+        "config_items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configConfigItems"
+          },
+          "title": "配置列表"
         }
       }
     },
