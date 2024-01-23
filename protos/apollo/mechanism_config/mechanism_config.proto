@@ -76,9 +76,10 @@ message SystemConfig {
 message MechanismAuthorize {
   int64 id = 1;
   string mechanism_code = 2; // 机构code
-  int64 status = 3; // 状态 1开启 -1停用
-  string operator = 4; //操作人
-  string operation_time = 5; //操作时间
+  string mechanism_name = 3; // 机构名称
+  int64 status = 4; // 状态 1开启 -1停用
+  string operator = 5; //操作人
+  string operation_time = 6; //操作时间
 }
 
 message GlobalMechanismConfigResponse {
@@ -128,7 +129,8 @@ message AuthorizeMechanismRequest {
     repeated ConfigItems config_items = 4; //配置列表
   }
   repeated Nested items = 1;
-  string mechanism_code = 3; //机构code
+  string mechanism_code = 2; //机构code
+  string mechanism_name = 3; //机构名称
 }
 
 message MechanismAuthorizeListRequest {
@@ -140,8 +142,18 @@ message MechanismAuthorizeChangeStatusRequest {
   int64   status = 2; // 状态 1启用 -1停用
 }
 
+message MechanismAuthorizeItems {
+  int64   id = 1;
+  string  mechanism_code = 2; // 机构code
+  string  mechanism_name = 3; // 机构名称
+  int64   status = 4; // 状态 1开启 -1停用
+  string  config_item = 5; // 配置项列表
+  string  operator = 6; //操作人
+  string  operation_time = 7; //操作时间
+}
+
 message MechanismAuthorizeListResponse {
-  repeated MechanismAuthorize items = 1;
+  repeated MechanismAuthorizeItems items = 1;
 }
 
 message MechanismAuthorizeCheckDictStatusRequest {
