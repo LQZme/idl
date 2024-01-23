@@ -12696,6 +12696,10 @@
 				"mechanism_code": {
 					"title": "机构code",
 					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -12812,14 +12816,22 @@
 			},
 			"type": "object"
 		},
-		"mechanism_configMechanismAuthorize": {
+		"mechanism_configMechanismAuthorizeItems": {
 			"properties": {
+				"config_item": {
+					"title": "配置项列表",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"type": "string"
 				},
 				"mechanism_code": {
 					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
 					"type": "string"
 				},
 				"operation_time": {
@@ -12836,14 +12848,13 @@
 					"type": "string"
 				}
 			},
-			"title": "机构授权表",
 			"type": "object"
 		},
 		"mechanism_configMechanismAuthorizeListResponse": {
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/mechanism_configMechanismAuthorize",
+						"$ref": "#/definitions/mechanism_configMechanismAuthorizeItems",
 						"type": "object"
 					},
 					"type": "array"
