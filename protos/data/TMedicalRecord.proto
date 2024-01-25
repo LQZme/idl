@@ -15,8 +15,8 @@ import "data/TMedicalRecordOutpatientChinesePrescription.proto";
 
 
 message TMedicalRecord {
-  CreateTMedicalRecordOutpatientRequest Outpatient = 1;
-  repeated CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;
+  CreateTMedicalRecordOutpatientRequest outpatient = 1;
+  repeated CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;
   repeated TTreatmentRecord subsetList = 3;
 
 }
