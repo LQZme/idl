@@ -25053,19 +25053,7 @@
 			},
 			"type": "object"
 		},
-		"stroke_dictStrokeDictResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/stroke_dictSystemConfig",
-						"type": "object"
-					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"stroke_dictSystemConfig": {
+		"stroke_dictStrokeDict": {
 			"properties": {
 				"check_description": {
 					"title": "检查建议",
@@ -25105,6 +25093,18 @@
 				}
 			},
 			"title": "脑卒中风险等级对应描述及解决方案字典",
+			"type": "object"
+		},
+		"stroke_dictStrokeDictResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/stroke_dictStrokeDict",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
 			"type": "object"
 		},
 		"surveyGetAnswerInfoResponse": {

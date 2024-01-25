@@ -14,8 +14,8 @@ public final class StrokeDictClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
-  public interface SystemConfigOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.stroke_dict.SystemConfig)
+  public interface StrokeDictOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.stroke_dict.StrokeDict)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -189,18 +189,18 @@ public final class StrokeDictClass {
    * 脑卒中风险等级对应描述及解决方案字典
    * </pre>
    *
-   * Protobuf type {@code apollo.stroke_dict.SystemConfig}
+   * Protobuf type {@code apollo.stroke_dict.StrokeDict}
    */
-  public static final class SystemConfig extends
+  public static final class StrokeDict extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.stroke_dict.SystemConfig)
-      SystemConfigOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.stroke_dict.StrokeDict)
+      StrokeDictOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use SystemConfig.newBuilder() to construct.
-    private SystemConfig(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use StrokeDict.newBuilder() to construct.
+    private StrokeDict(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private SystemConfig() {
+    private StrokeDict() {
       riskLevel_ = "";
       checkDescription_ = "";
       checkProjectDescription_ = "";
@@ -215,20 +215,20 @@ public final class StrokeDictClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new SystemConfig();
+      return new StrokeDict();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.stroke_dict.StrokeDictClass.internal_static_apollo_stroke_dict_SystemConfig_descriptor;
+      return apollo.stroke_dict.StrokeDictClass.internal_static_apollo_stroke_dict_StrokeDict_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.stroke_dict.StrokeDictClass.internal_static_apollo_stroke_dict_SystemConfig_fieldAccessorTable
+      return apollo.stroke_dict.StrokeDictClass.internal_static_apollo_stroke_dict_StrokeDict_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.stroke_dict.StrokeDictClass.SystemConfig.class, apollo.stroke_dict.StrokeDictClass.SystemConfig.Builder.class);
+              apollo.stroke_dict.StrokeDictClass.StrokeDict.class, apollo.stroke_dict.StrokeDictClass.StrokeDict.Builder.class);
     }
 
     public static final int ID_FIELD_NUMBER = 1;
@@ -706,10 +706,10 @@ public final class StrokeDictClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.stroke_dict.StrokeDictClass.SystemConfig)) {
+      if (!(obj instanceof apollo.stroke_dict.StrokeDictClass.StrokeDict)) {
         return super.equals(obj);
       }
-      apollo.stroke_dict.StrokeDictClass.SystemConfig other = (apollo.stroke_dict.StrokeDictClass.SystemConfig) obj;
+      apollo.stroke_dict.StrokeDictClass.StrokeDict other = (apollo.stroke_dict.StrokeDictClass.StrokeDict) obj;
 
       if (getId()
           != other.getId()) return false;
@@ -764,44 +764,44 @@ public final class StrokeDictClass {
       return hash;
     }
 
-    public static apollo.stroke_dict.StrokeDictClass.SystemConfig parseFrom(
+    public static apollo.stroke_dict.StrokeDictClass.StrokeDict parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.stroke_dict.StrokeDictClass.SystemConfig parseFrom(
+    public static apollo.stroke_dict.StrokeDictClass.StrokeDict parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.stroke_dict.StrokeDictClass.SystemConfig parseFrom(
+    public static apollo.stroke_dict.StrokeDictClass.StrokeDict parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.stroke_dict.StrokeDictClass.SystemConfig parseFrom(
+    public static apollo.stroke_dict.StrokeDictClass.StrokeDict parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.stroke_dict.StrokeDictClass.SystemConfig parseFrom(byte[] data)
+    public static apollo.stroke_dict.StrokeDictClass.StrokeDict parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.stroke_dict.StrokeDictClass.SystemConfig parseFrom(
+    public static apollo.stroke_dict.StrokeDictClass.StrokeDict parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.stroke_dict.StrokeDictClass.SystemConfig parseFrom(java.io.InputStream input)
+    public static apollo.stroke_dict.StrokeDictClass.StrokeDict parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.stroke_dict.StrokeDictClass.SystemConfig parseFrom(
+    public static apollo.stroke_dict.StrokeDictClass.StrokeDict parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -809,26 +809,26 @@ public final class StrokeDictClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.stroke_dict.StrokeDictClass.SystemConfig parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.stroke_dict.StrokeDictClass.StrokeDict parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.stroke_dict.StrokeDictClass.SystemConfig parseDelimitedFrom(
+    public static apollo.stroke_dict.StrokeDictClass.StrokeDict parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.stroke_dict.StrokeDictClass.SystemConfig parseFrom(
+    public static apollo.stroke_dict.StrokeDictClass.StrokeDict parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.stroke_dict.StrokeDictClass.SystemConfig parseFrom(
+    public static apollo.stroke_dict.StrokeDictClass.StrokeDict parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -841,7 +841,7 @@ public final class StrokeDictClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.stroke_dict.StrokeDictClass.SystemConfig prototype) {
+    public static Builder newBuilder(apollo.stroke_dict.StrokeDictClass.StrokeDict prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -861,26 +861,26 @@ public final class StrokeDictClass {
      * 脑卒中风险等级对应描述及解决方案字典
      * </pre>
      *
-     * Protobuf type {@code apollo.stroke_dict.SystemConfig}
+     * Protobuf type {@code apollo.stroke_dict.StrokeDict}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.stroke_dict.SystemConfig)
-        apollo.stroke_dict.StrokeDictClass.SystemConfigOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.stroke_dict.StrokeDict)
+        apollo.stroke_dict.StrokeDictClass.StrokeDictOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.stroke_dict.StrokeDictClass.internal_static_apollo_stroke_dict_SystemConfig_descriptor;
+        return apollo.stroke_dict.StrokeDictClass.internal_static_apollo_stroke_dict_StrokeDict_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.stroke_dict.StrokeDictClass.internal_static_apollo_stroke_dict_SystemConfig_fieldAccessorTable
+        return apollo.stroke_dict.StrokeDictClass.internal_static_apollo_stroke_dict_StrokeDict_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.stroke_dict.StrokeDictClass.SystemConfig.class, apollo.stroke_dict.StrokeDictClass.SystemConfig.Builder.class);
+                apollo.stroke_dict.StrokeDictClass.StrokeDict.class, apollo.stroke_dict.StrokeDictClass.StrokeDict.Builder.class);
       }
 
-      // Construct using apollo.stroke_dict.StrokeDictClass.SystemConfig.newBuilder()
+      // Construct using apollo.stroke_dict.StrokeDictClass.StrokeDict.newBuilder()
       private Builder() {
 
       }
@@ -909,17 +909,17 @@ public final class StrokeDictClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.stroke_dict.StrokeDictClass.internal_static_apollo_stroke_dict_SystemConfig_descriptor;
+        return apollo.stroke_dict.StrokeDictClass.internal_static_apollo_stroke_dict_StrokeDict_descriptor;
       }
 
       @java.lang.Override
-      public apollo.stroke_dict.StrokeDictClass.SystemConfig getDefaultInstanceForType() {
-        return apollo.stroke_dict.StrokeDictClass.SystemConfig.getDefaultInstance();
+      public apollo.stroke_dict.StrokeDictClass.StrokeDict getDefaultInstanceForType() {
+        return apollo.stroke_dict.StrokeDictClass.StrokeDict.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.stroke_dict.StrokeDictClass.SystemConfig build() {
-        apollo.stroke_dict.StrokeDictClass.SystemConfig result = buildPartial();
+      public apollo.stroke_dict.StrokeDictClass.StrokeDict build() {
+        apollo.stroke_dict.StrokeDictClass.StrokeDict result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -927,14 +927,14 @@ public final class StrokeDictClass {
       }
 
       @java.lang.Override
-      public apollo.stroke_dict.StrokeDictClass.SystemConfig buildPartial() {
-        apollo.stroke_dict.StrokeDictClass.SystemConfig result = new apollo.stroke_dict.StrokeDictClass.SystemConfig(this);
+      public apollo.stroke_dict.StrokeDictClass.StrokeDict buildPartial() {
+        apollo.stroke_dict.StrokeDictClass.StrokeDict result = new apollo.stroke_dict.StrokeDictClass.StrokeDict(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(apollo.stroke_dict.StrokeDictClass.SystemConfig result) {
+      private void buildPartial0(apollo.stroke_dict.StrokeDictClass.StrokeDict result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
@@ -999,16 +999,16 @@ public final class StrokeDictClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.stroke_dict.StrokeDictClass.SystemConfig) {
-          return mergeFrom((apollo.stroke_dict.StrokeDictClass.SystemConfig)other);
+        if (other instanceof apollo.stroke_dict.StrokeDictClass.StrokeDict) {
+          return mergeFrom((apollo.stroke_dict.StrokeDictClass.StrokeDict)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.stroke_dict.StrokeDictClass.SystemConfig other) {
-        if (other == apollo.stroke_dict.StrokeDictClass.SystemConfig.getDefaultInstance()) return this;
+      public Builder mergeFrom(apollo.stroke_dict.StrokeDictClass.StrokeDict other) {
+        if (other == apollo.stroke_dict.StrokeDictClass.StrokeDict.getDefaultInstance()) return this;
         if (other.getId() != 0L) {
           setId(other.getId());
         }
@@ -1920,23 +1920,23 @@ public final class StrokeDictClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.stroke_dict.SystemConfig)
+      // @@protoc_insertion_point(builder_scope:apollo.stroke_dict.StrokeDict)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.stroke_dict.SystemConfig)
-    private static final apollo.stroke_dict.StrokeDictClass.SystemConfig DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.stroke_dict.StrokeDict)
+    private static final apollo.stroke_dict.StrokeDictClass.StrokeDict DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.stroke_dict.StrokeDictClass.SystemConfig();
+      DEFAULT_INSTANCE = new apollo.stroke_dict.StrokeDictClass.StrokeDict();
     }
 
-    public static apollo.stroke_dict.StrokeDictClass.SystemConfig getDefaultInstance() {
+    public static apollo.stroke_dict.StrokeDictClass.StrokeDict getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<SystemConfig>
-        PARSER = new com.google.protobuf.AbstractParser<SystemConfig>() {
+    private static final com.google.protobuf.Parser<StrokeDict>
+        PARSER = new com.google.protobuf.AbstractParser<StrokeDict>() {
       @java.lang.Override
-      public SystemConfig parsePartialFrom(
+      public StrokeDict parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -1955,17 +1955,17 @@ public final class StrokeDictClass {
       }
     };
 
-    public static com.google.protobuf.Parser<SystemConfig> parser() {
+    public static com.google.protobuf.Parser<StrokeDict> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<SystemConfig> getParserForType() {
+    public com.google.protobuf.Parser<StrokeDict> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.stroke_dict.StrokeDictClass.SystemConfig getDefaultInstanceForType() {
+    public apollo.stroke_dict.StrokeDictClass.StrokeDict getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -1976,27 +1976,27 @@ public final class StrokeDictClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+     * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
      */
-    java.util.List<apollo.stroke_dict.StrokeDictClass.SystemConfig> 
+    java.util.List<apollo.stroke_dict.StrokeDictClass.StrokeDict> 
         getItemsList();
     /**
-     * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+     * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
      */
-    apollo.stroke_dict.StrokeDictClass.SystemConfig getItems(int index);
+    apollo.stroke_dict.StrokeDictClass.StrokeDict getItems(int index);
     /**
-     * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+     * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
      */
     int getItemsCount();
     /**
-     * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+     * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
      */
-    java.util.List<? extends apollo.stroke_dict.StrokeDictClass.SystemConfigOrBuilder> 
+    java.util.List<? extends apollo.stroke_dict.StrokeDictClass.StrokeDictOrBuilder> 
         getItemsOrBuilderList();
     /**
-     * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+     * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
      */
-    apollo.stroke_dict.StrokeDictClass.SystemConfigOrBuilder getItemsOrBuilder(
+    apollo.stroke_dict.StrokeDictClass.StrokeDictOrBuilder getItemsOrBuilder(
         int index);
   }
   /**
@@ -2037,41 +2037,41 @@ public final class StrokeDictClass {
 
     public static final int ITEMS_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.stroke_dict.StrokeDictClass.SystemConfig> items_;
+    private java.util.List<apollo.stroke_dict.StrokeDictClass.StrokeDict> items_;
     /**
-     * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+     * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.stroke_dict.StrokeDictClass.SystemConfig> getItemsList() {
+    public java.util.List<apollo.stroke_dict.StrokeDictClass.StrokeDict> getItemsList() {
       return items_;
     }
     /**
-     * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+     * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.stroke_dict.StrokeDictClass.SystemConfigOrBuilder> 
+    public java.util.List<? extends apollo.stroke_dict.StrokeDictClass.StrokeDictOrBuilder> 
         getItemsOrBuilderList() {
       return items_;
     }
     /**
-     * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+     * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
      */
     @java.lang.Override
     public int getItemsCount() {
       return items_.size();
     }
     /**
-     * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+     * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
      */
     @java.lang.Override
-    public apollo.stroke_dict.StrokeDictClass.SystemConfig getItems(int index) {
+    public apollo.stroke_dict.StrokeDictClass.StrokeDict getItems(int index) {
       return items_.get(index);
     }
     /**
-     * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+     * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
      */
     @java.lang.Override
-    public apollo.stroke_dict.StrokeDictClass.SystemConfigOrBuilder getItemsOrBuilder(
+    public apollo.stroke_dict.StrokeDictClass.StrokeDictOrBuilder getItemsOrBuilder(
         int index) {
       return items_.get(index);
     }
@@ -2421,9 +2421,9 @@ public final class StrokeDictClass {
                 done = true;
                 break;
               case 10: {
-                apollo.stroke_dict.StrokeDictClass.SystemConfig m =
+                apollo.stroke_dict.StrokeDictClass.StrokeDict m =
                     input.readMessage(
-                        apollo.stroke_dict.StrokeDictClass.SystemConfig.parser(),
+                        apollo.stroke_dict.StrokeDictClass.StrokeDict.parser(),
                         extensionRegistry);
                 if (itemsBuilder_ == null) {
                   ensureItemsIsMutable();
@@ -2450,22 +2450,22 @@ public final class StrokeDictClass {
       }
       private int bitField0_;
 
-      private java.util.List<apollo.stroke_dict.StrokeDictClass.SystemConfig> items_ =
+      private java.util.List<apollo.stroke_dict.StrokeDictClass.StrokeDict> items_ =
         java.util.Collections.emptyList();
       private void ensureItemsIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          items_ = new java.util.ArrayList<apollo.stroke_dict.StrokeDictClass.SystemConfig>(items_);
+          items_ = new java.util.ArrayList<apollo.stroke_dict.StrokeDictClass.StrokeDict>(items_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.stroke_dict.StrokeDictClass.SystemConfig, apollo.stroke_dict.StrokeDictClass.SystemConfig.Builder, apollo.stroke_dict.StrokeDictClass.SystemConfigOrBuilder> itemsBuilder_;
+          apollo.stroke_dict.StrokeDictClass.StrokeDict, apollo.stroke_dict.StrokeDictClass.StrokeDict.Builder, apollo.stroke_dict.StrokeDictClass.StrokeDictOrBuilder> itemsBuilder_;
 
       /**
-       * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+       * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
        */
-      public java.util.List<apollo.stroke_dict.StrokeDictClass.SystemConfig> getItemsList() {
+      public java.util.List<apollo.stroke_dict.StrokeDictClass.StrokeDict> getItemsList() {
         if (itemsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(items_);
         } else {
@@ -2473,7 +2473,7 @@ public final class StrokeDictClass {
         }
       }
       /**
-       * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+       * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
        */
       public int getItemsCount() {
         if (itemsBuilder_ == null) {
@@ -2483,9 +2483,9 @@ public final class StrokeDictClass {
         }
       }
       /**
-       * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+       * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
        */
-      public apollo.stroke_dict.StrokeDictClass.SystemConfig getItems(int index) {
+      public apollo.stroke_dict.StrokeDictClass.StrokeDict getItems(int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);
         } else {
@@ -2493,10 +2493,10 @@ public final class StrokeDictClass {
         }
       }
       /**
-       * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+       * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
        */
       public Builder setItems(
-          int index, apollo.stroke_dict.StrokeDictClass.SystemConfig value) {
+          int index, apollo.stroke_dict.StrokeDictClass.StrokeDict value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -2510,10 +2510,10 @@ public final class StrokeDictClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+       * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
        */
       public Builder setItems(
-          int index, apollo.stroke_dict.StrokeDictClass.SystemConfig.Builder builderForValue) {
+          int index, apollo.stroke_dict.StrokeDictClass.StrokeDict.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.set(index, builderForValue.build());
@@ -2524,9 +2524,9 @@ public final class StrokeDictClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+       * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
        */
-      public Builder addItems(apollo.stroke_dict.StrokeDictClass.SystemConfig value) {
+      public Builder addItems(apollo.stroke_dict.StrokeDictClass.StrokeDict value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -2540,10 +2540,10 @@ public final class StrokeDictClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+       * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
        */
       public Builder addItems(
-          int index, apollo.stroke_dict.StrokeDictClass.SystemConfig value) {
+          int index, apollo.stroke_dict.StrokeDictClass.StrokeDict value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -2557,10 +2557,10 @@ public final class StrokeDictClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+       * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
        */
       public Builder addItems(
-          apollo.stroke_dict.StrokeDictClass.SystemConfig.Builder builderForValue) {
+          apollo.stroke_dict.StrokeDictClass.StrokeDict.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(builderForValue.build());
@@ -2571,10 +2571,10 @@ public final class StrokeDictClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+       * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
        */
       public Builder addItems(
-          int index, apollo.stroke_dict.StrokeDictClass.SystemConfig.Builder builderForValue) {
+          int index, apollo.stroke_dict.StrokeDictClass.StrokeDict.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(index, builderForValue.build());
@@ -2585,10 +2585,10 @@ public final class StrokeDictClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+       * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
        */
       public Builder addAllItems(
-          java.lang.Iterable<? extends apollo.stroke_dict.StrokeDictClass.SystemConfig> values) {
+          java.lang.Iterable<? extends apollo.stroke_dict.StrokeDictClass.StrokeDict> values) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -2600,7 +2600,7 @@ public final class StrokeDictClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+       * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
        */
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
@@ -2613,7 +2613,7 @@ public final class StrokeDictClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+       * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
        */
       public Builder removeItems(int index) {
         if (itemsBuilder_ == null) {
@@ -2626,16 +2626,16 @@ public final class StrokeDictClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+       * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
        */
-      public apollo.stroke_dict.StrokeDictClass.SystemConfig.Builder getItemsBuilder(
+      public apollo.stroke_dict.StrokeDictClass.StrokeDict.Builder getItemsBuilder(
           int index) {
         return getItemsFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+       * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
        */
-      public apollo.stroke_dict.StrokeDictClass.SystemConfigOrBuilder getItemsOrBuilder(
+      public apollo.stroke_dict.StrokeDictClass.StrokeDictOrBuilder getItemsOrBuilder(
           int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);  } else {
@@ -2643,9 +2643,9 @@ public final class StrokeDictClass {
         }
       }
       /**
-       * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+       * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
        */
-      public java.util.List<? extends apollo.stroke_dict.StrokeDictClass.SystemConfigOrBuilder> 
+      public java.util.List<? extends apollo.stroke_dict.StrokeDictClass.StrokeDictOrBuilder> 
            getItemsOrBuilderList() {
         if (itemsBuilder_ != null) {
           return itemsBuilder_.getMessageOrBuilderList();
@@ -2654,33 +2654,33 @@ public final class StrokeDictClass {
         }
       }
       /**
-       * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+       * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
        */
-      public apollo.stroke_dict.StrokeDictClass.SystemConfig.Builder addItemsBuilder() {
+      public apollo.stroke_dict.StrokeDictClass.StrokeDict.Builder addItemsBuilder() {
         return getItemsFieldBuilder().addBuilder(
-            apollo.stroke_dict.StrokeDictClass.SystemConfig.getDefaultInstance());
+            apollo.stroke_dict.StrokeDictClass.StrokeDict.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+       * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
        */
-      public apollo.stroke_dict.StrokeDictClass.SystemConfig.Builder addItemsBuilder(
+      public apollo.stroke_dict.StrokeDictClass.StrokeDict.Builder addItemsBuilder(
           int index) {
         return getItemsFieldBuilder().addBuilder(
-            index, apollo.stroke_dict.StrokeDictClass.SystemConfig.getDefaultInstance());
+            index, apollo.stroke_dict.StrokeDictClass.StrokeDict.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.stroke_dict.SystemConfig items = 1;</code>
+       * <code>repeated .apollo.stroke_dict.StrokeDict items = 1;</code>
        */
-      public java.util.List<apollo.stroke_dict.StrokeDictClass.SystemConfig.Builder> 
+      public java.util.List<apollo.stroke_dict.StrokeDictClass.StrokeDict.Builder> 
            getItemsBuilderList() {
         return getItemsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.stroke_dict.StrokeDictClass.SystemConfig, apollo.stroke_dict.StrokeDictClass.SystemConfig.Builder, apollo.stroke_dict.StrokeDictClass.SystemConfigOrBuilder> 
+          apollo.stroke_dict.StrokeDictClass.StrokeDict, apollo.stroke_dict.StrokeDictClass.StrokeDict.Builder, apollo.stroke_dict.StrokeDictClass.StrokeDictOrBuilder> 
           getItemsFieldBuilder() {
         if (itemsBuilder_ == null) {
           itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.stroke_dict.StrokeDictClass.SystemConfig, apollo.stroke_dict.StrokeDictClass.SystemConfig.Builder, apollo.stroke_dict.StrokeDictClass.SystemConfigOrBuilder>(
+              apollo.stroke_dict.StrokeDictClass.StrokeDict, apollo.stroke_dict.StrokeDictClass.StrokeDict.Builder, apollo.stroke_dict.StrokeDictClass.StrokeDictOrBuilder>(
                   items_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -2754,10 +2754,10 @@ public final class StrokeDictClass {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_stroke_dict_SystemConfig_descriptor;
+    internal_static_apollo_stroke_dict_StrokeDict_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_stroke_dict_SystemConfig_fieldAccessorTable;
+      internal_static_apollo_stroke_dict_StrokeDict_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_stroke_dict_StrokeDictResponse_descriptor;
   private static final 
@@ -2775,21 +2775,21 @@ public final class StrokeDictClass {
       "\n$apollo/stroke_dict/stroke_dict.proto\022\022" +
       "apollo.stroke_dict\032\033google/protobuf/empt" +
       "y.proto\032\034google/protobuf/struct.proto\032\034g" +
-      "oogle/api/annotations.proto\"\357\001\n\014SystemCo" +
-      "nfig\022\n\n\002id\030\001 \001(\003\022\022\n\nrisk_level\030\002 \001(\t\022\031\n\021" +
-      "check_description\030\003 \001(\t\022!\n\031check_project" +
-      "_description\030\004 \001(\t\022\032\n\022danger_description" +
-      "\030\005 \001(\t\022\026\n\016diet_recommend\030\006 \001(\t\022\026\n\016day_su" +
-      "ggestion\030\007 \001(\t\022\030\n\020drug_description\030\010 \001(\t" +
-      "\022\033\n\023surgery_description\030\t \001(\t\"E\n\022StrokeD" +
-      "ictResponse\022/\n\005items\030\001 \003(\0132 .apollo.stro" +
-      "ke_dict.SystemConfig2z\n\021StrokeDictServic" +
-      "e\022e\n\nStrokeDict\022\026.google.protobuf.Empty\032" +
-      "&.apollo.stroke_dict.StrokeDictResponse\"" +
-      "\027\202\323\344\223\002\021\022\017/v1/stroke_dictB[\n\022apollo.strok" +
-      "e_dictB\017StrokeDictClassZ4gitlab.yzygs.co" +
-      "m/physician/idl/go/apollo/stroke_dictb\006p" +
-      "roto3"
+      "oogle/api/annotations.proto\"\355\001\n\nStrokeDi" +
+      "ct\022\n\n\002id\030\001 \001(\003\022\022\n\nrisk_level\030\002 \001(\t\022\031\n\021ch" +
+      "eck_description\030\003 \001(\t\022!\n\031check_project_d" +
+      "escription\030\004 \001(\t\022\032\n\022danger_description\030\005" +
+      " \001(\t\022\026\n\016diet_recommend\030\006 \001(\t\022\026\n\016day_sugg" +
+      "estion\030\007 \001(\t\022\030\n\020drug_description\030\010 \001(\t\022\033" +
+      "\n\023surgery_description\030\t \001(\t\"C\n\022StrokeDic" +
+      "tResponse\022-\n\005items\030\001 \003(\0132\036.apollo.stroke" +
+      "_dict.StrokeDict2z\n\021StrokeDictService\022e\n" +
+      "\nStrokeDict\022\026.google.protobuf.Empty\032&.ap" +
+      "ollo.stroke_dict.StrokeDictResponse\"\027\202\323\344" +
+      "\223\002\021\022\017/v1/stroke_dictB[\n\022apollo.stroke_di" +
+      "ctB\017StrokeDictClassZ4gitlab.yzygs.com/ph" +
+      "ysician/idl/go/apollo/stroke_dictb\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2798,11 +2798,11 @@ public final class StrokeDictClass {
           com.google.protobuf.StructProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
-    internal_static_apollo_stroke_dict_SystemConfig_descriptor =
+    internal_static_apollo_stroke_dict_StrokeDict_descriptor =
       getDescriptor().getMessageTypes().get(0);
-    internal_static_apollo_stroke_dict_SystemConfig_fieldAccessorTable = new
+    internal_static_apollo_stroke_dict_StrokeDict_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_stroke_dict_SystemConfig_descriptor,
+        internal_static_apollo_stroke_dict_StrokeDict_descriptor,
         new java.lang.String[] { "Id", "RiskLevel", "CheckDescription", "CheckProjectDescription", "DangerDescription", "DietRecommend", "DaySuggestion", "DrugDescription", "SurgeryDescription", });
     internal_static_apollo_stroke_dict_StrokeDictResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);

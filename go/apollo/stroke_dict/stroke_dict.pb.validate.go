@@ -35,22 +35,22 @@ var (
 	_ = sort.Sort
 )
 
-// Validate checks the field values on SystemConfig with the rules defined in
-// the proto definition for this message. If any rules are violated, the first
+// Validate checks the field values on StrokeDict with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
-func (m *SystemConfig) Validate() error {
+func (m *StrokeDict) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on SystemConfig with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in SystemConfigMultiError, or
+// ValidateAll checks the field values on StrokeDict with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in StrokeDictMultiError, or
 // nil if none found.
-func (m *SystemConfig) ValidateAll() error {
+func (m *StrokeDict) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *SystemConfig) validate(all bool) error {
+func (m *StrokeDict) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -76,18 +76,18 @@ func (m *SystemConfig) validate(all bool) error {
 	// no validation rules for SurgeryDescription
 
 	if len(errors) > 0 {
-		return SystemConfigMultiError(errors)
+		return StrokeDictMultiError(errors)
 	}
 
 	return nil
 }
 
-// SystemConfigMultiError is an error wrapping multiple validation errors
-// returned by SystemConfig.ValidateAll() if the designated constraints aren't met.
-type SystemConfigMultiError []error
+// StrokeDictMultiError is an error wrapping multiple validation errors
+// returned by StrokeDict.ValidateAll() if the designated constraints aren't met.
+type StrokeDictMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m SystemConfigMultiError) Error() string {
+func (m StrokeDictMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -96,11 +96,11 @@ func (m SystemConfigMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m SystemConfigMultiError) AllErrors() []error { return m }
+func (m StrokeDictMultiError) AllErrors() []error { return m }
 
-// SystemConfigValidationError is the validation error returned by
-// SystemConfig.Validate if the designated constraints aren't met.
-type SystemConfigValidationError struct {
+// StrokeDictValidationError is the validation error returned by
+// StrokeDict.Validate if the designated constraints aren't met.
+type StrokeDictValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -108,22 +108,22 @@ type SystemConfigValidationError struct {
 }
 
 // Field function returns field value.
-func (e SystemConfigValidationError) Field() string { return e.field }
+func (e StrokeDictValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e SystemConfigValidationError) Reason() string { return e.reason }
+func (e StrokeDictValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e SystemConfigValidationError) Cause() error { return e.cause }
+func (e StrokeDictValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e SystemConfigValidationError) Key() bool { return e.key }
+func (e StrokeDictValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e SystemConfigValidationError) ErrorName() string { return "SystemConfigValidationError" }
+func (e StrokeDictValidationError) ErrorName() string { return "StrokeDictValidationError" }
 
 // Error satisfies the builtin error interface
-func (e SystemConfigValidationError) Error() string {
+func (e StrokeDictValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -135,14 +135,14 @@ func (e SystemConfigValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sSystemConfig.%s: %s%s",
+		"invalid %sStrokeDict.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = SystemConfigValidationError{}
+var _ error = StrokeDictValidationError{}
 
 var _ interface {
 	Field() string
@@ -150,7 +150,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = SystemConfigValidationError{}
+} = StrokeDictValidationError{}
 
 // Validate checks the field values on StrokeDictResponse with the rules
 // defined in the proto definition for this message. If any rules are

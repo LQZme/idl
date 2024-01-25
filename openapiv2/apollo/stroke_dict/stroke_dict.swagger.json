@@ -69,19 +69,7 @@
         }
       }
     },
-    "stroke_dictStrokeDictResponse": {
-      "type": "object",
-      "properties": {
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/stroke_dictSystemConfig"
-          }
-        }
-      }
-    },
-    "stroke_dictSystemConfig": {
+    "stroke_dictStrokeDict": {
       "type": "object",
       "properties": {
         "id": {
@@ -122,6 +110,18 @@
         }
       },
       "title": "脑卒中风险等级对应描述及解决方案字典"
+    },
+    "stroke_dictStrokeDictResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/stroke_dictStrokeDict"
+          }
+        }
+      }
     }
   }
 }
