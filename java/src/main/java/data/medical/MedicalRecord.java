@@ -19,42 +19,42 @@ public final class MedicalRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.data.medical.CreateTMedicalRecordOutpatientRequest Outpatient = 1;</code>
+     * <code>.data.medical.CreateTMedicalRecordOutpatientRequest outpatient = 1;</code>
      * @return Whether the outpatient field is set.
      */
     boolean hasOutpatient();
     /**
-     * <code>.data.medical.CreateTMedicalRecordOutpatientRequest Outpatient = 1;</code>
+     * <code>.data.medical.CreateTMedicalRecordOutpatientRequest outpatient = 1;</code>
      * @return The outpatient.
      */
     data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest getOutpatient();
     /**
-     * <code>.data.medical.CreateTMedicalRecordOutpatientRequest Outpatient = 1;</code>
+     * <code>.data.medical.CreateTMedicalRecordOutpatientRequest outpatient = 1;</code>
      */
     data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequestOrBuilder getOutpatientOrBuilder();
 
     /**
-     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
      */
-    java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest> 
+    java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest> 
         getPrescriptionListList();
     /**
-     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
      */
-    data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest getPrescriptionList(int index);
+    data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest getPrescriptionList(int index);
     /**
-     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
      */
     int getPrescriptionListCount();
     /**
-     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
      */
-    java.util.List<? extends data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequestOrBuilder> 
+    java.util.List<? extends data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder> 
         getPrescriptionListOrBuilderList();
     /**
-     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
      */
-    data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequestOrBuilder getPrescriptionListOrBuilder(
+    data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder getPrescriptionListOrBuilder(
         int index);
 
     /**
@@ -121,7 +121,7 @@ public final class MedicalRecord {
     public static final int OUTPATIENT_FIELD_NUMBER = 1;
     private data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest outpatient_;
     /**
-     * <code>.data.medical.CreateTMedicalRecordOutpatientRequest Outpatient = 1;</code>
+     * <code>.data.medical.CreateTMedicalRecordOutpatientRequest outpatient = 1;</code>
      * @return Whether the outpatient field is set.
      */
     @java.lang.Override
@@ -129,7 +129,7 @@ public final class MedicalRecord {
       return outpatient_ != null;
     }
     /**
-     * <code>.data.medical.CreateTMedicalRecordOutpatientRequest Outpatient = 1;</code>
+     * <code>.data.medical.CreateTMedicalRecordOutpatientRequest outpatient = 1;</code>
      * @return The outpatient.
      */
     @java.lang.Override
@@ -137,7 +137,7 @@ public final class MedicalRecord {
       return outpatient_ == null ? data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest.getDefaultInstance() : outpatient_;
     }
     /**
-     * <code>.data.medical.CreateTMedicalRecordOutpatientRequest Outpatient = 1;</code>
+     * <code>.data.medical.CreateTMedicalRecordOutpatientRequest outpatient = 1;</code>
      */
     @java.lang.Override
     public data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequestOrBuilder getOutpatientOrBuilder() {
@@ -146,41 +146,41 @@ public final class MedicalRecord {
 
     public static final int PRESCRIPTIONLIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest> prescriptionList_;
+    private java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest> prescriptionList_;
     /**
-     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest> getPrescriptionListList() {
+    public java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest> getPrescriptionListList() {
       return prescriptionList_;
     }
     /**
-     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequestOrBuilder> 
+    public java.util.List<? extends data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder> 
         getPrescriptionListOrBuilderList() {
       return prescriptionList_;
     }
     /**
-     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
      */
     @java.lang.Override
     public int getPrescriptionListCount() {
       return prescriptionList_.size();
     }
     /**
-     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
      */
     @java.lang.Override
-    public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest getPrescriptionList(int index) {
+    public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest getPrescriptionList(int index) {
       return prescriptionList_.get(index);
     }
     /**
-     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+     * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
      */
     @java.lang.Override
-    public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequestOrBuilder getPrescriptionListOrBuilder(
+    public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder getPrescriptionListOrBuilder(
         int index) {
       return prescriptionList_.get(index);
     }
@@ -662,9 +662,9 @@ public final class MedicalRecord {
                 break;
               } // case 10
               case 18: {
-                data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest m =
+                data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest m =
                     input.readMessage(
-                        data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.parser(),
+                        data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.parser(),
                         extensionRegistry);
                 if (prescriptionListBuilder_ == null) {
                   ensurePrescriptionListIsMutable();
@@ -708,14 +708,14 @@ public final class MedicalRecord {
       private com.google.protobuf.SingleFieldBuilderV3<
           data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest, data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest.Builder, data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequestOrBuilder> outpatientBuilder_;
       /**
-       * <code>.data.medical.CreateTMedicalRecordOutpatientRequest Outpatient = 1;</code>
+       * <code>.data.medical.CreateTMedicalRecordOutpatientRequest outpatient = 1;</code>
        * @return Whether the outpatient field is set.
        */
       public boolean hasOutpatient() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.data.medical.CreateTMedicalRecordOutpatientRequest Outpatient = 1;</code>
+       * <code>.data.medical.CreateTMedicalRecordOutpatientRequest outpatient = 1;</code>
        * @return The outpatient.
        */
       public data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest getOutpatient() {
@@ -726,7 +726,7 @@ public final class MedicalRecord {
         }
       }
       /**
-       * <code>.data.medical.CreateTMedicalRecordOutpatientRequest Outpatient = 1;</code>
+       * <code>.data.medical.CreateTMedicalRecordOutpatientRequest outpatient = 1;</code>
        */
       public Builder setOutpatient(data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest value) {
         if (outpatientBuilder_ == null) {
@@ -742,7 +742,7 @@ public final class MedicalRecord {
         return this;
       }
       /**
-       * <code>.data.medical.CreateTMedicalRecordOutpatientRequest Outpatient = 1;</code>
+       * <code>.data.medical.CreateTMedicalRecordOutpatientRequest outpatient = 1;</code>
        */
       public Builder setOutpatient(
           data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest.Builder builderForValue) {
@@ -756,7 +756,7 @@ public final class MedicalRecord {
         return this;
       }
       /**
-       * <code>.data.medical.CreateTMedicalRecordOutpatientRequest Outpatient = 1;</code>
+       * <code>.data.medical.CreateTMedicalRecordOutpatientRequest outpatient = 1;</code>
        */
       public Builder mergeOutpatient(data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest value) {
         if (outpatientBuilder_ == null) {
@@ -775,7 +775,7 @@ public final class MedicalRecord {
         return this;
       }
       /**
-       * <code>.data.medical.CreateTMedicalRecordOutpatientRequest Outpatient = 1;</code>
+       * <code>.data.medical.CreateTMedicalRecordOutpatientRequest outpatient = 1;</code>
        */
       public Builder clearOutpatient() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -788,7 +788,7 @@ public final class MedicalRecord {
         return this;
       }
       /**
-       * <code>.data.medical.CreateTMedicalRecordOutpatientRequest Outpatient = 1;</code>
+       * <code>.data.medical.CreateTMedicalRecordOutpatientRequest outpatient = 1;</code>
        */
       public data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest.Builder getOutpatientBuilder() {
         bitField0_ |= 0x00000001;
@@ -796,7 +796,7 @@ public final class MedicalRecord {
         return getOutpatientFieldBuilder().getBuilder();
       }
       /**
-       * <code>.data.medical.CreateTMedicalRecordOutpatientRequest Outpatient = 1;</code>
+       * <code>.data.medical.CreateTMedicalRecordOutpatientRequest outpatient = 1;</code>
        */
       public data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequestOrBuilder getOutpatientOrBuilder() {
         if (outpatientBuilder_ != null) {
@@ -807,7 +807,7 @@ public final class MedicalRecord {
         }
       }
       /**
-       * <code>.data.medical.CreateTMedicalRecordOutpatientRequest Outpatient = 1;</code>
+       * <code>.data.medical.CreateTMedicalRecordOutpatientRequest outpatient = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest, data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest.Builder, data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequestOrBuilder> 
@@ -823,22 +823,22 @@ public final class MedicalRecord {
         return outpatientBuilder_;
       }
 
-      private java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest> prescriptionList_ =
+      private java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest> prescriptionList_ =
         java.util.Collections.emptyList();
       private void ensurePrescriptionListIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
-          prescriptionList_ = new java.util.ArrayList<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest>(prescriptionList_);
+          prescriptionList_ = new java.util.ArrayList<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest>(prescriptionList_);
           bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.Builder, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequestOrBuilder> prescriptionListBuilder_;
+          data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder> prescriptionListBuilder_;
 
       /**
-       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
        */
-      public java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest> getPrescriptionListList() {
+      public java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest> getPrescriptionListList() {
         if (prescriptionListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(prescriptionList_);
         } else {
@@ -846,7 +846,7 @@ public final class MedicalRecord {
         }
       }
       /**
-       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
        */
       public int getPrescriptionListCount() {
         if (prescriptionListBuilder_ == null) {
@@ -856,9 +856,9 @@ public final class MedicalRecord {
         }
       }
       /**
-       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
        */
-      public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest getPrescriptionList(int index) {
+      public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest getPrescriptionList(int index) {
         if (prescriptionListBuilder_ == null) {
           return prescriptionList_.get(index);
         } else {
@@ -866,10 +866,10 @@ public final class MedicalRecord {
         }
       }
       /**
-       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
        */
       public Builder setPrescriptionList(
-          int index, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest value) {
+          int index, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest value) {
         if (prescriptionListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -883,10 +883,10 @@ public final class MedicalRecord {
         return this;
       }
       /**
-       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
        */
       public Builder setPrescriptionList(
-          int index, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.Builder builderForValue) {
+          int index, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder builderForValue) {
         if (prescriptionListBuilder_ == null) {
           ensurePrescriptionListIsMutable();
           prescriptionList_.set(index, builderForValue.build());
@@ -897,9 +897,9 @@ public final class MedicalRecord {
         return this;
       }
       /**
-       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
        */
-      public Builder addPrescriptionList(data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest value) {
+      public Builder addPrescriptionList(data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest value) {
         if (prescriptionListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -913,10 +913,10 @@ public final class MedicalRecord {
         return this;
       }
       /**
-       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
        */
       public Builder addPrescriptionList(
-          int index, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest value) {
+          int index, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest value) {
         if (prescriptionListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -930,10 +930,10 @@ public final class MedicalRecord {
         return this;
       }
       /**
-       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
        */
       public Builder addPrescriptionList(
-          data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.Builder builderForValue) {
+          data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder builderForValue) {
         if (prescriptionListBuilder_ == null) {
           ensurePrescriptionListIsMutable();
           prescriptionList_.add(builderForValue.build());
@@ -944,10 +944,10 @@ public final class MedicalRecord {
         return this;
       }
       /**
-       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
        */
       public Builder addPrescriptionList(
-          int index, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.Builder builderForValue) {
+          int index, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder builderForValue) {
         if (prescriptionListBuilder_ == null) {
           ensurePrescriptionListIsMutable();
           prescriptionList_.add(index, builderForValue.build());
@@ -958,10 +958,10 @@ public final class MedicalRecord {
         return this;
       }
       /**
-       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
        */
       public Builder addAllPrescriptionList(
-          java.lang.Iterable<? extends data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest> values) {
+          java.lang.Iterable<? extends data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest> values) {
         if (prescriptionListBuilder_ == null) {
           ensurePrescriptionListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -973,7 +973,7 @@ public final class MedicalRecord {
         return this;
       }
       /**
-       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
        */
       public Builder clearPrescriptionList() {
         if (prescriptionListBuilder_ == null) {
@@ -986,7 +986,7 @@ public final class MedicalRecord {
         return this;
       }
       /**
-       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
        */
       public Builder removePrescriptionList(int index) {
         if (prescriptionListBuilder_ == null) {
@@ -999,16 +999,16 @@ public final class MedicalRecord {
         return this;
       }
       /**
-       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
        */
-      public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.Builder getPrescriptionListBuilder(
+      public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder getPrescriptionListBuilder(
           int index) {
         return getPrescriptionListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
        */
-      public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequestOrBuilder getPrescriptionListOrBuilder(
+      public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder getPrescriptionListOrBuilder(
           int index) {
         if (prescriptionListBuilder_ == null) {
           return prescriptionList_.get(index);  } else {
@@ -1016,9 +1016,9 @@ public final class MedicalRecord {
         }
       }
       /**
-       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
        */
-      public java.util.List<? extends data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequestOrBuilder> 
+      public java.util.List<? extends data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder> 
            getPrescriptionListOrBuilderList() {
         if (prescriptionListBuilder_ != null) {
           return prescriptionListBuilder_.getMessageOrBuilderList();
@@ -1027,33 +1027,33 @@ public final class MedicalRecord {
         }
       }
       /**
-       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
        */
-      public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.Builder addPrescriptionListBuilder() {
+      public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder addPrescriptionListBuilder() {
         return getPrescriptionListFieldBuilder().addBuilder(
-            data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.getDefaultInstance());
+            data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.getDefaultInstance());
       }
       /**
-       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
        */
-      public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.Builder addPrescriptionListBuilder(
+      public data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder addPrescriptionListBuilder(
           int index) {
         return getPrescriptionListFieldBuilder().addBuilder(
-            index, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.getDefaultInstance());
+            index, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.getDefaultInstance());
       }
       /**
-       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest prescriptionList = 2;</code>
+       * <code>repeated .data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;</code>
        */
-      public java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.Builder> 
+      public java.util.List<data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder> 
            getPrescriptionListBuilderList() {
         return getPrescriptionListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.Builder, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequestOrBuilder> 
+          data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder> 
           getPrescriptionListFieldBuilder() {
         if (prescriptionListBuilder_ == null) {
           prescriptionListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequest.Builder, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionListRequestOrBuilder>(
+              data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequest.Builder, data.medical.MedicalRecordOutpatientChinesePrescription.CreateTMedicalRecordOutpatientChinesePrescriptionRequestOrBuilder>(
                   prescriptionList_,
                   ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
@@ -1384,15 +1384,15 @@ public final class MedicalRecord {
       "l\032\034google/api/annotations.proto\032\033data/TT" +
       "reatmentRecord.proto\032#data/TMedicalRecor" +
       "dOutpatient.proto\0326data/TMedicalRecordOu" +
-      "tpatientChinesePrescription.proto\"\363\001\n\016TM" +
-      "edicalRecord\022G\n\nOutpatient\030\001 \001(\01323.data." +
+      "tpatientChinesePrescription.proto\"\357\001\n\016TM" +
+      "edicalRecord\022G\n\noutpatient\030\001 \001(\01323.data." +
       "medical.CreateTMedicalRecordOutpatientRe" +
-      "quest\022d\n\020prescriptionList\030\002 \003(\0132J.data.m" +
+      "quest\022`\n\020prescriptionList\030\002 \003(\0132F.data.m" +
       "edical.CreateTMedicalRecordOutpatientChi" +
-      "nesePrescriptionListRequest\0222\n\nsubsetLis" +
-      "t\030\003 \003(\0132\036.data.medical.TTreatmentRecordB" +
-      "E\n\014data.medicalB\rMedicalRecordZ&gitlab.y" +
-      "zygs.com/physician/idl/go/datab\006proto3"
+      "nesePrescriptionRequest\0222\n\nsubsetList\030\003 " +
+      "\003(\0132\036.data.medical.TTreatmentRecordBE\n\014d" +
+      "ata.medicalB\rMedicalRecordZ&gitlab.yzygs" +
+      ".com/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
