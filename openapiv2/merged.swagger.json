@@ -1095,9 +1095,8 @@
 					},
 					{
 						"description": "问卷主表ID",
-						"format": "int64",
 						"in": "query",
-						"name": "survey_id",
+						"name": "survey_code",
 						"required": false,
 						"type": "string"
 					}
@@ -8192,7 +8191,8 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/surveySurveyQuestionResponse"
+							"properties": {},
+							"type": "object"
 						}
 					},
 					"default": {
@@ -8233,7 +8233,7 @@
 						}
 					}
 				},
-				"summary": "脑卒中风险等级对应描述及解决方案列表",
+				"summary": "题目列表",
 				"tags": [
 					"SurveyService"
 				]
@@ -25199,10 +25199,6 @@
 		"surveySurveyQuestionResponseOptionItem": {
 			"properties": {
 				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"index": {
 					"format": "int64",
 					"type": "string"
 				},

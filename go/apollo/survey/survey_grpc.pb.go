@@ -11,6 +11,7 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
+	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -22,10 +23,10 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type SurveyServiceClient interface {
-	// 脑卒中风险等级对应描述及解决方案列表
+	// 题目列表
 	SurveyQuestion(ctx context.Context, in *SurveyQuestionRequest, opts ...grpc.CallOption) (*SurveyQuestionResponse, error)
 	// 问卷提交
-	SurveyQuestionCreate(ctx context.Context, in *SurveyQuestionCreateRequest, opts ...grpc.CallOption) (*SurveyQuestionResponse, error)
+	SurveyQuestionCreate(ctx context.Context, in *SurveyQuestionCreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 查看答案
 	GetAnswerInfo(ctx context.Context, in *GetAnswerInfoRequest, opts ...grpc.CallOption) (*GetAnswerInfoResponse, error)
 }
@@ -47,8 +48,8 @@ func (c *surveyServiceClient) SurveyQuestion(ctx context.Context, in *SurveyQues
 	return out, nil
 }
 
-func (c *surveyServiceClient) SurveyQuestionCreate(ctx context.Context, in *SurveyQuestionCreateRequest, opts ...grpc.CallOption) (*SurveyQuestionResponse, error) {
-	out := new(SurveyQuestionResponse)
+func (c *surveyServiceClient) SurveyQuestionCreate(ctx context.Context, in *SurveyQuestionCreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/apollo.survey.SurveyService/SurveyQuestionCreate", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -69,10 +70,10 @@ func (c *surveyServiceClient) GetAnswerInfo(ctx context.Context, in *GetAnswerIn
 // All implementations must embed UnimplementedSurveyServiceServer
 // for forward compatibility
 type SurveyServiceServer interface {
-	// 脑卒中风险等级对应描述及解决方案列表
+	// 题目列表
 	SurveyQuestion(context.Context, *SurveyQuestionRequest) (*SurveyQuestionResponse, error)
 	// 问卷提交
-	SurveyQuestionCreate(context.Context, *SurveyQuestionCreateRequest) (*SurveyQuestionResponse, error)
+	SurveyQuestionCreate(context.Context, *SurveyQuestionCreateRequest) (*emptypb.Empty, error)
 	// 查看答案
 	GetAnswerInfo(context.Context, *GetAnswerInfoRequest) (*GetAnswerInfoResponse, error)
 	mustEmbedUnimplementedSurveyServiceServer()
@@ -85,7 +86,7 @@ type UnimplementedSurveyServiceServer struct {
 func (UnimplementedSurveyServiceServer) SurveyQuestion(context.Context, *SurveyQuestionRequest) (*SurveyQuestionResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SurveyQuestion not implemented")
 }
-func (UnimplementedSurveyServiceServer) SurveyQuestionCreate(context.Context, *SurveyQuestionCreateRequest) (*SurveyQuestionResponse, error) {
+func (UnimplementedSurveyServiceServer) SurveyQuestionCreate(context.Context, *SurveyQuestionCreateRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SurveyQuestionCreate not implemented")
 }
 func (UnimplementedSurveyServiceServer) GetAnswerInfo(context.Context, *GetAnswerInfoRequest) (*GetAnswerInfoResponse, error) {

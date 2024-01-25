@@ -50,12 +50,11 @@
             "type": "string"
           },
           {
-            "name": "survey_id",
+            "name": "survey_code",
             "description": "问卷主表ID",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "string"
           }
         ],
         "tags": [
@@ -71,7 +70,8 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/surveySurveyQuestionResponse"
+              "type": "object",
+              "properties": {}
             }
           },
           "default": {
@@ -108,7 +108,7 @@
     },
     "/v1/survey_question/{survey_code}": {
       "get": {
-        "summary": "脑卒中风险等级对应描述及解决方案列表",
+        "summary": "题目列表",
         "operationId": "SurveyService_SurveyQuestion",
         "responses": {
           "200": {
@@ -279,10 +279,6 @@
     "surveySurveyQuestionResponseOptionItem": {
       "type": "object",
       "properties": {
-        "index": {
-          "type": "string",
-          "format": "int64"
-        },
         "id": {
           "type": "string",
           "format": "int64"

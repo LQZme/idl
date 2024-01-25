@@ -1010,7 +1010,7 @@ func (m *GetAnswerInfoRequest) validate(all bool) error {
 
 	// no validation rules for TripartiteId
 
-	// no validation rules for SurveyId
+	// no validation rules for SurveyCode
 
 	if len(errors) > 0 {
 		return GetAnswerInfoRequestMultiError(errors)
@@ -1254,8 +1254,6 @@ func (m *SurveyQuestionResponse_OptionItem) validate(all bool) error {
 	}
 
 	var errors []error
-
-	// no validation rules for Index
 
 	// no validation rules for Id
 
