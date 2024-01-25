@@ -2229,6 +2229,138 @@ public final class MedicalRecordOutpatient {
      */
     com.google.protobuf.ByteString
         getOutpatientNoBytes();
+
+    /**
+     * <pre>
+     *********素问业务字段**********
+     *家族史
+     * </pre>
+     *
+     * <code>string homeEmr = 56;</code>
+     * @return The homeEmr.
+     */
+    java.lang.String getHomeEmr();
+    /**
+     * <pre>
+     *********素问业务字段**********
+     *家族史
+     * </pre>
+     *
+     * <code>string homeEmr = 56;</code>
+     * @return The bytes for homeEmr.
+     */
+    com.google.protobuf.ByteString
+        getHomeEmrBytes();
+
+    /**
+     * <pre>
+     *婚育史
+     * </pre>
+     *
+     * <code>string maritalEmr = 57;</code>
+     * @return The maritalEmr.
+     */
+    java.lang.String getMaritalEmr();
+    /**
+     * <pre>
+     *婚育史
+     * </pre>
+     *
+     * <code>string maritalEmr = 57;</code>
+     * @return The bytes for maritalEmr.
+     */
+    com.google.protobuf.ByteString
+        getMaritalEmrBytes();
+
+    /**
+     * <pre>
+     *体温
+     * </pre>
+     *
+     * <code>double temperature = 58;</code>
+     * @return The temperature.
+     */
+    double getTemperature();
+
+    /**
+     * <pre>
+     *呼吸
+     * </pre>
+     *
+     * <code>int32 respiration = 59;</code>
+     * @return The respiration.
+     */
+    int getRespiration();
+
+    /**
+     * <pre>
+     *心率
+     * </pre>
+     *
+     * <code>int32 heartRate = 60;</code>
+     * @return The heartRate.
+     */
+    int getHeartRate();
+
+    /**
+     * <pre>
+     *舒张压
+     * </pre>
+     *
+     * <code>int32 dbp = 61;</code>
+     * @return The dbp.
+     */
+    int getDbp();
+
+    /**
+     * <pre>
+     *收缩压
+     * </pre>
+     *
+     * <code>int32 sbp = 62;</code>
+     * @return The sbp.
+     */
+    int getSbp();
+
+    /**
+     * <pre>
+     *空腹血糖
+     * </pre>
+     *
+     * <code>double fbg = 63;</code>
+     * @return The fbg.
+     */
+    double getFbg();
+
+    /**
+     * <pre>
+     *身高
+     * </pre>
+     *
+     * <code>double height = 64;</code>
+     * @return The height.
+     */
+    double getHeight();
+
+    /**
+     * <pre>
+     *体重
+     * </pre>
+     *
+     * <code>double weight = 65;</code>
+     * @return The weight.
+     */
+    double getWeight();
+
+    /**
+     * <pre>
+     *BMI
+     * </pre>
+     *
+     * <code>double bmi = 66;</code>
+     * @return The bmi.
+     */
+    double getBmi();
   }
   /**
    * Protobuf type {@code data.medical.TMedicalRecordOutpatient}
@@ -2294,6 +2426,8 @@ public final class MedicalRecordOutpatient {
       outpatientId_ = "";
       medicalOrganizationName_ = "";
       outpatientNo_ = "";
+      homeEmr_ = "";
+      maritalEmr_ = "";
     }
 
     @java.lang.Override
@@ -4773,6 +4907,237 @@ public final class MedicalRecordOutpatient {
       }
     }
 
+    public static final int HOMEEMR_FIELD_NUMBER = 56;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object homeEmr_ = "";
+    /**
+     * <pre>
+     *********素问业务字段**********
+     *家族史
+     * </pre>
+     *
+     * <code>string homeEmr = 56;</code>
+     * @return The homeEmr.
+     */
+    @java.lang.Override
+    public java.lang.String getHomeEmr() {
+      java.lang.Object ref = homeEmr_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        homeEmr_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *********素问业务字段**********
+     *家族史
+     * </pre>
+     *
+     * <code>string homeEmr = 56;</code>
+     * @return The bytes for homeEmr.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getHomeEmrBytes() {
+      java.lang.Object ref = homeEmr_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        homeEmr_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MARITALEMR_FIELD_NUMBER = 57;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object maritalEmr_ = "";
+    /**
+     * <pre>
+     *婚育史
+     * </pre>
+     *
+     * <code>string maritalEmr = 57;</code>
+     * @return The maritalEmr.
+     */
+    @java.lang.Override
+    public java.lang.String getMaritalEmr() {
+      java.lang.Object ref = maritalEmr_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        maritalEmr_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *婚育史
+     * </pre>
+     *
+     * <code>string maritalEmr = 57;</code>
+     * @return The bytes for maritalEmr.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMaritalEmrBytes() {
+      java.lang.Object ref = maritalEmr_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        maritalEmr_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TEMPERATURE_FIELD_NUMBER = 58;
+    private double temperature_ = 0D;
+    /**
+     * <pre>
+     *体温
+     * </pre>
+     *
+     * <code>double temperature = 58;</code>
+     * @return The temperature.
+     */
+    @java.lang.Override
+    public double getTemperature() {
+      return temperature_;
+    }
+
+    public static final int RESPIRATION_FIELD_NUMBER = 59;
+    private int respiration_ = 0;
+    /**
+     * <pre>
+     *呼吸
+     * </pre>
+     *
+     * <code>int32 respiration = 59;</code>
+     * @return The respiration.
+     */
+    @java.lang.Override
+    public int getRespiration() {
+      return respiration_;
+    }
+
+    public static final int HEARTRATE_FIELD_NUMBER = 60;
+    private int heartRate_ = 0;
+    /**
+     * <pre>
+     *心率
+     * </pre>
+     *
+     * <code>int32 heartRate = 60;</code>
+     * @return The heartRate.
+     */
+    @java.lang.Override
+    public int getHeartRate() {
+      return heartRate_;
+    }
+
+    public static final int DBP_FIELD_NUMBER = 61;
+    private int dbp_ = 0;
+    /**
+     * <pre>
+     *舒张压
+     * </pre>
+     *
+     * <code>int32 dbp = 61;</code>
+     * @return The dbp.
+     */
+    @java.lang.Override
+    public int getDbp() {
+      return dbp_;
+    }
+
+    public static final int SBP_FIELD_NUMBER = 62;
+    private int sbp_ = 0;
+    /**
+     * <pre>
+     *收缩压
+     * </pre>
+     *
+     * <code>int32 sbp = 62;</code>
+     * @return The sbp.
+     */
+    @java.lang.Override
+    public int getSbp() {
+      return sbp_;
+    }
+
+    public static final int FBG_FIELD_NUMBER = 63;
+    private double fbg_ = 0D;
+    /**
+     * <pre>
+     *空腹血糖
+     * </pre>
+     *
+     * <code>double fbg = 63;</code>
+     * @return The fbg.
+     */
+    @java.lang.Override
+    public double getFbg() {
+      return fbg_;
+    }
+
+    public static final int HEIGHT_FIELD_NUMBER = 64;
+    private double height_ = 0D;
+    /**
+     * <pre>
+     *身高
+     * </pre>
+     *
+     * <code>double height = 64;</code>
+     * @return The height.
+     */
+    @java.lang.Override
+    public double getHeight() {
+      return height_;
+    }
+
+    public static final int WEIGHT_FIELD_NUMBER = 65;
+    private double weight_ = 0D;
+    /**
+     * <pre>
+     *体重
+     * </pre>
+     *
+     * <code>double weight = 65;</code>
+     * @return The weight.
+     */
+    @java.lang.Override
+    public double getWeight() {
+      return weight_;
+    }
+
+    public static final int BMI_FIELD_NUMBER = 66;
+    private double bmi_ = 0D;
+    /**
+     * <pre>
+     *BMI
+     * </pre>
+     *
+     * <code>double bmi = 66;</code>
+     * @return The bmi.
+     */
+    @java.lang.Override
+    public double getBmi() {
+      return bmi_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -4952,6 +5317,39 @@ public final class MedicalRecordOutpatient {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 55, outpatientNo_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(homeEmr_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 56, homeEmr_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(maritalEmr_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 57, maritalEmr_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(temperature_) != 0) {
+        output.writeDouble(58, temperature_);
+      }
+      if (respiration_ != 0) {
+        output.writeInt32(59, respiration_);
+      }
+      if (heartRate_ != 0) {
+        output.writeInt32(60, heartRate_);
+      }
+      if (dbp_ != 0) {
+        output.writeInt32(61, dbp_);
+      }
+      if (sbp_ != 0) {
+        output.writeInt32(62, sbp_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(fbg_) != 0) {
+        output.writeDouble(63, fbg_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(height_) != 0) {
+        output.writeDouble(64, height_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(weight_) != 0) {
+        output.writeDouble(65, weight_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(bmi_) != 0) {
+        output.writeDouble(66, bmi_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5130,6 +5528,48 @@ public final class MedicalRecordOutpatient {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(55, outpatientNo_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(homeEmr_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(56, homeEmr_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(maritalEmr_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(57, maritalEmr_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(temperature_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(58, temperature_);
+      }
+      if (respiration_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(59, respiration_);
+      }
+      if (heartRate_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(60, heartRate_);
+      }
+      if (dbp_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(61, dbp_);
+      }
+      if (sbp_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(62, sbp_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(fbg_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(63, fbg_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(height_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(64, height_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(weight_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(65, weight_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(bmi_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(66, bmi_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -5255,6 +5695,33 @@ public final class MedicalRecordOutpatient {
           .equals(other.getMedicalOrganizationName())) return false;
       if (!getOutpatientNo()
           .equals(other.getOutpatientNo())) return false;
+      if (!getHomeEmr()
+          .equals(other.getHomeEmr())) return false;
+      if (!getMaritalEmr()
+          .equals(other.getMaritalEmr())) return false;
+      if (java.lang.Double.doubleToLongBits(getTemperature())
+          != java.lang.Double.doubleToLongBits(
+              other.getTemperature())) return false;
+      if (getRespiration()
+          != other.getRespiration()) return false;
+      if (getHeartRate()
+          != other.getHeartRate()) return false;
+      if (getDbp()
+          != other.getDbp()) return false;
+      if (getSbp()
+          != other.getSbp()) return false;
+      if (java.lang.Double.doubleToLongBits(getFbg())
+          != java.lang.Double.doubleToLongBits(
+              other.getFbg())) return false;
+      if (java.lang.Double.doubleToLongBits(getHeight())
+          != java.lang.Double.doubleToLongBits(
+              other.getHeight())) return false;
+      if (java.lang.Double.doubleToLongBits(getWeight())
+          != java.lang.Double.doubleToLongBits(
+              other.getWeight())) return false;
+      if (java.lang.Double.doubleToLongBits(getBmi())
+          != java.lang.Double.doubleToLongBits(
+              other.getBmi())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5377,6 +5844,33 @@ public final class MedicalRecordOutpatient {
       hash = (53 * hash) + getMedicalOrganizationName().hashCode();
       hash = (37 * hash) + OUTPATIENTNO_FIELD_NUMBER;
       hash = (53 * hash) + getOutpatientNo().hashCode();
+      hash = (37 * hash) + HOMEEMR_FIELD_NUMBER;
+      hash = (53 * hash) + getHomeEmr().hashCode();
+      hash = (37 * hash) + MARITALEMR_FIELD_NUMBER;
+      hash = (53 * hash) + getMaritalEmr().hashCode();
+      hash = (37 * hash) + TEMPERATURE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getTemperature()));
+      hash = (37 * hash) + RESPIRATION_FIELD_NUMBER;
+      hash = (53 * hash) + getRespiration();
+      hash = (37 * hash) + HEARTRATE_FIELD_NUMBER;
+      hash = (53 * hash) + getHeartRate();
+      hash = (37 * hash) + DBP_FIELD_NUMBER;
+      hash = (53 * hash) + getDbp();
+      hash = (37 * hash) + SBP_FIELD_NUMBER;
+      hash = (53 * hash) + getSbp();
+      hash = (37 * hash) + FBG_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getFbg()));
+      hash = (37 * hash) + HEIGHT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getHeight()));
+      hash = (37 * hash) + WEIGHT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getWeight()));
+      hash = (37 * hash) + BMI_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getBmi()));
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5509,6 +6003,7 @@ public final class MedicalRecordOutpatient {
         super.clear();
         bitField0_ = 0;
         bitField1_ = 0;
+        bitField2_ = 0;
         id_ = 0L;
         outpatientNumber_ = "";
         medicalDepartmentName_ = "";
@@ -5564,6 +6059,17 @@ public final class MedicalRecordOutpatient {
         outpatientId_ = "";
         medicalOrganizationName_ = "";
         outpatientNo_ = "";
+        homeEmr_ = "";
+        maritalEmr_ = "";
+        temperature_ = 0D;
+        respiration_ = 0;
+        heartRate_ = 0;
+        dbp_ = 0;
+        sbp_ = 0;
+        fbg_ = 0D;
+        height_ = 0D;
+        weight_ = 0D;
+        bmi_ = 0D;
         return this;
       }
 
@@ -5592,6 +6098,7 @@ public final class MedicalRecordOutpatient {
         data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient result = new data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         if (bitField1_ != 0) { buildPartial1(result); }
+        if (bitField2_ != 0) { buildPartial2(result); }
         onBuilt();
         return result;
       }
@@ -5766,6 +6273,43 @@ public final class MedicalRecordOutpatient {
         }
         if (((from_bitField1_ & 0x00400000) != 0)) {
           result.outpatientNo_ = outpatientNo_;
+        }
+        if (((from_bitField1_ & 0x00800000) != 0)) {
+          result.homeEmr_ = homeEmr_;
+        }
+        if (((from_bitField1_ & 0x01000000) != 0)) {
+          result.maritalEmr_ = maritalEmr_;
+        }
+        if (((from_bitField1_ & 0x02000000) != 0)) {
+          result.temperature_ = temperature_;
+        }
+        if (((from_bitField1_ & 0x04000000) != 0)) {
+          result.respiration_ = respiration_;
+        }
+        if (((from_bitField1_ & 0x08000000) != 0)) {
+          result.heartRate_ = heartRate_;
+        }
+        if (((from_bitField1_ & 0x10000000) != 0)) {
+          result.dbp_ = dbp_;
+        }
+        if (((from_bitField1_ & 0x20000000) != 0)) {
+          result.sbp_ = sbp_;
+        }
+        if (((from_bitField1_ & 0x40000000) != 0)) {
+          result.fbg_ = fbg_;
+        }
+        if (((from_bitField1_ & 0x80000000) != 0)) {
+          result.height_ = height_;
+        }
+      }
+
+      private void buildPartial2(data.medical.MedicalRecordOutpatient.TMedicalRecordOutpatient result) {
+        int from_bitField2_ = bitField2_;
+        if (((from_bitField2_ & 0x00000001) != 0)) {
+          result.weight_ = weight_;
+        }
+        if (((from_bitField2_ & 0x00000002) != 0)) {
+          result.bmi_ = bmi_;
         }
       }
 
@@ -6080,6 +6624,43 @@ public final class MedicalRecordOutpatient {
           bitField1_ |= 0x00400000;
           onChanged();
         }
+        if (!other.getHomeEmr().isEmpty()) {
+          homeEmr_ = other.homeEmr_;
+          bitField1_ |= 0x00800000;
+          onChanged();
+        }
+        if (!other.getMaritalEmr().isEmpty()) {
+          maritalEmr_ = other.maritalEmr_;
+          bitField1_ |= 0x01000000;
+          onChanged();
+        }
+        if (other.getTemperature() != 0D) {
+          setTemperature(other.getTemperature());
+        }
+        if (other.getRespiration() != 0) {
+          setRespiration(other.getRespiration());
+        }
+        if (other.getHeartRate() != 0) {
+          setHeartRate(other.getHeartRate());
+        }
+        if (other.getDbp() != 0) {
+          setDbp(other.getDbp());
+        }
+        if (other.getSbp() != 0) {
+          setSbp(other.getSbp());
+        }
+        if (other.getFbg() != 0D) {
+          setFbg(other.getFbg());
+        }
+        if (other.getHeight() != 0D) {
+          setHeight(other.getHeight());
+        }
+        if (other.getWeight() != 0D) {
+          setWeight(other.getWeight());
+        }
+        if (other.getBmi() != 0D) {
+          setBmi(other.getBmi());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -6381,6 +6962,61 @@ public final class MedicalRecordOutpatient {
                 bitField1_ |= 0x00400000;
                 break;
               } // case 442
+              case 450: {
+                homeEmr_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00800000;
+                break;
+              } // case 450
+              case 458: {
+                maritalEmr_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x01000000;
+                break;
+              } // case 458
+              case 465: {
+                temperature_ = input.readDouble();
+                bitField1_ |= 0x02000000;
+                break;
+              } // case 465
+              case 472: {
+                respiration_ = input.readInt32();
+                bitField1_ |= 0x04000000;
+                break;
+              } // case 472
+              case 480: {
+                heartRate_ = input.readInt32();
+                bitField1_ |= 0x08000000;
+                break;
+              } // case 480
+              case 488: {
+                dbp_ = input.readInt32();
+                bitField1_ |= 0x10000000;
+                break;
+              } // case 488
+              case 496: {
+                sbp_ = input.readInt32();
+                bitField1_ |= 0x20000000;
+                break;
+              } // case 496
+              case 505: {
+                fbg_ = input.readDouble();
+                bitField1_ |= 0x40000000;
+                break;
+              } // case 505
+              case 513: {
+                height_ = input.readDouble();
+                bitField1_ |= 0x80000000;
+                break;
+              } // case 513
+              case 521: {
+                weight_ = input.readDouble();
+                bitField2_ |= 0x00000001;
+                break;
+              } // case 521
+              case 529: {
+                bmi_ = input.readDouble();
+                bitField2_ |= 0x00000002;
+                break;
+              } // case 529
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6398,6 +7034,7 @@ public final class MedicalRecordOutpatient {
       }
       private int bitField0_;
       private int bitField1_;
+      private int bitField2_;
 
       private long id_ ;
       /**
@@ -11266,6 +11903,591 @@ public final class MedicalRecordOutpatient {
         onChanged();
         return this;
       }
+
+      private java.lang.Object homeEmr_ = "";
+      /**
+       * <pre>
+       *********素问业务字段**********
+       *家族史
+       * </pre>
+       *
+       * <code>string homeEmr = 56;</code>
+       * @return The homeEmr.
+       */
+      public java.lang.String getHomeEmr() {
+        java.lang.Object ref = homeEmr_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          homeEmr_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *********素问业务字段**********
+       *家族史
+       * </pre>
+       *
+       * <code>string homeEmr = 56;</code>
+       * @return The bytes for homeEmr.
+       */
+      public com.google.protobuf.ByteString
+          getHomeEmrBytes() {
+        java.lang.Object ref = homeEmr_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          homeEmr_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *********素问业务字段**********
+       *家族史
+       * </pre>
+       *
+       * <code>string homeEmr = 56;</code>
+       * @param value The homeEmr to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHomeEmr(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        homeEmr_ = value;
+        bitField1_ |= 0x00800000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *********素问业务字段**********
+       *家族史
+       * </pre>
+       *
+       * <code>string homeEmr = 56;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHomeEmr() {
+        homeEmr_ = getDefaultInstance().getHomeEmr();
+        bitField1_ = (bitField1_ & ~0x00800000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *********素问业务字段**********
+       *家族史
+       * </pre>
+       *
+       * <code>string homeEmr = 56;</code>
+       * @param value The bytes for homeEmr to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHomeEmrBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        homeEmr_ = value;
+        bitField1_ |= 0x00800000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object maritalEmr_ = "";
+      /**
+       * <pre>
+       *婚育史
+       * </pre>
+       *
+       * <code>string maritalEmr = 57;</code>
+       * @return The maritalEmr.
+       */
+      public java.lang.String getMaritalEmr() {
+        java.lang.Object ref = maritalEmr_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          maritalEmr_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *婚育史
+       * </pre>
+       *
+       * <code>string maritalEmr = 57;</code>
+       * @return The bytes for maritalEmr.
+       */
+      public com.google.protobuf.ByteString
+          getMaritalEmrBytes() {
+        java.lang.Object ref = maritalEmr_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          maritalEmr_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *婚育史
+       * </pre>
+       *
+       * <code>string maritalEmr = 57;</code>
+       * @param value The maritalEmr to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMaritalEmr(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        maritalEmr_ = value;
+        bitField1_ |= 0x01000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *婚育史
+       * </pre>
+       *
+       * <code>string maritalEmr = 57;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMaritalEmr() {
+        maritalEmr_ = getDefaultInstance().getMaritalEmr();
+        bitField1_ = (bitField1_ & ~0x01000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *婚育史
+       * </pre>
+       *
+       * <code>string maritalEmr = 57;</code>
+       * @param value The bytes for maritalEmr to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMaritalEmrBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        maritalEmr_ = value;
+        bitField1_ |= 0x01000000;
+        onChanged();
+        return this;
+      }
+
+      private double temperature_ ;
+      /**
+       * <pre>
+       *体温
+       * </pre>
+       *
+       * <code>double temperature = 58;</code>
+       * @return The temperature.
+       */
+      @java.lang.Override
+      public double getTemperature() {
+        return temperature_;
+      }
+      /**
+       * <pre>
+       *体温
+       * </pre>
+       *
+       * <code>double temperature = 58;</code>
+       * @param value The temperature to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTemperature(double value) {
+
+        temperature_ = value;
+        bitField1_ |= 0x02000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *体温
+       * </pre>
+       *
+       * <code>double temperature = 58;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTemperature() {
+        bitField1_ = (bitField1_ & ~0x02000000);
+        temperature_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private int respiration_ ;
+      /**
+       * <pre>
+       *呼吸
+       * </pre>
+       *
+       * <code>int32 respiration = 59;</code>
+       * @return The respiration.
+       */
+      @java.lang.Override
+      public int getRespiration() {
+        return respiration_;
+      }
+      /**
+       * <pre>
+       *呼吸
+       * </pre>
+       *
+       * <code>int32 respiration = 59;</code>
+       * @param value The respiration to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRespiration(int value) {
+
+        respiration_ = value;
+        bitField1_ |= 0x04000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *呼吸
+       * </pre>
+       *
+       * <code>int32 respiration = 59;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRespiration() {
+        bitField1_ = (bitField1_ & ~0x04000000);
+        respiration_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int heartRate_ ;
+      /**
+       * <pre>
+       *心率
+       * </pre>
+       *
+       * <code>int32 heartRate = 60;</code>
+       * @return The heartRate.
+       */
+      @java.lang.Override
+      public int getHeartRate() {
+        return heartRate_;
+      }
+      /**
+       * <pre>
+       *心率
+       * </pre>
+       *
+       * <code>int32 heartRate = 60;</code>
+       * @param value The heartRate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHeartRate(int value) {
+
+        heartRate_ = value;
+        bitField1_ |= 0x08000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *心率
+       * </pre>
+       *
+       * <code>int32 heartRate = 60;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHeartRate() {
+        bitField1_ = (bitField1_ & ~0x08000000);
+        heartRate_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int dbp_ ;
+      /**
+       * <pre>
+       *舒张压
+       * </pre>
+       *
+       * <code>int32 dbp = 61;</code>
+       * @return The dbp.
+       */
+      @java.lang.Override
+      public int getDbp() {
+        return dbp_;
+      }
+      /**
+       * <pre>
+       *舒张压
+       * </pre>
+       *
+       * <code>int32 dbp = 61;</code>
+       * @param value The dbp to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDbp(int value) {
+
+        dbp_ = value;
+        bitField1_ |= 0x10000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *舒张压
+       * </pre>
+       *
+       * <code>int32 dbp = 61;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDbp() {
+        bitField1_ = (bitField1_ & ~0x10000000);
+        dbp_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int sbp_ ;
+      /**
+       * <pre>
+       *收缩压
+       * </pre>
+       *
+       * <code>int32 sbp = 62;</code>
+       * @return The sbp.
+       */
+      @java.lang.Override
+      public int getSbp() {
+        return sbp_;
+      }
+      /**
+       * <pre>
+       *收缩压
+       * </pre>
+       *
+       * <code>int32 sbp = 62;</code>
+       * @param value The sbp to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSbp(int value) {
+
+        sbp_ = value;
+        bitField1_ |= 0x20000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *收缩压
+       * </pre>
+       *
+       * <code>int32 sbp = 62;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSbp() {
+        bitField1_ = (bitField1_ & ~0x20000000);
+        sbp_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private double fbg_ ;
+      /**
+       * <pre>
+       *空腹血糖
+       * </pre>
+       *
+       * <code>double fbg = 63;</code>
+       * @return The fbg.
+       */
+      @java.lang.Override
+      public double getFbg() {
+        return fbg_;
+      }
+      /**
+       * <pre>
+       *空腹血糖
+       * </pre>
+       *
+       * <code>double fbg = 63;</code>
+       * @param value The fbg to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFbg(double value) {
+
+        fbg_ = value;
+        bitField1_ |= 0x40000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *空腹血糖
+       * </pre>
+       *
+       * <code>double fbg = 63;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFbg() {
+        bitField1_ = (bitField1_ & ~0x40000000);
+        fbg_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private double height_ ;
+      /**
+       * <pre>
+       *身高
+       * </pre>
+       *
+       * <code>double height = 64;</code>
+       * @return The height.
+       */
+      @java.lang.Override
+      public double getHeight() {
+        return height_;
+      }
+      /**
+       * <pre>
+       *身高
+       * </pre>
+       *
+       * <code>double height = 64;</code>
+       * @param value The height to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHeight(double value) {
+
+        height_ = value;
+        bitField1_ |= 0x80000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *身高
+       * </pre>
+       *
+       * <code>double height = 64;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHeight() {
+        bitField1_ = (bitField1_ & ~0x80000000);
+        height_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private double weight_ ;
+      /**
+       * <pre>
+       *体重
+       * </pre>
+       *
+       * <code>double weight = 65;</code>
+       * @return The weight.
+       */
+      @java.lang.Override
+      public double getWeight() {
+        return weight_;
+      }
+      /**
+       * <pre>
+       *体重
+       * </pre>
+       *
+       * <code>double weight = 65;</code>
+       * @param value The weight to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWeight(double value) {
+
+        weight_ = value;
+        bitField2_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *体重
+       * </pre>
+       *
+       * <code>double weight = 65;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWeight() {
+        bitField2_ = (bitField2_ & ~0x00000001);
+        weight_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private double bmi_ ;
+      /**
+       * <pre>
+       *BMI
+       * </pre>
+       *
+       * <code>double bmi = 66;</code>
+       * @return The bmi.
+       */
+      @java.lang.Override
+      public double getBmi() {
+        return bmi_;
+      }
+      /**
+       * <pre>
+       *BMI
+       * </pre>
+       *
+       * <code>double bmi = 66;</code>
+       * @param value The bmi to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBmi(double value) {
+
+        bmi_ = value;
+        bitField2_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *BMI
+       * </pre>
+       *
+       * <code>double bmi = 66;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBmi() {
+        bitField2_ = (bitField2_ & ~0x00000002);
+        bmi_ = 0D;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -12968,6 +14190,138 @@ public final class MedicalRecordOutpatient {
      */
     com.google.protobuf.ByteString
         getOutpatientNoBytes();
+
+    /**
+     * <pre>
+     *********素问业务字段**********
+     *家族史
+     * </pre>
+     *
+     * <code>string homeEmr = 53;</code>
+     * @return The homeEmr.
+     */
+    java.lang.String getHomeEmr();
+    /**
+     * <pre>
+     *********素问业务字段**********
+     *家族史
+     * </pre>
+     *
+     * <code>string homeEmr = 53;</code>
+     * @return The bytes for homeEmr.
+     */
+    com.google.protobuf.ByteString
+        getHomeEmrBytes();
+
+    /**
+     * <pre>
+     *婚育史
+     * </pre>
+     *
+     * <code>string maritalEmr = 54;</code>
+     * @return The maritalEmr.
+     */
+    java.lang.String getMaritalEmr();
+    /**
+     * <pre>
+     *婚育史
+     * </pre>
+     *
+     * <code>string maritalEmr = 54;</code>
+     * @return The bytes for maritalEmr.
+     */
+    com.google.protobuf.ByteString
+        getMaritalEmrBytes();
+
+    /**
+     * <pre>
+     *体温
+     * </pre>
+     *
+     * <code>double temperature = 55;</code>
+     * @return The temperature.
+     */
+    double getTemperature();
+
+    /**
+     * <pre>
+     *呼吸
+     * </pre>
+     *
+     * <code>int32 respiration = 56;</code>
+     * @return The respiration.
+     */
+    int getRespiration();
+
+    /**
+     * <pre>
+     *心率
+     * </pre>
+     *
+     * <code>int32 heartRate = 57;</code>
+     * @return The heartRate.
+     */
+    int getHeartRate();
+
+    /**
+     * <pre>
+     *舒张压
+     * </pre>
+     *
+     * <code>int32 dbp = 58;</code>
+     * @return The dbp.
+     */
+    int getDbp();
+
+    /**
+     * <pre>
+     *收缩压
+     * </pre>
+     *
+     * <code>int32 sbp = 59;</code>
+     * @return The sbp.
+     */
+    int getSbp();
+
+    /**
+     * <pre>
+     *空腹血糖
+     * </pre>
+     *
+     * <code>double fbg = 60;</code>
+     * @return The fbg.
+     */
+    double getFbg();
+
+    /**
+     * <pre>
+     *身高
+     * </pre>
+     *
+     * <code>double height = 61;</code>
+     * @return The height.
+     */
+    double getHeight();
+
+    /**
+     * <pre>
+     *体重
+     * </pre>
+     *
+     * <code>double weight = 62;</code>
+     * @return The weight.
+     */
+    double getWeight();
+
+    /**
+     * <pre>
+     *BMI
+     * </pre>
+     *
+     * <code>double bmi = 63;</code>
+     * @return The bmi.
+     */
+    double getBmi();
   }
   /**
    * Protobuf type {@code data.medical.CreateTMedicalRecordOutpatientRequest}
@@ -13031,6 +14385,8 @@ public final class MedicalRecordOutpatient {
       outpatientId_ = "";
       medicalOrganizationName_ = "";
       outpatientNo_ = "";
+      homeEmr_ = "";
+      maritalEmr_ = "";
     }
 
     @java.lang.Override
@@ -15401,6 +16757,237 @@ public final class MedicalRecordOutpatient {
       }
     }
 
+    public static final int HOMEEMR_FIELD_NUMBER = 53;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object homeEmr_ = "";
+    /**
+     * <pre>
+     *********素问业务字段**********
+     *家族史
+     * </pre>
+     *
+     * <code>string homeEmr = 53;</code>
+     * @return The homeEmr.
+     */
+    @java.lang.Override
+    public java.lang.String getHomeEmr() {
+      java.lang.Object ref = homeEmr_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        homeEmr_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *********素问业务字段**********
+     *家族史
+     * </pre>
+     *
+     * <code>string homeEmr = 53;</code>
+     * @return The bytes for homeEmr.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getHomeEmrBytes() {
+      java.lang.Object ref = homeEmr_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        homeEmr_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MARITALEMR_FIELD_NUMBER = 54;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object maritalEmr_ = "";
+    /**
+     * <pre>
+     *婚育史
+     * </pre>
+     *
+     * <code>string maritalEmr = 54;</code>
+     * @return The maritalEmr.
+     */
+    @java.lang.Override
+    public java.lang.String getMaritalEmr() {
+      java.lang.Object ref = maritalEmr_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        maritalEmr_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *婚育史
+     * </pre>
+     *
+     * <code>string maritalEmr = 54;</code>
+     * @return The bytes for maritalEmr.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMaritalEmrBytes() {
+      java.lang.Object ref = maritalEmr_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        maritalEmr_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TEMPERATURE_FIELD_NUMBER = 55;
+    private double temperature_ = 0D;
+    /**
+     * <pre>
+     *体温
+     * </pre>
+     *
+     * <code>double temperature = 55;</code>
+     * @return The temperature.
+     */
+    @java.lang.Override
+    public double getTemperature() {
+      return temperature_;
+    }
+
+    public static final int RESPIRATION_FIELD_NUMBER = 56;
+    private int respiration_ = 0;
+    /**
+     * <pre>
+     *呼吸
+     * </pre>
+     *
+     * <code>int32 respiration = 56;</code>
+     * @return The respiration.
+     */
+    @java.lang.Override
+    public int getRespiration() {
+      return respiration_;
+    }
+
+    public static final int HEARTRATE_FIELD_NUMBER = 57;
+    private int heartRate_ = 0;
+    /**
+     * <pre>
+     *心率
+     * </pre>
+     *
+     * <code>int32 heartRate = 57;</code>
+     * @return The heartRate.
+     */
+    @java.lang.Override
+    public int getHeartRate() {
+      return heartRate_;
+    }
+
+    public static final int DBP_FIELD_NUMBER = 58;
+    private int dbp_ = 0;
+    /**
+     * <pre>
+     *舒张压
+     * </pre>
+     *
+     * <code>int32 dbp = 58;</code>
+     * @return The dbp.
+     */
+    @java.lang.Override
+    public int getDbp() {
+      return dbp_;
+    }
+
+    public static final int SBP_FIELD_NUMBER = 59;
+    private int sbp_ = 0;
+    /**
+     * <pre>
+     *收缩压
+     * </pre>
+     *
+     * <code>int32 sbp = 59;</code>
+     * @return The sbp.
+     */
+    @java.lang.Override
+    public int getSbp() {
+      return sbp_;
+    }
+
+    public static final int FBG_FIELD_NUMBER = 60;
+    private double fbg_ = 0D;
+    /**
+     * <pre>
+     *空腹血糖
+     * </pre>
+     *
+     * <code>double fbg = 60;</code>
+     * @return The fbg.
+     */
+    @java.lang.Override
+    public double getFbg() {
+      return fbg_;
+    }
+
+    public static final int HEIGHT_FIELD_NUMBER = 61;
+    private double height_ = 0D;
+    /**
+     * <pre>
+     *身高
+     * </pre>
+     *
+     * <code>double height = 61;</code>
+     * @return The height.
+     */
+    @java.lang.Override
+    public double getHeight() {
+      return height_;
+    }
+
+    public static final int WEIGHT_FIELD_NUMBER = 62;
+    private double weight_ = 0D;
+    /**
+     * <pre>
+     *体重
+     * </pre>
+     *
+     * <code>double weight = 62;</code>
+     * @return The weight.
+     */
+    @java.lang.Override
+    public double getWeight() {
+      return weight_;
+    }
+
+    public static final int BMI_FIELD_NUMBER = 63;
+    private double bmi_ = 0D;
+    /**
+     * <pre>
+     *BMI
+     * </pre>
+     *
+     * <code>double bmi = 63;</code>
+     * @return The bmi.
+     */
+    @java.lang.Override
+    public double getBmi() {
+      return bmi_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -15571,6 +17158,39 @@ public final class MedicalRecordOutpatient {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 52, outpatientNo_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(homeEmr_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 53, homeEmr_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(maritalEmr_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 54, maritalEmr_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(temperature_) != 0) {
+        output.writeDouble(55, temperature_);
+      }
+      if (respiration_ != 0) {
+        output.writeInt32(56, respiration_);
+      }
+      if (heartRate_ != 0) {
+        output.writeInt32(57, heartRate_);
+      }
+      if (dbp_ != 0) {
+        output.writeInt32(58, dbp_);
+      }
+      if (sbp_ != 0) {
+        output.writeInt32(59, sbp_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(fbg_) != 0) {
+        output.writeDouble(60, fbg_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(height_) != 0) {
+        output.writeDouble(61, height_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(weight_) != 0) {
+        output.writeDouble(62, weight_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(bmi_) != 0) {
+        output.writeDouble(63, bmi_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -15739,6 +17359,48 @@ public final class MedicalRecordOutpatient {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(52, outpatientNo_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(homeEmr_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(53, homeEmr_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(maritalEmr_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(54, maritalEmr_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(temperature_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(55, temperature_);
+      }
+      if (respiration_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(56, respiration_);
+      }
+      if (heartRate_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(57, heartRate_);
+      }
+      if (dbp_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(58, dbp_);
+      }
+      if (sbp_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(59, sbp_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(fbg_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(60, fbg_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(height_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(61, height_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(weight_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(62, weight_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(bmi_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(63, bmi_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -15858,6 +17520,33 @@ public final class MedicalRecordOutpatient {
           .equals(other.getMedicalOrganizationName())) return false;
       if (!getOutpatientNo()
           .equals(other.getOutpatientNo())) return false;
+      if (!getHomeEmr()
+          .equals(other.getHomeEmr())) return false;
+      if (!getMaritalEmr()
+          .equals(other.getMaritalEmr())) return false;
+      if (java.lang.Double.doubleToLongBits(getTemperature())
+          != java.lang.Double.doubleToLongBits(
+              other.getTemperature())) return false;
+      if (getRespiration()
+          != other.getRespiration()) return false;
+      if (getHeartRate()
+          != other.getHeartRate()) return false;
+      if (getDbp()
+          != other.getDbp()) return false;
+      if (getSbp()
+          != other.getSbp()) return false;
+      if (java.lang.Double.doubleToLongBits(getFbg())
+          != java.lang.Double.doubleToLongBits(
+              other.getFbg())) return false;
+      if (java.lang.Double.doubleToLongBits(getHeight())
+          != java.lang.Double.doubleToLongBits(
+              other.getHeight())) return false;
+      if (java.lang.Double.doubleToLongBits(getWeight())
+          != java.lang.Double.doubleToLongBits(
+              other.getWeight())) return false;
+      if (java.lang.Double.doubleToLongBits(getBmi())
+          != java.lang.Double.doubleToLongBits(
+              other.getBmi())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -15973,6 +17662,33 @@ public final class MedicalRecordOutpatient {
       hash = (53 * hash) + getMedicalOrganizationName().hashCode();
       hash = (37 * hash) + OUTPATIENTNO_FIELD_NUMBER;
       hash = (53 * hash) + getOutpatientNo().hashCode();
+      hash = (37 * hash) + HOMEEMR_FIELD_NUMBER;
+      hash = (53 * hash) + getHomeEmr().hashCode();
+      hash = (37 * hash) + MARITALEMR_FIELD_NUMBER;
+      hash = (53 * hash) + getMaritalEmr().hashCode();
+      hash = (37 * hash) + TEMPERATURE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getTemperature()));
+      hash = (37 * hash) + RESPIRATION_FIELD_NUMBER;
+      hash = (53 * hash) + getRespiration();
+      hash = (37 * hash) + HEARTRATE_FIELD_NUMBER;
+      hash = (53 * hash) + getHeartRate();
+      hash = (37 * hash) + DBP_FIELD_NUMBER;
+      hash = (53 * hash) + getDbp();
+      hash = (37 * hash) + SBP_FIELD_NUMBER;
+      hash = (53 * hash) + getSbp();
+      hash = (37 * hash) + FBG_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getFbg()));
+      hash = (37 * hash) + HEIGHT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getHeight()));
+      hash = (37 * hash) + WEIGHT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getWeight()));
+      hash = (37 * hash) + BMI_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getBmi()));
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -16157,6 +17873,17 @@ public final class MedicalRecordOutpatient {
         outpatientId_ = "";
         medicalOrganizationName_ = "";
         outpatientNo_ = "";
+        homeEmr_ = "";
+        maritalEmr_ = "";
+        temperature_ = 0D;
+        respiration_ = 0;
+        heartRate_ = 0;
+        dbp_ = 0;
+        sbp_ = 0;
+        fbg_ = 0D;
+        height_ = 0D;
+        weight_ = 0D;
+        bmi_ = 0D;
         return this;
       }
 
@@ -16350,6 +18077,39 @@ public final class MedicalRecordOutpatient {
         }
         if (((from_bitField1_ & 0x00080000) != 0)) {
           result.outpatientNo_ = outpatientNo_;
+        }
+        if (((from_bitField1_ & 0x00100000) != 0)) {
+          result.homeEmr_ = homeEmr_;
+        }
+        if (((from_bitField1_ & 0x00200000) != 0)) {
+          result.maritalEmr_ = maritalEmr_;
+        }
+        if (((from_bitField1_ & 0x00400000) != 0)) {
+          result.temperature_ = temperature_;
+        }
+        if (((from_bitField1_ & 0x00800000) != 0)) {
+          result.respiration_ = respiration_;
+        }
+        if (((from_bitField1_ & 0x01000000) != 0)) {
+          result.heartRate_ = heartRate_;
+        }
+        if (((from_bitField1_ & 0x02000000) != 0)) {
+          result.dbp_ = dbp_;
+        }
+        if (((from_bitField1_ & 0x04000000) != 0)) {
+          result.sbp_ = sbp_;
+        }
+        if (((from_bitField1_ & 0x08000000) != 0)) {
+          result.fbg_ = fbg_;
+        }
+        if (((from_bitField1_ & 0x10000000) != 0)) {
+          result.height_ = height_;
+        }
+        if (((from_bitField1_ & 0x20000000) != 0)) {
+          result.weight_ = weight_;
+        }
+        if (((from_bitField1_ & 0x40000000) != 0)) {
+          result.bmi_ = bmi_;
         }
       }
 
@@ -16651,6 +18411,43 @@ public final class MedicalRecordOutpatient {
           bitField1_ |= 0x00080000;
           onChanged();
         }
+        if (!other.getHomeEmr().isEmpty()) {
+          homeEmr_ = other.homeEmr_;
+          bitField1_ |= 0x00100000;
+          onChanged();
+        }
+        if (!other.getMaritalEmr().isEmpty()) {
+          maritalEmr_ = other.maritalEmr_;
+          bitField1_ |= 0x00200000;
+          onChanged();
+        }
+        if (other.getTemperature() != 0D) {
+          setTemperature(other.getTemperature());
+        }
+        if (other.getRespiration() != 0) {
+          setRespiration(other.getRespiration());
+        }
+        if (other.getHeartRate() != 0) {
+          setHeartRate(other.getHeartRate());
+        }
+        if (other.getDbp() != 0) {
+          setDbp(other.getDbp());
+        }
+        if (other.getSbp() != 0) {
+          setSbp(other.getSbp());
+        }
+        if (other.getFbg() != 0D) {
+          setFbg(other.getFbg());
+        }
+        if (other.getHeight() != 0D) {
+          setHeight(other.getHeight());
+        }
+        if (other.getWeight() != 0D) {
+          setWeight(other.getWeight());
+        }
+        if (other.getBmi() != 0D) {
+          setBmi(other.getBmi());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -16937,6 +18734,61 @@ public final class MedicalRecordOutpatient {
                 bitField1_ |= 0x00080000;
                 break;
               } // case 418
+              case 426: {
+                homeEmr_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00100000;
+                break;
+              } // case 426
+              case 434: {
+                maritalEmr_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00200000;
+                break;
+              } // case 434
+              case 441: {
+                temperature_ = input.readDouble();
+                bitField1_ |= 0x00400000;
+                break;
+              } // case 441
+              case 448: {
+                respiration_ = input.readInt32();
+                bitField1_ |= 0x00800000;
+                break;
+              } // case 448
+              case 456: {
+                heartRate_ = input.readInt32();
+                bitField1_ |= 0x01000000;
+                break;
+              } // case 456
+              case 464: {
+                dbp_ = input.readInt32();
+                bitField1_ |= 0x02000000;
+                break;
+              } // case 464
+              case 472: {
+                sbp_ = input.readInt32();
+                bitField1_ |= 0x04000000;
+                break;
+              } // case 472
+              case 481: {
+                fbg_ = input.readDouble();
+                bitField1_ |= 0x08000000;
+                break;
+              } // case 481
+              case 489: {
+                height_ = input.readDouble();
+                bitField1_ |= 0x10000000;
+                break;
+              } // case 489
+              case 497: {
+                weight_ = input.readDouble();
+                bitField1_ |= 0x20000000;
+                break;
+              } // case 497
+              case 505: {
+                bmi_ = input.readDouble();
+                bitField1_ |= 0x40000000;
+                break;
+              } // case 505
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -21594,6 +23446,591 @@ public final class MedicalRecordOutpatient {
         onChanged();
         return this;
       }
+
+      private java.lang.Object homeEmr_ = "";
+      /**
+       * <pre>
+       *********素问业务字段**********
+       *家族史
+       * </pre>
+       *
+       * <code>string homeEmr = 53;</code>
+       * @return The homeEmr.
+       */
+      public java.lang.String getHomeEmr() {
+        java.lang.Object ref = homeEmr_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          homeEmr_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *********素问业务字段**********
+       *家族史
+       * </pre>
+       *
+       * <code>string homeEmr = 53;</code>
+       * @return The bytes for homeEmr.
+       */
+      public com.google.protobuf.ByteString
+          getHomeEmrBytes() {
+        java.lang.Object ref = homeEmr_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          homeEmr_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *********素问业务字段**********
+       *家族史
+       * </pre>
+       *
+       * <code>string homeEmr = 53;</code>
+       * @param value The homeEmr to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHomeEmr(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        homeEmr_ = value;
+        bitField1_ |= 0x00100000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *********素问业务字段**********
+       *家族史
+       * </pre>
+       *
+       * <code>string homeEmr = 53;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHomeEmr() {
+        homeEmr_ = getDefaultInstance().getHomeEmr();
+        bitField1_ = (bitField1_ & ~0x00100000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *********素问业务字段**********
+       *家族史
+       * </pre>
+       *
+       * <code>string homeEmr = 53;</code>
+       * @param value The bytes for homeEmr to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHomeEmrBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        homeEmr_ = value;
+        bitField1_ |= 0x00100000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object maritalEmr_ = "";
+      /**
+       * <pre>
+       *婚育史
+       * </pre>
+       *
+       * <code>string maritalEmr = 54;</code>
+       * @return The maritalEmr.
+       */
+      public java.lang.String getMaritalEmr() {
+        java.lang.Object ref = maritalEmr_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          maritalEmr_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *婚育史
+       * </pre>
+       *
+       * <code>string maritalEmr = 54;</code>
+       * @return The bytes for maritalEmr.
+       */
+      public com.google.protobuf.ByteString
+          getMaritalEmrBytes() {
+        java.lang.Object ref = maritalEmr_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          maritalEmr_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *婚育史
+       * </pre>
+       *
+       * <code>string maritalEmr = 54;</code>
+       * @param value The maritalEmr to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMaritalEmr(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        maritalEmr_ = value;
+        bitField1_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *婚育史
+       * </pre>
+       *
+       * <code>string maritalEmr = 54;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMaritalEmr() {
+        maritalEmr_ = getDefaultInstance().getMaritalEmr();
+        bitField1_ = (bitField1_ & ~0x00200000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *婚育史
+       * </pre>
+       *
+       * <code>string maritalEmr = 54;</code>
+       * @param value The bytes for maritalEmr to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMaritalEmrBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        maritalEmr_ = value;
+        bitField1_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+
+      private double temperature_ ;
+      /**
+       * <pre>
+       *体温
+       * </pre>
+       *
+       * <code>double temperature = 55;</code>
+       * @return The temperature.
+       */
+      @java.lang.Override
+      public double getTemperature() {
+        return temperature_;
+      }
+      /**
+       * <pre>
+       *体温
+       * </pre>
+       *
+       * <code>double temperature = 55;</code>
+       * @param value The temperature to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTemperature(double value) {
+
+        temperature_ = value;
+        bitField1_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *体温
+       * </pre>
+       *
+       * <code>double temperature = 55;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTemperature() {
+        bitField1_ = (bitField1_ & ~0x00400000);
+        temperature_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private int respiration_ ;
+      /**
+       * <pre>
+       *呼吸
+       * </pre>
+       *
+       * <code>int32 respiration = 56;</code>
+       * @return The respiration.
+       */
+      @java.lang.Override
+      public int getRespiration() {
+        return respiration_;
+      }
+      /**
+       * <pre>
+       *呼吸
+       * </pre>
+       *
+       * <code>int32 respiration = 56;</code>
+       * @param value The respiration to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRespiration(int value) {
+
+        respiration_ = value;
+        bitField1_ |= 0x00800000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *呼吸
+       * </pre>
+       *
+       * <code>int32 respiration = 56;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRespiration() {
+        bitField1_ = (bitField1_ & ~0x00800000);
+        respiration_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int heartRate_ ;
+      /**
+       * <pre>
+       *心率
+       * </pre>
+       *
+       * <code>int32 heartRate = 57;</code>
+       * @return The heartRate.
+       */
+      @java.lang.Override
+      public int getHeartRate() {
+        return heartRate_;
+      }
+      /**
+       * <pre>
+       *心率
+       * </pre>
+       *
+       * <code>int32 heartRate = 57;</code>
+       * @param value The heartRate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHeartRate(int value) {
+
+        heartRate_ = value;
+        bitField1_ |= 0x01000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *心率
+       * </pre>
+       *
+       * <code>int32 heartRate = 57;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHeartRate() {
+        bitField1_ = (bitField1_ & ~0x01000000);
+        heartRate_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int dbp_ ;
+      /**
+       * <pre>
+       *舒张压
+       * </pre>
+       *
+       * <code>int32 dbp = 58;</code>
+       * @return The dbp.
+       */
+      @java.lang.Override
+      public int getDbp() {
+        return dbp_;
+      }
+      /**
+       * <pre>
+       *舒张压
+       * </pre>
+       *
+       * <code>int32 dbp = 58;</code>
+       * @param value The dbp to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDbp(int value) {
+
+        dbp_ = value;
+        bitField1_ |= 0x02000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *舒张压
+       * </pre>
+       *
+       * <code>int32 dbp = 58;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDbp() {
+        bitField1_ = (bitField1_ & ~0x02000000);
+        dbp_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int sbp_ ;
+      /**
+       * <pre>
+       *收缩压
+       * </pre>
+       *
+       * <code>int32 sbp = 59;</code>
+       * @return The sbp.
+       */
+      @java.lang.Override
+      public int getSbp() {
+        return sbp_;
+      }
+      /**
+       * <pre>
+       *收缩压
+       * </pre>
+       *
+       * <code>int32 sbp = 59;</code>
+       * @param value The sbp to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSbp(int value) {
+
+        sbp_ = value;
+        bitField1_ |= 0x04000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *收缩压
+       * </pre>
+       *
+       * <code>int32 sbp = 59;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSbp() {
+        bitField1_ = (bitField1_ & ~0x04000000);
+        sbp_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private double fbg_ ;
+      /**
+       * <pre>
+       *空腹血糖
+       * </pre>
+       *
+       * <code>double fbg = 60;</code>
+       * @return The fbg.
+       */
+      @java.lang.Override
+      public double getFbg() {
+        return fbg_;
+      }
+      /**
+       * <pre>
+       *空腹血糖
+       * </pre>
+       *
+       * <code>double fbg = 60;</code>
+       * @param value The fbg to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFbg(double value) {
+
+        fbg_ = value;
+        bitField1_ |= 0x08000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *空腹血糖
+       * </pre>
+       *
+       * <code>double fbg = 60;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFbg() {
+        bitField1_ = (bitField1_ & ~0x08000000);
+        fbg_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private double height_ ;
+      /**
+       * <pre>
+       *身高
+       * </pre>
+       *
+       * <code>double height = 61;</code>
+       * @return The height.
+       */
+      @java.lang.Override
+      public double getHeight() {
+        return height_;
+      }
+      /**
+       * <pre>
+       *身高
+       * </pre>
+       *
+       * <code>double height = 61;</code>
+       * @param value The height to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHeight(double value) {
+
+        height_ = value;
+        bitField1_ |= 0x10000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *身高
+       * </pre>
+       *
+       * <code>double height = 61;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHeight() {
+        bitField1_ = (bitField1_ & ~0x10000000);
+        height_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private double weight_ ;
+      /**
+       * <pre>
+       *体重
+       * </pre>
+       *
+       * <code>double weight = 62;</code>
+       * @return The weight.
+       */
+      @java.lang.Override
+      public double getWeight() {
+        return weight_;
+      }
+      /**
+       * <pre>
+       *体重
+       * </pre>
+       *
+       * <code>double weight = 62;</code>
+       * @param value The weight to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWeight(double value) {
+
+        weight_ = value;
+        bitField1_ |= 0x20000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *体重
+       * </pre>
+       *
+       * <code>double weight = 62;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWeight() {
+        bitField1_ = (bitField1_ & ~0x20000000);
+        weight_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private double bmi_ ;
+      /**
+       * <pre>
+       *BMI
+       * </pre>
+       *
+       * <code>double bmi = 63;</code>
+       * @return The bmi.
+       */
+      @java.lang.Override
+      public double getBmi() {
+        return bmi_;
+      }
+      /**
+       * <pre>
+       *BMI
+       * </pre>
+       *
+       * <code>double bmi = 63;</code>
+       * @param value The bmi to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBmi(double value) {
+
+        bmi_ = value;
+        bitField1_ |= 0x40000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *BMI
+       * </pre>
+       *
+       * <code>double bmi = 63;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBmi() {
+        bitField1_ = (bitField1_ & ~0x40000000);
+        bmi_ = 0D;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -23177,6 +25614,138 @@ public final class MedicalRecordOutpatient {
      */
     com.google.protobuf.ByteString
         getOutpatientNoBytes();
+
+    /**
+     * <pre>
+     *********素问业务字段**********
+     *家族史
+     * </pre>
+     *
+     * <code>string homeEmr = 54;</code>
+     * @return The homeEmr.
+     */
+    java.lang.String getHomeEmr();
+    /**
+     * <pre>
+     *********素问业务字段**********
+     *家族史
+     * </pre>
+     *
+     * <code>string homeEmr = 54;</code>
+     * @return The bytes for homeEmr.
+     */
+    com.google.protobuf.ByteString
+        getHomeEmrBytes();
+
+    /**
+     * <pre>
+     *婚育史
+     * </pre>
+     *
+     * <code>string maritalEmr = 55;</code>
+     * @return The maritalEmr.
+     */
+    java.lang.String getMaritalEmr();
+    /**
+     * <pre>
+     *婚育史
+     * </pre>
+     *
+     * <code>string maritalEmr = 55;</code>
+     * @return The bytes for maritalEmr.
+     */
+    com.google.protobuf.ByteString
+        getMaritalEmrBytes();
+
+    /**
+     * <pre>
+     *体温
+     * </pre>
+     *
+     * <code>double temperature = 56;</code>
+     * @return The temperature.
+     */
+    double getTemperature();
+
+    /**
+     * <pre>
+     *呼吸
+     * </pre>
+     *
+     * <code>int32 respiration = 57;</code>
+     * @return The respiration.
+     */
+    int getRespiration();
+
+    /**
+     * <pre>
+     *心率
+     * </pre>
+     *
+     * <code>int32 heartRate = 58;</code>
+     * @return The heartRate.
+     */
+    int getHeartRate();
+
+    /**
+     * <pre>
+     *舒张压
+     * </pre>
+     *
+     * <code>int32 dbp = 59;</code>
+     * @return The dbp.
+     */
+    int getDbp();
+
+    /**
+     * <pre>
+     *收缩压
+     * </pre>
+     *
+     * <code>int32 sbp = 60;</code>
+     * @return The sbp.
+     */
+    int getSbp();
+
+    /**
+     * <pre>
+     *空腹血糖
+     * </pre>
+     *
+     * <code>double fbg = 61;</code>
+     * @return The fbg.
+     */
+    double getFbg();
+
+    /**
+     * <pre>
+     *身高
+     * </pre>
+     *
+     * <code>double height = 62;</code>
+     * @return The height.
+     */
+    double getHeight();
+
+    /**
+     * <pre>
+     *体重
+     * </pre>
+     *
+     * <code>double weight = 63;</code>
+     * @return The weight.
+     */
+    double getWeight();
+
+    /**
+     * <pre>
+     *BMI
+     * </pre>
+     *
+     * <code>double bmi = 64;</code>
+     * @return The bmi.
+     */
+    double getBmi();
   }
   /**
    * Protobuf type {@code data.medical.UpdateTMedicalRecordOutpatientRequest}
@@ -23240,6 +25809,8 @@ public final class MedicalRecordOutpatient {
       outpatientId_ = "";
       medicalOrganizationName_ = "";
       outpatientNo_ = "";
+      homeEmr_ = "";
+      maritalEmr_ = "";
     }
 
     @java.lang.Override
@@ -25625,6 +28196,237 @@ public final class MedicalRecordOutpatient {
       }
     }
 
+    public static final int HOMEEMR_FIELD_NUMBER = 54;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object homeEmr_ = "";
+    /**
+     * <pre>
+     *********素问业务字段**********
+     *家族史
+     * </pre>
+     *
+     * <code>string homeEmr = 54;</code>
+     * @return The homeEmr.
+     */
+    @java.lang.Override
+    public java.lang.String getHomeEmr() {
+      java.lang.Object ref = homeEmr_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        homeEmr_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *********素问业务字段**********
+     *家族史
+     * </pre>
+     *
+     * <code>string homeEmr = 54;</code>
+     * @return The bytes for homeEmr.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getHomeEmrBytes() {
+      java.lang.Object ref = homeEmr_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        homeEmr_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MARITALEMR_FIELD_NUMBER = 55;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object maritalEmr_ = "";
+    /**
+     * <pre>
+     *婚育史
+     * </pre>
+     *
+     * <code>string maritalEmr = 55;</code>
+     * @return The maritalEmr.
+     */
+    @java.lang.Override
+    public java.lang.String getMaritalEmr() {
+      java.lang.Object ref = maritalEmr_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        maritalEmr_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *婚育史
+     * </pre>
+     *
+     * <code>string maritalEmr = 55;</code>
+     * @return The bytes for maritalEmr.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMaritalEmrBytes() {
+      java.lang.Object ref = maritalEmr_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        maritalEmr_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TEMPERATURE_FIELD_NUMBER = 56;
+    private double temperature_ = 0D;
+    /**
+     * <pre>
+     *体温
+     * </pre>
+     *
+     * <code>double temperature = 56;</code>
+     * @return The temperature.
+     */
+    @java.lang.Override
+    public double getTemperature() {
+      return temperature_;
+    }
+
+    public static final int RESPIRATION_FIELD_NUMBER = 57;
+    private int respiration_ = 0;
+    /**
+     * <pre>
+     *呼吸
+     * </pre>
+     *
+     * <code>int32 respiration = 57;</code>
+     * @return The respiration.
+     */
+    @java.lang.Override
+    public int getRespiration() {
+      return respiration_;
+    }
+
+    public static final int HEARTRATE_FIELD_NUMBER = 58;
+    private int heartRate_ = 0;
+    /**
+     * <pre>
+     *心率
+     * </pre>
+     *
+     * <code>int32 heartRate = 58;</code>
+     * @return The heartRate.
+     */
+    @java.lang.Override
+    public int getHeartRate() {
+      return heartRate_;
+    }
+
+    public static final int DBP_FIELD_NUMBER = 59;
+    private int dbp_ = 0;
+    /**
+     * <pre>
+     *舒张压
+     * </pre>
+     *
+     * <code>int32 dbp = 59;</code>
+     * @return The dbp.
+     */
+    @java.lang.Override
+    public int getDbp() {
+      return dbp_;
+    }
+
+    public static final int SBP_FIELD_NUMBER = 60;
+    private int sbp_ = 0;
+    /**
+     * <pre>
+     *收缩压
+     * </pre>
+     *
+     * <code>int32 sbp = 60;</code>
+     * @return The sbp.
+     */
+    @java.lang.Override
+    public int getSbp() {
+      return sbp_;
+    }
+
+    public static final int FBG_FIELD_NUMBER = 61;
+    private double fbg_ = 0D;
+    /**
+     * <pre>
+     *空腹血糖
+     * </pre>
+     *
+     * <code>double fbg = 61;</code>
+     * @return The fbg.
+     */
+    @java.lang.Override
+    public double getFbg() {
+      return fbg_;
+    }
+
+    public static final int HEIGHT_FIELD_NUMBER = 62;
+    private double height_ = 0D;
+    /**
+     * <pre>
+     *身高
+     * </pre>
+     *
+     * <code>double height = 62;</code>
+     * @return The height.
+     */
+    @java.lang.Override
+    public double getHeight() {
+      return height_;
+    }
+
+    public static final int WEIGHT_FIELD_NUMBER = 63;
+    private double weight_ = 0D;
+    /**
+     * <pre>
+     *体重
+     * </pre>
+     *
+     * <code>double weight = 63;</code>
+     * @return The weight.
+     */
+    @java.lang.Override
+    public double getWeight() {
+      return weight_;
+    }
+
+    public static final int BMI_FIELD_NUMBER = 64;
+    private double bmi_ = 0D;
+    /**
+     * <pre>
+     *BMI
+     * </pre>
+     *
+     * <code>double bmi = 64;</code>
+     * @return The bmi.
+     */
+    @java.lang.Override
+    public double getBmi() {
+      return bmi_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -25798,6 +28600,39 @@ public final class MedicalRecordOutpatient {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 53, outpatientNo_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(homeEmr_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 54, homeEmr_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(maritalEmr_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 55, maritalEmr_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(temperature_) != 0) {
+        output.writeDouble(56, temperature_);
+      }
+      if (respiration_ != 0) {
+        output.writeInt32(57, respiration_);
+      }
+      if (heartRate_ != 0) {
+        output.writeInt32(58, heartRate_);
+      }
+      if (dbp_ != 0) {
+        output.writeInt32(59, dbp_);
+      }
+      if (sbp_ != 0) {
+        output.writeInt32(60, sbp_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(fbg_) != 0) {
+        output.writeDouble(61, fbg_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(height_) != 0) {
+        output.writeDouble(62, height_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(weight_) != 0) {
+        output.writeDouble(63, weight_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(bmi_) != 0) {
+        output.writeDouble(64, bmi_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -25970,6 +28805,48 @@ public final class MedicalRecordOutpatient {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(53, outpatientNo_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(homeEmr_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(54, homeEmr_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(maritalEmr_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(55, maritalEmr_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(temperature_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(56, temperature_);
+      }
+      if (respiration_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(57, respiration_);
+      }
+      if (heartRate_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(58, heartRate_);
+      }
+      if (dbp_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(59, dbp_);
+      }
+      if (sbp_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(60, sbp_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(fbg_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(61, fbg_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(height_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(62, height_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(weight_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(63, weight_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(bmi_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(64, bmi_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -26091,6 +28968,33 @@ public final class MedicalRecordOutpatient {
           .equals(other.getMedicalOrganizationName())) return false;
       if (!getOutpatientNo()
           .equals(other.getOutpatientNo())) return false;
+      if (!getHomeEmr()
+          .equals(other.getHomeEmr())) return false;
+      if (!getMaritalEmr()
+          .equals(other.getMaritalEmr())) return false;
+      if (java.lang.Double.doubleToLongBits(getTemperature())
+          != java.lang.Double.doubleToLongBits(
+              other.getTemperature())) return false;
+      if (getRespiration()
+          != other.getRespiration()) return false;
+      if (getHeartRate()
+          != other.getHeartRate()) return false;
+      if (getDbp()
+          != other.getDbp()) return false;
+      if (getSbp()
+          != other.getSbp()) return false;
+      if (java.lang.Double.doubleToLongBits(getFbg())
+          != java.lang.Double.doubleToLongBits(
+              other.getFbg())) return false;
+      if (java.lang.Double.doubleToLongBits(getHeight())
+          != java.lang.Double.doubleToLongBits(
+              other.getHeight())) return false;
+      if (java.lang.Double.doubleToLongBits(getWeight())
+          != java.lang.Double.doubleToLongBits(
+              other.getWeight())) return false;
+      if (java.lang.Double.doubleToLongBits(getBmi())
+          != java.lang.Double.doubleToLongBits(
+              other.getBmi())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -26209,6 +29113,33 @@ public final class MedicalRecordOutpatient {
       hash = (53 * hash) + getMedicalOrganizationName().hashCode();
       hash = (37 * hash) + OUTPATIENTNO_FIELD_NUMBER;
       hash = (53 * hash) + getOutpatientNo().hashCode();
+      hash = (37 * hash) + HOMEEMR_FIELD_NUMBER;
+      hash = (53 * hash) + getHomeEmr().hashCode();
+      hash = (37 * hash) + MARITALEMR_FIELD_NUMBER;
+      hash = (53 * hash) + getMaritalEmr().hashCode();
+      hash = (37 * hash) + TEMPERATURE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getTemperature()));
+      hash = (37 * hash) + RESPIRATION_FIELD_NUMBER;
+      hash = (53 * hash) + getRespiration();
+      hash = (37 * hash) + HEARTRATE_FIELD_NUMBER;
+      hash = (53 * hash) + getHeartRate();
+      hash = (37 * hash) + DBP_FIELD_NUMBER;
+      hash = (53 * hash) + getDbp();
+      hash = (37 * hash) + SBP_FIELD_NUMBER;
+      hash = (53 * hash) + getSbp();
+      hash = (37 * hash) + FBG_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getFbg()));
+      hash = (37 * hash) + HEIGHT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getHeight()));
+      hash = (37 * hash) + WEIGHT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getWeight()));
+      hash = (37 * hash) + BMI_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getBmi()));
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -26394,6 +29325,17 @@ public final class MedicalRecordOutpatient {
         outpatientId_ = "";
         medicalOrganizationName_ = "";
         outpatientNo_ = "";
+        homeEmr_ = "";
+        maritalEmr_ = "";
+        temperature_ = 0D;
+        respiration_ = 0;
+        heartRate_ = 0;
+        dbp_ = 0;
+        sbp_ = 0;
+        fbg_ = 0D;
+        height_ = 0D;
+        weight_ = 0D;
+        bmi_ = 0D;
         return this;
       }
 
@@ -26590,6 +29532,39 @@ public final class MedicalRecordOutpatient {
         }
         if (((from_bitField1_ & 0x00100000) != 0)) {
           result.outpatientNo_ = outpatientNo_;
+        }
+        if (((from_bitField1_ & 0x00200000) != 0)) {
+          result.homeEmr_ = homeEmr_;
+        }
+        if (((from_bitField1_ & 0x00400000) != 0)) {
+          result.maritalEmr_ = maritalEmr_;
+        }
+        if (((from_bitField1_ & 0x00800000) != 0)) {
+          result.temperature_ = temperature_;
+        }
+        if (((from_bitField1_ & 0x01000000) != 0)) {
+          result.respiration_ = respiration_;
+        }
+        if (((from_bitField1_ & 0x02000000) != 0)) {
+          result.heartRate_ = heartRate_;
+        }
+        if (((from_bitField1_ & 0x04000000) != 0)) {
+          result.dbp_ = dbp_;
+        }
+        if (((from_bitField1_ & 0x08000000) != 0)) {
+          result.sbp_ = sbp_;
+        }
+        if (((from_bitField1_ & 0x10000000) != 0)) {
+          result.fbg_ = fbg_;
+        }
+        if (((from_bitField1_ & 0x20000000) != 0)) {
+          result.height_ = height_;
+        }
+        if (((from_bitField1_ & 0x40000000) != 0)) {
+          result.weight_ = weight_;
+        }
+        if (((from_bitField1_ & 0x80000000) != 0)) {
+          result.bmi_ = bmi_;
         }
       }
 
@@ -26894,6 +29869,43 @@ public final class MedicalRecordOutpatient {
           bitField1_ |= 0x00100000;
           onChanged();
         }
+        if (!other.getHomeEmr().isEmpty()) {
+          homeEmr_ = other.homeEmr_;
+          bitField1_ |= 0x00200000;
+          onChanged();
+        }
+        if (!other.getMaritalEmr().isEmpty()) {
+          maritalEmr_ = other.maritalEmr_;
+          bitField1_ |= 0x00400000;
+          onChanged();
+        }
+        if (other.getTemperature() != 0D) {
+          setTemperature(other.getTemperature());
+        }
+        if (other.getRespiration() != 0) {
+          setRespiration(other.getRespiration());
+        }
+        if (other.getHeartRate() != 0) {
+          setHeartRate(other.getHeartRate());
+        }
+        if (other.getDbp() != 0) {
+          setDbp(other.getDbp());
+        }
+        if (other.getSbp() != 0) {
+          setSbp(other.getSbp());
+        }
+        if (other.getFbg() != 0D) {
+          setFbg(other.getFbg());
+        }
+        if (other.getHeight() != 0D) {
+          setHeight(other.getHeight());
+        }
+        if (other.getWeight() != 0D) {
+          setWeight(other.getWeight());
+        }
+        if (other.getBmi() != 0D) {
+          setBmi(other.getBmi());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -27185,6 +30197,61 @@ public final class MedicalRecordOutpatient {
                 bitField1_ |= 0x00100000;
                 break;
               } // case 426
+              case 434: {
+                homeEmr_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00200000;
+                break;
+              } // case 434
+              case 442: {
+                maritalEmr_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00400000;
+                break;
+              } // case 442
+              case 449: {
+                temperature_ = input.readDouble();
+                bitField1_ |= 0x00800000;
+                break;
+              } // case 449
+              case 456: {
+                respiration_ = input.readInt32();
+                bitField1_ |= 0x01000000;
+                break;
+              } // case 456
+              case 464: {
+                heartRate_ = input.readInt32();
+                bitField1_ |= 0x02000000;
+                break;
+              } // case 464
+              case 472: {
+                dbp_ = input.readInt32();
+                bitField1_ |= 0x04000000;
+                break;
+              } // case 472
+              case 480: {
+                sbp_ = input.readInt32();
+                bitField1_ |= 0x08000000;
+                break;
+              } // case 480
+              case 489: {
+                fbg_ = input.readDouble();
+                bitField1_ |= 0x10000000;
+                break;
+              } // case 489
+              case 497: {
+                height_ = input.readDouble();
+                bitField1_ |= 0x20000000;
+                break;
+              } // case 497
+              case 505: {
+                weight_ = input.readDouble();
+                bitField1_ |= 0x40000000;
+                break;
+              } // case 505
+              case 513: {
+                bmi_ = input.readDouble();
+                bitField1_ |= 0x80000000;
+                break;
+              } // case 513
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -31886,6 +34953,591 @@ public final class MedicalRecordOutpatient {
         onChanged();
         return this;
       }
+
+      private java.lang.Object homeEmr_ = "";
+      /**
+       * <pre>
+       *********素问业务字段**********
+       *家族史
+       * </pre>
+       *
+       * <code>string homeEmr = 54;</code>
+       * @return The homeEmr.
+       */
+      public java.lang.String getHomeEmr() {
+        java.lang.Object ref = homeEmr_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          homeEmr_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *********素问业务字段**********
+       *家族史
+       * </pre>
+       *
+       * <code>string homeEmr = 54;</code>
+       * @return The bytes for homeEmr.
+       */
+      public com.google.protobuf.ByteString
+          getHomeEmrBytes() {
+        java.lang.Object ref = homeEmr_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          homeEmr_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *********素问业务字段**********
+       *家族史
+       * </pre>
+       *
+       * <code>string homeEmr = 54;</code>
+       * @param value The homeEmr to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHomeEmr(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        homeEmr_ = value;
+        bitField1_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *********素问业务字段**********
+       *家族史
+       * </pre>
+       *
+       * <code>string homeEmr = 54;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHomeEmr() {
+        homeEmr_ = getDefaultInstance().getHomeEmr();
+        bitField1_ = (bitField1_ & ~0x00200000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *********素问业务字段**********
+       *家族史
+       * </pre>
+       *
+       * <code>string homeEmr = 54;</code>
+       * @param value The bytes for homeEmr to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHomeEmrBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        homeEmr_ = value;
+        bitField1_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object maritalEmr_ = "";
+      /**
+       * <pre>
+       *婚育史
+       * </pre>
+       *
+       * <code>string maritalEmr = 55;</code>
+       * @return The maritalEmr.
+       */
+      public java.lang.String getMaritalEmr() {
+        java.lang.Object ref = maritalEmr_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          maritalEmr_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *婚育史
+       * </pre>
+       *
+       * <code>string maritalEmr = 55;</code>
+       * @return The bytes for maritalEmr.
+       */
+      public com.google.protobuf.ByteString
+          getMaritalEmrBytes() {
+        java.lang.Object ref = maritalEmr_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          maritalEmr_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *婚育史
+       * </pre>
+       *
+       * <code>string maritalEmr = 55;</code>
+       * @param value The maritalEmr to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMaritalEmr(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        maritalEmr_ = value;
+        bitField1_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *婚育史
+       * </pre>
+       *
+       * <code>string maritalEmr = 55;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMaritalEmr() {
+        maritalEmr_ = getDefaultInstance().getMaritalEmr();
+        bitField1_ = (bitField1_ & ~0x00400000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *婚育史
+       * </pre>
+       *
+       * <code>string maritalEmr = 55;</code>
+       * @param value The bytes for maritalEmr to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMaritalEmrBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        maritalEmr_ = value;
+        bitField1_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
+
+      private double temperature_ ;
+      /**
+       * <pre>
+       *体温
+       * </pre>
+       *
+       * <code>double temperature = 56;</code>
+       * @return The temperature.
+       */
+      @java.lang.Override
+      public double getTemperature() {
+        return temperature_;
+      }
+      /**
+       * <pre>
+       *体温
+       * </pre>
+       *
+       * <code>double temperature = 56;</code>
+       * @param value The temperature to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTemperature(double value) {
+
+        temperature_ = value;
+        bitField1_ |= 0x00800000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *体温
+       * </pre>
+       *
+       * <code>double temperature = 56;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTemperature() {
+        bitField1_ = (bitField1_ & ~0x00800000);
+        temperature_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private int respiration_ ;
+      /**
+       * <pre>
+       *呼吸
+       * </pre>
+       *
+       * <code>int32 respiration = 57;</code>
+       * @return The respiration.
+       */
+      @java.lang.Override
+      public int getRespiration() {
+        return respiration_;
+      }
+      /**
+       * <pre>
+       *呼吸
+       * </pre>
+       *
+       * <code>int32 respiration = 57;</code>
+       * @param value The respiration to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRespiration(int value) {
+
+        respiration_ = value;
+        bitField1_ |= 0x01000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *呼吸
+       * </pre>
+       *
+       * <code>int32 respiration = 57;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRespiration() {
+        bitField1_ = (bitField1_ & ~0x01000000);
+        respiration_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int heartRate_ ;
+      /**
+       * <pre>
+       *心率
+       * </pre>
+       *
+       * <code>int32 heartRate = 58;</code>
+       * @return The heartRate.
+       */
+      @java.lang.Override
+      public int getHeartRate() {
+        return heartRate_;
+      }
+      /**
+       * <pre>
+       *心率
+       * </pre>
+       *
+       * <code>int32 heartRate = 58;</code>
+       * @param value The heartRate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHeartRate(int value) {
+
+        heartRate_ = value;
+        bitField1_ |= 0x02000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *心率
+       * </pre>
+       *
+       * <code>int32 heartRate = 58;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHeartRate() {
+        bitField1_ = (bitField1_ & ~0x02000000);
+        heartRate_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int dbp_ ;
+      /**
+       * <pre>
+       *舒张压
+       * </pre>
+       *
+       * <code>int32 dbp = 59;</code>
+       * @return The dbp.
+       */
+      @java.lang.Override
+      public int getDbp() {
+        return dbp_;
+      }
+      /**
+       * <pre>
+       *舒张压
+       * </pre>
+       *
+       * <code>int32 dbp = 59;</code>
+       * @param value The dbp to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDbp(int value) {
+
+        dbp_ = value;
+        bitField1_ |= 0x04000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *舒张压
+       * </pre>
+       *
+       * <code>int32 dbp = 59;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDbp() {
+        bitField1_ = (bitField1_ & ~0x04000000);
+        dbp_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int sbp_ ;
+      /**
+       * <pre>
+       *收缩压
+       * </pre>
+       *
+       * <code>int32 sbp = 60;</code>
+       * @return The sbp.
+       */
+      @java.lang.Override
+      public int getSbp() {
+        return sbp_;
+      }
+      /**
+       * <pre>
+       *收缩压
+       * </pre>
+       *
+       * <code>int32 sbp = 60;</code>
+       * @param value The sbp to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSbp(int value) {
+
+        sbp_ = value;
+        bitField1_ |= 0x08000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *收缩压
+       * </pre>
+       *
+       * <code>int32 sbp = 60;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSbp() {
+        bitField1_ = (bitField1_ & ~0x08000000);
+        sbp_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private double fbg_ ;
+      /**
+       * <pre>
+       *空腹血糖
+       * </pre>
+       *
+       * <code>double fbg = 61;</code>
+       * @return The fbg.
+       */
+      @java.lang.Override
+      public double getFbg() {
+        return fbg_;
+      }
+      /**
+       * <pre>
+       *空腹血糖
+       * </pre>
+       *
+       * <code>double fbg = 61;</code>
+       * @param value The fbg to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFbg(double value) {
+
+        fbg_ = value;
+        bitField1_ |= 0x10000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *空腹血糖
+       * </pre>
+       *
+       * <code>double fbg = 61;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFbg() {
+        bitField1_ = (bitField1_ & ~0x10000000);
+        fbg_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private double height_ ;
+      /**
+       * <pre>
+       *身高
+       * </pre>
+       *
+       * <code>double height = 62;</code>
+       * @return The height.
+       */
+      @java.lang.Override
+      public double getHeight() {
+        return height_;
+      }
+      /**
+       * <pre>
+       *身高
+       * </pre>
+       *
+       * <code>double height = 62;</code>
+       * @param value The height to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHeight(double value) {
+
+        height_ = value;
+        bitField1_ |= 0x20000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *身高
+       * </pre>
+       *
+       * <code>double height = 62;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHeight() {
+        bitField1_ = (bitField1_ & ~0x20000000);
+        height_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private double weight_ ;
+      /**
+       * <pre>
+       *体重
+       * </pre>
+       *
+       * <code>double weight = 63;</code>
+       * @return The weight.
+       */
+      @java.lang.Override
+      public double getWeight() {
+        return weight_;
+      }
+      /**
+       * <pre>
+       *体重
+       * </pre>
+       *
+       * <code>double weight = 63;</code>
+       * @param value The weight to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWeight(double value) {
+
+        weight_ = value;
+        bitField1_ |= 0x40000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *体重
+       * </pre>
+       *
+       * <code>double weight = 63;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWeight() {
+        bitField1_ = (bitField1_ & ~0x40000000);
+        weight_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private double bmi_ ;
+      /**
+       * <pre>
+       *BMI
+       * </pre>
+       *
+       * <code>double bmi = 64;</code>
+       * @return The bmi.
+       */
+      @java.lang.Override
+      public double getBmi() {
+        return bmi_;
+      }
+      /**
+       * <pre>
+       *BMI
+       * </pre>
+       *
+       * <code>double bmi = 64;</code>
+       * @param value The bmi to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBmi(double value) {
+
+        bmi_ = value;
+        bitField1_ |= 0x80000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *BMI
+       * </pre>
+       *
+       * <code>double bmi = 64;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBmi() {
+        bitField1_ = (bitField1_ & ~0x80000000);
+        bmi_ = 0D;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -36274,7 +39926,7 @@ public final class MedicalRecordOutpatient {
       "o\"\'\n\024OutPatientSubRequest\022\017\n\007thirdId\030\001 \001" +
       "(\t\"P\n\025OutPatientSubResponse\0227\n\007patient\030\001" +
       " \001(\0132&.data.medical.TMedicalRecordOutpat" +
-      "ient\"\265\013\n\030TMedicalRecordOutpatient\022\n\n\002id\030" +
+      "ient\"\353\014\n\030TMedicalRecordOutpatient\022\n\n\002id\030" +
       "\001 \001(\003\022\030\n\020outpatientNumber\030\002 \001(\t\022\035\n\025medic" +
       "alDepartmentName\030\003 \001(\t\022\033\n\023medicalDepartm" +
       "entId\030\004 \001(\t\022\023\n\013patientName\030\005 \001(\t\022\021\n\tpati" +
@@ -36310,119 +39962,133 @@ public final class MedicalRecordOutpatient {
       "tionResult\0301 \001(\t\022\r\n\005phone\0302 \001(\t\022\022\n\ncreat" +
       "eTime\0303 \001(\t\022\022\n\nupdateTime\0304 \001(\t\022\024\n\014outpa" +
       "tientId\0305 \001(\t\022\037\n\027medicalOrganizationName" +
-      "\0306 \001(\t\022\024\n\014outpatientNo\0307 \001(\t\"C\n\"GetTMedi" +
-      "calRecordOutpatientRequest\022\n\n\002id\030\001 \001(\003\022\021" +
-      "\n\tpatientId\030\002 \001(\t\"\216\013\n%CreateTMedicalReco" +
-      "rdOutpatientRequest\022\030\n\020outpatientNumber\030" +
-      "\001 \001(\t\022\035\n\025medicalDepartmentName\030\002 \001(\t\022\033\n\023" +
-      "medicalDepartmentId\030\003 \001(\t\022\023\n\013patientName" +
-      "\030\004 \001(\t\022\021\n\tpatientId\030\005 \001(\t\022\013\n\003sex\030\006 \001(\t\022\020" +
-      "\n\010birthday\030\007 \001(\t\022\017\n\007ageYear\030\010 \001(\t\022\020\n\010age" +
-      "Month\030\t \001(\t\022\022\n\nisAllergic\030\n \001(\005\022\025\n\rdiagn" +
-      "osisDate\030\013 \001(\t\022\017\n\007isFirst\030\014 \001(\005\022\033\n\023recep" +
-      "tionDoctorName\030\r \001(\t\022\031\n\021receptionDoctorI" +
-      "d\030\016 \001(\t\022\027\n\017receptionStatus\030\017 \001(\005\022\016\n\006appe" +
-      "al\030\020 \001(\t\022\037\n\027medicalOrganizationCode\030\021 \001(" +
-      "\t\022 \n\030auxiliaryInspectionItems\030\022 \001(\t\022 \n\030f" +
-      "irstWesternMedicineCode\030\023 \001(\t\022 \n\030firstWe" +
-      "sternMedicineName\030\024 \001(\t\022\033\n\023firstTmcDisea" +
-      "seCode\030\025 \001(\t\022\033\n\023firstTmcDiseaseName\030\026 \001(" +
-      "\t\022\034\n\024firstTmcSymptomsCode\030\027 \001(\t\022\034\n\024first" +
-      "TmcSymptomsName\030\030 \001(\t\022\020\n\010evidence\030\031 \001(\t\022" +
-      "\016\n\006method\030\032 \001(\t\022\031\n\021projectAdviceCode\030\033 \001" +
-      "(\t\022\034\n\024projectAdviceContent\030\034 \001(\t\022\033\n\023proj" +
-      "ectAdviceRemark\030\035 \001(\t\022\034\n\024adviceDepartmen" +
-      "tName\030\036 \001(\t\022 \n\030adviceDepartmentUserName\030" +
-      "\037 \001(\t\022\034\n\024adviceDepartmentDate\030  \001(\t\022\'\n\037a" +
-      "dviceDepartmentExamineUserName\030! \001(\t\022#\n\033" +
-      "adviceDepartmentExamineDate\030\" \001(\t\022\035\n\025exe" +
-      "cuteDepartmentName\030# \001(\t\022(\n executeDepar" +
-      "tmentExamineUserName\030$ \001(\t\022$\n\034executeDep" +
-      "artmentExamineDate\030% \001(\t\022\024\n\014adviceStatus" +
-      "\030& \001(\t\022\035\n\025cancelAdviceSignature\030\' \001(\t\022\030\n" +
-      "\020cancelAdviceDate\030( \001(\t\022\030\n\020electronicNum" +
-      "ber\030) \001(\t\022\027\n\017responsibleName\030* \001(\t\022\027\n\017al" +
-      "lergicContent\030+ \001(\t\022\026\n\016medicalHistory\030, " +
-      "\001(\t\022\023\n\013pastHistory\030- \001(\t\022\033\n\023physicalExam" +
-      "ination\030. \001(\t\022\024\n\014observations\030/ \001(\t\022!\n\031a" +
-      "uxiliaryInspectionResult\0300 \001(\t\022\r\n\005phone\030" +
-      "1 \001(\t\022\024\n\014outpatientId\0302 \001(\t\022\037\n\027medicalOr" +
-      "ganizationName\0303 \001(\t\022\024\n\014outpatientNo\0304 \001" +
-      "(\t\"8\n&CreateTMedicalRecordOutpatientResp" +
-      "onse\022\016\n\006result\030\001 \001(\005\"\232\013\n%UpdateTMedicalR" +
-      "ecordOutpatientRequest\022\n\n\002id\030\001 \001(\003\022\030\n\020ou" +
-      "tpatientNumber\030\002 \001(\t\022\035\n\025medicalDepartmen" +
-      "tName\030\003 \001(\t\022\033\n\023medicalDepartmentId\030\004 \001(\t" +
-      "\022\023\n\013patientName\030\005 \001(\t\022\021\n\tpatientId\030\006 \001(\t" +
-      "\022\013\n\003sex\030\007 \001(\t\022\020\n\010birthday\030\010 \001(\t\022\017\n\007ageYe" +
-      "ar\030\t \001(\t\022\020\n\010ageMonth\030\n \001(\t\022\022\n\nisAllergic" +
-      "\030\013 \001(\005\022\025\n\rdiagnosisDate\030\014 \001(\t\022\017\n\007isFirst" +
-      "\030\r \001(\005\022\033\n\023receptionDoctorName\030\016 \001(\t\022\031\n\021r" +
-      "eceptionDoctorId\030\017 \001(\t\022\027\n\017receptionStatu" +
-      "s\030\020 \001(\005\022\016\n\006appeal\030\021 \001(\t\022\037\n\027medicalOrgani" +
-      "zationCode\030\022 \001(\t\022 \n\030auxiliaryInspectionI" +
-      "tems\030\023 \001(\t\022 \n\030firstWesternMedicineCode\030\024" +
-      " \001(\t\022 \n\030firstWesternMedicineName\030\025 \001(\t\022\033" +
-      "\n\023firstTmcDiseaseCode\030\026 \001(\t\022\033\n\023firstTmcD" +
-      "iseaseName\030\027 \001(\t\022\034\n\024firstTmcSymptomsCode" +
-      "\030\030 \001(\t\022\034\n\024firstTmcSymptomsName\030\031 \001(\t\022\020\n\010" +
-      "evidence\030\032 \001(\t\022\016\n\006method\030\033 \001(\t\022\031\n\021projec" +
-      "tAdviceCode\030\034 \001(\t\022\034\n\024projectAdviceConten" +
-      "t\030\035 \001(\t\022\033\n\023projectAdviceRemark\030\036 \001(\t\022\034\n\024" +
-      "adviceDepartmentName\030\037 \001(\t\022 \n\030adviceDepa" +
-      "rtmentUserName\030  \001(\t\022\034\n\024adviceDepartment" +
-      "Date\030! \001(\t\022\'\n\037adviceDepartmentExamineUse" +
-      "rName\030\" \001(\t\022#\n\033adviceDepartmentExamineDa" +
-      "te\030# \001(\t\022\035\n\025executeDepartmentName\030$ \001(\t\022" +
-      "(\n executeDepartmentExamineUserName\030% \001(" +
-      "\t\022$\n\034executeDepartmentExamineDate\030& \001(\t\022" +
-      "\024\n\014adviceStatus\030\' \001(\t\022\035\n\025cancelAdviceSig" +
-      "nature\030( \001(\t\022\030\n\020cancelAdviceDate\030) \001(\t\022\030" +
-      "\n\020electronicNumber\030* \001(\t\022\027\n\017responsibleN" +
-      "ame\030+ \001(\t\022\027\n\017allergicContent\030, \001(\t\022\026\n\016me" +
-      "dicalHistory\030- \001(\t\022\023\n\013pastHistory\030. \001(\t\022" +
-      "\033\n\023physicalExamination\030/ \001(\t\022\024\n\014observat" +
-      "ions\0300 \001(\t\022!\n\031auxiliaryInspectionResult\030" +
-      "1 \001(\t\022\r\n\005phone\0302 \001(\t\022\024\n\014outpatientId\0303 \001" +
-      "(\t\022\037\n\027medicalOrganizationName\0304 \001(\t\022\024\n\014o" +
-      "utpatientNo\0305 \001(\t\"8\n&UpdateTMedicalRecor" +
-      "dOutpatientResponse\022\016\n\006result\030\001 \001(\005\"\351\002\n$" +
-      "QueryTMedicalRecordOutpatientRequest\022\n\n\002" +
-      "id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tstartTime" +
-      "\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005" +
-      "\022\020\n\010pageSize\030\006 \001(\005\022\037\n\027medicalOrganizatio" +
-      "nCode\030\007 \001(\t\022\033\n\023medicalDepartmentId\030\010 \001(\t" +
-      "\022\027\n\017receptionStatus\030\t \001(\005\022\023\n\013patientName" +
-      "\030\n \001(\t\022\r\n\005phone\030\013 \001(\t\022\032\n\022diagnosisStartT" +
-      "ime\030\014 \001(\t\022\030\n\020diagnosisEndTime\030\r \001(\t\022\024\n\014o" +
-      "utpatientNo\030\016 \001(\t\022\024\n\014OutpatientId\030\017 \001(\t\"" +
-      "k\n#ListMedicalRecordOutpatientResponse\0225" +
-      "\n\005items\030\001 \003(\0132&.data.medical.TMedicalRec" +
-      "ordOutpatient\022\r\n\005count\030\002 \001(\0032\332\006\n\036Medical" +
-      "RecordOutpatientService\022\244\001\n\033GetTMedicalR" +
-      "ecordOutpatient\0220.data.medical.GetTMedic" +
-      "alRecordOutpatientRequest\032&.data.medical" +
-      ".TMedicalRecordOutpatient\"+\202\323\344\223\002%\022#/v1/m" +
-      "edical/record/out_patient/{id}\022\273\001\n\036Creat" +
-      "eTMedicalRecordOutpatient\0223.data.medical" +
-      ".CreateTMedicalRecordOutpatientRequest\0324" +
-      ".data.medical.CreateTMedicalRecordOutpat" +
-      "ientResponse\".\202\323\344\223\002(\"#/v1/medical/record" +
-      "/out_patient/info:\001*\022\273\001\n\036UpdateTMedicalR" +
-      "ecordOutpatient\0223.data.medical.UpdateTMe" +
-      "dicalRecordOutpatientRequest\0324.data.medi" +
-      "cal.UpdateTMedicalRecordOutpatientRespon" +
-      "se\".\202\323\344\223\002(\032#/v1/medical/record/out_patie" +
-      "nt/info:\001*\022\266\001\n\035QueryTMedicalRecordOutpat" +
-      "ient\0222.data.medical.QueryTMedicalRecordO" +
-      "utpatientRequest\0321.data.medical.ListMedi" +
-      "calRecordOutpatientResponse\".\202\323\344\223\002(\"#/v1" +
-      "/medical/record/out_patient/list:\001*\022\\\n\rs" +
-      "ubOutpatient\022\".data.medical.OutPatientSu" +
-      "bRequest\032#.data.medical.OutPatientSubRes" +
-      "ponse\"\0000\001BO\n\014data.medicalB\027MedicalRecord" +
-      "OutpatientZ&gitlab.yzygs.com/physician/i" +
-      "dl/go/datab\006proto3"
+      "\0306 \001(\t\022\024\n\014outpatientNo\0307 \001(\t\022\017\n\007homeEmr\030" +
+      "8 \001(\t\022\022\n\nmaritalEmr\0309 \001(\t\022\023\n\013temperature" +
+      "\030: \001(\001\022\023\n\013respiration\030; \001(\005\022\021\n\theartRate" +
+      "\030< \001(\005\022\013\n\003dbp\030= \001(\005\022\013\n\003sbp\030> \001(\005\022\013\n\003fbg\030" +
+      "? \001(\001\022\016\n\006height\030@ \001(\001\022\016\n\006weight\030A \001(\001\022\013\n" +
+      "\003bmi\030B \001(\001\"C\n\"GetTMedicalRecordOutpatien" +
+      "tRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\"" +
+      "\304\014\n%CreateTMedicalRecordOutpatientReques" +
+      "t\022\030\n\020outpatientNumber\030\001 \001(\t\022\035\n\025medicalDe" +
+      "partmentName\030\002 \001(\t\022\033\n\023medicalDepartmentI" +
+      "d\030\003 \001(\t\022\023\n\013patientName\030\004 \001(\t\022\021\n\tpatientI" +
+      "d\030\005 \001(\t\022\013\n\003sex\030\006 \001(\t\022\020\n\010birthday\030\007 \001(\t\022\017" +
+      "\n\007ageYear\030\010 \001(\t\022\020\n\010ageMonth\030\t \001(\t\022\022\n\nisA" +
+      "llergic\030\n \001(\005\022\025\n\rdiagnosisDate\030\013 \001(\t\022\017\n\007" +
+      "isFirst\030\014 \001(\005\022\033\n\023receptionDoctorName\030\r \001" +
+      "(\t\022\031\n\021receptionDoctorId\030\016 \001(\t\022\027\n\017recepti" +
+      "onStatus\030\017 \001(\005\022\016\n\006appeal\030\020 \001(\t\022\037\n\027medica" +
+      "lOrganizationCode\030\021 \001(\t\022 \n\030auxiliaryInsp" +
+      "ectionItems\030\022 \001(\t\022 \n\030firstWesternMedicin" +
+      "eCode\030\023 \001(\t\022 \n\030firstWesternMedicineName\030" +
+      "\024 \001(\t\022\033\n\023firstTmcDiseaseCode\030\025 \001(\t\022\033\n\023fi" +
+      "rstTmcDiseaseName\030\026 \001(\t\022\034\n\024firstTmcSympt" +
+      "omsCode\030\027 \001(\t\022\034\n\024firstTmcSymptomsName\030\030 " +
+      "\001(\t\022\020\n\010evidence\030\031 \001(\t\022\016\n\006method\030\032 \001(\t\022\031\n" +
+      "\021projectAdviceCode\030\033 \001(\t\022\034\n\024projectAdvic" +
+      "eContent\030\034 \001(\t\022\033\n\023projectAdviceRemark\030\035 " +
+      "\001(\t\022\034\n\024adviceDepartmentName\030\036 \001(\t\022 \n\030adv" +
+      "iceDepartmentUserName\030\037 \001(\t\022\034\n\024adviceDep" +
+      "artmentDate\030  \001(\t\022\'\n\037adviceDepartmentExa" +
+      "mineUserName\030! \001(\t\022#\n\033adviceDepartmentEx" +
+      "amineDate\030\" \001(\t\022\035\n\025executeDepartmentName" +
+      "\030# \001(\t\022(\n executeDepartmentExamineUserNa" +
+      "me\030$ \001(\t\022$\n\034executeDepartmentExamineDate" +
+      "\030% \001(\t\022\024\n\014adviceStatus\030& \001(\t\022\035\n\025cancelAd" +
+      "viceSignature\030\' \001(\t\022\030\n\020cancelAdviceDate\030" +
+      "( \001(\t\022\030\n\020electronicNumber\030) \001(\t\022\027\n\017respo" +
+      "nsibleName\030* \001(\t\022\027\n\017allergicContent\030+ \001(" +
+      "\t\022\026\n\016medicalHistory\030, \001(\t\022\023\n\013pastHistory" +
+      "\030- \001(\t\022\033\n\023physicalExamination\030. \001(\t\022\024\n\014o" +
+      "bservations\030/ \001(\t\022!\n\031auxiliaryInspection" +
+      "Result\0300 \001(\t\022\r\n\005phone\0301 \001(\t\022\024\n\014outpatien" +
+      "tId\0302 \001(\t\022\037\n\027medicalOrganizationName\0303 \001" +
+      "(\t\022\024\n\014outpatientNo\0304 \001(\t\022\017\n\007homeEmr\0305 \001(" +
+      "\t\022\022\n\nmaritalEmr\0306 \001(\t\022\023\n\013temperature\0307 \001" +
+      "(\001\022\023\n\013respiration\0308 \001(\005\022\021\n\theartRate\0309 \001" +
+      "(\005\022\013\n\003dbp\030: \001(\005\022\013\n\003sbp\030; \001(\005\022\013\n\003fbg\030< \001(" +
+      "\001\022\016\n\006height\030= \001(\001\022\016\n\006weight\030> \001(\001\022\013\n\003bmi" +
+      "\030? \001(\001\"8\n&CreateTMedicalRecordOutpatient" +
+      "Response\022\016\n\006result\030\001 \001(\005\"\320\014\n%UpdateTMedi" +
+      "calRecordOutpatientRequest\022\n\n\002id\030\001 \001(\003\022\030" +
+      "\n\020outpatientNumber\030\002 \001(\t\022\035\n\025medicalDepar" +
+      "tmentName\030\003 \001(\t\022\033\n\023medicalDepartmentId\030\004" +
+      " \001(\t\022\023\n\013patientName\030\005 \001(\t\022\021\n\tpatientId\030\006" +
+      " \001(\t\022\013\n\003sex\030\007 \001(\t\022\020\n\010birthday\030\010 \001(\t\022\017\n\007a" +
+      "geYear\030\t \001(\t\022\020\n\010ageMonth\030\n \001(\t\022\022\n\nisAlle" +
+      "rgic\030\013 \001(\005\022\025\n\rdiagnosisDate\030\014 \001(\t\022\017\n\007isF" +
+      "irst\030\r \001(\005\022\033\n\023receptionDoctorName\030\016 \001(\t\022" +
+      "\031\n\021receptionDoctorId\030\017 \001(\t\022\027\n\017receptionS" +
+      "tatus\030\020 \001(\005\022\016\n\006appeal\030\021 \001(\t\022\037\n\027medicalOr" +
+      "ganizationCode\030\022 \001(\t\022 \n\030auxiliaryInspect" +
+      "ionItems\030\023 \001(\t\022 \n\030firstWesternMedicineCo" +
+      "de\030\024 \001(\t\022 \n\030firstWesternMedicineName\030\025 \001" +
+      "(\t\022\033\n\023firstTmcDiseaseCode\030\026 \001(\t\022\033\n\023first" +
+      "TmcDiseaseName\030\027 \001(\t\022\034\n\024firstTmcSymptoms" +
+      "Code\030\030 \001(\t\022\034\n\024firstTmcSymptomsName\030\031 \001(\t" +
+      "\022\020\n\010evidence\030\032 \001(\t\022\016\n\006method\030\033 \001(\t\022\031\n\021pr" +
+      "ojectAdviceCode\030\034 \001(\t\022\034\n\024projectAdviceCo" +
+      "ntent\030\035 \001(\t\022\033\n\023projectAdviceRemark\030\036 \001(\t" +
+      "\022\034\n\024adviceDepartmentName\030\037 \001(\t\022 \n\030advice" +
+      "DepartmentUserName\030  \001(\t\022\034\n\024adviceDepart" +
+      "mentDate\030! \001(\t\022\'\n\037adviceDepartmentExamin" +
+      "eUserName\030\" \001(\t\022#\n\033adviceDepartmentExami" +
+      "neDate\030# \001(\t\022\035\n\025executeDepartmentName\030$ " +
+      "\001(\t\022(\n executeDepartmentExamineUserName\030" +
+      "% \001(\t\022$\n\034executeDepartmentExamineDate\030& " +
+      "\001(\t\022\024\n\014adviceStatus\030\' \001(\t\022\035\n\025cancelAdvic" +
+      "eSignature\030( \001(\t\022\030\n\020cancelAdviceDate\030) \001" +
+      "(\t\022\030\n\020electronicNumber\030* \001(\t\022\027\n\017responsi" +
+      "bleName\030+ \001(\t\022\027\n\017allergicContent\030, \001(\t\022\026" +
+      "\n\016medicalHistory\030- \001(\t\022\023\n\013pastHistory\030. " +
+      "\001(\t\022\033\n\023physicalExamination\030/ \001(\t\022\024\n\014obse" +
+      "rvations\0300 \001(\t\022!\n\031auxiliaryInspectionRes" +
+      "ult\0301 \001(\t\022\r\n\005phone\0302 \001(\t\022\024\n\014outpatientId" +
+      "\0303 \001(\t\022\037\n\027medicalOrganizationName\0304 \001(\t\022" +
+      "\024\n\014outpatientNo\0305 \001(\t\022\017\n\007homeEmr\0306 \001(\t\022\022" +
+      "\n\nmaritalEmr\0307 \001(\t\022\023\n\013temperature\0308 \001(\001\022" +
+      "\023\n\013respiration\0309 \001(\005\022\021\n\theartRate\030: \001(\005\022" +
+      "\013\n\003dbp\030; \001(\005\022\013\n\003sbp\030< \001(\005\022\013\n\003fbg\030= \001(\001\022\016" +
+      "\n\006height\030> \001(\001\022\016\n\006weight\030? \001(\001\022\013\n\003bmi\030@ " +
+      "\001(\001\"8\n&UpdateTMedicalRecordOutpatientRes" +
+      "ponse\022\016\n\006result\030\001 \001(\005\"\351\002\n$QueryTMedicalR" +
+      "ecordOutpatientRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpa" +
+      "tientId\030\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endT" +
+      "ime\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006" +
+      " \001(\005\022\037\n\027medicalOrganizationCode\030\007 \001(\t\022\033\n" +
+      "\023medicalDepartmentId\030\010 \001(\t\022\027\n\017receptionS" +
+      "tatus\030\t \001(\005\022\023\n\013patientName\030\n \001(\t\022\r\n\005phon" +
+      "e\030\013 \001(\t\022\032\n\022diagnosisStartTime\030\014 \001(\t\022\030\n\020d" +
+      "iagnosisEndTime\030\r \001(\t\022\024\n\014outpatientNo\030\016 " +
+      "\001(\t\022\024\n\014OutpatientId\030\017 \001(\t\"k\n#ListMedical" +
+      "RecordOutpatientResponse\0225\n\005items\030\001 \003(\0132" +
+      "&.data.medical.TMedicalRecordOutpatient\022" +
+      "\r\n\005count\030\002 \001(\0032\332\006\n\036MedicalRecordOutpatie" +
+      "ntService\022\244\001\n\033GetTMedicalRecordOutpatien" +
+      "t\0220.data.medical.GetTMedicalRecordOutpat" +
+      "ientRequest\032&.data.medical.TMedicalRecor" +
+      "dOutpatient\"+\202\323\344\223\002%\022#/v1/medical/record/" +
+      "out_patient/{id}\022\273\001\n\036CreateTMedicalRecor" +
+      "dOutpatient\0223.data.medical.CreateTMedica" +
+      "lRecordOutpatientRequest\0324.data.medical." +
+      "CreateTMedicalRecordOutpatientResponse\"." +
+      "\202\323\344\223\002(\"#/v1/medical/record/out_patient/i" +
+      "nfo:\001*\022\273\001\n\036UpdateTMedicalRecordOutpatien" +
+      "t\0223.data.medical.UpdateTMedicalRecordOut" +
+      "patientRequest\0324.data.medical.UpdateTMed" +
+      "icalRecordOutpatientResponse\".\202\323\344\223\002(\032#/v" +
+      "1/medical/record/out_patient/info:\001*\022\266\001\n" +
+      "\035QueryTMedicalRecordOutpatient\0222.data.me" +
+      "dical.QueryTMedicalRecordOutpatientReque" +
+      "st\0321.data.medical.ListMedicalRecordOutpa" +
+      "tientResponse\".\202\323\344\223\002(\"#/v1/medical/recor" +
+      "d/out_patient/list:\001*\022\\\n\rsubOutpatient\022\"" +
+      ".data.medical.OutPatientSubRequest\032#.dat" +
+      "a.medical.OutPatientSubResponse\"\0000\001BO\n\014d" +
+      "ata.medicalB\027MedicalRecordOutpatientZ&gi" +
+      "tlab.yzygs.com/physician/idl/go/datab\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -36446,7 +40112,7 @@ public final class MedicalRecordOutpatient {
     internal_static_data_medical_TMedicalRecordOutpatient_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TMedicalRecordOutpatient_descriptor,
-        new java.lang.String[] { "Id", "OutpatientNumber", "MedicalDepartmentName", "MedicalDepartmentId", "PatientName", "PatientId", "Sex", "Birthday", "AgeYear", "AgeMonth", "IsAllergic", "DiagnosisDate", "IsFirst", "ReceptionDoctorName", "ReceptionDoctorId", "ReceptionStatus", "Appeal", "MedicalOrganizationCode", "AuxiliaryInspectionItems", "FirstWesternMedicineCode", "FirstWesternMedicineName", "FirstTmcDiseaseCode", "FirstTmcDiseaseName", "FirstTmcSymptomsCode", "FirstTmcSymptomsName", "Evidence", "Method", "ProjectAdviceCode", "ProjectAdviceContent", "ProjectAdviceRemark", "AdviceDepartmentName", "AdviceDepartmentUserName", "AdviceDepartmentDate", "AdviceDepartmentExamineUserName", "AdviceDepartmentExamineDate", "ExecuteDepartmentName", "ExecuteDepartmentExamineUserName", "ExecuteDepartmentExamineDate", "AdviceStatus", "CancelAdviceSignature", "CancelAdviceDate", "ElectronicNumber", "ResponsibleName", "AllergicContent", "MedicalHistory", "PastHistory", "PhysicalExamination", "Observations", "AuxiliaryInspectionResult", "Phone", "CreateTime", "UpdateTime", "OutpatientId", "MedicalOrganizationName", "OutpatientNo", });
+        new java.lang.String[] { "Id", "OutpatientNumber", "MedicalDepartmentName", "MedicalDepartmentId", "PatientName", "PatientId", "Sex", "Birthday", "AgeYear", "AgeMonth", "IsAllergic", "DiagnosisDate", "IsFirst", "ReceptionDoctorName", "ReceptionDoctorId", "ReceptionStatus", "Appeal", "MedicalOrganizationCode", "AuxiliaryInspectionItems", "FirstWesternMedicineCode", "FirstWesternMedicineName", "FirstTmcDiseaseCode", "FirstTmcDiseaseName", "FirstTmcSymptomsCode", "FirstTmcSymptomsName", "Evidence", "Method", "ProjectAdviceCode", "ProjectAdviceContent", "ProjectAdviceRemark", "AdviceDepartmentName", "AdviceDepartmentUserName", "AdviceDepartmentDate", "AdviceDepartmentExamineUserName", "AdviceDepartmentExamineDate", "ExecuteDepartmentName", "ExecuteDepartmentExamineUserName", "ExecuteDepartmentExamineDate", "AdviceStatus", "CancelAdviceSignature", "CancelAdviceDate", "ElectronicNumber", "ResponsibleName", "AllergicContent", "MedicalHistory", "PastHistory", "PhysicalExamination", "Observations", "AuxiliaryInspectionResult", "Phone", "CreateTime", "UpdateTime", "OutpatientId", "MedicalOrganizationName", "OutpatientNo", "HomeEmr", "MaritalEmr", "Temperature", "Respiration", "HeartRate", "Dbp", "Sbp", "Fbg", "Height", "Weight", "Bmi", });
     internal_static_data_medical_GetTMedicalRecordOutpatientRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_data_medical_GetTMedicalRecordOutpatientRequest_fieldAccessorTable = new
@@ -36458,7 +40124,7 @@ public final class MedicalRecordOutpatient {
     internal_static_data_medical_CreateTMedicalRecordOutpatientRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTMedicalRecordOutpatientRequest_descriptor,
-        new java.lang.String[] { "OutpatientNumber", "MedicalDepartmentName", "MedicalDepartmentId", "PatientName", "PatientId", "Sex", "Birthday", "AgeYear", "AgeMonth", "IsAllergic", "DiagnosisDate", "IsFirst", "ReceptionDoctorName", "ReceptionDoctorId", "ReceptionStatus", "Appeal", "MedicalOrganizationCode", "AuxiliaryInspectionItems", "FirstWesternMedicineCode", "FirstWesternMedicineName", "FirstTmcDiseaseCode", "FirstTmcDiseaseName", "FirstTmcSymptomsCode", "FirstTmcSymptomsName", "Evidence", "Method", "ProjectAdviceCode", "ProjectAdviceContent", "ProjectAdviceRemark", "AdviceDepartmentName", "AdviceDepartmentUserName", "AdviceDepartmentDate", "AdviceDepartmentExamineUserName", "AdviceDepartmentExamineDate", "ExecuteDepartmentName", "ExecuteDepartmentExamineUserName", "ExecuteDepartmentExamineDate", "AdviceStatus", "CancelAdviceSignature", "CancelAdviceDate", "ElectronicNumber", "ResponsibleName", "AllergicContent", "MedicalHistory", "PastHistory", "PhysicalExamination", "Observations", "AuxiliaryInspectionResult", "Phone", "OutpatientId", "MedicalOrganizationName", "OutpatientNo", });
+        new java.lang.String[] { "OutpatientNumber", "MedicalDepartmentName", "MedicalDepartmentId", "PatientName", "PatientId", "Sex", "Birthday", "AgeYear", "AgeMonth", "IsAllergic", "DiagnosisDate", "IsFirst", "ReceptionDoctorName", "ReceptionDoctorId", "ReceptionStatus", "Appeal", "MedicalOrganizationCode", "AuxiliaryInspectionItems", "FirstWesternMedicineCode", "FirstWesternMedicineName", "FirstTmcDiseaseCode", "FirstTmcDiseaseName", "FirstTmcSymptomsCode", "FirstTmcSymptomsName", "Evidence", "Method", "ProjectAdviceCode", "ProjectAdviceContent", "ProjectAdviceRemark", "AdviceDepartmentName", "AdviceDepartmentUserName", "AdviceDepartmentDate", "AdviceDepartmentExamineUserName", "AdviceDepartmentExamineDate", "ExecuteDepartmentName", "ExecuteDepartmentExamineUserName", "ExecuteDepartmentExamineDate", "AdviceStatus", "CancelAdviceSignature", "CancelAdviceDate", "ElectronicNumber", "ResponsibleName", "AllergicContent", "MedicalHistory", "PastHistory", "PhysicalExamination", "Observations", "AuxiliaryInspectionResult", "Phone", "OutpatientId", "MedicalOrganizationName", "OutpatientNo", "HomeEmr", "MaritalEmr", "Temperature", "Respiration", "HeartRate", "Dbp", "Sbp", "Fbg", "Height", "Weight", "Bmi", });
     internal_static_data_medical_CreateTMedicalRecordOutpatientResponse_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_data_medical_CreateTMedicalRecordOutpatientResponse_fieldAccessorTable = new
@@ -36470,7 +40136,7 @@ public final class MedicalRecordOutpatient {
     internal_static_data_medical_UpdateTMedicalRecordOutpatientRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTMedicalRecordOutpatientRequest_descriptor,
-        new java.lang.String[] { "Id", "OutpatientNumber", "MedicalDepartmentName", "MedicalDepartmentId", "PatientName", "PatientId", "Sex", "Birthday", "AgeYear", "AgeMonth", "IsAllergic", "DiagnosisDate", "IsFirst", "ReceptionDoctorName", "ReceptionDoctorId", "ReceptionStatus", "Appeal", "MedicalOrganizationCode", "AuxiliaryInspectionItems", "FirstWesternMedicineCode", "FirstWesternMedicineName", "FirstTmcDiseaseCode", "FirstTmcDiseaseName", "FirstTmcSymptomsCode", "FirstTmcSymptomsName", "Evidence", "Method", "ProjectAdviceCode", "ProjectAdviceContent", "ProjectAdviceRemark", "AdviceDepartmentName", "AdviceDepartmentUserName", "AdviceDepartmentDate", "AdviceDepartmentExamineUserName", "AdviceDepartmentExamineDate", "ExecuteDepartmentName", "ExecuteDepartmentExamineUserName", "ExecuteDepartmentExamineDate", "AdviceStatus", "CancelAdviceSignature", "CancelAdviceDate", "ElectronicNumber", "ResponsibleName", "AllergicContent", "MedicalHistory", "PastHistory", "PhysicalExamination", "Observations", "AuxiliaryInspectionResult", "Phone", "OutpatientId", "MedicalOrganizationName", "OutpatientNo", });
+        new java.lang.String[] { "Id", "OutpatientNumber", "MedicalDepartmentName", "MedicalDepartmentId", "PatientName", "PatientId", "Sex", "Birthday", "AgeYear", "AgeMonth", "IsAllergic", "DiagnosisDate", "IsFirst", "ReceptionDoctorName", "ReceptionDoctorId", "ReceptionStatus", "Appeal", "MedicalOrganizationCode", "AuxiliaryInspectionItems", "FirstWesternMedicineCode", "FirstWesternMedicineName", "FirstTmcDiseaseCode", "FirstTmcDiseaseName", "FirstTmcSymptomsCode", "FirstTmcSymptomsName", "Evidence", "Method", "ProjectAdviceCode", "ProjectAdviceContent", "ProjectAdviceRemark", "AdviceDepartmentName", "AdviceDepartmentUserName", "AdviceDepartmentDate", "AdviceDepartmentExamineUserName", "AdviceDepartmentExamineDate", "ExecuteDepartmentName", "ExecuteDepartmentExamineUserName", "ExecuteDepartmentExamineDate", "AdviceStatus", "CancelAdviceSignature", "CancelAdviceDate", "ElectronicNumber", "ResponsibleName", "AllergicContent", "MedicalHistory", "PastHistory", "PhysicalExamination", "Observations", "AuxiliaryInspectionResult", "Phone", "OutpatientId", "MedicalOrganizationName", "OutpatientNo", "HomeEmr", "MaritalEmr", "Temperature", "Respiration", "HeartRate", "Dbp", "Sbp", "Fbg", "Height", "Weight", "Bmi", });
     internal_static_data_medical_UpdateTMedicalRecordOutpatientResponse_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_UpdateTMedicalRecordOutpatientResponse_fieldAccessorTable = new

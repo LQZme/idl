@@ -324,6 +324,15 @@
         "storeHouseId": {
           "type": "string",
           "title": "药房id"
+        },
+        "subSno": {
+          "type": "integer",
+          "format": "int32",
+          "title": "药材索引"
+        },
+        "drugId": {
+          "type": "string",
+          "title": "药物id"
         }
       }
     },
@@ -567,6 +576,15 @@
         "storeHouseId": {
           "type": "string",
           "title": "药房id"
+        },
+        "subSno": {
+          "type": "integer",
+          "format": "int32",
+          "title": "药材索引"
+        },
+        "drugId": {
+          "type": "string",
+          "title": "药物id"
         }
       }
     },
@@ -751,6 +769,15 @@
         "storeHouseId": {
           "type": "string",
           "title": "药房id"
+        },
+        "subSno": {
+          "type": "integer",
+          "format": "int32",
+          "title": "药材索引"
+        },
+        "drugId": {
+          "type": "string",
+          "title": "药物id"
         }
       }
     },
