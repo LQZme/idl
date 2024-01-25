@@ -1,0 +1,127 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/stroke_dict/stroke_dict.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "StrokeDictService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/stroke_dict": {
+      "get": {
+        "summary": "脑卒中风险等级对应描述及解决方案列表",
+        "operationId": "StrokeDictService_StrokeDict",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/stroke_dictStrokeDictResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "StrokeDictService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    },
+    "stroke_dictStrokeDictResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/stroke_dictSystemConfig"
+          }
+        }
+      }
+    },
+    "stroke_dictSystemConfig": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "risk_level": {
+          "type": "string",
+          "title": "风险等级"
+        },
+        "check_description": {
+          "type": "string",
+          "title": "检查建议"
+        },
+        "check_project_description": {
+          "type": "string",
+          "title": "检查项目及风险因素介绍"
+        },
+        "danger_description": {
+          "type": "string",
+          "title": "脑卒中可干预的危险因素"
+        },
+        "diet_recommend": {
+          "type": "string",
+          "title": "脑供血不足饮食推荐"
+        },
+        "day_suggestion": {
+          "type": "string",
+          "title": "日常建议"
+        },
+        "drug_description": {
+          "type": "string",
+          "title": "药物"
+        },
+        "surgery_description": {
+          "type": "string",
+          "title": "介入手术"
+        }
+      },
+      "title": "脑卒中风险等级对应描述及解决方案字典"
+    }
+  }
+}

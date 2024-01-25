@@ -1075,6 +1075,53 @@
 				]
 			}
 		},
+		"/v1/answer_info": {
+			"post": {
+				"operationId": "SurveyService_GetAnswerInfo",
+				"parameters": [
+					{
+						"description": "患者ID",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "三方ID（检查项id）",
+						"in": "query",
+						"name": "tripartite_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "问卷主表ID",
+						"format": "int64",
+						"in": "query",
+						"name": "survey_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/surveyGetAnswerInfoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "查看答案",
+				"tags": [
+					"SurveyService"
+				]
+			}
+		},
 		"/v1/assistant/question": {
 			"post": {
 				"operationId": "QiboAssistantService_Question",
@@ -8095,6 +8142,103 @@
 				]
 			}
 		},
+		"/v1/stroke_dict": {
+			"get": {
+				"operationId": "StrokeDictService_StrokeDict",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/stroke_dictStrokeDictResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "脑卒中风险等级对应描述及解决方案列表",
+				"tags": [
+					"StrokeDictService"
+				]
+			}
+		},
+		"/v1/survey_question": {
+			"post": {
+				"operationId": "SurveyService_SurveyQuestionCreate",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "survey_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "tripartite_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/surveySurveyQuestionResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "问卷提交",
+				"tags": [
+					"SurveyService"
+				]
+			}
+		},
+		"/v1/survey_question/{survey_code}": {
+			"get": {
+				"operationId": "SurveyService_SurveyQuestion",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "survey_code",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/surveySurveyQuestionResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "脑卒中风险等级对应描述及解决方案列表",
+				"tags": [
+					"SurveyService"
+				]
+			}
+		},
 		"/v1/switch_config": {
 			"get": {
 				"operationId": "ConfigSwitchService_ListSwitchConfig",
@@ -8896,6 +9040,26 @@
 		}
 	},
 	"definitions": {
+		"SurveyQuestionCreateRequestItems": {
+			"properties": {
+				"option_content": {
+					"type": "string"
+				},
+				"option_id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"question_id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"survey_id": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"SystemDictResponseNested": {
 			"properties": {
 				"dict_items": {
@@ -24884,6 +25048,199 @@
 					"type": "array"
 				},
 				"message": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"stroke_dictStrokeDictResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/stroke_dictSystemConfig",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"stroke_dictSystemConfig": {
+			"properties": {
+				"check_description": {
+					"title": "检查建议",
+					"type": "string"
+				},
+				"check_project_description": {
+					"title": "检查项目及风险因素介绍",
+					"type": "string"
+				},
+				"danger_description": {
+					"title": "脑卒中可干预的危险因素",
+					"type": "string"
+				},
+				"day_suggestion": {
+					"title": "日常建议",
+					"type": "string"
+				},
+				"diet_recommend": {
+					"title": "脑供血不足饮食推荐",
+					"type": "string"
+				},
+				"drug_description": {
+					"title": "药物",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"risk_level": {
+					"title": "风险等级",
+					"type": "string"
+				},
+				"surgery_description": {
+					"title": "介入手术",
+					"type": "string"
+				}
+			},
+			"title": "脑卒中风险等级对应描述及解决方案字典",
+			"type": "object"
+		},
+		"surveyGetAnswerInfoResponse": {
+			"properties": {
+				"question_item": {
+					"items": {
+						"$ref": "#/definitions/surveyGetAnswerInfoResponseQuestionItem",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"survey_code": {
+					"type": "string"
+				},
+				"survey_name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"surveyGetAnswerInfoResponseOptionItem": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"index": {
+					"format": "int64",
+					"type": "string"
+				},
+				"option_name": {
+					"type": "string"
+				},
+				"select": {
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"surveyGetAnswerInfoResponseQuestionItem": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"index": {
+					"format": "int64",
+					"type": "string"
+				},
+				"option_item": {
+					"items": {
+						"$ref": "#/definitions/surveyGetAnswerInfoResponseOptionItem",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"question_description": {
+					"type": "string"
+				},
+				"question_name": {
+					"type": "string"
+				},
+				"question_type": {
+					"format": "int64",
+					"type": "string"
+				},
+				"required_flag": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"surveySurveyQuestionResponse": {
+			"properties": {
+				"question_item": {
+					"items": {
+						"$ref": "#/definitions/surveySurveyQuestionResponseQuestionItem",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"survey_code": {
+					"type": "string"
+				},
+				"survey_name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"surveySurveyQuestionResponseOptionItem": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"index": {
+					"format": "int64",
+					"type": "string"
+				},
+				"option_name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"surveySurveyQuestionResponseQuestionItem": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"index": {
+					"format": "int64",
+					"type": "string"
+				},
+				"option_item": {
+					"items": {
+						"$ref": "#/definitions/surveySurveyQuestionResponseOptionItem",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"question_description": {
+					"type": "string"
+				},
+				"question_name": {
+					"type": "string"
+				},
+				"question_type": {
+					"format": "int64",
+					"type": "string"
+				},
+				"required_flag": {
+					"format": "int64",
 					"type": "string"
 				}
 			},

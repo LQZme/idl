@@ -1,0 +1,330 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/survey/survey.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "SurveyService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/answer_info": {
+      "post": {
+        "summary": "查看答案",
+        "operationId": "SurveyService_GetAnswerInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/surveyGetAnswerInfoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "patient_id",
+            "description": "患者ID",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "tripartite_id",
+            "description": "三方ID（检查项id）",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "survey_id",
+            "description": "问卷主表ID",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "SurveyService"
+        ]
+      }
+    },
+    "/v1/survey_question": {
+      "post": {
+        "summary": "问卷提交",
+        "operationId": "SurveyService_SurveyQuestionCreate",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/surveySurveyQuestionResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "survey_code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "patient_id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "tripartite_id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "SurveyService"
+        ]
+      }
+    },
+    "/v1/survey_question/{survey_code}": {
+      "get": {
+        "summary": "脑卒中风险等级对应描述及解决方案列表",
+        "operationId": "SurveyService_SurveyQuestion",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/surveySurveyQuestionResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "survey_code",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "SurveyService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "SurveyQuestionCreateRequestItems": {
+      "type": "object",
+      "properties": {
+        "survey_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "question_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "option_id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "option_content": {
+          "type": "string"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    },
+    "surveyGetAnswerInfoResponse": {
+      "type": "object",
+      "properties": {
+        "survey_name": {
+          "type": "string"
+        },
+        "survey_code": {
+          "type": "string"
+        },
+        "question_item": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/surveyGetAnswerInfoResponseQuestionItem"
+          }
+        }
+      }
+    },
+    "surveyGetAnswerInfoResponseOptionItem": {
+      "type": "object",
+      "properties": {
+        "index": {
+          "type": "string",
+          "format": "int64"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "option_name": {
+          "type": "string"
+        },
+        "select": {
+          "type": "boolean"
+        }
+      }
+    },
+    "surveyGetAnswerInfoResponseQuestionItem": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "index": {
+          "type": "string",
+          "format": "int64"
+        },
+        "question_type": {
+          "type": "string",
+          "format": "int64"
+        },
+        "question_name": {
+          "type": "string"
+        },
+        "question_description": {
+          "type": "string"
+        },
+        "required_flag": {
+          "type": "string",
+          "format": "int64"
+        },
+        "option_item": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/surveyGetAnswerInfoResponseOptionItem"
+          }
+        }
+      }
+    },
+    "surveySurveyQuestionResponse": {
+      "type": "object",
+      "properties": {
+        "survey_name": {
+          "type": "string"
+        },
+        "survey_code": {
+          "type": "string"
+        },
+        "question_item": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/surveySurveyQuestionResponseQuestionItem"
+          }
+        }
+      }
+    },
+    "surveySurveyQuestionResponseOptionItem": {
+      "type": "object",
+      "properties": {
+        "index": {
+          "type": "string",
+          "format": "int64"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "option_name": {
+          "type": "string"
+        }
+      }
+    },
+    "surveySurveyQuestionResponseQuestionItem": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "index": {
+          "type": "string",
+          "format": "int64"
+        },
+        "question_type": {
+          "type": "string",
+          "format": "int64"
+        },
+        "question_name": {
+          "type": "string"
+        },
+        "question_description": {
+          "type": "string"
+        },
+        "required_flag": {
+          "type": "string",
+          "format": "int64"
+        },
+        "option_item": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/surveySurveyQuestionResponseOptionItem"
+          }
+        }
+      }
+    }
+  }
+}
