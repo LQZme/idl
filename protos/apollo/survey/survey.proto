@@ -10,14 +10,14 @@ import "google/protobuf/struct.proto";
 import "google/api/annotations.proto";
 
 service SurveyService {
-  // 脑卒中风险等级对应描述及解决方案列表
+  // 题目列表
   rpc SurveyQuestion(SurveyQuestionRequest) returns(SurveyQuestionResponse) {
     option (google.api.http) = {
       get: "/v1/survey_question/{survey_code}"
     };
   }
   // 问卷提交
-  rpc SurveyQuestionCreate(SurveyQuestionCreateRequest) returns(SurveyQuestionResponse) {
+  rpc SurveyQuestionCreate(SurveyQuestionCreateRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/v1/survey_question"
     };
@@ -91,7 +91,6 @@ message SurveyQuestionRequest {
 
 message SurveyQuestionResponse {
   message OptionItem {
-    int64 index = 3;
     int64 id = 1;
     string option_name = 2;
   }
@@ -126,7 +125,7 @@ message SurveyQuestionCreateRequest {
 message GetAnswerInfoRequest {
   string patient_id = 1; // 患者ID
   string tripartite_id = 2; // 三方ID（检查项id）
-  int64 survey_id = 3; //问卷主表ID
+  string survey_code = 3; //问卷主表ID
 }
 
 message GetAnswerInfoResponse {
