@@ -1,0 +1,151 @@
+syntax = "proto3";
+
+package apollo.survey;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/survey";
+option java_package = "apollo.survey";
+option java_outer_classname = "SurveyClass";
+import "google/protobuf/empty.proto";
+import "google/protobuf/struct.proto";
+import "google/api/annotations.proto";
+
+service SurveyService {
+  // 脑卒中风险等级对应描述及解决方案列表
+  rpc SurveyQuestion(SurveyQuestionRequest) returns(SurveyQuestionResponse) {
+    option (google.api.http) = {
+      get: "/v1/survey_question/{survey_code}"
+    };
+  }
+  // 问卷提交
+  rpc SurveyQuestionCreate(SurveyQuestionCreateRequest) returns(SurveyQuestionResponse) {
+    option (google.api.http) = {
+      post: "/v1/survey_question"
+    };
+  }
+
+  // 查看答案
+  rpc GetAnswerInfo(GetAnswerInfoRequest) returns(GetAnswerInfoResponse) {
+    option (google.api.http) = {
+      post: "/v1/answer_info"
+    };
+  }
+}
+
+
+// 调查问卷主表
+message SurveyInfo {
+  int64 id = 1;
+  string survey_name = 2; // 主题
+  string survey_code = 3; //问卷唯一标识
+  string survey_description = 4; //描述
+  int64 status = 5; // '0暂存 1 发布 2已结束 3已失效'
+  string create_date = 6; // 创建时间
+  string update_date = 7; // 更新时间
+  string creator_id = 8; // 创建人员ID
+}
+
+// 调查问卷问题主表
+message QuestionInfo {
+  int64 id = 1;
+  int64 survey_id = 2; // 关联调查问卷主表ID
+  int64 question_type = 3; //1 单选 2多选 3填空
+  string question_name = 4; //问题主题
+  string question_description = 5; // 问题描述
+  int64 question_sort = 6; // 排序
+  int64 required_flag = 7; // 0 必填 1非必填
+}
+
+// 调查问卷问题选项主表
+message OptionInfo {
+  int64 id = 1;
+  int64 survey_id = 2; // 调查问卷ID
+  int64 question_id = 3; // 问题ID
+  string option_name = 4; //选项名称
+  int64 option_sort = 5; //选项排序
+}
+
+// 用户答案表
+message answer_info {
+  int64 id = 1;
+  string patient_id = 2; // 患者ID
+  string tripartite_id = 3; // 三方ID（检查项id）
+  int64 survey_id = 4; //问卷主表ID
+  int64 question_id = 5; //问题主表ID
+  int64 option_id = 6; //选项主表id
+  string option_content = 7; //答案内容
+  string create_date = 8; //创建时间
+}
+
+// 用户答案历史表
+message answer_history {
+  int64 id = 1;
+  string patient_id = 2; // 患者ID
+  string tripartite_id = 3; // 三方ID（检查项id）
+  int64 survey_id = 4; //问卷主表ID
+  string create_date = 5; //创建时间
+}
+
+message SurveyQuestionRequest {
+  string survey_code = 1;
+}
+
+message SurveyQuestionResponse {
+  message OptionItem {
+    int64 index = 3;
+    int64 id = 1;
+    string option_name = 2;
+  }
+  message QuestionItem {
+    int64 id = 1;
+    int64 index = 7;
+    int64 question_type = 2;
+    string question_name = 3;
+    string question_description = 4;
+    int64 required_flag = 5;
+    repeated OptionItem option_item = 6;
+  }
+  string survey_name = 1;
+  string survey_code = 2;
+  repeated QuestionItem question_item = 3;
+}
+
+message SurveyQuestionCreateRequest {
+  message Items {
+    int64 survey_id = 1;
+    int64 question_id = 2;
+    int64 option_id = 3;
+    string option_content = 4;
+  }
+
+  string survey_code = 1;
+  string patient_id = 2;
+  string tripartite_id = 3;
+  repeated Items items = 4;
+}
+
+message GetAnswerInfoRequest {
+  string patient_id = 1; // 患者ID
+  string tripartite_id = 2; // 三方ID（检查项id）
+  int64 survey_id = 3; //问卷主表ID
+}
+
+message GetAnswerInfoResponse {
+  message OptionItem {
+    int64 index = 3;
+    int64 id = 1;
+    string option_name = 2;
+    bool select = 4;
+  }
+  message QuestionItem {
+    int64 id = 1;
+    int64 index = 7;
+    int64 question_type = 2;
+    string question_name = 3;
+    string question_description = 4;
+    int64 required_flag = 5;
+    repeated OptionItem option_item = 6;
+  }
+  string survey_name = 1;
+  string survey_code = 2;
+  repeated QuestionItem question_item = 3;
+}
