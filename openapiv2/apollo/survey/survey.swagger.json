@@ -36,25 +36,12 @@
         },
         "parameters": [
           {
-            "name": "patient_id",
-            "description": "患者ID",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "tripartite_id",
-            "description": "三方ID（检查项id）",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "survey_code",
-            "description": "问卷主表ID",
-            "in": "query",
-            "required": false,
-            "type": "string"
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/surveyGetAnswerInfoRequest"
+            }
           }
         ],
         "tags": [
@@ -83,22 +70,12 @@
         },
         "parameters": [
           {
-            "name": "survey_code",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "patient_id",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "tripartite_id",
-            "in": "query",
-            "required": false,
-            "type": "string"
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/surveySurveyQuestionCreateRequest"
+            }
           }
         ],
         "tags": [
@@ -187,6 +164,23 @@
         }
       }
     },
+    "surveyGetAnswerInfoRequest": {
+      "type": "object",
+      "properties": {
+        "patient_id": {
+          "type": "string",
+          "title": "患者ID"
+        },
+        "tripartite_id": {
+          "type": "string",
+          "title": "三方ID（检查项id）"
+        },
+        "survey_code": {
+          "type": "string",
+          "title": "问卷主表ID"
+        }
+      }
+    },
     "surveyGetAnswerInfoResponse": {
       "type": "object",
       "properties": {
@@ -254,6 +248,27 @@
           "items": {
             "type": "object",
             "$ref": "#/definitions/surveyGetAnswerInfoResponseOptionItem"
+          }
+        }
+      }
+    },
+    "surveySurveyQuestionCreateRequest": {
+      "type": "object",
+      "properties": {
+        "survey_code": {
+          "type": "string"
+        },
+        "patient_id": {
+          "type": "string"
+        },
+        "tripartite_id": {
+          "type": "string"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/SurveyQuestionCreateRequestItems"
           }
         }
       }

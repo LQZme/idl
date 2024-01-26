@@ -16432,19 +16432,19 @@ public final class SurveyClass {
       "tion_name\030\003 \001(\t\022\034\n\024question_description\030" +
       "\004 \001(\t\022\025\n\rrequired_flag\030\005 \001(\003\022D\n\013option_i" +
       "tem\030\006 \003(\0132/.apollo.survey.GetAnswerInfoR" +
-      "esponse.OptionItem2\210\003\n\rSurveyService\022\210\001\n" +
+      "esponse.OptionItem2\216\003\n\rSurveyService\022\210\001\n" +
       "\016SurveyQuestion\022$.apollo.survey.SurveyQu" +
       "estionRequest\032%.apollo.survey.SurveyQues" +
       "tionResponse\")\202\323\344\223\002#\022!/v1/survey_questio" +
-      "n/{survey_code}\022w\n\024SurveyQuestionCreate\022" +
+      "n/{survey_code}\022z\n\024SurveyQuestionCreate\022" +
       "*.apollo.survey.SurveyQuestionCreateRequ" +
-      "est\032\026.google.protobuf.Empty\"\033\202\323\344\223\002\025\"\023/v1" +
-      "/survey_question\022s\n\rGetAnswerInfo\022#.apol" +
-      "lo.survey.GetAnswerInfoRequest\032$.apollo." +
-      "survey.GetAnswerInfoResponse\"\027\202\323\344\223\002\021\"\017/v" +
-      "1/answer_infoBM\n\rapollo.surveyB\013SurveyCl" +
-      "assZ/gitlab.yzygs.com/physician/idl/go/a" +
-      "pollo/surveyb\006proto3"
+      "est\032\026.google.protobuf.Empty\"\036\202\323\344\223\002\030\"\023/v1" +
+      "/survey_question:\001*\022v\n\rGetAnswerInfo\022#.a" +
+      "pollo.survey.GetAnswerInfoRequest\032$.apol" +
+      "lo.survey.GetAnswerInfoResponse\"\032\202\323\344\223\002\024\"" +
+      "\017/v1/answer_info:\001*BM\n\rapollo.surveyB\013Su" +
+      "rveyClassZ/gitlab.yzygs.com/physician/id" +
+      "l/go/apollo/surveyb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
