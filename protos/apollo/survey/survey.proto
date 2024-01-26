@@ -19,6 +19,7 @@ service SurveyService {
   // 问卷提交
   rpc SurveyQuestionCreate(SurveyQuestionCreateRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
+      body: "*",
       post: "/v1/survey_question"
     };
   }
@@ -26,6 +27,7 @@ service SurveyService {
   // 查看答案
   rpc GetAnswerInfo(GetAnswerInfoRequest) returns(GetAnswerInfoResponse) {
     option (google.api.http) = {
+      body: "*",
       post: "/v1/answer_info"
     };
   }

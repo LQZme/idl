@@ -144,7 +144,7 @@ message MechanismAuthorizeChangeStatusRequest {
 
 message MechanismAuthorizeItems {
   int64   id = 1;
-    string  mechanism_code = 2; // 机构code
+  string  mechanism_code = 2; // 机构code
   string  mechanism_name = 3; // 机构名称
   int64   status = 4; // 状态 1开启 -1停用
   string  config_item = 5; // 配置项列表
