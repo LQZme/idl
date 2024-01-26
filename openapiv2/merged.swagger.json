@@ -9029,10 +9029,6 @@
 				"question_id": {
 					"format": "int64",
 					"type": "string"
-				},
-				"survey_id": {
-					"format": "int64",
-					"type": "string"
 				}
 			},
 			"type": "object"
@@ -25119,27 +25115,15 @@
 			},
 			"type": "object"
 		},
-		"surveyGetAnswerInfoResponseOptionItem": {
-			"properties": {
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"index": {
-					"format": "int64",
-					"type": "string"
-				},
-				"option_name": {
-					"type": "string"
-				},
-				"select": {
-					"type": "boolean"
-				}
-			},
-			"type": "object"
-		},
 		"surveyGetAnswerInfoResponseQuestionItem": {
 			"properties": {
+				"answer": {
+					"type": "string"
+				},
+				"answer_id": {
+					"format": "int64",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"type": "string"
@@ -25147,13 +25131,6 @@
 				"index": {
 					"format": "int64",
 					"type": "string"
-				},
-				"option_item": {
-					"items": {
-						"$ref": "#/definitions/surveyGetAnswerInfoResponseOptionItem",
-						"type": "object"
-					},
-					"type": "array"
 				},
 				"question_description": {
 					"type": "string"

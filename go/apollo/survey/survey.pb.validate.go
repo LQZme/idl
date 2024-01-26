@@ -1515,8 +1515,6 @@ func (m *SurveyQuestionCreateRequest_Items) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for SurveyId
-
 	// no validation rules for QuestionId
 
 	// no validation rules for OptionId
@@ -1633,8 +1631,6 @@ func (m *GetAnswerInfoResponse_OptionItem) validate(all bool) error {
 	// no validation rules for Id
 
 	// no validation rules for OptionName
-
-	// no validation rules for Select
 
 	if len(errors) > 0 {
 		return GetAnswerInfoResponse_OptionItemMultiError(errors)
@@ -1753,39 +1749,9 @@ func (m *GetAnswerInfoResponse_QuestionItem) validate(all bool) error {
 
 	// no validation rules for RequiredFlag
 
-	for idx, item := range m.GetOptionItem() {
-		_, _ = idx, item
+	// no validation rules for AnswerId
 
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, GetAnswerInfoResponse_QuestionItemValidationError{
-						field:  fmt.Sprintf("OptionItem[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, GetAnswerInfoResponse_QuestionItemValidationError{
-						field:  fmt.Sprintf("OptionItem[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return GetAnswerInfoResponse_QuestionItemValidationError{
-					field:  fmt.Sprintf("OptionItem[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
+	// no validation rules for Answer
 
 	if len(errors) > 0 {
 		return GetAnswerInfoResponse_QuestionItemMultiError(errors)
