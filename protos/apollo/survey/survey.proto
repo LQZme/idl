@@ -112,12 +112,10 @@ message SurveyQuestionResponse {
 
 message SurveyQuestionCreateRequest {
   message Items {
-    int64 survey_id = 1;
-    int64 question_id = 2;
-    int64 option_id = 3;
-    string option_content = 4;
+    int64  question_id = 1;
+    int64  option_id = 2;
+    string option_content = 3;
   }
-
   string survey_code = 1;
   string patient_id = 2;
   string tripartite_id = 3;
@@ -135,16 +133,16 @@ message GetAnswerInfoResponse {
     int64 index = 3;
     int64 id = 1;
     string option_name = 2;
-    bool select = 4;
   }
   message QuestionItem {
-    int64 id = 1;
-    int64 index = 7;
-    int64 question_type = 2;
-    string question_name = 3;
-    string question_description = 4;
-    int64 required_flag = 5;
-    repeated OptionItem option_item = 6;
+    int64   id = 1;
+    int64   index = 7;
+    int64   question_type = 2;
+    string  question_name = 3;
+    string  question_description = 4;
+    int64   required_flag = 5;
+    int64   answer_id = 6;
+    string  answer = 8;
   }
   string survey_name = 1;
   string survey_code = 2;
