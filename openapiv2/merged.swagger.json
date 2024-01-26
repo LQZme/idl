@@ -25115,6 +25115,22 @@
 			},
 			"type": "object"
 		},
+		"surveyGetAnswerInfoResponseOptionItem": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"index": {
+					"format": "int64",
+					"type": "string"
+				},
+				"option_name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"surveyGetAnswerInfoResponseQuestionItem": {
 			"properties": {
 				"answer": {
@@ -25131,6 +25147,13 @@
 				"index": {
 					"format": "int64",
 					"type": "string"
+				},
+				"option_item": {
+					"items": {
+						"$ref": "#/definitions/surveyGetAnswerInfoResponseOptionItem",
+						"type": "object"
+					},
+					"type": "array"
 				},
 				"question_description": {
 					"type": "string"

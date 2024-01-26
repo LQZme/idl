@@ -13861,6 +13861,30 @@ public final class SurveyClass {
        */
       com.google.protobuf.ByteString
           getAnswerBytes();
+
+      /**
+       * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+       */
+      java.util.List<apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem> 
+          getOptionItemList();
+      /**
+       * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+       */
+      apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem getOptionItem(int index);
+      /**
+       * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+       */
+      int getOptionItemCount();
+      /**
+       * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+       */
+      java.util.List<? extends apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItemOrBuilder> 
+          getOptionItemOrBuilderList();
+      /**
+       * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+       */
+      apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItemOrBuilder getOptionItemOrBuilder(
+          int index);
     }
     /**
      * Protobuf type {@code apollo.survey.GetAnswerInfoResponse.QuestionItem}
@@ -13878,6 +13902,7 @@ public final class SurveyClass {
         questionName_ = "";
         questionDescription_ = "";
         answer_ = "";
+        optionItem_ = java.util.Collections.emptyList();
       }
 
       @java.lang.Override
@@ -14072,6 +14097,47 @@ public final class SurveyClass {
         }
       }
 
+      public static final int OPTION_ITEM_FIELD_NUMBER = 9;
+      @SuppressWarnings("serial")
+      private java.util.List<apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem> optionItem_;
+      /**
+       * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+       */
+      @java.lang.Override
+      public java.util.List<apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem> getOptionItemList() {
+        return optionItem_;
+      }
+      /**
+       * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+       */
+      @java.lang.Override
+      public java.util.List<? extends apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItemOrBuilder> 
+          getOptionItemOrBuilderList() {
+        return optionItem_;
+      }
+      /**
+       * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+       */
+      @java.lang.Override
+      public int getOptionItemCount() {
+        return optionItem_.size();
+      }
+      /**
+       * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+       */
+      @java.lang.Override
+      public apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem getOptionItem(int index) {
+        return optionItem_.get(index);
+      }
+      /**
+       * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+       */
+      @java.lang.Override
+      public apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItemOrBuilder getOptionItemOrBuilder(
+          int index) {
+        return optionItem_.get(index);
+      }
+
       private byte memoizedIsInitialized = -1;
       @java.lang.Override
       public final boolean isInitialized() {
@@ -14109,6 +14175,9 @@ public final class SurveyClass {
         }
         if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(answer_)) {
           com.google.protobuf.GeneratedMessageV3.writeString(output, 8, answer_);
+        }
+        for (int i = 0; i < optionItem_.size(); i++) {
+          output.writeMessage(9, optionItem_.get(i));
         }
         getUnknownFields().writeTo(output);
       }
@@ -14148,6 +14217,10 @@ public final class SurveyClass {
         if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(answer_)) {
           size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, answer_);
         }
+        for (int i = 0; i < optionItem_.size(); i++) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(9, optionItem_.get(i));
+        }
         size += getUnknownFields().getSerializedSize();
         memoizedSize = size;
         return size;
@@ -14179,6 +14252,8 @@ public final class SurveyClass {
             != other.getAnswerId()) return false;
         if (!getAnswer()
             .equals(other.getAnswer())) return false;
+        if (!getOptionItemList()
+            .equals(other.getOptionItemList())) return false;
         if (!getUnknownFields().equals(other.getUnknownFields())) return false;
         return true;
       }
@@ -14211,6 +14286,10 @@ public final class SurveyClass {
             getAnswerId());
         hash = (37 * hash) + ANSWER_FIELD_NUMBER;
         hash = (53 * hash) + getAnswer().hashCode();
+        if (getOptionItemCount() > 0) {
+          hash = (37 * hash) + OPTION_ITEM_FIELD_NUMBER;
+          hash = (53 * hash) + getOptionItemList().hashCode();
+        }
         hash = (29 * hash) + getUnknownFields().hashCode();
         memoizedHashCode = hash;
         return hash;
@@ -14350,6 +14429,13 @@ public final class SurveyClass {
           requiredFlag_ = 0L;
           answerId_ = 0L;
           answer_ = "";
+          if (optionItemBuilder_ == null) {
+            optionItem_ = java.util.Collections.emptyList();
+          } else {
+            optionItem_ = null;
+            optionItemBuilder_.clear();
+          }
+          bitField0_ = (bitField0_ & ~0x00000100);
           return this;
         }
 
@@ -14376,9 +14462,22 @@ public final class SurveyClass {
         @java.lang.Override
         public apollo.survey.SurveyClass.GetAnswerInfoResponse.QuestionItem buildPartial() {
           apollo.survey.SurveyClass.GetAnswerInfoResponse.QuestionItem result = new apollo.survey.SurveyClass.GetAnswerInfoResponse.QuestionItem(this);
+          buildPartialRepeatedFields(result);
           if (bitField0_ != 0) { buildPartial0(result); }
           onBuilt();
           return result;
+        }
+
+        private void buildPartialRepeatedFields(apollo.survey.SurveyClass.GetAnswerInfoResponse.QuestionItem result) {
+          if (optionItemBuilder_ == null) {
+            if (((bitField0_ & 0x00000100) != 0)) {
+              optionItem_ = java.util.Collections.unmodifiableList(optionItem_);
+              bitField0_ = (bitField0_ & ~0x00000100);
+            }
+            result.optionItem_ = optionItem_;
+          } else {
+            result.optionItem_ = optionItemBuilder_.build();
+          }
         }
 
         private void buildPartial0(apollo.survey.SurveyClass.GetAnswerInfoResponse.QuestionItem result) {
@@ -14483,6 +14582,32 @@ public final class SurveyClass {
             bitField0_ |= 0x00000080;
             onChanged();
           }
+          if (optionItemBuilder_ == null) {
+            if (!other.optionItem_.isEmpty()) {
+              if (optionItem_.isEmpty()) {
+                optionItem_ = other.optionItem_;
+                bitField0_ = (bitField0_ & ~0x00000100);
+              } else {
+                ensureOptionItemIsMutable();
+                optionItem_.addAll(other.optionItem_);
+              }
+              onChanged();
+            }
+          } else {
+            if (!other.optionItem_.isEmpty()) {
+              if (optionItemBuilder_.isEmpty()) {
+                optionItemBuilder_.dispose();
+                optionItemBuilder_ = null;
+                optionItem_ = other.optionItem_;
+                bitField0_ = (bitField0_ & ~0x00000100);
+                optionItemBuilder_ = 
+                  com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                     getOptionItemFieldBuilder() : null;
+              } else {
+                optionItemBuilder_.addAllMessages(other.optionItem_);
+              }
+            }
+          }
           this.mergeUnknownFields(other.getUnknownFields());
           onChanged();
           return this;
@@ -14549,6 +14674,19 @@ public final class SurveyClass {
                   bitField0_ |= 0x00000080;
                   break;
                 } // case 66
+                case 74: {
+                  apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem m =
+                      input.readMessage(
+                          apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem.parser(),
+                          extensionRegistry);
+                  if (optionItemBuilder_ == null) {
+                    ensureOptionItemIsMutable();
+                    optionItem_.add(m);
+                  } else {
+                    optionItemBuilder_.addMessage(m);
+                  }
+                  break;
+                } // case 74
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -14940,6 +15078,246 @@ public final class SurveyClass {
           bitField0_ |= 0x00000080;
           onChanged();
           return this;
+        }
+
+        private java.util.List<apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem> optionItem_ =
+          java.util.Collections.emptyList();
+        private void ensureOptionItemIsMutable() {
+          if (!((bitField0_ & 0x00000100) != 0)) {
+            optionItem_ = new java.util.ArrayList<apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem>(optionItem_);
+            bitField0_ |= 0x00000100;
+           }
+        }
+
+        private com.google.protobuf.RepeatedFieldBuilderV3<
+            apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem, apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem.Builder, apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItemOrBuilder> optionItemBuilder_;
+
+        /**
+         * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+         */
+        public java.util.List<apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem> getOptionItemList() {
+          if (optionItemBuilder_ == null) {
+            return java.util.Collections.unmodifiableList(optionItem_);
+          } else {
+            return optionItemBuilder_.getMessageList();
+          }
+        }
+        /**
+         * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+         */
+        public int getOptionItemCount() {
+          if (optionItemBuilder_ == null) {
+            return optionItem_.size();
+          } else {
+            return optionItemBuilder_.getCount();
+          }
+        }
+        /**
+         * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+         */
+        public apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem getOptionItem(int index) {
+          if (optionItemBuilder_ == null) {
+            return optionItem_.get(index);
+          } else {
+            return optionItemBuilder_.getMessage(index);
+          }
+        }
+        /**
+         * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+         */
+        public Builder setOptionItem(
+            int index, apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem value) {
+          if (optionItemBuilder_ == null) {
+            if (value == null) {
+              throw new NullPointerException();
+            }
+            ensureOptionItemIsMutable();
+            optionItem_.set(index, value);
+            onChanged();
+          } else {
+            optionItemBuilder_.setMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+         */
+        public Builder setOptionItem(
+            int index, apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem.Builder builderForValue) {
+          if (optionItemBuilder_ == null) {
+            ensureOptionItemIsMutable();
+            optionItem_.set(index, builderForValue.build());
+            onChanged();
+          } else {
+            optionItemBuilder_.setMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+         */
+        public Builder addOptionItem(apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem value) {
+          if (optionItemBuilder_ == null) {
+            if (value == null) {
+              throw new NullPointerException();
+            }
+            ensureOptionItemIsMutable();
+            optionItem_.add(value);
+            onChanged();
+          } else {
+            optionItemBuilder_.addMessage(value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+         */
+        public Builder addOptionItem(
+            int index, apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem value) {
+          if (optionItemBuilder_ == null) {
+            if (value == null) {
+              throw new NullPointerException();
+            }
+            ensureOptionItemIsMutable();
+            optionItem_.add(index, value);
+            onChanged();
+          } else {
+            optionItemBuilder_.addMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+         */
+        public Builder addOptionItem(
+            apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem.Builder builderForValue) {
+          if (optionItemBuilder_ == null) {
+            ensureOptionItemIsMutable();
+            optionItem_.add(builderForValue.build());
+            onChanged();
+          } else {
+            optionItemBuilder_.addMessage(builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+         */
+        public Builder addOptionItem(
+            int index, apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem.Builder builderForValue) {
+          if (optionItemBuilder_ == null) {
+            ensureOptionItemIsMutable();
+            optionItem_.add(index, builderForValue.build());
+            onChanged();
+          } else {
+            optionItemBuilder_.addMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+         */
+        public Builder addAllOptionItem(
+            java.lang.Iterable<? extends apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem> values) {
+          if (optionItemBuilder_ == null) {
+            ensureOptionItemIsMutable();
+            com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                values, optionItem_);
+            onChanged();
+          } else {
+            optionItemBuilder_.addAllMessages(values);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+         */
+        public Builder clearOptionItem() {
+          if (optionItemBuilder_ == null) {
+            optionItem_ = java.util.Collections.emptyList();
+            bitField0_ = (bitField0_ & ~0x00000100);
+            onChanged();
+          } else {
+            optionItemBuilder_.clear();
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+         */
+        public Builder removeOptionItem(int index) {
+          if (optionItemBuilder_ == null) {
+            ensureOptionItemIsMutable();
+            optionItem_.remove(index);
+            onChanged();
+          } else {
+            optionItemBuilder_.remove(index);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+         */
+        public apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem.Builder getOptionItemBuilder(
+            int index) {
+          return getOptionItemFieldBuilder().getBuilder(index);
+        }
+        /**
+         * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+         */
+        public apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItemOrBuilder getOptionItemOrBuilder(
+            int index) {
+          if (optionItemBuilder_ == null) {
+            return optionItem_.get(index);  } else {
+            return optionItemBuilder_.getMessageOrBuilder(index);
+          }
+        }
+        /**
+         * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+         */
+        public java.util.List<? extends apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItemOrBuilder> 
+             getOptionItemOrBuilderList() {
+          if (optionItemBuilder_ != null) {
+            return optionItemBuilder_.getMessageOrBuilderList();
+          } else {
+            return java.util.Collections.unmodifiableList(optionItem_);
+          }
+        }
+        /**
+         * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+         */
+        public apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem.Builder addOptionItemBuilder() {
+          return getOptionItemFieldBuilder().addBuilder(
+              apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem.getDefaultInstance());
+        }
+        /**
+         * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+         */
+        public apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem.Builder addOptionItemBuilder(
+            int index) {
+          return getOptionItemFieldBuilder().addBuilder(
+              index, apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem.getDefaultInstance());
+        }
+        /**
+         * <code>repeated .apollo.survey.GetAnswerInfoResponse.OptionItem option_item = 9;</code>
+         */
+        public java.util.List<apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem.Builder> 
+             getOptionItemBuilderList() {
+          return getOptionItemFieldBuilder().getBuilderList();
+        }
+        private com.google.protobuf.RepeatedFieldBuilderV3<
+            apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem, apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem.Builder, apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItemOrBuilder> 
+            getOptionItemFieldBuilder() {
+          if (optionItemBuilder_ == null) {
+            optionItemBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+                apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem, apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItem.Builder, apollo.survey.SurveyClass.GetAnswerInfoResponse.OptionItemOrBuilder>(
+                    optionItem_,
+                    ((bitField0_ & 0x00000100) != 0),
+                    getParentForChildren(),
+                    isClean());
+            optionItem_ = null;
+          }
+          return optionItemBuilder_;
         }
         @java.lang.Override
         public final Builder setUnknownFields(
@@ -16118,28 +16496,30 @@ public final class SurveyClass {
       "ption_id\030\002 \001(\003\022\026\n\016option_content\030\003 \001(\t\"V" +
       "\n\024GetAnswerInfoRequest\022\022\n\npatient_id\030\001 \001" +
       "(\t\022\025\n\rtripartite_id\030\002 \001(\t\022\023\n\013survey_code" +
-      "\030\003 \001(\t\"\373\002\n\025GetAnswerInfoResponse\022\023\n\013surv" +
+      "\030\003 \001(\t\"\301\003\n\025GetAnswerInfoResponse\022\023\n\013surv" +
       "ey_name\030\001 \001(\t\022\023\n\013survey_code\030\002 \001(\t\022H\n\rqu" +
       "estion_item\030\003 \003(\01321.apollo.survey.GetAns" +
       "werInfoResponse.QuestionItem\032<\n\nOptionIt" +
       "em\022\r\n\005index\030\003 \001(\003\022\n\n\002id\030\001 \001(\003\022\023\n\013option_" +
-      "name\030\002 \001(\t\032\257\001\n\014QuestionItem\022\n\n\002id\030\001 \001(\003\022" +
+      "name\030\002 \001(\t\032\365\001\n\014QuestionItem\022\n\n\002id\030\001 \001(\003\022" +
       "\r\n\005index\030\007 \001(\003\022\025\n\rquestion_type\030\002 \001(\003\022\025\n" +
       "\rquestion_name\030\003 \001(\t\022\034\n\024question_descrip" +
       "tion\030\004 \001(\t\022\025\n\rrequired_flag\030\005 \001(\003\022\021\n\tans" +
-      "wer_id\030\006 \001(\003\022\016\n\006answer\030\010 \001(\t2\216\003\n\rSurveyS" +
-      "ervice\022\210\001\n\016SurveyQuestion\022$.apollo.surve" +
-      "y.SurveyQuestionRequest\032%.apollo.survey." +
-      "SurveyQuestionResponse\")\202\323\344\223\002#\022!/v1/surv" +
-      "ey_question/{survey_code}\022z\n\024SurveyQuest" +
-      "ionCreate\022*.apollo.survey.SurveyQuestion" +
-      "CreateRequest\032\026.google.protobuf.Empty\"\036\202" +
-      "\323\344\223\002\030\"\023/v1/survey_question:\001*\022v\n\rGetAnsw" +
-      "erInfo\022#.apollo.survey.GetAnswerInfoRequ" +
-      "est\032$.apollo.survey.GetAnswerInfoRespons" +
-      "e\"\032\202\323\344\223\002\024\"\017/v1/answer_info:\001*BM\n\rapollo." +
-      "surveyB\013SurveyClassZ/gitlab.yzygs.com/ph" +
-      "ysician/idl/go/apollo/surveyb\006proto3"
+      "wer_id\030\006 \001(\003\022\016\n\006answer\030\010 \001(\t\022D\n\013option_i" +
+      "tem\030\t \003(\0132/.apollo.survey.GetAnswerInfoR" +
+      "esponse.OptionItem2\216\003\n\rSurveyService\022\210\001\n" +
+      "\016SurveyQuestion\022$.apollo.survey.SurveyQu" +
+      "estionRequest\032%.apollo.survey.SurveyQues" +
+      "tionResponse\")\202\323\344\223\002#\022!/v1/survey_questio" +
+      "n/{survey_code}\022z\n\024SurveyQuestionCreate\022" +
+      "*.apollo.survey.SurveyQuestionCreateRequ" +
+      "est\032\026.google.protobuf.Empty\"\036\202\323\344\223\002\030\"\023/v1" +
+      "/survey_question:\001*\022v\n\rGetAnswerInfo\022#.a" +
+      "pollo.survey.GetAnswerInfoRequest\032$.apol" +
+      "lo.survey.GetAnswerInfoResponse\"\032\202\323\344\223\002\024\"" +
+      "\017/v1/answer_info:\001*BM\n\rapollo.surveyB\013Su" +
+      "rveyClassZ/gitlab.yzygs.com/physician/id" +
+      "l/go/apollo/surveyb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -16237,7 +16617,7 @@ public final class SurveyClass {
     internal_static_apollo_survey_GetAnswerInfoResponse_QuestionItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_survey_GetAnswerInfoResponse_QuestionItem_descriptor,
-        new java.lang.String[] { "Id", "Index", "QuestionType", "QuestionName", "QuestionDescription", "RequiredFlag", "AnswerId", "Answer", });
+        new java.lang.String[] { "Id", "Index", "QuestionType", "QuestionName", "QuestionDescription", "RequiredFlag", "AnswerId", "Answer", "OptionItem", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

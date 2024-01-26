@@ -195,6 +195,22 @@
         }
       }
     },
+    "surveyGetAnswerInfoResponseOptionItem": {
+      "type": "object",
+      "properties": {
+        "index": {
+          "type": "string",
+          "format": "int64"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "option_name": {
+          "type": "string"
+        }
+      }
+    },
     "surveyGetAnswerInfoResponseQuestionItem": {
       "type": "object",
       "properties": {
@@ -226,6 +242,13 @@
         },
         "answer": {
           "type": "string"
+        },
+        "option_item": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/surveyGetAnswerInfoResponseOptionItem"
+          }
         }
       }
     },
