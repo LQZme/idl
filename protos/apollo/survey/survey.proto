@@ -65,7 +65,7 @@ message answer_info {
   string tripartite_id = 3; // 三方ID（检查项id）
   int64 survey_id = 4; //问卷主表ID
   int64 question_id = 5; //问题主表ID
-  int64 option_id = 6; //选项主表id
+  string option_id = 6; //选项主表id
   string option_content = 7; //答案内容
   string create_date = 8; //创建时间
 }
