@@ -88,7 +88,9 @@ message answer_history {
 }
 
 message SurveyQuestionRequest {
-  string survey_code = 1;
+  string survey_code = 1; //问卷主表ID
+  string patient_id = 2; // 患者ID
+  string tripartite_id = 3; // 三方ID（检查项id）
 }
 
 message SurveyQuestionResponse {
