@@ -8190,9 +8190,24 @@
 				"operationId": "SurveyService_SurveyQuestion",
 				"parameters": [
 					{
+						"description": "问卷主表ID",
 						"in": "path",
 						"name": "survey_code",
 						"required": true,
+						"type": "string"
+					},
+					{
+						"description": "患者ID",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "三方ID（检查项id）",
+						"in": "query",
+						"name": "tripartite_id",
+						"required": false,
 						"type": "string"
 					}
 				],

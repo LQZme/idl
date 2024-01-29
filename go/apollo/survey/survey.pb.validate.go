@@ -621,6 +621,10 @@ func (m *SurveyQuestionRequest) validate(all bool) error {
 
 	// no validation rules for SurveyCode
 
+	// no validation rules for PatientId
+
+	// no validation rules for TripartiteId
+
 	if len(errors) > 0 {
 		return SurveyQuestionRequestMultiError(errors)
 	}

@@ -104,8 +104,23 @@
         "parameters": [
           {
             "name": "survey_code",
+            "description": "问卷主表ID",
             "in": "path",
             "required": true,
+            "type": "string"
+          },
+          {
+            "name": "patient_id",
+            "description": "患者ID",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "tripartite_id",
+            "description": "三方ID（检查项id）",
+            "in": "query",
+            "required": false,
             "type": "string"
           }
         ],
