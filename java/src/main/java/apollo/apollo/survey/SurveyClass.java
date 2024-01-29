@@ -8223,10 +8223,16 @@ public final class SurveyClass {
       long getRequiredFlag();
 
       /**
-       * <code>int64 answer_id = 6;</code>
+       * <code>string answer_id = 6;</code>
        * @return The answerId.
        */
-      long getAnswerId();
+      java.lang.String getAnswerId();
+      /**
+       * <code>string answer_id = 6;</code>
+       * @return The bytes for answerId.
+       */
+      com.google.protobuf.ByteString
+          getAnswerIdBytes();
 
       /**
        * <code>string answer = 8;</code>
@@ -8279,6 +8285,7 @@ public final class SurveyClass {
       private QuestionItem() {
         questionName_ = "";
         questionDescription_ = "";
+        answerId_ = "";
         answer_ = "";
         optionItem_ = java.util.Collections.emptyList();
       }
@@ -8426,14 +8433,42 @@ public final class SurveyClass {
       }
 
       public static final int ANSWER_ID_FIELD_NUMBER = 6;
-      private long answerId_ = 0L;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object answerId_ = "";
       /**
-       * <code>int64 answer_id = 6;</code>
+       * <code>string answer_id = 6;</code>
        * @return The answerId.
        */
       @java.lang.Override
-      public long getAnswerId() {
-        return answerId_;
+      public java.lang.String getAnswerId() {
+        java.lang.Object ref = answerId_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          answerId_ = s;
+          return s;
+        }
+      }
+      /**
+       * <code>string answer_id = 6;</code>
+       * @return The bytes for answerId.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getAnswerIdBytes() {
+        java.lang.Object ref = answerId_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          answerId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
       }
 
       public static final int ANSWER_FIELD_NUMBER = 8;
@@ -8545,8 +8580,8 @@ public final class SurveyClass {
         if (requiredFlag_ != 0L) {
           output.writeInt64(5, requiredFlag_);
         }
-        if (answerId_ != 0L) {
-          output.writeInt64(6, answerId_);
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(answerId_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 6, answerId_);
         }
         if (index_ != 0L) {
           output.writeInt64(7, index_);
@@ -8584,9 +8619,8 @@ public final class SurveyClass {
           size += com.google.protobuf.CodedOutputStream
             .computeInt64Size(5, requiredFlag_);
         }
-        if (answerId_ != 0L) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeInt64Size(6, answerId_);
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(answerId_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, answerId_);
         }
         if (index_ != 0L) {
           size += com.google.protobuf.CodedOutputStream
@@ -8626,8 +8660,8 @@ public final class SurveyClass {
             .equals(other.getQuestionDescription())) return false;
         if (getRequiredFlag()
             != other.getRequiredFlag()) return false;
-        if (getAnswerId()
-            != other.getAnswerId()) return false;
+        if (!getAnswerId()
+            .equals(other.getAnswerId())) return false;
         if (!getAnswer()
             .equals(other.getAnswer())) return false;
         if (!getOptionItemList()
@@ -8660,8 +8694,7 @@ public final class SurveyClass {
         hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
             getRequiredFlag());
         hash = (37 * hash) + ANSWER_ID_FIELD_NUMBER;
-        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-            getAnswerId());
+        hash = (53 * hash) + getAnswerId().hashCode();
         hash = (37 * hash) + ANSWER_FIELD_NUMBER;
         hash = (53 * hash) + getAnswer().hashCode();
         if (getOptionItemCount() > 0) {
@@ -8805,7 +8838,7 @@ public final class SurveyClass {
           questionName_ = "";
           questionDescription_ = "";
           requiredFlag_ = 0L;
-          answerId_ = 0L;
+          answerId_ = "";
           answer_ = "";
           if (optionItemBuilder_ == null) {
             optionItem_ = java.util.Collections.emptyList();
@@ -8952,8 +8985,10 @@ public final class SurveyClass {
           if (other.getRequiredFlag() != 0L) {
             setRequiredFlag(other.getRequiredFlag());
           }
-          if (other.getAnswerId() != 0L) {
-            setAnswerId(other.getAnswerId());
+          if (!other.getAnswerId().isEmpty()) {
+            answerId_ = other.answerId_;
+            bitField0_ |= 0x00000040;
+            onChanged();
           }
           if (!other.getAnswer().isEmpty()) {
             answer_ = other.answer_;
@@ -9037,11 +9072,11 @@ public final class SurveyClass {
                   bitField0_ |= 0x00000020;
                   break;
                 } // case 40
-                case 48: {
-                  answerId_ = input.readInt64();
+                case 50: {
+                  answerId_ = input.readStringRequireUtf8();
                   bitField0_ |= 0x00000040;
                   break;
-                } // case 48
+                } // case 50
                 case 56: {
                   index_ = input.readInt64();
                   bitField0_ |= 0x00000002;
@@ -9354,34 +9389,74 @@ public final class SurveyClass {
           return this;
         }
 
-        private long answerId_ ;
+        private java.lang.Object answerId_ = "";
         /**
-         * <code>int64 answer_id = 6;</code>
+         * <code>string answer_id = 6;</code>
          * @return The answerId.
          */
-        @java.lang.Override
-        public long getAnswerId() {
-          return answerId_;
+        public java.lang.String getAnswerId() {
+          java.lang.Object ref = answerId_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            answerId_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
         }
         /**
-         * <code>int64 answer_id = 6;</code>
+         * <code>string answer_id = 6;</code>
+         * @return The bytes for answerId.
+         */
+        public com.google.protobuf.ByteString
+            getAnswerIdBytes() {
+          java.lang.Object ref = answerId_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            answerId_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <code>string answer_id = 6;</code>
          * @param value The answerId to set.
          * @return This builder for chaining.
          */
-        public Builder setAnswerId(long value) {
-
+        public Builder setAnswerId(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
           answerId_ = value;
           bitField0_ |= 0x00000040;
           onChanged();
           return this;
         }
         /**
-         * <code>int64 answer_id = 6;</code>
+         * <code>string answer_id = 6;</code>
          * @return This builder for chaining.
          */
         public Builder clearAnswerId() {
+          answerId_ = getDefaultInstance().getAnswerId();
           bitField0_ = (bitField0_ & ~0x00000040);
-          answerId_ = 0L;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string answer_id = 6;</code>
+         * @param value The bytes for answerId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setAnswerIdBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          answerId_ = value;
+          bitField0_ |= 0x00000040;
           onChanged();
           return this;
         }
@@ -12769,7 +12844,7 @@ public final class SurveyClass {
       "estionItem\022\n\n\002id\030\001 \001(\003\022\r\n\005index\030\007 \001(\003\022\025\n" +
       "\rquestion_type\030\002 \001(\003\022\025\n\rquestion_name\030\003 " +
       "\001(\t\022\034\n\024question_description\030\004 \001(\t\022\025\n\rreq" +
-      "uired_flag\030\005 \001(\003\022\021\n\tanswer_id\030\006 \001(\003\022\016\n\006a" +
+      "uired_flag\030\005 \001(\003\022\021\n\tanswer_id\030\006 \001(\t\022\016\n\006a" +
       "nswer\030\010 \001(\t\022E\n\013option_item\030\t \003(\01320.apoll" +
       "o.survey.SurveyQuestionResponse.OptionIt" +
       "em\"\347\001\n\033SurveyQuestionCreateRequest\022\023\n\013su" +

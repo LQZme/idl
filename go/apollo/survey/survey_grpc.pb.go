@@ -23,7 +23,7 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type SurveyServiceClient interface {
-	// 题目列表
+	// 问卷列表
 	SurveyQuestion(ctx context.Context, in *SurveyQuestionRequest, opts ...grpc.CallOption) (*SurveyQuestionResponse, error)
 	// 问卷提交
 	SurveyQuestionCreate(ctx context.Context, in *SurveyQuestionCreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
@@ -59,7 +59,7 @@ func (c *surveyServiceClient) SurveyQuestionCreate(ctx context.Context, in *Surv
 // All implementations must embed UnimplementedSurveyServiceServer
 // for forward compatibility
 type SurveyServiceServer interface {
-	// 题目列表
+	// 问卷列表
 	SurveyQuestion(context.Context, *SurveyQuestionRequest) (*SurveyQuestionResponse, error)
 	// 问卷提交
 	SurveyQuestionCreate(context.Context, *SurveyQuestionCreateRequest) (*emptypb.Empty, error)

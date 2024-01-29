@@ -52,7 +52,7 @@
     },
     "/v1/survey_question/{survey_code}": {
       "get": {
-        "summary": "题目列表",
+        "summary": "问卷列表",
         "operationId": "SurveyService_SurveyQuestion",
         "responses": {
           "200": {
@@ -152,8 +152,7 @@
           "format": "int64"
         },
         "answer_id": {
-          "type": "string",
-          "format": "int64"
+          "type": "string"
         },
         "answer": {
           "type": "string"

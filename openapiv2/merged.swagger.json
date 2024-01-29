@@ -8192,7 +8192,7 @@
 						}
 					}
 				},
-				"summary": "题目列表",
+				"summary": "问卷列表",
 				"tags": [
 					"SurveyService"
 				]
@@ -9033,7 +9033,6 @@
 					"type": "string"
 				},
 				"answer_id": {
-					"format": "int64",
 					"type": "string"
 				},
 				"id": {

@@ -127,7 +127,7 @@ public final class SurveyServiceGrpc {
 
     /**
      * <pre>
-     * 题目列表
+     * 问卷列表
      * </pre>
      */
     public void surveyQuestion(apollo.survey.SurveyClass.SurveyQuestionRequest request,
@@ -181,7 +181,7 @@ public final class SurveyServiceGrpc {
 
     /**
      * <pre>
-     * 题目列表
+     * 问卷列表
      * </pre>
      */
     public void surveyQuestion(apollo.survey.SurveyClass.SurveyQuestionRequest request,
@@ -218,7 +218,7 @@ public final class SurveyServiceGrpc {
 
     /**
      * <pre>
-     * 题目列表
+     * 问卷列表
      * </pre>
      */
     public apollo.survey.SurveyClass.SurveyQuestionResponse surveyQuestion(apollo.survey.SurveyClass.SurveyQuestionRequest request) {
@@ -253,7 +253,7 @@ public final class SurveyServiceGrpc {
 
     /**
      * <pre>
-     * 题目列表
+     * 问卷列表
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.survey.SurveyClass.SurveyQuestionResponse> surveyQuestion(
