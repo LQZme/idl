@@ -1075,39 +1075,6 @@
 				]
 			}
 		},
-		"/v1/answer_info": {
-			"post": {
-				"operationId": "SurveyService_GetAnswerInfo",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/surveyGetAnswerInfoRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/surveyGetAnswerInfoResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "查看答案",
-				"tags": [
-					"SurveyService"
-				]
-			}
-		},
 		"/v1/assistant/question": {
 			"post": {
 				"operationId": "QiboAssistantService_Question",
@@ -9032,22 +8999,6 @@
 		}
 	},
 	"definitions": {
-		"GetAnswerInfoResponseOptionItems": {
-			"properties": {
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"index": {
-					"format": "int64",
-					"type": "string"
-				},
-				"option_name": {
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"SurveyQuestionCreateRequestItems": {
 			"properties": {
 				"option_content": {
@@ -9071,6 +9022,47 @@
 					"type": "string"
 				},
 				"option_name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"SurveyQuestionResponseQuestionItem": {
+			"properties": {
+				"answer": {
+					"type": "string"
+				},
+				"answer_id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"index": {
+					"format": "int64",
+					"type": "string"
+				},
+				"option_item": {
+					"items": {
+						"$ref": "#/definitions/SurveyQuestionResponseOptionItem",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"question_description": {
+					"type": "string"
+				},
+				"question_name": {
+					"type": "string"
+				},
+				"question_type": {
+					"format": "int64",
+					"type": "string"
+				},
+				"required_flag": {
+					"format": "int64",
 					"type": "string"
 				}
 			},
@@ -25123,82 +25115,6 @@
 			},
 			"type": "object"
 		},
-		"surveyGetAnswerInfoRequest": {
-			"properties": {
-				"patient_id": {
-					"title": "患者ID",
-					"type": "string"
-				},
-				"survey_code": {
-					"title": "问卷主表ID",
-					"type": "string"
-				},
-				"tripartite_id": {
-					"title": "三方ID（检查项id）",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"surveyGetAnswerInfoResponse": {
-			"properties": {
-				"question_item": {
-					"items": {
-						"$ref": "#/definitions/surveyGetAnswerInfoResponseQuestionItem",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"survey_code": {
-					"type": "string"
-				},
-				"survey_name": {
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"surveyGetAnswerInfoResponseQuestionItem": {
-			"properties": {
-				"answer": {
-					"type": "string"
-				},
-				"answer_id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"index": {
-					"format": "int64",
-					"type": "string"
-				},
-				"option_item": {
-					"items": {
-						"$ref": "#/definitions/GetAnswerInfoResponseOptionItems",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"question_description": {
-					"type": "string"
-				},
-				"question_name": {
-					"type": "string"
-				},
-				"question_type": {
-					"format": "int64",
-					"type": "string"
-				},
-				"required_flag": {
-					"format": "int64",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"surveySurveyQuestionCreateRequest": {
 			"properties": {
 				"items": {
@@ -25224,7 +25140,7 @@
 			"properties": {
 				"question_item": {
 					"items": {
-						"$ref": "#/definitions/surveySurveyQuestionResponseQuestionItem",
+						"$ref": "#/definitions/SurveyQuestionResponseQuestionItem",
 						"type": "object"
 					},
 					"type": "array"
@@ -25233,47 +25149,6 @@
 					"type": "string"
 				},
 				"survey_name": {
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"surveySurveyQuestionResponseQuestionItem": {
-			"properties": {
-				"answer": {
-					"type": "string"
-				},
-				"answer_id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"index": {
-					"format": "int64",
-					"type": "string"
-				},
-				"option_item": {
-					"items": {
-						"$ref": "#/definitions/SurveyQuestionResponseOptionItem",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"question_description": {
-					"type": "string"
-				},
-				"question_name": {
-					"type": "string"
-				},
-				"question_type": {
-					"format": "int64",
-					"type": "string"
-				},
-				"required_flag": {
-					"format": "int64",
 					"type": "string"
 				}
 			},

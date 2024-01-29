@@ -77,37 +77,6 @@ public final class SurveyServiceGrpc {
     return getSurveyQuestionCreateMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.survey.SurveyClass.GetAnswerInfoRequest,
-      apollo.survey.SurveyClass.GetAnswerInfoResponse> getGetAnswerInfoMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "GetAnswerInfo",
-      requestType = apollo.survey.SurveyClass.GetAnswerInfoRequest.class,
-      responseType = apollo.survey.SurveyClass.GetAnswerInfoResponse.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.survey.SurveyClass.GetAnswerInfoRequest,
-      apollo.survey.SurveyClass.GetAnswerInfoResponse> getGetAnswerInfoMethod() {
-    io.grpc.MethodDescriptor<apollo.survey.SurveyClass.GetAnswerInfoRequest, apollo.survey.SurveyClass.GetAnswerInfoResponse> getGetAnswerInfoMethod;
-    if ((getGetAnswerInfoMethod = SurveyServiceGrpc.getGetAnswerInfoMethod) == null) {
-      synchronized (SurveyServiceGrpc.class) {
-        if ((getGetAnswerInfoMethod = SurveyServiceGrpc.getGetAnswerInfoMethod) == null) {
-          SurveyServiceGrpc.getGetAnswerInfoMethod = getGetAnswerInfoMethod =
-              io.grpc.MethodDescriptor.<apollo.survey.SurveyClass.GetAnswerInfoRequest, apollo.survey.SurveyClass.GetAnswerInfoResponse>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetAnswerInfo"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.survey.SurveyClass.GetAnswerInfoRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.survey.SurveyClass.GetAnswerInfoResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new SurveyServiceMethodDescriptorSupplier("GetAnswerInfo"))
-              .build();
-        }
-      }
-    }
-    return getGetAnswerInfoMethod;
-  }
-
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -176,16 +145,6 @@ public final class SurveyServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSurveyQuestionCreateMethod(), responseObserver);
     }
 
-    /**
-     * <pre>
-     * 查看答案
-     * </pre>
-     */
-    public void getAnswerInfo(apollo.survey.SurveyClass.GetAnswerInfoRequest request,
-        io.grpc.stub.StreamObserver<apollo.survey.SurveyClass.GetAnswerInfoResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetAnswerInfoMethod(), responseObserver);
-    }
-
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -202,13 +161,6 @@ public final class SurveyServiceGrpc {
                 apollo.survey.SurveyClass.SurveyQuestionCreateRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_SURVEY_QUESTION_CREATE)))
-          .addMethod(
-            getGetAnswerInfoMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                apollo.survey.SurveyClass.GetAnswerInfoRequest,
-                apollo.survey.SurveyClass.GetAnswerInfoResponse>(
-                  this, METHODID_GET_ANSWER_INFO)))
           .build();
     }
   }
@@ -248,17 +200,6 @@ public final class SurveyServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getSurveyQuestionCreateMethod(), getCallOptions()), request, responseObserver);
     }
-
-    /**
-     * <pre>
-     * 查看答案
-     * </pre>
-     */
-    public void getAnswerInfo(apollo.survey.SurveyClass.GetAnswerInfoRequest request,
-        io.grpc.stub.StreamObserver<apollo.survey.SurveyClass.GetAnswerInfoResponse> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getGetAnswerInfoMethod(), getCallOptions()), request, responseObserver);
-    }
   }
 
   /**
@@ -293,16 +234,6 @@ public final class SurveyServiceGrpc {
     public com.google.protobuf.Empty surveyQuestionCreate(apollo.survey.SurveyClass.SurveyQuestionCreateRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getSurveyQuestionCreateMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
-     * 查看答案
-     * </pre>
-     */
-    public apollo.survey.SurveyClass.GetAnswerInfoResponse getAnswerInfo(apollo.survey.SurveyClass.GetAnswerInfoRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getGetAnswerInfoMethod(), getCallOptions(), request);
     }
   }
 
@@ -341,22 +272,10 @@ public final class SurveyServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getSurveyQuestionCreateMethod(), getCallOptions()), request);
     }
-
-    /**
-     * <pre>
-     * 查看答案
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.survey.SurveyClass.GetAnswerInfoResponse> getAnswerInfo(
-        apollo.survey.SurveyClass.GetAnswerInfoRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getGetAnswerInfoMethod(), getCallOptions()), request);
-    }
   }
 
   private static final int METHODID_SURVEY_QUESTION = 0;
   private static final int METHODID_SURVEY_QUESTION_CREATE = 1;
-  private static final int METHODID_GET_ANSWER_INFO = 2;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -382,10 +301,6 @@ public final class SurveyServiceGrpc {
         case METHODID_SURVEY_QUESTION_CREATE:
           serviceImpl.surveyQuestionCreate((apollo.survey.SurveyClass.SurveyQuestionCreateRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
-          break;
-        case METHODID_GET_ANSWER_INFO:
-          serviceImpl.getAnswerInfo((apollo.survey.SurveyClass.GetAnswerInfoRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.survey.SurveyClass.GetAnswerInfoResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -450,7 +365,6 @@ public final class SurveyServiceGrpc {
               .setSchemaDescriptor(new SurveyServiceFileDescriptorSupplier())
               .addMethod(getSurveyQuestionMethod())
               .addMethod(getSurveyQuestionCreateMethod())
-              .addMethod(getGetAnswerInfoMethod())
               .build();
         }
       }
