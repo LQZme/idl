@@ -109,9 +109,9 @@ message SurveyQuestionResponse {
 
 message SurveyQuestionCreateRequest {
   message Items {
-    int64  question_id = 1;
-    int64  option_id = 2;
-    string option_content = 3;
+    int64   question_id = 1;
+    string  option_id = 2;
+    string  option_content = 3;
   }
   string survey_code = 1;
   string patient_id = 2;
