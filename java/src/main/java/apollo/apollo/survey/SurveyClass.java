@@ -10938,10 +10938,16 @@ public final class SurveyClass {
       long getQuestionId();
 
       /**
-       * <code>int64 option_id = 2;</code>
+       * <code>string option_id = 2;</code>
        * @return The optionId.
        */
-      long getOptionId();
+      java.lang.String getOptionId();
+      /**
+       * <code>string option_id = 2;</code>
+       * @return The bytes for optionId.
+       */
+      com.google.protobuf.ByteString
+          getOptionIdBytes();
 
       /**
        * <code>string option_content = 3;</code>
@@ -10968,6 +10974,7 @@ public final class SurveyClass {
         super(builder);
       }
       private Items() {
+        optionId_ = "";
         optionContent_ = "";
       }
 
@@ -11003,14 +11010,42 @@ public final class SurveyClass {
       }
 
       public static final int OPTION_ID_FIELD_NUMBER = 2;
-      private long optionId_ = 0L;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object optionId_ = "";
       /**
-       * <code>int64 option_id = 2;</code>
+       * <code>string option_id = 2;</code>
        * @return The optionId.
        */
       @java.lang.Override
-      public long getOptionId() {
-        return optionId_;
+      public java.lang.String getOptionId() {
+        java.lang.Object ref = optionId_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          optionId_ = s;
+          return s;
+        }
+      }
+      /**
+       * <code>string option_id = 2;</code>
+       * @return The bytes for optionId.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getOptionIdBytes() {
+        java.lang.Object ref = optionId_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          optionId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
       }
 
       public static final int OPTION_CONTENT_FIELD_NUMBER = 3;
@@ -11069,8 +11104,8 @@ public final class SurveyClass {
         if (questionId_ != 0L) {
           output.writeInt64(1, questionId_);
         }
-        if (optionId_ != 0L) {
-          output.writeInt64(2, optionId_);
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(optionId_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 2, optionId_);
         }
         if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(optionContent_)) {
           com.google.protobuf.GeneratedMessageV3.writeString(output, 3, optionContent_);
@@ -11088,9 +11123,8 @@ public final class SurveyClass {
           size += com.google.protobuf.CodedOutputStream
             .computeInt64Size(1, questionId_);
         }
-        if (optionId_ != 0L) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeInt64Size(2, optionId_);
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(optionId_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, optionId_);
         }
         if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(optionContent_)) {
           size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, optionContent_);
@@ -11112,8 +11146,8 @@ public final class SurveyClass {
 
         if (getQuestionId()
             != other.getQuestionId()) return false;
-        if (getOptionId()
-            != other.getOptionId()) return false;
+        if (!getOptionId()
+            .equals(other.getOptionId())) return false;
         if (!getOptionContent()
             .equals(other.getOptionContent())) return false;
         if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -11131,8 +11165,7 @@ public final class SurveyClass {
         hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
             getQuestionId());
         hash = (37 * hash) + OPTION_ID_FIELD_NUMBER;
-        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-            getOptionId());
+        hash = (53 * hash) + getOptionId().hashCode();
         hash = (37 * hash) + OPTION_CONTENT_FIELD_NUMBER;
         hash = (53 * hash) + getOptionContent().hashCode();
         hash = (29 * hash) + getUnknownFields().hashCode();
@@ -11267,7 +11300,7 @@ public final class SurveyClass {
           super.clear();
           bitField0_ = 0;
           questionId_ = 0L;
-          optionId_ = 0L;
+          optionId_ = "";
           optionContent_ = "";
           return this;
         }
@@ -11360,8 +11393,10 @@ public final class SurveyClass {
           if (other.getQuestionId() != 0L) {
             setQuestionId(other.getQuestionId());
           }
-          if (other.getOptionId() != 0L) {
-            setOptionId(other.getOptionId());
+          if (!other.getOptionId().isEmpty()) {
+            optionId_ = other.optionId_;
+            bitField0_ |= 0x00000002;
+            onChanged();
           }
           if (!other.getOptionContent().isEmpty()) {
             optionContent_ = other.optionContent_;
@@ -11399,11 +11434,11 @@ public final class SurveyClass {
                   bitField0_ |= 0x00000001;
                   break;
                 } // case 8
-                case 16: {
-                  optionId_ = input.readInt64();
+                case 18: {
+                  optionId_ = input.readStringRequireUtf8();
                   bitField0_ |= 0x00000002;
                   break;
-                } // case 16
+                } // case 18
                 case 26: {
                   optionContent_ = input.readStringRequireUtf8();
                   bitField0_ |= 0x00000004;
@@ -11458,34 +11493,74 @@ public final class SurveyClass {
           return this;
         }
 
-        private long optionId_ ;
+        private java.lang.Object optionId_ = "";
         /**
-         * <code>int64 option_id = 2;</code>
+         * <code>string option_id = 2;</code>
          * @return The optionId.
          */
-        @java.lang.Override
-        public long getOptionId() {
-          return optionId_;
+        public java.lang.String getOptionId() {
+          java.lang.Object ref = optionId_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            optionId_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
         }
         /**
-         * <code>int64 option_id = 2;</code>
+         * <code>string option_id = 2;</code>
+         * @return The bytes for optionId.
+         */
+        public com.google.protobuf.ByteString
+            getOptionIdBytes() {
+          java.lang.Object ref = optionId_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            optionId_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <code>string option_id = 2;</code>
          * @param value The optionId to set.
          * @return This builder for chaining.
          */
-        public Builder setOptionId(long value) {
-
+        public Builder setOptionId(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
           optionId_ = value;
           bitField0_ |= 0x00000002;
           onChanged();
           return this;
         }
         /**
-         * <code>int64 option_id = 2;</code>
+         * <code>string option_id = 2;</code>
          * @return This builder for chaining.
          */
         public Builder clearOptionId() {
+          optionId_ = getDefaultInstance().getOptionId();
           bitField0_ = (bitField0_ & ~0x00000002);
-          optionId_ = 0L;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string option_id = 2;</code>
+         * @param value The bytes for optionId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setOptionIdBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          optionId_ = value;
+          bitField0_ |= 0x00000002;
           onChanged();
           return this;
         }
@@ -12852,7 +12927,7 @@ public final class SurveyClass {
       "ripartite_id\030\003 \001(\t\022?\n\005items\030\004 \003(\01320.apol" +
       "lo.survey.SurveyQuestionCreateRequest.It" +
       "ems\032G\n\005Items\022\023\n\013question_id\030\001 \001(\003\022\021\n\topt" +
-      "ion_id\030\002 \001(\003\022\026\n\016option_content\030\003 \001(\t2\226\002\n" +
+      "ion_id\030\002 \001(\t\022\026\n\016option_content\030\003 \001(\t2\226\002\n" +
       "\rSurveyService\022\210\001\n\016SurveyQuestion\022$.apol" +
       "lo.survey.SurveyQuestionRequest\032%.apollo" +
       ".survey.SurveyQuestionResponse\")\202\323\344\223\002#\022!" +
