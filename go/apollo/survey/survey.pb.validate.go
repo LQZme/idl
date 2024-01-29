@@ -1376,6 +1376,10 @@ func (m *SurveyQuestionResponse_QuestionItem) validate(all bool) error {
 
 	// no validation rules for RequiredFlag
 
+	// no validation rules for AnswerId
+
+	// no validation rules for Answer
+
 	for idx, item := range m.GetOptionItem() {
 		_, _ = idx, item
 
@@ -1603,23 +1607,23 @@ var _ interface {
 	ErrorName() string
 } = SurveyQuestionCreateRequest_ItemsValidationError{}
 
-// Validate checks the field values on GetAnswerInfoResponse_OptionItem with
+// Validate checks the field values on GetAnswerInfoResponse_OptionItems with
 // the rules defined in the proto definition for this message. If any rules
 // are violated, the first error encountered is returned, or nil if there are
 // no violations.
-func (m *GetAnswerInfoResponse_OptionItem) Validate() error {
+func (m *GetAnswerInfoResponse_OptionItems) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on GetAnswerInfoResponse_OptionItem with
-// the rules defined in the proto definition for this message. If any rules
-// are violated, the result is a list of violation errors wrapped in
-// GetAnswerInfoResponse_OptionItemMultiError, or nil if none found.
-func (m *GetAnswerInfoResponse_OptionItem) ValidateAll() error {
+// ValidateAll checks the field values on GetAnswerInfoResponse_OptionItems
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// GetAnswerInfoResponse_OptionItemsMultiError, or nil if none found.
+func (m *GetAnswerInfoResponse_OptionItems) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *GetAnswerInfoResponse_OptionItem) validate(all bool) error {
+func (m *GetAnswerInfoResponse_OptionItems) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -1633,20 +1637,20 @@ func (m *GetAnswerInfoResponse_OptionItem) validate(all bool) error {
 	// no validation rules for OptionName
 
 	if len(errors) > 0 {
-		return GetAnswerInfoResponse_OptionItemMultiError(errors)
+		return GetAnswerInfoResponse_OptionItemsMultiError(errors)
 	}
 
 	return nil
 }
 
-// GetAnswerInfoResponse_OptionItemMultiError is an error wrapping multiple
+// GetAnswerInfoResponse_OptionItemsMultiError is an error wrapping multiple
 // validation errors returned by
-// GetAnswerInfoResponse_OptionItem.ValidateAll() if the designated
+// GetAnswerInfoResponse_OptionItems.ValidateAll() if the designated
 // constraints aren't met.
-type GetAnswerInfoResponse_OptionItemMultiError []error
+type GetAnswerInfoResponse_OptionItemsMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m GetAnswerInfoResponse_OptionItemMultiError) Error() string {
+func (m GetAnswerInfoResponse_OptionItemsMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -1655,12 +1659,12 @@ func (m GetAnswerInfoResponse_OptionItemMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m GetAnswerInfoResponse_OptionItemMultiError) AllErrors() []error { return m }
+func (m GetAnswerInfoResponse_OptionItemsMultiError) AllErrors() []error { return m }
 
-// GetAnswerInfoResponse_OptionItemValidationError is the validation error
-// returned by GetAnswerInfoResponse_OptionItem.Validate if the designated
+// GetAnswerInfoResponse_OptionItemsValidationError is the validation error
+// returned by GetAnswerInfoResponse_OptionItems.Validate if the designated
 // constraints aren't met.
-type GetAnswerInfoResponse_OptionItemValidationError struct {
+type GetAnswerInfoResponse_OptionItemsValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -1668,24 +1672,24 @@ type GetAnswerInfoResponse_OptionItemValidationError struct {
 }
 
 // Field function returns field value.
-func (e GetAnswerInfoResponse_OptionItemValidationError) Field() string { return e.field }
+func (e GetAnswerInfoResponse_OptionItemsValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e GetAnswerInfoResponse_OptionItemValidationError) Reason() string { return e.reason }
+func (e GetAnswerInfoResponse_OptionItemsValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e GetAnswerInfoResponse_OptionItemValidationError) Cause() error { return e.cause }
+func (e GetAnswerInfoResponse_OptionItemsValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e GetAnswerInfoResponse_OptionItemValidationError) Key() bool { return e.key }
+func (e GetAnswerInfoResponse_OptionItemsValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e GetAnswerInfoResponse_OptionItemValidationError) ErrorName() string {
-	return "GetAnswerInfoResponse_OptionItemValidationError"
+func (e GetAnswerInfoResponse_OptionItemsValidationError) ErrorName() string {
+	return "GetAnswerInfoResponse_OptionItemsValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e GetAnswerInfoResponse_OptionItemValidationError) Error() string {
+func (e GetAnswerInfoResponse_OptionItemsValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -1697,14 +1701,14 @@ func (e GetAnswerInfoResponse_OptionItemValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sGetAnswerInfoResponse_OptionItem.%s: %s%s",
+		"invalid %sGetAnswerInfoResponse_OptionItems.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = GetAnswerInfoResponse_OptionItemValidationError{}
+var _ error = GetAnswerInfoResponse_OptionItemsValidationError{}
 
 var _ interface {
 	Field() string
@@ -1712,7 +1716,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = GetAnswerInfoResponse_OptionItemValidationError{}
+} = GetAnswerInfoResponse_OptionItemsValidationError{}
 
 // Validate checks the field values on GetAnswerInfoResponse_QuestionItem with
 // the rules defined in the proto definition for this message. If any rules

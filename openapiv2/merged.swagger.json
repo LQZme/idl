@@ -9017,6 +9017,22 @@
 		}
 	},
 	"definitions": {
+		"GetAnswerInfoResponseOptionItems": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"index": {
+					"format": "int64",
+					"type": "string"
+				},
+				"option_name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"SurveyQuestionCreateRequestItems": {
 			"properties": {
 				"option_content": {
@@ -9028,6 +9044,18 @@
 				},
 				"question_id": {
 					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"SurveyQuestionResponseOptionItem": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"option_name": {
 					"type": "string"
 				}
 			},
@@ -25115,22 +25143,6 @@
 			},
 			"type": "object"
 		},
-		"surveyGetAnswerInfoResponseOptionItem": {
-			"properties": {
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"index": {
-					"format": "int64",
-					"type": "string"
-				},
-				"option_name": {
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"surveyGetAnswerInfoResponseQuestionItem": {
 			"properties": {
 				"answer": {
@@ -25150,7 +25162,7 @@
 				},
 				"option_item": {
 					"items": {
-						"$ref": "#/definitions/surveyGetAnswerInfoResponseOptionItem",
+						"$ref": "#/definitions/GetAnswerInfoResponseOptionItems",
 						"type": "object"
 					},
 					"type": "array"
@@ -25211,20 +25223,15 @@
 			},
 			"type": "object"
 		},
-		"surveySurveyQuestionResponseOptionItem": {
+		"surveySurveyQuestionResponseQuestionItem": {
 			"properties": {
-				"id": {
+				"answer": {
+					"type": "string"
+				},
+				"answer_id": {
 					"format": "int64",
 					"type": "string"
 				},
-				"option_name": {
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"surveySurveyQuestionResponseQuestionItem": {
-			"properties": {
 				"id": {
 					"format": "int64",
 					"type": "string"
@@ -25235,7 +25242,7 @@
 				},
 				"option_item": {
 					"items": {
-						"$ref": "#/definitions/surveySurveyQuestionResponseOptionItem",
+						"$ref": "#/definitions/SurveyQuestionResponseOptionItem",
 						"type": "object"
 					},
 					"type": "array"
