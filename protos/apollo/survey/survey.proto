@@ -23,14 +23,6 @@ service SurveyService {
       post: "/v1/survey_question"
     };
   }
-
-  // 查看答案
-  rpc GetAnswerInfo(GetAnswerInfoRequest) returns(GetAnswerInfoResponse) {
-    option (google.api.http) = {
-      body: "*",
-      post: "/v1/answer_info"
-    };
-  }
 }
 
 
@@ -125,32 +117,4 @@ message SurveyQuestionCreateRequest {
   string patient_id = 2;
   string tripartite_id = 3;
   repeated Items items = 4;
-}
-
-message GetAnswerInfoRequest {
-  string patient_id = 1; // 患者ID
-  string tripartite_id = 2; // 三方ID（检查项id）
-  string survey_code = 3; //问卷主表ID
-}
-
-message GetAnswerInfoResponse {
-  message OptionItems {
-    int64  index = 3;
-    int64  id = 1;
-    string option_name = 2;
-  }
-  message QuestionItem {
-    int64   id = 1;
-    int64   index = 7;
-    int64   question_type = 2;
-    string  question_name = 3;
-    string  question_description = 4;
-    int64   required_flag = 5;
-    int64   answer_id = 6;
-    string  answer = 8;
-    repeated OptionItems option_item = 9;
-  }
-  string survey_name = 1;
-  string survey_code = 2;
-  repeated QuestionItem question_item = 3;
 }
