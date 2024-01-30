@@ -15,6 +15,37 @@ public final class ExternalTreatDictServiceGrpc {
   public static final String SERVICE_NAME = "apollo.external_treat_dict.ExternalTreatDictService";
 
   // Static method descriptors that strictly reflect the proto.
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treat_dict.ExternalTreatDictOuterClass.GetRequest,
+      apollo.external_treat_dict.ExternalTreatDictOuterClass.ExternalTreatDict> getGetMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "Get",
+      requestType = apollo.external_treat_dict.ExternalTreatDictOuterClass.GetRequest.class,
+      responseType = apollo.external_treat_dict.ExternalTreatDictOuterClass.ExternalTreatDict.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.external_treat_dict.ExternalTreatDictOuterClass.GetRequest,
+      apollo.external_treat_dict.ExternalTreatDictOuterClass.ExternalTreatDict> getGetMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treat_dict.ExternalTreatDictOuterClass.GetRequest, apollo.external_treat_dict.ExternalTreatDictOuterClass.ExternalTreatDict> getGetMethod;
+    if ((getGetMethod = ExternalTreatDictServiceGrpc.getGetMethod) == null) {
+      synchronized (ExternalTreatDictServiceGrpc.class) {
+        if ((getGetMethod = ExternalTreatDictServiceGrpc.getGetMethod) == null) {
+          ExternalTreatDictServiceGrpc.getGetMethod = getGetMethod =
+              io.grpc.MethodDescriptor.<apollo.external_treat_dict.ExternalTreatDictOuterClass.GetRequest, apollo.external_treat_dict.ExternalTreatDictOuterClass.ExternalTreatDict>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Get"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treat_dict.ExternalTreatDictOuterClass.GetRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treat_dict.ExternalTreatDictOuterClass.ExternalTreatDict.getDefaultInstance()))
+              .setSchemaDescriptor(new ExternalTreatDictServiceMethodDescriptorSupplier("Get"))
+              .build();
+        }
+      }
+    }
+    return getGetMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -63,8 +94,22 @@ public final class ExternalTreatDictServiceGrpc {
    */
   public static abstract class ExternalTreatDictServiceImplBase implements io.grpc.BindableService {
 
+    /**
+     */
+    public void get(apollo.external_treat_dict.ExternalTreatDictOuterClass.GetRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treat_dict.ExternalTreatDictOuterClass.ExternalTreatDict> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
+          .addMethod(
+            getGetMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.external_treat_dict.ExternalTreatDictOuterClass.GetRequest,
+                apollo.external_treat_dict.ExternalTreatDictOuterClass.ExternalTreatDict>(
+                  this, METHODID_GET)))
           .build();
     }
   }
@@ -82,6 +127,14 @@ public final class ExternalTreatDictServiceGrpc {
         io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
       return new ExternalTreatDictServiceStub(channel, callOptions);
     }
+
+    /**
+     */
+    public void get(apollo.external_treat_dict.ExternalTreatDictOuterClass.GetRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treat_dict.ExternalTreatDictOuterClass.ExternalTreatDict> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -96,6 +149,13 @@ public final class ExternalTreatDictServiceGrpc {
     protected ExternalTreatDictServiceBlockingStub build(
         io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
       return new ExternalTreatDictServiceBlockingStub(channel, callOptions);
+    }
+
+    /**
+     */
+    public apollo.external_treat_dict.ExternalTreatDictOuterClass.ExternalTreatDict get(apollo.external_treat_dict.ExternalTreatDictOuterClass.GetRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetMethod(), getCallOptions(), request);
     }
   }
 
@@ -112,8 +172,17 @@ public final class ExternalTreatDictServiceGrpc {
         io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
       return new ExternalTreatDictServiceFutureStub(channel, callOptions);
     }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treat_dict.ExternalTreatDictOuterClass.ExternalTreatDict> get(
+        apollo.external_treat_dict.ExternalTreatDictOuterClass.GetRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetMethod(), getCallOptions()), request);
+    }
   }
 
+  private static final int METHODID_GET = 0;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -132,6 +201,10 @@ public final class ExternalTreatDictServiceGrpc {
     @java.lang.SuppressWarnings("unchecked")
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
+        case METHODID_GET:
+          serviceImpl.get((apollo.external_treat_dict.ExternalTreatDictOuterClass.GetRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treat_dict.ExternalTreatDictOuterClass.ExternalTreatDict>) responseObserver);
+          break;
         default:
           throw new AssertionError();
       }
@@ -193,6 +266,7 @@ public final class ExternalTreatDictServiceGrpc {
         if (result == null) {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new ExternalTreatDictServiceFileDescriptorSupplier())
+              .addMethod(getGetMethod())
               .build();
         }
       }
