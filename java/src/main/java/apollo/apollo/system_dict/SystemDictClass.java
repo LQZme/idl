@@ -1913,6 +1913,31 @@ public final class SystemDictClass {
      */
     com.google.protobuf.ByteString
         getRemarkBytes();
+
+    /**
+     * <code>repeated string survey = 4;</code>
+     * @return A list containing the survey.
+     */
+    java.util.List<java.lang.String>
+        getSurveyList();
+    /**
+     * <code>repeated string survey = 4;</code>
+     * @return The count of survey.
+     */
+    int getSurveyCount();
+    /**
+     * <code>repeated string survey = 4;</code>
+     * @param index The index of the element to return.
+     * @return The survey at the given index.
+     */
+    java.lang.String getSurvey(int index);
+    /**
+     * <code>repeated string survey = 4;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the survey at the given index.
+     */
+    com.google.protobuf.ByteString
+        getSurveyBytes(int index);
   }
   /**
    * Protobuf type {@code apollo.system_dict.DictItem}
@@ -1930,6 +1955,8 @@ public final class SystemDictClass {
       dictCode_ = "";
       dictName_ = "";
       remark_ = "";
+      survey_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
     @java.lang.Override
@@ -2069,6 +2096,43 @@ public final class SystemDictClass {
       }
     }
 
+    public static final int SURVEY_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList survey_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <code>repeated string survey = 4;</code>
+     * @return A list containing the survey.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getSurveyList() {
+      return survey_;
+    }
+    /**
+     * <code>repeated string survey = 4;</code>
+     * @return The count of survey.
+     */
+    public int getSurveyCount() {
+      return survey_.size();
+    }
+    /**
+     * <code>repeated string survey = 4;</code>
+     * @param index The index of the element to return.
+     * @return The survey at the given index.
+     */
+    public java.lang.String getSurvey(int index) {
+      return survey_.get(index);
+    }
+    /**
+     * <code>repeated string survey = 4;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the survey at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getSurveyBytes(int index) {
+      return survey_.getByteString(index);
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2092,6 +2156,9 @@ public final class SystemDictClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, remark_);
       }
+      for (int i = 0; i < survey_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, survey_.getRaw(i));
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2109,6 +2176,14 @@ public final class SystemDictClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, remark_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < survey_.size(); i++) {
+          dataSize += computeStringSizeNoTag(survey_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getSurveyList().size();
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2131,6 +2206,8 @@ public final class SystemDictClass {
           .equals(other.getDictName())) return false;
       if (!getRemark()
           .equals(other.getRemark())) return false;
+      if (!getSurveyList()
+          .equals(other.getSurveyList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2148,6 +2225,10 @@ public final class SystemDictClass {
       hash = (53 * hash) + getDictName().hashCode();
       hash = (37 * hash) + REMARK_FIELD_NUMBER;
       hash = (53 * hash) + getRemark().hashCode();
+      if (getSurveyCount() > 0) {
+        hash = (37 * hash) + SURVEY_FIELD_NUMBER;
+        hash = (53 * hash) + getSurveyList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2282,6 +2363,8 @@ public final class SystemDictClass {
         dictCode_ = "";
         dictName_ = "";
         remark_ = "";
+        survey_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         return this;
       }
 
@@ -2323,6 +2406,10 @@ public final class SystemDictClass {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.remark_ = remark_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          survey_.makeImmutable();
+          result.survey_ = survey_;
         }
       }
 
@@ -2385,6 +2472,16 @@ public final class SystemDictClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
+        if (!other.survey_.isEmpty()) {
+          if (survey_.isEmpty()) {
+            survey_ = other.survey_;
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureSurveyIsMutable();
+            survey_.addAll(other.survey_);
+          }
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -2426,6 +2523,12 @@ public final class SystemDictClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureSurveyIsMutable();
+                survey_.add(s);
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2658,6 +2761,117 @@ public final class SystemDictClass {
         onChanged();
         return this;
       }
+
+      private com.google.protobuf.LazyStringArrayList survey_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureSurveyIsMutable() {
+        if (!survey_.isModifiable()) {
+          survey_ = new com.google.protobuf.LazyStringArrayList(survey_);
+        }
+        bitField0_ |= 0x00000008;
+      }
+      /**
+       * <code>repeated string survey = 4;</code>
+       * @return A list containing the survey.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getSurveyList() {
+        survey_.makeImmutable();
+        return survey_;
+      }
+      /**
+       * <code>repeated string survey = 4;</code>
+       * @return The count of survey.
+       */
+      public int getSurveyCount() {
+        return survey_.size();
+      }
+      /**
+       * <code>repeated string survey = 4;</code>
+       * @param index The index of the element to return.
+       * @return The survey at the given index.
+       */
+      public java.lang.String getSurvey(int index) {
+        return survey_.get(index);
+      }
+      /**
+       * <code>repeated string survey = 4;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the survey at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getSurveyBytes(int index) {
+        return survey_.getByteString(index);
+      }
+      /**
+       * <code>repeated string survey = 4;</code>
+       * @param index The index to set the value at.
+       * @param value The survey to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSurvey(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureSurveyIsMutable();
+        survey_.set(index, value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string survey = 4;</code>
+       * @param value The survey to add.
+       * @return This builder for chaining.
+       */
+      public Builder addSurvey(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureSurveyIsMutable();
+        survey_.add(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string survey = 4;</code>
+       * @param values The survey to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllSurvey(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureSurveyIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, survey_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string survey = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSurvey() {
+        survey_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000008);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string survey = 4;</code>
+       * @param value The bytes of the survey to add.
+       * @return This builder for chaining.
+       */
+      public Builder addSurveyBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureSurveyIsMutable();
+        survey_.add(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -2753,14 +2967,15 @@ public final class SystemDictClass {
       "ollo.system_dict.SystemDictResponse.Nest" +
       "ed\032`\n\006Nested\022\021\n\tdict_type\030\001 \001(\t\022\021\n\ttype_" +
       "name\030\002 \001(\t\0220\n\ndict_items\030\003 \003(\0132\034.apollo." +
-      "system_dict.DictItem\"@\n\010DictItem\022\021\n\tdict" +
+      "system_dict.DictItem\"P\n\010DictItem\022\021\n\tdict" +
       "_code\030\001 \001(\t\022\021\n\tdict_name\030\002 \001(\t\022\016\n\006remark" +
-      "\030\003 \001(\t2t\n\021SystemDictService\022_\n\004List\022\026.go" +
-      "ogle.protobuf.Empty\032&.apollo.system_dict" +
-      ".SystemDictResponse\"\027\202\323\344\223\002\021\022\017/v1/system_" +
-      "dictB[\n\022apollo.system_dictB\017SystemDictCl" +
-      "assZ4gitlab.yzygs.com/physician/idl/go/a" +
-      "pollo/system_dictb\006proto3"
+      "\030\003 \001(\t\022\016\n\006survey\030\004 \003(\t2t\n\021SystemDictServ" +
+      "ice\022_\n\004List\022\026.google.protobuf.Empty\032&.ap" +
+      "ollo.system_dict.SystemDictResponse\"\027\202\323\344" +
+      "\223\002\021\022\017/v1/system_dictB[\n\022apollo.system_di" +
+      "ctB\017SystemDictClassZ4gitlab.yzygs.com/ph" +
+      "ysician/idl/go/apollo/system_dictb\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2785,7 +3000,7 @@ public final class SystemDictClass {
     internal_static_apollo_system_dict_DictItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_system_dict_DictItem_descriptor,
-        new java.lang.String[] { "DictCode", "DictName", "Remark", });
+        new java.lang.String[] { "DictCode", "DictName", "Remark", "Survey", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

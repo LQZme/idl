@@ -9681,6 +9681,10 @@
 		},
 		"check_dictCheckDictCreateRequest": {
 			"properties": {
+				"check_code": {
+					"title": "唯一标识",
+					"type": "string"
+				},
 				"check_name": {
 					"title": "检查名称",
 					"type": "string"
@@ -25296,6 +25300,12 @@
 				},
 				"remark": {
 					"type": "string"
+				},
+				"survey": {
+					"items": {
+						"type": "string"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"

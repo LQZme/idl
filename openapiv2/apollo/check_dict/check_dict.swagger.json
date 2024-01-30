@@ -262,6 +262,10 @@
           "type": "string",
           "title": "检查名称"
         },
+        "check_code": {
+          "type": "string",
+          "title": "唯一标识"
+        },
         "remark": {
           "type": "string",
           "title": "备注"

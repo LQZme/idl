@@ -172,6 +172,8 @@ func (m *CheckDictCreateRequest) validate(all bool) error {
 
 	// no validation rules for CheckName
 
+	// no validation rules for CheckCode
+
 	// no validation rules for Remark
 
 	// no validation rules for Operator
