@@ -11451,6 +11451,12 @@ public final class SurveyClass {
      * @return The medicalRecordId.
      */
     long getMedicalRecordId();
+
+    /**
+     * <code>int64 user_answer_id = 9;</code>
+     * @return The userAnswerId.
+     */
+    long getUserAnswerId();
   }
   /**
    * Protobuf type {@code apollo.survey.SurveyQuestionCreateRequest}
@@ -12437,6 +12443,17 @@ public final class SurveyClass {
       return medicalRecordId_;
     }
 
+    public static final int USER_ANSWER_ID_FIELD_NUMBER = 9;
+    private long userAnswerId_ = 0L;
+    /**
+     * <code>int64 user_answer_id = 9;</code>
+     * @return The userAnswerId.
+     */
+    @java.lang.Override
+    public long getUserAnswerId() {
+      return userAnswerId_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -12466,6 +12483,9 @@ public final class SurveyClass {
       if (medicalRecordId_ != 0L) {
         output.writeInt64(8, medicalRecordId_);
       }
+      if (userAnswerId_ != 0L) {
+        output.writeInt64(9, userAnswerId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -12492,6 +12512,10 @@ public final class SurveyClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(8, medicalRecordId_);
       }
+      if (userAnswerId_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(9, userAnswerId_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -12517,6 +12541,8 @@ public final class SurveyClass {
           .equals(other.getItemsList())) return false;
       if (getMedicalRecordId()
           != other.getMedicalRecordId()) return false;
+      if (getUserAnswerId()
+          != other.getUserAnswerId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -12541,6 +12567,9 @@ public final class SurveyClass {
       hash = (37 * hash) + MEDICAL_RECORD_ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getMedicalRecordId());
+      hash = (37 * hash) + USER_ANSWER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getUserAnswerId());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -12683,6 +12712,7 @@ public final class SurveyClass {
         }
         bitField0_ = (bitField0_ & ~0x00000008);
         medicalRecordId_ = 0L;
+        userAnswerId_ = 0L;
         return this;
       }
 
@@ -12740,6 +12770,9 @@ public final class SurveyClass {
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.medicalRecordId_ = medicalRecordId_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.userAnswerId_ = userAnswerId_;
         }
       }
 
@@ -12831,6 +12864,9 @@ public final class SurveyClass {
         if (other.getMedicalRecordId() != 0L) {
           setMedicalRecordId(other.getMedicalRecordId());
         }
+        if (other.getUserAnswerId() != 0L) {
+          setUserAnswerId(other.getUserAnswerId());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -12890,6 +12926,11 @@ public final class SurveyClass {
                 bitField0_ |= 0x00000010;
                 break;
               } // case 64
+              case 72: {
+                userAnswerId_ = input.readInt64();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -13406,6 +13447,38 @@ public final class SurveyClass {
         onChanged();
         return this;
       }
+
+      private long userAnswerId_ ;
+      /**
+       * <code>int64 user_answer_id = 9;</code>
+       * @return The userAnswerId.
+       */
+      @java.lang.Override
+      public long getUserAnswerId() {
+        return userAnswerId_;
+      }
+      /**
+       * <code>int64 user_answer_id = 9;</code>
+       * @param value The userAnswerId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserAnswerId(long value) {
+
+        userAnswerId_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 user_answer_id = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserAnswerId() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        userAnswerId_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -13475,10 +13548,10 @@ public final class SurveyClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int64 answer_id = 1;</code>
-     * @return The answerId.
+     * <code>int64 user_answer_id = 1;</code>
+     * @return The userAnswerId.
      */
-    long getAnswerId();
+    long getUserAnswerId();
   }
   /**
    * Protobuf type {@code apollo.survey.SurveyQuestionCreateResponse}
@@ -13515,15 +13588,15 @@ public final class SurveyClass {
               apollo.survey.SurveyClass.SurveyQuestionCreateResponse.class, apollo.survey.SurveyClass.SurveyQuestionCreateResponse.Builder.class);
     }
 
-    public static final int ANSWER_ID_FIELD_NUMBER = 1;
-    private long answerId_ = 0L;
+    public static final int USER_ANSWER_ID_FIELD_NUMBER = 1;
+    private long userAnswerId_ = 0L;
     /**
-     * <code>int64 answer_id = 1;</code>
-     * @return The answerId.
+     * <code>int64 user_answer_id = 1;</code>
+     * @return The userAnswerId.
      */
     @java.lang.Override
-    public long getAnswerId() {
-      return answerId_;
+    public long getUserAnswerId() {
+      return userAnswerId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -13540,8 +13613,8 @@ public final class SurveyClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (answerId_ != 0L) {
-        output.writeInt64(1, answerId_);
+      if (userAnswerId_ != 0L) {
+        output.writeInt64(1, userAnswerId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -13552,9 +13625,9 @@ public final class SurveyClass {
       if (size != -1) return size;
 
       size = 0;
-      if (answerId_ != 0L) {
+      if (userAnswerId_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, answerId_);
+          .computeInt64Size(1, userAnswerId_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -13571,8 +13644,8 @@ public final class SurveyClass {
       }
       apollo.survey.SurveyClass.SurveyQuestionCreateResponse other = (apollo.survey.SurveyClass.SurveyQuestionCreateResponse) obj;
 
-      if (getAnswerId()
-          != other.getAnswerId()) return false;
+      if (getUserAnswerId()
+          != other.getUserAnswerId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -13584,9 +13657,9 @@ public final class SurveyClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ANSWER_ID_FIELD_NUMBER;
+      hash = (37 * hash) + USER_ANSWER_ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getAnswerId());
+          getUserAnswerId());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -13718,7 +13791,7 @@ public final class SurveyClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        answerId_ = 0L;
+        userAnswerId_ = 0L;
         return this;
       }
 
@@ -13753,7 +13826,7 @@ public final class SurveyClass {
       private void buildPartial0(apollo.survey.SurveyClass.SurveyQuestionCreateResponse result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.answerId_ = answerId_;
+          result.userAnswerId_ = userAnswerId_;
         }
       }
 
@@ -13801,8 +13874,8 @@ public final class SurveyClass {
 
       public Builder mergeFrom(apollo.survey.SurveyClass.SurveyQuestionCreateResponse other) {
         if (other == apollo.survey.SurveyClass.SurveyQuestionCreateResponse.getDefaultInstance()) return this;
-        if (other.getAnswerId() != 0L) {
-          setAnswerId(other.getAnswerId());
+        if (other.getUserAnswerId() != 0L) {
+          setUserAnswerId(other.getUserAnswerId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -13831,7 +13904,7 @@ public final class SurveyClass {
                 done = true;
                 break;
               case 8: {
-                answerId_ = input.readInt64();
+                userAnswerId_ = input.readInt64();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
@@ -13852,34 +13925,34 @@ public final class SurveyClass {
       }
       private int bitField0_;
 
-      private long answerId_ ;
+      private long userAnswerId_ ;
       /**
-       * <code>int64 answer_id = 1;</code>
-       * @return The answerId.
+       * <code>int64 user_answer_id = 1;</code>
+       * @return The userAnswerId.
        */
       @java.lang.Override
-      public long getAnswerId() {
-        return answerId_;
+      public long getUserAnswerId() {
+        return userAnswerId_;
       }
       /**
-       * <code>int64 answer_id = 1;</code>
-       * @param value The answerId to set.
+       * <code>int64 user_answer_id = 1;</code>
+       * @param value The userAnswerId to set.
        * @return This builder for chaining.
        */
-      public Builder setAnswerId(long value) {
+      public Builder setUserAnswerId(long value) {
 
-        answerId_ = value;
+        userAnswerId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>int64 answer_id = 1;</code>
+       * <code>int64 user_answer_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAnswerId() {
+      public Builder clearUserAnswerId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        answerId_ = 0L;
+        userAnswerId_ = 0L;
         onChanged();
         return this;
       }
@@ -14053,25 +14126,25 @@ public final class SurveyClass {
       "ription\030\004 \001(\t\022\025\n\rrequired_flag\030\005 \001(\003\022\021\n\t" +
       "answer_id\030\006 \001(\t\022\016\n\006answer\030\010 \001(\t\022E\n\013optio" +
       "n_item\030\t \003(\01320.apollo.survey.SurveyQuest" +
-      "ionResponse.OptionItem\"\202\002\n\033SurveyQuestio" +
+      "ionResponse.OptionItem\"\232\002\n\033SurveyQuestio" +
       "nCreateRequest\022\023\n\013survey_code\030\001 \001(\t\022\022\n\np" +
       "atient_id\030\002 \001(\t\022\025\n\rtripartite_id\030\003 \001(\t\022?" +
       "\n\005items\030\004 \003(\01320.apollo.survey.SurveyQues" +
       "tionCreateRequest.Items\022\031\n\021medical_recor" +
-      "d_id\030\010 \001(\003\032G\n\005Items\022\023\n\013question_id\030\001 \001(\003" +
-      "\022\021\n\toption_id\030\002 \001(\t\022\026\n\016option_content\030\003 " +
-      "\001(\t\"1\n\034SurveyQuestionCreateResponse\022\021\n\ta" +
-      "nswer_id\030\001 \001(\0032\254\002\n\rSurveyService\022\210\001\n\016Sur" +
-      "veyQuestion\022$.apollo.survey.SurveyQuesti" +
-      "onRequest\032%.apollo.survey.SurveyQuestion" +
-      "Response\")\202\323\344\223\002#\022!/v1/survey_question/{s" +
-      "urvey_code}\022\217\001\n\024SurveyQuestionCreate\022*.a" +
-      "pollo.survey.SurveyQuestionCreateRequest" +
-      "\032+.apollo.survey.SurveyQuestionCreateRes" +
-      "ponse\"\036\202\323\344\223\002\030\"\023/v1/survey_question:\001*BM\n" +
-      "\rapollo.surveyB\013SurveyClassZ/gitlab.yzyg" +
-      "s.com/physician/idl/go/apollo/surveyb\006pr" +
-      "oto3"
+      "d_id\030\010 \001(\003\022\026\n\016user_answer_id\030\t \001(\003\032G\n\005It" +
+      "ems\022\023\n\013question_id\030\001 \001(\003\022\021\n\toption_id\030\002 " +
+      "\001(\t\022\026\n\016option_content\030\003 \001(\t\"6\n\034SurveyQue" +
+      "stionCreateResponse\022\026\n\016user_answer_id\030\001 " +
+      "\001(\0032\254\002\n\rSurveyService\022\210\001\n\016SurveyQuestion" +
+      "\022$.apollo.survey.SurveyQuestionRequest\032%" +
+      ".apollo.survey.SurveyQuestionResponse\")\202" +
+      "\323\344\223\002#\022!/v1/survey_question/{survey_code}" +
+      "\022\217\001\n\024SurveyQuestionCreate\022*.apollo.surve" +
+      "y.SurveyQuestionCreateRequest\032+.apollo.s" +
+      "urvey.SurveyQuestionCreateResponse\"\036\202\323\344\223" +
+      "\002\030\"\023/v1/survey_question:\001*BM\n\rapollo.sur" +
+      "veyB\013SurveyClassZ/gitlab.yzygs.com/physi" +
+      "cian/idl/go/apollo/surveyb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -14139,7 +14212,7 @@ public final class SurveyClass {
     internal_static_apollo_survey_SurveyQuestionCreateRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_survey_SurveyQuestionCreateRequest_descriptor,
-        new java.lang.String[] { "SurveyCode", "PatientId", "TripartiteId", "Items", "MedicalRecordId", });
+        new java.lang.String[] { "SurveyCode", "PatientId", "TripartiteId", "Items", "MedicalRecordId", "UserAnswerId", });
     internal_static_apollo_survey_SurveyQuestionCreateRequest_Items_descriptor =
       internal_static_apollo_survey_SurveyQuestionCreateRequest_descriptor.getNestedTypes().get(0);
     internal_static_apollo_survey_SurveyQuestionCreateRequest_Items_fieldAccessorTable = new
@@ -14151,7 +14224,7 @@ public final class SurveyClass {
     internal_static_apollo_survey_SurveyQuestionCreateResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_survey_SurveyQuestionCreateResponse_descriptor,
-        new java.lang.String[] { "AnswerId", });
+        new java.lang.String[] { "UserAnswerId", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

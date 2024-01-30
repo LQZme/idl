@@ -916,6 +916,8 @@ func (m *SurveyQuestionCreateRequest) validate(all bool) error {
 
 	// no validation rules for MedicalRecordId
 
+	// no validation rules for UserAnswerId
+
 	if len(errors) > 0 {
 		return SurveyQuestionCreateRequestMultiError(errors)
 	}
@@ -1019,7 +1021,7 @@ func (m *SurveyQuestionCreateResponse) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for AnswerId
+	// no validation rules for UserAnswerId
 
 	if len(errors) > 0 {
 		return SurveyQuestionCreateResponseMultiError(errors)

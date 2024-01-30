@@ -223,13 +223,17 @@
           "type": "string",
           "format": "int64",
           "title": "病例表id"
+        },
+        "user_answer_id": {
+          "type": "string",
+          "format": "int64"
         }
       }
     },
     "surveySurveyQuestionCreateResponse": {
       "type": "object",
       "properties": {
-        "answer_id": {
+        "user_answer_id": {
           "type": "string",
           "format": "int64"
         }

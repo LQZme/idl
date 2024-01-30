@@ -25142,13 +25142,17 @@
 				},
 				"tripartite_id": {
 					"type": "string"
+				},
+				"user_answer_id": {
+					"format": "int64",
+					"type": "string"
 				}
 			},
 			"type": "object"
 		},
 		"surveySurveyQuestionCreateResponse": {
 			"properties": {
-				"answer_id": {
+				"user_answer_id": {
 					"format": "int64",
 					"type": "string"
 				}
