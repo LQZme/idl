@@ -2155,6 +2155,44 @@
 				]
 			}
 		},
+		"/v1/external_treat_dict": {
+			"get": {
+				"operationId": "ExternalTreatDictService_Get",
+				"parameters": [
+					{
+						"description": "方案编码",
+						"in": "query",
+						"name": "plan_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treat_dictExternalTreatDict"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"ExternalTreatDictService"
+				]
+			}
+		},
 		"/v1/external_treatment_execution_plan": {
 			"get": {
 				"operationId": "ExternalTreatmentExecutionPlanService_List",
@@ -3122,6 +3160,82 @@
 				"summary": "删除",
 				"tags": [
 					"FrequencyService"
+				]
+			}
+		},
+		"/v1/fried_oral_dict/fried": {
+			"get": {
+				"operationId": "FriedOralDictService_GetFried",
+				"parameters": [
+					{
+						"description": "素问项目编码",
+						"in": "query",
+						"name": "medicine_fried_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/fried_oral_dictMedicineFriedDict"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"FriedOralDictService"
+				]
+			}
+		},
+		"/v1/fried_oral_dict/oral": {
+			"get": {
+				"operationId": "FriedOralDictService_GetOral",
+				"parameters": [
+					{
+						"description": "素问项目编码",
+						"in": "query",
+						"name": "medicine_oral_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/fried_oral_dictMedicineOralDict"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"FriedOralDictService"
 				]
 			}
 		},
@@ -11029,6 +11143,25 @@
 			},
 			"type": "object"
 		},
+		"external_treat_dictExternalTreatDict": {
+			"properties": {
+				"ExternalTreatCode": {
+					"type": "string"
+				},
+				"MechanismCode": {
+					"type": "string"
+				},
+				"MechanismExternalTreatCode": {
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"title": "外治方案对照表",
+			"type": "object"
+		},
 		"external_treatment_execution_planAcupoint": {
 			"properties": {
 				"acupoint_code": {
@@ -12273,6 +12406,50 @@
 					"type": "array"
 				}
 			},
+			"type": "object"
+		},
+		"fried_oral_dictMedicineFriedDict": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"medicine_fried_code": {
+					"title": "素问项目编码",
+					"type": "string"
+				},
+				"medicine_fried_treat_code": {
+					"title": "机构项目code",
+					"type": "string"
+				}
+			},
+			"title": "煎法字典",
+			"type": "object"
+		},
+		"fried_oral_dictMedicineOralDict": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"medicine_oral_code": {
+					"title": "素问项目编码",
+					"type": "string"
+				},
+				"medicine_oral_treat_code": {
+					"title": "机构项目code",
+					"type": "string"
+				}
+			},
+			"title": "服法字典",
 			"type": "object"
 		},
 		"heraexternal_treatment_planCreatePlanAllocationRequest": {
