@@ -18872,6 +18872,10 @@
 					"title": "患者图片 id",
 					"type": "string"
 				},
+				"imagesJson": {
+					"title": "舌面、面部图像数据json",
+					"type": "string"
+				},
 				"mobile": {
 					"title": "患者手机号",
 					"type": "string"
