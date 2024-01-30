@@ -30,4 +30,5 @@ message DictItem {
     string dict_code = 1;
     string dict_name = 2;
     string remark = 3;
+    repeated string survey = 4;
 }
