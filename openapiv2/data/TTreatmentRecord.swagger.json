@@ -411,6 +411,10 @@
         },
         "medicalOrganizationName": {
           "type": "string"
+        },
+        "clinItemId": {
+          "type": "string",
+          "title": "外治科室id"
         }
       }
     },

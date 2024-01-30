@@ -13758,6 +13758,11 @@
 					"title": "给药方式",
 					"type": "string"
 				},
+				"id": {
+					"format": "int64",
+					"title": "主键id",
+					"type": "string"
+				},
 				"medicalOrganizationCode": {
 					"title": "医疗机构组织机构代码WS218-2002",
 					"type": "string"
@@ -19938,6 +19943,10 @@
 					"format": "int32",
 					"title": "病床号",
 					"type": "integer"
+				},
+				"clinItemId": {
+					"title": "外治科室id",
+					"type": "string"
 				},
 				"clinicalDiagnosis": {
 					"title": "临床诊断",

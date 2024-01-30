@@ -612,6 +612,8 @@ func (m *CreateTMedicalRecordOutpatientChinesePrescriptionRequest) validate(all 
 
 	// no validation rules for DrugId
 
+	// no validation rules for Id
+
 	if len(errors) > 0 {
 		return CreateTMedicalRecordOutpatientChinesePrescriptionRequestMultiError(errors)
 	}

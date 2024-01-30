@@ -333,6 +333,11 @@
         "drugId": {
           "type": "string",
           "title": "药物id"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键id"
         }
       }
     },

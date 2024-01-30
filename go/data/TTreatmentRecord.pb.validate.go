@@ -390,6 +390,8 @@ func (m *TTreatmentRecord) validate(all bool) error {
 
 	// no validation rules for MedicalOrganizationName
 
+	// no validation rules for ClinItemId
+
 	if len(errors) > 0 {
 		return TTreatmentRecordMultiError(errors)
 	}
