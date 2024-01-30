@@ -8038,25 +8038,31 @@ public final class SurveyClass {
         getSurveyCodeBytes();
 
     /**
-     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+     * <code>int64 user_answer_id = 3;</code>
+     * @return The userAnswerId.
+     */
+    long getUserAnswerId();
+
+    /**
+     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
      */
     java.util.List<apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem> 
         getQuestionItemList();
     /**
-     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
      */
     apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem getQuestionItem(int index);
     /**
-     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
      */
     int getQuestionItemCount();
     /**
-     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
      */
     java.util.List<? extends apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItemOrBuilder> 
         getQuestionItemOrBuilderList();
     /**
-     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
      */
     apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItemOrBuilder getQuestionItemOrBuilder(
         int index);
@@ -10468,18 +10474,29 @@ public final class SurveyClass {
       }
     }
 
-    public static final int QUESTION_ITEM_FIELD_NUMBER = 3;
+    public static final int USER_ANSWER_ID_FIELD_NUMBER = 3;
+    private long userAnswerId_ = 0L;
+    /**
+     * <code>int64 user_answer_id = 3;</code>
+     * @return The userAnswerId.
+     */
+    @java.lang.Override
+    public long getUserAnswerId() {
+      return userAnswerId_;
+    }
+
+    public static final int QUESTION_ITEM_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem> questionItem_;
     /**
-     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
      */
     @java.lang.Override
     public java.util.List<apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem> getQuestionItemList() {
       return questionItem_;
     }
     /**
-     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItemOrBuilder> 
@@ -10487,21 +10504,21 @@ public final class SurveyClass {
       return questionItem_;
     }
     /**
-     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
      */
     @java.lang.Override
     public int getQuestionItemCount() {
       return questionItem_.size();
     }
     /**
-     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
      */
     @java.lang.Override
     public apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem getQuestionItem(int index) {
       return questionItem_.get(index);
     }
     /**
-     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+     * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
      */
     @java.lang.Override
     public apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItemOrBuilder getQuestionItemOrBuilder(
@@ -10529,8 +10546,11 @@ public final class SurveyClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(surveyCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, surveyCode_);
       }
+      if (userAnswerId_ != 0L) {
+        output.writeInt64(3, userAnswerId_);
+      }
       for (int i = 0; i < questionItem_.size(); i++) {
-        output.writeMessage(3, questionItem_.get(i));
+        output.writeMessage(4, questionItem_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -10547,9 +10567,13 @@ public final class SurveyClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(surveyCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, surveyCode_);
       }
+      if (userAnswerId_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, userAnswerId_);
+      }
       for (int i = 0; i < questionItem_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, questionItem_.get(i));
+          .computeMessageSize(4, questionItem_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -10570,6 +10594,8 @@ public final class SurveyClass {
           .equals(other.getSurveyName())) return false;
       if (!getSurveyCode()
           .equals(other.getSurveyCode())) return false;
+      if (getUserAnswerId()
+          != other.getUserAnswerId()) return false;
       if (!getQuestionItemList()
           .equals(other.getQuestionItemList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -10587,6 +10613,9 @@ public final class SurveyClass {
       hash = (53 * hash) + getSurveyName().hashCode();
       hash = (37 * hash) + SURVEY_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getSurveyCode().hashCode();
+      hash = (37 * hash) + USER_ANSWER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getUserAnswerId());
       if (getQuestionItemCount() > 0) {
         hash = (37 * hash) + QUESTION_ITEM_FIELD_NUMBER;
         hash = (53 * hash) + getQuestionItemList().hashCode();
@@ -10724,13 +10753,14 @@ public final class SurveyClass {
         bitField0_ = 0;
         surveyName_ = "";
         surveyCode_ = "";
+        userAnswerId_ = 0L;
         if (questionItemBuilder_ == null) {
           questionItem_ = java.util.Collections.emptyList();
         } else {
           questionItem_ = null;
           questionItemBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         return this;
       }
 
@@ -10765,9 +10795,9 @@ public final class SurveyClass {
 
       private void buildPartialRepeatedFields(apollo.survey.SurveyClass.SurveyQuestionResponse result) {
         if (questionItemBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
+          if (((bitField0_ & 0x00000008) != 0)) {
             questionItem_ = java.util.Collections.unmodifiableList(questionItem_);
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000008);
           }
           result.questionItem_ = questionItem_;
         } else {
@@ -10782,6 +10812,9 @@ public final class SurveyClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.surveyCode_ = surveyCode_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.userAnswerId_ = userAnswerId_;
         }
       }
 
@@ -10839,11 +10872,14 @@ public final class SurveyClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (other.getUserAnswerId() != 0L) {
+          setUserAnswerId(other.getUserAnswerId());
+        }
         if (questionItemBuilder_ == null) {
           if (!other.questionItem_.isEmpty()) {
             if (questionItem_.isEmpty()) {
               questionItem_ = other.questionItem_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000008);
             } else {
               ensureQuestionItemIsMutable();
               questionItem_.addAll(other.questionItem_);
@@ -10856,7 +10892,7 @@ public final class SurveyClass {
               questionItemBuilder_.dispose();
               questionItemBuilder_ = null;
               questionItem_ = other.questionItem_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000008);
               questionItemBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getQuestionItemFieldBuilder() : null;
@@ -10901,7 +10937,12 @@ public final class SurveyClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 26: {
+              case 24: {
+                userAnswerId_ = input.readInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 34: {
                 apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem m =
                     input.readMessage(
                         apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem.parser(),
@@ -10913,7 +10954,7 @@ public final class SurveyClass {
                   questionItemBuilder_.addMessage(m);
                 }
                 break;
-              } // case 26
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11075,12 +11116,44 @@ public final class SurveyClass {
         return this;
       }
 
+      private long userAnswerId_ ;
+      /**
+       * <code>int64 user_answer_id = 3;</code>
+       * @return The userAnswerId.
+       */
+      @java.lang.Override
+      public long getUserAnswerId() {
+        return userAnswerId_;
+      }
+      /**
+       * <code>int64 user_answer_id = 3;</code>
+       * @param value The userAnswerId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserAnswerId(long value) {
+
+        userAnswerId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 user_answer_id = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserAnswerId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        userAnswerId_ = 0L;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem> questionItem_ =
         java.util.Collections.emptyList();
       private void ensureQuestionItemIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
+        if (!((bitField0_ & 0x00000008) != 0)) {
           questionItem_ = new java.util.ArrayList<apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem>(questionItem_);
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
          }
       }
 
@@ -11088,7 +11161,7 @@ public final class SurveyClass {
           apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem, apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem.Builder, apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItemOrBuilder> questionItemBuilder_;
 
       /**
-       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
        */
       public java.util.List<apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem> getQuestionItemList() {
         if (questionItemBuilder_ == null) {
@@ -11098,7 +11171,7 @@ public final class SurveyClass {
         }
       }
       /**
-       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
        */
       public int getQuestionItemCount() {
         if (questionItemBuilder_ == null) {
@@ -11108,7 +11181,7 @@ public final class SurveyClass {
         }
       }
       /**
-       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
        */
       public apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem getQuestionItem(int index) {
         if (questionItemBuilder_ == null) {
@@ -11118,7 +11191,7 @@ public final class SurveyClass {
         }
       }
       /**
-       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
        */
       public Builder setQuestionItem(
           int index, apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem value) {
@@ -11135,7 +11208,7 @@ public final class SurveyClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
        */
       public Builder setQuestionItem(
           int index, apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem.Builder builderForValue) {
@@ -11149,7 +11222,7 @@ public final class SurveyClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
        */
       public Builder addQuestionItem(apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem value) {
         if (questionItemBuilder_ == null) {
@@ -11165,7 +11238,7 @@ public final class SurveyClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
        */
       public Builder addQuestionItem(
           int index, apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem value) {
@@ -11182,7 +11255,7 @@ public final class SurveyClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
        */
       public Builder addQuestionItem(
           apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem.Builder builderForValue) {
@@ -11196,7 +11269,7 @@ public final class SurveyClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
        */
       public Builder addQuestionItem(
           int index, apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem.Builder builderForValue) {
@@ -11210,7 +11283,7 @@ public final class SurveyClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
        */
       public Builder addAllQuestionItem(
           java.lang.Iterable<? extends apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem> values) {
@@ -11225,12 +11298,12 @@ public final class SurveyClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
        */
       public Builder clearQuestionItem() {
         if (questionItemBuilder_ == null) {
           questionItem_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00000008);
           onChanged();
         } else {
           questionItemBuilder_.clear();
@@ -11238,7 +11311,7 @@ public final class SurveyClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
        */
       public Builder removeQuestionItem(int index) {
         if (questionItemBuilder_ == null) {
@@ -11251,14 +11324,14 @@ public final class SurveyClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
        */
       public apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem.Builder getQuestionItemBuilder(
           int index) {
         return getQuestionItemFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
        */
       public apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItemOrBuilder getQuestionItemOrBuilder(
           int index) {
@@ -11268,7 +11341,7 @@ public final class SurveyClass {
         }
       }
       /**
-       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
        */
       public java.util.List<? extends apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItemOrBuilder> 
            getQuestionItemOrBuilderList() {
@@ -11279,14 +11352,14 @@ public final class SurveyClass {
         }
       }
       /**
-       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
        */
       public apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem.Builder addQuestionItemBuilder() {
         return getQuestionItemFieldBuilder().addBuilder(
             apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
        */
       public apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem.Builder addQuestionItemBuilder(
           int index) {
@@ -11294,7 +11367,7 @@ public final class SurveyClass {
             index, apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 3;</code>
+       * <code>repeated .apollo.survey.SurveyQuestionResponse.QuestionItem question_item = 4;</code>
        */
       public java.util.List<apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem.Builder> 
            getQuestionItemBuilderList() {
@@ -11307,7 +11380,7 @@ public final class SurveyClass {
           questionItemBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem, apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItem.Builder, apollo.survey.SurveyClass.SurveyQuestionResponse.QuestionItemOrBuilder>(
                   questionItem_,
-                  ((bitField0_ & 0x00000004) != 0),
+                  ((bitField0_ & 0x00000008) != 0),
                   getParentForChildren(),
                   isClean());
           questionItem_ = null;
@@ -14115,36 +14188,37 @@ public final class SurveyClass {
       "\001(\003\022\025\n\rtripartite_id\030\007 \001(\t\"r\n\025SurveyQues" +
       "tionRequest\022\023\n\013survey_code\030\001 \001(\t\022\022\n\npati" +
       "ent_id\030\002 \001(\t\022\025\n\rtripartite_id\030\003 \001(\t\022\031\n\021m" +
-      "edical_record_id\030\010 \001(\003\"\265\003\n\026SurveyQuestio" +
+      "edical_record_id\030\010 \001(\003\"\315\003\n\026SurveyQuestio" +
       "nResponse\022\023\n\013survey_name\030\001 \001(\t\022\023\n\013survey" +
-      "_code\030\002 \001(\t\022I\n\rquestion_item\030\003 \003(\01322.apo" +
-      "llo.survey.SurveyQuestionResponse.Questi" +
-      "onItem\032-\n\nOptionItem\022\n\n\002id\030\001 \001(\003\022\023\n\013opti" +
-      "on_name\030\002 \001(\t\032\366\001\n\014QuestionItem\022\n\n\002id\030\001 \001" +
-      "(\003\022\r\n\005index\030\007 \001(\003\022\025\n\rquestion_type\030\002 \001(\003" +
-      "\022\025\n\rquestion_name\030\003 \001(\t\022\034\n\024question_desc" +
-      "ription\030\004 \001(\t\022\025\n\rrequired_flag\030\005 \001(\003\022\021\n\t" +
-      "answer_id\030\006 \001(\t\022\016\n\006answer\030\010 \001(\t\022E\n\013optio" +
-      "n_item\030\t \003(\01320.apollo.survey.SurveyQuest" +
-      "ionResponse.OptionItem\"\232\002\n\033SurveyQuestio" +
-      "nCreateRequest\022\023\n\013survey_code\030\001 \001(\t\022\022\n\np" +
-      "atient_id\030\002 \001(\t\022\025\n\rtripartite_id\030\003 \001(\t\022?" +
-      "\n\005items\030\004 \003(\01320.apollo.survey.SurveyQues" +
-      "tionCreateRequest.Items\022\031\n\021medical_recor" +
-      "d_id\030\010 \001(\003\022\026\n\016user_answer_id\030\t \001(\003\032G\n\005It" +
-      "ems\022\023\n\013question_id\030\001 \001(\003\022\021\n\toption_id\030\002 " +
-      "\001(\t\022\026\n\016option_content\030\003 \001(\t\"6\n\034SurveyQue" +
-      "stionCreateResponse\022\026\n\016user_answer_id\030\001 " +
-      "\001(\0032\254\002\n\rSurveyService\022\210\001\n\016SurveyQuestion" +
-      "\022$.apollo.survey.SurveyQuestionRequest\032%" +
-      ".apollo.survey.SurveyQuestionResponse\")\202" +
-      "\323\344\223\002#\022!/v1/survey_question/{survey_code}" +
-      "\022\217\001\n\024SurveyQuestionCreate\022*.apollo.surve" +
-      "y.SurveyQuestionCreateRequest\032+.apollo.s" +
-      "urvey.SurveyQuestionCreateResponse\"\036\202\323\344\223" +
-      "\002\030\"\023/v1/survey_question:\001*BM\n\rapollo.sur" +
-      "veyB\013SurveyClassZ/gitlab.yzygs.com/physi" +
-      "cian/idl/go/apollo/surveyb\006proto3"
+      "_code\030\002 \001(\t\022\026\n\016user_answer_id\030\003 \001(\003\022I\n\rq" +
+      "uestion_item\030\004 \003(\01322.apollo.survey.Surve" +
+      "yQuestionResponse.QuestionItem\032-\n\nOption" +
+      "Item\022\n\n\002id\030\001 \001(\003\022\023\n\013option_name\030\002 \001(\t\032\366\001" +
+      "\n\014QuestionItem\022\n\n\002id\030\001 \001(\003\022\r\n\005index\030\007 \001(" +
+      "\003\022\025\n\rquestion_type\030\002 \001(\003\022\025\n\rquestion_nam" +
+      "e\030\003 \001(\t\022\034\n\024question_description\030\004 \001(\t\022\025\n" +
+      "\rrequired_flag\030\005 \001(\003\022\021\n\tanswer_id\030\006 \001(\t\022" +
+      "\016\n\006answer\030\010 \001(\t\022E\n\013option_item\030\t \003(\01320.a" +
+      "pollo.survey.SurveyQuestionResponse.Opti" +
+      "onItem\"\232\002\n\033SurveyQuestionCreateRequest\022\023" +
+      "\n\013survey_code\030\001 \001(\t\022\022\n\npatient_id\030\002 \001(\t\022" +
+      "\025\n\rtripartite_id\030\003 \001(\t\022?\n\005items\030\004 \003(\01320." +
+      "apollo.survey.SurveyQuestionCreateReques" +
+      "t.Items\022\031\n\021medical_record_id\030\010 \001(\003\022\026\n\016us" +
+      "er_answer_id\030\t \001(\003\032G\n\005Items\022\023\n\013question_" +
+      "id\030\001 \001(\003\022\021\n\toption_id\030\002 \001(\t\022\026\n\016option_co" +
+      "ntent\030\003 \001(\t\"6\n\034SurveyQuestionCreateRespo" +
+      "nse\022\026\n\016user_answer_id\030\001 \001(\0032\254\002\n\rSurveySe" +
+      "rvice\022\210\001\n\016SurveyQuestion\022$.apollo.survey" +
+      ".SurveyQuestionRequest\032%.apollo.survey.S" +
+      "urveyQuestionResponse\")\202\323\344\223\002#\022!/v1/surve" +
+      "y_question/{survey_code}\022\217\001\n\024SurveyQuest" +
+      "ionCreate\022*.apollo.survey.SurveyQuestion" +
+      "CreateRequest\032+.apollo.survey.SurveyQues" +
+      "tionCreateResponse\"\036\202\323\344\223\002\030\"\023/v1/survey_q" +
+      "uestion:\001*BM\n\rapollo.surveyB\013SurveyClass" +
+      "Z/gitlab.yzygs.com/physician/idl/go/apol" +
+      "lo/surveyb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -14194,7 +14268,7 @@ public final class SurveyClass {
     internal_static_apollo_survey_SurveyQuestionResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_survey_SurveyQuestionResponse_descriptor,
-        new java.lang.String[] { "SurveyName", "SurveyCode", "QuestionItem", });
+        new java.lang.String[] { "SurveyName", "SurveyCode", "UserAnswerId", "QuestionItem", });
     internal_static_apollo_survey_SurveyQuestionResponse_OptionItem_descriptor =
       internal_static_apollo_survey_SurveyQuestionResponse_descriptor.getNestedTypes().get(0);
     internal_static_apollo_survey_SurveyQuestionResponse_OptionItem_fieldAccessorTable = new

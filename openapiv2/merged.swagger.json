@@ -25173,6 +25173,10 @@
 				},
 				"survey_name": {
 					"type": "string"
+				},
+				"user_answer_id": {
+					"format": "int64",
+					"type": "string"
 				}
 			},
 			"type": "object"

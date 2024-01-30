@@ -248,6 +248,10 @@
         "survey_code": {
           "type": "string"
         },
+        "user_answer_id": {
+          "type": "string",
+          "format": "int64"
+        },
         "question_item": {
           "type": "array",
           "items": {

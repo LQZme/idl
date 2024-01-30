@@ -738,6 +738,8 @@ func (m *SurveyQuestionResponse) validate(all bool) error {
 
 	// no validation rules for SurveyCode
 
+	// no validation rules for UserAnswerId
+
 	for idx, item := range m.GetQuestionItem() {
 		_, _ = idx, item
 
