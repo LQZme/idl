@@ -24,8 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "type": "object",
-              "properties": {}
+              "$ref": "#/definitions/surveySurveyQuestionCreateResponse"
             }
           },
           "default": {
@@ -89,6 +88,14 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "medical_record_id",
+            "description": "病例表id",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
           }
         ],
         "tags": [
@@ -211,6 +218,20 @@
             "type": "object",
             "$ref": "#/definitions/SurveyQuestionCreateRequestItems"
           }
+        },
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病例表id"
+        }
+      }
+    },
+    "surveySurveyQuestionCreateResponse": {
+      "type": "object",
+      "properties": {
+        "answer_id": {
+          "type": "string",
+          "format": "int64"
         }
       }
     },

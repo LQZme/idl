@@ -47,28 +47,28 @@ public final class SurveyServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<apollo.survey.SurveyClass.SurveyQuestionCreateRequest,
-      com.google.protobuf.Empty> getSurveyQuestionCreateMethod;
+      apollo.survey.SurveyClass.SurveyQuestionCreateResponse> getSurveyQuestionCreateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "SurveyQuestionCreate",
       requestType = apollo.survey.SurveyClass.SurveyQuestionCreateRequest.class,
-      responseType = com.google.protobuf.Empty.class,
+      responseType = apollo.survey.SurveyClass.SurveyQuestionCreateResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<apollo.survey.SurveyClass.SurveyQuestionCreateRequest,
-      com.google.protobuf.Empty> getSurveyQuestionCreateMethod() {
-    io.grpc.MethodDescriptor<apollo.survey.SurveyClass.SurveyQuestionCreateRequest, com.google.protobuf.Empty> getSurveyQuestionCreateMethod;
+      apollo.survey.SurveyClass.SurveyQuestionCreateResponse> getSurveyQuestionCreateMethod() {
+    io.grpc.MethodDescriptor<apollo.survey.SurveyClass.SurveyQuestionCreateRequest, apollo.survey.SurveyClass.SurveyQuestionCreateResponse> getSurveyQuestionCreateMethod;
     if ((getSurveyQuestionCreateMethod = SurveyServiceGrpc.getSurveyQuestionCreateMethod) == null) {
       synchronized (SurveyServiceGrpc.class) {
         if ((getSurveyQuestionCreateMethod = SurveyServiceGrpc.getSurveyQuestionCreateMethod) == null) {
           SurveyServiceGrpc.getSurveyQuestionCreateMethod = getSurveyQuestionCreateMethod =
-              io.grpc.MethodDescriptor.<apollo.survey.SurveyClass.SurveyQuestionCreateRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.survey.SurveyClass.SurveyQuestionCreateRequest, apollo.survey.SurveyClass.SurveyQuestionCreateResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "SurveyQuestionCreate"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.survey.SurveyClass.SurveyQuestionCreateRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
+                  apollo.survey.SurveyClass.SurveyQuestionCreateResponse.getDefaultInstance()))
               .setSchemaDescriptor(new SurveyServiceMethodDescriptorSupplier("SurveyQuestionCreate"))
               .build();
         }
@@ -141,7 +141,7 @@ public final class SurveyServiceGrpc {
      * </pre>
      */
     public void surveyQuestionCreate(apollo.survey.SurveyClass.SurveyQuestionCreateRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.survey.SurveyClass.SurveyQuestionCreateResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSurveyQuestionCreateMethod(), responseObserver);
     }
 
@@ -159,7 +159,7 @@ public final class SurveyServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 apollo.survey.SurveyClass.SurveyQuestionCreateRequest,
-                com.google.protobuf.Empty>(
+                apollo.survey.SurveyClass.SurveyQuestionCreateResponse>(
                   this, METHODID_SURVEY_QUESTION_CREATE)))
           .build();
     }
@@ -196,7 +196,7 @@ public final class SurveyServiceGrpc {
      * </pre>
      */
     public void surveyQuestionCreate(apollo.survey.SurveyClass.SurveyQuestionCreateRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.survey.SurveyClass.SurveyQuestionCreateResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getSurveyQuestionCreateMethod(), getCallOptions()), request, responseObserver);
     }
@@ -231,7 +231,7 @@ public final class SurveyServiceGrpc {
      * 问卷提交
      * </pre>
      */
-    public com.google.protobuf.Empty surveyQuestionCreate(apollo.survey.SurveyClass.SurveyQuestionCreateRequest request) {
+    public apollo.survey.SurveyClass.SurveyQuestionCreateResponse surveyQuestionCreate(apollo.survey.SurveyClass.SurveyQuestionCreateRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getSurveyQuestionCreateMethod(), getCallOptions(), request);
     }
@@ -267,7 +267,7 @@ public final class SurveyServiceGrpc {
      * 问卷提交
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> surveyQuestionCreate(
+    public com.google.common.util.concurrent.ListenableFuture<apollo.survey.SurveyClass.SurveyQuestionCreateResponse> surveyQuestionCreate(
         apollo.survey.SurveyClass.SurveyQuestionCreateRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getSurveyQuestionCreateMethod(), getCallOptions()), request);
@@ -300,7 +300,7 @@ public final class SurveyServiceGrpc {
           break;
         case METHODID_SURVEY_QUESTION_CREATE:
           serviceImpl.surveyQuestionCreate((apollo.survey.SurveyClass.SurveyQuestionCreateRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+              (io.grpc.stub.StreamObserver<apollo.survey.SurveyClass.SurveyQuestionCreateResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();

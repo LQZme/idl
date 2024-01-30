@@ -8135,8 +8135,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/surveySurveyQuestionCreateResponse"
 						}
 					},
 					"default": {
@@ -8174,6 +8173,14 @@
 						"description": "三方ID（检查项id）",
 						"in": "query",
 						"name": "tripartite_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "病例表id",
+						"format": "int64",
+						"in": "query",
+						"name": "medical_record_id",
 						"required": false,
 						"type": "string"
 					}
@@ -25122,6 +25129,11 @@
 					},
 					"type": "array"
 				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病例表id",
+					"type": "string"
+				},
 				"patient_id": {
 					"type": "string"
 				},
@@ -25129,6 +25141,15 @@
 					"type": "string"
 				},
 				"tripartite_id": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"surveySurveyQuestionCreateResponse": {
+			"properties": {
+				"answer_id": {
+					"format": "int64",
 					"type": "string"
 				}
 			},

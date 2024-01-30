@@ -398,8 +398,6 @@ func (m *AnswerInfo) validate(all bool) error {
 
 	// no validation rules for PatientId
 
-	// no validation rules for TripartiteId
-
 	// no validation rules for SurveyId
 
 	// no validation rules for QuestionId
@@ -407,6 +405,10 @@ func (m *AnswerInfo) validate(all bool) error {
 	// no validation rules for OptionId
 
 	// no validation rules for OptionContent
+
+	// no validation rules for MedicalRecordId
+
+	// no validation rules for TripartiteId
 
 	// no validation rules for CreateDate
 
@@ -487,22 +489,22 @@ var _ interface {
 	ErrorName() string
 } = AnswerInfoValidationError{}
 
-// Validate checks the field values on AnswerHistory with the rules defined in
-// the proto definition for this message. If any rules are violated, the first
+// Validate checks the field values on UserAnswer with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
-func (m *AnswerHistory) Validate() error {
+func (m *UserAnswer) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on AnswerHistory with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in AnswerHistoryMultiError, or
+// ValidateAll checks the field values on UserAnswer with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in UserAnswerMultiError, or
 // nil if none found.
-func (m *AnswerHistory) ValidateAll() error {
+func (m *UserAnswer) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *AnswerHistory) validate(all bool) error {
+func (m *UserAnswer) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -513,26 +515,29 @@ func (m *AnswerHistory) validate(all bool) error {
 
 	// no validation rules for PatientId
 
-	// no validation rules for TripartiteId
-
 	// no validation rules for SurveyId
+
+	// no validation rules for SurveyCode
 
 	// no validation rules for CreateDate
 
+	// no validation rules for MedicalRecordId
+
+	// no validation rules for TripartiteId
+
 	if len(errors) > 0 {
-		return AnswerHistoryMultiError(errors)
+		return UserAnswerMultiError(errors)
 	}
 
 	return nil
 }
 
-// AnswerHistoryMultiError is an error wrapping multiple validation errors
-// returned by AnswerHistory.ValidateAll() if the designated constraints
-// aren't met.
-type AnswerHistoryMultiError []error
+// UserAnswerMultiError is an error wrapping multiple validation errors
+// returned by UserAnswer.ValidateAll() if the designated constraints aren't met.
+type UserAnswerMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m AnswerHistoryMultiError) Error() string {
+func (m UserAnswerMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -541,11 +546,11 @@ func (m AnswerHistoryMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m AnswerHistoryMultiError) AllErrors() []error { return m }
+func (m UserAnswerMultiError) AllErrors() []error { return m }
 
-// AnswerHistoryValidationError is the validation error returned by
-// AnswerHistory.Validate if the designated constraints aren't met.
-type AnswerHistoryValidationError struct {
+// UserAnswerValidationError is the validation error returned by
+// UserAnswer.Validate if the designated constraints aren't met.
+type UserAnswerValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -553,22 +558,22 @@ type AnswerHistoryValidationError struct {
 }
 
 // Field function returns field value.
-func (e AnswerHistoryValidationError) Field() string { return e.field }
+func (e UserAnswerValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e AnswerHistoryValidationError) Reason() string { return e.reason }
+func (e UserAnswerValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e AnswerHistoryValidationError) Cause() error { return e.cause }
+func (e UserAnswerValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e AnswerHistoryValidationError) Key() bool { return e.key }
+func (e UserAnswerValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e AnswerHistoryValidationError) ErrorName() string { return "AnswerHistoryValidationError" }
+func (e UserAnswerValidationError) ErrorName() string { return "UserAnswerValidationError" }
 
 // Error satisfies the builtin error interface
-func (e AnswerHistoryValidationError) Error() string {
+func (e UserAnswerValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -580,14 +585,14 @@ func (e AnswerHistoryValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sAnswerHistory.%s: %s%s",
+		"invalid %sUserAnswer.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = AnswerHistoryValidationError{}
+var _ error = UserAnswerValidationError{}
 
 var _ interface {
 	Field() string
@@ -595,7 +600,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = AnswerHistoryValidationError{}
+} = UserAnswerValidationError{}
 
 // Validate checks the field values on SurveyQuestionRequest with the rules
 // defined in the proto definition for this message. If any rules are
@@ -624,6 +629,8 @@ func (m *SurveyQuestionRequest) validate(all bool) error {
 	// no validation rules for PatientId
 
 	// no validation rules for TripartiteId
+
+	// no validation rules for MedicalRecordId
 
 	if len(errors) > 0 {
 		return SurveyQuestionRequestMultiError(errors)
@@ -907,6 +914,8 @@ func (m *SurveyQuestionCreateRequest) validate(all bool) error {
 
 	}
 
+	// no validation rules for MedicalRecordId
+
 	if len(errors) > 0 {
 		return SurveyQuestionCreateRequestMultiError(errors)
 	}
@@ -987,6 +996,111 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = SurveyQuestionCreateRequestValidationError{}
+
+// Validate checks the field values on SurveyQuestionCreateResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *SurveyQuestionCreateResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SurveyQuestionCreateResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SurveyQuestionCreateResponseMultiError, or nil if none found.
+func (m *SurveyQuestionCreateResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SurveyQuestionCreateResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for AnswerId
+
+	if len(errors) > 0 {
+		return SurveyQuestionCreateResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// SurveyQuestionCreateResponseMultiError is an error wrapping multiple
+// validation errors returned by SurveyQuestionCreateResponse.ValidateAll() if
+// the designated constraints aren't met.
+type SurveyQuestionCreateResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SurveyQuestionCreateResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SurveyQuestionCreateResponseMultiError) AllErrors() []error { return m }
+
+// SurveyQuestionCreateResponseValidationError is the validation error returned
+// by SurveyQuestionCreateResponse.Validate if the designated constraints
+// aren't met.
+type SurveyQuestionCreateResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SurveyQuestionCreateResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SurveyQuestionCreateResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SurveyQuestionCreateResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SurveyQuestionCreateResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SurveyQuestionCreateResponseValidationError) ErrorName() string {
+	return "SurveyQuestionCreateResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SurveyQuestionCreateResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSurveyQuestionCreateResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SurveyQuestionCreateResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SurveyQuestionCreateResponseValidationError{}
 
 // Validate checks the field values on SurveyQuestionResponse_OptionItem with
 // the rules defined in the proto definition for this message. If any rules

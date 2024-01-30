@@ -11,7 +11,6 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
-	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -26,7 +25,7 @@ type SurveyServiceClient interface {
 	// 问卷列表
 	SurveyQuestion(ctx context.Context, in *SurveyQuestionRequest, opts ...grpc.CallOption) (*SurveyQuestionResponse, error)
 	// 问卷提交
-	SurveyQuestionCreate(ctx context.Context, in *SurveyQuestionCreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	SurveyQuestionCreate(ctx context.Context, in *SurveyQuestionCreateRequest, opts ...grpc.CallOption) (*SurveyQuestionCreateResponse, error)
 }
 
 type surveyServiceClient struct {
@@ -46,8 +45,8 @@ func (c *surveyServiceClient) SurveyQuestion(ctx context.Context, in *SurveyQues
 	return out, nil
 }
 
-func (c *surveyServiceClient) SurveyQuestionCreate(ctx context.Context, in *SurveyQuestionCreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
+func (c *surveyServiceClient) SurveyQuestionCreate(ctx context.Context, in *SurveyQuestionCreateRequest, opts ...grpc.CallOption) (*SurveyQuestionCreateResponse, error) {
+	out := new(SurveyQuestionCreateResponse)
 	err := c.cc.Invoke(ctx, "/apollo.survey.SurveyService/SurveyQuestionCreate", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -62,7 +61,7 @@ type SurveyServiceServer interface {
 	// 问卷列表
 	SurveyQuestion(context.Context, *SurveyQuestionRequest) (*SurveyQuestionResponse, error)
 	// 问卷提交
-	SurveyQuestionCreate(context.Context, *SurveyQuestionCreateRequest) (*emptypb.Empty, error)
+	SurveyQuestionCreate(context.Context, *SurveyQuestionCreateRequest) (*SurveyQuestionCreateResponse, error)
 	mustEmbedUnimplementedSurveyServiceServer()
 }
 
@@ -73,7 +72,7 @@ type UnimplementedSurveyServiceServer struct {
 func (UnimplementedSurveyServiceServer) SurveyQuestion(context.Context, *SurveyQuestionRequest) (*SurveyQuestionResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SurveyQuestion not implemented")
 }
-func (UnimplementedSurveyServiceServer) SurveyQuestionCreate(context.Context, *SurveyQuestionCreateRequest) (*emptypb.Empty, error) {
+func (UnimplementedSurveyServiceServer) SurveyQuestionCreate(context.Context, *SurveyQuestionCreateRequest) (*SurveyQuestionCreateResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SurveyQuestionCreate not implemented")
 }
 func (UnimplementedSurveyServiceServer) mustEmbedUnimplementedSurveyServiceServer() {}
