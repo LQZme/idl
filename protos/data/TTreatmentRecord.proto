@@ -150,6 +150,8 @@ message TTreatmentRecord {
   string medicalOrganizationCode = 49 ;
 
   string medicalOrganizationName = 50 ;
+  //外治科室id
+  string clinItemId = 51;
 }
 
 

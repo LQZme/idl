@@ -230,6 +230,9 @@ message CreateTMedicalRecordOutpatientChinesePrescriptionRequest {
   int32 subSno = 41;
   //药物id
   string drugId = 42;
+  //主键id
+  int64 id = 43;
+
 }
 
 message CreateTMedicalRecordOutpatientChinesePrescriptionResponse {
