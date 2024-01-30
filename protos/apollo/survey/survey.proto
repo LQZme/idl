@@ -17,7 +17,7 @@ service SurveyService {
     };
   }
   // 问卷提交
-  rpc SurveyQuestionCreate(SurveyQuestionCreateRequest) returns(google.protobuf.Empty) {
+  rpc SurveyQuestionCreate(SurveyQuestionCreateRequest) returns(SurveyQuestionCreateResponse) {
     option (google.api.http) = {
       body: "*",
       post: "/v1/survey_question"
@@ -62,27 +62,31 @@ message OptionInfo {
 message answer_info {
   int64 id = 1;
   string patient_id = 2; // 患者ID
-  string tripartite_id = 3; // 三方ID（检查项id）
   int64 survey_id = 4; //问卷主表ID
   int64 question_id = 5; //问题主表ID
   string option_id = 6; //选项主表id
   string option_content = 7; //答案内容
-  string create_date = 8; //创建时间
+  int64 medical_record_id = 8; //病例表id
+  string tripartite_id = 9; //答案关联检查id
+  string create_date = 10; //创建时间
 }
 
 // 用户答案历史表
-message answer_history {
+message user_answer {
   int64 id = 1;
-  string patient_id = 2; // 患者ID
-  string tripartite_id = 3; // 三方ID（检查项id）
-  int64 survey_id = 4; //问卷主表ID
+  string patient_id = 2; // 患者IDd
+  int64 survey_id = 3; //问卷主表ID
+  string survey_code = 4; //问卷主表code
   string create_date = 5; //创建时间
+  int64 medical_record_id = 6; //病例表id
+  string tripartite_id = 7; //答案关联检查id
 }
 
 message SurveyQuestionRequest {
   string survey_code = 1; //问卷主表ID
   string patient_id = 2; // 患者ID
   string tripartite_id = 3; // 三方ID（检查项id）
+  int64 medical_record_id = 8; //病例表id
 }
 
 message SurveyQuestionResponse {
@@ -117,4 +121,9 @@ message SurveyQuestionCreateRequest {
   string patient_id = 2;
   string tripartite_id = 3;
   repeated Items items = 4;
+  int64 medical_record_id = 8; //病例表id
+}
+
+message SurveyQuestionCreateResponse {
+  int64    answer_id = 1;
 }
