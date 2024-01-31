@@ -62,8 +62,11 @@ message BodyPositionStatusRequest {
 
 message ListRequest {
   string  position_name = 1;  //体位名称
+  int64   page = 2;
+  int64   page_size = 3;
 }
 
 message ListResponse {
+  int64 total = 1; // 总数
   repeated BodyPosition items = 2;
 }
