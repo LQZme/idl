@@ -12,20 +12,20 @@ service BodyPositionService {
   // 体位列表
   rpc List(ListRequest) returns(ListResponse) {
     option (google.api.http) = {
-      get: "/v1/check_dict"
+      get: "/v1/body_position"
     };
   };
   // 创建
   rpc Save(BodyPositionRequest) returns(BodyPositionResponse) {
     option (google.api.http) = {
-      post: "/v1/check_dict"
+      post: "/v1/body_position"
       body: "*"
     };
   };
   // 启用、停用
   rpc ChangeStatus(BodyPositionStatusRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
-      put: "/v1/check_dict/{position_code}"
+      put: "/v1/body_position/{position_code}"
       body: "*"
     };
   };
@@ -64,6 +64,5 @@ message ListRequest {
 }
 
 message ListResponse {
-  int64 total = 1; // 总数
   repeated BodyPosition items = 2;
 }
