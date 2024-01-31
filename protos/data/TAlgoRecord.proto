@@ -50,7 +50,7 @@ message AlgoReceiveFinishResponse {
 
 }
 message TAlgoRecord {
-  string id = 1;
+  int64 id = 1;
   // 检查id
   string checkId = 2;
   // 响应参数
@@ -111,7 +111,7 @@ message UpdateTAlgoRecordResponse {
 }
 
 message QueryTAlgoRecordRequest {
-  string id = 1;
+  int64 id = 1;
   //检查id
   string checkId = 2;
   //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
