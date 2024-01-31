@@ -213,6 +213,9 @@
     "medicalQueryTAlgoRecordRequest": {
       "type": "object",
       "properties": {
+        "id": {
+          "type": "string"
+        },
         "checkId": {
           "type": "string",
           "title": "检查id"

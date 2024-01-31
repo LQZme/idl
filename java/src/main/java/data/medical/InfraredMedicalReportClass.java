@@ -6271,16 +6271,10 @@ public final class InfraredMedicalReportClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string id = 1;</code>
+     * <code>int64 id = 1;</code>
      * @return The id.
      */
-    java.lang.String getId();
-    /**
-     * <code>string id = 1;</code>
-     * @return The bytes for id.
-     */
-    com.google.protobuf.ByteString
-        getIdBytes();
+    long getId();
 
     /**
      * <pre>
@@ -7109,7 +7103,6 @@ public final class InfraredMedicalReportClass {
       super(builder);
     }
     private InfraredMedicalReport() {
-      id_ = "";
       reportId_ = "";
       checkId_ = "";
       reportTime_ = "";
@@ -7160,42 +7153,14 @@ public final class InfraredMedicalReportClass {
     }
 
     public static final int ID_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object id_ = "";
+    private long id_ = 0L;
     /**
-     * <code>string id = 1;</code>
+     * <code>int64 id = 1;</code>
      * @return The id.
      */
     @java.lang.Override
-    public java.lang.String getId() {
-      java.lang.Object ref = id_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        id_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string id = 1;</code>
-     * @return The bytes for id.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getIdBytes() {
-      java.lang.Object ref = id_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        id_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getId() {
+      return id_;
     }
 
     public static final int REPORT_ID_FIELD_NUMBER = 2;
@@ -8666,8 +8631,8 @@ public final class InfraredMedicalReportClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(id_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, id_);
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, reportId_);
@@ -8768,8 +8733,9 @@ public final class InfraredMedicalReportClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(id_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, id_);
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, reportId_);
@@ -8889,8 +8855,8 @@ public final class InfraredMedicalReportClass {
       }
       data.medical.InfraredMedicalReportClass.InfraredMedicalReport other = (data.medical.InfraredMedicalReportClass.InfraredMedicalReport) obj;
 
-      if (!getId()
-          .equals(other.getId())) return false;
+      if (getId()
+          != other.getId()) return false;
       if (!getReportId()
           .equals(other.getReportId())) return false;
       if (!getCheckId()
@@ -8963,7 +8929,8 @@ public final class InfraredMedicalReportClass {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
       hash = (37 * hash) + REPORT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getReportId().hashCode();
       hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
@@ -9182,7 +9149,7 @@ public final class InfraredMedicalReportClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        id_ = "";
+        id_ = 0L;
         reportId_ = "";
         checkId_ = "";
         reportTime_ = "";
@@ -9509,10 +9476,8 @@ public final class InfraredMedicalReportClass {
 
       public Builder mergeFrom(data.medical.InfraredMedicalReportClass.InfraredMedicalReport other) {
         if (other == data.medical.InfraredMedicalReportClass.InfraredMedicalReport.getDefaultInstance()) return this;
-        if (!other.getId().isEmpty()) {
-          id_ = other.id_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getId() != 0L) {
+          setId(other.getId());
         }
         if (!other.getReportId().isEmpty()) {
           reportId_ = other.reportId_;
@@ -9894,11 +9859,11 @@ public final class InfraredMedicalReportClass {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                id_ = input.readStringRequireUtf8();
+              case 8: {
+                id_ = input.readInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
+              } // case 8
               case 18: {
                 reportId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
@@ -10146,74 +10111,34 @@ public final class InfraredMedicalReportClass {
       }
       private int bitField0_;
 
-      private java.lang.Object id_ = "";
+      private long id_ ;
       /**
-       * <code>string id = 1;</code>
+       * <code>int64 id = 1;</code>
        * @return The id.
        */
-      public java.lang.String getId() {
-        java.lang.Object ref = id_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          id_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getId() {
+        return id_;
       }
       /**
-       * <code>string id = 1;</code>
-       * @return The bytes for id.
-       */
-      public com.google.protobuf.ByteString
-          getIdBytes() {
-        java.lang.Object ref = id_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          id_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string id = 1;</code>
+       * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
-      public Builder setId(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setId(long value) {
+
         id_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>string id = 1;</code>
+       * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearId() {
-        id_ = getDefaultInstance().getId();
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string id = 1;</code>
-       * @param value The bytes for id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIdBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        id_ = value;
-        bitField0_ |= 0x00000001;
+        id_ = 0L;
         onChanged();
         return this;
       }
@@ -16308,7 +16233,7 @@ public final class InfraredMedicalReportClass {
       "\014check_record\030\002 \001(\0132\033.data.medical.Check" +
       "RecordVo\0227\n\ncheck_info\030\003 \003(\0132#.data.medi" +
       "cal.InfraredCheckResponse\"\203\010\n\025InfraredMe" +
-      "dicalReport\022\n\n\002id\030\001 \001(\t\022\021\n\treport_id\030\002 \001" +
+      "dicalReport\022\n\n\002id\030\001 \001(\003\022\021\n\treport_id\030\002 \001" +
       "(\t\022\020\n\010check_id\030\003 \001(\t\022\023\n\013report_time\030\004 \001(" +
       "\t\022\021\n\tdoctor_id\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001(" +
       "\t\022\030\n\020last_update_time\030\007 \001(\t\022\036\n\026report_re" +

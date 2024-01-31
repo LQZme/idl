@@ -143,7 +143,8 @@
               "type": "object",
               "properties": {
                 "id": {
-                  "type": "string"
+                  "type": "string",
+                  "format": "int64"
                 },
                 "report_id": {
                   "type": "string",
@@ -790,7 +791,8 @@
       "type": "object",
       "properties": {
         "id": {
-          "type": "string"
+          "type": "string",
+          "format": "int64"
         },
         "report_id": {
           "type": "string",
