@@ -496,6 +496,10 @@ func (m *ListRequest) validate(all bool) error {
 
 	// no validation rules for PositionName
 
+	// no validation rules for Page
+
+	// no validation rules for PageSize
+
 	if len(errors) > 0 {
 		return ListRequestMultiError(errors)
 	}
@@ -594,6 +598,8 @@ func (m *ListResponse) validate(all bool) error {
 	}
 
 	var errors []error
+
+	// no validation rules for Total
 
 	for idx, item := range m.GetItems() {
 		_, _ = idx, item
