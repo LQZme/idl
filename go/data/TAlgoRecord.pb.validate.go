@@ -918,6 +918,8 @@ func (m *QueryTAlgoRecordRequest) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for Id
+
 	// no validation rules for CheckId
 
 	// no validation rules for StartTime
