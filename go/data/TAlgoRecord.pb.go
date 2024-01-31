@@ -129,7 +129,10 @@ type TAlgoRecord struct {
 	unknownFields protoimpl.UnknownFields
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 	// 主键id
+=======
+>>>>>>> c85139f6... 调整id
 =======
 >>>>>>> c85139f6... 调整id
 	Id int64 `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
@@ -562,7 +565,10 @@ type QueryTAlgoRecordRequest struct {
 	unknownFields protoimpl.UnknownFields
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 	// 主键
+=======
+>>>>>>> c85139f6... 调整id
 =======
 >>>>>>> c85139f6... 调整id
 	Id int64 `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`

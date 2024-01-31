@@ -1272,10 +1272,13 @@ public final class AlgoRecord {
 
     /**
 <<<<<<< HEAD
+<<<<<<< HEAD
      * <pre>
      *主键id
      * </pre>
      *
+=======
+>>>>>>> c85139f6... 调整id
 =======
 >>>>>>> c85139f6... 调整id
      * <code>int64 id = 1;</code>
@@ -1395,10 +1398,13 @@ public final class AlgoRecord {
     private long id_ = 0L;
     /**
 <<<<<<< HEAD
+<<<<<<< HEAD
      * <pre>
      *主键id
      * </pre>
      *
+=======
+>>>>>>> c85139f6... 调整id
 =======
 >>>>>>> c85139f6... 调整id
      * <code>int64 id = 1;</code>
@@ -1989,10 +1995,13 @@ public final class AlgoRecord {
       private long id_ ;
       /**
 <<<<<<< HEAD
+<<<<<<< HEAD
        * <pre>
        *主键id
        * </pre>
        *
+=======
+>>>>>>> c85139f6... 调整id
 =======
 >>>>>>> c85139f6... 调整id
        * <code>int64 id = 1;</code>
@@ -2004,10 +2013,13 @@ public final class AlgoRecord {
       }
       /**
 <<<<<<< HEAD
+<<<<<<< HEAD
        * <pre>
        *主键id
        * </pre>
        *
+=======
+>>>>>>> c85139f6... 调整id
 =======
 >>>>>>> c85139f6... 调整id
        * <code>int64 id = 1;</code>
@@ -2023,10 +2035,13 @@ public final class AlgoRecord {
       }
       /**
 <<<<<<< HEAD
+<<<<<<< HEAD
        * <pre>
        *主键id
        * </pre>
        *
+=======
+>>>>>>> c85139f6... 调整id
 =======
 >>>>>>> c85139f6... 调整id
        * <code>int64 id = 1;</code>
@@ -7047,10 +7062,13 @@ public final class AlgoRecord {
 
     /**
 <<<<<<< HEAD
+<<<<<<< HEAD
      * <pre>
      *主键
      * </pre>
      *
+=======
+>>>>>>> c85139f6... 调整id
 =======
 >>>>>>> c85139f6... 调整id
      * <code>int64 id = 1;</code>
@@ -7180,10 +7198,13 @@ public final class AlgoRecord {
     private long id_ = 0L;
     /**
 <<<<<<< HEAD
+<<<<<<< HEAD
      * <pre>
      *主键
      * </pre>
      *
+=======
+>>>>>>> c85139f6... 调整id
 =======
 >>>>>>> c85139f6... 调整id
      * <code>int64 id = 1;</code>
@@ -7812,10 +7833,13 @@ public final class AlgoRecord {
       private long id_ ;
       /**
 <<<<<<< HEAD
+<<<<<<< HEAD
        * <pre>
        *主键
        * </pre>
        *
+=======
+>>>>>>> c85139f6... 调整id
 =======
 >>>>>>> c85139f6... 调整id
        * <code>int64 id = 1;</code>
@@ -7827,10 +7851,13 @@ public final class AlgoRecord {
       }
       /**
 <<<<<<< HEAD
+<<<<<<< HEAD
        * <pre>
        *主键
        * </pre>
        *
+=======
+>>>>>>> c85139f6... 调整id
 =======
 >>>>>>> c85139f6... 调整id
        * <code>int64 id = 1;</code>
@@ -7846,10 +7873,13 @@ public final class AlgoRecord {
       }
       /**
 <<<<<<< HEAD
+<<<<<<< HEAD
        * <pre>
        *主键
        * </pre>
        *
+=======
+>>>>>>> c85139f6... 调整id
 =======
 >>>>>>> c85139f6... 调整id
        * <code>int64 id = 1;</code>

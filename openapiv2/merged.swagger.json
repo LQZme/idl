@@ -15440,7 +15440,10 @@
 				},
 				"id": {
 					"format": "int64",
+<<<<<<< HEAD
 					"title": "主键",
+=======
+>>>>>>> c85139f6... 调整id
 					"type": "string"
 				},
 				"pageNum": {
@@ -16013,7 +16016,10 @@
 				},
 				"id": {
 					"format": "int64",
+<<<<<<< HEAD
 					"title": "主键id",
+=======
+>>>>>>> c85139f6... 调整id
 					"type": "string"
 				},
 				"message": {

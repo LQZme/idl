@@ -216,8 +216,12 @@
         "id": {
           "type": "string",
 <<<<<<< HEAD
+<<<<<<< HEAD
           "format": "int64",
           "title": "主键"
+=======
+          "format": "int64"
+>>>>>>> c85139f6... 调整id
 =======
           "format": "int64"
 >>>>>>> c85139f6... 调整id
@@ -252,8 +256,12 @@
         "id": {
           "type": "string",
 <<<<<<< HEAD
+<<<<<<< HEAD
           "format": "int64",
           "title": "主键id"
+=======
+          "format": "int64"
+>>>>>>> c85139f6... 调整id
 =======
           "format": "int64"
 >>>>>>> c85139f6... 调整id
