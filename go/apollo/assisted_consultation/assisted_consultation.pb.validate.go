@@ -160,6 +160,10 @@ func (m *MultipleDiagnosticMergingRequest) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for InquiryScores
+
+	// no validation rules for CheckId
+
 	if len(errors) > 0 {
 		return MultipleDiagnosticMergingRequestMultiError(errors)
 	}
