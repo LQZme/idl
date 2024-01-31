@@ -944,6 +944,8 @@ func (m *InfraredMedicalReport) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for Id
+
 	// no validation rules for ReportId
 
 	// no validation rules for CheckId

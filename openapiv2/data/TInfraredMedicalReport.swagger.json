@@ -142,6 +142,9 @@
             "schema": {
               "type": "object",
               "properties": {
+                "id": {
+                  "type": "string"
+                },
                 "report_id": {
                   "type": "string",
                   "title": "报告id"
@@ -786,6 +789,9 @@
     "medicalInfraredMedicalReport": {
       "type": "object",
       "properties": {
+        "id": {
+          "type": "string"
+        },
         "report_id": {
           "type": "string",
           "title": "报告id"

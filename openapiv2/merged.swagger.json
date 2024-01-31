@@ -4196,6 +4196,9 @@
 									"title": "中医脏腑经络分区温度",
 									"type": "array"
 								},
+								"id": {
+									"type": "string"
+								},
 								"last_update_time": {
 									"title": "最后更新时间",
 									"type": "string"
@@ -16299,6 +16302,9 @@
 					"title": "中医脏腑经络分区温度",
 					"type": "array"
 				},
+				"id": {
+					"type": "string"
+				},
 				"last_update_time": {
 					"title": "最后更新时间",
 					"type": "string"
@@ -17247,6 +17253,9 @@
 			"properties": {
 				"checkId": {
 					"title": "检查id",
+					"type": "string"
+				},
+				"id": {
 					"type": "string"
 				},
 				"message": {
