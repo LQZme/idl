@@ -16690,6 +16690,7 @@
 					"type": "string"
 				},
 				"id": {
+					"format": "int64",
 					"type": "string"
 				},
 				"pageNum": {
@@ -17261,6 +17262,7 @@
 					"type": "string"
 				},
 				"id": {
+					"format": "int64",
 					"type": "string"
 				},
 				"message": {
