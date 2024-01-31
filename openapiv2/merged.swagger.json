@@ -1483,6 +1483,54 @@
 				]
 			}
 		},
+		"/v1/check_dict/{position_code}": {
+			"put": {
+				"operationId": "BodyPositionService_ChangeStatus",
+				"parameters": [
+					{
+						"description": "体位code",
+						"in": "path",
+						"name": "position_code",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"status": {
+									"format": "int64",
+									"title": "状态 1启用 -1停用",
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "启用、停用",
+				"tags": [
+					"BodyPositionService"
+				]
+			}
+		},
 		"/v1/data/infrared_check_temp_measure_mask/check/{check_id}/user/{user_id}": {
 			"delete": {
 				"operationId": "InfraredCheckTempMeasureMaskService_DeleteAll",
@@ -9640,6 +9688,93 @@
 				"total": {
 					"format": "int64",
 					"title": "total",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"body_positionBodyPosition": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "id",
+					"type": "string"
+				},
+				"img": {
+					"title": "图片地址",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"position_code": {
+					"title": "体位code",
+					"type": "string"
+				},
+				"position_name": {
+					"title": "体位名称",
+					"type": "string"
+				},
+				"remark": {
+					"title": "描述",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 1启用 -1停用",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"body_positionBodyPositionRequest": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "id 创建传0",
+					"type": "string"
+				},
+				"position_code": {
+					"title": "唯一标识",
+					"type": "string"
+				},
+				"position_name": {
+					"title": "检查名称",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"body_positionBodyPositionResponse": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"body_positionListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/body_positionBodyPosition",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
 					"type": "string"
 				}
 			},
