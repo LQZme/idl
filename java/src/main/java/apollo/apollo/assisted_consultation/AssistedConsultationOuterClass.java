@@ -731,7 +731,7 @@ public final class AssistedConsultationOuterClass {
 
     /**
      * <pre>
-     *检查id 用于日志
+     *检查id 目前没用到
      * </pre>
      *
      * <code>string check_id = 3;</code>
@@ -740,7 +740,7 @@ public final class AssistedConsultationOuterClass {
     java.lang.String getCheckId();
     /**
      * <pre>
-     *检查id 用于日志
+     *检查id 目前没用到
      * </pre>
      *
      * <code>string check_id = 3;</code>
@@ -950,7 +950,7 @@ public final class AssistedConsultationOuterClass {
     private volatile java.lang.Object checkId_ = "";
     /**
      * <pre>
-     *检查id 用于日志
+     *检查id 目前没用到
      * </pre>
      *
      * <code>string check_id = 3;</code>
@@ -971,7 +971,7 @@ public final class AssistedConsultationOuterClass {
     }
     /**
      * <pre>
-     *检查id 用于日志
+     *检查id 目前没用到
      * </pre>
      *
      * <code>string check_id = 3;</code>
@@ -1721,7 +1721,7 @@ public final class AssistedConsultationOuterClass {
       private java.lang.Object checkId_ = "";
       /**
        * <pre>
-       *检查id 用于日志
+       *检查id 目前没用到
        * </pre>
        *
        * <code>string check_id = 3;</code>
@@ -1741,7 +1741,7 @@ public final class AssistedConsultationOuterClass {
       }
       /**
        * <pre>
-       *检查id 用于日志
+       *检查id 目前没用到
        * </pre>
        *
        * <code>string check_id = 3;</code>
@@ -1762,7 +1762,7 @@ public final class AssistedConsultationOuterClass {
       }
       /**
        * <pre>
-       *检查id 用于日志
+       *检查id 目前没用到
        * </pre>
        *
        * <code>string check_id = 3;</code>
@@ -1779,7 +1779,7 @@ public final class AssistedConsultationOuterClass {
       }
       /**
        * <pre>
-       *检查id 用于日志
+       *检查id 目前没用到
        * </pre>
        *
        * <code>string check_id = 3;</code>
@@ -1793,7 +1793,7 @@ public final class AssistedConsultationOuterClass {
       }
       /**
        * <pre>
-       *检查id 用于日志
+       *检查id 目前没用到
        * </pre>
        *
        * <code>string check_id = 3;</code>
