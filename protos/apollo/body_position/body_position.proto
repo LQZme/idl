@@ -33,9 +33,10 @@ service BodyPositionService {
 
 message BodyPositionRequest {
   int64 id = 4; //id 创建传0
-  string  position_code = 1;       //唯一标识
-  string  position_name = 2;       // 检查名称
+  string  position_code = 1;       //体位标识
+  string  position_name = 2;       // 体位名称
   string  remark = 3;           //备注
+  string  img = 5;      //图片地址
 }
 
 message BodyPositionResponse {
