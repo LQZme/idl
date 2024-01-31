@@ -4,7 +4,7 @@ package apollo.body_position;
 
 option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/body_position";
 option java_package = "apollo.body_position";
-option java_outer_classname = "BodyPosition";
+option java_outer_classname = "BodyPositionOuterClass";
 import "google/api/annotations.proto";
 import "google/protobuf/empty.proto";
 
