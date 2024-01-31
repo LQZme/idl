@@ -65,6 +65,8 @@ func (m *BodyPositionRequest) validate(all bool) error {
 
 	// no validation rules for Remark
 
+	// no validation rules for Img
+
 	if len(errors) > 0 {
 		return BodyPositionRequestMultiError(errors)
 	}

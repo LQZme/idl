@@ -9802,12 +9802,16 @@
 					"title": "id 创建传0",
 					"type": "string"
 				},
+				"img": {
+					"title": "图片地址",
+					"type": "string"
+				},
 				"position_code": {
-					"title": "唯一标识",
+					"title": "体位标识",
 					"type": "string"
 				},
 				"position_name": {
-					"title": "检查名称",
+					"title": "体位名称",
 					"type": "string"
 				},
 				"remark": {

@@ -30,7 +30,7 @@ public final class BodyPositionOuterClass {
 
     /**
      * <pre>
-     *唯一标识
+     *体位标识
      * </pre>
      *
      * <code>string position_code = 1;</code>
@@ -39,7 +39,7 @@ public final class BodyPositionOuterClass {
     java.lang.String getPositionCode();
     /**
      * <pre>
-     *唯一标识
+     *体位标识
      * </pre>
      *
      * <code>string position_code = 1;</code>
@@ -50,7 +50,7 @@ public final class BodyPositionOuterClass {
 
     /**
      * <pre>
-     * 检查名称
+     * 体位名称
      * </pre>
      *
      * <code>string position_name = 2;</code>
@@ -59,7 +59,7 @@ public final class BodyPositionOuterClass {
     java.lang.String getPositionName();
     /**
      * <pre>
-     * 检查名称
+     * 体位名称
      * </pre>
      *
      * <code>string position_name = 2;</code>
@@ -87,6 +87,26 @@ public final class BodyPositionOuterClass {
      */
     com.google.protobuf.ByteString
         getRemarkBytes();
+
+    /**
+     * <pre>
+     *图片地址
+     * </pre>
+     *
+     * <code>string img = 5;</code>
+     * @return The img.
+     */
+    java.lang.String getImg();
+    /**
+     * <pre>
+     *图片地址
+     * </pre>
+     *
+     * <code>string img = 5;</code>
+     * @return The bytes for img.
+     */
+    com.google.protobuf.ByteString
+        getImgBytes();
   }
   /**
    * Protobuf type {@code apollo.body_position.BodyPositionRequest}
@@ -104,6 +124,7 @@ public final class BodyPositionOuterClass {
       positionCode_ = "";
       positionName_ = "";
       remark_ = "";
+      img_ = "";
     }
 
     @java.lang.Override
@@ -146,7 +167,7 @@ public final class BodyPositionOuterClass {
     private volatile java.lang.Object positionCode_ = "";
     /**
      * <pre>
-     *唯一标识
+     *体位标识
      * </pre>
      *
      * <code>string position_code = 1;</code>
@@ -167,7 +188,7 @@ public final class BodyPositionOuterClass {
     }
     /**
      * <pre>
-     *唯一标识
+     *体位标识
      * </pre>
      *
      * <code>string position_code = 1;</code>
@@ -193,7 +214,7 @@ public final class BodyPositionOuterClass {
     private volatile java.lang.Object positionName_ = "";
     /**
      * <pre>
-     * 检查名称
+     * 体位名称
      * </pre>
      *
      * <code>string position_name = 2;</code>
@@ -214,7 +235,7 @@ public final class BodyPositionOuterClass {
     }
     /**
      * <pre>
-     * 检查名称
+     * 体位名称
      * </pre>
      *
      * <code>string position_name = 2;</code>
@@ -282,6 +303,53 @@ public final class BodyPositionOuterClass {
       }
     }
 
+    public static final int IMG_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object img_ = "";
+    /**
+     * <pre>
+     *图片地址
+     * </pre>
+     *
+     * <code>string img = 5;</code>
+     * @return The img.
+     */
+    @java.lang.Override
+    public java.lang.String getImg() {
+      java.lang.Object ref = img_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        img_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *图片地址
+     * </pre>
+     *
+     * <code>string img = 5;</code>
+     * @return The bytes for img.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getImgBytes() {
+      java.lang.Object ref = img_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        img_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -308,6 +376,9 @@ public final class BodyPositionOuterClass {
       if (id_ != 0L) {
         output.writeInt64(4, id_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(img_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, img_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -329,6 +400,9 @@ public final class BodyPositionOuterClass {
       if (id_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(4, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(img_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, img_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -353,6 +427,8 @@ public final class BodyPositionOuterClass {
           .equals(other.getPositionName())) return false;
       if (!getRemark()
           .equals(other.getRemark())) return false;
+      if (!getImg()
+          .equals(other.getImg())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -373,6 +449,8 @@ public final class BodyPositionOuterClass {
       hash = (53 * hash) + getPositionName().hashCode();
       hash = (37 * hash) + REMARK_FIELD_NUMBER;
       hash = (53 * hash) + getRemark().hashCode();
+      hash = (37 * hash) + IMG_FIELD_NUMBER;
+      hash = (53 * hash) + getImg().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -508,6 +586,7 @@ public final class BodyPositionOuterClass {
         positionCode_ = "";
         positionName_ = "";
         remark_ = "";
+        img_ = "";
         return this;
       }
 
@@ -552,6 +631,9 @@ public final class BodyPositionOuterClass {
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.remark_ = remark_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.img_ = img_;
         }
       }
 
@@ -617,6 +699,11 @@ public final class BodyPositionOuterClass {
           bitField0_ |= 0x00000008;
           onChanged();
         }
+        if (!other.getImg().isEmpty()) {
+          img_ = other.img_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -663,6 +750,11 @@ public final class BodyPositionOuterClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 32
+              case 42: {
+                img_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -727,7 +819,7 @@ public final class BodyPositionOuterClass {
       private java.lang.Object positionCode_ = "";
       /**
        * <pre>
-       *唯一标识
+       *体位标识
        * </pre>
        *
        * <code>string position_code = 1;</code>
@@ -747,7 +839,7 @@ public final class BodyPositionOuterClass {
       }
       /**
        * <pre>
-       *唯一标识
+       *体位标识
        * </pre>
        *
        * <code>string position_code = 1;</code>
@@ -768,7 +860,7 @@ public final class BodyPositionOuterClass {
       }
       /**
        * <pre>
-       *唯一标识
+       *体位标识
        * </pre>
        *
        * <code>string position_code = 1;</code>
@@ -785,7 +877,7 @@ public final class BodyPositionOuterClass {
       }
       /**
        * <pre>
-       *唯一标识
+       *体位标识
        * </pre>
        *
        * <code>string position_code = 1;</code>
@@ -799,7 +891,7 @@ public final class BodyPositionOuterClass {
       }
       /**
        * <pre>
-       *唯一标识
+       *体位标识
        * </pre>
        *
        * <code>string position_code = 1;</code>
@@ -819,7 +911,7 @@ public final class BodyPositionOuterClass {
       private java.lang.Object positionName_ = "";
       /**
        * <pre>
-       * 检查名称
+       * 体位名称
        * </pre>
        *
        * <code>string position_name = 2;</code>
@@ -839,7 +931,7 @@ public final class BodyPositionOuterClass {
       }
       /**
        * <pre>
-       * 检查名称
+       * 体位名称
        * </pre>
        *
        * <code>string position_name = 2;</code>
@@ -860,7 +952,7 @@ public final class BodyPositionOuterClass {
       }
       /**
        * <pre>
-       * 检查名称
+       * 体位名称
        * </pre>
        *
        * <code>string position_name = 2;</code>
@@ -877,7 +969,7 @@ public final class BodyPositionOuterClass {
       }
       /**
        * <pre>
-       * 检查名称
+       * 体位名称
        * </pre>
        *
        * <code>string position_name = 2;</code>
@@ -891,7 +983,7 @@ public final class BodyPositionOuterClass {
       }
       /**
        * <pre>
-       * 检查名称
+       * 体位名称
        * </pre>
        *
        * <code>string position_name = 2;</code>
@@ -996,6 +1088,98 @@ public final class BodyPositionOuterClass {
         checkByteStringIsUtf8(value);
         remark_ = value;
         bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object img_ = "";
+      /**
+       * <pre>
+       *图片地址
+       * </pre>
+       *
+       * <code>string img = 5;</code>
+       * @return The img.
+       */
+      public java.lang.String getImg() {
+        java.lang.Object ref = img_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          img_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *图片地址
+       * </pre>
+       *
+       * <code>string img = 5;</code>
+       * @return The bytes for img.
+       */
+      public com.google.protobuf.ByteString
+          getImgBytes() {
+        java.lang.Object ref = img_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          img_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *图片地址
+       * </pre>
+       *
+       * <code>string img = 5;</code>
+       * @param value The img to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImg(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        img_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *图片地址
+       * </pre>
+       *
+       * <code>string img = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearImg() {
+        img_ = getDefaultInstance().getImg();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *图片地址
+       * </pre>
+       *
+       * <code>string img = 5;</code>
+       * @param value The bytes for img to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImgBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        img_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -5327,31 +5511,31 @@ public final class BodyPositionOuterClass {
       "\n(apollo/body_position/body_position.pro" +
       "to\022\024apollo.body_position\032\034google/api/ann" +
       "otations.proto\032\033google/protobuf/empty.pr" +
-      "oto\"_\n\023BodyPositionRequest\022\n\n\002id\030\004 \001(\003\022\025" +
+      "oto\"l\n\023BodyPositionRequest\022\n\n\002id\030\004 \001(\003\022\025" +
       "\n\rposition_code\030\001 \001(\t\022\025\n\rposition_name\030\002" +
-      " \001(\t\022\016\n\006remark\030\003 \001(\t\"\"\n\024BodyPositionResp" +
-      "onse\022\n\n\002id\030\001 \001(\003\"\237\001\n\014BodyPosition\022\n\n\002id\030" +
-      "\001 \001(\003\022\025\n\rposition_code\030\002 \001(\t\022\025\n\rposition" +
-      "_name\030\003 \001(\t\022\013\n\003img\030\004 \001(\t\022\016\n\006remark\030\005 \001(\t" +
-      "\022\016\n\006status\030\006 \001(\003\022\020\n\010operator\030\007 \001(\t\022\026\n\016op" +
-      "eration_time\030\010 \001(\t\"B\n\031BodyPositionStatus" +
-      "Request\022\025\n\rposition_code\030\001 \001(\t\022\016\n\006status" +
-      "\030\002 \001(\003\"$\n\013ListRequest\022\025\n\rposition_name\030\001" +
-      " \001(\t\"A\n\014ListResponse\0221\n\005items\030\002 \003(\0132\".ap" +
-      "ollo.body_position.BodyPosition2\204\003\n\023Body" +
-      "PositionService\022h\n\004List\022!.apollo.body_po" +
-      "sition.ListRequest\032\".apollo.body_positio" +
-      "n.ListResponse\"\031\202\323\344\223\002\023\022\021/v1/body_positio" +
-      "n\022{\n\004Save\022).apollo.body_position.BodyPos" +
-      "itionRequest\032*.apollo.body_position.Body" +
-      "PositionResponse\"\034\202\323\344\223\002\026\"\021/v1/body_posit" +
-      "ion:\001*\022\205\001\n\014ChangeStatus\022/.apollo.body_po" +
-      "sition.BodyPositionStatusRequest\032\026.googl" +
-      "e.protobuf.Empty\",\202\323\344\223\002&\032!/v1/body_posit" +
-      "ion/{position_code}:\001*Bf\n\024apollo.body_po" +
-      "sitionB\026BodyPositionOuterClassZ6gitlab.y" +
-      "zygs.com/physician/idl/go/apollo/body_po" +
-      "sitionb\006proto3"
+      " \001(\t\022\016\n\006remark\030\003 \001(\t\022\013\n\003img\030\005 \001(\t\"\"\n\024Bod" +
+      "yPositionResponse\022\n\n\002id\030\001 \001(\003\"\237\001\n\014BodyPo" +
+      "sition\022\n\n\002id\030\001 \001(\003\022\025\n\rposition_code\030\002 \001(" +
+      "\t\022\025\n\rposition_name\030\003 \001(\t\022\013\n\003img\030\004 \001(\t\022\016\n" +
+      "\006remark\030\005 \001(\t\022\016\n\006status\030\006 \001(\003\022\020\n\010operato" +
+      "r\030\007 \001(\t\022\026\n\016operation_time\030\010 \001(\t\"B\n\031BodyP" +
+      "ositionStatusRequest\022\025\n\rposition_code\030\001 " +
+      "\001(\t\022\016\n\006status\030\002 \001(\003\"$\n\013ListRequest\022\025\n\rpo" +
+      "sition_name\030\001 \001(\t\"A\n\014ListResponse\0221\n\005ite" +
+      "ms\030\002 \003(\0132\".apollo.body_position.BodyPosi" +
+      "tion2\204\003\n\023BodyPositionService\022h\n\004List\022!.a" +
+      "pollo.body_position.ListRequest\032\".apollo" +
+      ".body_position.ListResponse\"\031\202\323\344\223\002\023\022\021/v1" +
+      "/body_position\022{\n\004Save\022).apollo.body_pos" +
+      "ition.BodyPositionRequest\032*.apollo.body_" +
+      "position.BodyPositionResponse\"\034\202\323\344\223\002\026\"\021/" +
+      "v1/body_position:\001*\022\205\001\n\014ChangeStatus\022/.a" +
+      "pollo.body_position.BodyPositionStatusRe" +
+      "quest\032\026.google.protobuf.Empty\",\202\323\344\223\002&\032!/" +
+      "v1/body_position/{position_code}:\001*Bf\n\024a" +
+      "pollo.body_positionB\026BodyPositionOuterCl" +
+      "assZ6gitlab.yzygs.com/physician/idl/go/a" +
+      "pollo/body_positionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -5364,7 +5548,7 @@ public final class BodyPositionOuterClass {
     internal_static_apollo_body_position_BodyPositionRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_body_position_BodyPositionRequest_descriptor,
-        new java.lang.String[] { "Id", "PositionCode", "PositionName", "Remark", });
+        new java.lang.String[] { "Id", "PositionCode", "PositionName", "Remark", "Img", });
     internal_static_apollo_body_position_BodyPositionResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_body_position_BodyPositionResponse_fieldAccessorTable = new

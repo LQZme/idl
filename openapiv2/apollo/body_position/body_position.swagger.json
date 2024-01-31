@@ -178,15 +178,19 @@
         },
         "position_code": {
           "type": "string",
-          "title": "唯一标识"
+          "title": "体位标识"
         },
         "position_name": {
           "type": "string",
-          "title": "检查名称"
+          "title": "体位名称"
         },
         "remark": {
           "type": "string",
           "title": "备注"
+        },
+        "img": {
+          "type": "string",
+          "title": "图片地址"
         }
       }
     },
