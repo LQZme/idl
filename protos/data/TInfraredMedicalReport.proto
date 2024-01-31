@@ -80,6 +80,7 @@ message GetListResponse{
 }
 //报告主体
 message InfraredMedicalReport{
+  int64 id = 1;
   string report_id = 2;//报告id
   string check_id = 3;//检查id
   string report_time = 4;//首次报告时间
