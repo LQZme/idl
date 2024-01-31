@@ -25,7 +25,7 @@ service BodyPositionService {
   // 启用、停用
   rpc ChangeStatus(BodyPositionStatusRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
-      put: "/v1/check_dict/{check_code}"
+      put: "/v1/check_dict/{position_code}"
       body: "*"
     };
   };
