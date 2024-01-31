@@ -183,7 +183,7 @@ func RegisterBodyPositionServiceHandlerServer(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.body_position.BodyPositionService/List", runtime.WithHTTPPathPattern("/v1/check_dict"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.body_position.BodyPositionService/List", runtime.WithHTTPPathPattern("/v1/body_position"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -208,7 +208,7 @@ func RegisterBodyPositionServiceHandlerServer(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.body_position.BodyPositionService/Save", runtime.WithHTTPPathPattern("/v1/check_dict"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.body_position.BodyPositionService/Save", runtime.WithHTTPPathPattern("/v1/body_position"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -233,7 +233,7 @@ func RegisterBodyPositionServiceHandlerServer(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.body_position.BodyPositionService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/check_dict/{position_code}"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.body_position.BodyPositionService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/body_position/{position_code}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -297,7 +297,7 @@ func RegisterBodyPositionServiceHandlerClient(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.body_position.BodyPositionService/List", runtime.WithHTTPPathPattern("/v1/check_dict"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.body_position.BodyPositionService/List", runtime.WithHTTPPathPattern("/v1/body_position"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -319,7 +319,7 @@ func RegisterBodyPositionServiceHandlerClient(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.body_position.BodyPositionService/Save", runtime.WithHTTPPathPattern("/v1/check_dict"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.body_position.BodyPositionService/Save", runtime.WithHTTPPathPattern("/v1/body_position"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -341,7 +341,7 @@ func RegisterBodyPositionServiceHandlerClient(ctx context.Context, mux *runtime.
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.body_position.BodyPositionService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/check_dict/{position_code}"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.body_position.BodyPositionService/ChangeStatus", runtime.WithHTTPPathPattern("/v1/body_position/{position_code}"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -361,11 +361,11 @@ func RegisterBodyPositionServiceHandlerClient(ctx context.Context, mux *runtime.
 }
 
 var (
-	pattern_BodyPositionService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "check_dict"}, ""))
+	pattern_BodyPositionService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "body_position"}, ""))
 
-	pattern_BodyPositionService_Save_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "check_dict"}, ""))
+	pattern_BodyPositionService_Save_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "body_position"}, ""))
 
-	pattern_BodyPositionService_ChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "check_dict", "position_code"}, ""))
+	pattern_BodyPositionService_ChangeStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "body_position", "position_code"}, ""))
 )
 
 var (

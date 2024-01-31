@@ -4508,16 +4508,6 @@ public final class BodyPositionOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <pre>
-     * 总数
-     * </pre>
-     *
-     * <code>int64 total = 1;</code>
-     * @return The total.
-     */
-    long getTotal();
-
-    /**
      * <code>repeated .apollo.body_position.BodyPosition items = 2;</code>
      */
     java.util.List<apollo.body_position.BodyPositionOuterClass.BodyPosition> 
@@ -4577,21 +4567,6 @@ public final class BodyPositionOuterClass {
               apollo.body_position.BodyPositionOuterClass.ListResponse.class, apollo.body_position.BodyPositionOuterClass.ListResponse.Builder.class);
     }
 
-    public static final int TOTAL_FIELD_NUMBER = 1;
-    private long total_ = 0L;
-    /**
-     * <pre>
-     * 总数
-     * </pre>
-     *
-     * <code>int64 total = 1;</code>
-     * @return The total.
-     */
-    @java.lang.Override
-    public long getTotal() {
-      return total_;
-    }
-
     public static final int ITEMS_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<apollo.body_position.BodyPositionOuterClass.BodyPosition> items_;
@@ -4647,9 +4622,6 @@ public final class BodyPositionOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (total_ != 0L) {
-        output.writeInt64(1, total_);
-      }
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(2, items_.get(i));
       }
@@ -4662,10 +4634,6 @@ public final class BodyPositionOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (total_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, total_);
-      }
       for (int i = 0; i < items_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2, items_.get(i));
@@ -4685,8 +4653,6 @@ public final class BodyPositionOuterClass {
       }
       apollo.body_position.BodyPositionOuterClass.ListResponse other = (apollo.body_position.BodyPositionOuterClass.ListResponse) obj;
 
-      if (getTotal()
-          != other.getTotal()) return false;
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -4700,9 +4666,6 @@ public final class BodyPositionOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + TOTAL_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getTotal());
       if (getItemsCount() > 0) {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
@@ -4838,14 +4801,13 @@ public final class BodyPositionOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        total_ = 0L;
         if (itemsBuilder_ == null) {
           items_ = java.util.Collections.emptyList();
         } else {
           items_ = null;
           itemsBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         return this;
       }
 
@@ -4880,9 +4842,9 @@ public final class BodyPositionOuterClass {
 
       private void buildPartialRepeatedFields(apollo.body_position.BodyPositionOuterClass.ListResponse result) {
         if (itemsBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             items_ = java.util.Collections.unmodifiableList(items_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.items_ = items_;
         } else {
@@ -4892,9 +4854,6 @@ public final class BodyPositionOuterClass {
 
       private void buildPartial0(apollo.body_position.BodyPositionOuterClass.ListResponse result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.total_ = total_;
-        }
       }
 
       @java.lang.Override
@@ -4941,14 +4900,11 @@ public final class BodyPositionOuterClass {
 
       public Builder mergeFrom(apollo.body_position.BodyPositionOuterClass.ListResponse other) {
         if (other == apollo.body_position.BodyPositionOuterClass.ListResponse.getDefaultInstance()) return this;
-        if (other.getTotal() != 0L) {
-          setTotal(other.getTotal());
-        }
         if (itemsBuilder_ == null) {
           if (!other.items_.isEmpty()) {
             if (items_.isEmpty()) {
               items_ = other.items_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureItemsIsMutable();
               items_.addAll(other.items_);
@@ -4961,7 +4917,7 @@ public final class BodyPositionOuterClass {
               itemsBuilder_.dispose();
               itemsBuilder_ = null;
               items_ = other.items_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
               itemsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getItemsFieldBuilder() : null;
@@ -4996,11 +4952,6 @@ public final class BodyPositionOuterClass {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                total_ = input.readInt64();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
               case 18: {
                 apollo.body_position.BodyPositionOuterClass.BodyPosition m =
                     input.readMessage(
@@ -5031,56 +4982,12 @@ public final class BodyPositionOuterClass {
       }
       private int bitField0_;
 
-      private long total_ ;
-      /**
-       * <pre>
-       * 总数
-       * </pre>
-       *
-       * <code>int64 total = 1;</code>
-       * @return The total.
-       */
-      @java.lang.Override
-      public long getTotal() {
-        return total_;
-      }
-      /**
-       * <pre>
-       * 总数
-       * </pre>
-       *
-       * <code>int64 total = 1;</code>
-       * @param value The total to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTotal(long value) {
-
-        total_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 总数
-       * </pre>
-       *
-       * <code>int64 total = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTotal() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        total_ = 0L;
-        onChanged();
-        return this;
-      }
-
       private java.util.List<apollo.body_position.BodyPositionOuterClass.BodyPosition> items_ =
         java.util.Collections.emptyList();
       private void ensureItemsIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           items_ = new java.util.ArrayList<apollo.body_position.BodyPositionOuterClass.BodyPosition>(items_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -5230,7 +5137,7 @@ public final class BodyPositionOuterClass {
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
           items_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           itemsBuilder_.clear();
@@ -5307,7 +5214,7 @@ public final class BodyPositionOuterClass {
           itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               apollo.body_position.BodyPositionOuterClass.BodyPosition, apollo.body_position.BodyPositionOuterClass.BodyPosition.Builder, apollo.body_position.BodyPositionOuterClass.BodyPositionOrBuilder>(
                   items_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           items_ = null;
@@ -5430,21 +5337,21 @@ public final class BodyPositionOuterClass {
       "eration_time\030\010 \001(\t\"B\n\031BodyPositionStatus" +
       "Request\022\025\n\rposition_code\030\001 \001(\t\022\016\n\006status" +
       "\030\002 \001(\003\"$\n\013ListRequest\022\025\n\rposition_name\030\001" +
-      " \001(\t\"P\n\014ListResponse\022\r\n\005total\030\001 \001(\003\0221\n\005i" +
-      "tems\030\002 \003(\0132\".apollo.body_position.BodyPo" +
-      "sition2\373\002\n\023BodyPositionService\022e\n\004List\022!" +
-      ".apollo.body_position.ListRequest\032\".apol" +
-      "lo.body_position.ListResponse\"\026\202\323\344\223\002\020\022\016/" +
-      "v1/check_dict\022x\n\004Save\022).apollo.body_posi" +
-      "tion.BodyPositionRequest\032*.apollo.body_p" +
-      "osition.BodyPositionResponse\"\031\202\323\344\223\002\023\"\016/v" +
-      "1/check_dict:\001*\022\202\001\n\014ChangeStatus\022/.apoll" +
-      "o.body_position.BodyPositionStatusReques" +
-      "t\032\026.google.protobuf.Empty\")\202\323\344\223\002#\032\036/v1/c" +
-      "heck_dict/{position_code}:\001*Bf\n\024apollo.b" +
-      "ody_positionB\026BodyPositionOuterClassZ6gi" +
-      "tlab.yzygs.com/physician/idl/go/apollo/b" +
-      "ody_positionb\006proto3"
+      " \001(\t\"A\n\014ListResponse\0221\n\005items\030\002 \003(\0132\".ap" +
+      "ollo.body_position.BodyPosition2\204\003\n\023Body" +
+      "PositionService\022h\n\004List\022!.apollo.body_po" +
+      "sition.ListRequest\032\".apollo.body_positio" +
+      "n.ListResponse\"\031\202\323\344\223\002\023\022\021/v1/body_positio" +
+      "n\022{\n\004Save\022).apollo.body_position.BodyPos" +
+      "itionRequest\032*.apollo.body_position.Body" +
+      "PositionResponse\"\034\202\323\344\223\002\026\"\021/v1/body_posit" +
+      "ion:\001*\022\205\001\n\014ChangeStatus\022/.apollo.body_po" +
+      "sition.BodyPositionStatusRequest\032\026.googl" +
+      "e.protobuf.Empty\",\202\323\344\223\002&\032!/v1/body_posit" +
+      "ion/{position_code}:\001*Bf\n\024apollo.body_po" +
+      "sitionB\026BodyPositionOuterClassZ6gitlab.y" +
+      "zygs.com/physician/idl/go/apollo/body_po" +
+      "sitionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -5487,7 +5394,7 @@ public final class BodyPositionOuterClass {
     internal_static_apollo_body_position_ListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_body_position_ListResponse_descriptor,
-        new java.lang.String[] { "Total", "Items", });
+        new java.lang.String[] { "Items", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

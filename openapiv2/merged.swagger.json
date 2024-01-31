@@ -1280,6 +1280,117 @@
 				]
 			}
 		},
+		"/v1/body_position": {
+			"get": {
+				"operationId": "BodyPositionService_List",
+				"parameters": [
+					{
+						"description": "体位名称",
+						"in": "query",
+						"name": "position_name",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/body_positionListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "体位列表",
+				"tags": [
+					"BodyPositionService"
+				]
+			},
+			"post": {
+				"operationId": "BodyPositionService_Save",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/body_positionBodyPositionRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/body_positionBodyPositionResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建",
+				"tags": [
+					"BodyPositionService"
+				]
+			}
+		},
+		"/v1/body_position/{position_code}": {
+			"put": {
+				"operationId": "BodyPositionService_ChangeStatus",
+				"parameters": [
+					{
+						"description": "体位code",
+						"in": "path",
+						"name": "position_code",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"status": {
+									"format": "int64",
+									"title": "状态 1启用 -1停用",
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "启用、停用",
+				"tags": [
+					"BodyPositionService"
+				]
+			}
+		},
 		"/v1/check_dict": {
 			"get": {
 				"operationId": "CheckDictService_List",
@@ -1480,54 +1591,6 @@
 				"summary": "启用、停用",
 				"tags": [
 					"CheckDictService"
-				]
-			}
-		},
-		"/v1/check_dict/{position_code}": {
-			"put": {
-				"operationId": "BodyPositionService_ChangeStatus",
-				"parameters": [
-					{
-						"description": "体位code",
-						"in": "path",
-						"name": "position_code",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"properties": {
-								"status": {
-									"format": "int64",
-									"title": "状态 1启用 -1停用",
-									"type": "string"
-								}
-							},
-							"type": "object"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "启用、停用",
-				"tags": [
-					"BodyPositionService"
 				]
 			}
 		},
@@ -9771,11 +9834,6 @@
 						"type": "object"
 					},
 					"type": "array"
-				},
-				"total": {
-					"format": "int64",
-					"title": "总数",
-					"type": "string"
 				}
 			},
 			"type": "object"

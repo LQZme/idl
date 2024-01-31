@@ -16,7 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/check_dict": {
+    "/v1/body_position": {
       "get": {
         "summary": "体位列表",
         "operationId": "BodyPositionService_List",
@@ -79,7 +79,7 @@
         ]
       }
     },
-    "/v1/check_dict/{position_code}": {
+    "/v1/body_position/{position_code}": {
       "put": {
         "summary": "启用、停用",
         "operationId": "BodyPositionService_ChangeStatus",
@@ -202,11 +202,6 @@
     "body_positionListResponse": {
       "type": "object",
       "properties": {
-        "total": {
-          "type": "string",
-          "format": "int64",
-          "title": "总数"
-        },
         "items": {
           "type": "array",
           "items": {

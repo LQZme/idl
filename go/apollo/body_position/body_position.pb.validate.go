@@ -593,8 +593,6 @@ func (m *ListResponse) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Total
-
 	for idx, item := range m.GetItems() {
 		_, _ = idx, item
 
