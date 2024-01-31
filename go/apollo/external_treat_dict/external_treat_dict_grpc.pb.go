@@ -7,7 +7,10 @@
 package external_treat_dict
 
 import (
+	context "context"
 	grpc "google.golang.org/grpc"
+	codes "google.golang.org/grpc/codes"
+	status "google.golang.org/grpc/status"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -19,6 +22,7 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExternalTreatDictServiceClient interface {
+	Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*ExternalTreatDict, error)
 }
 
 type externalTreatDictServiceClient struct {
@@ -29,10 +33,20 @@ func NewExternalTreatDictServiceClient(cc grpc.ClientConnInterface) ExternalTrea
 	return &externalTreatDictServiceClient{cc}
 }
 
+func (c *externalTreatDictServiceClient) Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*ExternalTreatDict, error) {
+	out := new(ExternalTreatDict)
+	err := c.cc.Invoke(ctx, "/apollo.external_treat_dict.ExternalTreatDictService/Get", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ExternalTreatDictServiceServer is the server API for ExternalTreatDictService service.
 // All implementations must embed UnimplementedExternalTreatDictServiceServer
 // for forward compatibility
 type ExternalTreatDictServiceServer interface {
+	Get(context.Context, *GetRequest) (*ExternalTreatDict, error)
 	mustEmbedUnimplementedExternalTreatDictServiceServer()
 }
 
@@ -40,6 +54,9 @@ type ExternalTreatDictServiceServer interface {
 type UnimplementedExternalTreatDictServiceServer struct {
 }
 
+func (UnimplementedExternalTreatDictServiceServer) Get(context.Context, *GetRequest) (*ExternalTreatDict, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
+}
 func (UnimplementedExternalTreatDictServiceServer) mustEmbedUnimplementedExternalTreatDictServiceServer() {
 }
 
@@ -54,13 +71,36 @@ func RegisterExternalTreatDictServiceServer(s grpc.ServiceRegistrar, srv Externa
 	s.RegisterService(&ExternalTreatDictService_ServiceDesc, srv)
 }
 
+func _ExternalTreatDictService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatDictServiceServer).Get(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.external_treat_dict.ExternalTreatDictService/Get",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatDictServiceServer).Get(ctx, req.(*GetRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ExternalTreatDictService_ServiceDesc is the grpc.ServiceDesc for ExternalTreatDictService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var ExternalTreatDictService_ServiceDesc = grpc.ServiceDesc{
 	ServiceName: "apollo.external_treat_dict.ExternalTreatDictService",
 	HandlerType: (*ExternalTreatDictServiceServer)(nil),
-	Methods:     []grpc.MethodDesc{},
-	Streams:     []grpc.StreamDesc{},
-	Metadata:    "apollo/external_treat_dict/external_treat_dict.proto",
+	Methods: []grpc.MethodDesc{
+		{
+			MethodName: "Get",
+			Handler:    _ExternalTreatDictService_Get_Handler,
+		},
+	},
+	Streams:  []grpc.StreamDesc{},
+	Metadata: "apollo/external_treat_dict/external_treat_dict.proto",
 }
