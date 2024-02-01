@@ -25342,6 +25342,10 @@
 		},
 		"surveySurveyQuestionCreateRequest": {
 			"properties": {
+				"doctor": {
+					"title": "医生",
+					"type": "string"
+				},
 				"items": {
 					"items": {
 						"$ref": "#/definitions/SurveyQuestionCreateRequestItems",

@@ -11530,6 +11530,26 @@ public final class SurveyClass {
      * @return The userAnswerId.
      */
     long getUserAnswerId();
+
+    /**
+     * <pre>
+     * 医生
+     * </pre>
+     *
+     * <code>string doctor = 10;</code>
+     * @return The doctor.
+     */
+    java.lang.String getDoctor();
+    /**
+     * <pre>
+     * 医生
+     * </pre>
+     *
+     * <code>string doctor = 10;</code>
+     * @return The bytes for doctor.
+     */
+    com.google.protobuf.ByteString
+        getDoctorBytes();
   }
   /**
    * Protobuf type {@code apollo.survey.SurveyQuestionCreateRequest}
@@ -11548,6 +11568,7 @@ public final class SurveyClass {
       patientId_ = "";
       tripartiteId_ = "";
       items_ = java.util.Collections.emptyList();
+      doctor_ = "";
     }
 
     @java.lang.Override
@@ -12527,6 +12548,53 @@ public final class SurveyClass {
       return userAnswerId_;
     }
 
+    public static final int DOCTOR_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object doctor_ = "";
+    /**
+     * <pre>
+     * 医生
+     * </pre>
+     *
+     * <code>string doctor = 10;</code>
+     * @return The doctor.
+     */
+    @java.lang.Override
+    public java.lang.String getDoctor() {
+      java.lang.Object ref = doctor_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        doctor_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 医生
+     * </pre>
+     *
+     * <code>string doctor = 10;</code>
+     * @return The bytes for doctor.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDoctorBytes() {
+      java.lang.Object ref = doctor_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        doctor_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -12559,6 +12627,9 @@ public final class SurveyClass {
       if (userAnswerId_ != 0L) {
         output.writeInt64(9, userAnswerId_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, doctor_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -12589,6 +12660,9 @@ public final class SurveyClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(9, userAnswerId_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, doctor_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -12616,6 +12690,8 @@ public final class SurveyClass {
           != other.getMedicalRecordId()) return false;
       if (getUserAnswerId()
           != other.getUserAnswerId()) return false;
+      if (!getDoctor()
+          .equals(other.getDoctor())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -12643,6 +12719,8 @@ public final class SurveyClass {
       hash = (37 * hash) + USER_ANSWER_ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getUserAnswerId());
+      hash = (37 * hash) + DOCTOR_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctor().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -12786,6 +12864,7 @@ public final class SurveyClass {
         bitField0_ = (bitField0_ & ~0x00000008);
         medicalRecordId_ = 0L;
         userAnswerId_ = 0L;
+        doctor_ = "";
         return this;
       }
 
@@ -12846,6 +12925,9 @@ public final class SurveyClass {
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.userAnswerId_ = userAnswerId_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.doctor_ = doctor_;
         }
       }
 
@@ -12940,6 +13022,11 @@ public final class SurveyClass {
         if (other.getUserAnswerId() != 0L) {
           setUserAnswerId(other.getUserAnswerId());
         }
+        if (!other.getDoctor().isEmpty()) {
+          doctor_ = other.doctor_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -13004,6 +13091,11 @@ public final class SurveyClass {
                 bitField0_ |= 0x00000020;
                 break;
               } // case 72
+              case 82: {
+                doctor_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -13549,6 +13641,98 @@ public final class SurveyClass {
       public Builder clearUserAnswerId() {
         bitField0_ = (bitField0_ & ~0x00000020);
         userAnswerId_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object doctor_ = "";
+      /**
+       * <pre>
+       * 医生
+       * </pre>
+       *
+       * <code>string doctor = 10;</code>
+       * @return The doctor.
+       */
+      public java.lang.String getDoctor() {
+        java.lang.Object ref = doctor_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          doctor_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 医生
+       * </pre>
+       *
+       * <code>string doctor = 10;</code>
+       * @return The bytes for doctor.
+       */
+      public com.google.protobuf.ByteString
+          getDoctorBytes() {
+        java.lang.Object ref = doctor_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          doctor_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 医生
+       * </pre>
+       *
+       * <code>string doctor = 10;</code>
+       * @param value The doctor to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctor(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        doctor_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医生
+       * </pre>
+       *
+       * <code>string doctor = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDoctor() {
+        doctor_ = getDefaultInstance().getDoctor();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医生
+       * </pre>
+       *
+       * <code>string doctor = 10;</code>
+       * @param value The bytes for doctor to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        doctor_ = value;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -14200,25 +14384,25 @@ public final class SurveyClass {
       "\rrequired_flag\030\005 \001(\003\022\021\n\tanswer_id\030\006 \001(\t\022" +
       "\016\n\006answer\030\010 \001(\t\022E\n\013option_item\030\t \003(\01320.a" +
       "pollo.survey.SurveyQuestionResponse.Opti" +
-      "onItem\"\232\002\n\033SurveyQuestionCreateRequest\022\023" +
+      "onItem\"\252\002\n\033SurveyQuestionCreateRequest\022\023" +
       "\n\013survey_code\030\001 \001(\t\022\022\n\npatient_id\030\002 \001(\t\022" +
       "\025\n\rtripartite_id\030\003 \001(\t\022?\n\005items\030\004 \003(\01320." +
       "apollo.survey.SurveyQuestionCreateReques" +
       "t.Items\022\031\n\021medical_record_id\030\010 \001(\003\022\026\n\016us" +
-      "er_answer_id\030\t \001(\003\032G\n\005Items\022\023\n\013question_" +
-      "id\030\001 \001(\003\022\021\n\toption_id\030\002 \001(\t\022\026\n\016option_co" +
-      "ntent\030\003 \001(\t\"6\n\034SurveyQuestionCreateRespo" +
-      "nse\022\026\n\016user_answer_id\030\001 \001(\0032\254\002\n\rSurveySe" +
-      "rvice\022\210\001\n\016SurveyQuestion\022$.apollo.survey" +
-      ".SurveyQuestionRequest\032%.apollo.survey.S" +
-      "urveyQuestionResponse\")\202\323\344\223\002#\022!/v1/surve" +
-      "y_question/{survey_code}\022\217\001\n\024SurveyQuest" +
-      "ionCreate\022*.apollo.survey.SurveyQuestion" +
-      "CreateRequest\032+.apollo.survey.SurveyQues" +
-      "tionCreateResponse\"\036\202\323\344\223\002\030\"\023/v1/survey_q" +
-      "uestion:\001*BM\n\rapollo.surveyB\013SurveyClass" +
-      "Z/gitlab.yzygs.com/physician/idl/go/apol" +
-      "lo/surveyb\006proto3"
+      "er_answer_id\030\t \001(\003\022\016\n\006doctor\030\n \001(\t\032G\n\005It" +
+      "ems\022\023\n\013question_id\030\001 \001(\003\022\021\n\toption_id\030\002 " +
+      "\001(\t\022\026\n\016option_content\030\003 \001(\t\"6\n\034SurveyQue" +
+      "stionCreateResponse\022\026\n\016user_answer_id\030\001 " +
+      "\001(\0032\254\002\n\rSurveyService\022\210\001\n\016SurveyQuestion" +
+      "\022$.apollo.survey.SurveyQuestionRequest\032%" +
+      ".apollo.survey.SurveyQuestionResponse\")\202" +
+      "\323\344\223\002#\022!/v1/survey_question/{survey_code}" +
+      "\022\217\001\n\024SurveyQuestionCreate\022*.apollo.surve" +
+      "y.SurveyQuestionCreateRequest\032+.apollo.s" +
+      "urvey.SurveyQuestionCreateResponse\"\036\202\323\344\223" +
+      "\002\030\"\023/v1/survey_question:\001*BM\n\rapollo.sur" +
+      "veyB\013SurveyClassZ/gitlab.yzygs.com/physi" +
+      "cian/idl/go/apollo/surveyb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -14286,7 +14470,7 @@ public final class SurveyClass {
     internal_static_apollo_survey_SurveyQuestionCreateRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_survey_SurveyQuestionCreateRequest_descriptor,
-        new java.lang.String[] { "SurveyCode", "PatientId", "TripartiteId", "Items", "MedicalRecordId", "UserAnswerId", });
+        new java.lang.String[] { "SurveyCode", "PatientId", "TripartiteId", "Items", "MedicalRecordId", "UserAnswerId", "Doctor", });
     internal_static_apollo_survey_SurveyQuestionCreateRequest_Items_descriptor =
       internal_static_apollo_survey_SurveyQuestionCreateRequest_descriptor.getNestedTypes().get(0);
     internal_static_apollo_survey_SurveyQuestionCreateRequest_Items_fieldAccessorTable = new
