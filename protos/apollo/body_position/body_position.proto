@@ -29,6 +29,13 @@ service BodyPositionService {
       body: "*"
     };
   };
+  // 启用、停用
+  rpc ChangeStatus(BodyPositionStatusRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      put: "/v1/body_position/{position_code}"
+      body: "*"
+    };
+  };
 }
 
 message BodyPositionRequest {

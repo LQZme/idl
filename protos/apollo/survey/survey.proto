@@ -124,6 +124,7 @@ message SurveyQuestionCreateRequest {
   repeated Items items = 4;
   int64 medical_record_id = 8; //病例表id
   int64 user_answer_id = 9;
+  string doctor = 10; // 医生
 }
 
 message SurveyQuestionCreateResponse {
