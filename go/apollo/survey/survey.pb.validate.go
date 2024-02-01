@@ -920,8 +920,6 @@ func (m *SurveyQuestionCreateRequest) validate(all bool) error {
 
 	// no validation rules for UserAnswerId
 
-	// no validation rules for Doctor
-
 	if len(errors) > 0 {
 		return SurveyQuestionCreateRequestMultiError(errors)
 	}

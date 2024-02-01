@@ -227,10 +227,6 @@
         "user_answer_id": {
           "type": "string",
           "format": "int64"
-        },
-        "doctor": {
-          "type": "string",
-          "title": "医生"
         }
       }
     },
