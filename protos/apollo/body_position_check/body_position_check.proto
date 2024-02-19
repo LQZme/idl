@@ -1,0 +1,50 @@
+syntax = "proto3";
+
+package apollo.body_position_check;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/body_position_check";
+option java_package = "apollo.body_position_check";
+option java_outer_classname = "BodyPositionCheckOuterClass";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+
+service BodyPositionCheckService {
+  // 保存体位
+  rpc save(BodyPositionCheckSaveRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/body_position_check"
+      body: "*"
+    };
+  };
+  // 关联列表
+  rpc list(BodyPositionCheckListRequest) returns(BodyPositionCheckListResponse) {
+    option (google.api.http) = {
+      get: "/v1/body_position_check"
+    };
+  };
+}
+
+//体位关联检查表
+message BodyPositionCheck {
+  int64   id = 1;
+  string  position_code = 2;  //体位code
+  string  check_code = 3;  //检查code
+  string  hint = 4;   //提示语
+  string  video_url = 5;   //视频地址
+  string  img_url = 6;   //图片地址
+  string  remark = 7;   //描述
+  string  operator = 8; //创建人
+  string  operation_time = 9; //创建时间
+}
+
+message BodyPositionCheckListRequest {
+  string  check_code = 1;  //检查code
+}
+
+message BodyPositionCheckListResponse {
+  repeated BodyPositionCheck items = 1;
+}
+
+message BodyPositionCheckSaveRequest{
+  repeated BodyPositionCheck items = 1;
+}
