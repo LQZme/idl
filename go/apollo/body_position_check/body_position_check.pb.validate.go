@@ -453,6 +453,8 @@ func (m *BodyPositionCheckSaveRequest) validate(all bool) error {
 
 	}
 
+	// no validation rules for CheckCode
+
 	if len(errors) > 0 {
 		return BodyPositionCheckSaveRequestMultiError(errors)
 	}

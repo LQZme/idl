@@ -3368,6 +3368,26 @@ public final class BodyPositionCheckOuterClass {
      */
     apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckOrBuilder getItemsOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     *检查code
+     * </pre>
+     *
+     * <code>string check_code = 2;</code>
+     * @return The checkCode.
+     */
+    java.lang.String getCheckCode();
+    /**
+     * <pre>
+     *检查code
+     * </pre>
+     *
+     * <code>string check_code = 2;</code>
+     * @return The bytes for checkCode.
+     */
+    com.google.protobuf.ByteString
+        getCheckCodeBytes();
   }
   /**
    * Protobuf type {@code apollo.body_position_check.BodyPositionCheckSaveRequest}
@@ -3383,6 +3403,7 @@ public final class BodyPositionCheckOuterClass {
     }
     private BodyPositionCheckSaveRequest() {
       items_ = java.util.Collections.emptyList();
+      checkCode_ = "";
     }
 
     @java.lang.Override
@@ -3446,6 +3467,53 @@ public final class BodyPositionCheckOuterClass {
       return items_.get(index);
     }
 
+    public static final int CHECK_CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkCode_ = "";
+    /**
+     * <pre>
+     *检查code
+     * </pre>
+     *
+     * <code>string check_code = 2;</code>
+     * @return The checkCode.
+     */
+    @java.lang.Override
+    public java.lang.String getCheckCode() {
+      java.lang.Object ref = checkCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *检查code
+     * </pre>
+     *
+     * <code>string check_code = 2;</code>
+     * @return The bytes for checkCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckCodeBytes() {
+      java.lang.Object ref = checkCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3463,6 +3531,9 @@ public final class BodyPositionCheckOuterClass {
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(1, items_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, checkCode_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3475,6 +3546,9 @@ public final class BodyPositionCheckOuterClass {
       for (int i = 0; i < items_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, items_.get(i));
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, checkCode_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3493,6 +3567,8 @@ public final class BodyPositionCheckOuterClass {
 
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
+      if (!getCheckCode()
+          .equals(other.getCheckCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3508,6 +3584,8 @@ public final class BodyPositionCheckOuterClass {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
       }
+      hash = (37 * hash) + CHECK_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3646,6 +3724,7 @@ public final class BodyPositionCheckOuterClass {
           itemsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
+        checkCode_ = "";
         return this;
       }
 
@@ -3692,6 +3771,9 @@ public final class BodyPositionCheckOuterClass {
 
       private void buildPartial0(apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckSaveRequest result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.checkCode_ = checkCode_;
+        }
       }
 
       @java.lang.Override
@@ -3764,6 +3846,11 @@ public final class BodyPositionCheckOuterClass {
             }
           }
         }
+        if (!other.getCheckCode().isEmpty()) {
+          checkCode_ = other.checkCode_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3803,6 +3890,11 @@ public final class BodyPositionCheckOuterClass {
                 }
                 break;
               } // case 10
+              case 18: {
+                checkCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4059,6 +4151,98 @@ public final class BodyPositionCheckOuterClass {
         }
         return itemsBuilder_;
       }
+
+      private java.lang.Object checkCode_ = "";
+      /**
+       * <pre>
+       *检查code
+       * </pre>
+       *
+       * <code>string check_code = 2;</code>
+       * @return The checkCode.
+       */
+      public java.lang.String getCheckCode() {
+        java.lang.Object ref = checkCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查code
+       * </pre>
+       *
+       * <code>string check_code = 2;</code>
+       * @return The bytes for checkCode.
+       */
+      public com.google.protobuf.ByteString
+          getCheckCodeBytes() {
+        java.lang.Object ref = checkCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *检查code
+       * </pre>
+       *
+       * <code>string check_code = 2;</code>
+       * @param value The checkCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查code
+       * </pre>
+       *
+       * <code>string check_code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckCode() {
+        checkCode_ = getDefaultInstance().getCheckCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查code
+       * </pre>
+       *
+       * <code>string check_code = 2;</code>
+       * @param value The bytes for checkCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -4163,21 +4347,21 @@ public final class BodyPositionCheckOuterClass {
       "\030\t \001(\t\"2\n\034BodyPositionCheckListRequest\022\022" +
       "\n\ncheck_code\030\001 \001(\t\"]\n\035BodyPositionCheckL" +
       "istResponse\022<\n\005items\030\001 \003(\0132-.apollo.body" +
-      "_position_check.BodyPositionCheck\"\\\n\034Bod" +
+      "_position_check.BodyPositionCheck\"p\n\034Bod" +
       "yPositionCheckSaveRequest\022<\n\005items\030\001 \003(\013" +
       "2-.apollo.body_position_check.BodyPositi" +
-      "onCheck2\267\002\n\030BodyPositionCheckService\022|\n\004" +
-      "save\0228.apollo.body_position_check.BodyPo" +
-      "sitionCheckSaveRequest\032\026.google.protobuf" +
-      ".Empty\"\"\202\323\344\223\002\034\"\027/v1/body_position_check:" +
-      "\001*\022\234\001\n\004list\0228.apollo.body_position_check" +
-      ".BodyPositionCheckListRequest\0329.apollo.b" +
-      "ody_position_check.BodyPositionCheckList" +
-      "Response\"\037\202\323\344\223\002\031\022\027/v1/body_position_chec" +
-      "kBw\n\032apollo.body_position_checkB\033BodyPos" +
-      "itionCheckOuterClassZ<gitlab.yzygs.com/p" +
-      "hysician/idl/go/apollo/body_position_che" +
-      "ckb\006proto3"
+      "onCheck\022\022\n\ncheck_code\030\002 \001(\t2\267\002\n\030BodyPosi" +
+      "tionCheckService\022|\n\004save\0228.apollo.body_p" +
+      "osition_check.BodyPositionCheckSaveReque" +
+      "st\032\026.google.protobuf.Empty\"\"\202\323\344\223\002\034\"\027/v1/" +
+      "body_position_check:\001*\022\234\001\n\004list\0228.apollo" +
+      ".body_position_check.BodyPositionCheckLi" +
+      "stRequest\0329.apollo.body_position_check.B" +
+      "odyPositionCheckListResponse\"\037\202\323\344\223\002\031\022\027/v" +
+      "1/body_position_checkBw\n\032apollo.body_pos" +
+      "ition_checkB\033BodyPositionCheckOuterClass" +
+      "Z<gitlab.yzygs.com/physician/idl/go/apol" +
+      "lo/body_position_checkb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -4208,7 +4392,7 @@ public final class BodyPositionCheckOuterClass {
     internal_static_apollo_body_position_check_BodyPositionCheckSaveRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_body_position_check_BodyPositionCheckSaveRequest_descriptor,
-        new java.lang.String[] { "Items", });
+        new java.lang.String[] { "Items", "CheckCode", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

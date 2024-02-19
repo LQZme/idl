@@ -9989,6 +9989,10 @@
 		},
 		"body_position_checkBodyPositionCheckSaveRequest": {
 			"properties": {
+				"check_code": {
+					"title": "检查code",
+					"type": "string"
+				},
 				"items": {
 					"items": {
 						"$ref": "#/definitions/body_position_checkBodyPositionCheck",
