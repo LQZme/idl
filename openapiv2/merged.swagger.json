@@ -20218,6 +20218,7 @@
 					"type": "string"
 				},
 				"id": {
+					"format": "int64",
 					"title": "主键",
 					"type": "string"
 				},

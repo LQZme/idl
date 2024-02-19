@@ -1175,20 +1175,10 @@ public final class TreatmentRecord {
      *主键
      * </pre>
      *
-     * <code>string id = 1;</code>
+     * <code>int64 id = 1;</code>
      * @return The id.
      */
-    java.lang.String getId();
-    /**
-     * <pre>
-     *主键
-     * </pre>
-     *
-     * <code>string id = 1;</code>
-     * @return The bytes for id.
-     */
-    com.google.protobuf.ByteString
-        getIdBytes();
+    long getId();
 
     /**
      * <pre>
@@ -2177,7 +2167,6 @@ public final class TreatmentRecord {
       super(builder);
     }
     private TTreatmentRecord() {
-      id_ = "";
       outpatientNumber_ = "";
       inpatientNumber_ = "";
       electronicNumber_ = "";
@@ -2250,50 +2239,18 @@ public final class TreatmentRecord {
     }
 
     public static final int ID_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object id_ = "";
+    private long id_ = 0L;
     /**
      * <pre>
      *主键
      * </pre>
      *
-     * <code>string id = 1;</code>
+     * <code>int64 id = 1;</code>
      * @return The id.
      */
     @java.lang.Override
-    public java.lang.String getId() {
-      java.lang.Object ref = id_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        id_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *主键
-     * </pre>
-     *
-     * <code>string id = 1;</code>
-     * @return The bytes for id.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getIdBytes() {
-      java.lang.Object ref = id_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        id_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getId() {
+      return id_;
     }
 
     public static final int OUTPATIENTNUMBER_FIELD_NUMBER = 2;
@@ -4612,8 +4569,8 @@ public final class TreatmentRecord {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(id_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, id_);
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNumber_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, outpatientNumber_);
@@ -4774,8 +4731,9 @@ public final class TreatmentRecord {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(id_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, id_);
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNumber_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, outpatientNumber_);
@@ -4943,8 +4901,8 @@ public final class TreatmentRecord {
       }
       data.medical.TreatmentRecord.TTreatmentRecord other = (data.medical.TreatmentRecord.TTreatmentRecord) obj;
 
-      if (!getId()
-          .equals(other.getId())) return false;
+      if (getId()
+          != other.getId()) return false;
       if (!getOutpatientNumber()
           .equals(other.getOutpatientNumber())) return false;
       if (!getInpatientNumber()
@@ -5057,7 +5015,8 @@ public final class TreatmentRecord {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
       hash = (37 * hash) + OUTPATIENTNUMBER_FIELD_NUMBER;
       hash = (53 * hash) + getOutpatientNumber().hashCode();
       hash = (37 * hash) + INPATIENTNUMBER_FIELD_NUMBER;
@@ -5290,7 +5249,7 @@ public final class TreatmentRecord {
         super.clear();
         bitField0_ = 0;
         bitField1_ = 0;
-        id_ = "";
+        id_ = 0L;
         outpatientNumber_ = "";
         inpatientNumber_ = "";
         electronicNumber_ = "";
@@ -5578,10 +5537,8 @@ public final class TreatmentRecord {
 
       public Builder mergeFrom(data.medical.TreatmentRecord.TTreatmentRecord other) {
         if (other == data.medical.TreatmentRecord.TTreatmentRecord.getDefaultInstance()) return this;
-        if (!other.getId().isEmpty()) {
-          id_ = other.id_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getId() != 0L) {
+          setId(other.getId());
         }
         if (!other.getOutpatientNumber().isEmpty()) {
           outpatientNumber_ = other.outpatientNumber_;
@@ -5857,11 +5814,11 @@ public final class TreatmentRecord {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                id_ = input.readStringRequireUtf8();
+              case 8: {
+                id_ = input.readInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
+              } // case 8
               case 18: {
                 outpatientNumber_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
@@ -6130,60 +6087,30 @@ public final class TreatmentRecord {
       private int bitField0_;
       private int bitField1_;
 
-      private java.lang.Object id_ = "";
+      private long id_ ;
       /**
        * <pre>
        *主键
        * </pre>
        *
-       * <code>string id = 1;</code>
+       * <code>int64 id = 1;</code>
        * @return The id.
        */
-      public java.lang.String getId() {
-        java.lang.Object ref = id_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          id_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getId() {
+        return id_;
       }
       /**
        * <pre>
        *主键
        * </pre>
        *
-       * <code>string id = 1;</code>
-       * @return The bytes for id.
-       */
-      public com.google.protobuf.ByteString
-          getIdBytes() {
-        java.lang.Object ref = id_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          id_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *主键
-       * </pre>
-       *
-       * <code>string id = 1;</code>
+       * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
-      public Builder setId(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setId(long value) {
+
         id_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
@@ -6194,30 +6121,12 @@ public final class TreatmentRecord {
        *主键
        * </pre>
        *
-       * <code>string id = 1;</code>
+       * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearId() {
-        id_ = getDefaultInstance().getId();
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *主键
-       * </pre>
-       *
-       * <code>string id = 1;</code>
-       * @param value The bytes for id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIdBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        id_ = value;
-        bitField0_ |= 0x00000001;
+        id_ = 0L;
         onChanged();
         return this;
       }
@@ -14704,7 +14613,7 @@ public final class TreatmentRecord {
       "atmentRequest\022\017\n\007thirdId\030\001 \001(\t\"F\n\021treatm" +
       "entResponse\0221\n\ttreatment\030\001 \001(\0132\036.data.me" +
       "dical.TTreatmentRecord\"\370\t\n\020TTreatmentRec" +
-      "ord\022\n\n\002id\030\001 \001(\t\022\030\n\020outpatientNumber\030\002 \001(" +
+      "ord\022\n\n\002id\030\001 \001(\003\022\030\n\020outpatientNumber\030\002 \001(" +
       "\t\022\027\n\017inpatientNumber\030\003 \001(\t\022\030\n\020electronic" +
       "Number\030\004 \001(\t\022\035\n\025medicalDepartmentName\030\005 " +
       "\001(\t\022\030\n\020hospitalAreaName\030\006 \001(\t\022\022\n\nwardNum" +

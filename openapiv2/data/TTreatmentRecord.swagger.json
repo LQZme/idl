@@ -215,6 +215,7 @@
       "properties": {
         "id": {
           "type": "string",
+          "format": "int64",
           "title": "主键"
         },
         "outpatientNumber": {
