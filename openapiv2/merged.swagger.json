@@ -1405,6 +1405,70 @@
 				]
 			}
 		},
+		"/v1/body_position_check": {
+			"get": {
+				"operationId": "BodyPositionCheckService_list",
+				"parameters": [
+					{
+						"description": "检查code",
+						"in": "query",
+						"name": "check_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/body_position_checkBodyPositionCheckListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "关联列表",
+				"tags": [
+					"BodyPositionCheckService"
+				]
+			},
+			"post": {
+				"operationId": "BodyPositionCheckService_save",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/body_position_checkBodyPositionCheckSaveRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "保存体位",
+				"tags": [
+					"BodyPositionCheckService"
+				]
+			}
+		},
 		"/v1/check_dict": {
 			"get": {
 				"operationId": "CheckDictService_List",
@@ -9865,6 +9929,72 @@
 					"format": "int64",
 					"title": "总数",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"body_position_checkBodyPositionCheck": {
+			"properties": {
+				"check_code": {
+					"title": "检查code",
+					"type": "string"
+				},
+				"hint": {
+					"title": "提示语",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"img_url": {
+					"title": "图片地址",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"position_code": {
+					"title": "体位code",
+					"type": "string"
+				},
+				"remark": {
+					"title": "描述",
+					"type": "string"
+				},
+				"video_url": {
+					"title": "视频地址",
+					"type": "string"
+				}
+			},
+			"title": "体位关联检查表",
+			"type": "object"
+		},
+		"body_position_checkBodyPositionCheckListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/body_position_checkBodyPositionCheck",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"body_position_checkBodyPositionCheckSaveRequest": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/body_position_checkBodyPositionCheck",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
