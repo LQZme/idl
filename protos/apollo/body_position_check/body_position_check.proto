@@ -47,4 +47,5 @@ message BodyPositionCheckListResponse {
 
 message BodyPositionCheckSaveRequest{
   repeated BodyPositionCheck items = 1;
+  string  check_code = 2;  //检查code
 }
