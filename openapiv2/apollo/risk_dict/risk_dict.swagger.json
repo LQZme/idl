@@ -1,7 +1,7 @@
 {
   "swagger": "2.0",
   "info": {
-    "title": "apollo/stroke_dict/stroke_dict.proto",
+    "title": "apollo/risk_dict/risk_dict.proto",
     "version": "version not set"
   },
   "tags": [

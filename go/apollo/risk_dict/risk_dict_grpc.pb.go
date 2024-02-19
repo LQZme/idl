@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.2.0
 // - protoc             v4.23.4
-// source: apollo/stroke_dict/stroke_dict.proto
+// source: apollo/risk_dict/risk_dict.proto
 
 package risk_dict
 
@@ -103,5 +103,5 @@ var RiskDictService_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "apollo/stroke_dict/stroke_dict.proto",
+	Metadata: "apollo/risk_dict/risk_dict.proto",
 }

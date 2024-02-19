@@ -6,7 +6,7 @@ import static io.grpc.MethodDescriptor.generateFullMethodName;
  */
 @javax.annotation.Generated(
     value = "by gRPC proto compiler (version 1.50.1)",
-    comments = "Source: apollo/stroke_dict/stroke_dict.proto")
+    comments = "Source: apollo/risk_dict/risk_dict.proto")
 @io.grpc.stub.annotations.GrpcGenerated
 public final class RiskDictServiceGrpc {
 
