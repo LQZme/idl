@@ -35,8 +35,8 @@ type BodyPositionCheck struct {
 	VideoUrl      string `protobuf:"bytes,5,opt,name=video_url,json=videoUrl,proto3" json:"video_url,omitempty"`                //视频地址
 	ImgUrl        string `protobuf:"bytes,6,opt,name=img_url,json=imgUrl,proto3" json:"img_url,omitempty"`                      //图片地址
 	Remark        string `protobuf:"bytes,7,opt,name=remark,proto3" json:"remark,omitempty"`                                    //描述
-	Operator      string `protobuf:"bytes,8,opt,name=operator,proto3" json:"operator,omitempty"`                                //创建人
-	OperationTime string `protobuf:"bytes,9,opt,name=operation_time,json=operationTime,proto3" json:"operation_time,omitempty"` //创建时间
+	Operator      string `protobuf:"bytes,8,opt,name=operator,proto3" json:"operator,omitempty"`                                //更新人
+	OperationTime string `protobuf:"bytes,9,opt,name=operation_time,json=operationTime,proto3" json:"operation_time,omitempty"` //更新时间
 }
 
 func (x *BodyPositionCheck) Reset() {

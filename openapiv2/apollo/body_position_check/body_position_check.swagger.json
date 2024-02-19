@@ -115,11 +115,11 @@
         },
         "operator": {
           "type": "string",
-          "title": "创建人"
+          "title": "更新人"
         },
         "operation_time": {
           "type": "string",
-          "title": "创建时间"
+          "title": "更新时间"
         }
       },
       "title": "体位关联检查表"

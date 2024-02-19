@@ -146,7 +146,7 @@ public final class BodyPositionCheckOuterClass {
 
     /**
      * <pre>
-     *创建人
+     *更新人
      * </pre>
      *
      * <code>string operator = 8;</code>
@@ -155,7 +155,7 @@ public final class BodyPositionCheckOuterClass {
     java.lang.String getOperator();
     /**
      * <pre>
-     *创建人
+     *更新人
      * </pre>
      *
      * <code>string operator = 8;</code>
@@ -166,7 +166,7 @@ public final class BodyPositionCheckOuterClass {
 
     /**
      * <pre>
-     *创建时间
+     *更新时间
      * </pre>
      *
      * <code>string operation_time = 9;</code>
@@ -175,7 +175,7 @@ public final class BodyPositionCheckOuterClass {
     java.lang.String getOperationTime();
     /**
      * <pre>
-     *创建时间
+     *更新时间
      * </pre>
      *
      * <code>string operation_time = 9;</code>
@@ -529,7 +529,7 @@ public final class BodyPositionCheckOuterClass {
     private volatile java.lang.Object operator_ = "";
     /**
      * <pre>
-     *创建人
+     *更新人
      * </pre>
      *
      * <code>string operator = 8;</code>
@@ -550,7 +550,7 @@ public final class BodyPositionCheckOuterClass {
     }
     /**
      * <pre>
-     *创建人
+     *更新人
      * </pre>
      *
      * <code>string operator = 8;</code>
@@ -576,7 +576,7 @@ public final class BodyPositionCheckOuterClass {
     private volatile java.lang.Object operationTime_ = "";
     /**
      * <pre>
-     *创建时间
+     *更新时间
      * </pre>
      *
      * <code>string operation_time = 9;</code>
@@ -597,7 +597,7 @@ public final class BodyPositionCheckOuterClass {
     }
     /**
      * <pre>
-     *创建时间
+     *更新时间
      * </pre>
      *
      * <code>string operation_time = 9;</code>
@@ -1727,7 +1727,7 @@ public final class BodyPositionCheckOuterClass {
       private java.lang.Object operator_ = "";
       /**
        * <pre>
-       *创建人
+       *更新人
        * </pre>
        *
        * <code>string operator = 8;</code>
@@ -1747,7 +1747,7 @@ public final class BodyPositionCheckOuterClass {
       }
       /**
        * <pre>
-       *创建人
+       *更新人
        * </pre>
        *
        * <code>string operator = 8;</code>
@@ -1768,7 +1768,7 @@ public final class BodyPositionCheckOuterClass {
       }
       /**
        * <pre>
-       *创建人
+       *更新人
        * </pre>
        *
        * <code>string operator = 8;</code>
@@ -1785,7 +1785,7 @@ public final class BodyPositionCheckOuterClass {
       }
       /**
        * <pre>
-       *创建人
+       *更新人
        * </pre>
        *
        * <code>string operator = 8;</code>
@@ -1799,7 +1799,7 @@ public final class BodyPositionCheckOuterClass {
       }
       /**
        * <pre>
-       *创建人
+       *更新人
        * </pre>
        *
        * <code>string operator = 8;</code>
@@ -1819,7 +1819,7 @@ public final class BodyPositionCheckOuterClass {
       private java.lang.Object operationTime_ = "";
       /**
        * <pre>
-       *创建时间
+       *更新时间
        * </pre>
        *
        * <code>string operation_time = 9;</code>
@@ -1839,7 +1839,7 @@ public final class BodyPositionCheckOuterClass {
       }
       /**
        * <pre>
-       *创建时间
+       *更新时间
        * </pre>
        *
        * <code>string operation_time = 9;</code>
@@ -1860,7 +1860,7 @@ public final class BodyPositionCheckOuterClass {
       }
       /**
        * <pre>
-       *创建时间
+       *更新时间
        * </pre>
        *
        * <code>string operation_time = 9;</code>
@@ -1877,7 +1877,7 @@ public final class BodyPositionCheckOuterClass {
       }
       /**
        * <pre>
-       *创建时间
+       *更新时间
        * </pre>
        *
        * <code>string operation_time = 9;</code>
@@ -1891,7 +1891,7 @@ public final class BodyPositionCheckOuterClass {
       }
       /**
        * <pre>
-       *创建时间
+       *更新时间
        * </pre>
        *
        * <code>string operation_time = 9;</code>

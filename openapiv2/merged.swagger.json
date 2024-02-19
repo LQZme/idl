@@ -9952,11 +9952,11 @@
 					"type": "string"
 				},
 				"operation_time": {
-					"title": "创建时间",
+					"title": "更新时间",
 					"type": "string"
 				},
 				"operator": {
-					"title": "创建人",
+					"title": "更新人",
 					"type": "string"
 				},
 				"position_code": {
