@@ -33,8 +33,8 @@ message BodyPositionCheck {
   string  video_url = 5;   //视频地址
   string  img_url = 6;   //图片地址
   string  remark = 7;   //描述
-  string  operator = 8; //创建人
-  string  operation_time = 9; //创建时间
+  string  operator = 8; //更新人
+  string  operation_time = 9; //更新时间
 }
 
 message BodyPositionCheckListRequest {
