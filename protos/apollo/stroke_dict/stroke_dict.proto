@@ -1,36 +1,43 @@
 syntax = "proto3";
 
-package apollo.stroke_dict;
+package apollo.disease_dict;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/stroke_dict";
-option java_package = "apollo.stroke_dict";
-option java_outer_classname = "StrokeDictClass";
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/disease_dict";
+option java_package = "apollo.disease_dict";
+option java_outer_classname = "DiseaseDictClass";
 import "google/protobuf/empty.proto";
 import "google/protobuf/struct.proto";
 import "google/api/annotations.proto";
 
-service StrokeDictService {
+service DiseaseDictService {
   // 脑卒中风险等级对应描述及解决方案列表
-  rpc StrokeDict(google.protobuf.Empty) returns(StrokeDictResponse) {
+  rpc DiseaseDict(DiseaseDictRequest) returns(DiseaseDictResponse) {
     option (google.api.http) = {
-      get: "/v1/stroke_dict"
+      get: "/v1/disease_dict"
     };
   }
 }
-// 脑卒中风险等级对应描述及解决方案字典
-message StrokeDict {
+
+// 风险等级对应描述及解决方案字典
+message DiseaseDict {
   int64 id = 1;
-  string risk_level = 2; // 风险等级
-  string check_description = 3; //检查建议
-  string check_project_description = 4; // 检查项目及风险因素介绍
-  string danger_description = 5; // 脑卒中可干预的危险因素
-  string diet_recommend = 6; // 脑供血不足饮食推荐
-  string day_suggestion = 7; // 日常建议
-  string drug_description = 8; // 药物
-  string surgery_description = 9; //介入手术
+  string code = 2; // 字典code
+  string risk_level = 3; // 风险等级
+  string check_description = 4; //检查建议
+  string check_project_description = 5; // 检查项目及风险因素介绍
+  string danger_description = 6; // 脑卒中可干预的危险因素
+  string diet_recommend = 7; // 脑供血不足饮食推荐
+  string day_suggestion = 8; // 日常建议
+  string drug_description = 9; // 药物
+  string surgery_description = 10; //介入手术
 }
 
-message StrokeDictResponse {
-  repeated StrokeDict items = 1;
+message DiseaseDictResponse {
+  repeated DiseaseDict items = 1;
 }
+
+message DiseaseDictRequest {
+  string code  = 1;
+}
+
 
