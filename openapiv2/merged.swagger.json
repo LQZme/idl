@@ -8220,14 +8220,22 @@
 				]
 			}
 		},
-		"/v1/stroke_dict": {
+		"/v1/risk_dict": {
 			"get": {
-				"operationId": "StrokeDictService_StrokeDict",
+				"operationId": "RiskDictService_RiskDict",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					}
+				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/stroke_dictStrokeDictResponse"
+							"$ref": "#/definitions/risk_dictRiskDictResponse"
 						}
 					},
 					"default": {
@@ -8239,7 +8247,7 @@
 				},
 				"summary": "脑卒中风险等级对应描述及解决方案列表",
 				"tags": [
-					"StrokeDictService"
+					"RiskDictService"
 				]
 			}
 		},
@@ -25267,26 +25275,7 @@
 			"title": "地区item表",
 			"type": "object"
 		},
-		"rpcStatus": {
-			"properties": {
-				"code": {
-					"format": "int32",
-					"type": "integer"
-				},
-				"details": {
-					"items": {
-						"$ref": "#/definitions/protobufAny",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"message": {
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"stroke_dictStrokeDict": {
+		"risk_dictRiskDict": {
 			"properties": {
 				"check_description": {
 					"title": "检查建议",
@@ -25294,6 +25283,10 @@
 				},
 				"check_project_description": {
 					"title": "检查项目及风险因素介绍",
+					"type": "string"
+				},
+				"code": {
+					"title": "字典code",
 					"type": "string"
 				},
 				"danger_description": {
@@ -25325,17 +25318,36 @@
 					"type": "string"
 				}
 			},
-			"title": "脑卒中风险等级对应描述及解决方案字典",
+			"title": "风险等级对应描述及解决方案字典",
 			"type": "object"
 		},
-		"stroke_dictStrokeDictResponse": {
+		"risk_dictRiskDictResponse": {
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/stroke_dictStrokeDict",
+						"$ref": "#/definitions/risk_dictRiskDict",
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"rpcStatus": {
+			"properties": {
+				"code": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"details": {
+					"items": {
+						"$ref": "#/definitions/protobufAny",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"message": {
+					"type": "string"
 				}
 			},
 			"type": "object"

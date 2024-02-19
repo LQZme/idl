@@ -6,7 +6,7 @@
   },
   "tags": [
     {
-      "name": "StrokeDictService"
+      "name": "RiskDictService"
     }
   ],
   "consumes": [
@@ -16,15 +16,15 @@
     "application/json"
   ],
   "paths": {
-    "/v1/stroke_dict": {
+    "/v1/risk_dict": {
       "get": {
         "summary": "脑卒中风险等级对应描述及解决方案列表",
-        "operationId": "StrokeDictService_StrokeDict",
+        "operationId": "RiskDictService_RiskDict",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/stroke_dictStrokeDictResponse"
+              "$ref": "#/definitions/risk_dictRiskDictResponse"
             }
           },
           "default": {
@@ -34,8 +34,16 @@
             }
           }
         },
+        "parameters": [
+          {
+            "name": "code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
         "tags": [
-          "StrokeDictService"
+          "RiskDictService"
         ]
       }
     }
@@ -50,31 +58,16 @@
       },
       "additionalProperties": {}
     },
-    "rpcStatus": {
-      "type": "object",
-      "properties": {
-        "code": {
-          "type": "integer",
-          "format": "int32"
-        },
-        "message": {
-          "type": "string"
-        },
-        "details": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/protobufAny"
-          }
-        }
-      }
-    },
-    "stroke_dictStrokeDict": {
+    "risk_dictRiskDict": {
       "type": "object",
       "properties": {
         "id": {
           "type": "string",
           "format": "int64"
+        },
+        "code": {
+          "type": "string",
+          "title": "字典code"
         },
         "risk_level": {
           "type": "string",
@@ -109,16 +102,35 @@
           "title": "介入手术"
         }
       },
-      "title": "脑卒中风险等级对应描述及解决方案字典"
+      "title": "风险等级对应描述及解决方案字典"
     },
-    "stroke_dictStrokeDictResponse": {
+    "risk_dictRiskDictResponse": {
       "type": "object",
       "properties": {
         "items": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/stroke_dictStrokeDict"
+            "$ref": "#/definitions/risk_dictRiskDict"
+          }
+        }
+      }
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
           }
         }
       }

@@ -2,11 +2,11 @@
 // source: apollo/stroke_dict/stroke_dict.proto
 
 /*
-Package stroke_dict is a reverse proxy.
+Package risk_dict is a reverse proxy.
 
 It translates gRPC into RESTful JSON APIs.
 */
-package stroke_dict
+package risk_dict
 
 import (
 	"context"
@@ -21,7 +21,6 @@ import (
 	"google.golang.org/grpc/metadata"
 	"google.golang.org/grpc/status"
 	"google.golang.org/protobuf/proto"
-	"google.golang.org/protobuf/types/known/emptypb"
 )
 
 // Suppress "imported and not used" errors
@@ -32,31 +31,49 @@ var _ = runtime.String
 var _ = utilities.NewDoubleArray
 var _ = metadata.Join
 
-func request_StrokeDictService_StrokeDict_0(ctx context.Context, marshaler runtime.Marshaler, client StrokeDictServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq emptypb.Empty
+var (
+	filter_RiskDictService_RiskDict_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+)
+
+func request_RiskDictService_RiskDict_0(ctx context.Context, marshaler runtime.Marshaler, client RiskDictServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq RiskDictRequest
 	var metadata runtime.ServerMetadata
 
-	msg, err := client.StrokeDict(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_RiskDictService_RiskDict_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+
+	msg, err := client.RiskDict(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
 }
 
-func local_request_StrokeDictService_StrokeDict_0(ctx context.Context, marshaler runtime.Marshaler, server StrokeDictServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq emptypb.Empty
+func local_request_RiskDictService_RiskDict_0(ctx context.Context, marshaler runtime.Marshaler, server RiskDictServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq RiskDictRequest
 	var metadata runtime.ServerMetadata
 
-	msg, err := server.StrokeDict(ctx, &protoReq)
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_RiskDictService_RiskDict_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+
+	msg, err := server.RiskDict(ctx, &protoReq)
 	return msg, metadata, err
 
 }
 
-// RegisterStrokeDictServiceHandlerServer registers the http handlers for service StrokeDictService to "mux".
-// UnaryRPC     :call StrokeDictServiceServer directly.
+// RegisterRiskDictServiceHandlerServer registers the http handlers for service RiskDictService to "mux".
+// UnaryRPC     :call RiskDictServiceServer directly.
 // StreamingRPC :currently unsupported pending https://github.com/grpc/grpc-go/issues/906.
-// Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterStrokeDictServiceHandlerFromEndpoint instead.
-func RegisterStrokeDictServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server StrokeDictServiceServer) error {
+// Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterRiskDictServiceHandlerFromEndpoint instead.
+func RegisterRiskDictServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server RiskDictServiceServer) error {
 
-	mux.Handle("GET", pattern_StrokeDictService_StrokeDict_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_RiskDictService_RiskDict_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -64,12 +81,12 @@ func RegisterStrokeDictServiceHandlerServer(ctx context.Context, mux *runtime.Se
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.stroke_dict.StrokeDictService/StrokeDict", runtime.WithHTTPPathPattern("/v1/stroke_dict"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.risk_dict.RiskDictService/RiskDict", runtime.WithHTTPPathPattern("/v1/risk_dict"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_StrokeDictService_StrokeDict_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_RiskDictService_RiskDict_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -77,16 +94,16 @@ func RegisterStrokeDictServiceHandlerServer(ctx context.Context, mux *runtime.Se
 			return
 		}
 
-		forward_StrokeDictService_StrokeDict_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_RiskDictService_RiskDict_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
 	return nil
 }
 
-// RegisterStrokeDictServiceHandlerFromEndpoint is same as RegisterStrokeDictServiceHandler but
+// RegisterRiskDictServiceHandlerFromEndpoint is same as RegisterRiskDictServiceHandler but
 // automatically dials to "endpoint" and closes the connection when "ctx" gets done.
-func RegisterStrokeDictServiceHandlerFromEndpoint(ctx context.Context, mux *runtime.ServeMux, endpoint string, opts []grpc.DialOption) (err error) {
+func RegisterRiskDictServiceHandlerFromEndpoint(ctx context.Context, mux *runtime.ServeMux, endpoint string, opts []grpc.DialOption) (err error) {
 	conn, err := grpc.DialContext(ctx, endpoint, opts...)
 	if err != nil {
 		return err
@@ -106,41 +123,41 @@ func RegisterStrokeDictServiceHandlerFromEndpoint(ctx context.Context, mux *runt
 		}()
 	}()
 
-	return RegisterStrokeDictServiceHandler(ctx, mux, conn)
+	return RegisterRiskDictServiceHandler(ctx, mux, conn)
 }
 
-// RegisterStrokeDictServiceHandler registers the http handlers for service StrokeDictService to "mux".
+// RegisterRiskDictServiceHandler registers the http handlers for service RiskDictService to "mux".
 // The handlers forward requests to the grpc endpoint over "conn".
-func RegisterStrokeDictServiceHandler(ctx context.Context, mux *runtime.ServeMux, conn *grpc.ClientConn) error {
-	return RegisterStrokeDictServiceHandlerClient(ctx, mux, NewStrokeDictServiceClient(conn))
+func RegisterRiskDictServiceHandler(ctx context.Context, mux *runtime.ServeMux, conn *grpc.ClientConn) error {
+	return RegisterRiskDictServiceHandlerClient(ctx, mux, NewRiskDictServiceClient(conn))
 }
 
-// RegisterStrokeDictServiceHandlerClient registers the http handlers for service StrokeDictService
-// to "mux". The handlers forward requests to the grpc endpoint over the given implementation of "StrokeDictServiceClient".
-// Note: the gRPC framework executes interceptors within the gRPC handler. If the passed in "StrokeDictServiceClient"
+// RegisterRiskDictServiceHandlerClient registers the http handlers for service RiskDictService
+// to "mux". The handlers forward requests to the grpc endpoint over the given implementation of "RiskDictServiceClient".
+// Note: the gRPC framework executes interceptors within the gRPC handler. If the passed in "RiskDictServiceClient"
 // doesn't go through the normal gRPC flow (creating a gRPC client etc.) then it will be up to the passed in
-// "StrokeDictServiceClient" to call the correct interceptors.
-func RegisterStrokeDictServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client StrokeDictServiceClient) error {
+// "RiskDictServiceClient" to call the correct interceptors.
+func RegisterRiskDictServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client RiskDictServiceClient) error {
 
-	mux.Handle("GET", pattern_StrokeDictService_StrokeDict_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_RiskDictService_RiskDict_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.stroke_dict.StrokeDictService/StrokeDict", runtime.WithHTTPPathPattern("/v1/stroke_dict"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.risk_dict.RiskDictService/RiskDict", runtime.WithHTTPPathPattern("/v1/risk_dict"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_StrokeDictService_StrokeDict_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_RiskDictService_RiskDict_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_StrokeDictService_StrokeDict_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_RiskDictService_RiskDict_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -148,9 +165,9 @@ func RegisterStrokeDictServiceHandlerClient(ctx context.Context, mux *runtime.Se
 }
 
 var (
-	pattern_StrokeDictService_StrokeDict_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "stroke_dict"}, ""))
+	pattern_RiskDictService_RiskDict_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "risk_dict"}, ""))
 )
 
 var (
-	forward_StrokeDictService_StrokeDict_0 = runtime.ForwardResponseMessage
+	forward_RiskDictService_RiskDict_0 = runtime.ForwardResponseMessage
 )

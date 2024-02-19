@@ -4,14 +4,13 @@
 // - protoc             v4.23.4
 // source: apollo/stroke_dict/stroke_dict.proto
 
-package stroke_dict
+package risk_dict
 
 import (
 	context "context"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
-	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -19,88 +18,88 @@ import (
 // Requires gRPC-Go v1.32.0 or later.
 const _ = grpc.SupportPackageIsVersion7
 
-// StrokeDictServiceClient is the client API for StrokeDictService service.
+// RiskDictServiceClient is the client API for RiskDictService service.
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
-type StrokeDictServiceClient interface {
+type RiskDictServiceClient interface {
 	// 脑卒中风险等级对应描述及解决方案列表
-	StrokeDict(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*StrokeDictResponse, error)
+	RiskDict(ctx context.Context, in *RiskDictRequest, opts ...grpc.CallOption) (*RiskDictResponse, error)
 }
 
-type strokeDictServiceClient struct {
+type riskDictServiceClient struct {
 	cc grpc.ClientConnInterface
 }
 
-func NewStrokeDictServiceClient(cc grpc.ClientConnInterface) StrokeDictServiceClient {
-	return &strokeDictServiceClient{cc}
+func NewRiskDictServiceClient(cc grpc.ClientConnInterface) RiskDictServiceClient {
+	return &riskDictServiceClient{cc}
 }
 
-func (c *strokeDictServiceClient) StrokeDict(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*StrokeDictResponse, error) {
-	out := new(StrokeDictResponse)
-	err := c.cc.Invoke(ctx, "/apollo.stroke_dict.StrokeDictService/StrokeDict", in, out, opts...)
+func (c *riskDictServiceClient) RiskDict(ctx context.Context, in *RiskDictRequest, opts ...grpc.CallOption) (*RiskDictResponse, error) {
+	out := new(RiskDictResponse)
+	err := c.cc.Invoke(ctx, "/apollo.risk_dict.RiskDictService/RiskDict", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-// StrokeDictServiceServer is the server API for StrokeDictService service.
-// All implementations must embed UnimplementedStrokeDictServiceServer
+// RiskDictServiceServer is the server API for RiskDictService service.
+// All implementations must embed UnimplementedRiskDictServiceServer
 // for forward compatibility
-type StrokeDictServiceServer interface {
+type RiskDictServiceServer interface {
 	// 脑卒中风险等级对应描述及解决方案列表
-	StrokeDict(context.Context, *emptypb.Empty) (*StrokeDictResponse, error)
-	mustEmbedUnimplementedStrokeDictServiceServer()
+	RiskDict(context.Context, *RiskDictRequest) (*RiskDictResponse, error)
+	mustEmbedUnimplementedRiskDictServiceServer()
 }
 
-// UnimplementedStrokeDictServiceServer must be embedded to have forward compatible implementations.
-type UnimplementedStrokeDictServiceServer struct {
+// UnimplementedRiskDictServiceServer must be embedded to have forward compatible implementations.
+type UnimplementedRiskDictServiceServer struct {
 }
 
-func (UnimplementedStrokeDictServiceServer) StrokeDict(context.Context, *emptypb.Empty) (*StrokeDictResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method StrokeDict not implemented")
+func (UnimplementedRiskDictServiceServer) RiskDict(context.Context, *RiskDictRequest) (*RiskDictResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method RiskDict not implemented")
 }
-func (UnimplementedStrokeDictServiceServer) mustEmbedUnimplementedStrokeDictServiceServer() {}
+func (UnimplementedRiskDictServiceServer) mustEmbedUnimplementedRiskDictServiceServer() {}
 
-// UnsafeStrokeDictServiceServer may be embedded to opt out of forward compatibility for this service.
-// Use of this interface is not recommended, as added methods to StrokeDictServiceServer will
+// UnsafeRiskDictServiceServer may be embedded to opt out of forward compatibility for this service.
+// Use of this interface is not recommended, as added methods to RiskDictServiceServer will
 // result in compilation errors.
-type UnsafeStrokeDictServiceServer interface {
-	mustEmbedUnimplementedStrokeDictServiceServer()
+type UnsafeRiskDictServiceServer interface {
+	mustEmbedUnimplementedRiskDictServiceServer()
 }
 
-func RegisterStrokeDictServiceServer(s grpc.ServiceRegistrar, srv StrokeDictServiceServer) {
-	s.RegisterService(&StrokeDictService_ServiceDesc, srv)
+func RegisterRiskDictServiceServer(s grpc.ServiceRegistrar, srv RiskDictServiceServer) {
+	s.RegisterService(&RiskDictService_ServiceDesc, srv)
 }
 
-func _StrokeDictService_StrokeDict_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(emptypb.Empty)
+func _RiskDictService_RiskDict_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(RiskDictRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(StrokeDictServiceServer).StrokeDict(ctx, in)
+		return srv.(RiskDictServiceServer).RiskDict(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.stroke_dict.StrokeDictService/StrokeDict",
+		FullMethod: "/apollo.risk_dict.RiskDictService/RiskDict",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(StrokeDictServiceServer).StrokeDict(ctx, req.(*emptypb.Empty))
+		return srv.(RiskDictServiceServer).RiskDict(ctx, req.(*RiskDictRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-// StrokeDictService_ServiceDesc is the grpc.ServiceDesc for StrokeDictService service.
+// RiskDictService_ServiceDesc is the grpc.ServiceDesc for RiskDictService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
-var StrokeDictService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "apollo.stroke_dict.StrokeDictService",
-	HandlerType: (*StrokeDictServiceServer)(nil),
+var RiskDictService_ServiceDesc = grpc.ServiceDesc{
+	ServiceName: "apollo.risk_dict.RiskDictService",
+	HandlerType: (*RiskDictServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
-			MethodName: "StrokeDict",
-			Handler:    _StrokeDictService_StrokeDict_Handler,
+			MethodName: "RiskDict",
+			Handler:    _RiskDictService_RiskDict_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
