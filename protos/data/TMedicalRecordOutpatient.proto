@@ -160,6 +160,30 @@ message TMedicalRecordOutpatient {
 
   //门诊流水号
   string outpatientNo = 55;
+  //********素问业务字段**********
+  //家族史
+  string homeEmr = 56;
+  //婚育史
+  string maritalEmr = 57;
+  //体温
+  double temperature = 58;
+  //呼吸
+  int32 respiration = 59;
+  //心率
+  int32 heartRate = 60;
+  //舒张压
+  int32 dbp = 61;
+  //收缩压
+  int32 sbp = 62;
+  //空腹血糖
+  double fbg = 63;
+  //身高
+  double height = 64;
+  //体重
+  double weight = 65;
+  //BMI
+  double bmi = 66;
+
 }
 
 message GetTMedicalRecordOutpatientRequest {
@@ -272,6 +296,29 @@ message CreateTMedicalRecordOutpatientRequest {
   string medicalOrganizationName = 51;
   //门诊流水号
   string outpatientNo = 52;
+  //********素问业务字段**********
+  //家族史
+  string homeEmr = 53;
+  //婚育史
+  string maritalEmr = 54;
+  //体温
+  double temperature = 55;
+  //呼吸
+  int32 respiration = 56;
+  //心率
+  int32 heartRate = 57;
+  //舒张压
+  int32 dbp = 58;
+  //收缩压
+  int32 sbp = 59;
+  //空腹血糖
+  double fbg = 60;
+  //身高
+  double height = 61;
+  //体重
+  double weight = 62;
+  //BMI
+  double bmi = 63;
 }
 
 message CreateTMedicalRecordOutpatientResponse {
@@ -387,6 +434,30 @@ message UpdateTMedicalRecordOutpatientRequest {
   string medicalOrganizationName = 52;
   //门诊流水号
   string outpatientNo = 53;
+
+  //********素问业务字段**********
+  //家族史
+  string homeEmr = 54;
+  //婚育史
+  string maritalEmr = 55;
+  //体温
+  double temperature = 56;
+  //呼吸
+  int32 respiration = 57;
+  //心率
+  int32 heartRate = 58;
+  //舒张压
+  int32 dbp = 59;
+  //收缩压
+  int32 sbp = 60;
+  //空腹血糖
+  double fbg = 61;
+  //身高
+  double height = 62;
+  //体重
+  double weight = 63;
+  //BMI
+  double bmi = 64;
 }
 
 message UpdateTMedicalRecordOutpatientResponse {

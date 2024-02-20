@@ -51,7 +51,7 @@ message treatmentResponse{
 
 message TTreatmentRecord {
   //主键
-  string id = 1;
+  int64 id = 1;
   //门急诊号
   string outpatientNumber = 2;
   //住院号
@@ -150,6 +150,8 @@ message TTreatmentRecord {
   string medicalOrganizationCode = 49 ;
 
   string medicalOrganizationName = 50 ;
+  //外治科室id
+  string clinItemId = 51;
 }
 
 

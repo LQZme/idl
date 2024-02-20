@@ -366,6 +366,59 @@
         "outpatientNo": {
           "type": "string",
           "title": "门诊流水号"
+        },
+        "homeEmr": {
+          "type": "string",
+          "title": "********素问业务字段**********\n家族史"
+        },
+        "maritalEmr": {
+          "type": "string",
+          "title": "婚育史"
+        },
+        "temperature": {
+          "type": "number",
+          "format": "double",
+          "title": "体温"
+        },
+        "respiration": {
+          "type": "integer",
+          "format": "int32",
+          "title": "呼吸"
+        },
+        "heartRate": {
+          "type": "integer",
+          "format": "int32",
+          "title": "心率"
+        },
+        "dbp": {
+          "type": "integer",
+          "format": "int32",
+          "title": "舒张压"
+        },
+        "sbp": {
+          "type": "integer",
+          "format": "int32",
+          "title": "收缩压"
+        },
+        "fbg": {
+          "type": "number",
+          "format": "double",
+          "title": "空腹血糖"
+        },
+        "height": {
+          "type": "number",
+          "format": "double",
+          "title": "身高"
+        },
+        "weight": {
+          "type": "number",
+          "format": "double",
+          "title": "体重"
+        },
+        "bmi": {
+          "type": "number",
+          "format": "double",
+          "title": "BMI"
         }
       }
     },
@@ -699,6 +752,59 @@
         "outpatientNo": {
           "type": "string",
           "title": "门诊流水号"
+        },
+        "homeEmr": {
+          "type": "string",
+          "title": "********素问业务字段**********\n家族史"
+        },
+        "maritalEmr": {
+          "type": "string",
+          "title": "婚育史"
+        },
+        "temperature": {
+          "type": "number",
+          "format": "double",
+          "title": "体温"
+        },
+        "respiration": {
+          "type": "integer",
+          "format": "int32",
+          "title": "呼吸"
+        },
+        "heartRate": {
+          "type": "integer",
+          "format": "int32",
+          "title": "心率"
+        },
+        "dbp": {
+          "type": "integer",
+          "format": "int32",
+          "title": "舒张压"
+        },
+        "sbp": {
+          "type": "integer",
+          "format": "int32",
+          "title": "收缩压"
+        },
+        "fbg": {
+          "type": "number",
+          "format": "double",
+          "title": "空腹血糖"
+        },
+        "height": {
+          "type": "number",
+          "format": "double",
+          "title": "身高"
+        },
+        "weight": {
+          "type": "number",
+          "format": "double",
+          "title": "体重"
+        },
+        "bmi": {
+          "type": "number",
+          "format": "double",
+          "title": "BMI"
         }
       }
     },
@@ -920,6 +1026,59 @@
         "outpatientNo": {
           "type": "string",
           "title": "门诊流水号"
+        },
+        "homeEmr": {
+          "type": "string",
+          "title": "********素问业务字段**********\n家族史"
+        },
+        "maritalEmr": {
+          "type": "string",
+          "title": "婚育史"
+        },
+        "temperature": {
+          "type": "number",
+          "format": "double",
+          "title": "体温"
+        },
+        "respiration": {
+          "type": "integer",
+          "format": "int32",
+          "title": "呼吸"
+        },
+        "heartRate": {
+          "type": "integer",
+          "format": "int32",
+          "title": "心率"
+        },
+        "dbp": {
+          "type": "integer",
+          "format": "int32",
+          "title": "舒张压"
+        },
+        "sbp": {
+          "type": "integer",
+          "format": "int32",
+          "title": "收缩压"
+        },
+        "fbg": {
+          "type": "number",
+          "format": "double",
+          "title": "空腹血糖"
+        },
+        "height": {
+          "type": "number",
+          "format": "double",
+          "title": "身高"
+        },
+        "weight": {
+          "type": "number",
+          "format": "double",
+          "title": "体重"
+        },
+        "bmi": {
+          "type": "number",
+          "format": "double",
+          "title": "BMI"
         }
       }
     },
