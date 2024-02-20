@@ -16856,6 +16856,10 @@
 					"title": "药物使用剂量单位",
 					"type": "string"
 				},
+				"drugId": {
+					"title": "药物id",
+					"type": "string"
+				},
 				"drugName": {
 					"title": "药物名称",
 					"type": "string"
@@ -16962,6 +16966,11 @@
 				"storeHouseId": {
 					"title": "药房id",
 					"type": "string"
+				},
+				"subSno": {
+					"format": "int32",
+					"title": "药材索引",
+					"type": "integer"
 				},
 				"tmcDecoctionCount": {
 					"title": "中药饮片剂数",

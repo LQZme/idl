@@ -402,6 +402,28 @@ func (m *TMedicalRecordOutpatient) validate(all bool) error {
 
 	// no validation rules for OutpatientNo
 
+	// no validation rules for HomeEmr
+
+	// no validation rules for MaritalEmr
+
+	// no validation rules for Temperature
+
+	// no validation rules for Respiration
+
+	// no validation rules for HeartRate
+
+	// no validation rules for Dbp
+
+	// no validation rules for Sbp
+
+	// no validation rules for Fbg
+
+	// no validation rules for Height
+
+	// no validation rules for Weight
+
+	// no validation rules for Bmi
+
 	if len(errors) > 0 {
 		return TMedicalRecordOutpatientMultiError(errors)
 	}
@@ -717,6 +739,28 @@ func (m *CreateTMedicalRecordOutpatientRequest) validate(all bool) error {
 	// no validation rules for MedicalOrganizationName
 
 	// no validation rules for OutpatientNo
+
+	// no validation rules for HomeEmr
+
+	// no validation rules for MaritalEmr
+
+	// no validation rules for Temperature
+
+	// no validation rules for Respiration
+
+	// no validation rules for HeartRate
+
+	// no validation rules for Dbp
+
+	// no validation rules for Sbp
+
+	// no validation rules for Fbg
+
+	// no validation rules for Height
+
+	// no validation rules for Weight
+
+	// no validation rules for Bmi
 
 	if len(errors) > 0 {
 		return CreateTMedicalRecordOutpatientRequestMultiError(errors)
@@ -1036,6 +1080,28 @@ func (m *UpdateTMedicalRecordOutpatientRequest) validate(all bool) error {
 	// no validation rules for MedicalOrganizationName
 
 	// no validation rules for OutpatientNo
+
+	// no validation rules for HomeEmr
+
+	// no validation rules for MaritalEmr
+
+	// no validation rules for Temperature
+
+	// no validation rules for Respiration
+
+	// no validation rules for HeartRate
+
+	// no validation rules for Dbp
+
+	// no validation rules for Sbp
+
+	// no validation rules for Fbg
+
+	// no validation rules for Height
+
+	// no validation rules for Weight
+
+	// no validation rules for Bmi
 
 	if len(errors) > 0 {
 		return UpdateTMedicalRecordOutpatientRequestMultiError(errors)
