@@ -11,18 +11,25 @@ import "google/api/annotations.proto";
 
 service SurveyService {
   // 问卷列表
-  rpc SurveyQuestion(SurveyQuestionRequest) returns(SurveyQuestionResponse) {
+  rpc SurveyAll(google.protobuf.Empty) returns(SurveyAllResponse) {
     option (google.api.http) = {
-      get: "/v1/survey_question/{survey_code}"
+      get: "/v1/survey_list"
     };
   }
   // 问卷提交
-  rpc SurveyQuestionCreate(SurveyQuestionCreateRequest) returns(SurveyQuestionCreateResponse) {
+  rpc SurveyQuestionCreate(SurveyQuestionCreateRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       body: "*",
       post: "/v1/survey_question"
     };
   }
+  // 答案列表
+  rpc AnswerInfoList(AnswerInfoListRequest) returns(AnswerInfoListResponse) {
+    option (google.api.http) = {
+      get: "/v1/answer_list"
+    };
+  }
+
 }
 
 
@@ -38,94 +45,30 @@ message SurveyInfo {
   string creator_id = 8; // 创建人员ID
 }
 
-// 调查问卷问题主表
-message QuestionInfo {
-  int64 id = 1;
-  int64 survey_id = 2; // 关联调查问卷主表ID
-  int64 question_type = 3; //1 单选 2多选 3填空
-  string question_name = 4; //问题主题
-  string question_description = 5; // 问题描述
-  int64 question_sort = 6; // 排序
-  int64 required_flag = 7; // 0 必填 1非必填
-}
-
-// 调查问卷问题选项主表
-message OptionInfo {
-  int64 id = 1;
-  int64 survey_id = 2; // 调查问卷ID
-  int64 question_id = 3; // 问题ID
-  string option_name = 4; //选项名称
-  int64 option_sort = 5; //选项排序
-}
-
 // 用户答案表
-message answer_info {
+message AnswerInfo {
   int64 id = 1;
   string patient_id = 2; // 患者ID
   int64 survey_id = 4; //问卷主表ID
-  int64 question_id = 5; //问题主表ID
-  string option_id = 6; //选项主表id
-  string option_content = 7; //答案内容
+  string answer_content = 7; //答案序列化
   int64 medical_record_id = 8; //病例表id
   string tripartite_id = 9; //答案关联检查id
   string create_date = 10; //创建时间
 }
 
-// 用户答案历史表
-message user_answer {
-  int64 id = 1;
-  string patient_id = 2; // 患者IDd
-  int64 survey_id = 3; //问卷主表ID
-  string survey_code = 4; //问卷主表code
-  string create_date = 5; //创建时间
-  int64 medical_record_id = 6; //病例表id
-  string tripartite_id = 7; //答案关联检查id
+message SurveyAllResponse {
+  repeated SurveyInfo items = 1;
 }
 
-message SurveyQuestionRequest {
-  string survey_code = 1; //问卷主表ID
-  string patient_id = 2; // 患者ID
-  string tripartite_id = 3; // 三方ID（检查项id）
-  int64 medical_record_id = 8; //病例表id
+message SurveyQuestionCreateRequest{
+  string answer_content = 1;  //答案序列化
+  string survey_code = 2; //问卷唯一标识
 }
 
-message SurveyQuestionResponse {
-  message OptionItem {
-    int64 id = 1;
-    string option_name = 2;
-  }
-  message QuestionItem {
-    int64     id = 1;
-    int64     index = 7;
-    int64     question_type = 2;
-    string    question_name = 3;
-    string    question_description = 4;
-    int64     required_flag = 5;
-    string    answer_id = 6;
-    string    answer = 8;
-    repeated  OptionItem option_item = 9;
-  }
-  string survey_name = 1;
-  string survey_code = 2;
-  int64  user_answer_id = 3;
-  repeated QuestionItem question_item = 4;
+message AnswerInfoListRequest  {
+  string survey_code = 1; //问卷唯一标识
 }
 
-
-message SurveyQuestionCreateRequest {
-  message Items {
-    int64   question_id = 1;
-    string  option_id = 2;
-    string  option_content = 3;
-  }
-  string survey_code = 1;
-  string patient_id = 2;
-  string tripartite_id = 3;
-  repeated Items items = 4;
-  int64 medical_record_id = 8; //病例表id
-  int64 user_answer_id = 9;
-}
-
-message SurveyQuestionCreateResponse {
-  int64    user_answer_id = 1;
+message AnswerInfoListResponse {
+  repeated AnswerInfo items = 1;
 }
