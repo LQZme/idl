@@ -8286,7 +8286,7 @@
 		},
 		"/v1/risk_dict": {
 			"get": {
-				"operationId": "InfraredMedicalReportService_RiskDict",
+				"operationId": "RiskDictService_RiskDict",
 				"parameters": [
 					{
 						"in": "query",
@@ -8299,7 +8299,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medicalRiskDictResponse"
+							"$ref": "#/definitions/risk_dictRiskDictResponse"
 						}
 					},
 					"default": {
@@ -8311,7 +8311,7 @@
 				},
 				"summary": "脑卒中风险等级对应描述及解决方案列表",
 				"tags": [
-					"InfraredMedicalReportService"
+					"RiskDictService"
 				]
 			}
 		},
@@ -17662,18 +17662,6 @@
 			"title": "风险等级对应描述及解决方案字典",
 			"type": "object"
 		},
-		"medicalRiskDictResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/medicalRiskDict",
-						"type": "object"
-					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
 		"medicalTAlgoRecord": {
 			"properties": {
 				"checkId": {
@@ -25465,6 +25453,18 @@
 				}
 			},
 			"title": "地区item表",
+			"type": "object"
+		},
+		"risk_dictRiskDictResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicalRiskDict",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
 			"type": "object"
 		},
 		"rpcStatus": {
