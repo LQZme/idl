@@ -273,6 +273,10 @@
         "operator": {
           "type": "string",
           "title": "创建人"
+        },
+        "survey_codes": {
+          "type": "string",
+          "title": "问卷code"
         }
       }
     },
@@ -311,6 +315,10 @@
         "operator": {
           "type": "string",
           "title": "创建人"
+        },
+        "survey_codes": {
+          "type": "string",
+          "title": "问卷code"
         }
       }
     },

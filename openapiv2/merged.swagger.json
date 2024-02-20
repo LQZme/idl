@@ -10054,6 +10054,10 @@
 				"remark": {
 					"title": "备注",
 					"type": "string"
+				},
+				"survey_codes": {
+					"title": "问卷code",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -10091,6 +10095,10 @@
 				},
 				"remark": {
 					"title": "备注",
+					"type": "string"
+				},
+				"survey_codes": {
+					"title": "问卷code",
 					"type": "string"
 				}
 			},
