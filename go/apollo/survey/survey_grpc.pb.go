@@ -11,6 +11,7 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
+	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -23,9 +24,11 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type SurveyServiceClient interface {
 	// 问卷列表
-	SurveyQuestion(ctx context.Context, in *SurveyQuestionRequest, opts ...grpc.CallOption) (*SurveyQuestionResponse, error)
+	SurveyAll(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*SurveyAllResponse, error)
 	// 问卷提交
-	SurveyQuestionCreate(ctx context.Context, in *SurveyQuestionCreateRequest, opts ...grpc.CallOption) (*SurveyQuestionCreateResponse, error)
+	SurveyQuestionCreate(ctx context.Context, in *SurveyQuestionCreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 答案列表
+	AnswerInfoList(ctx context.Context, in *AnswerInfoListRequest, opts ...grpc.CallOption) (*AnswerInfoListResponse, error)
 }
 
 type surveyServiceClient struct {
@@ -36,18 +39,27 @@ func NewSurveyServiceClient(cc grpc.ClientConnInterface) SurveyServiceClient {
 	return &surveyServiceClient{cc}
 }
 
-func (c *surveyServiceClient) SurveyQuestion(ctx context.Context, in *SurveyQuestionRequest, opts ...grpc.CallOption) (*SurveyQuestionResponse, error) {
-	out := new(SurveyQuestionResponse)
-	err := c.cc.Invoke(ctx, "/apollo.survey.SurveyService/SurveyQuestion", in, out, opts...)
+func (c *surveyServiceClient) SurveyAll(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*SurveyAllResponse, error) {
+	out := new(SurveyAllResponse)
+	err := c.cc.Invoke(ctx, "/apollo.survey.SurveyService/SurveyAll", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *surveyServiceClient) SurveyQuestionCreate(ctx context.Context, in *SurveyQuestionCreateRequest, opts ...grpc.CallOption) (*SurveyQuestionCreateResponse, error) {
-	out := new(SurveyQuestionCreateResponse)
+func (c *surveyServiceClient) SurveyQuestionCreate(ctx context.Context, in *SurveyQuestionCreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/apollo.survey.SurveyService/SurveyQuestionCreate", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *surveyServiceClient) AnswerInfoList(ctx context.Context, in *AnswerInfoListRequest, opts ...grpc.CallOption) (*AnswerInfoListResponse, error) {
+	out := new(AnswerInfoListResponse)
+	err := c.cc.Invoke(ctx, "/apollo.survey.SurveyService/AnswerInfoList", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -59,9 +71,11 @@ func (c *surveyServiceClient) SurveyQuestionCreate(ctx context.Context, in *Surv
 // for forward compatibility
 type SurveyServiceServer interface {
 	// 问卷列表
-	SurveyQuestion(context.Context, *SurveyQuestionRequest) (*SurveyQuestionResponse, error)
+	SurveyAll(context.Context, *emptypb.Empty) (*SurveyAllResponse, error)
 	// 问卷提交
-	SurveyQuestionCreate(context.Context, *SurveyQuestionCreateRequest) (*SurveyQuestionCreateResponse, error)
+	SurveyQuestionCreate(context.Context, *SurveyQuestionCreateRequest) (*emptypb.Empty, error)
+	// 答案列表
+	AnswerInfoList(context.Context, *AnswerInfoListRequest) (*AnswerInfoListResponse, error)
 	mustEmbedUnimplementedSurveyServiceServer()
 }
 
@@ -69,11 +83,14 @@ type SurveyServiceServer interface {
 type UnimplementedSurveyServiceServer struct {
 }
 
-func (UnimplementedSurveyServiceServer) SurveyQuestion(context.Context, *SurveyQuestionRequest) (*SurveyQuestionResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method SurveyQuestion not implemented")
+func (UnimplementedSurveyServiceServer) SurveyAll(context.Context, *emptypb.Empty) (*SurveyAllResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method SurveyAll not implemented")
 }
-func (UnimplementedSurveyServiceServer) SurveyQuestionCreate(context.Context, *SurveyQuestionCreateRequest) (*SurveyQuestionCreateResponse, error) {
+func (UnimplementedSurveyServiceServer) SurveyQuestionCreate(context.Context, *SurveyQuestionCreateRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SurveyQuestionCreate not implemented")
+}
+func (UnimplementedSurveyServiceServer) AnswerInfoList(context.Context, *AnswerInfoListRequest) (*AnswerInfoListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method AnswerInfoList not implemented")
 }
 func (UnimplementedSurveyServiceServer) mustEmbedUnimplementedSurveyServiceServer() {}
 
@@ -88,20 +105,20 @@ func RegisterSurveyServiceServer(s grpc.ServiceRegistrar, srv SurveyServiceServe
 	s.RegisterService(&SurveyService_ServiceDesc, srv)
 }
 
-func _SurveyService_SurveyQuestion_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(SurveyQuestionRequest)
+func _SurveyService_SurveyAll_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(emptypb.Empty)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(SurveyServiceServer).SurveyQuestion(ctx, in)
+		return srv.(SurveyServiceServer).SurveyAll(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.survey.SurveyService/SurveyQuestion",
+		FullMethod: "/apollo.survey.SurveyService/SurveyAll",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(SurveyServiceServer).SurveyQuestion(ctx, req.(*SurveyQuestionRequest))
+		return srv.(SurveyServiceServer).SurveyAll(ctx, req.(*emptypb.Empty))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -124,6 +141,24 @@ func _SurveyService_SurveyQuestionCreate_Handler(srv interface{}, ctx context.Co
 	return interceptor(ctx, in, info, handler)
 }
 
+func _SurveyService_AnswerInfoList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(AnswerInfoListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(SurveyServiceServer).AnswerInfoList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.survey.SurveyService/AnswerInfoList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(SurveyServiceServer).AnswerInfoList(ctx, req.(*AnswerInfoListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // SurveyService_ServiceDesc is the grpc.ServiceDesc for SurveyService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -132,12 +167,16 @@ var SurveyService_ServiceDesc = grpc.ServiceDesc{
 	HandlerType: (*SurveyServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
-			MethodName: "SurveyQuestion",
-			Handler:    _SurveyService_SurveyQuestion_Handler,
+			MethodName: "SurveyAll",
+			Handler:    _SurveyService_SurveyAll_Handler,
 		},
 		{
 			MethodName: "SurveyQuestionCreate",
 			Handler:    _SurveyService_SurveyQuestionCreate_Handler,
+		},
+		{
+			MethodName: "AnswerInfoList",
+			Handler:    _SurveyService_AnswerInfoList_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

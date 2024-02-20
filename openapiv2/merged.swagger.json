@@ -1075,6 +1075,38 @@
 				]
 			}
 		},
+		"/v1/answer_list": {
+			"get": {
+				"operationId": "SurveyService_AnswerInfoList",
+				"parameters": [
+					{
+						"description": "问卷唯一标识",
+						"in": "query",
+						"name": "survey_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/surveyAnswerInfoListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "答案列表",
+				"tags": [
+					"SurveyService"
+				]
+			}
+		},
 		"/v1/assistant/question": {
 			"post": {
 				"operationId": "QiboAssistantService_Question",
@@ -8315,6 +8347,29 @@
 				]
 			}
 		},
+		"/v1/survey_list": {
+			"get": {
+				"operationId": "SurveyService_SurveyAll",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/surveySurveyAllResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "问卷列表",
+				"tags": [
+					"SurveyService"
+				]
+			}
+		},
 		"/v1/survey_question": {
 			"post": {
 				"operationId": "SurveyService_SurveyQuestionCreate",
@@ -8332,7 +8387,8 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/surveySurveyQuestionCreateResponse"
+							"properties": {},
+							"type": "object"
 						}
 					},
 					"default": {
@@ -8343,60 +8399,6 @@
 					}
 				},
 				"summary": "问卷提交",
-				"tags": [
-					"SurveyService"
-				]
-			}
-		},
-		"/v1/survey_question/{survey_code}": {
-			"get": {
-				"operationId": "SurveyService_SurveyQuestion",
-				"parameters": [
-					{
-						"description": "问卷主表ID",
-						"in": "path",
-						"name": "survey_code",
-						"required": true,
-						"type": "string"
-					},
-					{
-						"description": "患者ID",
-						"in": "query",
-						"name": "patient_id",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "三方ID（检查项id）",
-						"in": "query",
-						"name": "tripartite_id",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "病例表id",
-						"format": "int64",
-						"in": "query",
-						"name": "medical_record_id",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/surveySurveyQuestionResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "问卷列表",
 				"tags": [
 					"SurveyService"
 				]
@@ -9203,73 +9205,6 @@
 		}
 	},
 	"definitions": {
-		"SurveyQuestionCreateRequestItems": {
-			"properties": {
-				"option_content": {
-					"type": "string"
-				},
-				"option_id": {
-					"type": "string"
-				},
-				"question_id": {
-					"format": "int64",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"SurveyQuestionResponseOptionItem": {
-			"properties": {
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"option_name": {
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"SurveyQuestionResponseQuestionItem": {
-			"properties": {
-				"answer": {
-					"type": "string"
-				},
-				"answer_id": {
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"index": {
-					"format": "int64",
-					"type": "string"
-				},
-				"option_item": {
-					"items": {
-						"$ref": "#/definitions/SurveyQuestionResponseOptionItem",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"question_description": {
-					"type": "string"
-				},
-				"question_name": {
-					"type": "string"
-				},
-				"question_type": {
-					"format": "int64",
-					"type": "string"
-				},
-				"required_flag": {
-					"format": "int64",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"SystemDictResponseNested": {
 			"properties": {
 				"dict_items": {
@@ -25494,14 +25429,19 @@
 			},
 			"type": "object"
 		},
-		"surveySurveyQuestionCreateRequest": {
+		"surveyAnswerInfo": {
 			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/SurveyQuestionCreateRequestItems",
-						"type": "object"
-					},
-					"type": "array"
+				"answer_content": {
+					"title": "答案序列化",
+					"type": "string"
+				},
+				"create_date": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
 				},
 				"medical_record_id": {
 					"format": "int64",
@@ -25509,47 +25449,93 @@
 					"type": "string"
 				},
 				"patient_id": {
+					"title": "患者ID",
 					"type": "string"
 				},
-				"survey_code": {
+				"survey_id": {
+					"format": "int64",
+					"title": "问卷主表ID",
 					"type": "string"
 				},
 				"tripartite_id": {
-					"type": "string"
-				},
-				"user_answer_id": {
-					"format": "int64",
+					"title": "答案关联检查id",
 					"type": "string"
 				}
 			},
+			"title": "用户答案表",
 			"type": "object"
 		},
-		"surveySurveyQuestionCreateResponse": {
+		"surveyAnswerInfoListResponse": {
 			"properties": {
-				"user_answer_id": {
-					"format": "int64",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"surveySurveyQuestionResponse": {
-			"properties": {
-				"question_item": {
+				"items": {
 					"items": {
-						"$ref": "#/definitions/SurveyQuestionResponseQuestionItem",
+						"$ref": "#/definitions/surveyAnswerInfo",
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"surveySurveyAllResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/surveySurveyInfo",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"surveySurveyInfo": {
+			"properties": {
+				"create_date": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator_id": {
+					"title": "创建人员ID",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "'0暂存 1 发布 2已结束 3已失效'",
+					"type": "string"
 				},
 				"survey_code": {
+					"title": "问卷唯一标识",
+					"type": "string"
+				},
+				"survey_description": {
+					"title": "描述",
 					"type": "string"
 				},
 				"survey_name": {
+					"title": "主题",
 					"type": "string"
 				},
-				"user_answer_id": {
-					"format": "int64",
+				"update_date": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "调查问卷主表",
+			"type": "object"
+		},
+		"surveySurveyQuestionCreateRequest": {
+			"properties": {
+				"answer_content": {
+					"title": "答案序列化",
+					"type": "string"
+				},
+				"survey_code": {
+					"title": "问卷唯一标识",
 					"type": "string"
 				}
 			},
