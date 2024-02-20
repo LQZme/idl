@@ -21,7 +21,7 @@ service RiskDictService {
 }
 
 message RiskDictResponse {
-  repeated TInfraredMedicalReport.RiskDict items = 1;
+  repeated data.medical.RiskDict items = 1;
 }
 
 message RiskDictRequest {
