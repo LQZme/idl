@@ -80,4 +80,6 @@ message SurveyQuestionCreateRequest{
 
 message AnswerInfoRequest  {
   string survey_code = 1; //问卷唯一标识
+  string patient_id = 2; // 患者ID
+  string tripartite_id = 3; //答案关联检查id
 }
