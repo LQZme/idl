@@ -41,6 +41,20 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "patient_id",
+            "description": "患者ID",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "tripartite_id",
+            "description": "答案关联检查id",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
