@@ -24,12 +24,22 @@ service SurveyService {
     };
   }
   // 答案详情
-  rpc AnswerInfo(AnswerInfoRequest) returns(AnswerInfo) {
+  rpc AnswerInfo(AnswerInfoRequest) returns(AnswerInfoResponse) {
     option (google.api.http) = {
       get: "/v1/answer_info"
     };
   }
 
+}
+
+message AnswerInfoResponse {
+  int64 id = 1;
+  string patient_id = 2; // 患者ID
+  int64 survey_id = 4; //问卷主表ID
+  string survey_code = 3; //问卷唯一标识
+  string answer_content = 7; //答案序列化
+  int64 medical_record_id = 8; //病例表id
+  string tripartite_id = 9; //答案关联检查id
 }
 
 // 调查问卷主表
@@ -58,7 +68,7 @@ message AnswerInfo {
 
 message SurveyAllResponse {
   repeated SurveyInfo items = 1;
-} 
+}
 
 message SurveyQuestionCreateRequest{
   string answer_content = 1;  //答案序列化
