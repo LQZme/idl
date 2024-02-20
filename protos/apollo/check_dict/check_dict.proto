@@ -59,6 +59,7 @@ message CheckDictCreateRequest {
   string  check_code = 2;       //唯一标识
   string  remark = 3;           //备注
   string  operator = 4;         //创建人
+  string  survey_codes = 5;         //问卷code
 }
 
 message CheckDictUpdateRequest {
@@ -66,6 +67,7 @@ message CheckDictUpdateRequest {
   string  check_code = 2;             // 唯一标识
   string  remark = 3;           //备注
   string  operator = 4;         //创建人
+  string  survey_codes = 5;         //问卷code
 }
 
 message CheckDictStatusRequest {
