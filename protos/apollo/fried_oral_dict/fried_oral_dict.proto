@@ -1,0 +1,46 @@
+syntax = "proto3";
+
+package apollo.fried_oral_dict;
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/fried_oral_dict";
+option java_package = "apollo.fried_oral_dict";
+option java_outer_classname = "FriedOralDictOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+service FriedOralDictService {
+  rpc GetFried(GetFriedRequest) returns(MedicineFriedDict){
+    option (google.api.http) = {
+      get: "/v1/fried_oral_dict/fried"
+    };
+  };
+  rpc GetOral(GetOralRequest) returns(MedicineOralDict){
+    option (google.api.http) = {
+      get: "/v1/fried_oral_dict/oral"
+    };
+  };
+}
+
+message GetFriedRequest {
+  string medicine_fried_code = 1; // 素问项目编码
+  string mechanism_code = 2; // 机构编码
+}
+
+message GetOralRequest {
+  string medicine_oral_code = 1; // 素问项目编码
+  string mechanism_code = 2; // 机构编码
+}
+
+// 煎法字典
+message MedicineFriedDict {
+  int64 id = 1;
+  string medicine_fried_code = 2; // 素问项目编码
+  string mechanism_code = 3; // 机构code
+  string medicine_fried_treat_code = 4; // 机构项目code
+}
+
+// 服法字典
+message MedicineOralDict {
+  int64 id = 1;
+  string medicine_oral_code = 2; // 素问项目编码
+  string mechanism_code = 3; // 机构code
+  string medicine_oral_treat_code = 4; // 机构项目code
+}

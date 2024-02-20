@@ -7,7 +7,11 @@ option java_outer_classname = "ExternalTreatDictOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 service ExternalTreatDictService {
-
+  rpc Get(GetRequest) returns(ExternalTreatDict){
+    option (google.api.http) = {
+      get: "/v1/external_treat_dict"
+    };
+  };
 }
 // 外治方案对照表
 message ExternalTreatDict{
@@ -15,4 +19,9 @@ message ExternalTreatDict{
   string ExternalTreatCode = 2;
   string MechanismCode = 3;
   string MechanismExternalTreatCode = 4;
+}
+
+message GetRequest {
+  string plan_code = 1; // 方案编码
+  string mechanism_code = 2; // 机构编码
 }
