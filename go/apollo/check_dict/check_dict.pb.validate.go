@@ -69,6 +69,8 @@ func (m *CheckDict) validate(all bool) error {
 
 	// no validation rules for Operator
 
+	// no validation rules for SurveyCodes
+
 	// no validation rules for OperationTime
 
 	if len(errors) > 0 {
