@@ -51,6 +51,7 @@ message CheckDict {
   string  check_name = 3;       // 检查名称
   string  remark = 4;           //备注
   string  operator = 5;         //创建人
+  string  survey_codes = 7;         //问卷code
   string  operation_time = 6;   //创建时间
 }
 
