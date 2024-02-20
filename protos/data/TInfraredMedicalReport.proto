@@ -46,6 +46,34 @@ service InfraredMedicalReportService {
       body: "*"
     };
   }
+  // 脑卒中风险等级对应描述及解决方案列表
+  rpc RiskDict(RiskDictRequest) returns(RiskDictResponse) {
+    option (google.api.http) = {
+      get: "/v1/risk_dict"
+    };
+  }
+}
+
+// 风险等级对应描述及解决方案字典
+message RiskDict {
+  int64 id = 1;
+  string code = 2; // 字典code
+  string risk_level = 3; // 风险等级
+  string check_description = 4; //检查建议
+  string check_project_description = 5; // 检查项目及风险因素介绍
+  string danger_description = 6; // 脑卒中可干预的危险因素
+  string diet_recommend = 7; // 脑供血不足饮食推荐
+  string day_suggestion = 8; // 日常建议
+  string drug_description = 9; // 药物
+  string surgery_description = 10; //介入手术
+}
+
+message RiskDictResponse {
+  repeated RiskDict items = 1;
+}
+
+message RiskDictRequest {
+  string code  = 1;
 }
 
 message GetRequest{
