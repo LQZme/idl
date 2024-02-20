@@ -249,6 +249,10 @@
           "type": "string",
           "title": "创建人"
         },
+        "survey_codes": {
+          "type": "string",
+          "title": "问卷code"
+        },
         "operation_time": {
           "type": "string",
           "title": "创建时间"
