@@ -35,6 +35,361 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on RiskDict with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *RiskDict) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RiskDict with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in RiskDictMultiError, or nil
+// if none found.
+func (m *RiskDict) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RiskDict) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for Code
+
+	// no validation rules for RiskLevel
+
+	// no validation rules for CheckDescription
+
+	// no validation rules for CheckProjectDescription
+
+	// no validation rules for DangerDescription
+
+	// no validation rules for DietRecommend
+
+	// no validation rules for DaySuggestion
+
+	// no validation rules for DrugDescription
+
+	// no validation rules for SurgeryDescription
+
+	if len(errors) > 0 {
+		return RiskDictMultiError(errors)
+	}
+
+	return nil
+}
+
+// RiskDictMultiError is an error wrapping multiple validation errors returned
+// by RiskDict.ValidateAll() if the designated constraints aren't met.
+type RiskDictMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RiskDictMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RiskDictMultiError) AllErrors() []error { return m }
+
+// RiskDictValidationError is the validation error returned by
+// RiskDict.Validate if the designated constraints aren't met.
+type RiskDictValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RiskDictValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RiskDictValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RiskDictValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RiskDictValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RiskDictValidationError) ErrorName() string { return "RiskDictValidationError" }
+
+// Error satisfies the builtin error interface
+func (e RiskDictValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRiskDict.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RiskDictValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RiskDictValidationError{}
+
+// Validate checks the field values on RiskDictResponse with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *RiskDictResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RiskDictResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// RiskDictResponseMultiError, or nil if none found.
+func (m *RiskDictResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RiskDictResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, RiskDictResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, RiskDictResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return RiskDictResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return RiskDictResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// RiskDictResponseMultiError is an error wrapping multiple validation errors
+// returned by RiskDictResponse.ValidateAll() if the designated constraints
+// aren't met.
+type RiskDictResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RiskDictResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RiskDictResponseMultiError) AllErrors() []error { return m }
+
+// RiskDictResponseValidationError is the validation error returned by
+// RiskDictResponse.Validate if the designated constraints aren't met.
+type RiskDictResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RiskDictResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RiskDictResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RiskDictResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RiskDictResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RiskDictResponseValidationError) ErrorName() string { return "RiskDictResponseValidationError" }
+
+// Error satisfies the builtin error interface
+func (e RiskDictResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRiskDictResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RiskDictResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RiskDictResponseValidationError{}
+
+// Validate checks the field values on RiskDictRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *RiskDictRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RiskDictRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// RiskDictRequestMultiError, or nil if none found.
+func (m *RiskDictRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RiskDictRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Code
+
+	if len(errors) > 0 {
+		return RiskDictRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// RiskDictRequestMultiError is an error wrapping multiple validation errors
+// returned by RiskDictRequest.ValidateAll() if the designated constraints
+// aren't met.
+type RiskDictRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RiskDictRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RiskDictRequestMultiError) AllErrors() []error { return m }
+
+// RiskDictRequestValidationError is the validation error returned by
+// RiskDictRequest.Validate if the designated constraints aren't met.
+type RiskDictRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RiskDictRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RiskDictRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RiskDictRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RiskDictRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RiskDictRequestValidationError) ErrorName() string { return "RiskDictRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e RiskDictRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRiskDictRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RiskDictRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RiskDictRequestValidationError{}
+
 // Validate checks the field values on GetRequest with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.

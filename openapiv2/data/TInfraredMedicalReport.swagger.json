@@ -350,6 +350,37 @@
           "InfraredMedicalReportService"
         ]
       }
+    },
+    "/v1/risk_dict": {
+      "get": {
+        "summary": "脑卒中风险等级对应描述及解决方案列表",
+        "operationId": "InfraredMedicalReportService_RiskDict",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalRiskDictResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "InfraredMedicalReportService"
+        ]
+      }
     }
   },
   "definitions": {
@@ -954,6 +985,64 @@
         }
       },
       "title": "报告主体"
+    },
+    "medicalRiskDict": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "code": {
+          "type": "string",
+          "title": "字典code"
+        },
+        "risk_level": {
+          "type": "string",
+          "title": "风险等级"
+        },
+        "check_description": {
+          "type": "string",
+          "title": "检查建议"
+        },
+        "check_project_description": {
+          "type": "string",
+          "title": "检查项目及风险因素介绍"
+        },
+        "danger_description": {
+          "type": "string",
+          "title": "脑卒中可干预的危险因素"
+        },
+        "diet_recommend": {
+          "type": "string",
+          "title": "脑供血不足饮食推荐"
+        },
+        "day_suggestion": {
+          "type": "string",
+          "title": "日常建议"
+        },
+        "drug_description": {
+          "type": "string",
+          "title": "药物"
+        },
+        "surgery_description": {
+          "type": "string",
+          "title": "介入手术"
+        }
+      },
+      "title": "风险等级对应描述及解决方案字典"
+    },
+    "medicalRiskDictResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalRiskDict"
+          }
+        }
+      }
     },
     "protobufAny": {
       "type": "object",

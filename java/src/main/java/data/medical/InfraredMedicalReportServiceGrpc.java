@@ -170,6 +170,37 @@ public final class InfraredMedicalReportServiceGrpc {
     return getUpdateMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.RiskDictRequest,
+      data.medical.InfraredMedicalReportClass.RiskDictResponse> getRiskDictMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "RiskDict",
+      requestType = data.medical.InfraredMedicalReportClass.RiskDictRequest.class,
+      responseType = data.medical.InfraredMedicalReportClass.RiskDictResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.RiskDictRequest,
+      data.medical.InfraredMedicalReportClass.RiskDictResponse> getRiskDictMethod() {
+    io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.RiskDictRequest, data.medical.InfraredMedicalReportClass.RiskDictResponse> getRiskDictMethod;
+    if ((getRiskDictMethod = InfraredMedicalReportServiceGrpc.getRiskDictMethod) == null) {
+      synchronized (InfraredMedicalReportServiceGrpc.class) {
+        if ((getRiskDictMethod = InfraredMedicalReportServiceGrpc.getRiskDictMethod) == null) {
+          InfraredMedicalReportServiceGrpc.getRiskDictMethod = getRiskDictMethod =
+              io.grpc.MethodDescriptor.<data.medical.InfraredMedicalReportClass.RiskDictRequest, data.medical.InfraredMedicalReportClass.RiskDictResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "RiskDict"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredMedicalReportClass.RiskDictRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.InfraredMedicalReportClass.RiskDictResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new InfraredMedicalReportServiceMethodDescriptorSupplier("RiskDict"))
+              .build();
+        }
+      }
+    }
+    return getRiskDictMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -268,6 +299,16 @@ public final class InfraredMedicalReportServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 脑卒中风险等级对应描述及解决方案列表
+     * </pre>
+     */
+    public void riskDict(data.medical.InfraredMedicalReportClass.RiskDictRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.RiskDictResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getRiskDictMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -305,6 +346,13 @@ public final class InfraredMedicalReportServiceGrpc {
                 data.medical.InfraredMedicalReportClass.InfraredMedicalReport,
                 data.medical.InfraredMedicalReportClass.InfraredMedicalReport>(
                   this, METHODID_UPDATE)))
+          .addMethod(
+            getRiskDictMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.InfraredMedicalReportClass.RiskDictRequest,
+                data.medical.InfraredMedicalReportClass.RiskDictResponse>(
+                  this, METHODID_RISK_DICT)))
           .build();
     }
   }
@@ -377,6 +425,17 @@ public final class InfraredMedicalReportServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUpdateMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 脑卒中风险等级对应描述及解决方案列表
+     * </pre>
+     */
+    public void riskDict(data.medical.InfraredMedicalReportClass.RiskDictRequest request,
+        io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.RiskDictResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getRiskDictMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -441,6 +500,16 @@ public final class InfraredMedicalReportServiceGrpc {
     public data.medical.InfraredMedicalReportClass.InfraredMedicalReport update(data.medical.InfraredMedicalReportClass.InfraredMedicalReport request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUpdateMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 脑卒中风险等级对应描述及解决方案列表
+     * </pre>
+     */
+    public data.medical.InfraredMedicalReportClass.RiskDictResponse riskDict(data.medical.InfraredMedicalReportClass.RiskDictRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getRiskDictMethod(), getCallOptions(), request);
     }
   }
 
@@ -512,6 +581,17 @@ public final class InfraredMedicalReportServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUpdateMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 脑卒中风险等级对应描述及解决方案列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.InfraredMedicalReportClass.RiskDictResponse> riskDict(
+        data.medical.InfraredMedicalReportClass.RiskDictRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getRiskDictMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET = 0;
@@ -519,6 +599,7 @@ public final class InfraredMedicalReportServiceGrpc {
   private static final int METHODID_GET_LIST = 2;
   private static final int METHODID_CREATE = 3;
   private static final int METHODID_UPDATE = 4;
+  private static final int METHODID_RISK_DICT = 5;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -556,6 +637,10 @@ public final class InfraredMedicalReportServiceGrpc {
         case METHODID_UPDATE:
           serviceImpl.update((data.medical.InfraredMedicalReportClass.InfraredMedicalReport) request,
               (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.InfraredMedicalReport>) responseObserver);
+          break;
+        case METHODID_RISK_DICT:
+          serviceImpl.riskDict((data.medical.InfraredMedicalReportClass.RiskDictRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.RiskDictResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -623,6 +708,7 @@ public final class InfraredMedicalReportServiceGrpc {
               .addMethod(getGetListMethod())
               .addMethod(getCreateMethod())
               .addMethod(getUpdateMethod())
+              .addMethod(getRiskDictMethod())
               .build();
         }
       }

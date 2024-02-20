@@ -8286,7 +8286,7 @@
 		},
 		"/v1/risk_dict": {
 			"get": {
-				"operationId": "RiskDictService_RiskDict",
+				"operationId": "InfraredMedicalReportService_RiskDict",
 				"parameters": [
 					{
 						"in": "query",
@@ -8299,7 +8299,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/risk_dictRiskDictResponse"
+							"$ref": "#/definitions/medicalRiskDictResponse"
 						}
 					},
 					"default": {
@@ -8311,7 +8311,7 @@
 				},
 				"summary": "脑卒中风险等级对应描述及解决方案列表",
 				"tags": [
-					"RiskDictService"
+					"InfraredMedicalReportService"
 				]
 			}
 		},
@@ -17616,6 +17616,64 @@
 			},
 			"type": "object"
 		},
+		"medicalRiskDict": {
+			"properties": {
+				"check_description": {
+					"title": "检查建议",
+					"type": "string"
+				},
+				"check_project_description": {
+					"title": "检查项目及风险因素介绍",
+					"type": "string"
+				},
+				"code": {
+					"title": "字典code",
+					"type": "string"
+				},
+				"danger_description": {
+					"title": "脑卒中可干预的危险因素",
+					"type": "string"
+				},
+				"day_suggestion": {
+					"title": "日常建议",
+					"type": "string"
+				},
+				"diet_recommend": {
+					"title": "脑供血不足饮食推荐",
+					"type": "string"
+				},
+				"drug_description": {
+					"title": "药物",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"risk_level": {
+					"title": "风险等级",
+					"type": "string"
+				},
+				"surgery_description": {
+					"title": "介入手术",
+					"type": "string"
+				}
+			},
+			"title": "风险等级对应描述及解决方案字典",
+			"type": "object"
+		},
+		"medicalRiskDictResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicalRiskDict",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"medicalTAlgoRecord": {
 			"properties": {
 				"checkId": {
@@ -25407,64 +25465,6 @@
 				}
 			},
 			"title": "地区item表",
-			"type": "object"
-		},
-		"risk_dictRiskDict": {
-			"properties": {
-				"check_description": {
-					"title": "检查建议",
-					"type": "string"
-				},
-				"check_project_description": {
-					"title": "检查项目及风险因素介绍",
-					"type": "string"
-				},
-				"code": {
-					"title": "字典code",
-					"type": "string"
-				},
-				"danger_description": {
-					"title": "脑卒中可干预的危险因素",
-					"type": "string"
-				},
-				"day_suggestion": {
-					"title": "日常建议",
-					"type": "string"
-				},
-				"diet_recommend": {
-					"title": "脑供血不足饮食推荐",
-					"type": "string"
-				},
-				"drug_description": {
-					"title": "药物",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"risk_level": {
-					"title": "风险等级",
-					"type": "string"
-				},
-				"surgery_description": {
-					"title": "介入手术",
-					"type": "string"
-				}
-			},
-			"title": "风险等级对应描述及解决方案字典",
-			"type": "object"
-		},
-		"risk_dictRiskDictResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/risk_dictRiskDict",
-						"type": "object"
-					},
-					"type": "array"
-				}
-			},
 			"type": "object"
 		},
 		"rpcStatus": {

@@ -32,6 +32,8 @@ type InfraredMedicalReportServiceClient interface {
 	Create(ctx context.Context, in *InfraredMedicalReport, opts ...grpc.CallOption) (*InfraredMedicalReport, error)
 	// 更新红外医疗报告
 	Update(ctx context.Context, in *InfraredMedicalReport, opts ...grpc.CallOption) (*InfraredMedicalReport, error)
+	// 脑卒中风险等级对应描述及解决方案列表
+	RiskDict(ctx context.Context, in *RiskDictRequest, opts ...grpc.CallOption) (*RiskDictResponse, error)
 }
 
 type infraredMedicalReportServiceClient struct {
@@ -87,6 +89,15 @@ func (c *infraredMedicalReportServiceClient) Update(ctx context.Context, in *Inf
 	return out, nil
 }
 
+func (c *infraredMedicalReportServiceClient) RiskDict(ctx context.Context, in *RiskDictRequest, opts ...grpc.CallOption) (*RiskDictResponse, error) {
+	out := new(RiskDictResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.InfraredMedicalReportService/RiskDict", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // InfraredMedicalReportServiceServer is the server API for InfraredMedicalReportService service.
 // All implementations must embed UnimplementedInfraredMedicalReportServiceServer
 // for forward compatibility
@@ -101,6 +112,8 @@ type InfraredMedicalReportServiceServer interface {
 	Create(context.Context, *InfraredMedicalReport) (*InfraredMedicalReport, error)
 	// 更新红外医疗报告
 	Update(context.Context, *InfraredMedicalReport) (*InfraredMedicalReport, error)
+	// 脑卒中风险等级对应描述及解决方案列表
+	RiskDict(context.Context, *RiskDictRequest) (*RiskDictResponse, error)
 	mustEmbedUnimplementedInfraredMedicalReportServiceServer()
 }
 
@@ -122,6 +135,9 @@ func (UnimplementedInfraredMedicalReportServiceServer) Create(context.Context, *
 }
 func (UnimplementedInfraredMedicalReportServiceServer) Update(context.Context, *InfraredMedicalReport) (*InfraredMedicalReport, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Update not implemented")
+}
+func (UnimplementedInfraredMedicalReportServiceServer) RiskDict(context.Context, *RiskDictRequest) (*RiskDictResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method RiskDict not implemented")
 }
 func (UnimplementedInfraredMedicalReportServiceServer) mustEmbedUnimplementedInfraredMedicalReportServiceServer() {
 }
@@ -227,6 +243,24 @@ func _InfraredMedicalReportService_Update_Handler(srv interface{}, ctx context.C
 	return interceptor(ctx, in, info, handler)
 }
 
+func _InfraredMedicalReportService_RiskDict_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(RiskDictRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(InfraredMedicalReportServiceServer).RiskDict(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.InfraredMedicalReportService/RiskDict",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(InfraredMedicalReportServiceServer).RiskDict(ctx, req.(*RiskDictRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // InfraredMedicalReportService_ServiceDesc is the grpc.ServiceDesc for InfraredMedicalReportService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -253,6 +287,10 @@ var InfraredMedicalReportService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Update",
 			Handler:    _InfraredMedicalReportService_Update_Handler,
+		},
+		{
+			MethodName: "RiskDict",
+			Handler:    _InfraredMedicalReportService_RiskDict_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
