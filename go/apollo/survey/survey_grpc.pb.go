@@ -27,8 +27,8 @@ type SurveyServiceClient interface {
 	SurveyAll(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*SurveyAllResponse, error)
 	// 问卷提交
 	SurveyQuestionCreate(ctx context.Context, in *SurveyQuestionCreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 答案列表
-	AnswerInfoList(ctx context.Context, in *AnswerInfoListRequest, opts ...grpc.CallOption) (*AnswerInfoListResponse, error)
+	// 答案详情
+	AnswerInfo(ctx context.Context, in *AnswerInfoRequest, opts ...grpc.CallOption) (*AnswerInfoResponse, error)
 }
 
 type surveyServiceClient struct {
@@ -57,9 +57,9 @@ func (c *surveyServiceClient) SurveyQuestionCreate(ctx context.Context, in *Surv
 	return out, nil
 }
 
-func (c *surveyServiceClient) AnswerInfoList(ctx context.Context, in *AnswerInfoListRequest, opts ...grpc.CallOption) (*AnswerInfoListResponse, error) {
-	out := new(AnswerInfoListResponse)
-	err := c.cc.Invoke(ctx, "/apollo.survey.SurveyService/AnswerInfoList", in, out, opts...)
+func (c *surveyServiceClient) AnswerInfo(ctx context.Context, in *AnswerInfoRequest, opts ...grpc.CallOption) (*AnswerInfoResponse, error) {
+	out := new(AnswerInfoResponse)
+	err := c.cc.Invoke(ctx, "/apollo.survey.SurveyService/AnswerInfo", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -74,8 +74,8 @@ type SurveyServiceServer interface {
 	SurveyAll(context.Context, *emptypb.Empty) (*SurveyAllResponse, error)
 	// 问卷提交
 	SurveyQuestionCreate(context.Context, *SurveyQuestionCreateRequest) (*emptypb.Empty, error)
-	// 答案列表
-	AnswerInfoList(context.Context, *AnswerInfoListRequest) (*AnswerInfoListResponse, error)
+	// 答案详情
+	AnswerInfo(context.Context, *AnswerInfoRequest) (*AnswerInfoResponse, error)
 	mustEmbedUnimplementedSurveyServiceServer()
 }
 
@@ -89,8 +89,8 @@ func (UnimplementedSurveyServiceServer) SurveyAll(context.Context, *emptypb.Empt
 func (UnimplementedSurveyServiceServer) SurveyQuestionCreate(context.Context, *SurveyQuestionCreateRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SurveyQuestionCreate not implemented")
 }
-func (UnimplementedSurveyServiceServer) AnswerInfoList(context.Context, *AnswerInfoListRequest) (*AnswerInfoListResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method AnswerInfoList not implemented")
+func (UnimplementedSurveyServiceServer) AnswerInfo(context.Context, *AnswerInfoRequest) (*AnswerInfoResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method AnswerInfo not implemented")
 }
 func (UnimplementedSurveyServiceServer) mustEmbedUnimplementedSurveyServiceServer() {}
 
@@ -141,20 +141,20 @@ func _SurveyService_SurveyQuestionCreate_Handler(srv interface{}, ctx context.Co
 	return interceptor(ctx, in, info, handler)
 }
 
-func _SurveyService_AnswerInfoList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(AnswerInfoListRequest)
+func _SurveyService_AnswerInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(AnswerInfoRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(SurveyServiceServer).AnswerInfoList(ctx, in)
+		return srv.(SurveyServiceServer).AnswerInfo(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.survey.SurveyService/AnswerInfoList",
+		FullMethod: "/apollo.survey.SurveyService/AnswerInfo",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(SurveyServiceServer).AnswerInfoList(ctx, req.(*AnswerInfoListRequest))
+		return srv.(SurveyServiceServer).AnswerInfo(ctx, req.(*AnswerInfoRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -175,8 +175,8 @@ var SurveyService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _SurveyService_SurveyQuestionCreate_Handler,
 		},
 		{
-			MethodName: "AnswerInfoList",
-			Handler:    _SurveyService_AnswerInfoList_Handler,
+			MethodName: "AnswerInfo",
+			Handler:    _SurveyService_AnswerInfo_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

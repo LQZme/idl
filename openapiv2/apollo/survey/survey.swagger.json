@@ -16,15 +16,15 @@
     "application/json"
   ],
   "paths": {
-    "/v1/answer_list": {
+    "/v1/answer_info": {
       "get": {
-        "summary": "答案列表",
-        "operationId": "SurveyService_AnswerInfoList",
+        "summary": "答案详情",
+        "operationId": "SurveyService_AnswerInfo",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/surveyAnswerInfoListResponse"
+              "$ref": "#/definitions/surveyAnswerInfoResponse"
             }
           },
           "default": {
@@ -135,7 +135,7 @@
         }
       }
     },
-    "surveyAnswerInfo": {
+    "surveyAnswerInfoResponse": {
       "type": "object",
       "properties": {
         "id": {
@@ -151,6 +151,10 @@
           "format": "int64",
           "title": "问卷主表ID"
         },
+        "survey_code": {
+          "type": "string",
+          "title": "问卷唯一标识"
+        },
         "answer_content": {
           "type": "string",
           "title": "答案序列化"
@@ -163,23 +167,6 @@
         "tripartite_id": {
           "type": "string",
           "title": "答案关联检查id"
-        },
-        "create_date": {
-          "type": "string",
-          "title": "创建时间"
-        }
-      },
-      "title": "用户答案表"
-    },
-    "surveyAnswerInfoListResponse": {
-      "type": "object",
-      "properties": {
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/surveyAnswerInfo"
-          }
         }
       }
     },
@@ -244,6 +231,20 @@
         "survey_code": {
           "type": "string",
           "title": "问卷唯一标识"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者ID"
+        },
+        "survey_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "问卷主表ID"
+        },
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病例表id"
         }
       }
     }

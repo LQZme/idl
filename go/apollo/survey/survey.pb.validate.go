@@ -35,6 +35,122 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on AnswerInfoResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *AnswerInfoResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on AnswerInfoResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// AnswerInfoResponseMultiError, or nil if none found.
+func (m *AnswerInfoResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AnswerInfoResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for PatientId
+
+	// no validation rules for SurveyId
+
+	// no validation rules for SurveyCode
+
+	// no validation rules for AnswerContent
+
+	// no validation rules for MedicalRecordId
+
+	// no validation rules for TripartiteId
+
+	if len(errors) > 0 {
+		return AnswerInfoResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// AnswerInfoResponseMultiError is an error wrapping multiple validation errors
+// returned by AnswerInfoResponse.ValidateAll() if the designated constraints
+// aren't met.
+type AnswerInfoResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AnswerInfoResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AnswerInfoResponseMultiError) AllErrors() []error { return m }
+
+// AnswerInfoResponseValidationError is the validation error returned by
+// AnswerInfoResponse.Validate if the designated constraints aren't met.
+type AnswerInfoResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AnswerInfoResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AnswerInfoResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AnswerInfoResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AnswerInfoResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AnswerInfoResponseValidationError) ErrorName() string {
+	return "AnswerInfoResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e AnswerInfoResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAnswerInfoResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AnswerInfoResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AnswerInfoResponseValidationError{}
+
 // Validate checks the field values on SurveyInfo with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
@@ -177,6 +293,8 @@ func (m *AnswerInfo) validate(all bool) error {
 	// no validation rules for PatientId
 
 	// no validation rules for SurveyId
+
+	// no validation rules for SurveyCode
 
 	// no validation rules for AnswerContent
 
@@ -425,6 +543,12 @@ func (m *SurveyQuestionCreateRequest) validate(all bool) error {
 
 	// no validation rules for SurveyCode
 
+	// no validation rules for PatientId
+
+	// no validation rules for SurveyId
+
+	// no validation rules for MedicalRecordId
+
 	if len(errors) > 0 {
 		return SurveyQuestionCreateRequestMultiError(errors)
 	}
@@ -506,22 +630,22 @@ var _ interface {
 	ErrorName() string
 } = SurveyQuestionCreateRequestValidationError{}
 
-// Validate checks the field values on AnswerInfoListRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *AnswerInfoListRequest) Validate() error {
+// Validate checks the field values on AnswerInfoRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *AnswerInfoRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on AnswerInfoListRequest with the rules
+// ValidateAll checks the field values on AnswerInfoRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// AnswerInfoListRequestMultiError, or nil if none found.
-func (m *AnswerInfoListRequest) ValidateAll() error {
+// AnswerInfoRequestMultiError, or nil if none found.
+func (m *AnswerInfoRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *AnswerInfoListRequest) validate(all bool) error {
+func (m *AnswerInfoRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -531,19 +655,19 @@ func (m *AnswerInfoListRequest) validate(all bool) error {
 	// no validation rules for SurveyCode
 
 	if len(errors) > 0 {
-		return AnswerInfoListRequestMultiError(errors)
+		return AnswerInfoRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// AnswerInfoListRequestMultiError is an error wrapping multiple validation
-// errors returned by AnswerInfoListRequest.ValidateAll() if the designated
-// constraints aren't met.
-type AnswerInfoListRequestMultiError []error
+// AnswerInfoRequestMultiError is an error wrapping multiple validation errors
+// returned by AnswerInfoRequest.ValidateAll() if the designated constraints
+// aren't met.
+type AnswerInfoRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m AnswerInfoListRequestMultiError) Error() string {
+func (m AnswerInfoRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -552,11 +676,11 @@ func (m AnswerInfoListRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m AnswerInfoListRequestMultiError) AllErrors() []error { return m }
+func (m AnswerInfoRequestMultiError) AllErrors() []error { return m }
 
-// AnswerInfoListRequestValidationError is the validation error returned by
-// AnswerInfoListRequest.Validate if the designated constraints aren't met.
-type AnswerInfoListRequestValidationError struct {
+// AnswerInfoRequestValidationError is the validation error returned by
+// AnswerInfoRequest.Validate if the designated constraints aren't met.
+type AnswerInfoRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -564,24 +688,24 @@ type AnswerInfoListRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e AnswerInfoListRequestValidationError) Field() string { return e.field }
+func (e AnswerInfoRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e AnswerInfoListRequestValidationError) Reason() string { return e.reason }
+func (e AnswerInfoRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e AnswerInfoListRequestValidationError) Cause() error { return e.cause }
+func (e AnswerInfoRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e AnswerInfoListRequestValidationError) Key() bool { return e.key }
+func (e AnswerInfoRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e AnswerInfoListRequestValidationError) ErrorName() string {
-	return "AnswerInfoListRequestValidationError"
+func (e AnswerInfoRequestValidationError) ErrorName() string {
+	return "AnswerInfoRequestValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e AnswerInfoListRequestValidationError) Error() string {
+func (e AnswerInfoRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -593,14 +717,14 @@ func (e AnswerInfoListRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sAnswerInfoListRequest.%s: %s%s",
+		"invalid %sAnswerInfoRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = AnswerInfoListRequestValidationError{}
+var _ error = AnswerInfoRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -608,140 +732,4 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = AnswerInfoListRequestValidationError{}
-
-// Validate checks the field values on AnswerInfoListResponse with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *AnswerInfoListResponse) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on AnswerInfoListResponse with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// AnswerInfoListResponseMultiError, or nil if none found.
-func (m *AnswerInfoListResponse) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *AnswerInfoListResponse) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	for idx, item := range m.GetItems() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, AnswerInfoListResponseValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, AnswerInfoListResponseValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return AnswerInfoListResponseValidationError{
-					field:  fmt.Sprintf("Items[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	if len(errors) > 0 {
-		return AnswerInfoListResponseMultiError(errors)
-	}
-
-	return nil
-}
-
-// AnswerInfoListResponseMultiError is an error wrapping multiple validation
-// errors returned by AnswerInfoListResponse.ValidateAll() if the designated
-// constraints aren't met.
-type AnswerInfoListResponseMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m AnswerInfoListResponseMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m AnswerInfoListResponseMultiError) AllErrors() []error { return m }
-
-// AnswerInfoListResponseValidationError is the validation error returned by
-// AnswerInfoListResponse.Validate if the designated constraints aren't met.
-type AnswerInfoListResponseValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e AnswerInfoListResponseValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e AnswerInfoListResponseValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e AnswerInfoListResponseValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e AnswerInfoListResponseValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e AnswerInfoListResponseValidationError) ErrorName() string {
-	return "AnswerInfoListResponseValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e AnswerInfoListResponseValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sAnswerInfoListResponse.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = AnswerInfoListResponseValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = AnswerInfoListResponseValidationError{}
+} = AnswerInfoRequestValidationError{}

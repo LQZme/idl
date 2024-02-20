@@ -1075,9 +1075,9 @@
 				]
 			}
 		},
-		"/v1/answer_list": {
+		"/v1/answer_info": {
 			"get": {
-				"operationId": "SurveyService_AnswerInfoList",
+				"operationId": "SurveyService_AnswerInfo",
 				"parameters": [
 					{
 						"description": "问卷唯一标识",
@@ -1091,7 +1091,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/surveyAnswerInfoListResponse"
+							"$ref": "#/definitions/surveyAnswerInfoResponse"
 						}
 					},
 					"default": {
@@ -1101,7 +1101,7 @@
 						}
 					}
 				},
-				"summary": "答案列表",
+				"summary": "答案详情",
 				"tags": [
 					"SurveyService"
 				]
@@ -25433,14 +25433,10 @@
 			},
 			"type": "object"
 		},
-		"surveyAnswerInfo": {
+		"surveyAnswerInfoResponse": {
 			"properties": {
 				"answer_content": {
 					"title": "答案序列化",
-					"type": "string"
-				},
-				"create_date": {
-					"title": "创建时间",
 					"type": "string"
 				},
 				"id": {
@@ -25456,6 +25452,10 @@
 					"title": "患者ID",
 					"type": "string"
 				},
+				"survey_code": {
+					"title": "问卷唯一标识",
+					"type": "string"
+				},
 				"survey_id": {
 					"format": "int64",
 					"title": "问卷主表ID",
@@ -25464,19 +25464,6 @@
 				"tripartite_id": {
 					"title": "答案关联检查id",
 					"type": "string"
-				}
-			},
-			"title": "用户答案表",
-			"type": "object"
-		},
-		"surveyAnswerInfoListResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/surveyAnswerInfo",
-						"type": "object"
-					},
-					"type": "array"
 				}
 			},
 			"type": "object"
@@ -25538,8 +25525,22 @@
 					"title": "答案序列化",
 					"type": "string"
 				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病例表id",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者ID",
+					"type": "string"
+				},
 				"survey_code": {
 					"title": "问卷唯一标识",
+					"type": "string"
+				},
+				"survey_id": {
+					"format": "int64",
+					"title": "问卷主表ID",
 					"type": "string"
 				}
 			},
