@@ -58,7 +58,7 @@ message AnswerInfo {
 
 message SurveyAllResponse {
   repeated SurveyInfo items = 1;
-}
+} 
 
 message SurveyQuestionCreateRequest{
   string answer_content = 1;  //答案序列化
