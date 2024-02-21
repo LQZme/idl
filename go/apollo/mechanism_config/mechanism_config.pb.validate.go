@@ -73,6 +73,8 @@ func (m *SystemConfig) validate(all bool) error {
 
 	// no validation rules for Scope
 
+	// no validation rules for ReportIds
+
 	if len(errors) > 0 {
 		return SystemConfigMultiError(errors)
 	}
@@ -1844,6 +1846,112 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = MechanismConfigListResponseValidationError{}
+
+// Validate checks the field values on RelevanceReportRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *RelevanceReportRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RelevanceReportRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// RelevanceReportRequestMultiError, or nil if none found.
+func (m *RelevanceReportRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RelevanceReportRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for ReportIds
+
+	if len(errors) > 0 {
+		return RelevanceReportRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// RelevanceReportRequestMultiError is an error wrapping multiple validation
+// errors returned by RelevanceReportRequest.ValidateAll() if the designated
+// constraints aren't met.
+type RelevanceReportRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RelevanceReportRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RelevanceReportRequestMultiError) AllErrors() []error { return m }
+
+// RelevanceReportRequestValidationError is the validation error returned by
+// RelevanceReportRequest.Validate if the designated constraints aren't met.
+type RelevanceReportRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RelevanceReportRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RelevanceReportRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RelevanceReportRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RelevanceReportRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RelevanceReportRequestValidationError) ErrorName() string {
+	return "RelevanceReportRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e RelevanceReportRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRelevanceReportRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RelevanceReportRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RelevanceReportRequestValidationError{}
 
 // Validate checks the field values on GlobalMechanismConfigResponse_Nested
 // with the rules defined in the proto definition for this message. If any

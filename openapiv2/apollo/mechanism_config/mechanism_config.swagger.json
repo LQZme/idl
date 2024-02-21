@@ -250,6 +250,40 @@
           "MechanismConfigService"
         ]
       }
+    },
+    "/v1/relevance_report": {
+      "put": {
+        "summary": "机构配置管理报告",
+        "operationId": "MechanismConfigService_RelevanceReport",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mechanism_configRelevanceReportRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MechanismConfigService"
+        ]
+      }
     }
   },
   "definitions": {
@@ -498,6 +532,20 @@
             "$ref": "#/definitions/mechanism_configConfigItems"
           },
           "title": "配置列表"
+        }
+      }
+    },
+    "mechanism_configRelevanceReportRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "配置id"
+        },
+        "report_ids": {
+          "type": "string",
+          "title": "关联报告"
         }
       }
     },

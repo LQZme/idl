@@ -201,6 +201,37 @@ public final class MechanismConfigServiceGrpc {
     return getGetMechanismConfigMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.RelevanceReportRequest,
+      com.google.protobuf.Empty> getRelevanceReportMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "RelevanceReport",
+      requestType = apollo.mechanism_config.MechanismConfigClass.RelevanceReportRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.RelevanceReportRequest,
+      com.google.protobuf.Empty> getRelevanceReportMethod() {
+    io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.RelevanceReportRequest, com.google.protobuf.Empty> getRelevanceReportMethod;
+    if ((getRelevanceReportMethod = MechanismConfigServiceGrpc.getRelevanceReportMethod) == null) {
+      synchronized (MechanismConfigServiceGrpc.class) {
+        if ((getRelevanceReportMethod = MechanismConfigServiceGrpc.getRelevanceReportMethod) == null) {
+          MechanismConfigServiceGrpc.getRelevanceReportMethod = getRelevanceReportMethod =
+              io.grpc.MethodDescriptor.<apollo.mechanism_config.MechanismConfigClass.RelevanceReportRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "RelevanceReport"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.mechanism_config.MechanismConfigClass.RelevanceReportRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new MechanismConfigServiceMethodDescriptorSupplier("RelevanceReport"))
+              .build();
+        }
+      }
+    }
+    return getRelevanceReportMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest,
       apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse> getMechanismConfigListMethod;
 
@@ -342,6 +373,16 @@ public final class MechanismConfigServiceGrpc {
 
     /**
      * <pre>
+     *机构配置管理报告
+     * </pre>
+     */
+    public void relevanceReport(apollo.mechanism_config.MechanismConfigClass.RelevanceReportRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getRelevanceReportMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      *前端使用机构配置
      * </pre>
      */
@@ -394,6 +435,13 @@ public final class MechanismConfigServiceGrpc {
                 apollo.mechanism_config.MechanismConfigClass.GetMechanismConfigRequest,
                 apollo.mechanism_config.MechanismConfigClass.GetMechanismConfigResponse>(
                   this, METHODID_GET_MECHANISM_CONFIG)))
+          .addMethod(
+            getRelevanceReportMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.mechanism_config.MechanismConfigClass.RelevanceReportRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_RELEVANCE_REPORT)))
           .addMethod(
             getMechanismConfigListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -487,6 +535,17 @@ public final class MechanismConfigServiceGrpc {
 
     /**
      * <pre>
+     *机构配置管理报告
+     * </pre>
+     */
+    public void relevanceReport(apollo.mechanism_config.MechanismConfigClass.RelevanceReportRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getRelevanceReportMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      *前端使用机构配置
      * </pre>
      */
@@ -569,6 +628,16 @@ public final class MechanismConfigServiceGrpc {
     public apollo.mechanism_config.MechanismConfigClass.GetMechanismConfigResponse getMechanismConfig(apollo.mechanism_config.MechanismConfigClass.GetMechanismConfigRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetMechanismConfigMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *机构配置管理报告
+     * </pre>
+     */
+    public com.google.protobuf.Empty relevanceReport(apollo.mechanism_config.MechanismConfigClass.RelevanceReportRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getRelevanceReportMethod(), getCallOptions(), request);
     }
 
     /**
@@ -664,6 +733,17 @@ public final class MechanismConfigServiceGrpc {
 
     /**
      * <pre>
+     *机构配置管理报告
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> relevanceReport(
+        apollo.mechanism_config.MechanismConfigClass.RelevanceReportRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getRelevanceReportMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      *前端使用机构配置
      * </pre>
      */
@@ -680,7 +760,8 @@ public final class MechanismConfigServiceGrpc {
   private static final int METHODID_MECHANISM_AUTHORIZE_LIST = 3;
   private static final int METHODID_MECHANISM_AUTHORIZE_CHANGE_STATUS = 4;
   private static final int METHODID_GET_MECHANISM_CONFIG = 5;
-  private static final int METHODID_MECHANISM_CONFIG_LIST = 6;
+  private static final int METHODID_RELEVANCE_REPORT = 6;
+  private static final int METHODID_MECHANISM_CONFIG_LIST = 7;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -722,6 +803,10 @@ public final class MechanismConfigServiceGrpc {
         case METHODID_GET_MECHANISM_CONFIG:
           serviceImpl.getMechanismConfig((apollo.mechanism_config.MechanismConfigClass.GetMechanismConfigRequest) request,
               (io.grpc.stub.StreamObserver<apollo.mechanism_config.MechanismConfigClass.GetMechanismConfigResponse>) responseObserver);
+          break;
+        case METHODID_RELEVANCE_REPORT:
+          serviceImpl.relevanceReport((apollo.mechanism_config.MechanismConfigClass.RelevanceReportRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_MECHANISM_CONFIG_LIST:
           serviceImpl.mechanismConfigList((apollo.mechanism_config.MechanismConfigClass.MechanismConfigListRequest) request,
@@ -794,6 +879,7 @@ public final class MechanismConfigServiceGrpc {
               .addMethod(getMechanismAuthorizeListMethod())
               .addMethod(getMechanismAuthorizeChangeStatusMethod())
               .addMethod(getGetMechanismConfigMethod())
+              .addMethod(getRelevanceReportMethod())
               .addMethod(getMechanismConfigListMethod())
               .build();
         }

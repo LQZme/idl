@@ -8072,6 +8072,40 @@
 				]
 			}
 		},
+		"/v1/relevance_report": {
+			"put": {
+				"operationId": "MechanismConfigService_RelevanceReport",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/mechanism_configRelevanceReportRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "机构配置管理报告",
+				"tags": [
+					"MechanismConfigService"
+				]
+			}
+		},
 		"/v1/report": {
 			"get": {
 				"operationId": "ReportService_List",
@@ -13417,6 +13451,20 @@
 				},
 				"dict_type": {
 					"title": "字典类型  'check' 检查",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_configRelevanceReportRequest": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "配置id",
+					"type": "string"
+				},
+				"report_ids": {
+					"title": "关联报告",
 					"type": "string"
 				}
 			},
