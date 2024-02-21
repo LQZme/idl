@@ -60,6 +60,8 @@ message RiskDict {
   string day_suggestion = 8; // 日常建议
   string drug_description = 9; // 药物
   string surgery_description = 10; //介入手术
+  string science = 11; //科普
+  string heat = 12; //热量
 }
 
 message GetRequest{
