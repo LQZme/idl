@@ -91,6 +91,14 @@
         "surgery_description": {
           "type": "string",
           "title": "介入手术"
+        },
+        "science": {
+          "type": "string",
+          "title": "科普"
+        },
+        "heat": {
+          "type": "string",
+          "title": "热量"
         }
       },
       "title": "风险等级对应描述及解决方案字典"

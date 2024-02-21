@@ -17630,12 +17630,20 @@
 					"title": "药物",
 					"type": "string"
 				},
+				"heat": {
+					"title": "热量",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"type": "string"
 				},
 				"risk_level": {
 					"title": "风险等级",
+					"type": "string"
+				},
+				"science": {
+					"title": "科普",
 					"type": "string"
 				},
 				"surgery_description": {

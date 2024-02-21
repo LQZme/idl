@@ -77,6 +77,10 @@ func (m *RiskDict) validate(all bool) error {
 
 	// no validation rules for SurgeryDescription
 
+	// no validation rules for Science
+
+	// no validation rules for Heat
+
 	if len(errors) > 0 {
 		return RiskDictMultiError(errors)
 	}
