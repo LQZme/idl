@@ -8072,6 +8072,29 @@
 				]
 			}
 		},
+		"/v1/report": {
+			"get": {
+				"operationId": "ReportService_List",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/reportListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "报告列表",
+				"tags": [
+					"ReportService"
+				]
+			}
+		},
 		"/v1/resident/health/info": {
 			"post": {
 				"operationId": "ResidentHealthRecordsUserInfoService_CreateTResidentHealthRecordsUserInfo",
@@ -25422,6 +25445,35 @@
 				}
 			},
 			"title": "地区item表",
+			"type": "object"
+		},
+		"reportListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/reportReportItem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"reportReportItem": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"report_name": {
+					"title": "报告名称",
+					"type": "string"
+				},
+				"report_version": {
+					"title": "报告版本",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"risk_dictRiskDictResponse": {
