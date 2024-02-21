@@ -1,0 +1,102 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/stroke_description/stroke_description.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "StrokeDescriptionService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/stroke_description": {
+      "get": {
+        "summary": "脑卒中描述列表",
+        "operationId": "StrokeDescriptionService_StrokeDescription",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/stroke_descriptionStrokeDescriptionResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "StrokeDescriptionService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    },
+    "stroke_descriptionStrokeDescriptionItem": {
+      "type": "object",
+      "properties": {
+        "area": {
+          "type": "string",
+          "title": "区域"
+        },
+        "parts": {
+          "type": "string",
+          "title": "部位"
+        },
+        "description": {
+          "type": "string",
+          "title": "患者id"
+        }
+      }
+    },
+    "stroke_descriptionStrokeDescriptionResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/stroke_descriptionStrokeDescriptionItem"
+          }
+        }
+      }
+    }
+  }
+}

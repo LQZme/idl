@@ -8361,6 +8361,29 @@
 				]
 			}
 		},
+		"/v1/stroke_description": {
+			"get": {
+				"operationId": "StrokeDescriptionService_StrokeDescription",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/stroke_descriptionStrokeDescriptionResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "脑卒中描述列表",
+				"tags": [
+					"StrokeDescriptionService"
+				]
+			}
+		},
 		"/v1/survey_list": {
 			"get": {
 				"operationId": "SurveyService_SurveyAll",
@@ -25443,6 +25466,35 @@
 				},
 				"message": {
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"stroke_descriptionStrokeDescriptionItem": {
+			"properties": {
+				"area": {
+					"title": "区域",
+					"type": "string"
+				},
+				"description": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"parts": {
+					"title": "部位",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"stroke_descriptionStrokeDescriptionResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/stroke_descriptionStrokeDescriptionItem",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
