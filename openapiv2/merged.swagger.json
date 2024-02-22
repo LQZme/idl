@@ -13582,6 +13582,14 @@
 				"config_value": {
 					"title": "配置值",
 					"type": "string"
+				},
+				"report_ids": {
+					"title": "关联报告 = 4;",
+					"type": "string"
+				},
+				"report_names": {
+					"title": "关联报告名称 = 4;",
+					"type": "string"
 				}
 			},
 			"type": "object"

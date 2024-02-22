@@ -10181,6 +10181,46 @@ public final class MechanismConfigClass {
      */
     com.google.protobuf.ByteString
         getConfigValueBytes();
+
+    /**
+     * <pre>
+     *关联报告 = 4;
+     * </pre>
+     *
+     * <code>string report_ids = 5;</code>
+     * @return The reportIds.
+     */
+    java.lang.String getReportIds();
+    /**
+     * <pre>
+     *关联报告 = 4;
+     * </pre>
+     *
+     * <code>string report_ids = 5;</code>
+     * @return The bytes for reportIds.
+     */
+    com.google.protobuf.ByteString
+        getReportIdsBytes();
+
+    /**
+     * <pre>
+     *关联报告名称 = 4;
+     * </pre>
+     *
+     * <code>string report_names = 6;</code>
+     * @return The reportNames.
+     */
+    java.lang.String getReportNames();
+    /**
+     * <pre>
+     *关联报告名称 = 4;
+     * </pre>
+     *
+     * <code>string report_names = 6;</code>
+     * @return The bytes for reportNames.
+     */
+    com.google.protobuf.ByteString
+        getReportNamesBytes();
   }
   /**
    * Protobuf type {@code apollo.mechanism_config.ConfigItems}
@@ -10199,6 +10239,8 @@ public final class MechanismConfigClass {
       configType_ = "";
       configName_ = "";
       configValue_ = "";
+      reportIds_ = "";
+      reportNames_ = "";
     }
 
     @java.lang.Override
@@ -10409,6 +10451,100 @@ public final class MechanismConfigClass {
       }
     }
 
+    public static final int REPORT_IDS_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object reportIds_ = "";
+    /**
+     * <pre>
+     *关联报告 = 4;
+     * </pre>
+     *
+     * <code>string report_ids = 5;</code>
+     * @return The reportIds.
+     */
+    @java.lang.Override
+    public java.lang.String getReportIds() {
+      java.lang.Object ref = reportIds_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        reportIds_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *关联报告 = 4;
+     * </pre>
+     *
+     * <code>string report_ids = 5;</code>
+     * @return The bytes for reportIds.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getReportIdsBytes() {
+      java.lang.Object ref = reportIds_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        reportIds_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REPORT_NAMES_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object reportNames_ = "";
+    /**
+     * <pre>
+     *关联报告名称 = 4;
+     * </pre>
+     *
+     * <code>string report_names = 6;</code>
+     * @return The reportNames.
+     */
+    @java.lang.Override
+    public java.lang.String getReportNames() {
+      java.lang.Object ref = reportNames_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        reportNames_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *关联报告名称 = 4;
+     * </pre>
+     *
+     * <code>string report_names = 6;</code>
+     * @return The bytes for reportNames.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getReportNamesBytes() {
+      java.lang.Object ref = reportNames_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        reportNames_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -10435,6 +10571,12 @@ public final class MechanismConfigClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configValue_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, configValue_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportIds_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, reportIds_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportNames_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, reportNames_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -10455,6 +10597,12 @@ public final class MechanismConfigClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configValue_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, configValue_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportIds_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, reportIds_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportNames_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, reportNames_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -10479,6 +10627,10 @@ public final class MechanismConfigClass {
           .equals(other.getConfigName())) return false;
       if (!getConfigValue()
           .equals(other.getConfigValue())) return false;
+      if (!getReportIds()
+          .equals(other.getReportIds())) return false;
+      if (!getReportNames()
+          .equals(other.getReportNames())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -10498,6 +10650,10 @@ public final class MechanismConfigClass {
       hash = (53 * hash) + getConfigName().hashCode();
       hash = (37 * hash) + CONFIG_VALUE_FIELD_NUMBER;
       hash = (53 * hash) + getConfigValue().hashCode();
+      hash = (37 * hash) + REPORT_IDS_FIELD_NUMBER;
+      hash = (53 * hash) + getReportIds().hashCode();
+      hash = (37 * hash) + REPORT_NAMES_FIELD_NUMBER;
+      hash = (53 * hash) + getReportNames().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -10633,6 +10789,8 @@ public final class MechanismConfigClass {
         configType_ = "";
         configName_ = "";
         configValue_ = "";
+        reportIds_ = "";
+        reportNames_ = "";
         return this;
       }
 
@@ -10677,6 +10835,12 @@ public final class MechanismConfigClass {
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.configValue_ = configValue_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.reportIds_ = reportIds_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.reportNames_ = reportNames_;
         }
       }
 
@@ -10744,6 +10908,16 @@ public final class MechanismConfigClass {
           bitField0_ |= 0x00000008;
           onChanged();
         }
+        if (!other.getReportIds().isEmpty()) {
+          reportIds_ = other.reportIds_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (!other.getReportNames().isEmpty()) {
+          reportNames_ = other.reportNames_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -10790,6 +10964,16 @@ public final class MechanismConfigClass {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
+              case 42: {
+                reportIds_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 50: {
+                reportNames_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11171,6 +11355,190 @@ public final class MechanismConfigClass {
         checkByteStringIsUtf8(value);
         configValue_ = value;
         bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object reportIds_ = "";
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>string report_ids = 5;</code>
+       * @return The reportIds.
+       */
+      public java.lang.String getReportIds() {
+        java.lang.Object ref = reportIds_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          reportIds_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>string report_ids = 5;</code>
+       * @return The bytes for reportIds.
+       */
+      public com.google.protobuf.ByteString
+          getReportIdsBytes() {
+        java.lang.Object ref = reportIds_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          reportIds_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>string report_ids = 5;</code>
+       * @param value The reportIds to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportIds(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        reportIds_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>string report_ids = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReportIds() {
+        reportIds_ = getDefaultInstance().getReportIds();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>string report_ids = 5;</code>
+       * @param value The bytes for reportIds to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportIdsBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        reportIds_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object reportNames_ = "";
+      /**
+       * <pre>
+       *关联报告名称 = 4;
+       * </pre>
+       *
+       * <code>string report_names = 6;</code>
+       * @return The reportNames.
+       */
+      public java.lang.String getReportNames() {
+        java.lang.Object ref = reportNames_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          reportNames_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *关联报告名称 = 4;
+       * </pre>
+       *
+       * <code>string report_names = 6;</code>
+       * @return The bytes for reportNames.
+       */
+      public com.google.protobuf.ByteString
+          getReportNamesBytes() {
+        java.lang.Object ref = reportNames_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          reportNames_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *关联报告名称 = 4;
+       * </pre>
+       *
+       * <code>string report_names = 6;</code>
+       * @param value The reportNames to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportNames(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        reportNames_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *关联报告名称 = 4;
+       * </pre>
+       *
+       * <code>string report_names = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReportNames() {
+        reportNames_ = getDefaultInstance().getReportNames();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *关联报告名称 = 4;
+       * </pre>
+       *
+       * <code>string report_names = 6;</code>
+       * @param value The bytes for reportNames to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportNamesBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        reportNames_ = value;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -22388,74 +22756,75 @@ public final class MechanismConfigClass {
       "g.AuthorizeGlobalConfigRequest.Nested\032j\n" +
       "\006Nested\022\021\n\tdict_type\030\001 \001(\t\022\021\n\tdict_name\030" +
       "\002 \001(\t\022:\n\014config_items\030\004 \003(\0132$.apollo.mec" +
-      "hanism_config.ConfigItems\"b\n\013ConfigItems" +
-      "\022\023\n\013config_code\030\001 \001(\t\022\023\n\013config_type\030\002 \001" +
-      "(\t\022\023\n\013config_name\030\003 \001(\t\022\024\n\014config_value\030" +
-      "\004 \001(\t\"\201\002\n\031AuthorizeMechanismRequest\022H\n\005i" +
-      "tems\030\001 \003(\01329.apollo.mechanism_config.Aut" +
-      "horizeMechanismRequest.Nested\022\026\n\016mechani" +
-      "sm_code\030\002 \001(\t\022\026\n\016mechanism_name\030\003 \001(\t\032j\n" +
-      "\006Nested\022\021\n\tdict_type\030\001 \001(\t\022\021\n\tdict_name\030" +
-      "\002 \001(\t\022:\n\014config_items\030\004 \003(\0132$.apollo.mec" +
-      "hanism_config.ConfigItems\"7\n\035MechanismAu" +
-      "thorizeListRequest\022\026\n\016mechanism_code\030\001 \001" +
-      "(\t\"O\n%MechanismAuthorizeChangeStatusRequ" +
-      "est\022\026\n\016mechanism_code\030\001 \001(\t\022\016\n\006status\030\002 " +
-      "\001(\003\"\244\001\n\027MechanismAuthorizeItems\022\n\n\002id\030\001 " +
-      "\001(\003\022\026\n\016mechanism_code\030\002 \001(\t\022\026\n\016mechanism" +
-      "_name\030\003 \001(\t\022\016\n\006status\030\004 \001(\003\022\023\n\013config_it" +
-      "em\030\005 \001(\t\022\020\n\010operator\030\006 \001(\t\022\026\n\016operation_" +
-      "time\030\007 \001(\t\"a\n\036MechanismAuthorizeListResp" +
-      "onse\022?\n\005items\030\001 \003(\01320.apollo.mechanism_c" +
-      "onfig.MechanismAuthorizeItems\"R\n(Mechani" +
-      "smAuthorizeCheckDictStatusRequest\022\026\n\016mec" +
-      "hanism_code\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\"4\n\032Mec" +
-      "hanismConfigListRequest\022\026\n\016mechanism_cod" +
-      "e\030\001 \001(\t\"\355\001\n\033MechanismConfigListResponse\022" +
-      "J\n\005items\030\001 \003(\0132;.apollo.mechanism_config" +
-      ".MechanismConfigListResponse.Nested\022\026\n\016m" +
-      "echanism_code\030\002 \001(\t\032j\n\006Nested\022\021\n\tdict_ty" +
-      "pe\030\001 \001(\t\022\021\n\tdict_name\030\002 \001(\t\022:\n\014config_it" +
-      "ems\030\003 \003(\0132$.apollo.mechanism_config.Conf" +
-      "igItems\"8\n\026RelevanceReportRequest\022\n\n\002id\030" +
-      "\001 \001(\003\022\022\n\nreport_ids\030\002 \003(\t\"?\n\027GlobalConfi" +
-      "gListRequest\022\022\n\ncheck_name\030\003 \001(\t\022\020\n\010oper" +
-      "ator\030\004 \001(\t2\202\n\n\026MechanismConfigService\022\210\001" +
-      "\n\022AuthorizeMechanism\0222.apollo.mechanism_" +
-      "config.AuthorizeMechanismRequest\032\026.googl" +
-      "e.protobuf.Empty\"&\202\323\344\223\002 \032\033/v1/mechanism_" +
-      "config_change:\001*\022\202\001\n\014GlobalConfig\0225.apol" +
-      "lo.mechanism_config.AuthorizeGlobalConfi" +
-      "gRequest\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035" +
-      "\032\030/v1/global_config_change:\001*\022\234\001\n\020Global" +
-      "ConfigList\0220.apollo.mechanism_config.Glo" +
-      "balConfigListRequest\0326.apollo.mechanism_" +
-      "config.GlobalMechanismConfigResponse\"\036\202\323" +
-      "\344\223\002\030\022\026/v1/global_config_list\022\257\001\n\026Mechani" +
-      "smAuthorizeList\0226.apollo.mechanism_confi" +
-      "g.MechanismAuthorizeListRequest\0327.apollo" +
-      ".mechanism_config.MechanismAuthorizeList" +
-      "Response\"$\202\323\344\223\002\036\022\034/v1/mechanism_authoriz" +
-      "e_list\022\264\001\n\036MechanismAuthorizeChangeStatu" +
-      "s\022>.apollo.mechanism_config.MechanismAut" +
-      "horizeChangeStatusRequest\032\026.google.proto" +
-      "buf.Empty\":\202\323\344\223\0024\032//v1/mechanism_authori" +
-      "ze_change/{mechanism_code}:\001*\022\240\001\n\022GetMec" +
-      "hanismConfig\0222.apollo.mechanism_config.G" +
-      "etMechanismConfigRequest\0323.apollo.mechan" +
-      "ism_config.GetMechanismConfigResponse\"!\202" +
-      "\323\344\223\002\033\022\031/v1/mechanism_config_list\022{\n\017Rele" +
-      "vanceReport\022/.apollo.mechanism_config.Re" +
-      "levanceReportRequest\032\026.google.protobuf.E" +
-      "mpty\"\037\202\323\344\223\002\031\032\024/v1/relevance_report:\001*\022\257\001" +
-      "\n\023MechanismConfigList\0223.apollo.mechanism" +
-      "_config.MechanismConfigListRequest\0324.apo" +
-      "llo.mechanism_config.MechanismConfigList" +
-      "Response\"-\202\323\344\223\002\'\022%/v1/mechanism_config/{" +
-      "mechanism_code}Bj\n\027apollo.mechanism_conf" +
-      "igB\024MechanismConfigClassZ9gitlab.yzygs.c" +
-      "om/physician/idl/go/apollo/mechanism_con" +
-      "figb\006proto3"
+      "hanism_config.ConfigItems\"\214\001\n\013ConfigItem" +
+      "s\022\023\n\013config_code\030\001 \001(\t\022\023\n\013config_type\030\002 " +
+      "\001(\t\022\023\n\013config_name\030\003 \001(\t\022\024\n\014config_value" +
+      "\030\004 \001(\t\022\022\n\nreport_ids\030\005 \001(\t\022\024\n\014report_nam" +
+      "es\030\006 \001(\t\"\201\002\n\031AuthorizeMechanismRequest\022H" +
+      "\n\005items\030\001 \003(\01329.apollo.mechanism_config." +
+      "AuthorizeMechanismRequest.Nested\022\026\n\016mech" +
+      "anism_code\030\002 \001(\t\022\026\n\016mechanism_name\030\003 \001(\t" +
+      "\032j\n\006Nested\022\021\n\tdict_type\030\001 \001(\t\022\021\n\tdict_na" +
+      "me\030\002 \001(\t\022:\n\014config_items\030\004 \003(\0132$.apollo." +
+      "mechanism_config.ConfigItems\"7\n\035Mechanis" +
+      "mAuthorizeListRequest\022\026\n\016mechanism_code\030" +
+      "\001 \001(\t\"O\n%MechanismAuthorizeChangeStatusR" +
+      "equest\022\026\n\016mechanism_code\030\001 \001(\t\022\016\n\006status" +
+      "\030\002 \001(\003\"\244\001\n\027MechanismAuthorizeItems\022\n\n\002id" +
+      "\030\001 \001(\003\022\026\n\016mechanism_code\030\002 \001(\t\022\026\n\016mechan" +
+      "ism_name\030\003 \001(\t\022\016\n\006status\030\004 \001(\003\022\023\n\013config" +
+      "_item\030\005 \001(\t\022\020\n\010operator\030\006 \001(\t\022\026\n\016operati" +
+      "on_time\030\007 \001(\t\"a\n\036MechanismAuthorizeListR" +
+      "esponse\022?\n\005items\030\001 \003(\01320.apollo.mechanis" +
+      "m_config.MechanismAuthorizeItems\"R\n(Mech" +
+      "anismAuthorizeCheckDictStatusRequest\022\026\n\016" +
+      "mechanism_code\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\"4\n\032" +
+      "MechanismConfigListRequest\022\026\n\016mechanism_" +
+      "code\030\001 \001(\t\"\355\001\n\033MechanismConfigListRespon" +
+      "se\022J\n\005items\030\001 \003(\0132;.apollo.mechanism_con" +
+      "fig.MechanismConfigListResponse.Nested\022\026" +
+      "\n\016mechanism_code\030\002 \001(\t\032j\n\006Nested\022\021\n\tdict" +
+      "_type\030\001 \001(\t\022\021\n\tdict_name\030\002 \001(\t\022:\n\014config" +
+      "_items\030\003 \003(\0132$.apollo.mechanism_config.C" +
+      "onfigItems\"8\n\026RelevanceReportRequest\022\n\n\002" +
+      "id\030\001 \001(\003\022\022\n\nreport_ids\030\002 \003(\t\"?\n\027GlobalCo" +
+      "nfigListRequest\022\022\n\ncheck_name\030\003 \001(\t\022\020\n\010o" +
+      "perator\030\004 \001(\t2\202\n\n\026MechanismConfigService" +
+      "\022\210\001\n\022AuthorizeMechanism\0222.apollo.mechani" +
+      "sm_config.AuthorizeMechanismRequest\032\026.go" +
+      "ogle.protobuf.Empty\"&\202\323\344\223\002 \032\033/v1/mechani" +
+      "sm_config_change:\001*\022\202\001\n\014GlobalConfig\0225.a" +
+      "pollo.mechanism_config.AuthorizeGlobalCo" +
+      "nfigRequest\032\026.google.protobuf.Empty\"#\202\323\344" +
+      "\223\002\035\032\030/v1/global_config_change:\001*\022\234\001\n\020Glo" +
+      "balConfigList\0220.apollo.mechanism_config." +
+      "GlobalConfigListRequest\0326.apollo.mechani" +
+      "sm_config.GlobalMechanismConfigResponse\"" +
+      "\036\202\323\344\223\002\030\022\026/v1/global_config_list\022\257\001\n\026Mech" +
+      "anismAuthorizeList\0226.apollo.mechanism_co" +
+      "nfig.MechanismAuthorizeListRequest\0327.apo" +
+      "llo.mechanism_config.MechanismAuthorizeL" +
+      "istResponse\"$\202\323\344\223\002\036\022\034/v1/mechanism_autho" +
+      "rize_list\022\264\001\n\036MechanismAuthorizeChangeSt" +
+      "atus\022>.apollo.mechanism_config.Mechanism" +
+      "AuthorizeChangeStatusRequest\032\026.google.pr" +
+      "otobuf.Empty\":\202\323\344\223\0024\032//v1/mechanism_auth" +
+      "orize_change/{mechanism_code}:\001*\022\240\001\n\022Get" +
+      "MechanismConfig\0222.apollo.mechanism_confi" +
+      "g.GetMechanismConfigRequest\0323.apollo.mec" +
+      "hanism_config.GetMechanismConfigResponse" +
+      "\"!\202\323\344\223\002\033\022\031/v1/mechanism_config_list\022{\n\017R" +
+      "elevanceReport\022/.apollo.mechanism_config" +
+      ".RelevanceReportRequest\032\026.google.protobu" +
+      "f.Empty\"\037\202\323\344\223\002\031\032\024/v1/relevance_report:\001*" +
+      "\022\257\001\n\023MechanismConfigList\0223.apollo.mechan" +
+      "ism_config.MechanismConfigListRequest\0324." +
+      "apollo.mechanism_config.MechanismConfigL" +
+      "istResponse\"-\202\323\344\223\002\'\022%/v1/mechanism_confi" +
+      "g/{mechanism_code}Bj\n\027apollo.mechanism_c" +
+      "onfigB\024MechanismConfigClassZ9gitlab.yzyg" +
+      "s.com/physician/idl/go/apollo/mechanism_" +
+      "configb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -22523,7 +22892,7 @@ public final class MechanismConfigClass {
     internal_static_apollo_mechanism_config_ConfigItems_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_ConfigItems_descriptor,
-        new java.lang.String[] { "ConfigCode", "ConfigType", "ConfigName", "ConfigValue", });
+        new java.lang.String[] { "ConfigCode", "ConfigType", "ConfigName", "ConfigValue", "ReportIds", "ReportNames", });
     internal_static_apollo_mechanism_config_AuthorizeMechanismRequest_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_mechanism_config_AuthorizeMechanismRequest_fieldAccessorTable = new
