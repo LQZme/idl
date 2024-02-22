@@ -11091,6 +11091,14 @@
 					"title": "机构名称",
 					"type": "string"
 				},
+				"pinyin": {
+					"title": "拼音全拼",
+					"type": "string"
+				},
+				"pinyin_mf": {
+					"title": "拼音声目",
+					"type": "string"
+				},
 				"plan_code": {
 					"title": "项目编码",
 					"type": "string"

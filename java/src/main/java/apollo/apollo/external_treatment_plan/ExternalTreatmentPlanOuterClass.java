@@ -223,6 +223,46 @@ public final class ExternalTreatmentPlanOuterClass {
      * @return The attribute.
      */
     long getAttribute();
+
+    /**
+     * <pre>
+     *拼音声目
+     * </pre>
+     *
+     * <code>string pinyin_mf = 14;</code>
+     * @return The pinyinMf.
+     */
+    java.lang.String getPinyinMf();
+    /**
+     * <pre>
+     *拼音声目
+     * </pre>
+     *
+     * <code>string pinyin_mf = 14;</code>
+     * @return The bytes for pinyinMf.
+     */
+    com.google.protobuf.ByteString
+        getPinyinMfBytes();
+
+    /**
+     * <pre>
+     *拼音全拼
+     * </pre>
+     *
+     * <code>string pinyin = 15;</code>
+     * @return The pinyin.
+     */
+    java.lang.String getPinyin();
+    /**
+     * <pre>
+     *拼音全拼
+     * </pre>
+     *
+     * <code>string pinyin = 15;</code>
+     * @return The bytes for pinyin.
+     */
+    com.google.protobuf.ByteString
+        getPinyinBytes();
   }
   /**
    * <pre>
@@ -249,6 +289,8 @@ public final class ExternalTreatmentPlanOuterClass {
       createTime_ = "";
       mechanismCode_ = "";
       mechanismName_ = "";
+      pinyinMf_ = "";
+      pinyin_ = "";
     }
 
     @java.lang.Override
@@ -718,6 +760,100 @@ public final class ExternalTreatmentPlanOuterClass {
       return attribute_;
     }
 
+    public static final int PINYIN_MF_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object pinyinMf_ = "";
+    /**
+     * <pre>
+     *拼音声目
+     * </pre>
+     *
+     * <code>string pinyin_mf = 14;</code>
+     * @return The pinyinMf.
+     */
+    @java.lang.Override
+    public java.lang.String getPinyinMf() {
+      java.lang.Object ref = pinyinMf_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        pinyinMf_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *拼音声目
+     * </pre>
+     *
+     * <code>string pinyin_mf = 14;</code>
+     * @return The bytes for pinyinMf.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPinyinMfBytes() {
+      java.lang.Object ref = pinyinMf_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        pinyinMf_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PINYIN_FIELD_NUMBER = 15;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object pinyin_ = "";
+    /**
+     * <pre>
+     *拼音全拼
+     * </pre>
+     *
+     * <code>string pinyin = 15;</code>
+     * @return The pinyin.
+     */
+    @java.lang.Override
+    public java.lang.String getPinyin() {
+      java.lang.Object ref = pinyin_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        pinyin_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *拼音全拼
+     * </pre>
+     *
+     * <code>string pinyin = 15;</code>
+     * @return The bytes for pinyin.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPinyinBytes() {
+      java.lang.Object ref = pinyin_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        pinyin_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -770,6 +906,12 @@ public final class ExternalTreatmentPlanOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 13, createTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pinyinMf_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, pinyinMf_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pinyin_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, pinyin_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -824,6 +966,12 @@ public final class ExternalTreatmentPlanOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, createTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pinyinMf_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, pinyinMf_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pinyin_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, pinyin_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -865,6 +1013,10 @@ public final class ExternalTreatmentPlanOuterClass {
           .equals(other.getMechanismName())) return false;
       if (getAttribute()
           != other.getAttribute()) return false;
+      if (!getPinyinMf()
+          .equals(other.getPinyinMf())) return false;
+      if (!getPinyin()
+          .equals(other.getPinyin())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -907,6 +1059,10 @@ public final class ExternalTreatmentPlanOuterClass {
       hash = (37 * hash) + ATTRIBUTE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAttribute());
+      hash = (37 * hash) + PINYIN_MF_FIELD_NUMBER;
+      hash = (53 * hash) + getPinyinMf().hashCode();
+      hash = (37 * hash) + PINYIN_FIELD_NUMBER;
+      hash = (53 * hash) + getPinyin().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1055,6 +1211,8 @@ public final class ExternalTreatmentPlanOuterClass {
         mechanismCode_ = "";
         mechanismName_ = "";
         attribute_ = 0L;
+        pinyinMf_ = "";
+        pinyin_ = "";
         return this;
       }
 
@@ -1126,6 +1284,12 @@ public final class ExternalTreatmentPlanOuterClass {
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
           result.attribute_ = attribute_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.pinyinMf_ = pinyinMf_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.pinyin_ = pinyin_;
         }
       }
 
@@ -1228,6 +1392,16 @@ public final class ExternalTreatmentPlanOuterClass {
         if (other.getAttribute() != 0L) {
           setAttribute(other.getAttribute());
         }
+        if (!other.getPinyinMf().isEmpty()) {
+          pinyinMf_ = other.pinyinMf_;
+          bitField0_ |= 0x00002000;
+          onChanged();
+        }
+        if (!other.getPinyin().isEmpty()) {
+          pinyin_ = other.pinyin_;
+          bitField0_ |= 0x00004000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1319,6 +1493,16 @@ public final class ExternalTreatmentPlanOuterClass {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 106
+              case 114: {
+                pinyinMf_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 114
+              case 122: {
+                pinyin_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2276,6 +2460,190 @@ public final class ExternalTreatmentPlanOuterClass {
       public Builder clearAttribute() {
         bitField0_ = (bitField0_ & ~0x00001000);
         attribute_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object pinyinMf_ = "";
+      /**
+       * <pre>
+       *拼音声目
+       * </pre>
+       *
+       * <code>string pinyin_mf = 14;</code>
+       * @return The pinyinMf.
+       */
+      public java.lang.String getPinyinMf() {
+        java.lang.Object ref = pinyinMf_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          pinyinMf_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *拼音声目
+       * </pre>
+       *
+       * <code>string pinyin_mf = 14;</code>
+       * @return The bytes for pinyinMf.
+       */
+      public com.google.protobuf.ByteString
+          getPinyinMfBytes() {
+        java.lang.Object ref = pinyinMf_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          pinyinMf_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *拼音声目
+       * </pre>
+       *
+       * <code>string pinyin_mf = 14;</code>
+       * @param value The pinyinMf to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPinyinMf(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        pinyinMf_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *拼音声目
+       * </pre>
+       *
+       * <code>string pinyin_mf = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPinyinMf() {
+        pinyinMf_ = getDefaultInstance().getPinyinMf();
+        bitField0_ = (bitField0_ & ~0x00002000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *拼音声目
+       * </pre>
+       *
+       * <code>string pinyin_mf = 14;</code>
+       * @param value The bytes for pinyinMf to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPinyinMfBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        pinyinMf_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object pinyin_ = "";
+      /**
+       * <pre>
+       *拼音全拼
+       * </pre>
+       *
+       * <code>string pinyin = 15;</code>
+       * @return The pinyin.
+       */
+      public java.lang.String getPinyin() {
+        java.lang.Object ref = pinyin_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          pinyin_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *拼音全拼
+       * </pre>
+       *
+       * <code>string pinyin = 15;</code>
+       * @return The bytes for pinyin.
+       */
+      public com.google.protobuf.ByteString
+          getPinyinBytes() {
+        java.lang.Object ref = pinyin_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          pinyin_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *拼音全拼
+       * </pre>
+       *
+       * <code>string pinyin = 15;</code>
+       * @param value The pinyin to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPinyin(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        pinyin_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *拼音全拼
+       * </pre>
+       *
+       * <code>string pinyin = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPinyin() {
+        pinyin_ = getDefaultInstance().getPinyin();
+        bitField0_ = (bitField0_ & ~0x00004000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *拼音全拼
+       * </pre>
+       *
+       * <code>string pinyin = 15;</code>
+       * @param value The bytes for pinyin to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPinyinBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        pinyin_ = value;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -33674,140 +34042,141 @@ public final class ExternalTreatmentPlanOuterClass {
       "\n<apollo/external_treatment_plan/externa" +
       "l_treatment_plan.proto\022\036apollo.external_" +
       "treatment_plan\032\033google/protobuf/empty.pr" +
-      "oto\032\034google/api/annotations.proto\"\222\002\n\037Ex" +
+      "oto\032\034google/api/annotations.proto\"\265\002\n\037Ex" +
       "ternalTreatmentPlanAllocation\022\n\n\002id\030\001 \001(" +
       "\003\022\021\n\tplan_name\030\002 \001(\t\022\021\n\tplan_code\030\003 \001(\t\022" +
       "\014\n\004type\030\004 \001(\003\022\020\n\010duration\030\005 \001(\003\022\017\n\007updat" +
       "er\030\006 \001(\t\022\023\n\013update_time\030\007 \001(\t\022\017\n\007creator" +
       "\030\014 \001(\t\022\023\n\013create_time\030\r \001(\t\022\016\n\006status\030\010 " +
       "\001(\003\022\026\n\016mechanism_code\030\t \001(\t\022\026\n\016mechanism" +
-      "_name\030\n \001(\t\022\021\n\tattribute\030\013 \001(\003\"S\n\033Update" +
-      "PlanAllocationRequest\022\021\n\tplan_code\030\001 \001(\t" +
-      "\022\020\n\010duration\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t\"m\n\033C" +
-      "reatePlanAllocationRequest\022N\n\005items\030\001 \003(" +
-      "\0132?.apollo.external_treatment_plan.Exter" +
-      "nalTreatmentPlanAllocation\"1\n\023ChangeStat" +
-      "usRequest\022\n\n\002id\030\001 \001(\003\022\016\n\006status\030\002 \001(\003\"7\n" +
-      "\027ChangePlanStatusRequest\022\014\n\004code\030\001 \001(\t\022\016" +
-      "\n\006status\030\002 \001(\003\"\370\001\n\031ListPlanAllocationReq" +
-      "uest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\021\n" +
-      "\tplan_code\030\003 \001(\t\022\021\n\tplan_name\030\004 \001(\t\022\014\n\004t" +
-      "ype\030\005 \001(\003\022\020\n\010operator\030\006 \001(\t\022\022\n\nstart_tim" +
-      "e\030\007 \001(\t\022\020\n\010end_time\030\014 \001(\t\022\016\n\006status\030\010 \001(" +
-      "\003\022\026\n\016mechanism_code\030\t \001(\t\022\026\n\016mechanism_n" +
-      "ame\030\n \001(\t\022\016\n\006source\030\013 \001(\003\"{\n\032ListPlanAll" +
-      "ocationResponse\022\r\n\005total\030\001 \001(\003\022N\n\005items\030" +
-      "\002 \003(\0132?.apollo.external_treatment_plan.E" +
-      "xternalTreatmentPlanAllocation\"\227\001\n\017ListP" +
-      "lanRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 " +
-      "\001(\003\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\003\022\016\n\006statu" +
-      "s\030\005 \001(\003\022\017\n\007creator\030\006 \001(\t\022\026\n\016mechanism_co" +
-      "de\030\007 \001(\t\022\016\n\006source\030\010 \001(\003\"g\n\020ListPlanResp" +
-      "onse\022\r\n\005total\030\001 \001(\003\022D\n\005items\030\002 \003(\01325.apo" +
-      "llo.external_treatment_plan.ExternalTrea" +
-      "tmentPlan\"\274\010\n\025ExternalTreatmentPlan\022\014\n\004c" +
-      "ode\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004desc\030\004 \001(\t\022\024\n" +
-      "\014disease_code\030\027 \001(\t\022\017\n\007disease\030\r \001(\t\022\"\n\032" +
-      "dialectical_classification\030\016 \001(\t\022\'\n\037dial" +
-      "ectical_classification_code\030\030 \001(\t\022\025\n\rmai" +
-      "n_acupoint\030\017 \001(\t\022\031\n\021matching_acupoint\030\020 " +
-      "\001(\t\022\020\n\010physique\030\021 \001(\t\022\020\n\010syndrome\030\022 \001(\t\022" +
-      "\026\n\016total_duration\030\006 \001(\003\022\030\n\020classic_origi" +
-      "nal\030\007 \001(\t\022\014\n\004type\030\010 \001(\003\022\017\n\007creator\030\t \001(\t" +
-      "\022\023\n\013create_time\030\n \001(\t\022\016\n\006status\030\013 \001(\003\022\020\n" +
-      "\010pictures\030\014 \001(\t\022\016\n\006remark\030\023 \001(\t\022\026\n\016mecha" +
-      "nism_code\030\024 \001(\t\022\021\n\tattribute\030\025 \001(\003\022\032\n\022th" +
-      "erapeutic_method\030\026 \001(\t\022\017\n\007updater\030\031 \001(\t\022" +
-      "\023\n\013update_time\030\032 \001(\t\022\024\n\014service_name\030# \001" +
-      "(\t\022=\n\010services\030  \003(\0132+.apollo.external_t" +
-      "reatment_plan.ServiceInfo\022B\n\rmassage_ste" +
-      "ps\030\033 \003(\0132+.apollo.external_treatment_pla" +
-      "n.MassageStep\022:\n\tpot_steps\030\034 \003(\0132\'.apoll" +
-      "o.external_treatment_plan.PotStep\022J\n\021mox" +
-      "ibustion_steps\030\035 \003(\0132/.apollo.external_t" +
-      "reatment_plan.MoxibustionStep\022D\n\016physica" +
-      "l_steps\030\036 \003(\0132,.apollo.external_treatmen" +
-      "t_plan.PhysicalStep\022:\n\tpat_steps\030\037 \003(\0132\'" +
-      ".apollo.external_treatment_plan.PatStep\022" +
-      "D\n\021life_energy_steps\030! \003(\0132).apollo.exte" +
-      "rnal_treatment_plan.FiveSStep\022A\n\016regulat" +
-      "e_steps\030\" \003(\0132).apollo.external_treatmen" +
-      "t_plan.FiveSStep\"N\n\013ServiceInfo\022\014\n\004name\030" +
-      "\001 \001(\t\022\017\n\007details\030\002 \001(\t\022\020\n\010pictures\030\003 \001(\t" +
-      "\022\016\n\006remark\030\004 \001(\t\"\255\001\n\013MassageStep\022\017\n\007cont" +
-      "ent\030\004 \001(\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010posit" +
-      "ion\030\006 \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operati" +
-      "on_direction\030\010 \001(\t\022\020\n\010duration\030\t \001(\003\022\020\n\010" +
-      "efficacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\201\001\n\007Pot" +
-      "Step\022\017\n\007content\030\004 \001(\t\022\033\n\023acupoint_extrac" +
-      "tion\030\005 \001(\t\022\022\n\ntechniques\030\006 \003(\t\022\020\n\010durati" +
-      "on\030\007 \001(\003\022\020\n\010efficacy\030\010 \001(\t\022\020\n\010pictures\030\t" +
-      " \001(\t\"g\n\017MoxibustionStep\022\017\n\007content\030\004 \001(\t" +
-      "\022\014\n\004part\030\005 \001(\t\022\021\n\toperation\030\006 \001(\t\022\020\n\010eff" +
-      "icacy\030\007 \001(\t\022\020\n\010pictures\030\010 \001(\t\"?\n\014Physica" +
-      "lStep\022\014\n\004name\030\004 \001(\t\022\017\n\007content\030\005 \001(\t\022\020\n\010" +
-      "pictures\030\006 \001(\t\"\251\001\n\007PatStep\022\017\n\007content\030\004 " +
-      "\001(\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010position\030\006 " +
-      "\001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operation_dir" +
-      "ection\030\010 \001(\t\022\020\n\010duration\030\t \001(\003\022\020\n\010effica" +
-      "cy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\225\001\n\tFiveSStep" +
-      "\022\017\n\007content\030\004 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\nt" +
-      "echniques\030\007 \003(\t\022\033\n\023operation_direction\030\010" +
-      " \001(\t\022\020\n\010duration\030\t \001(\003\022\020\n\010efficacy\030\n \001(\t" +
-      "\022\020\n\010pictures\030\013 \001(\t\"\037\n\021DeletePlanRequest\022" +
-      "\n\n\002id\030\001 \001(\003\"\364\001\n\025ExternalTreatExecPlan\022\n\n" +
-      "\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\021\n" +
-      "\texec_info\030\004 \001(\t\022\026\n\016total_duration\030\005 \001(\003" +
-      "\022\017\n\007disease\030\006 \001(\t\022\017\n\007creator\030\007 \001(\t\022\023\n\013cr" +
-      "eate_time\030\010 \001(\t\022\021\n\tfrequency\030\t \001(\003\022\020\n\010hi" +
-      "s_code\030\n \001(\t\022,\n$external_treatment_medic" +
-      "al_advice_id\030\013 \001(\003\")\n\024GetPlanByCodeReque" +
-      "st\022\021\n\tplan_code\030\001 \001(\t\"?\n\rMechanismInfo\022\026" +
-      "\n\016mechanism_code\030\001 \001(\t\022\026\n\016mechanism_name" +
-      "\030\002 \001(\t2\256\006\n\034ExternalTreatmentPlanService\022" +
-      "\251\001\n\tGetByCode\0224.apollo.external_treatmen" +
-      "t_plan.GetPlanByCodeRequest\0325.apollo.ext" +
+      "_name\030\n \001(\t\022\021\n\tattribute\030\013 \001(\003\022\021\n\tpinyin" +
+      "_mf\030\016 \001(\t\022\016\n\006pinyin\030\017 \001(\t\"S\n\033UpdatePlanA" +
+      "llocationRequest\022\021\n\tplan_code\030\001 \001(\t\022\020\n\010d" +
+      "uration\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t\"m\n\033Create" +
+      "PlanAllocationRequest\022N\n\005items\030\001 \003(\0132?.a" +
+      "pollo.external_treatment_plan.ExternalTr" +
+      "eatmentPlanAllocation\"1\n\023ChangeStatusReq" +
+      "uest\022\n\n\002id\030\001 \001(\003\022\016\n\006status\030\002 \001(\003\"7\n\027Chan" +
+      "gePlanStatusRequest\022\014\n\004code\030\001 \001(\t\022\016\n\006sta" +
+      "tus\030\002 \001(\003\"\370\001\n\031ListPlanAllocationRequest\022" +
+      "\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\021\n\tplan" +
+      "_code\030\003 \001(\t\022\021\n\tplan_name\030\004 \001(\t\022\014\n\004type\030\005" +
+      " \001(\003\022\020\n\010operator\030\006 \001(\t\022\022\n\nstart_time\030\007 \001" +
+      "(\t\022\020\n\010end_time\030\014 \001(\t\022\016\n\006status\030\010 \001(\003\022\026\n\016" +
+      "mechanism_code\030\t \001(\t\022\026\n\016mechanism_name\030\n" +
+      " \001(\t\022\016\n\006source\030\013 \001(\003\"{\n\032ListPlanAllocati" +
+      "onResponse\022\r\n\005total\030\001 \001(\003\022N\n\005items\030\002 \003(\013" +
+      "2?.apollo.external_treatment_plan.Extern" +
+      "alTreatmentPlanAllocation\"\227\001\n\017ListPlanRe" +
+      "quest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\014" +
+      "\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\003\022\016\n\006status\030\005 \001" +
+      "(\003\022\017\n\007creator\030\006 \001(\t\022\026\n\016mechanism_code\030\007 " +
+      "\001(\t\022\016\n\006source\030\010 \001(\003\"g\n\020ListPlanResponse\022" +
+      "\r\n\005total\030\001 \001(\003\022D\n\005items\030\002 \003(\01325.apollo.e" +
+      "xternal_treatment_plan.ExternalTreatment" +
+      "Plan\"\274\010\n\025ExternalTreatmentPlan\022\014\n\004code\030\002" +
+      " \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004desc\030\004 \001(\t\022\024\n\014dise" +
+      "ase_code\030\027 \001(\t\022\017\n\007disease\030\r \001(\t\022\"\n\032diale" +
+      "ctical_classification\030\016 \001(\t\022\'\n\037dialectic" +
+      "al_classification_code\030\030 \001(\t\022\025\n\rmain_acu" +
+      "point\030\017 \001(\t\022\031\n\021matching_acupoint\030\020 \001(\t\022\020" +
+      "\n\010physique\030\021 \001(\t\022\020\n\010syndrome\030\022 \001(\t\022\026\n\016to" +
+      "tal_duration\030\006 \001(\003\022\030\n\020classic_original\030\007" +
+      " \001(\t\022\014\n\004type\030\010 \001(\003\022\017\n\007creator\030\t \001(\t\022\023\n\013c" +
+      "reate_time\030\n \001(\t\022\016\n\006status\030\013 \001(\003\022\020\n\010pict" +
+      "ures\030\014 \001(\t\022\016\n\006remark\030\023 \001(\t\022\026\n\016mechanism_" +
+      "code\030\024 \001(\t\022\021\n\tattribute\030\025 \001(\003\022\032\n\022therape" +
+      "utic_method\030\026 \001(\t\022\017\n\007updater\030\031 \001(\t\022\023\n\013up" +
+      "date_time\030\032 \001(\t\022\024\n\014service_name\030# \001(\t\022=\n" +
+      "\010services\030  \003(\0132+.apollo.external_treatm" +
+      "ent_plan.ServiceInfo\022B\n\rmassage_steps\030\033 " +
+      "\003(\0132+.apollo.external_treatment_plan.Mas" +
+      "sageStep\022:\n\tpot_steps\030\034 \003(\0132\'.apollo.ext" +
+      "ernal_treatment_plan.PotStep\022J\n\021moxibust" +
+      "ion_steps\030\035 \003(\0132/.apollo.external_treatm" +
+      "ent_plan.MoxibustionStep\022D\n\016physical_ste" +
+      "ps\030\036 \003(\0132,.apollo.external_treatment_pla" +
+      "n.PhysicalStep\022:\n\tpat_steps\030\037 \003(\0132\'.apol" +
+      "lo.external_treatment_plan.PatStep\022D\n\021li" +
+      "fe_energy_steps\030! \003(\0132).apollo.external_" +
+      "treatment_plan.FiveSStep\022A\n\016regulate_ste" +
+      "ps\030\" \003(\0132).apollo.external_treatment_pla" +
+      "n.FiveSStep\"N\n\013ServiceInfo\022\014\n\004name\030\001 \001(\t" +
+      "\022\017\n\007details\030\002 \001(\t\022\020\n\010pictures\030\003 \001(\t\022\016\n\006r" +
+      "emark\030\004 \001(\t\"\255\001\n\013MassageStep\022\017\n\007content\030\004" +
+      " \001(\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010position\030\006" +
+      " \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operation_di" +
+      "rection\030\010 \001(\t\022\020\n\010duration\030\t \001(\003\022\020\n\010effic" +
+      "acy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\201\001\n\007PotStep\022" +
+      "\017\n\007content\030\004 \001(\t\022\033\n\023acupoint_extraction\030" +
+      "\005 \001(\t\022\022\n\ntechniques\030\006 \003(\t\022\020\n\010duration\030\007 " +
+      "\001(\003\022\020\n\010efficacy\030\010 \001(\t\022\020\n\010pictures\030\t \001(\t\"" +
+      "g\n\017MoxibustionStep\022\017\n\007content\030\004 \001(\t\022\014\n\004p" +
+      "art\030\005 \001(\t\022\021\n\toperation\030\006 \001(\t\022\020\n\010efficacy" +
+      "\030\007 \001(\t\022\020\n\010pictures\030\010 \001(\t\"?\n\014PhysicalStep" +
+      "\022\014\n\004name\030\004 \001(\t\022\017\n\007content\030\005 \001(\t\022\020\n\010pictu" +
+      "res\030\006 \001(\t\"\251\001\n\007PatStep\022\017\n\007content\030\004 \001(\t\022\024" +
+      "\n\014key_acupoint\030\005 \001(\t\022\020\n\010position\030\006 \001(\t\022\022" +
+      "\n\ntechniques\030\007 \003(\t\022\033\n\023operation_directio" +
+      "n\030\010 \001(\t\022\020\n\010duration\030\t \001(\003\022\020\n\010efficacy\030\n " +
+      "\001(\t\022\020\n\010pictures\030\013 \001(\t\"\225\001\n\tFiveSStep\022\017\n\007c" +
+      "ontent\030\004 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\ntechni" +
+      "ques\030\007 \003(\t\022\033\n\023operation_direction\030\010 \001(\t\022" +
+      "\020\n\010duration\030\t \001(\003\022\020\n\010efficacy\030\n \001(\t\022\020\n\010p" +
+      "ictures\030\013 \001(\t\"\037\n\021DeletePlanRequest\022\n\n\002id" +
+      "\030\001 \001(\003\"\364\001\n\025ExternalTreatExecPlan\022\n\n\002id\030\001" +
+      " \001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\021\n\texec" +
+      "_info\030\004 \001(\t\022\026\n\016total_duration\030\005 \001(\003\022\017\n\007d" +
+      "isease\030\006 \001(\t\022\017\n\007creator\030\007 \001(\t\022\023\n\013create_" +
+      "time\030\010 \001(\t\022\021\n\tfrequency\030\t \001(\003\022\020\n\010his_cod" +
+      "e\030\n \001(\t\022,\n$external_treatment_medical_ad" +
+      "vice_id\030\013 \001(\003\")\n\024GetPlanByCodeRequest\022\021\n" +
+      "\tplan_code\030\001 \001(\t\"?\n\rMechanismInfo\022\026\n\016mec" +
+      "hanism_code\030\001 \001(\t\022\026\n\016mechanism_name\030\002 \001(" +
+      "\t2\256\006\n\034ExternalTreatmentPlanService\022\251\001\n\tG" +
+      "etByCode\0224.apollo.external_treatment_pla" +
+      "n.GetPlanByCodeRequest\0325.apollo.external" +
+      "_treatment_plan.ExternalTreatmentPlan\"/\202" +
+      "\323\344\223\002)\022\'/v1/external_treatment_plan/{plan" +
+      "_code}\022\216\001\n\004List\022/.apollo.external_treatm" +
+      "ent_plan.ListPlanRequest\0320.apollo.extern" +
+      "al_treatment_plan.ListPlanResponse\"#\202\323\344\223" +
+      "\002\035\022\033/v1/external_treatment_plan\022\216\001\n\014Chan" +
+      "geStatus\0227.apollo.external_treatment_pla" +
+      "n.ChangePlanStatusRequest\032\026.google.proto" +
+      "buf.Empty\"-\202\323\344\223\002\'\032\"/v1/external_treatmen" +
+      "t_plan/{code}:\001*\022\236\001\n\006Create\0225.apollo.ext" +
       "ernal_treatment_plan.ExternalTreatmentPl" +
-      "an\"/\202\323\344\223\002)\022\'/v1/external_treatment_plan/" +
-      "{plan_code}\022\216\001\n\004List\022/.apollo.external_t" +
-      "reatment_plan.ListPlanRequest\0320.apollo.e" +
-      "xternal_treatment_plan.ListPlanResponse\"" +
-      "#\202\323\344\223\002\035\022\033/v1/external_treatment_plan\022\216\001\n" +
-      "\014ChangeStatus\0227.apollo.external_treatmen" +
-      "t_plan.ChangePlanStatusRequest\032\026.google." +
-      "protobuf.Empty\"-\202\323\344\223\002\'\032\"/v1/external_tre" +
-      "atment_plan/{code}:\001*\022\236\001\n\006Create\0225.apoll" +
-      "o.external_treatment_plan.ExternalTreatm" +
-      "entPlan\0325.apollo.external_treatment_plan" +
-      ".ExternalTreatmentPlan\"&\202\323\344\223\002 \"\033/v1/exte" +
-      "rnal_treatment_plan:\001*\022\236\001\n\006Update\0225.apol" +
-      "lo.external_treatment_plan.ExternalTreat" +
-      "mentPlan\0325.apollo.external_treatment_pla" +
-      "n.ExternalTreatmentPlan\"&\202\323\344\223\002 \032\033/v1/ext" +
-      "ernal_treatment_plan:\001*2\265\004\n&ExternalTrea" +
-      "tmentPlanAllocationService\022\204\001\n\006Create\022;." +
-      "apollo.external_treatment_plan.CreatePla" +
-      "nAllocationRequest\032;.apollo.external_tre" +
-      "atment_plan.CreatePlanAllocationRequest\"" +
-      "\000\022\177\n\004List\0229.apollo.external_treatment_pl" +
-      "an.ListPlanAllocationRequest\032:.apollo.ex" +
-      "ternal_treatment_plan.ListPlanAllocation" +
-      "Response\"\000\022\223\001\n\014ChangeStatus\0223.apollo.ext" +
-      "ernal_treatment_plan.ChangeStatusRequest" +
-      "\032\026.google.protobuf.Empty\"6\202\323\344\223\0020\032+/v1/ex" +
-      "ternal_treatment_plan_allocation/{id}:\001*" +
-      "\022m\n\024UpdatePlanAllocation\022;.apollo.extern" +
-      "al_treatment_plan.UpdatePlanAllocationRe" +
-      "quest\032\026.google.protobuf.Empty\"\0002\335\001\n Exte" +
-      "rnalTreatmentExecPlanService\022\\\n\013AddExecP" +
-      "lan\0225.apollo.external_treatment_plan.Ext" +
-      "ernalTreatExecPlan\032\026.google.protobuf.Emp" +
-      "ty\022[\n\016RemoveExecPlan\0221.apollo.external_t" +
-      "reatment_plan.DeletePlanRequest\032\026.google" +
-      ".protobuf.EmptyB\203\001\n\036apollo.external_trea" +
-      "tment_planB\037ExternalTreatmentPlanOuterCl" +
-      "assZ@gitlab.yzygs.com/physician/idl/go/a" +
-      "pollo/external_treatment_planb\006proto3"
+      "an\0325.apollo.external_treatment_plan.Exte" +
+      "rnalTreatmentPlan\"&\202\323\344\223\002 \"\033/v1/external_" +
+      "treatment_plan:\001*\022\236\001\n\006Update\0225.apollo.ex" +
+      "ternal_treatment_plan.ExternalTreatmentP" +
+      "lan\0325.apollo.external_treatment_plan.Ext" +
+      "ernalTreatmentPlan\"&\202\323\344\223\002 \032\033/v1/external" +
+      "_treatment_plan:\001*2\265\004\n&ExternalTreatment" +
+      "PlanAllocationService\022\204\001\n\006Create\022;.apoll" +
+      "o.external_treatment_plan.CreatePlanAllo" +
+      "cationRequest\032;.apollo.external_treatmen" +
+      "t_plan.CreatePlanAllocationRequest\"\000\022\177\n\004" +
+      "List\0229.apollo.external_treatment_plan.Li" +
+      "stPlanAllocationRequest\032:.apollo.externa" +
+      "l_treatment_plan.ListPlanAllocationRespo" +
+      "nse\"\000\022\223\001\n\014ChangeStatus\0223.apollo.external" +
+      "_treatment_plan.ChangeStatusRequest\032\026.go" +
+      "ogle.protobuf.Empty\"6\202\323\344\223\0020\032+/v1/externa" +
+      "l_treatment_plan_allocation/{id}:\001*\022m\n\024U" +
+      "pdatePlanAllocation\022;.apollo.external_tr" +
+      "eatment_plan.UpdatePlanAllocationRequest" +
+      "\032\026.google.protobuf.Empty\"\0002\335\001\n ExternalT" +
+      "reatmentExecPlanService\022\\\n\013AddExecPlan\0225" +
+      ".apollo.external_treatment_plan.External" +
+      "TreatExecPlan\032\026.google.protobuf.Empty\022[\n" +
+      "\016RemoveExecPlan\0221.apollo.external_treatm" +
+      "ent_plan.DeletePlanRequest\032\026.google.prot" +
+      "obuf.EmptyB\203\001\n\036apollo.external_treatment" +
+      "_planB\037ExternalTreatmentPlanOuterClassZ@" +
+      "gitlab.yzygs.com/physician/idl/go/apollo" +
+      "/external_treatment_planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -33820,7 +34189,7 @@ public final class ExternalTreatmentPlanOuterClass {
     internal_static_apollo_external_treatment_plan_ExternalTreatmentPlanAllocation_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_plan_ExternalTreatmentPlanAllocation_descriptor,
-        new java.lang.String[] { "Id", "PlanName", "PlanCode", "Type", "Duration", "Updater", "UpdateTime", "Creator", "CreateTime", "Status", "MechanismCode", "MechanismName", "Attribute", });
+        new java.lang.String[] { "Id", "PlanName", "PlanCode", "Type", "Duration", "Updater", "UpdateTime", "Creator", "CreateTime", "Status", "MechanismCode", "MechanismName", "Attribute", "PinyinMf", "Pinyin", });
     internal_static_apollo_external_treatment_plan_UpdatePlanAllocationRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_external_treatment_plan_UpdatePlanAllocationRequest_fieldAccessorTable = new
