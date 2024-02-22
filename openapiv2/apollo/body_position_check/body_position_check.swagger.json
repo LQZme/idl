@@ -124,6 +124,55 @@
       },
       "title": "体位关联检查表"
     },
+    "body_position_checkBodyPositionCheckItem": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "position_code": {
+          "type": "string",
+          "title": "体位code"
+        },
+        "check_code": {
+          "type": "string",
+          "title": "检查code"
+        },
+        "hint": {
+          "type": "string",
+          "title": "提示语"
+        },
+        "video_url": {
+          "type": "string",
+          "title": "视频地址"
+        },
+        "img_url": {
+          "type": "string",
+          "title": "图片地址"
+        },
+        "remark": {
+          "type": "string",
+          "title": "描述"
+        },
+        "operator": {
+          "type": "string",
+          "title": "更新人"
+        },
+        "operation_time": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "position_name": {
+          "type": "string",
+          "title": "体位名称"
+        },
+        "position_img": {
+          "type": "string",
+          "title": "体位图片"
+        }
+      }
+    },
     "body_position_checkBodyPositionCheckListResponse": {
       "type": "object",
       "properties": {
@@ -131,7 +180,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/body_position_checkBodyPositionCheck"
+            "$ref": "#/definitions/body_position_checkBodyPositionCheckItem"
           }
         }
       }

@@ -4039,6 +4039,36 @@
 		"/v1/global_config_list": {
 			"get": {
 				"operationId": "MechanismConfigService_GlobalConfigList",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "项目名称",
+						"in": "query",
+						"name": "check_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "操作人",
+						"in": "query",
+						"name": "operator",
+						"required": false,
+						"type": "string"
+					}
+				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
@@ -4056,6 +4086,29 @@
 				"summary": "获取全局配置列表",
 				"tags": [
 					"MechanismConfigService"
+				]
+			}
+		},
+		"/v1/heat_source": {
+			"get": {
+				"operationId": "MammaryDictService_HeatSource",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mammary_dictHeatSourceResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "热源列表列表",
+				"tags": [
+					"MammaryDictService"
 				]
 			}
 		},
@@ -4675,6 +4728,29 @@
 				]
 			}
 		},
+		"/v1/mammary_risk": {
+			"get": {
+				"operationId": "MammaryDictService_MammaryRisk",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mammary_dictMammaryRiskResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "分险等级列表",
+				"tags": [
+					"MammaryDictService"
+				]
+			}
+		},
 		"/v1/mechanism_authorize_change/{mechanism_code}": {
 			"put": {
 				"operationId": "MechanismConfigService_MechanismAuthorizeChangeStatus",
@@ -4731,6 +4807,20 @@
 						"description": "机构code",
 						"in": "query",
 						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
 						"required": false,
 						"type": "string"
 					}
@@ -10012,11 +10102,60 @@
 			"title": "体位关联检查表",
 			"type": "object"
 		},
+		"body_position_checkBodyPositionCheckItem": {
+			"properties": {
+				"check_code": {
+					"title": "检查code",
+					"type": "string"
+				},
+				"hint": {
+					"title": "提示语",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"img_url": {
+					"title": "图片地址",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "更新人",
+					"type": "string"
+				},
+				"position_code": {
+					"title": "体位code",
+					"type": "string"
+				},
+				"position_img": {
+					"title": "体位图片",
+					"type": "string"
+				},
+				"position_name": {
+					"title": "体位名称",
+					"type": "string"
+				},
+				"remark": {
+					"title": "描述",
+					"type": "string"
+				},
+				"video_url": {
+					"title": "视频地址",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"body_position_checkBodyPositionCheckListResponse": {
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/body_position_checkBodyPositionCheck",
+						"$ref": "#/definitions/body_position_checkBodyPositionCheckItem",
 						"type": "object"
 					},
 					"type": "array"
@@ -13270,6 +13409,100 @@
 			},
 			"type": "object"
 		},
+		"mammary_dictHeatSource": {
+			"properties": {
+				"area": {
+					"title": "区域",
+					"type": "string"
+				},
+				"heat_code": {
+					"title": "区域编号",
+					"type": "string"
+				},
+				"heat_description": {
+					"title": "热描述规则",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"risk_level": {
+					"title": "风险等级",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mammary_dictHeatSourceResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/mammary_dictHeatSource",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"mammary_dictMammaryDict": {
+			"properties": {
+				"check_description": {
+					"title": "建议检查描述",
+					"type": "string"
+				},
+				"check_item": {
+					"title": "建议检查项",
+					"type": "string"
+				},
+				"gradient_description": {
+					"title": "渐变性描述",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"level_name": {
+					"title": "等级名称",
+					"type": "string"
+				},
+				"popular_content": {
+					"title": "科普内容",
+					"type": "string"
+				},
+				"risk_level": {
+					"title": "分险等级",
+					"type": "string"
+				},
+				"solution": {
+					"title": "解决方案",
+					"type": "string"
+				},
+				"symmetry_description": {
+					"title": "对称性描述",
+					"type": "string"
+				},
+				"uniform_description": {
+					"title": "均匀性描述",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mammary_dictMammaryRiskResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/mammary_dictMammaryDict",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"mechanismListMechanismResponse": {
 			"properties": {
 				"items": {
@@ -13426,6 +13659,10 @@
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -13493,6 +13730,9 @@
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"total": {
+					"type": "string"
 				}
 			},
 			"type": "object"
