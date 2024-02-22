@@ -14,6 +14,1340 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface SearchPlanRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.external_treatment_medical_advice.SearchPlanRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string search_body = 1;</code>
+     * @return The searchBody.
+     */
+    java.lang.String getSearchBody();
+    /**
+     * <code>string search_body = 1;</code>
+     * @return The bytes for searchBody.
+     */
+    com.google.protobuf.ByteString
+        getSearchBodyBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.external_treatment_medical_advice.SearchPlanRequest}
+   */
+  public static final class SearchPlanRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.external_treatment_medical_advice.SearchPlanRequest)
+      SearchPlanRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use SearchPlanRequest.newBuilder() to construct.
+    private SearchPlanRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private SearchPlanRequest() {
+      searchBody_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new SearchPlanRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.internal_static_apollo_external_treatment_medical_advice_SearchPlanRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.internal_static_apollo_external_treatment_medical_advice_SearchPlanRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest.class, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest.Builder.class);
+    }
+
+    public static final int SEARCH_BODY_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object searchBody_ = "";
+    /**
+     * <code>string search_body = 1;</code>
+     * @return The searchBody.
+     */
+    @java.lang.Override
+    public java.lang.String getSearchBody() {
+      java.lang.Object ref = searchBody_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        searchBody_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string search_body = 1;</code>
+     * @return The bytes for searchBody.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSearchBodyBytes() {
+      java.lang.Object ref = searchBody_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        searchBody_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(searchBody_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, searchBody_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(searchBody_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, searchBody_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest)) {
+        return super.equals(obj);
+      }
+      apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest other = (apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest) obj;
+
+      if (!getSearchBody()
+          .equals(other.getSearchBody())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + SEARCH_BODY_FIELD_NUMBER;
+      hash = (53 * hash) + getSearchBody().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.external_treatment_medical_advice.SearchPlanRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.external_treatment_medical_advice.SearchPlanRequest)
+        apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.internal_static_apollo_external_treatment_medical_advice_SearchPlanRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.internal_static_apollo_external_treatment_medical_advice_SearchPlanRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest.class, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest.Builder.class);
+      }
+
+      // Construct using apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        searchBody_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.internal_static_apollo_external_treatment_medical_advice_SearchPlanRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest getDefaultInstanceForType() {
+        return apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest build() {
+        apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest buildPartial() {
+        apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest result = new apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.searchBody_ = searchBody_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest) {
+          return mergeFrom((apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest other) {
+        if (other == apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest.getDefaultInstance()) return this;
+        if (!other.getSearchBody().isEmpty()) {
+          searchBody_ = other.searchBody_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                searchBody_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object searchBody_ = "";
+      /**
+       * <code>string search_body = 1;</code>
+       * @return The searchBody.
+       */
+      public java.lang.String getSearchBody() {
+        java.lang.Object ref = searchBody_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          searchBody_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string search_body = 1;</code>
+       * @return The bytes for searchBody.
+       */
+      public com.google.protobuf.ByteString
+          getSearchBodyBytes() {
+        java.lang.Object ref = searchBody_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          searchBody_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string search_body = 1;</code>
+       * @param value The searchBody to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSearchBody(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        searchBody_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string search_body = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSearchBody() {
+        searchBody_ = getDefaultInstance().getSearchBody();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string search_body = 1;</code>
+       * @param value The bytes for searchBody to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSearchBodyBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        searchBody_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.external_treatment_medical_advice.SearchPlanRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.external_treatment_medical_advice.SearchPlanRequest)
+    private static final apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest();
+    }
+
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<SearchPlanRequest>
+        PARSER = new com.google.protobuf.AbstractParser<SearchPlanRequest>() {
+      @java.lang.Override
+      public SearchPlanRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<SearchPlanRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<SearchPlanRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface SearchPlanResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.external_treatment_medical_advice.SearchPlanResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+     */
+    java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> 
+        getItemsList();
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+     */
+    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan getItems(int index);
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+     */
+    int getItemsCount();
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+     */
+    java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder> 
+        getItemsOrBuilderList();
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+     */
+    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder getItemsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code apollo.external_treatment_medical_advice.SearchPlanResponse}
+   */
+  public static final class SearchPlanResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.external_treatment_medical_advice.SearchPlanResponse)
+      SearchPlanResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use SearchPlanResponse.newBuilder() to construct.
+    private SearchPlanResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private SearchPlanResponse() {
+      items_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new SearchPlanResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.internal_static_apollo_external_treatment_medical_advice_SearchPlanResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.internal_static_apollo_external_treatment_medical_advice_SearchPlanResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse.class, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse.Builder.class);
+    }
+
+    public static final int ITEMS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> items_;
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> getItemsList() {
+      return items_;
+    }
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder> 
+        getItemsOrBuilderList() {
+      return items_;
+    }
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+     */
+    @java.lang.Override
+    public int getItemsCount() {
+      return items_.size();
+    }
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan getItems(int index) {
+      return items_.get(index);
+    }
+    /**
+     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder getItemsOrBuilder(
+        int index) {
+      return items_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < items_.size(); i++) {
+        output.writeMessage(1, items_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < items_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, items_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse)) {
+        return super.equals(obj);
+      }
+      apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse other = (apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse) obj;
+
+      if (!getItemsList()
+          .equals(other.getItemsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getItemsCount() > 0) {
+        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
+        hash = (53 * hash) + getItemsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.external_treatment_medical_advice.SearchPlanResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.external_treatment_medical_advice.SearchPlanResponse)
+        apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.internal_static_apollo_external_treatment_medical_advice_SearchPlanResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.internal_static_apollo_external_treatment_medical_advice_SearchPlanResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse.class, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse.Builder.class);
+      }
+
+      // Construct using apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+        } else {
+          items_ = null;
+          itemsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.internal_static_apollo_external_treatment_medical_advice_SearchPlanResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse getDefaultInstanceForType() {
+        return apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse build() {
+        apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse buildPartial() {
+        apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse result = new apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse result) {
+        if (itemsBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            items_ = java.util.Collections.unmodifiableList(items_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.items_ = items_;
+        } else {
+          result.items_ = itemsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse) {
+          return mergeFrom((apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse other) {
+        if (other == apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse.getDefaultInstance()) return this;
+        if (itemsBuilder_ == null) {
+          if (!other.items_.isEmpty()) {
+            if (items_.isEmpty()) {
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureItemsIsMutable();
+              items_.addAll(other.items_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.items_.isEmpty()) {
+            if (itemsBuilder_.isEmpty()) {
+              itemsBuilder_.dispose();
+              itemsBuilder_ = null;
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              itemsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getItemsFieldBuilder() : null;
+            } else {
+              itemsBuilder_.addAllMessages(other.items_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan m =
+                    input.readMessage(
+                        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.parser(),
+                        extensionRegistry);
+                if (itemsBuilder_ == null) {
+                  ensureItemsIsMutable();
+                  items_.add(m);
+                } else {
+                  itemsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> items_ =
+        java.util.Collections.emptyList();
+      private void ensureItemsIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          items_ = new java.util.ArrayList<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan>(items_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder> itemsBuilder_;
+
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+       */
+      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> getItemsList() {
+        if (itemsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(items_);
+        } else {
+          return itemsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+       */
+      public int getItemsCount() {
+        if (itemsBuilder_ == null) {
+          return items_.size();
+        } else {
+          return itemsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan getItems(int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);
+        } else {
+          return itemsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+       */
+      public Builder setItems(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.set(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+       */
+      public Builder setItems(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+       */
+      public Builder addItems(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+       */
+      public Builder addItems(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+       */
+      public Builder addItems(
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+       */
+      public Builder addItems(
+          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+       */
+      public Builder addAllItems(
+          java.lang.Iterable<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> values) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, items_);
+          onChanged();
+        } else {
+          itemsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+       */
+      public Builder clearItems() {
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          itemsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+       */
+      public Builder removeItems(int index) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.remove(index);
+          onChanged();
+        } else {
+          itemsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder getItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder getItemsOrBuilder(
+          int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);  } else {
+          return itemsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+       */
+      public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder> 
+           getItemsOrBuilderList() {
+        if (itemsBuilder_ != null) {
+          return itemsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(items_);
+        }
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder addItemsBuilder() {
+        return getItemsFieldBuilder().addBuilder(
+            apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+       */
+      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder addItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().addBuilder(
+            index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;</code>
+       */
+      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder> 
+           getItemsBuilderList() {
+        return getItemsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder> 
+          getItemsFieldBuilder() {
+        if (itemsBuilder_ == null) {
+          itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder>(
+                  items_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          items_ = null;
+        }
+        return itemsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.external_treatment_medical_advice.SearchPlanResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.external_treatment_medical_advice.SearchPlanResponse)
+    private static final apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse();
+    }
+
+    public static apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<SearchPlanResponse>
+        PARSER = new com.google.protobuf.AbstractParser<SearchPlanResponse>() {
+      @java.lang.Override
+      public SearchPlanResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<SearchPlanResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<SearchPlanResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface GetPlansRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:apollo.external_treatment_medical_advice.GetPlansRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -10593,6 +11927,16 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_external_treatment_medical_advice_SearchPlanRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_external_treatment_medical_advice_SearchPlanRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_external_treatment_medical_advice_SearchPlanResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_external_treatment_medical_advice_SearchPlanResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_external_treatment_medical_advice_GetPlansRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -10657,64 +12001,72 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       "vice\032\033google/protobuf/empty.proto\032\034googl" +
       "e/api/annotations.proto\032<apollo/external" +
       "_treatment_plan/external_treatment_plan." +
-      "proto\"J\n\017GetPlansRequest\022\014\n\004page\030\001 \001(\003\022\021" +
-      "\n\tpage_size\030\002 \001(\003\022\026\n\016mechanism_code\030\003 \001(" +
-      "\t\"g\n\020GetPlansResponse\022\r\n\005total\030\001 \001(\003\022D\n\005" +
-      "items\030\002 \003(\01325.apollo.external_treatment_" +
-      "plan.ExternalTreatmentPlan\"\240\001\n\024CreateUpd" +
-      "ateResponse\022^\n\006detail\030\001 \001(\0132N.apollo.ext" +
-      "ernal_treatment_medical_advice.ExternalT" +
-      "reatmentMedicalAdviceDetail\022\023\n\013create_ti" +
-      "me\030\002 \001(\t\022\023\n\013update_time\030\003 \001(\t\"\313\001\n$Extern" +
-      "alTreatmentMedicalAdviceDetail\022\n\n\002id\030\001 \001" +
-      "(\003\022\031\n\021medical_record_id\030\005 \001(\003\022\026\n\016medical" +
-      "_advice\030\002 \001(\t\022\r\n\005price\030\003 \001(\003\022U\n\005items\030\004 " +
-      "\003(\0132F.apollo.external_treatment_medical_" +
-      "advice.ExternalTreatmentPlanRequest\"\324\001\n\034" +
-      "ExternalTreatmentPlanRequest\022f\n\032external" +
-      "_treatment_project\030\001 \001(\0132B.apollo.extern" +
-      "al_treatment_medical_advice.ExternalTrea" +
-      "tmentProject\022L\n\tmaterials\030\002 \003(\01329.apollo" +
-      ".external_treatment_medical_advice.Proje" +
-      "ctMaterial\"\230\001\n\036ExternalTreatmentMedicalA" +
-      "dvice\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_record_id\030\002" +
-      " \001(\003\022\026\n\016medical_advice\030\003 \001(\t\022\r\n\005price\030\004 " +
-      "\001(\003\022\023\n\013create_time\030\005 \001(\t\022\023\n\013update_time\030" +
-      "\006 \001(\t\"\354\001\n\030ExternalTreatmentProject\022\n\n\002id" +
-      "\030\001 \001(\003\022,\n$external_treatment_medical_adv" +
-      "ice_id\030\002 \001(\003\022\022\n\nproject_id\030\003 \001(\t\022\014\n\004name" +
-      "\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\021\n\tfrequency\030\006 \001(\t\022" +
-      "\014\n\004days\030\007 \001(\003\022\r\n\005total\030\010 \001(\003\022#\n\033external" +
-      "_treat_exec_plan_id\030\t \001(\003\022\021\n\tplan_info\030\n" +
-      " \001(\t\"\233\001\n\017ProjectMaterial\022\n\n\002id\030\001 \001(\003\022%\n\035" +
-      "external_treatment_project_id\030\002 \001(\003\022\014\n\004c" +
-      "ode\030\010 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\016\n" +
-      "\006dosage\030\005 \001(\003\022\r\n\005total\030\006 \001(\003\022\014\n\004unit\030\007 \001" +
-      "(\t\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\003\"\'\n\nGetRe" +
-      "quest\022\031\n\021medical_record_id\030\001 \001(\0032\323\005\n%Ext" +
-      "ernalTreatmentMedicalAdviceService\022\320\001\n\014C" +
-      "reateUpdate\022N.apollo.external_treatment_" +
-      "medical_advice.ExternalTreatmentMedicalA" +
-      "dviceDetail\032>.apollo.external_treatment_" +
-      "medical_advice.CreateUpdateResponse\"0\202\323\344" +
-      "\223\002*\"%/v1/external_treatment_medical_advi" +
-      "ce:\001*\022\215\001\n\006Delete\0227.apollo.external_treat" +
-      "ment_medical_advice.DeleteRequest\032\026.goog" +
-      "le.protobuf.Empty\"2\202\323\344\223\002,**/v1/external_" +
-      "treatment_medical_advice/{id}\022\215\001\n\003Get\0224." +
-      "apollo.external_treatment_medical_advice" +
-      ".GetRequest\032N.apollo.external_treatment_" +
-      "medical_advice.ExternalTreatmentMedicalA" +
-      "dviceDetail\"\000\022\266\001\n\010GetPlans\0229.apollo.exte" +
-      "rnal_treatment_medical_advice.GetPlansRe" +
-      "quest\032:.apollo.external_treatment_medica" +
-      "l_advice.GetPlansResponse\"3\202\323\344\223\002-\022+/v1/e" +
-      "xternal_treatment_medical_advice/plansB\240" +
-      "\001\n(apollo.external_treatment_medical_adv" +
-      "iceB(ExternalTreatmentMedicalAdviceOuter" +
-      "ClassZJgitlab.yzygs.com/physician/idl/go" +
-      "/apollo/external_treatment_medical_advic" +
-      "eb\006proto3"
+      "proto\"(\n\021SearchPlanRequest\022\023\n\013search_bod" +
+      "y\030\001 \001(\t\"Z\n\022SearchPlanResponse\022D\n\005items\030\001" +
+      " \003(\01325.apollo.external_treatment_plan.Ex" +
+      "ternalTreatmentPlan\"J\n\017GetPlansRequest\022\014" +
+      "\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\026\n\016mecha" +
+      "nism_code\030\003 \001(\t\"g\n\020GetPlansResponse\022\r\n\005t" +
+      "otal\030\001 \001(\003\022D\n\005items\030\002 \003(\01325.apollo.exter" +
+      "nal_treatment_plan.ExternalTreatmentPlan" +
+      "\"\240\001\n\024CreateUpdateResponse\022^\n\006detail\030\001 \001(" +
+      "\0132N.apollo.external_treatment_medical_ad" +
+      "vice.ExternalTreatmentMedicalAdviceDetai" +
+      "l\022\023\n\013create_time\030\002 \001(\t\022\023\n\013update_time\030\003 " +
+      "\001(\t\"\313\001\n$ExternalTreatmentMedicalAdviceDe" +
+      "tail\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_record_id\030\005 " +
+      "\001(\003\022\026\n\016medical_advice\030\002 \001(\t\022\r\n\005price\030\003 \001" +
+      "(\003\022U\n\005items\030\004 \003(\0132F.apollo.external_trea" +
+      "tment_medical_advice.ExternalTreatmentPl" +
+      "anRequest\"\324\001\n\034ExternalTreatmentPlanReque" +
+      "st\022f\n\032external_treatment_project\030\001 \001(\0132B" +
+      ".apollo.external_treatment_medical_advic" +
+      "e.ExternalTreatmentProject\022L\n\tmaterials\030" +
+      "\002 \003(\01329.apollo.external_treatment_medica" +
+      "l_advice.ProjectMaterial\"\230\001\n\036ExternalTre" +
+      "atmentMedicalAdvice\022\n\n\002id\030\001 \001(\003\022\031\n\021medic" +
+      "al_record_id\030\002 \001(\003\022\026\n\016medical_advice\030\003 \001" +
+      "(\t\022\r\n\005price\030\004 \001(\003\022\023\n\013create_time\030\005 \001(\t\022\023" +
+      "\n\013update_time\030\006 \001(\t\"\354\001\n\030ExternalTreatmen" +
+      "tProject\022\n\n\002id\030\001 \001(\003\022,\n$external_treatme" +
+      "nt_medical_advice_id\030\002 \001(\003\022\022\n\nproject_id" +
+      "\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\021\n\tfr" +
+      "equency\030\006 \001(\t\022\014\n\004days\030\007 \001(\003\022\r\n\005total\030\010 \001" +
+      "(\003\022#\n\033external_treat_exec_plan_id\030\t \001(\003\022" +
+      "\021\n\tplan_info\030\n \001(\t\"\233\001\n\017ProjectMaterial\022\n" +
+      "\n\002id\030\001 \001(\003\022%\n\035external_treatment_project" +
+      "_id\030\002 \001(\003\022\014\n\004code\030\010 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n" +
+      "\004type\030\004 \001(\t\022\016\n\006dosage\030\005 \001(\003\022\r\n\005total\030\006 \001" +
+      "(\003\022\014\n\004unit\030\007 \001(\t\"\033\n\rDeleteRequest\022\n\n\002id\030" +
+      "\001 \001(\003\"\'\n\nGetRequest\022\031\n\021medical_record_id" +
+      "\030\001 \001(\0032\223\007\n%ExternalTreatmentMedicalAdvic" +
+      "eService\022\320\001\n\014CreateUpdate\022N.apollo.exter" +
+      "nal_treatment_medical_advice.ExternalTre" +
+      "atmentMedicalAdviceDetail\032>.apollo.exter" +
+      "nal_treatment_medical_advice.CreateUpdat" +
+      "eResponse\"0\202\323\344\223\002*\"%/v1/external_treatmen" +
+      "t_medical_advice:\001*\022\215\001\n\006Delete\0227.apollo." +
+      "external_treatment_medical_advice.Delete" +
+      "Request\032\026.google.protobuf.Empty\"2\202\323\344\223\002,*" +
+      "*/v1/external_treatment_medical_advice/{" +
+      "id}\022\215\001\n\003Get\0224.apollo.external_treatment_" +
+      "medical_advice.GetRequest\032N.apollo.exter" +
+      "nal_treatment_medical_advice.ExternalTre" +
+      "atmentMedicalAdviceDetail\"\000\022\266\001\n\010GetPlans" +
+      "\0229.apollo.external_treatment_medical_adv" +
+      "ice.GetPlansRequest\032:.apollo.external_tr" +
+      "eatment_medical_advice.GetPlansResponse\"" +
+      "3\202\323\344\223\002-\022+/v1/external_treatment_medical_" +
+      "advice/plans\022\275\001\n\nSearchPlan\022;.apollo.ext" +
+      "ernal_treatment_medical_advice.SearchPla" +
+      "nRequest\032<.apollo.external_treatment_med" +
+      "ical_advice.SearchPlanResponse\"4\202\323\344\223\002.\022," +
+      "/v1/external_treatment_medical_advice/se" +
+      "archB\240\001\n(apollo.external_treatment_medic" +
+      "al_adviceB(ExternalTreatmentMedicalAdvic" +
+      "eOuterClassZJgitlab.yzygs.com/physician/" +
+      "idl/go/apollo/external_treatment_medical" +
+      "_adviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10723,62 +12075,74 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
           com.google.api.AnnotationsProto.getDescriptor(),
           apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.getDescriptor(),
         });
-    internal_static_apollo_external_treatment_medical_advice_GetPlansRequest_descriptor =
+    internal_static_apollo_external_treatment_medical_advice_SearchPlanRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_apollo_external_treatment_medical_advice_SearchPlanRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_external_treatment_medical_advice_SearchPlanRequest_descriptor,
+        new java.lang.String[] { "SearchBody", });
+    internal_static_apollo_external_treatment_medical_advice_SearchPlanResponse_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_apollo_external_treatment_medical_advice_SearchPlanResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_external_treatment_medical_advice_SearchPlanResponse_descriptor,
+        new java.lang.String[] { "Items", });
+    internal_static_apollo_external_treatment_medical_advice_GetPlansRequest_descriptor =
+      getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_external_treatment_medical_advice_GetPlansRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_medical_advice_GetPlansRequest_descriptor,
         new java.lang.String[] { "Page", "PageSize", "MechanismCode", });
     internal_static_apollo_external_treatment_medical_advice_GetPlansResponse_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_external_treatment_medical_advice_GetPlansResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_medical_advice_GetPlansResponse_descriptor,
         new java.lang.String[] { "Total", "Items", });
     internal_static_apollo_external_treatment_medical_advice_CreateUpdateResponse_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_external_treatment_medical_advice_CreateUpdateResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_medical_advice_CreateUpdateResponse_descriptor,
         new java.lang.String[] { "Detail", "CreateTime", "UpdateTime", });
     internal_static_apollo_external_treatment_medical_advice_ExternalTreatmentMedicalAdviceDetail_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_external_treatment_medical_advice_ExternalTreatmentMedicalAdviceDetail_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_medical_advice_ExternalTreatmentMedicalAdviceDetail_descriptor,
         new java.lang.String[] { "Id", "MedicalRecordId", "MedicalAdvice", "Price", "Items", });
     internal_static_apollo_external_treatment_medical_advice_ExternalTreatmentPlanRequest_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_external_treatment_medical_advice_ExternalTreatmentPlanRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_medical_advice_ExternalTreatmentPlanRequest_descriptor,
         new java.lang.String[] { "ExternalTreatmentProject", "Materials", });
     internal_static_apollo_external_treatment_medical_advice_ExternalTreatmentMedicalAdvice_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_external_treatment_medical_advice_ExternalTreatmentMedicalAdvice_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_medical_advice_ExternalTreatmentMedicalAdvice_descriptor,
         new java.lang.String[] { "Id", "MedicalRecordId", "MedicalAdvice", "Price", "CreateTime", "UpdateTime", });
     internal_static_apollo_external_treatment_medical_advice_ExternalTreatmentProject_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_apollo_external_treatment_medical_advice_ExternalTreatmentProject_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_medical_advice_ExternalTreatmentProject_descriptor,
         new java.lang.String[] { "Id", "ExternalTreatmentMedicalAdviceId", "ProjectId", "Name", "Type", "Frequency", "Days", "Total", "ExternalTreatExecPlanId", "PlanInfo", });
     internal_static_apollo_external_treatment_medical_advice_ProjectMaterial_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_external_treatment_medical_advice_ProjectMaterial_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_medical_advice_ProjectMaterial_descriptor,
         new java.lang.String[] { "Id", "ExternalTreatmentProjectId", "Code", "Name", "Type", "Dosage", "Total", "Unit", });
     internal_static_apollo_external_treatment_medical_advice_DeleteRequest_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_apollo_external_treatment_medical_advice_DeleteRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_medical_advice_DeleteRequest_descriptor,
         new java.lang.String[] { "Id", });
     internal_static_apollo_external_treatment_medical_advice_GetRequest_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_apollo_external_treatment_medical_advice_GetRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_medical_advice_GetRequest_descriptor,

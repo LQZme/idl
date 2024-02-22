@@ -2324,6 +2324,36 @@
 				]
 			}
 		},
+		"/v1/external_treatment_medical_advice/search": {
+			"get": {
+				"operationId": "ExternalTreatmentMedicalAdviceService_SearchPlan",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_medical_adviceSearchPlanResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"ExternalTreatmentMedicalAdviceService"
+				]
+			}
+		},
 		"/v1/external_treatment_medical_advice/{id}": {
 			"delete": {
 				"operationId": "ExternalTreatmentMedicalAdviceService_Delete",
@@ -10820,6 +10850,18 @@
 				}
 			},
 			"title": "项目材料表",
+			"type": "object"
+		},
+		"external_treatment_medical_adviceSearchPlanResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
 			"type": "object"
 		},
 		"external_treatment_planCreatePlanAllocationRequest": {

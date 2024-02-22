@@ -95,6 +95,36 @@
         ]
       }
     },
+    "/v1/external_treatment_medical_advice/search": {
+      "get": {
+        "operationId": "ExternalTreatmentMedicalAdviceService_SearchPlan",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/external_treatment_medical_adviceSearchPlanResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "search_body",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "ExternalTreatmentMedicalAdviceService"
+        ]
+      }
+    },
     "/v1/external_treatment_medical_advice/{id}": {
       "delete": {
         "summary": "删除外治方案",
@@ -301,6 +331,18 @@
         }
       },
       "title": "项目材料表"
+    },
+    "external_treatment_medical_adviceSearchPlanResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+          }
+        }
+      }
     },
     "external_treatment_planExternalTreatmentPlan": {
       "type": "object",
