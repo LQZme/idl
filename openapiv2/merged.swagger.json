@@ -6077,6 +6077,37 @@
 				]
 			}
 		},
+		"/v1/medicinal_material/search": {
+			"get": {
+				"operationId": "MedicinalMaterialService_Search",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicinal_materialListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "搜索列表",
+				"tags": [
+					"MedicinalMaterialService"
+				]
+			}
+		},
 		"/v1/medicinal_material/{id}": {
 			"delete": {
 				"operationId": "MedicinalMaterialService_Delete",
