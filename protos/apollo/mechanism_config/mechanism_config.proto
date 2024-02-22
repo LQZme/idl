@@ -185,5 +185,5 @@ message MechanismConfigListResponse {
 
 message RelevanceReportRequest {
   int64 id = 1; // 配置id
-  string report_ids = 2; //关联报告
+  repeated string report_ids = 2; //关联报告
 }
