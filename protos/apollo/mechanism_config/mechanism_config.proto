@@ -128,6 +128,8 @@ message ConfigItems {
   string  config_type  = 2; //配置类型 'switch','select','text'
   string  config_name = 3; //配置名称
   string  config_value = 4; // 配置值
+  string  report_ids = 5; //关联报告 = 4;
+  string  report_names = 6; //关联报告名称 = 4;
 }
 
 message AuthorizeMechanismRequest {
