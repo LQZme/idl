@@ -322,8 +322,6 @@ func (m *GlobalMechanismConfigResponse) validate(all bool) error {
 
 	}
 
-	// no validation rules for Total
-
 	if len(errors) > 0 {
 		return GlobalMechanismConfigResponseMultiError(errors)
 	}
@@ -1053,10 +1051,6 @@ func (m *MechanismAuthorizeListRequest) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
-	// no validation rules for Page
-
-	// no validation rules for PageSize
-
 	if len(errors) > 0 {
 		return MechanismAuthorizeListRequestMultiError(errors)
 	}
@@ -1418,8 +1412,6 @@ func (m *MechanismAuthorizeListResponse) validate(all bool) error {
 		}
 
 	}
-
-	// no validation rules for Total
 
 	if len(errors) > 0 {
 		return MechanismAuthorizeListResponseMultiError(errors)
@@ -1980,10 +1972,6 @@ func (m *GlobalConfigListRequest) validate(all bool) error {
 	}
 
 	var errors []error
-
-	// no validation rules for Page
-
-	// no validation rules for PageSize
 
 	// no validation rules for CheckName
 

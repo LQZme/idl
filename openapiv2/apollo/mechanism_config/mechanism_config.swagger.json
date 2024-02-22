@@ -70,20 +70,6 @@
         },
         "parameters": [
           {
-            "name": "page",
-            "in": "query",
-            "required": false,
-            "type": "string",
-            "format": "int64"
-          },
-          {
-            "name": "page_size",
-            "in": "query",
-            "required": false,
-            "type": "string",
-            "format": "int64"
-          },
-          {
             "name": "check_name",
             "description": "项目名称",
             "in": "query",
@@ -176,20 +162,6 @@
             "in": "query",
             "required": false,
             "type": "string"
-          },
-          {
-            "name": "page",
-            "in": "query",
-            "required": false,
-            "type": "string",
-            "format": "int64"
-          },
-          {
-            "name": "page_size",
-            "in": "query",
-            "required": false,
-            "type": "string",
-            "format": "int64"
           }
         ],
         "tags": [
@@ -472,10 +444,6 @@
             "type": "object",
             "$ref": "#/definitions/mechanism_configGlobalMechanismConfigResponseNested"
           }
-        },
-        "total": {
-          "type": "string",
-          "format": "int64"
         }
       }
     },
@@ -543,10 +511,6 @@
             "type": "object",
             "$ref": "#/definitions/mechanism_configMechanismAuthorizeItems"
           }
-        },
-        "total": {
-          "type": "string",
-          "format": "int64"
         }
       }
     },

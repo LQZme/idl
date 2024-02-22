@@ -4041,20 +4041,6 @@
 				"operationId": "MechanismConfigService_GlobalConfigList",
 				"parameters": [
 					{
-						"format": "int64",
-						"in": "query",
-						"name": "page",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "page_size",
-						"required": false,
-						"type": "string"
-					},
-					{
 						"description": "项目名称",
 						"in": "query",
 						"name": "check_name",
@@ -4807,20 +4793,6 @@
 						"description": "机构code",
 						"in": "query",
 						"name": "mechanism_code",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "page",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "page_size",
 						"required": false,
 						"type": "string"
 					}
@@ -13659,10 +13631,6 @@
 						"type": "object"
 					},
 					"type": "array"
-				},
-				"total": {
-					"format": "int64",
-					"type": "string"
 				}
 			},
 			"type": "object"
@@ -13730,10 +13698,6 @@
 						"type": "object"
 					},
 					"type": "array"
-				},
-				"total": {
-					"format": "int64",
-					"type": "string"
 				}
 			},
 			"type": "object"
