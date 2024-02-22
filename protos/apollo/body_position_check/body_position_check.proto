@@ -42,10 +42,24 @@ message BodyPositionCheckListRequest {
 }
 
 message BodyPositionCheckListResponse {
-  repeated BodyPositionCheck items = 1;
+  repeated BodyPositionCheckItem items = 1;
 }
 
 message BodyPositionCheckSaveRequest{
   repeated BodyPositionCheck items = 1;
   string  check_code = 2;  //检查code
+}
+
+message BodyPositionCheckItem {
+  int64   id = 1;
+  string  position_code = 2;  //体位code
+  string  check_code = 3;  //检查code
+  string  hint = 4;   //提示语
+  string  video_url = 5;   //视频地址
+  string  img_url = 6;   //图片地址
+  string  remark = 7;   //描述
+  string  operator = 8; //更新人
+  string  operation_time = 9; //更新时间
+  string  position_name = 10; //体位名称
+  string  position_img = 11; //体位图片
 }

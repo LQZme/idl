@@ -25,7 +25,7 @@ service MechanismConfigService {
     };
   };
   // 获取全局配置列表
-  rpc GlobalConfigList(google.protobuf.Empty) returns(GlobalMechanismConfigResponse) {
+  rpc GlobalConfigList(GlobalConfigListRequest) returns(GlobalMechanismConfigResponse) {
     option (google.api.http) = {
       get: "/v1/global_config_list"
     };
@@ -97,6 +97,7 @@ message GlobalMechanismConfigResponse {
     repeated ConfigItems config_items = 3; //配置列表
   }
   repeated Nested items = 1;
+  int64 total = 2;
 }
 
 message GetMechanismConfigRequest {
@@ -143,6 +144,8 @@ message AuthorizeMechanismRequest {
 
 message MechanismAuthorizeListRequest {
   string mechanism_code = 1; // 机构code
+  int64 page = 2;
+  int64 page_size = 3;
 }
 
 message MechanismAuthorizeChangeStatusRequest {
@@ -162,6 +165,7 @@ message MechanismAuthorizeItems {
 
 message MechanismAuthorizeListResponse {
   repeated MechanismAuthorizeItems items = 1;
+  string  total = 2;
 }
 
 message MechanismAuthorizeCheckDictStatusRequest {
@@ -186,4 +190,11 @@ message MechanismConfigListResponse {
 message RelevanceReportRequest {
   int64 id = 1; // 配置id
   repeated string report_ids = 2; //关联报告
+}
+
+message GlobalConfigListRequest {
+  int64 page = 1;
+  int64 page_size = 2;
+  string check_name = 3;  //项目名称
+  string operator = 4; //操作人
 }

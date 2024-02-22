@@ -1,0 +1,56 @@
+syntax = "proto3";
+
+package apollo.mammary_dict;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/mammary_dict";
+option java_package = "apollo.mammary_dict";
+option java_outer_classname = "MammaryDictClass";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+
+service MammaryDictService {
+  // 分险等级列表
+  rpc MammaryRisk(google.protobuf.Empty) returns(MammaryRiskResponse) {
+    option (google.api.http) = {
+      get: "/v1/mammary_risk"
+    };
+  };
+  // 热源列表列表
+  rpc HeatSource(google.protobuf.Empty) returns(HeatSourceResponse) {
+    option (google.api.http) = {
+      get: "/v1/heat_source"
+    };
+  };
+}
+
+
+message MammaryRiskResponse {
+  repeated MammaryDict items = 1;
+}
+
+message MammaryDict {
+  int64   id = 1;
+  string  risk_level = 2;       //分险等级
+  string  level_name = 3;       //等级名称
+  string  symmetry_description = 4;       //对称性描述
+  string  uniform_description = 5;       //均匀性描述
+  string  gradient_description = 6;       //渐变性描述
+  string  check_item = 7;       //建议检查项
+  string  check_description = 8;       //建议检查描述
+  string  solution = 9;       //解决方案
+  string  popular_content = 10;       //科普内容
+}
+
+message HeatSourceResponse {
+  repeated HeatSource items = 1;
+}
+
+message HeatSource {
+  int64   id = 1;
+  string  heat_code = 2;       //区域编号
+  string  area = 3;       //区域
+  string  risk_level = 4;       //风险等级
+  string  heat_description = 5;       //热描述规则
+}
+
+
