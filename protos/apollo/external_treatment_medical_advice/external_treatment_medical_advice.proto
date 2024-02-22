@@ -32,7 +32,22 @@ service ExternalTreatmentMedicalAdviceService {
       get: "/v1/external_treatment_medical_advice/plans"
     };
   };
+
+  rpc SearchPlan(SearchPlanRequest) returns (SearchPlanResponse) {
+    option (google.api.http) = {
+      get: "/v1/external_treatment_medical_advice/search"
+    };
+  };
 }
+
+message SearchPlanRequest {
+  string search_body = 1;
+}
+
+message SearchPlanResponse {
+  repeated apollo.external_treatment_plan.ExternalTreatmentPlan items = 1;
+}
+
 
 message GetPlansRequest {
   int64 page = 1;
