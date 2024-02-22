@@ -16657,16 +16657,10 @@ public final class MechanismConfigClass {
         int index);
 
     /**
-     * <code>string total = 2;</code>
+     * <code>int64 total = 2;</code>
      * @return The total.
      */
-    java.lang.String getTotal();
-    /**
-     * <code>string total = 2;</code>
-     * @return The bytes for total.
-     */
-    com.google.protobuf.ByteString
-        getTotalBytes();
+    long getTotal();
   }
   /**
    * Protobuf type {@code apollo.mechanism_config.MechanismAuthorizeListResponse}
@@ -16682,7 +16676,6 @@ public final class MechanismConfigClass {
     }
     private MechanismAuthorizeListResponse() {
       items_ = java.util.Collections.emptyList();
-      total_ = "";
     }
 
     @java.lang.Override
@@ -16747,42 +16740,14 @@ public final class MechanismConfigClass {
     }
 
     public static final int TOTAL_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object total_ = "";
+    private long total_ = 0L;
     /**
-     * <code>string total = 2;</code>
+     * <code>int64 total = 2;</code>
      * @return The total.
      */
     @java.lang.Override
-    public java.lang.String getTotal() {
-      java.lang.Object ref = total_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        total_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string total = 2;</code>
-     * @return The bytes for total.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getTotalBytes() {
-      java.lang.Object ref = total_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        total_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getTotal() {
+      return total_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -16802,8 +16767,8 @@ public final class MechanismConfigClass {
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(1, items_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(total_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, total_);
+      if (total_ != 0L) {
+        output.writeInt64(2, total_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -16818,8 +16783,9 @@ public final class MechanismConfigClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, items_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(total_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, total_);
+      if (total_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, total_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -16838,8 +16804,8 @@ public final class MechanismConfigClass {
 
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
-      if (!getTotal()
-          .equals(other.getTotal())) return false;
+      if (getTotal()
+          != other.getTotal()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -16856,7 +16822,8 @@ public final class MechanismConfigClass {
         hash = (53 * hash) + getItemsList().hashCode();
       }
       hash = (37 * hash) + TOTAL_FIELD_NUMBER;
-      hash = (53 * hash) + getTotal().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getTotal());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -16995,7 +16962,7 @@ public final class MechanismConfigClass {
           itemsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
-        total_ = "";
+        total_ = 0L;
         return this;
       }
 
@@ -17117,10 +17084,8 @@ public final class MechanismConfigClass {
             }
           }
         }
-        if (!other.getTotal().isEmpty()) {
-          total_ = other.total_;
-          bitField0_ |= 0x00000002;
-          onChanged();
+        if (other.getTotal() != 0L) {
+          setTotal(other.getTotal());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -17161,11 +17126,11 @@ public final class MechanismConfigClass {
                 }
                 break;
               } // case 10
-              case 18: {
-                total_ = input.readStringRequireUtf8();
+              case 16: {
+                total_ = input.readInt64();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -17423,74 +17388,34 @@ public final class MechanismConfigClass {
         return itemsBuilder_;
       }
 
-      private java.lang.Object total_ = "";
+      private long total_ ;
       /**
-       * <code>string total = 2;</code>
+       * <code>int64 total = 2;</code>
        * @return The total.
        */
-      public java.lang.String getTotal() {
-        java.lang.Object ref = total_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          total_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getTotal() {
+        return total_;
       }
       /**
-       * <code>string total = 2;</code>
-       * @return The bytes for total.
-       */
-      public com.google.protobuf.ByteString
-          getTotalBytes() {
-        java.lang.Object ref = total_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          total_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string total = 2;</code>
+       * <code>int64 total = 2;</code>
        * @param value The total to set.
        * @return This builder for chaining.
        */
-      public Builder setTotal(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setTotal(long value) {
+
         total_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string total = 2;</code>
+       * <code>int64 total = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearTotal() {
-        total_ = getDefaultInstance().getTotal();
         bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string total = 2;</code>
-       * @param value The bytes for total to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTotalBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        total_ = value;
-        bitField0_ |= 0x00000002;
+        total_ = 0L;
         onChanged();
         return this;
       }
@@ -22922,7 +22847,7 @@ public final class MechanismConfigClass {
       "eration_time\030\007 \001(\t\"p\n\036MechanismAuthorize" +
       "ListResponse\022?\n\005items\030\001 \003(\01320.apollo.mec" +
       "hanism_config.MechanismAuthorizeItems\022\r\n" +
-      "\005total\030\002 \001(\t\"R\n(MechanismAuthorizeCheckD" +
+      "\005total\030\002 \001(\003\"R\n(MechanismAuthorizeCheckD" +
       "ictStatusRequest\022\026\n\016mechanism_code\030\001 \001(\t" +
       "\022\016\n\006status\030\002 \001(\003\"4\n\032MechanismConfigListR" +
       "equest\022\026\n\016mechanism_code\030\001 \001(\t\"\355\001\n\033Mecha" +

@@ -13732,6 +13732,7 @@
 					"type": "array"
 				},
 				"total": {
+					"format": "int64",
 					"type": "string"
 				}
 			},
