@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+package zeus.image_check;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/image_check";
+option java_package = "zeus.image_check";
+option java_outer_classname = "ImageCheckOuterClass";
+import "google/api/annotations.proto";
+
+service ImageCheckService {
+  rpc Retry(RetryRequest) returns(RetryResponse) {
+    option (google.api.http) = {
+      post: "/v1/image_check/retry"
+      body: "*"
+    };
+  };
+}
+
+message RetryRequest {
+  string check_id = 1; // 检查id
+}
+
+message RetryResponse {
+  string result = 2;
+}
