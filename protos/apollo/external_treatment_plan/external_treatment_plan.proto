@@ -85,6 +85,8 @@ message ExternalTreatmentPlanAllocation {
   string mechanism_code = 9; // 机构code
   string mechanism_name = 10; // 机构名称
   int64 attribute = 11; // 项目属性， 1官方 2机构自定义
+  string pinyin_mf = 14; //拼音声目
+  string pinyin = 15; //拼音全拼
 }
 
 message UpdatePlanAllocationRequest {
