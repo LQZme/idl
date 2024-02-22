@@ -1871,8 +1871,6 @@ func (m *RelevanceReportRequest) validate(all bool) error {
 
 	// no validation rules for Id
 
-	// no validation rules for ReportIds
-
 	if len(errors) > 0 {
 		return RelevanceReportRequestMultiError(errors)
 	}

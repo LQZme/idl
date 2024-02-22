@@ -150,6 +150,122 @@ var _ interface {
 	ErrorName() string
 } = CheckDictValidationError{}
 
+// Validate checks the field values on CheckDictInfoResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CheckDictInfoResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CheckDictInfoResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CheckDictInfoResponseMultiError, or nil if none found.
+func (m *CheckDictInfoResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CheckDictInfoResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for CheckCode
+
+	// no validation rules for Enable
+
+	// no validation rules for CheckName
+
+	// no validation rules for Remark
+
+	// no validation rules for Operator
+
+	// no validation rules for OperationTime
+
+	if len(errors) > 0 {
+		return CheckDictInfoResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// CheckDictInfoResponseMultiError is an error wrapping multiple validation
+// errors returned by CheckDictInfoResponse.ValidateAll() if the designated
+// constraints aren't met.
+type CheckDictInfoResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CheckDictInfoResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CheckDictInfoResponseMultiError) AllErrors() []error { return m }
+
+// CheckDictInfoResponseValidationError is the validation error returned by
+// CheckDictInfoResponse.Validate if the designated constraints aren't met.
+type CheckDictInfoResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CheckDictInfoResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CheckDictInfoResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CheckDictInfoResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CheckDictInfoResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CheckDictInfoResponseValidationError) ErrorName() string {
+	return "CheckDictInfoResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CheckDictInfoResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckDictInfoResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckDictInfoResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckDictInfoResponseValidationError{}
+
 // Validate checks the field values on CheckDictCreateRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -179,8 +295,6 @@ func (m *CheckDictCreateRequest) validate(all bool) error {
 	// no validation rules for Remark
 
 	// no validation rules for Operator
-
-	// no validation rules for SurveyCodes
 
 	if len(errors) > 0 {
 		return CheckDictCreateRequestMultiError(errors)
@@ -291,8 +405,6 @@ func (m *CheckDictUpdateRequest) validate(all bool) error {
 	// no validation rules for Remark
 
 	// no validation rules for Operator
-
-	// no validation rules for SurveyCodes
 
 	if len(errors) > 0 {
 		return CheckDictUpdateRequestMultiError(errors)
@@ -831,3 +943,107 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = DeleteRequestValidationError{}
+
+// Validate checks the field values on CheckDictInfoRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CheckDictInfoRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CheckDictInfoRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CheckDictInfoRequestMultiError, or nil if none found.
+func (m *CheckDictInfoRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CheckDictInfoRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for CheckCode
+
+	if len(errors) > 0 {
+		return CheckDictInfoRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CheckDictInfoRequestMultiError is an error wrapping multiple validation
+// errors returned by CheckDictInfoRequest.ValidateAll() if the designated
+// constraints aren't met.
+type CheckDictInfoRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CheckDictInfoRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CheckDictInfoRequestMultiError) AllErrors() []error { return m }
+
+// CheckDictInfoRequestValidationError is the validation error returned by
+// CheckDictInfoRequest.Validate if the designated constraints aren't met.
+type CheckDictInfoRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CheckDictInfoRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CheckDictInfoRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CheckDictInfoRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CheckDictInfoRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CheckDictInfoRequestValidationError) ErrorName() string {
+	return "CheckDictInfoRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CheckDictInfoRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckDictInfoRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckDictInfoRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckDictInfoRequestValidationError{}

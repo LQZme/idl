@@ -544,7 +544,10 @@
           "title": "配置id"
         },
         "report_ids": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
           "title": "关联报告"
         }
       }
