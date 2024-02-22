@@ -97,7 +97,6 @@ message GlobalMechanismConfigResponse {
     repeated ConfigItems config_items = 3; //配置列表
   }
   repeated Nested items = 1;
-  int64 total = 2;
 }
 
 message GetMechanismConfigRequest {
@@ -144,8 +143,6 @@ message AuthorizeMechanismRequest {
 
 message MechanismAuthorizeListRequest {
   string mechanism_code = 1; // 机构code
-  int64 page = 2;
-  int64 page_size = 3;
 }
 
 message MechanismAuthorizeChangeStatusRequest {
@@ -165,7 +162,6 @@ message MechanismAuthorizeItems {
 
 message MechanismAuthorizeListResponse {
   repeated MechanismAuthorizeItems items = 1;
-  int64  total = 2;
 }
 
 message MechanismAuthorizeCheckDictStatusRequest {
@@ -193,8 +189,6 @@ message RelevanceReportRequest {
 }
 
 message GlobalConfigListRequest {
-  int64 page = 1;
-  int64 page_size = 2;
   string check_name = 3;  //项目名称
   string operator = 4; //操作人
 }
