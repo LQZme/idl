@@ -21,6 +21,13 @@ service MammaryDictService {
       get: "/v1/heat_source"
     };
   };
+
+  // 血管列表
+  rpc ArterySource(google.protobuf.Empty) returns(ArterySourceResponse) {
+    option (google.api.http) = {
+      get: "/v1/artery_source"
+    };
+  };
 }
 
 
@@ -31,6 +38,7 @@ message MammaryRiskResponse {
 message MammaryDict {
   int64   id = 1;
   string  risk_level = 2;       //分险等级
+  string  risk_level_number = 11;       //分险等级num
   string  level_name = 3;       //等级名称
   string  symmetry_description = 4;       //对称性描述
   string  uniform_description = 5;       //均匀性描述
@@ -52,5 +60,17 @@ message HeatSource {
   string  risk_level = 4;       //风险等级
   string  heat_description = 5;       //热描述规则
 }
+
+message ArterySourceResponse {
+  repeated ArterySource items = 1;
+}
+
+message ArterySource {
+  int64   id = 1;
+  string  risk_level = 2;       //分险等级
+  string  artery_description = 3;       //血管描述
+
+}
+
 
 
