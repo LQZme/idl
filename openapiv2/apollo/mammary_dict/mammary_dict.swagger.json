@@ -16,6 +16,29 @@
     "application/json"
   ],
   "paths": {
+    "/v1/artery_source": {
+      "get": {
+        "summary": "血管列表",
+        "operationId": "MammaryDictService_ArterySource",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mammary_dictArterySourceResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "MammaryDictService"
+        ]
+      }
+    },
     "/v1/heat_source": {
       "get": {
         "summary": "热源列表列表",
@@ -64,6 +87,35 @@
     }
   },
   "definitions": {
+    "mammary_dictArterySource": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "risk_level": {
+          "type": "string",
+          "title": "分险等级"
+        },
+        "artery_description": {
+          "type": "string",
+          "title": "血管描述"
+        }
+      }
+    },
+    "mammary_dictArterySourceResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mammary_dictArterySource"
+          }
+        }
+      }
+    },
     "mammary_dictHeatSource": {
       "type": "object",
       "properties": {
@@ -111,6 +163,10 @@
         "risk_level": {
           "type": "string",
           "title": "分险等级"
+        },
+        "risk_level_number": {
+          "type": "string",
+          "title": "分险等级num"
         },
         "level_name": {
           "type": "string",

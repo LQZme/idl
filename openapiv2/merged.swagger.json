@@ -1121,6 +1121,29 @@
 				]
 			}
 		},
+		"/v1/artery_source": {
+			"get": {
+				"operationId": "MammaryDictService_ArterySource",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mammary_dictArterySourceResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "血管列表",
+				"tags": [
+					"MammaryDictService"
+				]
+			}
+		},
 		"/v1/assistant/question": {
 			"post": {
 				"operationId": "QiboAssistantService_Question",
@@ -13381,6 +13404,35 @@
 			},
 			"type": "object"
 		},
+		"mammary_dictArterySource": {
+			"properties": {
+				"artery_description": {
+					"title": "血管描述",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"risk_level": {
+					"title": "分险等级",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mammary_dictArterySourceResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/mammary_dictArterySource",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"mammary_dictHeatSource": {
 			"properties": {
 				"area": {
@@ -13446,6 +13498,10 @@
 				},
 				"risk_level": {
 					"title": "分险等级",
+					"type": "string"
+				},
+				"risk_level_number": {
+					"title": "分险等级num",
 					"type": "string"
 				},
 				"solution": {

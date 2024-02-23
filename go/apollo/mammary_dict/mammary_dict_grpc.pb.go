@@ -27,6 +27,8 @@ type MammaryDictServiceClient interface {
 	MammaryRisk(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*MammaryRiskResponse, error)
 	// 热源列表列表
 	HeatSource(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*HeatSourceResponse, error)
+	// 血管列表
+	ArterySource(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ArterySourceResponse, error)
 }
 
 type mammaryDictServiceClient struct {
@@ -55,6 +57,15 @@ func (c *mammaryDictServiceClient) HeatSource(ctx context.Context, in *emptypb.E
 	return out, nil
 }
 
+func (c *mammaryDictServiceClient) ArterySource(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ArterySourceResponse, error) {
+	out := new(ArterySourceResponse)
+	err := c.cc.Invoke(ctx, "/apollo.mammary_dict.MammaryDictService/ArterySource", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MammaryDictServiceServer is the server API for MammaryDictService service.
 // All implementations must embed UnimplementedMammaryDictServiceServer
 // for forward compatibility
@@ -63,6 +74,8 @@ type MammaryDictServiceServer interface {
 	MammaryRisk(context.Context, *emptypb.Empty) (*MammaryRiskResponse, error)
 	// 热源列表列表
 	HeatSource(context.Context, *emptypb.Empty) (*HeatSourceResponse, error)
+	// 血管列表
+	ArterySource(context.Context, *emptypb.Empty) (*ArterySourceResponse, error)
 	mustEmbedUnimplementedMammaryDictServiceServer()
 }
 
@@ -75,6 +88,9 @@ func (UnimplementedMammaryDictServiceServer) MammaryRisk(context.Context, *empty
 }
 func (UnimplementedMammaryDictServiceServer) HeatSource(context.Context, *emptypb.Empty) (*HeatSourceResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method HeatSource not implemented")
+}
+func (UnimplementedMammaryDictServiceServer) ArterySource(context.Context, *emptypb.Empty) (*ArterySourceResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ArterySource not implemented")
 }
 func (UnimplementedMammaryDictServiceServer) mustEmbedUnimplementedMammaryDictServiceServer() {}
 
@@ -125,6 +141,24 @@ func _MammaryDictService_HeatSource_Handler(srv interface{}, ctx context.Context
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MammaryDictService_ArterySource_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(emptypb.Empty)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MammaryDictServiceServer).ArterySource(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.mammary_dict.MammaryDictService/ArterySource",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MammaryDictServiceServer).ArterySource(ctx, req.(*emptypb.Empty))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MammaryDictService_ServiceDesc is the grpc.ServiceDesc for MammaryDictService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -139,6 +173,10 @@ var MammaryDictService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "HeatSource",
 			Handler:    _MammaryDictService_HeatSource_Handler,
+		},
+		{
+			MethodName: "ArterySource",
+			Handler:    _MammaryDictService_ArterySource_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

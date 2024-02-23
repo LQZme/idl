@@ -77,6 +77,37 @@ public final class MammaryDictServiceGrpc {
     return getHeatSourceMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      apollo.mammary_dict.MammaryDictClass.ArterySourceResponse> getArterySourceMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ArterySource",
+      requestType = com.google.protobuf.Empty.class,
+      responseType = apollo.mammary_dict.MammaryDictClass.ArterySourceResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      apollo.mammary_dict.MammaryDictClass.ArterySourceResponse> getArterySourceMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, apollo.mammary_dict.MammaryDictClass.ArterySourceResponse> getArterySourceMethod;
+    if ((getArterySourceMethod = MammaryDictServiceGrpc.getArterySourceMethod) == null) {
+      synchronized (MammaryDictServiceGrpc.class) {
+        if ((getArterySourceMethod = MammaryDictServiceGrpc.getArterySourceMethod) == null) {
+          MammaryDictServiceGrpc.getArterySourceMethod = getArterySourceMethod =
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, apollo.mammary_dict.MammaryDictClass.ArterySourceResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ArterySource"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.mammary_dict.MammaryDictClass.ArterySourceResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MammaryDictServiceMethodDescriptorSupplier("ArterySource"))
+              .build();
+        }
+      }
+    }
+    return getArterySourceMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -145,6 +176,16 @@ public final class MammaryDictServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getHeatSourceMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 血管列表
+     * </pre>
+     */
+    public void arterySource(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<apollo.mammary_dict.MammaryDictClass.ArterySourceResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getArterySourceMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -161,6 +202,13 @@ public final class MammaryDictServiceGrpc {
                 com.google.protobuf.Empty,
                 apollo.mammary_dict.MammaryDictClass.HeatSourceResponse>(
                   this, METHODID_HEAT_SOURCE)))
+          .addMethod(
+            getArterySourceMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                com.google.protobuf.Empty,
+                apollo.mammary_dict.MammaryDictClass.ArterySourceResponse>(
+                  this, METHODID_ARTERY_SOURCE)))
           .build();
     }
   }
@@ -200,6 +248,17 @@ public final class MammaryDictServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getHeatSourceMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 血管列表
+     * </pre>
+     */
+    public void arterySource(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<apollo.mammary_dict.MammaryDictClass.ArterySourceResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getArterySourceMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -234,6 +293,16 @@ public final class MammaryDictServiceGrpc {
     public apollo.mammary_dict.MammaryDictClass.HeatSourceResponse heatSource(com.google.protobuf.Empty request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getHeatSourceMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 血管列表
+     * </pre>
+     */
+    public apollo.mammary_dict.MammaryDictClass.ArterySourceResponse arterySource(com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getArterySourceMethod(), getCallOptions(), request);
     }
   }
 
@@ -272,10 +341,22 @@ public final class MammaryDictServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getHeatSourceMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 血管列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.mammary_dict.MammaryDictClass.ArterySourceResponse> arterySource(
+        com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getArterySourceMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_MAMMARY_RISK = 0;
   private static final int METHODID_HEAT_SOURCE = 1;
+  private static final int METHODID_ARTERY_SOURCE = 2;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -301,6 +382,10 @@ public final class MammaryDictServiceGrpc {
         case METHODID_HEAT_SOURCE:
           serviceImpl.heatSource((com.google.protobuf.Empty) request,
               (io.grpc.stub.StreamObserver<apollo.mammary_dict.MammaryDictClass.HeatSourceResponse>) responseObserver);
+          break;
+        case METHODID_ARTERY_SOURCE:
+          serviceImpl.arterySource((com.google.protobuf.Empty) request,
+              (io.grpc.stub.StreamObserver<apollo.mammary_dict.MammaryDictClass.ArterySourceResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -365,6 +450,7 @@ public final class MammaryDictServiceGrpc {
               .setSchemaDescriptor(new MammaryDictServiceFileDescriptorSupplier())
               .addMethod(getMammaryRiskMethod())
               .addMethod(getHeatSourceMethod())
+              .addMethod(getArterySourceMethod())
               .build();
         }
       }
