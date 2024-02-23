@@ -831,20 +831,10 @@ public final class MammaryDictClass {
      *分险等级num
      * </pre>
      *
-     * <code>string risk_level_number = 11;</code>
+     * <code>int64 risk_level_number = 11;</code>
      * @return The riskLevelNumber.
      */
-    java.lang.String getRiskLevelNumber();
-    /**
-     * <pre>
-     *分险等级num
-     * </pre>
-     *
-     * <code>string risk_level_number = 11;</code>
-     * @return The bytes for riskLevelNumber.
-     */
-    com.google.protobuf.ByteString
-        getRiskLevelNumberBytes();
+    long getRiskLevelNumber();
 
     /**
      * <pre>
@@ -1020,7 +1010,6 @@ public final class MammaryDictClass {
     }
     private MammaryDict() {
       riskLevel_ = "";
-      riskLevelNumber_ = "";
       levelName_ = "";
       symmetryDescription_ = "";
       uniformDescription_ = "";
@@ -1110,50 +1099,18 @@ public final class MammaryDictClass {
     }
 
     public static final int RISK_LEVEL_NUMBER_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object riskLevelNumber_ = "";
+    private long riskLevelNumber_ = 0L;
     /**
      * <pre>
      *分险等级num
      * </pre>
      *
-     * <code>string risk_level_number = 11;</code>
+     * <code>int64 risk_level_number = 11;</code>
      * @return The riskLevelNumber.
      */
     @java.lang.Override
-    public java.lang.String getRiskLevelNumber() {
-      java.lang.Object ref = riskLevelNumber_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        riskLevelNumber_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *分险等级num
-     * </pre>
-     *
-     * <code>string risk_level_number = 11;</code>
-     * @return The bytes for riskLevelNumber.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getRiskLevelNumberBytes() {
-      java.lang.Object ref = riskLevelNumber_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        riskLevelNumber_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getRiskLevelNumber() {
+      return riskLevelNumber_;
     }
 
     public static final int LEVEL_NAME_FIELD_NUMBER = 3;
@@ -1576,8 +1533,8 @@ public final class MammaryDictClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(popularContent_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, popularContent_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(riskLevelNumber_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, riskLevelNumber_);
+      if (riskLevelNumber_ != 0L) {
+        output.writeInt64(11, riskLevelNumber_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1619,8 +1576,9 @@ public final class MammaryDictClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(popularContent_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, popularContent_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(riskLevelNumber_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, riskLevelNumber_);
+      if (riskLevelNumber_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(11, riskLevelNumber_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1641,8 +1599,8 @@ public final class MammaryDictClass {
           != other.getId()) return false;
       if (!getRiskLevel()
           .equals(other.getRiskLevel())) return false;
-      if (!getRiskLevelNumber()
-          .equals(other.getRiskLevelNumber())) return false;
+      if (getRiskLevelNumber()
+          != other.getRiskLevelNumber()) return false;
       if (!getLevelName()
           .equals(other.getLevelName())) return false;
       if (!getSymmetryDescription()
@@ -1676,7 +1634,8 @@ public final class MammaryDictClass {
       hash = (37 * hash) + RISK_LEVEL_FIELD_NUMBER;
       hash = (53 * hash) + getRiskLevel().hashCode();
       hash = (37 * hash) + RISK_LEVEL_NUMBER_FIELD_NUMBER;
-      hash = (53 * hash) + getRiskLevelNumber().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getRiskLevelNumber());
       hash = (37 * hash) + LEVEL_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getLevelName().hashCode();
       hash = (37 * hash) + SYMMETRY_DESCRIPTION_FIELD_NUMBER;
@@ -1826,7 +1785,7 @@ public final class MammaryDictClass {
         bitField0_ = 0;
         id_ = 0L;
         riskLevel_ = "";
-        riskLevelNumber_ = "";
+        riskLevelNumber_ = 0L;
         levelName_ = "";
         symmetryDescription_ = "";
         uniformDescription_ = "";
@@ -1955,10 +1914,8 @@ public final class MammaryDictClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getRiskLevelNumber().isEmpty()) {
-          riskLevelNumber_ = other.riskLevelNumber_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (other.getRiskLevelNumber() != 0L) {
+          setRiskLevelNumber(other.getRiskLevelNumber());
         }
         if (!other.getLevelName().isEmpty()) {
           levelName_ = other.levelName_;
@@ -2076,11 +2033,11 @@ public final class MammaryDictClass {
                 bitField0_ |= 0x00000400;
                 break;
               } // case 82
-              case 90: {
-                riskLevelNumber_ = input.readStringRequireUtf8();
+              case 88: {
+                riskLevelNumber_ = input.readInt64();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 90
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2222,60 +2179,30 @@ public final class MammaryDictClass {
         return this;
       }
 
-      private java.lang.Object riskLevelNumber_ = "";
+      private long riskLevelNumber_ ;
       /**
        * <pre>
        *分险等级num
        * </pre>
        *
-       * <code>string risk_level_number = 11;</code>
+       * <code>int64 risk_level_number = 11;</code>
        * @return The riskLevelNumber.
        */
-      public java.lang.String getRiskLevelNumber() {
-        java.lang.Object ref = riskLevelNumber_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          riskLevelNumber_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getRiskLevelNumber() {
+        return riskLevelNumber_;
       }
       /**
        * <pre>
        *分险等级num
        * </pre>
        *
-       * <code>string risk_level_number = 11;</code>
-       * @return The bytes for riskLevelNumber.
-       */
-      public com.google.protobuf.ByteString
-          getRiskLevelNumberBytes() {
-        java.lang.Object ref = riskLevelNumber_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          riskLevelNumber_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *分险等级num
-       * </pre>
-       *
-       * <code>string risk_level_number = 11;</code>
+       * <code>int64 risk_level_number = 11;</code>
        * @param value The riskLevelNumber to set.
        * @return This builder for chaining.
        */
-      public Builder setRiskLevelNumber(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setRiskLevelNumber(long value) {
+
         riskLevelNumber_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
@@ -2286,30 +2213,12 @@ public final class MammaryDictClass {
        *分险等级num
        * </pre>
        *
-       * <code>string risk_level_number = 11;</code>
+       * <code>int64 risk_level_number = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearRiskLevelNumber() {
-        riskLevelNumber_ = getDefaultInstance().getRiskLevelNumber();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *分险等级num
-       * </pre>
-       *
-       * <code>string risk_level_number = 11;</code>
-       * @param value The bytes for riskLevelNumber to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRiskLevelNumberBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        riskLevelNumber_ = value;
-        bitField0_ |= 0x00000004;
+        riskLevelNumber_ = 0L;
         onChanged();
         return this;
       }
@@ -6780,7 +6689,7 @@ public final class MammaryDictClass {
       "\"F\n\023MammaryRiskResponse\022/\n\005items\030\001 \003(\0132 " +
       ".apollo.mammary_dict.MammaryDict\"\217\002\n\013Mam" +
       "maryDict\022\n\n\002id\030\001 \001(\003\022\022\n\nrisk_level\030\002 \001(\t" +
-      "\022\031\n\021risk_level_number\030\013 \001(\t\022\022\n\nlevel_nam" +
+      "\022\031\n\021risk_level_number\030\013 \001(\003\022\022\n\nlevel_nam" +
       "e\030\003 \001(\t\022\034\n\024symmetry_description\030\004 \001(\t\022\033\n" +
       "\023uniform_description\030\005 \001(\t\022\034\n\024gradient_d" +
       "escription\030\006 \001(\t\022\022\n\ncheck_item\030\007 \001(\t\022\031\n\021" +

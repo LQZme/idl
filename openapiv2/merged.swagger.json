@@ -13501,6 +13501,7 @@
 					"type": "string"
 				},
 				"risk_level_number": {
+					"format": "int64",
 					"title": "分险等级num",
 					"type": "string"
 				},
