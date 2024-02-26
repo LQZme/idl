@@ -48,6 +48,14 @@ service InfraredMedicalReportService {
   }
 }
 
+//脑卒中报告初始化结构
+message Brain {
+  string risk_level = 1; // 风险等级
+  string check_description = 2; //检查建议
+  string heat = 3; //热量
+  string ischemic_site = 4; //区域
+}
+
 // 风险等级对应描述及解决方案字典
 message RiskDict {
   int64 id = 1;
