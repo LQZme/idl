@@ -29,6 +29,26 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
      */
     com.google.protobuf.ByteString
         getSearchBodyBytes();
+
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 2;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 2;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
   }
   /**
    * Protobuf type {@code apollo.external_treatment_medical_advice.SearchPlanRequest}
@@ -44,6 +64,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
     }
     private SearchPlanRequest() {
       searchBody_ = "";
+      mechanismCode_ = "";
     }
 
     @java.lang.Override
@@ -105,6 +126,53 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       }
     }
 
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 2;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 2;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -122,6 +190,9 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(searchBody_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, searchBody_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismCode_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -133,6 +204,9 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       size = 0;
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(searchBody_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, searchBody_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mechanismCode_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -151,6 +225,8 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
 
       if (!getSearchBody()
           .equals(other.getSearchBody())) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -164,6 +240,8 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + SEARCH_BODY_FIELD_NUMBER;
       hash = (53 * hash) + getSearchBody().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -296,6 +374,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         super.clear();
         bitField0_ = 0;
         searchBody_ = "";
+        mechanismCode_ = "";
         return this;
       }
 
@@ -331,6 +410,9 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.searchBody_ = searchBody_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
         }
       }
 
@@ -383,6 +465,11 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -414,6 +501,11 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
+              case 18: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -499,6 +591,98 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
         checkByteStringIsUtf8(value);
         searchBody_ = value;
         bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 2;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 2;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 2;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 2;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -12001,72 +12185,72 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
       "vice\032\033google/protobuf/empty.proto\032\034googl" +
       "e/api/annotations.proto\032<apollo/external" +
       "_treatment_plan/external_treatment_plan." +
-      "proto\"(\n\021SearchPlanRequest\022\023\n\013search_bod" +
-      "y\030\001 \001(\t\"Z\n\022SearchPlanResponse\022D\n\005items\030\001" +
-      " \003(\01325.apollo.external_treatment_plan.Ex" +
-      "ternalTreatmentPlan\"J\n\017GetPlansRequest\022\014" +
-      "\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\026\n\016mecha" +
-      "nism_code\030\003 \001(\t\"g\n\020GetPlansResponse\022\r\n\005t" +
-      "otal\030\001 \001(\003\022D\n\005items\030\002 \003(\01325.apollo.exter" +
-      "nal_treatment_plan.ExternalTreatmentPlan" +
-      "\"\240\001\n\024CreateUpdateResponse\022^\n\006detail\030\001 \001(" +
-      "\0132N.apollo.external_treatment_medical_ad" +
-      "vice.ExternalTreatmentMedicalAdviceDetai" +
-      "l\022\023\n\013create_time\030\002 \001(\t\022\023\n\013update_time\030\003 " +
-      "\001(\t\"\313\001\n$ExternalTreatmentMedicalAdviceDe" +
-      "tail\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_record_id\030\005 " +
-      "\001(\003\022\026\n\016medical_advice\030\002 \001(\t\022\r\n\005price\030\003 \001" +
-      "(\003\022U\n\005items\030\004 \003(\0132F.apollo.external_trea" +
-      "tment_medical_advice.ExternalTreatmentPl" +
-      "anRequest\"\324\001\n\034ExternalTreatmentPlanReque" +
-      "st\022f\n\032external_treatment_project\030\001 \001(\0132B" +
-      ".apollo.external_treatment_medical_advic" +
-      "e.ExternalTreatmentProject\022L\n\tmaterials\030" +
-      "\002 \003(\01329.apollo.external_treatment_medica" +
-      "l_advice.ProjectMaterial\"\230\001\n\036ExternalTre" +
-      "atmentMedicalAdvice\022\n\n\002id\030\001 \001(\003\022\031\n\021medic" +
-      "al_record_id\030\002 \001(\003\022\026\n\016medical_advice\030\003 \001" +
-      "(\t\022\r\n\005price\030\004 \001(\003\022\023\n\013create_time\030\005 \001(\t\022\023" +
-      "\n\013update_time\030\006 \001(\t\"\354\001\n\030ExternalTreatmen" +
-      "tProject\022\n\n\002id\030\001 \001(\003\022,\n$external_treatme" +
-      "nt_medical_advice_id\030\002 \001(\003\022\022\n\nproject_id" +
-      "\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\021\n\tfr" +
-      "equency\030\006 \001(\t\022\014\n\004days\030\007 \001(\003\022\r\n\005total\030\010 \001" +
-      "(\003\022#\n\033external_treat_exec_plan_id\030\t \001(\003\022" +
-      "\021\n\tplan_info\030\n \001(\t\"\233\001\n\017ProjectMaterial\022\n" +
-      "\n\002id\030\001 \001(\003\022%\n\035external_treatment_project" +
-      "_id\030\002 \001(\003\022\014\n\004code\030\010 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n" +
-      "\004type\030\004 \001(\t\022\016\n\006dosage\030\005 \001(\003\022\r\n\005total\030\006 \001" +
-      "(\003\022\014\n\004unit\030\007 \001(\t\"\033\n\rDeleteRequest\022\n\n\002id\030" +
-      "\001 \001(\003\"\'\n\nGetRequest\022\031\n\021medical_record_id" +
-      "\030\001 \001(\0032\223\007\n%ExternalTreatmentMedicalAdvic" +
-      "eService\022\320\001\n\014CreateUpdate\022N.apollo.exter" +
+      "proto\"@\n\021SearchPlanRequest\022\023\n\013search_bod" +
+      "y\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(\t\"Z\n\022Searc" +
+      "hPlanResponse\022D\n\005items\030\001 \003(\01325.apollo.ex" +
+      "ternal_treatment_plan.ExternalTreatmentP" +
+      "lan\"J\n\017GetPlansRequest\022\014\n\004page\030\001 \001(\003\022\021\n\t" +
+      "page_size\030\002 \001(\003\022\026\n\016mechanism_code\030\003 \001(\t\"" +
+      "g\n\020GetPlansResponse\022\r\n\005total\030\001 \001(\003\022D\n\005it" +
+      "ems\030\002 \003(\01325.apollo.external_treatment_pl" +
+      "an.ExternalTreatmentPlan\"\240\001\n\024CreateUpdat" +
+      "eResponse\022^\n\006detail\030\001 \001(\0132N.apollo.exter" +
       "nal_treatment_medical_advice.ExternalTre" +
-      "atmentMedicalAdviceDetail\032>.apollo.exter" +
-      "nal_treatment_medical_advice.CreateUpdat" +
-      "eResponse\"0\202\323\344\223\002*\"%/v1/external_treatmen" +
-      "t_medical_advice:\001*\022\215\001\n\006Delete\0227.apollo." +
-      "external_treatment_medical_advice.Delete" +
-      "Request\032\026.google.protobuf.Empty\"2\202\323\344\223\002,*" +
-      "*/v1/external_treatment_medical_advice/{" +
-      "id}\022\215\001\n\003Get\0224.apollo.external_treatment_" +
-      "medical_advice.GetRequest\032N.apollo.exter" +
-      "nal_treatment_medical_advice.ExternalTre" +
-      "atmentMedicalAdviceDetail\"\000\022\266\001\n\010GetPlans" +
-      "\0229.apollo.external_treatment_medical_adv" +
-      "ice.GetPlansRequest\032:.apollo.external_tr" +
-      "eatment_medical_advice.GetPlansResponse\"" +
-      "3\202\323\344\223\002-\022+/v1/external_treatment_medical_" +
-      "advice/plans\022\275\001\n\nSearchPlan\022;.apollo.ext" +
-      "ernal_treatment_medical_advice.SearchPla" +
-      "nRequest\032<.apollo.external_treatment_med" +
-      "ical_advice.SearchPlanResponse\"4\202\323\344\223\002.\022," +
-      "/v1/external_treatment_medical_advice/se" +
-      "archB\240\001\n(apollo.external_treatment_medic" +
-      "al_adviceB(ExternalTreatmentMedicalAdvic" +
-      "eOuterClassZJgitlab.yzygs.com/physician/" +
-      "idl/go/apollo/external_treatment_medical" +
-      "_adviceb\006proto3"
+      "atmentMedicalAdviceDetail\022\023\n\013create_time" +
+      "\030\002 \001(\t\022\023\n\013update_time\030\003 \001(\t\"\313\001\n$External" +
+      "TreatmentMedicalAdviceDetail\022\n\n\002id\030\001 \001(\003" +
+      "\022\031\n\021medical_record_id\030\005 \001(\003\022\026\n\016medical_a" +
+      "dvice\030\002 \001(\t\022\r\n\005price\030\003 \001(\003\022U\n\005items\030\004 \003(" +
+      "\0132F.apollo.external_treatment_medical_ad" +
+      "vice.ExternalTreatmentPlanRequest\"\324\001\n\034Ex" +
+      "ternalTreatmentPlanRequest\022f\n\032external_t" +
+      "reatment_project\030\001 \001(\0132B.apollo.external" +
+      "_treatment_medical_advice.ExternalTreatm" +
+      "entProject\022L\n\tmaterials\030\002 \003(\01329.apollo.e" +
+      "xternal_treatment_medical_advice.Project" +
+      "Material\"\230\001\n\036ExternalTreatmentMedicalAdv" +
+      "ice\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_record_id\030\002 \001" +
+      "(\003\022\026\n\016medical_advice\030\003 \001(\t\022\r\n\005price\030\004 \001(" +
+      "\003\022\023\n\013create_time\030\005 \001(\t\022\023\n\013update_time\030\006 " +
+      "\001(\t\"\354\001\n\030ExternalTreatmentProject\022\n\n\002id\030\001" +
+      " \001(\003\022,\n$external_treatment_medical_advic" +
+      "e_id\030\002 \001(\003\022\022\n\nproject_id\030\003 \001(\t\022\014\n\004name\030\004" +
+      " \001(\t\022\014\n\004type\030\005 \001(\t\022\021\n\tfrequency\030\006 \001(\t\022\014\n" +
+      "\004days\030\007 \001(\003\022\r\n\005total\030\010 \001(\003\022#\n\033external_t" +
+      "reat_exec_plan_id\030\t \001(\003\022\021\n\tplan_info\030\n \001" +
+      "(\t\"\233\001\n\017ProjectMaterial\022\n\n\002id\030\001 \001(\003\022%\n\035ex" +
+      "ternal_treatment_project_id\030\002 \001(\003\022\014\n\004cod" +
+      "e\030\010 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\016\n\006d" +
+      "osage\030\005 \001(\003\022\r\n\005total\030\006 \001(\003\022\014\n\004unit\030\007 \001(\t" +
+      "\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\003\"\'\n\nGetRequ" +
+      "est\022\031\n\021medical_record_id\030\001 \001(\0032\223\007\n%Exter" +
+      "nalTreatmentMedicalAdviceService\022\320\001\n\014Cre" +
+      "ateUpdate\022N.apollo.external_treatment_me" +
+      "dical_advice.ExternalTreatmentMedicalAdv" +
+      "iceDetail\032>.apollo.external_treatment_me" +
+      "dical_advice.CreateUpdateResponse\"0\202\323\344\223\002" +
+      "*\"%/v1/external_treatment_medical_advice" +
+      ":\001*\022\215\001\n\006Delete\0227.apollo.external_treatme" +
+      "nt_medical_advice.DeleteRequest\032\026.google" +
+      ".protobuf.Empty\"2\202\323\344\223\002,**/v1/external_tr" +
+      "eatment_medical_advice/{id}\022\215\001\n\003Get\0224.ap" +
+      "ollo.external_treatment_medical_advice.G" +
+      "etRequest\032N.apollo.external_treatment_me" +
+      "dical_advice.ExternalTreatmentMedicalAdv" +
+      "iceDetail\"\000\022\266\001\n\010GetPlans\0229.apollo.extern" +
+      "al_treatment_medical_advice.GetPlansRequ" +
+      "est\032:.apollo.external_treatment_medical_" +
+      "advice.GetPlansResponse\"3\202\323\344\223\002-\022+/v1/ext" +
+      "ernal_treatment_medical_advice/plans\022\275\001\n" +
+      "\nSearchPlan\022;.apollo.external_treatment_" +
+      "medical_advice.SearchPlanRequest\032<.apoll" +
+      "o.external_treatment_medical_advice.Sear" +
+      "chPlanResponse\"4\202\323\344\223\002.\022,/v1/external_tre" +
+      "atment_medical_advice/searchB\240\001\n(apollo." +
+      "external_treatment_medical_adviceB(Exter" +
+      "nalTreatmentMedicalAdviceOuterClassZJgit" +
+      "lab.yzygs.com/physician/idl/go/apollo/ex" +
+      "ternal_treatment_medical_adviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -12080,7 +12264,7 @@ public final class ExternalTreatmentMedicalAdviceOuterClass {
     internal_static_apollo_external_treatment_medical_advice_SearchPlanRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_external_treatment_medical_advice_SearchPlanRequest_descriptor,
-        new java.lang.String[] { "SearchBody", });
+        new java.lang.String[] { "SearchBody", "MechanismCode", });
     internal_static_apollo_external_treatment_medical_advice_SearchPlanResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_external_treatment_medical_advice_SearchPlanResponse_fieldAccessorTable = new
