@@ -35,6 +35,112 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on Brain with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *Brain) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on Brain with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in BrainMultiError, or nil if none found.
+func (m *Brain) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *Brain) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for RiskLevel
+
+	// no validation rules for CheckDescription
+
+	// no validation rules for Heat
+
+	// no validation rules for IschemicSite
+
+	if len(errors) > 0 {
+		return BrainMultiError(errors)
+	}
+
+	return nil
+}
+
+// BrainMultiError is an error wrapping multiple validation errors returned by
+// Brain.ValidateAll() if the designated constraints aren't met.
+type BrainMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m BrainMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m BrainMultiError) AllErrors() []error { return m }
+
+// BrainValidationError is the validation error returned by Brain.Validate if
+// the designated constraints aren't met.
+type BrainValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e BrainValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e BrainValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e BrainValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e BrainValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e BrainValidationError) ErrorName() string { return "BrainValidationError" }
+
+// Error satisfies the builtin error interface
+func (e BrainValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sBrain.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = BrainValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = BrainValidationError{}
+
 // Validate checks the field values on RiskDict with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
