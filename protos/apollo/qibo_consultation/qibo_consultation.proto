@@ -43,6 +43,12 @@ service QiboConsultationService {
       body: "*"
     };
   }
+  // 获取最近一次各检查结果
+  rpc GetLastChecks(GetLastChecksStatusRequest) returns(GetLastChecksStatusResponse) {
+    option (google.api.http) = {
+      get: "/v1/qibo/last_checks"
+    };
+  }
 }
 
 message MainSuitRequest{
@@ -140,4 +146,18 @@ message QiboFeedbackRecord {
   string mechanism_name = 6; //机构名称
   string create_time = 7; // 创建时间
   string update_time = 9; // 更新时间
+}
+
+message GetLastChecksStatusRequest {
+  string patient_id = 1; // 患者id
+}
+
+message GetLastChecksStatusResponse {
+  repeated CheckInfo items = 1;
+}
+
+message CheckInfo {
+  string check_id = 1; // 检查号
+  int64 status = 2; // 状态 -1未做检查，1报告生成中，2报告已发布
+  int64 check_type = 3; // 检查项目  2 舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
 }
