@@ -579,6 +579,68 @@
 				]
 			}
 		},
+		"/infrared-check/clinicCheck/getLastCheckAllStatus": {
+			"get": {
+				"operationId": "CheckService_GetLastCheckAllStatus",
+				"parameters": [
+					{
+						"description": "患者id",
+						"in": "query",
+						"name": "patientId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "clinicCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "就诊单号",
+						"in": "query",
+						"name": "visitNo",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "检查类别 1.红外检查 2.舌面检查",
+						"format": "int32",
+						"in": "query",
+						"name": "checkType",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "检查项目 2舌面检查  5 全身检查 6 头面检查",
+						"format": "int32",
+						"in": "query",
+						"name": "project",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCheckRecordVo"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据条件查询所有状态下最近一次检查的接口",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
 		"/infrared-check/clinicCheck/list": {
 			"post": {
 				"operationId": "CheckService_QueryClinicCheckList",
