@@ -4432,6 +4432,10 @@
 									"title": "患者性别",
 									"type": "string"
 								},
+								"phone": {
+									"title": "患者手机号",
+									"type": "string"
+								},
 								"positive_list": {
 									"items": {
 										"$ref": "#/definitions/western_algorithmPositiveListItem",
@@ -17079,6 +17083,10 @@
 				"patient_sex": {
 					"format": "int64",
 					"title": "患者性别",
+					"type": "string"
+				},
+				"phone": {
+					"title": "患者手机号",
 					"type": "string"
 				},
 				"positive_list": {
