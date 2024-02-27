@@ -115,7 +115,6 @@ message InfraredMedicalReport{
   string patient_name = 10;//患者姓名
   int64 patient_age = 11;//患者年龄/岁
   int64 patient_sex = 12;//患者性别
-  string phone = 32;//患者手机号
 
   //病理生理状态检查与提示
   repeated western_algorithm.CheckListItem check_list = 13;//检查所见(不支持修改)
@@ -151,6 +150,7 @@ message InfraredMedicalReport{
 
   // 报告内容（json）
   string content = 31;
+  string phone = 32;//患者手机号
 }
 
 message Syndrome {
