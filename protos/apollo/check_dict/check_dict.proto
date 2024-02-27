@@ -86,6 +86,7 @@ message CheckDictUpdateRequest {
   string  remark = 3;           //备注
   string  operator = 4;         //创建人
   repeated string  survey_codes = 5;         //问卷code
+  int64   id = 6;
 }
 
 message CheckDictStatusRequest {
