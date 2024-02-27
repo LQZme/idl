@@ -184,6 +184,10 @@
                   "format": "int64",
                   "title": "患者性别"
                 },
+                "phone": {
+                  "type": "string",
+                  "title": "患者手机号"
+                },
                 "check_list": {
                   "type": "array",
                   "items": {
@@ -831,6 +835,10 @@
           "type": "string",
           "format": "int64",
           "title": "患者性别"
+        },
+        "phone": {
+          "type": "string",
+          "title": "患者手机号"
         },
         "check_list": {
           "type": "array",
