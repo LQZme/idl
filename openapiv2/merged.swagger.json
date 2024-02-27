@@ -579,6 +579,68 @@
 				]
 			}
 		},
+		"/infrared-check/clinicCheck/getLastCheckAllStatus": {
+			"get": {
+				"operationId": "CheckService_GetLastCheckAllStatus",
+				"parameters": [
+					{
+						"description": "患者id",
+						"in": "query",
+						"name": "patientId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "clinicCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "就诊单号",
+						"in": "query",
+						"name": "visitNo",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "检查类别 1.红外检查 2.舌面检查",
+						"format": "int32",
+						"in": "query",
+						"name": "checkType",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "检查项目 2舌面检查  5 全身检查 6 头面检查",
+						"format": "int32",
+						"in": "query",
+						"name": "project",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCheckRecordVo"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据条件查询所有状态下最近一次检查的接口",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
 		"/infrared-check/clinicCheck/list": {
 			"post": {
 				"operationId": "CheckService_QueryClinicCheckList",
@@ -7889,6 +7951,38 @@
 				]
 			}
 		},
+		"/v1/qibo/last_checks": {
+			"get": {
+				"operationId": "QiboConsultationService_GetLastChecks",
+				"parameters": [
+					{
+						"description": "患者id",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/qibo_consultationGetLastChecksStatusResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取最近一次各检查结果",
+				"tags": [
+					"QiboConsultationService"
+				]
+			}
+		},
 		"/v1/qibo/treatment_recommend": {
 			"post": {
 				"operationId": "QiboConsultationService_TreatmentRecommend",
@@ -13923,6 +14017,10 @@
 					"title": "药物使用剂量单位",
 					"type": "string"
 				},
+				"drugId": {
+					"title": "药物id",
+					"type": "string"
+				},
 				"drugName": {
 					"title": "药物名称",
 					"type": "string"
@@ -13933,6 +14031,11 @@
 				},
 				"giveMode": {
 					"title": "给药方式",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "主键id",
 					"type": "string"
 				},
 				"medicalOrganizationCode": {
@@ -14024,6 +14127,11 @@
 				"storeHouseId": {
 					"title": "药房id",
 					"type": "string"
+				},
+				"subSno": {
+					"format": "int32",
+					"title": "药材索引",
+					"type": "integer"
 				},
 				"tmcDecoctionCount": {
 					"title": "中药饮片剂数",
@@ -14383,6 +14491,11 @@
 					"title": "出生日期",
 					"type": "string"
 				},
+				"bmi": {
+					"format": "double",
+					"title": "BMI",
+					"type": "number"
+				},
 				"cancelAdviceDate": {
 					"title": "医嘱取消日期时间",
 					"type": "string"
@@ -14390,6 +14503,11 @@
 				"cancelAdviceSignature": {
 					"title": "取消医嘱者签名",
 					"type": "string"
+				},
+				"dbp": {
+					"format": "int32",
+					"title": "舒张压",
+					"type": "integer"
 				},
 				"diagnosisDate": {
 					"title": "就诊日期时间",
@@ -14415,6 +14533,11 @@
 					"title": "医嘱执行科室",
 					"type": "string"
 				},
+				"fbg": {
+					"format": "double",
+					"title": "空腹血糖",
+					"type": "number"
+				},
 				"firstTmcDiseaseCode": {
 					"title": "初步诊断-中医病名代码 GB/T15657",
 					"type": "string"
@@ -14439,6 +14562,20 @@
 					"title": "/初步诊断-西医诊断名称",
 					"type": "string"
 				},
+				"heartRate": {
+					"format": "int32",
+					"title": "心率",
+					"type": "integer"
+				},
+				"height": {
+					"format": "double",
+					"title": "身高",
+					"type": "number"
+				},
+				"homeEmr": {
+					"title": "********素问业务字段**********\n家族史",
+					"type": "string"
+				},
 				"isAllergic": {
 					"format": "int32",
 					"title": "过敏史标志",
@@ -14448,6 +14585,10 @@
 					"format": "int32",
 					"title": "初诊标志代码 1 初诊 2 复诊",
 					"type": "integer"
+				},
+				"maritalEmr": {
+					"title": "婚育史",
+					"type": "string"
 				},
 				"medicalDepartmentId": {
 					"title": "科室编号代码",
@@ -14534,13 +14675,33 @@
 					"title": "接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束",
 					"type": "integer"
 				},
+				"respiration": {
+					"format": "int32",
+					"title": "呼吸",
+					"type": "integer"
+				},
 				"responsibleName": {
 					"title": "医师签名",
 					"type": "string"
 				},
+				"sbp": {
+					"format": "int32",
+					"title": "收缩压",
+					"type": "integer"
+				},
 				"sex": {
 					"title": "性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别",
 					"type": "string"
+				},
+				"temperature": {
+					"format": "double",
+					"title": "体温",
+					"type": "number"
+				},
+				"weight": {
+					"format": "double",
+					"title": "体重",
+					"type": "number"
 				}
 			},
 			"type": "object"
@@ -17892,6 +18053,11 @@
 					"title": "出生日期 yyyy-mm-dd",
 					"type": "string"
 				},
+				"bmi": {
+					"format": "double",
+					"title": "BMI",
+					"type": "number"
+				},
 				"cancelAdviceDate": {
 					"title": "医嘱取消日期时间",
 					"type": "string"
@@ -17903,6 +18069,11 @@
 				"createTime": {
 					"title": "创建时间",
 					"type": "string"
+				},
+				"dbp": {
+					"format": "int32",
+					"title": "舒张压",
+					"type": "integer"
 				},
 				"diagnosisDate": {
 					"title": "就诊日期时间",
@@ -17928,6 +18099,11 @@
 					"title": "医嘱执行科室",
 					"type": "string"
 				},
+				"fbg": {
+					"format": "double",
+					"title": "空腹血糖",
+					"type": "number"
+				},
 				"firstTmcDiseaseCode": {
 					"title": "初步诊断-中医病名代码 GB/T15657",
 					"type": "string"
@@ -17952,6 +18128,20 @@
 					"title": "初步诊断-西医诊断名称",
 					"type": "string"
 				},
+				"heartRate": {
+					"format": "int32",
+					"title": "心率",
+					"type": "integer"
+				},
+				"height": {
+					"format": "double",
+					"title": "身高",
+					"type": "number"
+				},
+				"homeEmr": {
+					"title": "********素问业务字段**********\n家族史",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"title": "主键id",
@@ -17966,6 +18156,10 @@
 					"format": "int32",
 					"title": "初诊标志代码 1 初诊 2 复诊",
 					"type": "integer"
+				},
+				"maritalEmr": {
+					"title": "婚育史",
+					"type": "string"
 				},
 				"medicalDepartmentId": {
 					"title": "科室编号代码",
@@ -18052,17 +18246,37 @@
 					"title": "接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束",
 					"type": "integer"
 				},
+				"respiration": {
+					"format": "int32",
+					"title": "呼吸",
+					"type": "integer"
+				},
 				"responsibleName": {
 					"title": "医师签名",
 					"type": "string"
+				},
+				"sbp": {
+					"format": "int32",
+					"title": "收缩压",
+					"type": "integer"
 				},
 				"sex": {
 					"title": "性别代码 GB/T2261.1 - 0 未知的性别 1男性 2女性 3未说明的性别",
 					"type": "string"
 				},
+				"temperature": {
+					"format": "double",
+					"title": "体温",
+					"type": "number"
+				},
 				"updateTime": {
 					"title": "更新时间",
 					"type": "string"
+				},
+				"weight": {
+					"format": "double",
+					"title": "体重",
+					"type": "number"
 				}
 			},
 			"type": "object"
@@ -18103,6 +18317,10 @@
 				},
 				"drugDosageUnit": {
 					"title": "药物使用剂量单位",
+					"type": "string"
+				},
+				"drugId": {
+					"title": "药物id",
 					"type": "string"
 				},
 				"drugName": {
@@ -18211,6 +18429,11 @@
 				"storeHouseId": {
 					"title": "药房id",
 					"type": "string"
+				},
+				"subSno": {
+					"format": "int32",
+					"title": "药材索引",
+					"type": "integer"
 				},
 				"tmcDecoctionCount": {
 					"title": "中药饮片剂数",
@@ -20012,6 +20235,10 @@
 					"title": "病床号",
 					"type": "integer"
 				},
+				"clinItemId": {
+					"title": "外治科室id",
+					"type": "string"
+				},
 				"clinicalDiagnosis": {
 					"title": "临床诊断",
 					"type": "string"
@@ -20093,6 +20320,7 @@
 					"type": "string"
 				},
 				"id": {
+					"format": "int64",
 					"title": "主键",
 					"type": "string"
 				},
@@ -20960,6 +21188,10 @@
 					"title": "药物使用剂量单位",
 					"type": "string"
 				},
+				"drugId": {
+					"title": "药物id",
+					"type": "string"
+				},
 				"drugName": {
 					"title": "药物名称",
 					"type": "string"
@@ -21066,6 +21298,11 @@
 				"storeHouseId": {
 					"title": "药房id",
 					"type": "string"
+				},
+				"subSno": {
+					"format": "int32",
+					"title": "药材索引",
+					"type": "integer"
 				},
 				"tmcDecoctionCount": {
 					"title": "中药饮片剂数",
@@ -21430,6 +21667,11 @@
 					"title": "出生日期 yyyy-mm-dd",
 					"type": "string"
 				},
+				"bmi": {
+					"format": "double",
+					"title": "BMI",
+					"type": "number"
+				},
 				"cancelAdviceDate": {
 					"title": "医嘱取消日期时间",
 					"type": "string"
@@ -21437,6 +21679,11 @@
 				"cancelAdviceSignature": {
 					"title": "取消医嘱者签名",
 					"type": "string"
+				},
+				"dbp": {
+					"format": "int32",
+					"title": "舒张压",
+					"type": "integer"
 				},
 				"diagnosisDate": {
 					"title": "就诊日期时间",
@@ -21462,6 +21709,11 @@
 					"title": "医嘱执行科室",
 					"type": "string"
 				},
+				"fbg": {
+					"format": "double",
+					"title": "空腹血糖",
+					"type": "number"
+				},
 				"firstTmcDiseaseCode": {
 					"title": "初步诊断-中医病名代码 GB/T15657",
 					"type": "string"
@@ -21486,6 +21738,20 @@
 					"title": "初步诊断-西医诊断名称",
 					"type": "string"
 				},
+				"heartRate": {
+					"format": "int32",
+					"title": "心率",
+					"type": "integer"
+				},
+				"height": {
+					"format": "double",
+					"title": "身高",
+					"type": "number"
+				},
+				"homeEmr": {
+					"title": "********素问业务字段**********\n家族史",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"title": "主键id",
@@ -21500,6 +21766,10 @@
 					"format": "int32",
 					"title": "初诊标志代码 1 初诊 2 复诊",
 					"type": "integer"
+				},
+				"maritalEmr": {
+					"title": "婚育史",
+					"type": "string"
 				},
 				"medicalDepartmentId": {
 					"title": "科室编号代码",
@@ -21586,13 +21856,33 @@
 					"title": "接诊状态 1 已取消、2 待接诊、3 问诊中、4 问诊结束",
 					"type": "integer"
 				},
+				"respiration": {
+					"format": "int32",
+					"title": "呼吸",
+					"type": "integer"
+				},
 				"responsibleName": {
 					"title": "医师签名",
 					"type": "string"
 				},
+				"sbp": {
+					"format": "int32",
+					"title": "收缩压",
+					"type": "integer"
+				},
 				"sex": {
 					"title": "性别代码 GB/T2261.1- 0 未知的性别 1男性 2女性 3未说明的性别",
 					"type": "string"
+				},
+				"temperature": {
+					"format": "double",
+					"title": "体温",
+					"type": "number"
+				},
+				"weight": {
+					"format": "double",
+					"title": "体重",
+					"type": "number"
 				}
 			},
 			"type": "object"
@@ -24626,6 +24916,25 @@
 			},
 			"type": "object"
 		},
+		"qibo_consultationCheckInfo": {
+			"properties": {
+				"check_id": {
+					"title": "检查号",
+					"type": "string"
+				},
+				"check_type": {
+					"format": "int64",
+					"title": "检查项目  2 舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 -1未做检查，1报告生成中，2报告已发布",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"qibo_consultationConsultationRequest": {
 			"properties": {
 				"age": {
@@ -24731,6 +25040,18 @@
 					"format": "float",
 					"title": "药品数值",
 					"type": "number"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_consultationGetLastChecksStatusResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationCheckInfo",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"

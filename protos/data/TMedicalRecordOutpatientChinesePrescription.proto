@@ -125,6 +125,10 @@ message TMedicalRecordOutpatientChinesePrescription {
   string giveMode = 42;
   //药房id
   string storeHouseId = 43;
+  //药材索引
+  int32 subSno = 44;
+  //药物id
+  string drugId = 45;
 }
 
 
@@ -222,6 +226,13 @@ message CreateTMedicalRecordOutpatientChinesePrescriptionRequest {
   string giveMode = 39;
   //药房id
   string storeHouseId = 40;
+  //药材索引
+  int32 subSno = 41;
+  //药物id
+  string drugId = 42;
+  //主键id
+  int64 id = 43;
+
 }
 
 message CreateTMedicalRecordOutpatientChinesePrescriptionResponse {
@@ -318,6 +329,10 @@ message UpdateTMedicalRecordOutpatientChinesePrescriptionRequest {
   string giveMode = 40;
   //药房id
   string storeHouseId = 41;
+  //药材索引
+  int32 subSno = 42;
+  //药物id
+  string drugId = 43;
 }
 
 message UpdateTMedicalRecordOutpatientChinesePrescriptionResponse {

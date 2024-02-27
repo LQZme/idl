@@ -215,6 +215,7 @@
       "properties": {
         "id": {
           "type": "string",
+          "format": "int64",
           "title": "主键"
         },
         "outpatientNumber": {
@@ -411,6 +412,10 @@
         },
         "medicalOrganizationName": {
           "type": "string"
+        },
+        "clinItemId": {
+          "type": "string",
+          "title": "外治科室id"
         }
       }
     },

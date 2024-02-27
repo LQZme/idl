@@ -39,8 +39,8 @@ message SingleConsultationCode {
 
 message MultipleDiagnosticMergingRequest {
   repeated string infrared_symptom_gb_codes = 1;//红外算法证候编码集合
-  repeated string tongue_diagnosis_gb_codes =2;//舌诊算法证候编码集合
-  repeated string inquiry_codes = 3;//症素code
+  map<string, float> inquiry_scores = 2;//问诊算法得分集合
+  string check_id = 3;//检查id 目前没用到
 }
 
 message DiseaseListResponse {

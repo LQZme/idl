@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package data.medical;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
+option java_package = "data.medical";
+option java_outer_classname = "MedicalRecord";
+import "google/api/annotations.proto";
+import "data/TTreatmentRecord.proto";
+import "data/TMedicalRecordOutpatient.proto";
+import "data/TMedicalRecordOutpatientChinesePrescription.proto";
+
+
+
+
+
+message TMedicalRecord {
+  CreateTMedicalRecordOutpatientRequest outpatient = 1;
+  repeated CreateTMedicalRecordOutpatientChinesePrescriptionRequest prescriptionList = 2;
+  repeated TTreatmentRecord subsetList = 3;
+
+}
