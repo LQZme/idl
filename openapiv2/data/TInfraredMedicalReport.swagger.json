@@ -184,10 +184,6 @@
                   "format": "int64",
                   "title": "患者性别"
                 },
-                "phone": {
-                  "type": "string",
-                  "title": "患者手机号"
-                },
                 "check_list": {
                   "type": "array",
                   "items": {
@@ -307,6 +303,10 @@
                 "content": {
                   "type": "string",
                   "title": "报告内容（json）"
+                },
+                "phone": {
+                  "type": "string",
+                  "title": "患者手机号"
                 }
               },
               "title": "报告主体"
@@ -836,10 +836,6 @@
           "format": "int64",
           "title": "患者性别"
         },
-        "phone": {
-          "type": "string",
-          "title": "患者手机号"
-        },
         "check_list": {
           "type": "array",
           "items": {
@@ -959,6 +955,10 @@
         "content": {
           "type": "string",
           "title": "报告内容（json）"
+        },
+        "phone": {
+          "type": "string",
+          "title": "患者手机号"
         }
       },
       "title": "报告主体"

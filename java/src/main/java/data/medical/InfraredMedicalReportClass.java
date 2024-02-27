@@ -10129,26 +10129,6 @@ public final class InfraredMedicalReportClass {
 
     /**
      * <pre>
-     *患者手机号
-     * </pre>
-     *
-     * <code>string phone = 32;</code>
-     * @return The phone.
-     */
-    java.lang.String getPhone();
-    /**
-     * <pre>
-     *患者手机号
-     * </pre>
-     *
-     * <code>string phone = 32;</code>
-     * @return The bytes for phone.
-     */
-    com.google.protobuf.ByteString
-        getPhoneBytes();
-
-    /**
-     * <pre>
      *病理生理状态检查与提示
      * </pre>
      *
@@ -10756,6 +10736,26 @@ public final class InfraredMedicalReportClass {
      */
     com.google.protobuf.ByteString
         getContentBytes();
+
+    /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
+     * <code>string phone = 32;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
+     * <code>string phone = 32;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
   }
   /**
    * <pre>
@@ -10783,7 +10783,6 @@ public final class InfraredMedicalReportClass {
       reportRecommendations_ = "";
       patientId_ = "";
       patientName_ = "";
-      phone_ = "";
       checkList_ = java.util.Collections.emptyList();
       positiveList_ = java.util.Collections.emptyList();
       algPositiveList_ = java.util.Collections.emptyList();
@@ -10802,6 +10801,7 @@ public final class InfraredMedicalReportClass {
       version_ = "";
       displayName_ = "";
       content_ = "";
+      phone_ = "";
     }
 
     @java.lang.Override
@@ -11275,53 +11275,6 @@ public final class InfraredMedicalReportClass {
     @java.lang.Override
     public long getPatientSex() {
       return patientSex_;
-    }
-
-    public static final int PHONE_FIELD_NUMBER = 32;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object phone_ = "";
-    /**
-     * <pre>
-     *患者手机号
-     * </pre>
-     *
-     * <code>string phone = 32;</code>
-     * @return The phone.
-     */
-    @java.lang.Override
-    public java.lang.String getPhone() {
-      java.lang.Object ref = phone_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        phone_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *患者手机号
-     * </pre>
-     *
-     * <code>string phone = 32;</code>
-     * @return The bytes for phone.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getPhoneBytes() {
-      java.lang.Object ref = phone_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        phone_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
     }
 
     public static final int CHECK_LIST_FIELD_NUMBER = 13;
@@ -12325,6 +12278,53 @@ public final class InfraredMedicalReportClass {
       }
     }
 
+    public static final int PHONE_FIELD_NUMBER = 32;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
+     * <code>string phone = 32;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *患者手机号
+     * </pre>
+     *
+     * <code>string phone = 32;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -12584,8 +12584,6 @@ public final class InfraredMedicalReportClass {
           != other.getPatientAge()) return false;
       if (getPatientSex()
           != other.getPatientSex()) return false;
-      if (!getPhone()
-          .equals(other.getPhone())) return false;
       if (!getCheckListList()
           .equals(other.getCheckListList())) return false;
       if (!getPositiveListList()
@@ -12624,6 +12622,8 @@ public final class InfraredMedicalReportClass {
           .equals(other.getDisplayName())) return false;
       if (!getContent()
           .equals(other.getContent())) return false;
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -12659,8 +12659,6 @@ public final class InfraredMedicalReportClass {
       hash = (37 * hash) + PATIENT_SEX_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getPatientSex());
-      hash = (37 * hash) + PHONE_FIELD_NUMBER;
-      hash = (53 * hash) + getPhone().hashCode();
       if (getCheckListCount() > 0) {
         hash = (37 * hash) + CHECK_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getCheckListList().hashCode();
@@ -12720,6 +12718,8 @@ public final class InfraredMedicalReportClass {
       hash = (53 * hash) + getDisplayName().hashCode();
       hash = (37 * hash) + CONTENT_FIELD_NUMBER;
       hash = (53 * hash) + getContent().hashCode();
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -12866,70 +12866,69 @@ public final class InfraredMedicalReportClass {
         patientName_ = "";
         patientAge_ = 0L;
         patientSex_ = 0L;
-        phone_ = "";
         if (checkListBuilder_ == null) {
           checkList_ = java.util.Collections.emptyList();
         } else {
           checkList_ = null;
           checkListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00000800);
         if (positiveListBuilder_ == null) {
           positiveList_ = java.util.Collections.emptyList();
         } else {
           positiveList_ = null;
           positiveListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00002000);
+        bitField0_ = (bitField0_ & ~0x00001000);
         if (algPositiveListBuilder_ == null) {
           algPositiveList_ = java.util.Collections.emptyList();
         } else {
           algPositiveList_ = null;
           algPositiveListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00004000);
+        bitField0_ = (bitField0_ & ~0x00002000);
         if (hbTempsBuilder_ == null) {
           hbTemps_ = java.util.Collections.emptyList();
         } else {
           hbTemps_ = null;
           hbTempsBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00008000);
+        bitField0_ = (bitField0_ & ~0x00004000);
         if (renDuTemperatureBuilder_ == null) {
           renDuTemperature_ = java.util.Collections.emptyList();
         } else {
           renDuTemperature_ = null;
           renDuTemperatureBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00010000);
+        bitField0_ = (bitField0_ & ~0x00008000);
         if (symptonListBuilder_ == null) {
           symptonList_ = java.util.Collections.emptyList();
         } else {
           symptonList_ = null;
           symptonListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00020000);
+        bitField0_ = (bitField0_ & ~0x00010000);
         if (algSymptonListBuilder_ == null) {
           algSymptonList_ = java.util.Collections.emptyList();
         } else {
           algSymptonList_ = null;
           algSymptonListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00040000);
+        bitField0_ = (bitField0_ & ~0x00020000);
         if (constitutionBuilder_ == null) {
           constitution_ = java.util.Collections.emptyList();
         } else {
           constitution_ = null;
           constitutionBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00080000);
+        bitField0_ = (bitField0_ & ~0x00040000);
         if (algConstitutionBuilder_ == null) {
           algConstitution_ = java.util.Collections.emptyList();
         } else {
           algConstitution_ = null;
           algConstitutionBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00100000);
+        bitField0_ = (bitField0_ & ~0x00080000);
         status_ = 0L;
         clinicCode_ = "";
         clinicName_ = "";
@@ -12941,11 +12940,12 @@ public final class InfraredMedicalReportClass {
           subHealthList_ = null;
           subHealthListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x04000000);
+        bitField0_ = (bitField0_ & ~0x02000000);
         type_ = "";
         version_ = "";
         displayName_ = "";
         content_ = "";
+        phone_ = "";
         return this;
       }
 
@@ -12980,90 +12980,90 @@ public final class InfraredMedicalReportClass {
 
       private void buildPartialRepeatedFields(data.medical.InfraredMedicalReportClass.InfraredMedicalReport result) {
         if (checkListBuilder_ == null) {
-          if (((bitField0_ & 0x00001000) != 0)) {
+          if (((bitField0_ & 0x00000800) != 0)) {
             checkList_ = java.util.Collections.unmodifiableList(checkList_);
-            bitField0_ = (bitField0_ & ~0x00001000);
+            bitField0_ = (bitField0_ & ~0x00000800);
           }
           result.checkList_ = checkList_;
         } else {
           result.checkList_ = checkListBuilder_.build();
         }
         if (positiveListBuilder_ == null) {
-          if (((bitField0_ & 0x00002000) != 0)) {
+          if (((bitField0_ & 0x00001000) != 0)) {
             positiveList_ = java.util.Collections.unmodifiableList(positiveList_);
-            bitField0_ = (bitField0_ & ~0x00002000);
+            bitField0_ = (bitField0_ & ~0x00001000);
           }
           result.positiveList_ = positiveList_;
         } else {
           result.positiveList_ = positiveListBuilder_.build();
         }
         if (algPositiveListBuilder_ == null) {
-          if (((bitField0_ & 0x00004000) != 0)) {
+          if (((bitField0_ & 0x00002000) != 0)) {
             algPositiveList_ = java.util.Collections.unmodifiableList(algPositiveList_);
-            bitField0_ = (bitField0_ & ~0x00004000);
+            bitField0_ = (bitField0_ & ~0x00002000);
           }
           result.algPositiveList_ = algPositiveList_;
         } else {
           result.algPositiveList_ = algPositiveListBuilder_.build();
         }
         if (hbTempsBuilder_ == null) {
-          if (((bitField0_ & 0x00008000) != 0)) {
+          if (((bitField0_ & 0x00004000) != 0)) {
             hbTemps_ = java.util.Collections.unmodifiableList(hbTemps_);
-            bitField0_ = (bitField0_ & ~0x00008000);
+            bitField0_ = (bitField0_ & ~0x00004000);
           }
           result.hbTemps_ = hbTemps_;
         } else {
           result.hbTemps_ = hbTempsBuilder_.build();
         }
         if (renDuTemperatureBuilder_ == null) {
-          if (((bitField0_ & 0x00010000) != 0)) {
+          if (((bitField0_ & 0x00008000) != 0)) {
             renDuTemperature_ = java.util.Collections.unmodifiableList(renDuTemperature_);
-            bitField0_ = (bitField0_ & ~0x00010000);
+            bitField0_ = (bitField0_ & ~0x00008000);
           }
           result.renDuTemperature_ = renDuTemperature_;
         } else {
           result.renDuTemperature_ = renDuTemperatureBuilder_.build();
         }
         if (symptonListBuilder_ == null) {
-          if (((bitField0_ & 0x00020000) != 0)) {
+          if (((bitField0_ & 0x00010000) != 0)) {
             symptonList_ = java.util.Collections.unmodifiableList(symptonList_);
-            bitField0_ = (bitField0_ & ~0x00020000);
+            bitField0_ = (bitField0_ & ~0x00010000);
           }
           result.symptonList_ = symptonList_;
         } else {
           result.symptonList_ = symptonListBuilder_.build();
         }
         if (algSymptonListBuilder_ == null) {
-          if (((bitField0_ & 0x00040000) != 0)) {
+          if (((bitField0_ & 0x00020000) != 0)) {
             algSymptonList_ = java.util.Collections.unmodifiableList(algSymptonList_);
-            bitField0_ = (bitField0_ & ~0x00040000);
+            bitField0_ = (bitField0_ & ~0x00020000);
           }
           result.algSymptonList_ = algSymptonList_;
         } else {
           result.algSymptonList_ = algSymptonListBuilder_.build();
         }
         if (constitutionBuilder_ == null) {
-          if (((bitField0_ & 0x00080000) != 0)) {
+          if (((bitField0_ & 0x00040000) != 0)) {
             constitution_ = java.util.Collections.unmodifiableList(constitution_);
-            bitField0_ = (bitField0_ & ~0x00080000);
+            bitField0_ = (bitField0_ & ~0x00040000);
           }
           result.constitution_ = constitution_;
         } else {
           result.constitution_ = constitutionBuilder_.build();
         }
         if (algConstitutionBuilder_ == null) {
-          if (((bitField0_ & 0x00100000) != 0)) {
+          if (((bitField0_ & 0x00080000) != 0)) {
             algConstitution_ = java.util.Collections.unmodifiableList(algConstitution_);
-            bitField0_ = (bitField0_ & ~0x00100000);
+            bitField0_ = (bitField0_ & ~0x00080000);
           }
           result.algConstitution_ = algConstitution_;
         } else {
           result.algConstitution_ = algConstitutionBuilder_.build();
         }
         if (subHealthListBuilder_ == null) {
-          if (((bitField0_ & 0x04000000) != 0)) {
+          if (((bitField0_ & 0x02000000) != 0)) {
             subHealthList_ = java.util.Collections.unmodifiableList(subHealthList_);
-            bitField0_ = (bitField0_ & ~0x04000000);
+            bitField0_ = (bitField0_ & ~0x02000000);
           }
           result.subHealthList_ = subHealthList_;
         } else {
@@ -13106,35 +13106,35 @@ public final class InfraredMedicalReportClass {
         if (((from_bitField0_ & 0x00000400) != 0)) {
           result.patientSex_ = patientSex_;
         }
-        if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.phone_ = phone_;
-        }
-        if (((from_bitField0_ & 0x00200000) != 0)) {
+        if (((from_bitField0_ & 0x00100000) != 0)) {
           result.status_ = status_;
         }
-        if (((from_bitField0_ & 0x00400000) != 0)) {
+        if (((from_bitField0_ & 0x00200000) != 0)) {
           result.clinicCode_ = clinicCode_;
         }
-        if (((from_bitField0_ & 0x00800000) != 0)) {
+        if (((from_bitField0_ & 0x00400000) != 0)) {
           result.clinicName_ = clinicName_;
         }
-        if (((from_bitField0_ & 0x01000000) != 0)) {
+        if (((from_bitField0_ & 0x00800000) != 0)) {
           result.applicationTime_ = applicationTime_;
         }
-        if (((from_bitField0_ & 0x02000000) != 0)) {
+        if (((from_bitField0_ & 0x01000000) != 0)) {
           result.checkTime_ = checkTime_;
         }
-        if (((from_bitField0_ & 0x08000000) != 0)) {
+        if (((from_bitField0_ & 0x04000000) != 0)) {
           result.type_ = type_;
         }
-        if (((from_bitField0_ & 0x10000000) != 0)) {
+        if (((from_bitField0_ & 0x08000000) != 0)) {
           result.version_ = version_;
         }
-        if (((from_bitField0_ & 0x20000000) != 0)) {
+        if (((from_bitField0_ & 0x10000000) != 0)) {
           result.displayName_ = displayName_;
         }
-        if (((from_bitField0_ & 0x40000000) != 0)) {
+        if (((from_bitField0_ & 0x20000000) != 0)) {
           result.content_ = content_;
+        }
+        if (((from_bitField0_ & 0x40000000) != 0)) {
+          result.phone_ = phone_;
         }
       }
 
@@ -13233,16 +13233,11 @@ public final class InfraredMedicalReportClass {
         if (other.getPatientSex() != 0L) {
           setPatientSex(other.getPatientSex());
         }
-        if (!other.getPhone().isEmpty()) {
-          phone_ = other.phone_;
-          bitField0_ |= 0x00000800;
-          onChanged();
-        }
         if (checkListBuilder_ == null) {
           if (!other.checkList_.isEmpty()) {
             if (checkList_.isEmpty()) {
               checkList_ = other.checkList_;
-              bitField0_ = (bitField0_ & ~0x00001000);
+              bitField0_ = (bitField0_ & ~0x00000800);
             } else {
               ensureCheckListIsMutable();
               checkList_.addAll(other.checkList_);
@@ -13255,7 +13250,7 @@ public final class InfraredMedicalReportClass {
               checkListBuilder_.dispose();
               checkListBuilder_ = null;
               checkList_ = other.checkList_;
-              bitField0_ = (bitField0_ & ~0x00001000);
+              bitField0_ = (bitField0_ & ~0x00000800);
               checkListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getCheckListFieldBuilder() : null;
@@ -13268,7 +13263,7 @@ public final class InfraredMedicalReportClass {
           if (!other.positiveList_.isEmpty()) {
             if (positiveList_.isEmpty()) {
               positiveList_ = other.positiveList_;
-              bitField0_ = (bitField0_ & ~0x00002000);
+              bitField0_ = (bitField0_ & ~0x00001000);
             } else {
               ensurePositiveListIsMutable();
               positiveList_.addAll(other.positiveList_);
@@ -13281,7 +13276,7 @@ public final class InfraredMedicalReportClass {
               positiveListBuilder_.dispose();
               positiveListBuilder_ = null;
               positiveList_ = other.positiveList_;
-              bitField0_ = (bitField0_ & ~0x00002000);
+              bitField0_ = (bitField0_ & ~0x00001000);
               positiveListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getPositiveListFieldBuilder() : null;
@@ -13294,7 +13289,7 @@ public final class InfraredMedicalReportClass {
           if (!other.algPositiveList_.isEmpty()) {
             if (algPositiveList_.isEmpty()) {
               algPositiveList_ = other.algPositiveList_;
-              bitField0_ = (bitField0_ & ~0x00004000);
+              bitField0_ = (bitField0_ & ~0x00002000);
             } else {
               ensureAlgPositiveListIsMutable();
               algPositiveList_.addAll(other.algPositiveList_);
@@ -13307,7 +13302,7 @@ public final class InfraredMedicalReportClass {
               algPositiveListBuilder_.dispose();
               algPositiveListBuilder_ = null;
               algPositiveList_ = other.algPositiveList_;
-              bitField0_ = (bitField0_ & ~0x00004000);
+              bitField0_ = (bitField0_ & ~0x00002000);
               algPositiveListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getAlgPositiveListFieldBuilder() : null;
@@ -13320,7 +13315,7 @@ public final class InfraredMedicalReportClass {
           if (!other.hbTemps_.isEmpty()) {
             if (hbTemps_.isEmpty()) {
               hbTemps_ = other.hbTemps_;
-              bitField0_ = (bitField0_ & ~0x00008000);
+              bitField0_ = (bitField0_ & ~0x00004000);
             } else {
               ensureHbTempsIsMutable();
               hbTemps_.addAll(other.hbTemps_);
@@ -13333,7 +13328,7 @@ public final class InfraredMedicalReportClass {
               hbTempsBuilder_.dispose();
               hbTempsBuilder_ = null;
               hbTemps_ = other.hbTemps_;
-              bitField0_ = (bitField0_ & ~0x00008000);
+              bitField0_ = (bitField0_ & ~0x00004000);
               hbTempsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getHbTempsFieldBuilder() : null;
@@ -13346,7 +13341,7 @@ public final class InfraredMedicalReportClass {
           if (!other.renDuTemperature_.isEmpty()) {
             if (renDuTemperature_.isEmpty()) {
               renDuTemperature_ = other.renDuTemperature_;
-              bitField0_ = (bitField0_ & ~0x00010000);
+              bitField0_ = (bitField0_ & ~0x00008000);
             } else {
               ensureRenDuTemperatureIsMutable();
               renDuTemperature_.addAll(other.renDuTemperature_);
@@ -13359,7 +13354,7 @@ public final class InfraredMedicalReportClass {
               renDuTemperatureBuilder_.dispose();
               renDuTemperatureBuilder_ = null;
               renDuTemperature_ = other.renDuTemperature_;
-              bitField0_ = (bitField0_ & ~0x00010000);
+              bitField0_ = (bitField0_ & ~0x00008000);
               renDuTemperatureBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getRenDuTemperatureFieldBuilder() : null;
@@ -13372,7 +13367,7 @@ public final class InfraredMedicalReportClass {
           if (!other.symptonList_.isEmpty()) {
             if (symptonList_.isEmpty()) {
               symptonList_ = other.symptonList_;
-              bitField0_ = (bitField0_ & ~0x00020000);
+              bitField0_ = (bitField0_ & ~0x00010000);
             } else {
               ensureSymptonListIsMutable();
               symptonList_.addAll(other.symptonList_);
@@ -13385,7 +13380,7 @@ public final class InfraredMedicalReportClass {
               symptonListBuilder_.dispose();
               symptonListBuilder_ = null;
               symptonList_ = other.symptonList_;
-              bitField0_ = (bitField0_ & ~0x00020000);
+              bitField0_ = (bitField0_ & ~0x00010000);
               symptonListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getSymptonListFieldBuilder() : null;
@@ -13398,7 +13393,7 @@ public final class InfraredMedicalReportClass {
           if (!other.algSymptonList_.isEmpty()) {
             if (algSymptonList_.isEmpty()) {
               algSymptonList_ = other.algSymptonList_;
-              bitField0_ = (bitField0_ & ~0x00040000);
+              bitField0_ = (bitField0_ & ~0x00020000);
             } else {
               ensureAlgSymptonListIsMutable();
               algSymptonList_.addAll(other.algSymptonList_);
@@ -13411,7 +13406,7 @@ public final class InfraredMedicalReportClass {
               algSymptonListBuilder_.dispose();
               algSymptonListBuilder_ = null;
               algSymptonList_ = other.algSymptonList_;
-              bitField0_ = (bitField0_ & ~0x00040000);
+              bitField0_ = (bitField0_ & ~0x00020000);
               algSymptonListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getAlgSymptonListFieldBuilder() : null;
@@ -13424,7 +13419,7 @@ public final class InfraredMedicalReportClass {
           if (!other.constitution_.isEmpty()) {
             if (constitution_.isEmpty()) {
               constitution_ = other.constitution_;
-              bitField0_ = (bitField0_ & ~0x00080000);
+              bitField0_ = (bitField0_ & ~0x00040000);
             } else {
               ensureConstitutionIsMutable();
               constitution_.addAll(other.constitution_);
@@ -13437,7 +13432,7 @@ public final class InfraredMedicalReportClass {
               constitutionBuilder_.dispose();
               constitutionBuilder_ = null;
               constitution_ = other.constitution_;
-              bitField0_ = (bitField0_ & ~0x00080000);
+              bitField0_ = (bitField0_ & ~0x00040000);
               constitutionBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getConstitutionFieldBuilder() : null;
@@ -13450,7 +13445,7 @@ public final class InfraredMedicalReportClass {
           if (!other.algConstitution_.isEmpty()) {
             if (algConstitution_.isEmpty()) {
               algConstitution_ = other.algConstitution_;
-              bitField0_ = (bitField0_ & ~0x00100000);
+              bitField0_ = (bitField0_ & ~0x00080000);
             } else {
               ensureAlgConstitutionIsMutable();
               algConstitution_.addAll(other.algConstitution_);
@@ -13463,7 +13458,7 @@ public final class InfraredMedicalReportClass {
               algConstitutionBuilder_.dispose();
               algConstitutionBuilder_ = null;
               algConstitution_ = other.algConstitution_;
-              bitField0_ = (bitField0_ & ~0x00100000);
+              bitField0_ = (bitField0_ & ~0x00080000);
               algConstitutionBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getAlgConstitutionFieldBuilder() : null;
@@ -13477,29 +13472,29 @@ public final class InfraredMedicalReportClass {
         }
         if (!other.getClinicCode().isEmpty()) {
           clinicCode_ = other.clinicCode_;
-          bitField0_ |= 0x00400000;
+          bitField0_ |= 0x00200000;
           onChanged();
         }
         if (!other.getClinicName().isEmpty()) {
           clinicName_ = other.clinicName_;
-          bitField0_ |= 0x00800000;
+          bitField0_ |= 0x00400000;
           onChanged();
         }
         if (!other.getApplicationTime().isEmpty()) {
           applicationTime_ = other.applicationTime_;
-          bitField0_ |= 0x01000000;
+          bitField0_ |= 0x00800000;
           onChanged();
         }
         if (!other.getCheckTime().isEmpty()) {
           checkTime_ = other.checkTime_;
-          bitField0_ |= 0x02000000;
+          bitField0_ |= 0x01000000;
           onChanged();
         }
         if (subHealthListBuilder_ == null) {
           if (!other.subHealthList_.isEmpty()) {
             if (subHealthList_.isEmpty()) {
               subHealthList_ = other.subHealthList_;
-              bitField0_ = (bitField0_ & ~0x04000000);
+              bitField0_ = (bitField0_ & ~0x02000000);
             } else {
               ensureSubHealthListIsMutable();
               subHealthList_.addAll(other.subHealthList_);
@@ -13512,7 +13507,7 @@ public final class InfraredMedicalReportClass {
               subHealthListBuilder_.dispose();
               subHealthListBuilder_ = null;
               subHealthList_ = other.subHealthList_;
-              bitField0_ = (bitField0_ & ~0x04000000);
+              bitField0_ = (bitField0_ & ~0x02000000);
               subHealthListBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getSubHealthListFieldBuilder() : null;
@@ -13523,21 +13518,26 @@ public final class InfraredMedicalReportClass {
         }
         if (!other.getType().isEmpty()) {
           type_ = other.type_;
-          bitField0_ |= 0x08000000;
+          bitField0_ |= 0x04000000;
           onChanged();
         }
         if (!other.getVersion().isEmpty()) {
           version_ = other.version_;
-          bitField0_ |= 0x10000000;
+          bitField0_ |= 0x08000000;
           onChanged();
         }
         if (!other.getDisplayName().isEmpty()) {
           displayName_ = other.displayName_;
-          bitField0_ |= 0x20000000;
+          bitField0_ |= 0x10000000;
           onChanged();
         }
         if (!other.getContent().isEmpty()) {
           content_ = other.content_;
+          bitField0_ |= 0x20000000;
+          onChanged();
+        }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
           bitField0_ |= 0x40000000;
           onChanged();
         }
@@ -13741,27 +13741,27 @@ public final class InfraredMedicalReportClass {
               } // case 170
               case 176: {
                 status_ = input.readInt64();
-                bitField0_ |= 0x00200000;
+                bitField0_ |= 0x00100000;
                 break;
               } // case 176
               case 186: {
                 clinicCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00400000;
+                bitField0_ |= 0x00200000;
                 break;
               } // case 186
               case 194: {
                 clinicName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00800000;
+                bitField0_ |= 0x00400000;
                 break;
               } // case 194
               case 202: {
                 applicationTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x01000000;
+                bitField0_ |= 0x00800000;
                 break;
               } // case 202
               case 210: {
                 checkTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x02000000;
+                bitField0_ |= 0x01000000;
                 break;
               } // case 210
               case 218: {
@@ -13779,27 +13779,27 @@ public final class InfraredMedicalReportClass {
               } // case 218
               case 226: {
                 type_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x08000000;
+                bitField0_ |= 0x04000000;
                 break;
               } // case 226
               case 234: {
                 version_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x10000000;
+                bitField0_ |= 0x08000000;
                 break;
               } // case 234
               case 242: {
                 displayName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x20000000;
+                bitField0_ |= 0x10000000;
                 break;
               } // case 242
               case 250: {
                 content_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x40000000;
+                bitField0_ |= 0x20000000;
                 break;
               } // case 250
               case 258: {
                 phone_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x40000000;
                 break;
               } // case 258
               default: {
@@ -14735,104 +14735,12 @@ public final class InfraredMedicalReportClass {
         return this;
       }
 
-      private java.lang.Object phone_ = "";
-      /**
-       * <pre>
-       *患者手机号
-       * </pre>
-       *
-       * <code>string phone = 32;</code>
-       * @return The phone.
-       */
-      public java.lang.String getPhone() {
-        java.lang.Object ref = phone_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          phone_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       *患者手机号
-       * </pre>
-       *
-       * <code>string phone = 32;</code>
-       * @return The bytes for phone.
-       */
-      public com.google.protobuf.ByteString
-          getPhoneBytes() {
-        java.lang.Object ref = phone_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          phone_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *患者手机号
-       * </pre>
-       *
-       * <code>string phone = 32;</code>
-       * @param value The phone to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPhone(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        phone_ = value;
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *患者手机号
-       * </pre>
-       *
-       * <code>string phone = 32;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPhone() {
-        phone_ = getDefaultInstance().getPhone();
-        bitField0_ = (bitField0_ & ~0x00000800);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *患者手机号
-       * </pre>
-       *
-       * <code>string phone = 32;</code>
-       * @param value The bytes for phone to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPhoneBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        phone_ = value;
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-
       private java.util.List<western_algorithm.WesternAlgorithmClass.CheckListItem> checkList_ =
         java.util.Collections.emptyList();
       private void ensureCheckListIsMutable() {
-        if (!((bitField0_ & 0x00001000) != 0)) {
+        if (!((bitField0_ & 0x00000800) != 0)) {
           checkList_ = new java.util.ArrayList<western_algorithm.WesternAlgorithmClass.CheckListItem>(checkList_);
-          bitField0_ |= 0x00001000;
+          bitField0_ |= 0x00000800;
          }
       }
 
@@ -15026,7 +14934,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearCheckList() {
         if (checkListBuilder_ == null) {
           checkList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00001000);
+          bitField0_ = (bitField0_ & ~0x00000800);
           onChanged();
         } else {
           checkListBuilder_.clear();
@@ -15131,7 +15039,7 @@ public final class InfraredMedicalReportClass {
           checkListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               western_algorithm.WesternAlgorithmClass.CheckListItem, western_algorithm.WesternAlgorithmClass.CheckListItem.Builder, western_algorithm.WesternAlgorithmClass.CheckListItemOrBuilder>(
                   checkList_,
-                  ((bitField0_ & 0x00001000) != 0),
+                  ((bitField0_ & 0x00000800) != 0),
                   getParentForChildren(),
                   isClean());
           checkList_ = null;
@@ -15142,9 +15050,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> positiveList_ =
         java.util.Collections.emptyList();
       private void ensurePositiveListIsMutable() {
-        if (!((bitField0_ & 0x00002000) != 0)) {
+        if (!((bitField0_ & 0x00001000) != 0)) {
           positiveList_ = new java.util.ArrayList<western_algorithm.WesternAlgorithmClass.PositiveListItem>(positiveList_);
-          bitField0_ |= 0x00002000;
+          bitField0_ |= 0x00001000;
          }
       }
 
@@ -15338,7 +15246,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearPositiveList() {
         if (positiveListBuilder_ == null) {
           positiveList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00002000);
+          bitField0_ = (bitField0_ & ~0x00001000);
           onChanged();
         } else {
           positiveListBuilder_.clear();
@@ -15443,7 +15351,7 @@ public final class InfraredMedicalReportClass {
           positiveListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               western_algorithm.WesternAlgorithmClass.PositiveListItem, western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder, western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder>(
                   positiveList_,
-                  ((bitField0_ & 0x00002000) != 0),
+                  ((bitField0_ & 0x00001000) != 0),
                   getParentForChildren(),
                   isClean());
           positiveList_ = null;
@@ -15454,9 +15362,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<western_algorithm.WesternAlgorithmClass.PositiveListItem> algPositiveList_ =
         java.util.Collections.emptyList();
       private void ensureAlgPositiveListIsMutable() {
-        if (!((bitField0_ & 0x00004000) != 0)) {
+        if (!((bitField0_ & 0x00002000) != 0)) {
           algPositiveList_ = new java.util.ArrayList<western_algorithm.WesternAlgorithmClass.PositiveListItem>(algPositiveList_);
-          bitField0_ |= 0x00004000;
+          bitField0_ |= 0x00002000;
          }
       }
 
@@ -15650,7 +15558,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearAlgPositiveList() {
         if (algPositiveListBuilder_ == null) {
           algPositiveList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00004000);
+          bitField0_ = (bitField0_ & ~0x00002000);
           onChanged();
         } else {
           algPositiveListBuilder_.clear();
@@ -15755,7 +15663,7 @@ public final class InfraredMedicalReportClass {
           algPositiveListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               western_algorithm.WesternAlgorithmClass.PositiveListItem, western_algorithm.WesternAlgorithmClass.PositiveListItem.Builder, western_algorithm.WesternAlgorithmClass.PositiveListItemOrBuilder>(
                   algPositiveList_,
-                  ((bitField0_ & 0x00004000) != 0),
+                  ((bitField0_ & 0x00002000) != 0),
                   getParentForChildren(),
                   isClean());
           algPositiveList_ = null;
@@ -15766,9 +15674,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> hbTemps_ =
         java.util.Collections.emptyList();
       private void ensureHbTempsIsMutable() {
-        if (!((bitField0_ & 0x00008000) != 0)) {
+        if (!((bitField0_ & 0x00004000) != 0)) {
           hbTemps_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps>(hbTemps_);
-          bitField0_ |= 0x00008000;
+          bitField0_ |= 0x00004000;
          }
       }
 
@@ -15962,7 +15870,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearHbTemps() {
         if (hbTempsBuilder_ == null) {
           hbTemps_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00008000);
+          bitField0_ = (bitField0_ & ~0x00004000);
           onChanged();
         } else {
           hbTempsBuilder_.clear();
@@ -16067,7 +15975,7 @@ public final class InfraredMedicalReportClass {
           hbTempsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder>(
                   hbTemps_,
-                  ((bitField0_ & 0x00008000) != 0),
+                  ((bitField0_ & 0x00004000) != 0),
                   getParentForChildren(),
                   isClean());
           hbTemps_ = null;
@@ -16078,9 +15986,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps> renDuTemperature_ =
         java.util.Collections.emptyList();
       private void ensureRenDuTemperatureIsMutable() {
-        if (!((bitField0_ & 0x00010000) != 0)) {
+        if (!((bitField0_ & 0x00008000) != 0)) {
           renDuTemperature_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps>(renDuTemperature_);
-          bitField0_ |= 0x00010000;
+          bitField0_ |= 0x00008000;
          }
       }
 
@@ -16274,7 +16182,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearRenDuTemperature() {
         if (renDuTemperatureBuilder_ == null) {
           renDuTemperature_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00010000);
+          bitField0_ = (bitField0_ & ~0x00008000);
           onChanged();
         } else {
           renDuTemperatureBuilder_.clear();
@@ -16379,7 +16287,7 @@ public final class InfraredMedicalReportClass {
           renDuTemperatureBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTemps.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.HbTempsOrBuilder>(
                   renDuTemperature_,
-                  ((bitField0_ & 0x00010000) != 0),
+                  ((bitField0_ & 0x00008000) != 0),
                   getParentForChildren(),
                   isClean());
           renDuTemperature_ = null;
@@ -16390,9 +16298,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<data.medical.InfraredMedicalReportClass.Syndrome> symptonList_ =
         java.util.Collections.emptyList();
       private void ensureSymptonListIsMutable() {
-        if (!((bitField0_ & 0x00020000) != 0)) {
+        if (!((bitField0_ & 0x00010000) != 0)) {
           symptonList_ = new java.util.ArrayList<data.medical.InfraredMedicalReportClass.Syndrome>(symptonList_);
-          bitField0_ |= 0x00020000;
+          bitField0_ |= 0x00010000;
          }
       }
 
@@ -16586,7 +16494,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearSymptonList() {
         if (symptonListBuilder_ == null) {
           symptonList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00020000);
+          bitField0_ = (bitField0_ & ~0x00010000);
           onChanged();
         } else {
           symptonListBuilder_.clear();
@@ -16691,7 +16599,7 @@ public final class InfraredMedicalReportClass {
           symptonListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               data.medical.InfraredMedicalReportClass.Syndrome, data.medical.InfraredMedicalReportClass.Syndrome.Builder, data.medical.InfraredMedicalReportClass.SyndromeOrBuilder>(
                   symptonList_,
-                  ((bitField0_ & 0x00020000) != 0),
+                  ((bitField0_ & 0x00010000) != 0),
                   getParentForChildren(),
                   isClean());
           symptonList_ = null;
@@ -16702,9 +16610,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome> algSymptonList_ =
         java.util.Collections.emptyList();
       private void ensureAlgSymptonListIsMutable() {
-        if (!((bitField0_ & 0x00040000) != 0)) {
+        if (!((bitField0_ & 0x00020000) != 0)) {
           algSymptonList_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome>(algSymptonList_);
-          bitField0_ |= 0x00040000;
+          bitField0_ |= 0x00020000;
          }
       }
 
@@ -16898,7 +16806,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearAlgSymptonList() {
         if (algSymptonListBuilder_ == null) {
           algSymptonList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00040000);
+          bitField0_ = (bitField0_ & ~0x00020000);
           onChanged();
         } else {
           algSymptonListBuilder_.clear();
@@ -17003,7 +16911,7 @@ public final class InfraredMedicalReportClass {
           algSymptonListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome, infrared_v2_algorithm.InfraredV2AlgorithmClass.Syndrome.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.SyndromeOrBuilder>(
                   algSymptonList_,
-                  ((bitField0_ & 0x00040000) != 0),
+                  ((bitField0_ & 0x00020000) != 0),
                   getParentForChildren(),
                   isClean());
           algSymptonList_ = null;
@@ -17014,9 +16922,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution> constitution_ =
         java.util.Collections.emptyList();
       private void ensureConstitutionIsMutable() {
-        if (!((bitField0_ & 0x00080000) != 0)) {
+        if (!((bitField0_ & 0x00040000) != 0)) {
           constitution_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution>(constitution_);
-          bitField0_ |= 0x00080000;
+          bitField0_ |= 0x00040000;
          }
       }
 
@@ -17210,7 +17118,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearConstitution() {
         if (constitutionBuilder_ == null) {
           constitution_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00080000);
+          bitField0_ = (bitField0_ & ~0x00040000);
           onChanged();
         } else {
           constitutionBuilder_.clear();
@@ -17315,7 +17223,7 @@ public final class InfraredMedicalReportClass {
           constitutionBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder>(
                   constitution_,
-                  ((bitField0_ & 0x00080000) != 0),
+                  ((bitField0_ & 0x00040000) != 0),
                   getParentForChildren(),
                   isClean());
           constitution_ = null;
@@ -17326,9 +17234,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution> algConstitution_ =
         java.util.Collections.emptyList();
       private void ensureAlgConstitutionIsMutable() {
-        if (!((bitField0_ & 0x00100000) != 0)) {
+        if (!((bitField0_ & 0x00080000) != 0)) {
           algConstitution_ = new java.util.ArrayList<infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution>(algConstitution_);
-          bitField0_ |= 0x00100000;
+          bitField0_ |= 0x00080000;
          }
       }
 
@@ -17522,7 +17430,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearAlgConstitution() {
         if (algConstitutionBuilder_ == null) {
           algConstitution_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00100000);
+          bitField0_ = (bitField0_ & ~0x00080000);
           onChanged();
         } else {
           algConstitutionBuilder_.clear();
@@ -17627,7 +17535,7 @@ public final class InfraredMedicalReportClass {
           algConstitutionBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution, infrared_v2_algorithm.InfraredV2AlgorithmClass.Constitution.Builder, infrared_v2_algorithm.InfraredV2AlgorithmClass.ConstitutionOrBuilder>(
                   algConstitution_,
-                  ((bitField0_ & 0x00100000) != 0),
+                  ((bitField0_ & 0x00080000) != 0),
                   getParentForChildren(),
                   isClean());
           algConstitution_ = null;
@@ -17660,7 +17568,7 @@ public final class InfraredMedicalReportClass {
       public Builder setStatus(long value) {
 
         status_ = value;
-        bitField0_ |= 0x00200000;
+        bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
@@ -17673,7 +17581,7 @@ public final class InfraredMedicalReportClass {
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
-        bitField0_ = (bitField0_ & ~0x00200000);
+        bitField0_ = (bitField0_ & ~0x00100000);
         status_ = 0L;
         onChanged();
         return this;
@@ -17734,7 +17642,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         clinicCode_ = value;
-        bitField0_ |= 0x00400000;
+        bitField0_ |= 0x00200000;
         onChanged();
         return this;
       }
@@ -17748,7 +17656,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearClinicCode() {
         clinicCode_ = getDefaultInstance().getClinicCode();
-        bitField0_ = (bitField0_ & ~0x00400000);
+        bitField0_ = (bitField0_ & ~0x00200000);
         onChanged();
         return this;
       }
@@ -17766,7 +17674,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         clinicCode_ = value;
-        bitField0_ |= 0x00400000;
+        bitField0_ |= 0x00200000;
         onChanged();
         return this;
       }
@@ -17826,7 +17734,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         clinicName_ = value;
-        bitField0_ |= 0x00800000;
+        bitField0_ |= 0x00400000;
         onChanged();
         return this;
       }
@@ -17840,7 +17748,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearClinicName() {
         clinicName_ = getDefaultInstance().getClinicName();
-        bitField0_ = (bitField0_ & ~0x00800000);
+        bitField0_ = (bitField0_ & ~0x00400000);
         onChanged();
         return this;
       }
@@ -17858,7 +17766,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         clinicName_ = value;
-        bitField0_ |= 0x00800000;
+        bitField0_ |= 0x00400000;
         onChanged();
         return this;
       }
@@ -17918,7 +17826,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         applicationTime_ = value;
-        bitField0_ |= 0x01000000;
+        bitField0_ |= 0x00800000;
         onChanged();
         return this;
       }
@@ -17932,7 +17840,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearApplicationTime() {
         applicationTime_ = getDefaultInstance().getApplicationTime();
-        bitField0_ = (bitField0_ & ~0x01000000);
+        bitField0_ = (bitField0_ & ~0x00800000);
         onChanged();
         return this;
       }
@@ -17950,7 +17858,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         applicationTime_ = value;
-        bitField0_ |= 0x01000000;
+        bitField0_ |= 0x00800000;
         onChanged();
         return this;
       }
@@ -18010,7 +17918,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         checkTime_ = value;
-        bitField0_ |= 0x02000000;
+        bitField0_ |= 0x01000000;
         onChanged();
         return this;
       }
@@ -18024,7 +17932,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearCheckTime() {
         checkTime_ = getDefaultInstance().getCheckTime();
-        bitField0_ = (bitField0_ & ~0x02000000);
+        bitField0_ = (bitField0_ & ~0x01000000);
         onChanged();
         return this;
       }
@@ -18042,7 +17950,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         checkTime_ = value;
-        bitField0_ |= 0x02000000;
+        bitField0_ |= 0x01000000;
         onChanged();
         return this;
       }
@@ -18050,9 +17958,9 @@ public final class InfraredMedicalReportClass {
       private java.util.List<western_algorithm.WesternAlgorithmClass.SubHealthListItem> subHealthList_ =
         java.util.Collections.emptyList();
       private void ensureSubHealthListIsMutable() {
-        if (!((bitField0_ & 0x04000000) != 0)) {
+        if (!((bitField0_ & 0x02000000) != 0)) {
           subHealthList_ = new java.util.ArrayList<western_algorithm.WesternAlgorithmClass.SubHealthListItem>(subHealthList_);
-          bitField0_ |= 0x04000000;
+          bitField0_ |= 0x02000000;
          }
       }
 
@@ -18246,7 +18154,7 @@ public final class InfraredMedicalReportClass {
       public Builder clearSubHealthList() {
         if (subHealthListBuilder_ == null) {
           subHealthList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x04000000);
+          bitField0_ = (bitField0_ & ~0x02000000);
           onChanged();
         } else {
           subHealthListBuilder_.clear();
@@ -18351,7 +18259,7 @@ public final class InfraredMedicalReportClass {
           subHealthListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               western_algorithm.WesternAlgorithmClass.SubHealthListItem, western_algorithm.WesternAlgorithmClass.SubHealthListItem.Builder, western_algorithm.WesternAlgorithmClass.SubHealthListItemOrBuilder>(
                   subHealthList_,
-                  ((bitField0_ & 0x04000000) != 0),
+                  ((bitField0_ & 0x02000000) != 0),
                   getParentForChildren(),
                   isClean());
           subHealthList_ = null;
@@ -18414,7 +18322,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         type_ = value;
-        bitField0_ |= 0x08000000;
+        bitField0_ |= 0x04000000;
         onChanged();
         return this;
       }
@@ -18428,7 +18336,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearType() {
         type_ = getDefaultInstance().getType();
-        bitField0_ = (bitField0_ & ~0x08000000);
+        bitField0_ = (bitField0_ & ~0x04000000);
         onChanged();
         return this;
       }
@@ -18446,7 +18354,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         type_ = value;
-        bitField0_ |= 0x08000000;
+        bitField0_ |= 0x04000000;
         onChanged();
         return this;
       }
@@ -18506,7 +18414,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         version_ = value;
-        bitField0_ |= 0x10000000;
+        bitField0_ |= 0x08000000;
         onChanged();
         return this;
       }
@@ -18520,7 +18428,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearVersion() {
         version_ = getDefaultInstance().getVersion();
-        bitField0_ = (bitField0_ & ~0x10000000);
+        bitField0_ = (bitField0_ & ~0x08000000);
         onChanged();
         return this;
       }
@@ -18538,7 +18446,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         version_ = value;
-        bitField0_ |= 0x10000000;
+        bitField0_ |= 0x08000000;
         onChanged();
         return this;
       }
@@ -18598,7 +18506,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         displayName_ = value;
-        bitField0_ |= 0x20000000;
+        bitField0_ |= 0x10000000;
         onChanged();
         return this;
       }
@@ -18612,7 +18520,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearDisplayName() {
         displayName_ = getDefaultInstance().getDisplayName();
-        bitField0_ = (bitField0_ & ~0x20000000);
+        bitField0_ = (bitField0_ & ~0x10000000);
         onChanged();
         return this;
       }
@@ -18630,7 +18538,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         displayName_ = value;
-        bitField0_ |= 0x20000000;
+        bitField0_ |= 0x10000000;
         onChanged();
         return this;
       }
@@ -18690,7 +18598,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         content_ = value;
-        bitField0_ |= 0x40000000;
+        bitField0_ |= 0x20000000;
         onChanged();
         return this;
       }
@@ -18704,7 +18612,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearContent() {
         content_ = getDefaultInstance().getContent();
-        bitField0_ = (bitField0_ & ~0x40000000);
+        bitField0_ = (bitField0_ & ~0x20000000);
         onChanged();
         return this;
       }
@@ -18722,6 +18630,98 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         content_ = value;
+        bitField0_ |= 0x20000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
+       * <code>string phone = 32;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
+       * <code>string phone = 32;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
+       * <code>string phone = 32;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x40000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
+       * <code>string phone = 32;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x40000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者手机号
+       * </pre>
+       *
+       * <code>string phone = 32;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
         bitField0_ |= 0x40000000;
         onChanged();
         return this;
@@ -20026,26 +20026,26 @@ public final class InfraredMedicalReportClass {
       "\006 \001(\t\022\030\n\020last_update_time\030\007 \001(\t\022\036\n\026repor" +
       "t_recommendations\030\010 \001(\t\022\022\n\npatient_id\030\t " +
       "\001(\t\022\024\n\014patient_name\030\n \001(\t\022\023\n\013patient_age" +
-      "\030\013 \001(\003\022\023\n\013patient_sex\030\014 \001(\003\022\r\n\005phone\030  \001" +
-      "(\t\0224\n\ncheck_list\030\r \003(\0132 .western_algorit" +
-      "hm.CheckListItem\022:\n\rpositive_list\030\016 \003(\0132" +
-      "#.western_algorithm.PositiveListItem\022>\n\021" +
-      "alg_positive_list\030\023 \003(\0132#.western_algori" +
-      "thm.PositiveListItem\0220\n\010hb_temps\030\017 \003(\0132\036" +
-      ".infrared_v2_algorithm.HbTemps\022:\n\022ren_du" +
-      "_temperature\030\020 \003(\0132\036.infrared_v2_algorit" +
-      "hm.HbTemps\022,\n\014sympton_list\030\021 \003(\0132\026.data." +
-      "medical.Syndrome\0229\n\020alg_sympton_list\030\024 \003" +
-      "(\0132\037.infrared_v2_algorithm.Syndrome\0229\n\014c" +
-      "onstitution\030\022 \003(\0132#.infrared_v2_algorith" +
-      "m.Constitution\022=\n\020alg_constitution\030\025 \003(\013" +
-      "2#.infrared_v2_algorithm.Constitution\022\016\n" +
-      "\006status\030\026 \001(\003\022\023\n\013clinic_code\030\027 \001(\t\022\023\n\013cl" +
-      "inic_name\030\030 \001(\t\022\030\n\020application_time\030\031 \001(" +
-      "\t\022\022\n\ncheck_time\030\032 \001(\t\022=\n\017sub_health_list" +
-      "\030\033 \003(\0132$.western_algorithm.SubHealthList" +
-      "Item\022\014\n\004type\030\034 \001(\t\022\017\n\007version\030\035 \001(\t\022\024\n\014d" +
-      "isplay_name\030\036 \001(\t\022\017\n\007content\030\037 \001(\t\"K\n\010Sy" +
+      "\030\013 \001(\003\022\023\n\013patient_sex\030\014 \001(\003\0224\n\ncheck_lis" +
+      "t\030\r \003(\0132 .western_algorithm.CheckListIte" +
+      "m\022:\n\rpositive_list\030\016 \003(\0132#.western_algor" +
+      "ithm.PositiveListItem\022>\n\021alg_positive_li" +
+      "st\030\023 \003(\0132#.western_algorithm.PositiveLis" +
+      "tItem\0220\n\010hb_temps\030\017 \003(\0132\036.infrared_v2_al" +
+      "gorithm.HbTemps\022:\n\022ren_du_temperature\030\020 " +
+      "\003(\0132\036.infrared_v2_algorithm.HbTemps\022,\n\014s" +
+      "ympton_list\030\021 \003(\0132\026.data.medical.Syndrom" +
+      "e\0229\n\020alg_sympton_list\030\024 \003(\0132\037.infrared_v" +
+      "2_algorithm.Syndrome\0229\n\014constitution\030\022 \003" +
+      "(\0132#.infrared_v2_algorithm.Constitution\022" +
+      "=\n\020alg_constitution\030\025 \003(\0132#.infrared_v2_" +
+      "algorithm.Constitution\022\016\n\006status\030\026 \001(\003\022\023" +
+      "\n\013clinic_code\030\027 \001(\t\022\023\n\013clinic_name\030\030 \001(\t" +
+      "\022\030\n\020application_time\030\031 \001(\t\022\022\n\ncheck_time" +
+      "\030\032 \001(\t\022=\n\017sub_health_list\030\033 \003(\0132$.wester" +
+      "n_algorithm.SubHealthListItem\022\014\n\004type\030\034 " +
+      "\001(\t\022\017\n\007version\030\035 \001(\t\022\024\n\014display_name\030\036 \001" +
+      "(\t\022\017\n\007content\030\037 \001(\t\022\r\n\005phone\030  \001(\t\"K\n\010Sy" +
       "ndrome\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013pe" +
       "rformance\030\003 \001(\t\022\016\n\006notice\030\004 \001(\t2\207\005\n\034Infr" +
       "aredMedicalReportService\022j\n\003Get\022\030.data.m" +
@@ -20129,7 +20129,7 @@ public final class InfraredMedicalReportClass {
     internal_static_data_medical_InfraredMedicalReport_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_InfraredMedicalReport_descriptor,
-        new java.lang.String[] { "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "Phone", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", "ClinicCode", "ClinicName", "ApplicationTime", "CheckTime", "SubHealthList", "Type", "Version", "DisplayName", "Content", });
+        new java.lang.String[] { "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", "ClinicCode", "ClinicName", "ApplicationTime", "CheckTime", "SubHealthList", "Type", "Version", "DisplayName", "Content", "Phone", });
     internal_static_data_medical_Syndrome_descriptor =
       getDescriptor().getMessageTypes().get(9);
     internal_static_data_medical_Syndrome_fieldAccessorTable = new

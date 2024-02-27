@@ -1195,8 +1195,6 @@ func (m *InfraredMedicalReport) validate(all bool) error {
 
 	// no validation rules for PatientSex
 
-	// no validation rules for Phone
-
 	for idx, item := range m.GetCheckList() {
 		_, _ = idx, item
 
@@ -1554,6 +1552,8 @@ func (m *InfraredMedicalReport) validate(all bool) error {
 	// no validation rules for DisplayName
 
 	// no validation rules for Content
+
+	// no validation rules for Phone
 
 	if len(errors) > 0 {
 		return InfraredMedicalReportMultiError(errors)
