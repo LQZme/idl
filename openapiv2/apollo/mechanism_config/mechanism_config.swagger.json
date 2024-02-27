@@ -404,7 +404,10 @@
           "title": "关联报告 = 4;"
         },
         "report_names": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
           "title": "关联报告名称 = 4;"
         }
       }

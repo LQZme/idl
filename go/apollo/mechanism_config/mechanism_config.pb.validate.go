@@ -810,8 +810,6 @@ func (m *ConfigItems) validate(all bool) error {
 
 	// no validation rules for ConfigValue
 
-	// no validation rules for ReportNames
-
 	if len(errors) > 0 {
 		return ConfigItemsMultiError(errors)
 	}
