@@ -416,12 +416,12 @@ type ConfigItems struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	ConfigCode  string `protobuf:"bytes,1,opt,name=config_code,json=configCode,proto3" json:"config_code,omitempty"`    // 配置唯一标识
-	ConfigType  string `protobuf:"bytes,2,opt,name=config_type,json=configType,proto3" json:"config_type,omitempty"`    //配置类型 'switch','select','text'
-	ConfigName  string `protobuf:"bytes,3,opt,name=config_name,json=configName,proto3" json:"config_name,omitempty"`    //配置名称
-	ConfigValue string `protobuf:"bytes,4,opt,name=config_value,json=configValue,proto3" json:"config_value,omitempty"` // 配置值
-	ReportIds   string `protobuf:"bytes,5,opt,name=report_ids,json=reportIds,proto3" json:"report_ids,omitempty"`       //关联报告 = 4;
-	ReportNames string `protobuf:"bytes,6,opt,name=report_names,json=reportNames,proto3" json:"report_names,omitempty"` //关联报告名称 = 4;
+	ConfigCode  string   `protobuf:"bytes,1,opt,name=config_code,json=configCode,proto3" json:"config_code,omitempty"`    // 配置唯一标识
+	ConfigType  string   `protobuf:"bytes,2,opt,name=config_type,json=configType,proto3" json:"config_type,omitempty"`    //配置类型 'switch','select','text'
+	ConfigName  string   `protobuf:"bytes,3,opt,name=config_name,json=configName,proto3" json:"config_name,omitempty"`    //配置名称
+	ConfigValue string   `protobuf:"bytes,4,opt,name=config_value,json=configValue,proto3" json:"config_value,omitempty"` // 配置值
+	ReportIds   []string `protobuf:"bytes,5,rep,name=report_ids,json=reportIds,proto3" json:"report_ids,omitempty"`       //关联报告 = 4;
+	ReportNames string   `protobuf:"bytes,6,opt,name=report_names,json=reportNames,proto3" json:"report_names,omitempty"` //关联报告名称 = 4;
 }
 
 func (x *ConfigItems) Reset() {
@@ -484,11 +484,11 @@ func (x *ConfigItems) GetConfigValue() string {
 	return ""
 }
 
-func (x *ConfigItems) GetReportIds() string {
+func (x *ConfigItems) GetReportIds() []string {
 	if x != nil {
 		return x.ReportIds
 	}
-	return ""
+	return nil
 }
 
 func (x *ConfigItems) GetReportNames() string {
@@ -1504,7 +1504,7 @@ var file_apollo_mechanism_config_mechanism_config_proto_rawDesc = []byte{
 	0x66, 0x69, 0x67, 0x4e, 0x61, 0x6d, 0x65, 0x12, 0x21, 0x0a, 0x0c, 0x63, 0x6f, 0x6e, 0x66, 0x69,
 	0x67, 0x5f, 0x76, 0x61, 0x6c, 0x75, 0x65, 0x18, 0x04, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0b, 0x63,
 	0x6f, 0x6e, 0x66, 0x69, 0x67, 0x56, 0x61, 0x6c, 0x75, 0x65, 0x12, 0x1d, 0x0a, 0x0a, 0x72, 0x65,
-	0x70, 0x6f, 0x72, 0x74, 0x5f, 0x69, 0x64, 0x73, 0x18, 0x05, 0x20, 0x01, 0x28, 0x09, 0x52, 0x09,
+	0x70, 0x6f, 0x72, 0x74, 0x5f, 0x69, 0x64, 0x73, 0x18, 0x05, 0x20, 0x03, 0x28, 0x09, 0x52, 0x09,
 	0x72, 0x65, 0x70, 0x6f, 0x72, 0x74, 0x49, 0x64, 0x73, 0x12, 0x21, 0x0a, 0x0c, 0x72, 0x65, 0x70,
 	0x6f, 0x72, 0x74, 0x5f, 0x6e, 0x61, 0x6d, 0x65, 0x73, 0x18, 0x06, 0x20, 0x01, 0x28, 0x09, 0x52,
 	0x0b, 0x72, 0x65, 0x70, 0x6f, 0x72, 0x74, 0x4e, 0x61, 0x6d, 0x65, 0x73, 0x22, 0xc8, 0x02, 0x0a,

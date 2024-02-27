@@ -10187,20 +10187,41 @@ public final class MechanismConfigClass {
      *关联报告 = 4;
      * </pre>
      *
-     * <code>string report_ids = 5;</code>
-     * @return The reportIds.
+     * <code>repeated string report_ids = 5;</code>
+     * @return A list containing the reportIds.
      */
-    java.lang.String getReportIds();
+    java.util.List<java.lang.String>
+        getReportIdsList();
     /**
      * <pre>
      *关联报告 = 4;
      * </pre>
      *
-     * <code>string report_ids = 5;</code>
-     * @return The bytes for reportIds.
+     * <code>repeated string report_ids = 5;</code>
+     * @return The count of reportIds.
+     */
+    int getReportIdsCount();
+    /**
+     * <pre>
+     *关联报告 = 4;
+     * </pre>
+     *
+     * <code>repeated string report_ids = 5;</code>
+     * @param index The index of the element to return.
+     * @return The reportIds at the given index.
+     */
+    java.lang.String getReportIds(int index);
+    /**
+     * <pre>
+     *关联报告 = 4;
+     * </pre>
+     *
+     * <code>repeated string report_ids = 5;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the reportIds at the given index.
      */
     com.google.protobuf.ByteString
-        getReportIdsBytes();
+        getReportIdsBytes(int index);
 
     /**
      * <pre>
@@ -10239,7 +10260,8 @@ public final class MechanismConfigClass {
       configType_ = "";
       configName_ = "";
       configValue_ = "";
-      reportIds_ = "";
+      reportIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
       reportNames_ = "";
     }
 
@@ -10453,49 +10475,55 @@ public final class MechanismConfigClass {
 
     public static final int REPORT_IDS_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object reportIds_ = "";
+    private com.google.protobuf.LazyStringArrayList reportIds_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      *关联报告 = 4;
      * </pre>
      *
-     * <code>string report_ids = 5;</code>
-     * @return The reportIds.
+     * <code>repeated string report_ids = 5;</code>
+     * @return A list containing the reportIds.
      */
-    @java.lang.Override
-    public java.lang.String getReportIds() {
-      java.lang.Object ref = reportIds_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        reportIds_ = s;
-        return s;
-      }
+    public com.google.protobuf.ProtocolStringList
+        getReportIdsList() {
+      return reportIds_;
     }
     /**
      * <pre>
      *关联报告 = 4;
      * </pre>
      *
-     * <code>string report_ids = 5;</code>
-     * @return The bytes for reportIds.
+     * <code>repeated string report_ids = 5;</code>
+     * @return The count of reportIds.
      */
-    @java.lang.Override
+    public int getReportIdsCount() {
+      return reportIds_.size();
+    }
+    /**
+     * <pre>
+     *关联报告 = 4;
+     * </pre>
+     *
+     * <code>repeated string report_ids = 5;</code>
+     * @param index The index of the element to return.
+     * @return The reportIds at the given index.
+     */
+    public java.lang.String getReportIds(int index) {
+      return reportIds_.get(index);
+    }
+    /**
+     * <pre>
+     *关联报告 = 4;
+     * </pre>
+     *
+     * <code>repeated string report_ids = 5;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the reportIds at the given index.
+     */
     public com.google.protobuf.ByteString
-        getReportIdsBytes() {
-      java.lang.Object ref = reportIds_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        reportIds_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+        getReportIdsBytes(int index) {
+      return reportIds_.getByteString(index);
     }
 
     public static final int REPORT_NAMES_FIELD_NUMBER = 6;
@@ -10571,8 +10599,8 @@ public final class MechanismConfigClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configValue_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, configValue_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportIds_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, reportIds_);
+      for (int i = 0; i < reportIds_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, reportIds_.getRaw(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportNames_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, reportNames_);
@@ -10598,8 +10626,13 @@ public final class MechanismConfigClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configValue_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, configValue_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportIds_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, reportIds_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < reportIds_.size(); i++) {
+          dataSize += computeStringSizeNoTag(reportIds_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getReportIdsList().size();
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportNames_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, reportNames_);
@@ -10627,8 +10660,8 @@ public final class MechanismConfigClass {
           .equals(other.getConfigName())) return false;
       if (!getConfigValue()
           .equals(other.getConfigValue())) return false;
-      if (!getReportIds()
-          .equals(other.getReportIds())) return false;
+      if (!getReportIdsList()
+          .equals(other.getReportIdsList())) return false;
       if (!getReportNames()
           .equals(other.getReportNames())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -10650,8 +10683,10 @@ public final class MechanismConfigClass {
       hash = (53 * hash) + getConfigName().hashCode();
       hash = (37 * hash) + CONFIG_VALUE_FIELD_NUMBER;
       hash = (53 * hash) + getConfigValue().hashCode();
-      hash = (37 * hash) + REPORT_IDS_FIELD_NUMBER;
-      hash = (53 * hash) + getReportIds().hashCode();
+      if (getReportIdsCount() > 0) {
+        hash = (37 * hash) + REPORT_IDS_FIELD_NUMBER;
+        hash = (53 * hash) + getReportIdsList().hashCode();
+      }
       hash = (37 * hash) + REPORT_NAMES_FIELD_NUMBER;
       hash = (53 * hash) + getReportNames().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -10789,7 +10824,8 @@ public final class MechanismConfigClass {
         configType_ = "";
         configName_ = "";
         configValue_ = "";
-        reportIds_ = "";
+        reportIds_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         reportNames_ = "";
         return this;
       }
@@ -10837,6 +10873,7 @@ public final class MechanismConfigClass {
           result.configValue_ = configValue_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
+          reportIds_.makeImmutable();
           result.reportIds_ = reportIds_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -10908,9 +10945,14 @@ public final class MechanismConfigClass {
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (!other.getReportIds().isEmpty()) {
-          reportIds_ = other.reportIds_;
-          bitField0_ |= 0x00000010;
+        if (!other.reportIds_.isEmpty()) {
+          if (reportIds_.isEmpty()) {
+            reportIds_ = other.reportIds_;
+            bitField0_ |= 0x00000010;
+          } else {
+            ensureReportIdsIsMutable();
+            reportIds_.addAll(other.reportIds_);
+          }
           onChanged();
         }
         if (!other.getReportNames().isEmpty()) {
@@ -10965,8 +11007,9 @@ public final class MechanismConfigClass {
                 break;
               } // case 34
               case 42: {
-                reportIds_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureReportIdsIsMutable();
+                reportIds_.add(s);
                 break;
               } // case 42
               case 50: {
@@ -11359,61 +11402,78 @@ public final class MechanismConfigClass {
         return this;
       }
 
-      private java.lang.Object reportIds_ = "";
-      /**
-       * <pre>
-       *关联报告 = 4;
-       * </pre>
-       *
-       * <code>string report_ids = 5;</code>
-       * @return The reportIds.
-       */
-      public java.lang.String getReportIds() {
-        java.lang.Object ref = reportIds_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          reportIds_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.LazyStringArrayList reportIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureReportIdsIsMutable() {
+        if (!reportIds_.isModifiable()) {
+          reportIds_ = new com.google.protobuf.LazyStringArrayList(reportIds_);
         }
+        bitField0_ |= 0x00000010;
       }
       /**
        * <pre>
        *关联报告 = 4;
        * </pre>
        *
-       * <code>string report_ids = 5;</code>
-       * @return The bytes for reportIds.
+       * <code>repeated string report_ids = 5;</code>
+       * @return A list containing the reportIds.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getReportIdsList() {
+        reportIds_.makeImmutable();
+        return reportIds_;
+      }
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>repeated string report_ids = 5;</code>
+       * @return The count of reportIds.
+       */
+      public int getReportIdsCount() {
+        return reportIds_.size();
+      }
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>repeated string report_ids = 5;</code>
+       * @param index The index of the element to return.
+       * @return The reportIds at the given index.
+       */
+      public java.lang.String getReportIds(int index) {
+        return reportIds_.get(index);
+      }
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>repeated string report_ids = 5;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the reportIds at the given index.
        */
       public com.google.protobuf.ByteString
-          getReportIdsBytes() {
-        java.lang.Object ref = reportIds_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          reportIds_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+          getReportIdsBytes(int index) {
+        return reportIds_.getByteString(index);
       }
       /**
        * <pre>
        *关联报告 = 4;
        * </pre>
        *
-       * <code>string report_ids = 5;</code>
+       * <code>repeated string report_ids = 5;</code>
+       * @param index The index to set the value at.
        * @param value The reportIds to set.
        * @return This builder for chaining.
        */
       public Builder setReportIds(
-          java.lang.String value) {
+          int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        reportIds_ = value;
+        ensureReportIdsIsMutable();
+        reportIds_.set(index, value);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
@@ -11423,12 +11483,16 @@ public final class MechanismConfigClass {
        *关联报告 = 4;
        * </pre>
        *
-       * <code>string report_ids = 5;</code>
+       * <code>repeated string report_ids = 5;</code>
+       * @param value The reportIds to add.
        * @return This builder for chaining.
        */
-      public Builder clearReportIds() {
-        reportIds_ = getDefaultInstance().getReportIds();
-        bitField0_ = (bitField0_ & ~0x00000010);
+      public Builder addReportIds(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureReportIdsIsMutable();
+        reportIds_.add(value);
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -11437,15 +11501,49 @@ public final class MechanismConfigClass {
        *关联报告 = 4;
        * </pre>
        *
-       * <code>string report_ids = 5;</code>
-       * @param value The bytes for reportIds to set.
+       * <code>repeated string report_ids = 5;</code>
+       * @param values The reportIds to add.
        * @return This builder for chaining.
        */
-      public Builder setReportIdsBytes(
+      public Builder addAllReportIds(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureReportIdsIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, reportIds_);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>repeated string report_ids = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReportIds() {
+        reportIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000010);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>repeated string report_ids = 5;</code>
+       * @param value The bytes of the reportIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addReportIdsBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        reportIds_ = value;
+        ensureReportIdsIsMutable();
+        reportIds_.add(value);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
@@ -22759,7 +22857,7 @@ public final class MechanismConfigClass {
       "hanism_config.ConfigItems\"\214\001\n\013ConfigItem" +
       "s\022\023\n\013config_code\030\001 \001(\t\022\023\n\013config_type\030\002 " +
       "\001(\t\022\023\n\013config_name\030\003 \001(\t\022\024\n\014config_value" +
-      "\030\004 \001(\t\022\022\n\nreport_ids\030\005 \001(\t\022\024\n\014report_nam" +
+      "\030\004 \001(\t\022\022\n\nreport_ids\030\005 \003(\t\022\024\n\014report_nam" +
       "es\030\006 \001(\t\"\201\002\n\031AuthorizeMechanismRequest\022H" +
       "\n\005items\030\001 \003(\01329.apollo.mechanism_config." +
       "AuthorizeMechanismRequest.Nested\022\026\n\016mech" +

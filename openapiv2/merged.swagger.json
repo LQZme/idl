@@ -13649,8 +13649,11 @@
 					"type": "string"
 				},
 				"report_ids": {
+					"items": {
+						"type": "string"
+					},
 					"title": "关联报告 = 4;",
-					"type": "string"
+					"type": "array"
 				},
 				"report_names": {
 					"title": "关联报告名称 = 4;",
