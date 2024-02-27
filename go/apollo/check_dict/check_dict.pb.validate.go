@@ -406,6 +406,8 @@ func (m *CheckDictUpdateRequest) validate(all bool) error {
 
 	// no validation rules for Operator
 
+	// no validation rules for Id
+
 	if len(errors) > 0 {
 		return CheckDictUpdateRequestMultiError(errors)
 	}

@@ -10308,6 +10308,10 @@
 					"title": "检查名称",
 					"type": "string"
 				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
 				"operator": {
 					"title": "创建人",
 					"type": "string"

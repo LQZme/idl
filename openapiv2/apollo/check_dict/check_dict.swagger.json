@@ -401,6 +401,10 @@
             "type": "string"
           },
           "title": "问卷code"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
         }
       }
     },
