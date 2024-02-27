@@ -32,6 +32,8 @@ type QiboConsultationServiceClient interface {
 	TreatmentRecommend(ctx context.Context, in *ConsultationRequest, opts ...grpc.CallOption) (*TreatmentRecommendResponse, error)
 	// 点赞/点踩
 	Feedback(ctx context.Context, in *QiboFeedbackRecord, opts ...grpc.CallOption) (*QiboFeedbackRecord, error)
+	// 获取最近一次各检查结果
+	GetLastChecks(ctx context.Context, in *GetLastChecksStatusRequest, opts ...grpc.CallOption) (*GetLastChecksStatusResponse, error)
 }
 
 type qiboConsultationServiceClient struct {
@@ -87,6 +89,15 @@ func (c *qiboConsultationServiceClient) Feedback(ctx context.Context, in *QiboFe
 	return out, nil
 }
 
+func (c *qiboConsultationServiceClient) GetLastChecks(ctx context.Context, in *GetLastChecksStatusRequest, opts ...grpc.CallOption) (*GetLastChecksStatusResponse, error) {
+	out := new(GetLastChecksStatusResponse)
+	err := c.cc.Invoke(ctx, "/apollo.qibo_consultation.QiboConsultationService/GetLastChecks", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // QiboConsultationServiceServer is the server API for QiboConsultationService service.
 // All implementations must embed UnimplementedQiboConsultationServiceServer
 // for forward compatibility
@@ -100,6 +111,8 @@ type QiboConsultationServiceServer interface {
 	TreatmentRecommend(context.Context, *ConsultationRequest) (*TreatmentRecommendResponse, error)
 	// 点赞/点踩
 	Feedback(context.Context, *QiboFeedbackRecord) (*QiboFeedbackRecord, error)
+	// 获取最近一次各检查结果
+	GetLastChecks(context.Context, *GetLastChecksStatusRequest) (*GetLastChecksStatusResponse, error)
 	mustEmbedUnimplementedQiboConsultationServiceServer()
 }
 
@@ -121,6 +134,9 @@ func (UnimplementedQiboConsultationServiceServer) TreatmentRecommend(context.Con
 }
 func (UnimplementedQiboConsultationServiceServer) Feedback(context.Context, *QiboFeedbackRecord) (*QiboFeedbackRecord, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Feedback not implemented")
+}
+func (UnimplementedQiboConsultationServiceServer) GetLastChecks(context.Context, *GetLastChecksStatusRequest) (*GetLastChecksStatusResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetLastChecks not implemented")
 }
 func (UnimplementedQiboConsultationServiceServer) mustEmbedUnimplementedQiboConsultationServiceServer() {
 }
@@ -226,6 +242,24 @@ func _QiboConsultationService_Feedback_Handler(srv interface{}, ctx context.Cont
 	return interceptor(ctx, in, info, handler)
 }
 
+func _QiboConsultationService_GetLastChecks_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetLastChecksStatusRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(QiboConsultationServiceServer).GetLastChecks(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.qibo_consultation.QiboConsultationService/GetLastChecks",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(QiboConsultationServiceServer).GetLastChecks(ctx, req.(*GetLastChecksStatusRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // QiboConsultationService_ServiceDesc is the grpc.ServiceDesc for QiboConsultationService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -252,6 +286,10 @@ var QiboConsultationService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Feedback",
 			Handler:    _QiboConsultationService_Feedback_Handler,
+		},
+		{
+			MethodName: "GetLastChecks",
+			Handler:    _QiboConsultationService_GetLastChecks_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

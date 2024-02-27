@@ -173,6 +173,37 @@ public final class QiboConsultationServiceGrpc {
     return getFeedbackMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusRequest,
+      apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusResponse> getGetLastChecksMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetLastChecks",
+      requestType = apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusRequest.class,
+      responseType = apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusRequest,
+      apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusResponse> getGetLastChecksMethod() {
+    io.grpc.MethodDescriptor<apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusRequest, apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusResponse> getGetLastChecksMethod;
+    if ((getGetLastChecksMethod = QiboConsultationServiceGrpc.getGetLastChecksMethod) == null) {
+      synchronized (QiboConsultationServiceGrpc.class) {
+        if ((getGetLastChecksMethod = QiboConsultationServiceGrpc.getGetLastChecksMethod) == null) {
+          QiboConsultationServiceGrpc.getGetLastChecksMethod = getGetLastChecksMethod =
+              io.grpc.MethodDescriptor.<apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusRequest, apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetLastChecks"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new QiboConsultationServiceMethodDescriptorSupplier("GetLastChecks"))
+              .build();
+        }
+      }
+    }
+    return getGetLastChecksMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -271,6 +302,16 @@ public final class QiboConsultationServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getFeedbackMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 获取最近一次各检查结果
+     * </pre>
+     */
+    public void getLastChecks(apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusRequest request,
+        io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetLastChecksMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -308,6 +349,13 @@ public final class QiboConsultationServiceGrpc {
                 apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord,
                 apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord>(
                   this, METHODID_FEEDBACK)))
+          .addMethod(
+            getGetLastChecksMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusRequest,
+                apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusResponse>(
+                  this, METHODID_GET_LAST_CHECKS)))
           .build();
     }
   }
@@ -380,6 +428,17 @@ public final class QiboConsultationServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getFeedbackMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 获取最近一次各检查结果
+     * </pre>
+     */
+    public void getLastChecks(apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusRequest request,
+        io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetLastChecksMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -444,6 +503,16 @@ public final class QiboConsultationServiceGrpc {
     public apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord feedback(apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getFeedbackMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取最近一次各检查结果
+     * </pre>
+     */
+    public apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusResponse getLastChecks(apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetLastChecksMethod(), getCallOptions(), request);
     }
   }
 
@@ -515,6 +584,17 @@ public final class QiboConsultationServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getFeedbackMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 获取最近一次各检查结果
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusResponse> getLastChecks(
+        apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetLastChecksMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CONSULTATION = 0;
@@ -522,6 +602,7 @@ public final class QiboConsultationServiceGrpc {
   private static final int METHODID_DIAGNOSIS = 2;
   private static final int METHODID_TREATMENT_RECOMMEND = 3;
   private static final int METHODID_FEEDBACK = 4;
+  private static final int METHODID_GET_LAST_CHECKS = 5;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -559,6 +640,10 @@ public final class QiboConsultationServiceGrpc {
         case METHODID_FEEDBACK:
           serviceImpl.feedback((apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord) request,
               (io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.QiboFeedbackRecord>) responseObserver);
+          break;
+        case METHODID_GET_LAST_CHECKS:
+          serviceImpl.getLastChecks((apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.qibo_consultation.QiboConsultationClass.GetLastChecksStatusResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -626,6 +711,7 @@ public final class QiboConsultationServiceGrpc {
               .addMethod(getDiagnosisMethod())
               .addMethod(getTreatmentRecommendMethod())
               .addMethod(getFeedbackMethod())
+              .addMethod(getGetLastChecksMethod())
               .build();
         }
       }
