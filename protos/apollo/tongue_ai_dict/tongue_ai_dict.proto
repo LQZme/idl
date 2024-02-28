@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+package apollo.tongue_ai_dict;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/tongue_ai_dict";
+option java_package = "apollo.tongueAiDict";
+option java_outer_classname = "TongueAiDictOuterClass";
+import "google/api/annotations.proto";
+
+
+service TongueAiDictService {
+  // 获取
+  rpc Get(GetRequest) returns(TongueAiDict) {
+    option (google.api.http) = {
+      get: "/v1/tongue_ai_dict/{code}"
+    };
+  };
+}
+
+message GetRequest {
+  string code = 1;
+}
+
+message TongueAiDict {
+  int64 id = 1;
+  string code = 2; // 编码
+  string name = 3; // 名称
+}
