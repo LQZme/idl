@@ -1,0 +1,145 @@
+syntax = "proto3";
+////舌面算法结构
+package tongue_algorithm;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/algo/tongue_algorithm";
+option java_package = "tongue_algorithm";
+option java_outer_classname = "TongueAlgorithmClass";
+
+// 舌质实体
+message TongueNature {
+  string tongue_color = 1; // 质色 =[‘淡’, ‘淡红’, ‘红’, ‘绛’, ‘紫’, ‘暗’]
+  repeated string code = 2;
+}
+
+// 舌形实体
+message TongueShape {
+  string ganyudian = 1; //肝郁点= [‘无’, ‘有’]
+  string crack = 2; //裂纹 = [‘无’, ‘有’]
+  string prickly = 3; //芒刺 = [‘无’, ‘有’]
+  string chihen = 4; //齿痕= [‘无’, ‘有’]
+  string laonen = 5; //老嫩= [‘正常’, ‘老’, ‘嫩’]
+  string baopangzhang = 6; //薄胖胀= [‘正常’, ‘瘦薄’, ‘胖大’, ‘肿胀’]
+  repeated string code = 7;
+}
+
+// 舌苔形质实体
+message TongueCoatingTexture {
+  string runzao = 1; //string	润燥 = [‘燥’, ‘润’]
+  string cao = 2; //string	糙 = [‘无’, ‘有’]
+  string bao = 3; //string	剥 = [‘无’, ‘有’]
+  string yingxian = 4; //string	缨线 = [‘无’, ‘有’]
+  string baohou = 5; //string	薄厚 = [‘薄’, ‘厚’]
+  string ni = 6; //string	腻 = [‘无’, ‘有’]
+  string shuihua = 7; //string	水滑 = [‘无’, ‘有’]
+  string fu = 8; //string	腐 = [‘无’, ‘有’]
+  repeated string code = 9;
+}
+
+// 苔色实体
+message CoatingColor {
+  string piantai = 1; //string	偏苔 = [‘无’, ‘有’]
+  string taise = 2; //string	苔色 =[‘白’, ‘黄’, ‘深黄’, ‘灰’, ‘灰黑’, ‘黑’]
+  repeated string code = 3;
+}
+
+// 舌态实体
+message TongueStatus {
+  string waixie = 1; //array	歪斜 = [‘无’, ‘有’]
+  repeated string code = 2;
+}
+
+// 特征内容
+message Feature {
+  TongueNature tongue_nature = 1;
+  TongueShape tongue_shape = 2;
+  TongueCoatingTexture tongue_coating_texture = 3;
+  CoatingColor coating_color = 4;
+  TongueStatus tongue_status = 5;
+
+}
+
+// 日常食物
+message Food {
+  string name = 1; // 食物名称
+  string desc = 2; // 食物功效
+}
+
+
+// 药食同源
+message Homologou {
+  string name = 1; // 药食同源名称
+  string desc = 2; // 药食同源功效
+}
+
+// 食谱
+message Cookbook {
+  string name = 1; // 食谱名称
+  string desc = 2; // 食谱功效
+  string formula = 3; // 食谱配方
+}
+
+// 情绪调节
+message Emotion {
+  string name = 1; // 情绪调节名称
+  string desc = 2; // 情绪调节描述
+}
+
+
+// 文娱
+message Entertainment {
+  string name = 1; // 文娱名称
+  string desc = 2; // 文娱描述
+}
+
+// 文娱
+message Sport {
+  string name = 1; // 运动名称
+  string desc = 2; // 运动描述
+  string taboo = 3; // 运动禁忌
+}
+
+
+message Plan {
+    repeated Food food = 1;
+    repeated Homologou homologous = 2;
+    repeated Cookbook cookbook = 3;
+    repeated Emotion emotion = 4;
+    repeated Entertainment entertainment = 5;
+    repeated Sport sports = 6;
+}
+
+// 证型list
+message Syndrome {
+  string code = 1; // 证型编码
+  string name = 2; //证型名称
+  string risk = 3; //健康风险提示
+  string desc = 4; //健康风险提示临床意义
+}
+
+// 干预内容
+message Recommend {
+  string code = 1;
+  string name = 2;
+  repeated Plan plan = 3;
+}
+
+//舌面算法data
+message Data {
+  string request_id = 1; // 请求id
+  string check_id = 2;//检查记录ID
+  string algo_version = 3;//算法版本
+  Feature feature = 4;//特征内容
+  repeated Syndrome syndromes = 5;//证型list
+  repeated Recommend recommend = 6;//干预内容
+  int64 score = 7; // 健康分数
+
+
+}
+
+//舌面算法
+message TongueAlgorithmResponse {
+  int64 code = 1;//状态码200 成功 500 失败
+  string msg = 2;//返回状态内容
+  Data data = 3;
+}
