@@ -8846,6 +8846,37 @@
 				]
 			}
 		},
+		"/v1/tongue_ai_dict/{code}": {
+			"get": {
+				"operationId": "TongueAiDictService_Get",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "code",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/tongue_ai_dictTongueAiDict"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取",
+				"tags": [
+					"TongueAiDictService"
+				]
+			}
+		},
 		"/v1/tongue_pulse": {
 			"get": {
 				"operationId": "TonguePulseService_List",
@@ -25580,6 +25611,23 @@
 				}
 			},
 			"title": "中医治则治法字典表",
+			"type": "object"
+		},
+		"tongue_ai_dictTongueAiDict": {
+			"properties": {
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"tongue_pulseListResponse": {
