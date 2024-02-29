@@ -7,6 +7,7 @@ option java_package = "apollo.qibo_consultation";
 option java_outer_classname = "QiboConsultationClass";
 import "google/api/annotations.proto";
 import "apollo/assisted_consultation/assisted_consultation.proto";
+import "apollo/external_treatment_plan/external_treatment_plan.proto";
 
 // 岐伯问诊服务
 service QiboConsultationService {
@@ -123,6 +124,7 @@ message Recommend {
   repeated string coated_tongue = 16; // 舌苔
   repeated string tongue_quality = 17; // 舌质
   repeated string pulse_pattern = 18; // 脉象
+  repeated apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19; // 外治方案列表
 }
 
 message DiagnosisItem {
