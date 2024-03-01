@@ -1260,21 +1260,55 @@ public final class InfraredMedicalReportClass {
     data.medical.InfraredMedicalReportClass.ArmpitOtherDescOrBuilder getArmpitOtherDescOrBuilder();
 
     /**
-     * <code>repeated int32 artery_checked = 7;</code>
-     * @return A list containing the arteryChecked.
+     * <code>repeated .data.medical.Artery artery_checked = 7;</code>
      */
-    java.util.List<java.lang.Integer> getArteryCheckedList();
+    java.util.List<data.medical.InfraredMedicalReportClass.Artery> 
+        getArteryCheckedList();
     /**
-     * <code>repeated int32 artery_checked = 7;</code>
-     * @return The count of arteryChecked.
+     * <code>repeated .data.medical.Artery artery_checked = 7;</code>
+     */
+    data.medical.InfraredMedicalReportClass.Artery getArteryChecked(int index);
+    /**
+     * <code>repeated .data.medical.Artery artery_checked = 7;</code>
      */
     int getArteryCheckedCount();
     /**
-     * <code>repeated int32 artery_checked = 7;</code>
-     * @param index The index of the element to return.
-     * @return The arteryChecked at the given index.
+     * <code>repeated .data.medical.Artery artery_checked = 7;</code>
      */
-    int getArteryChecked(int index);
+    java.util.List<? extends data.medical.InfraredMedicalReportClass.ArteryOrBuilder> 
+        getArteryCheckedOrBuilderList();
+    /**
+     * <code>repeated .data.medical.Artery artery_checked = 7;</code>
+     */
+    data.medical.InfraredMedicalReportClass.ArteryOrBuilder getArteryCheckedOrBuilder(
+        int index);
+
+    /**
+     * <code>.data.medical.Position position = 8;</code>
+     * @return Whether the position field is set.
+     */
+    boolean hasPosition();
+    /**
+     * <code>.data.medical.Position position = 8;</code>
+     * @return The position.
+     */
+    data.medical.InfraredMedicalReportClass.Position getPosition();
+    /**
+     * <code>.data.medical.Position position = 8;</code>
+     */
+    data.medical.InfraredMedicalReportClass.PositionOrBuilder getPositionOrBuilder();
+
+    /**
+     * <code>string radio_Value = 9;</code>
+     * @return The radioValue.
+     */
+    java.lang.String getRadioValue();
+    /**
+     * <code>string radio_Value = 9;</code>
+     * @return The bytes for radioValue.
+     */
+    com.google.protobuf.ByteString
+        getRadioValueBytes();
   }
   /**
    * <pre>
@@ -1296,7 +1330,8 @@ public final class InfraredMedicalReportClass {
       axillaryLymphNodes_ = java.util.Collections.emptyList();
       risk_ = "";
       recommend_ = "";
-      arteryChecked_ = emptyIntList();
+      arteryChecked_ = java.util.Collections.emptyList();
+      radioValue_ = "";
     }
 
     @java.lang.Override
@@ -1518,32 +1553,109 @@ public final class InfraredMedicalReportClass {
 
     public static final int ARTERY_CHECKED_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList arteryChecked_;
+    private java.util.List<data.medical.InfraredMedicalReportClass.Artery> arteryChecked_;
     /**
-     * <code>repeated int32 artery_checked = 7;</code>
-     * @return A list containing the arteryChecked.
+     * <code>repeated .data.medical.Artery artery_checked = 7;</code>
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getArteryCheckedList() {
+    public java.util.List<data.medical.InfraredMedicalReportClass.Artery> getArteryCheckedList() {
       return arteryChecked_;
     }
     /**
-     * <code>repeated int32 artery_checked = 7;</code>
-     * @return The count of arteryChecked.
+     * <code>repeated .data.medical.Artery artery_checked = 7;</code>
      */
+    @java.lang.Override
+    public java.util.List<? extends data.medical.InfraredMedicalReportClass.ArteryOrBuilder> 
+        getArteryCheckedOrBuilderList() {
+      return arteryChecked_;
+    }
+    /**
+     * <code>repeated .data.medical.Artery artery_checked = 7;</code>
+     */
+    @java.lang.Override
     public int getArteryCheckedCount() {
       return arteryChecked_.size();
     }
     /**
-     * <code>repeated int32 artery_checked = 7;</code>
-     * @param index The index of the element to return.
-     * @return The arteryChecked at the given index.
+     * <code>repeated .data.medical.Artery artery_checked = 7;</code>
      */
-    public int getArteryChecked(int index) {
-      return arteryChecked_.getInt(index);
+    @java.lang.Override
+    public data.medical.InfraredMedicalReportClass.Artery getArteryChecked(int index) {
+      return arteryChecked_.get(index);
     }
-    private int arteryCheckedMemoizedSerializedSize = -1;
+    /**
+     * <code>repeated .data.medical.Artery artery_checked = 7;</code>
+     */
+    @java.lang.Override
+    public data.medical.InfraredMedicalReportClass.ArteryOrBuilder getArteryCheckedOrBuilder(
+        int index) {
+      return arteryChecked_.get(index);
+    }
+
+    public static final int POSITION_FIELD_NUMBER = 8;
+    private data.medical.InfraredMedicalReportClass.Position position_;
+    /**
+     * <code>.data.medical.Position position = 8;</code>
+     * @return Whether the position field is set.
+     */
+    @java.lang.Override
+    public boolean hasPosition() {
+      return position_ != null;
+    }
+    /**
+     * <code>.data.medical.Position position = 8;</code>
+     * @return The position.
+     */
+    @java.lang.Override
+    public data.medical.InfraredMedicalReportClass.Position getPosition() {
+      return position_ == null ? data.medical.InfraredMedicalReportClass.Position.getDefaultInstance() : position_;
+    }
+    /**
+     * <code>.data.medical.Position position = 8;</code>
+     */
+    @java.lang.Override
+    public data.medical.InfraredMedicalReportClass.PositionOrBuilder getPositionOrBuilder() {
+      return position_ == null ? data.medical.InfraredMedicalReportClass.Position.getDefaultInstance() : position_;
+    }
+
+    public static final int RADIO_VALUE_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object radioValue_ = "";
+    /**
+     * <code>string radio_Value = 9;</code>
+     * @return The radioValue.
+     */
+    @java.lang.Override
+    public java.lang.String getRadioValue() {
+      java.lang.Object ref = radioValue_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        radioValue_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string radio_Value = 9;</code>
+     * @return The bytes for radioValue.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRadioValueBytes() {
+      java.lang.Object ref = radioValue_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        radioValue_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -1559,7 +1671,6 @@ public final class InfraredMedicalReportClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      getSerializedSize();
       if (left_ != null) {
         output.writeMessage(1, getLeft());
       }
@@ -1578,12 +1689,14 @@ public final class InfraredMedicalReportClass {
       if (armpitOtherDesc_ != null) {
         output.writeMessage(6, getArmpitOtherDesc());
       }
-      if (getArteryCheckedList().size() > 0) {
-        output.writeUInt32NoTag(58);
-        output.writeUInt32NoTag(arteryCheckedMemoizedSerializedSize);
-      }
       for (int i = 0; i < arteryChecked_.size(); i++) {
-        output.writeInt32NoTag(arteryChecked_.getInt(i));
+        output.writeMessage(7, arteryChecked_.get(i));
+      }
+      if (position_ != null) {
+        output.writeMessage(8, getPosition());
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(radioValue_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, radioValue_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1616,19 +1729,16 @@ public final class InfraredMedicalReportClass {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(6, getArmpitOtherDesc());
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < arteryChecked_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeInt32SizeNoTag(arteryChecked_.getInt(i));
-        }
-        size += dataSize;
-        if (!getArteryCheckedList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        arteryCheckedMemoizedSerializedSize = dataSize;
+      for (int i = 0; i < arteryChecked_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(7, arteryChecked_.get(i));
+      }
+      if (position_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(8, getPosition());
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(radioValue_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, radioValue_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1668,6 +1778,13 @@ public final class InfraredMedicalReportClass {
       }
       if (!getArteryCheckedList()
           .equals(other.getArteryCheckedList())) return false;
+      if (hasPosition() != other.hasPosition()) return false;
+      if (hasPosition()) {
+        if (!getPosition()
+            .equals(other.getPosition())) return false;
+      }
+      if (!getRadioValue()
+          .equals(other.getRadioValue())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1703,6 +1820,12 @@ public final class InfraredMedicalReportClass {
         hash = (37 * hash) + ARTERY_CHECKED_FIELD_NUMBER;
         hash = (53 * hash) + getArteryCheckedList().hashCode();
       }
+      if (hasPosition()) {
+        hash = (37 * hash) + POSITION_FIELD_NUMBER;
+        hash = (53 * hash) + getPosition().hashCode();
+      }
+      hash = (37 * hash) + RADIO_VALUE_FIELD_NUMBER;
+      hash = (53 * hash) + getRadioValue().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1862,7 +1985,19 @@ public final class InfraredMedicalReportClass {
           armpitOtherDescBuilder_.dispose();
           armpitOtherDescBuilder_ = null;
         }
-        arteryChecked_ = emptyIntList();
+        if (arteryCheckedBuilder_ == null) {
+          arteryChecked_ = java.util.Collections.emptyList();
+        } else {
+          arteryChecked_ = null;
+          arteryCheckedBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000040);
+        position_ = null;
+        if (positionBuilder_ != null) {
+          positionBuilder_.dispose();
+          positionBuilder_ = null;
+        }
+        radioValue_ = "";
         return this;
       }
 
@@ -1905,11 +2040,15 @@ public final class InfraredMedicalReportClass {
         } else {
           result.axillaryLymphNodes_ = axillaryLymphNodesBuilder_.build();
         }
-        if (((bitField0_ & 0x00000040) != 0)) {
-          arteryChecked_.makeImmutable();
-          bitField0_ = (bitField0_ & ~0x00000040);
+        if (arteryCheckedBuilder_ == null) {
+          if (((bitField0_ & 0x00000040) != 0)) {
+            arteryChecked_ = java.util.Collections.unmodifiableList(arteryChecked_);
+            bitField0_ = (bitField0_ & ~0x00000040);
+          }
+          result.arteryChecked_ = arteryChecked_;
+        } else {
+          result.arteryChecked_ = arteryCheckedBuilder_.build();
         }
-        result.arteryChecked_ = arteryChecked_;
       }
 
       private void buildPartial0(data.medical.InfraredMedicalReportClass.BreastExamReport result) {
@@ -1934,6 +2073,14 @@ public final class InfraredMedicalReportClass {
           result.armpitOtherDesc_ = armpitOtherDescBuilder_ == null
               ? armpitOtherDesc_
               : armpitOtherDescBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.position_ = positionBuilder_ == null
+              ? position_
+              : positionBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.radioValue_ = radioValue_;
         }
       }
 
@@ -2026,14 +2173,38 @@ public final class InfraredMedicalReportClass {
         if (other.hasArmpitOtherDesc()) {
           mergeArmpitOtherDesc(other.getArmpitOtherDesc());
         }
-        if (!other.arteryChecked_.isEmpty()) {
-          if (arteryChecked_.isEmpty()) {
-            arteryChecked_ = other.arteryChecked_;
-            bitField0_ = (bitField0_ & ~0x00000040);
-          } else {
-            ensureArteryCheckedIsMutable();
-            arteryChecked_.addAll(other.arteryChecked_);
+        if (arteryCheckedBuilder_ == null) {
+          if (!other.arteryChecked_.isEmpty()) {
+            if (arteryChecked_.isEmpty()) {
+              arteryChecked_ = other.arteryChecked_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+            } else {
+              ensureArteryCheckedIsMutable();
+              arteryChecked_.addAll(other.arteryChecked_);
+            }
+            onChanged();
           }
+        } else {
+          if (!other.arteryChecked_.isEmpty()) {
+            if (arteryCheckedBuilder_.isEmpty()) {
+              arteryCheckedBuilder_.dispose();
+              arteryCheckedBuilder_ = null;
+              arteryChecked_ = other.arteryChecked_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+              arteryCheckedBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getArteryCheckedFieldBuilder() : null;
+            } else {
+              arteryCheckedBuilder_.addAllMessages(other.arteryChecked_);
+            }
+          }
+        }
+        if (other.hasPosition()) {
+          mergePosition(other.getPosition());
+        }
+        if (!other.getRadioValue().isEmpty()) {
+          radioValue_ = other.radioValue_;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -2106,22 +2277,31 @@ public final class InfraredMedicalReportClass {
                 bitField0_ |= 0x00000020;
                 break;
               } // case 50
-              case 56: {
-                int v = input.readInt32();
-                ensureArteryCheckedIsMutable();
-                arteryChecked_.addInt(v);
-                break;
-              } // case 56
               case 58: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureArteryCheckedIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  arteryChecked_.addInt(input.readInt32());
+                data.medical.InfraredMedicalReportClass.Artery m =
+                    input.readMessage(
+                        data.medical.InfraredMedicalReportClass.Artery.parser(),
+                        extensionRegistry);
+                if (arteryCheckedBuilder_ == null) {
+                  ensureArteryCheckedIsMutable();
+                  arteryChecked_.add(m);
+                } else {
+                  arteryCheckedBuilder_.addMessage(m);
                 }
-                input.popLimit(limit);
                 break;
               } // case 58
+              case 66: {
+                input.readMessage(
+                    getPositionFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                radioValue_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2880,83 +3060,433 @@ public final class InfraredMedicalReportClass {
         return armpitOtherDescBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList arteryChecked_ = emptyIntList();
+      private java.util.List<data.medical.InfraredMedicalReportClass.Artery> arteryChecked_ =
+        java.util.Collections.emptyList();
       private void ensureArteryCheckedIsMutable() {
         if (!((bitField0_ & 0x00000040) != 0)) {
-          arteryChecked_ = mutableCopy(arteryChecked_);
+          arteryChecked_ = new java.util.ArrayList<data.medical.InfraredMedicalReportClass.Artery>(arteryChecked_);
           bitField0_ |= 0x00000040;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.InfraredMedicalReportClass.Artery, data.medical.InfraredMedicalReportClass.Artery.Builder, data.medical.InfraredMedicalReportClass.ArteryOrBuilder> arteryCheckedBuilder_;
+
+      /**
+       * <code>repeated .data.medical.Artery artery_checked = 7;</code>
+       */
+      public java.util.List<data.medical.InfraredMedicalReportClass.Artery> getArteryCheckedList() {
+        if (arteryCheckedBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(arteryChecked_);
+        } else {
+          return arteryCheckedBuilder_.getMessageList();
         }
       }
       /**
-       * <code>repeated int32 artery_checked = 7;</code>
-       * @return A list containing the arteryChecked.
-       */
-      public java.util.List<java.lang.Integer>
-          getArteryCheckedList() {
-        return ((bitField0_ & 0x00000040) != 0) ?
-                 java.util.Collections.unmodifiableList(arteryChecked_) : arteryChecked_;
-      }
-      /**
-       * <code>repeated int32 artery_checked = 7;</code>
-       * @return The count of arteryChecked.
+       * <code>repeated .data.medical.Artery artery_checked = 7;</code>
        */
       public int getArteryCheckedCount() {
-        return arteryChecked_.size();
+        if (arteryCheckedBuilder_ == null) {
+          return arteryChecked_.size();
+        } else {
+          return arteryCheckedBuilder_.getCount();
+        }
       }
       /**
-       * <code>repeated int32 artery_checked = 7;</code>
-       * @param index The index of the element to return.
-       * @return The arteryChecked at the given index.
+       * <code>repeated .data.medical.Artery artery_checked = 7;</code>
        */
-      public int getArteryChecked(int index) {
-        return arteryChecked_.getInt(index);
+      public data.medical.InfraredMedicalReportClass.Artery getArteryChecked(int index) {
+        if (arteryCheckedBuilder_ == null) {
+          return arteryChecked_.get(index);
+        } else {
+          return arteryCheckedBuilder_.getMessage(index);
+        }
       }
       /**
-       * <code>repeated int32 artery_checked = 7;</code>
-       * @param index The index to set the value at.
-       * @param value The arteryChecked to set.
-       * @return This builder for chaining.
+       * <code>repeated .data.medical.Artery artery_checked = 7;</code>
        */
       public Builder setArteryChecked(
-          int index, int value) {
-
-        ensureArteryCheckedIsMutable();
-        arteryChecked_.setInt(index, value);
-        onChanged();
+          int index, data.medical.InfraredMedicalReportClass.Artery value) {
+        if (arteryCheckedBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureArteryCheckedIsMutable();
+          arteryChecked_.set(index, value);
+          onChanged();
+        } else {
+          arteryCheckedBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
-       * <code>repeated int32 artery_checked = 7;</code>
-       * @param value The arteryChecked to add.
-       * @return This builder for chaining.
+       * <code>repeated .data.medical.Artery artery_checked = 7;</code>
        */
-      public Builder addArteryChecked(int value) {
-
-        ensureArteryCheckedIsMutable();
-        arteryChecked_.addInt(value);
-        onChanged();
+      public Builder setArteryChecked(
+          int index, data.medical.InfraredMedicalReportClass.Artery.Builder builderForValue) {
+        if (arteryCheckedBuilder_ == null) {
+          ensureArteryCheckedIsMutable();
+          arteryChecked_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          arteryCheckedBuilder_.setMessage(index, builderForValue.build());
+        }
         return this;
       }
       /**
-       * <code>repeated int32 artery_checked = 7;</code>
-       * @param values The arteryChecked to add.
-       * @return This builder for chaining.
+       * <code>repeated .data.medical.Artery artery_checked = 7;</code>
+       */
+      public Builder addArteryChecked(data.medical.InfraredMedicalReportClass.Artery value) {
+        if (arteryCheckedBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureArteryCheckedIsMutable();
+          arteryChecked_.add(value);
+          onChanged();
+        } else {
+          arteryCheckedBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.Artery artery_checked = 7;</code>
+       */
+      public Builder addArteryChecked(
+          int index, data.medical.InfraredMedicalReportClass.Artery value) {
+        if (arteryCheckedBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureArteryCheckedIsMutable();
+          arteryChecked_.add(index, value);
+          onChanged();
+        } else {
+          arteryCheckedBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.Artery artery_checked = 7;</code>
+       */
+      public Builder addArteryChecked(
+          data.medical.InfraredMedicalReportClass.Artery.Builder builderForValue) {
+        if (arteryCheckedBuilder_ == null) {
+          ensureArteryCheckedIsMutable();
+          arteryChecked_.add(builderForValue.build());
+          onChanged();
+        } else {
+          arteryCheckedBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.Artery artery_checked = 7;</code>
+       */
+      public Builder addArteryChecked(
+          int index, data.medical.InfraredMedicalReportClass.Artery.Builder builderForValue) {
+        if (arteryCheckedBuilder_ == null) {
+          ensureArteryCheckedIsMutable();
+          arteryChecked_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          arteryCheckedBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.Artery artery_checked = 7;</code>
        */
       public Builder addAllArteryChecked(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureArteryCheckedIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, arteryChecked_);
+          java.lang.Iterable<? extends data.medical.InfraredMedicalReportClass.Artery> values) {
+        if (arteryCheckedBuilder_ == null) {
+          ensureArteryCheckedIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, arteryChecked_);
+          onChanged();
+        } else {
+          arteryCheckedBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.Artery artery_checked = 7;</code>
+       */
+      public Builder clearArteryChecked() {
+        if (arteryCheckedBuilder_ == null) {
+          arteryChecked_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000040);
+          onChanged();
+        } else {
+          arteryCheckedBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.Artery artery_checked = 7;</code>
+       */
+      public Builder removeArteryChecked(int index) {
+        if (arteryCheckedBuilder_ == null) {
+          ensureArteryCheckedIsMutable();
+          arteryChecked_.remove(index);
+          onChanged();
+        } else {
+          arteryCheckedBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .data.medical.Artery artery_checked = 7;</code>
+       */
+      public data.medical.InfraredMedicalReportClass.Artery.Builder getArteryCheckedBuilder(
+          int index) {
+        return getArteryCheckedFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .data.medical.Artery artery_checked = 7;</code>
+       */
+      public data.medical.InfraredMedicalReportClass.ArteryOrBuilder getArteryCheckedOrBuilder(
+          int index) {
+        if (arteryCheckedBuilder_ == null) {
+          return arteryChecked_.get(index);  } else {
+          return arteryCheckedBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .data.medical.Artery artery_checked = 7;</code>
+       */
+      public java.util.List<? extends data.medical.InfraredMedicalReportClass.ArteryOrBuilder> 
+           getArteryCheckedOrBuilderList() {
+        if (arteryCheckedBuilder_ != null) {
+          return arteryCheckedBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(arteryChecked_);
+        }
+      }
+      /**
+       * <code>repeated .data.medical.Artery artery_checked = 7;</code>
+       */
+      public data.medical.InfraredMedicalReportClass.Artery.Builder addArteryCheckedBuilder() {
+        return getArteryCheckedFieldBuilder().addBuilder(
+            data.medical.InfraredMedicalReportClass.Artery.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .data.medical.Artery artery_checked = 7;</code>
+       */
+      public data.medical.InfraredMedicalReportClass.Artery.Builder addArteryCheckedBuilder(
+          int index) {
+        return getArteryCheckedFieldBuilder().addBuilder(
+            index, data.medical.InfraredMedicalReportClass.Artery.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .data.medical.Artery artery_checked = 7;</code>
+       */
+      public java.util.List<data.medical.InfraredMedicalReportClass.Artery.Builder> 
+           getArteryCheckedBuilderList() {
+        return getArteryCheckedFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          data.medical.InfraredMedicalReportClass.Artery, data.medical.InfraredMedicalReportClass.Artery.Builder, data.medical.InfraredMedicalReportClass.ArteryOrBuilder> 
+          getArteryCheckedFieldBuilder() {
+        if (arteryCheckedBuilder_ == null) {
+          arteryCheckedBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              data.medical.InfraredMedicalReportClass.Artery, data.medical.InfraredMedicalReportClass.Artery.Builder, data.medical.InfraredMedicalReportClass.ArteryOrBuilder>(
+                  arteryChecked_,
+                  ((bitField0_ & 0x00000040) != 0),
+                  getParentForChildren(),
+                  isClean());
+          arteryChecked_ = null;
+        }
+        return arteryCheckedBuilder_;
+      }
+
+      private data.medical.InfraredMedicalReportClass.Position position_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.InfraredMedicalReportClass.Position, data.medical.InfraredMedicalReportClass.Position.Builder, data.medical.InfraredMedicalReportClass.PositionOrBuilder> positionBuilder_;
+      /**
+       * <code>.data.medical.Position position = 8;</code>
+       * @return Whether the position field is set.
+       */
+      public boolean hasPosition() {
+        return ((bitField0_ & 0x00000080) != 0);
+      }
+      /**
+       * <code>.data.medical.Position position = 8;</code>
+       * @return The position.
+       */
+      public data.medical.InfraredMedicalReportClass.Position getPosition() {
+        if (positionBuilder_ == null) {
+          return position_ == null ? data.medical.InfraredMedicalReportClass.Position.getDefaultInstance() : position_;
+        } else {
+          return positionBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.data.medical.Position position = 8;</code>
+       */
+      public Builder setPosition(data.medical.InfraredMedicalReportClass.Position value) {
+        if (positionBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          position_ = value;
+        } else {
+          positionBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated int32 artery_checked = 7;</code>
+       * <code>.data.medical.Position position = 8;</code>
+       */
+      public Builder setPosition(
+          data.medical.InfraredMedicalReportClass.Position.Builder builderForValue) {
+        if (positionBuilder_ == null) {
+          position_ = builderForValue.build();
+        } else {
+          positionBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.data.medical.Position position = 8;</code>
+       */
+      public Builder mergePosition(data.medical.InfraredMedicalReportClass.Position value) {
+        if (positionBuilder_ == null) {
+          if (((bitField0_ & 0x00000080) != 0) &&
+            position_ != null &&
+            position_ != data.medical.InfraredMedicalReportClass.Position.getDefaultInstance()) {
+            getPositionBuilder().mergeFrom(value);
+          } else {
+            position_ = value;
+          }
+        } else {
+          positionBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.data.medical.Position position = 8;</code>
+       */
+      public Builder clearPosition() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        position_ = null;
+        if (positionBuilder_ != null) {
+          positionBuilder_.dispose();
+          positionBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.data.medical.Position position = 8;</code>
+       */
+      public data.medical.InfraredMedicalReportClass.Position.Builder getPositionBuilder() {
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return getPositionFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.data.medical.Position position = 8;</code>
+       */
+      public data.medical.InfraredMedicalReportClass.PositionOrBuilder getPositionOrBuilder() {
+        if (positionBuilder_ != null) {
+          return positionBuilder_.getMessageOrBuilder();
+        } else {
+          return position_ == null ?
+              data.medical.InfraredMedicalReportClass.Position.getDefaultInstance() : position_;
+        }
+      }
+      /**
+       * <code>.data.medical.Position position = 8;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.InfraredMedicalReportClass.Position, data.medical.InfraredMedicalReportClass.Position.Builder, data.medical.InfraredMedicalReportClass.PositionOrBuilder> 
+          getPositionFieldBuilder() {
+        if (positionBuilder_ == null) {
+          positionBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              data.medical.InfraredMedicalReportClass.Position, data.medical.InfraredMedicalReportClass.Position.Builder, data.medical.InfraredMedicalReportClass.PositionOrBuilder>(
+                  getPosition(),
+                  getParentForChildren(),
+                  isClean());
+          position_ = null;
+        }
+        return positionBuilder_;
+      }
+
+      private java.lang.Object radioValue_ = "";
+      /**
+       * <code>string radio_Value = 9;</code>
+       * @return The radioValue.
+       */
+      public java.lang.String getRadioValue() {
+        java.lang.Object ref = radioValue_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          radioValue_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string radio_Value = 9;</code>
+       * @return The bytes for radioValue.
+       */
+      public com.google.protobuf.ByteString
+          getRadioValueBytes() {
+        java.lang.Object ref = radioValue_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          radioValue_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string radio_Value = 9;</code>
+       * @param value The radioValue to set.
        * @return This builder for chaining.
        */
-      public Builder clearArteryChecked() {
-        arteryChecked_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000040);
+      public Builder setRadioValue(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        radioValue_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string radio_Value = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRadioValue() {
+        radioValue_ = getDefaultInstance().getRadioValue();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string radio_Value = 9;</code>
+       * @param value The bytes for radioValue to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRadioValueBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        radioValue_ = value;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -7791,6 +8321,800 @@ public final class InfraredMedicalReportClass {
 
     @java.lang.Override
     public data.medical.InfraredMedicalReportClass.ArmpitOtherDesc getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ArteryOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.Artery)
+      com.google.protobuf.MessageOrBuilder {
+  }
+  /**
+   * Protobuf type {@code data.medical.Artery}
+   */
+  public static final class Artery extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.Artery)
+      ArteryOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use Artery.newBuilder() to construct.
+    private Artery(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private Artery() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new Artery();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.InfraredMedicalReportClass.internal_static_data_medical_Artery_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.InfraredMedicalReportClass.internal_static_data_medical_Artery_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.InfraredMedicalReportClass.Artery.class, data.medical.InfraredMedicalReportClass.Artery.Builder.class);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.InfraredMedicalReportClass.Artery)) {
+        return super.equals(obj);
+      }
+      data.medical.InfraredMedicalReportClass.Artery other = (data.medical.InfraredMedicalReportClass.Artery) obj;
+
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.InfraredMedicalReportClass.Artery parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.Artery parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.Artery parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.Artery parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.Artery parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.Artery parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.Artery parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.InfraredMedicalReportClass.Artery parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.InfraredMedicalReportClass.Artery parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.InfraredMedicalReportClass.Artery parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.Artery parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.InfraredMedicalReportClass.Artery parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.InfraredMedicalReportClass.Artery prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.Artery}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.Artery)
+        data.medical.InfraredMedicalReportClass.ArteryOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_Artery_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_Artery_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.InfraredMedicalReportClass.Artery.class, data.medical.InfraredMedicalReportClass.Artery.Builder.class);
+      }
+
+      // Construct using data.medical.InfraredMedicalReportClass.Artery.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_Artery_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.Artery getDefaultInstanceForType() {
+        return data.medical.InfraredMedicalReportClass.Artery.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.Artery build() {
+        data.medical.InfraredMedicalReportClass.Artery result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.Artery buildPartial() {
+        data.medical.InfraredMedicalReportClass.Artery result = new data.medical.InfraredMedicalReportClass.Artery(this);
+        onBuilt();
+        return result;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.InfraredMedicalReportClass.Artery) {
+          return mergeFrom((data.medical.InfraredMedicalReportClass.Artery)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.InfraredMedicalReportClass.Artery other) {
+        if (other == data.medical.InfraredMedicalReportClass.Artery.getDefaultInstance()) return this;
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.Artery)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.Artery)
+    private static final data.medical.InfraredMedicalReportClass.Artery DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.InfraredMedicalReportClass.Artery();
+    }
+
+    public static data.medical.InfraredMedicalReportClass.Artery getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<Artery>
+        PARSER = new com.google.protobuf.AbstractParser<Artery>() {
+      @java.lang.Override
+      public Artery parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<Artery> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<Artery> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.InfraredMedicalReportClass.Artery getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface PositionOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.Position)
+      com.google.protobuf.MessageOrBuilder {
+  }
+  /**
+   * Protobuf type {@code data.medical.Position}
+   */
+  public static final class Position extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.Position)
+      PositionOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use Position.newBuilder() to construct.
+    private Position(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private Position() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new Position();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.InfraredMedicalReportClass.internal_static_data_medical_Position_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.InfraredMedicalReportClass.internal_static_data_medical_Position_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.InfraredMedicalReportClass.Position.class, data.medical.InfraredMedicalReportClass.Position.Builder.class);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.InfraredMedicalReportClass.Position)) {
+        return super.equals(obj);
+      }
+      data.medical.InfraredMedicalReportClass.Position other = (data.medical.InfraredMedicalReportClass.Position) obj;
+
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.InfraredMedicalReportClass.Position parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.Position parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.Position parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.Position parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.Position parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.InfraredMedicalReportClass.Position parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.Position parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.InfraredMedicalReportClass.Position parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.InfraredMedicalReportClass.Position parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.InfraredMedicalReportClass.Position parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.InfraredMedicalReportClass.Position parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.InfraredMedicalReportClass.Position parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.InfraredMedicalReportClass.Position prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.Position}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.Position)
+        data.medical.InfraredMedicalReportClass.PositionOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_Position_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_Position_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.InfraredMedicalReportClass.Position.class, data.medical.InfraredMedicalReportClass.Position.Builder.class);
+      }
+
+      // Construct using data.medical.InfraredMedicalReportClass.Position.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.InfraredMedicalReportClass.internal_static_data_medical_Position_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.Position getDefaultInstanceForType() {
+        return data.medical.InfraredMedicalReportClass.Position.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.Position build() {
+        data.medical.InfraredMedicalReportClass.Position result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.InfraredMedicalReportClass.Position buildPartial() {
+        data.medical.InfraredMedicalReportClass.Position result = new data.medical.InfraredMedicalReportClass.Position(this);
+        onBuilt();
+        return result;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.InfraredMedicalReportClass.Position) {
+          return mergeFrom((data.medical.InfraredMedicalReportClass.Position)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.InfraredMedicalReportClass.Position other) {
+        if (other == data.medical.InfraredMedicalReportClass.Position.getDefaultInstance()) return this;
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.Position)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.Position)
+    private static final data.medical.InfraredMedicalReportClass.Position DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.InfraredMedicalReportClass.Position();
+    }
+
+    public static data.medical.InfraredMedicalReportClass.Position getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<Position>
+        PARSER = new com.google.protobuf.AbstractParser<Position>() {
+      @java.lang.Override
+      public Position parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<Position> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<Position> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.InfraredMedicalReportClass.Position getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -26600,6 +27924,16 @@ public final class InfraredMedicalReportClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_data_medical_ArmpitOtherDesc_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_Artery_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_Artery_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_Position_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_Position_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_RiskDict_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -26660,96 +27994,98 @@ public final class InfraredMedicalReportClass {
       "/infrared_v2_algorithm/infrared_v2_algor" +
       "ithm.proto\"[\n\005Brain\022\022\n\nrisk_level\030\001 \001(\t\022" +
       "\031\n\021check_description\030\002 \001(\t\022\014\n\004heat\030\003 \001(\t" +
-      "\022\025\n\rischemic_site\030\004 \001(\t\"\226\002\n\020BreastExamRe" +
+      "\022\025\n\rischemic_site\030\004 \001(\t\"\353\002\n\020BreastExamRe" +
       "port\022&\n\004left\030\001 \001(\0132\030.data.medical.LeftBr" +
       "east\022(\n\005right\030\002 \001(\0132\031.data.medical.Right" +
       "Breast\022=\n\024axillary_lymph_nodes\030\003 \003(\0132\037.d" +
       "ata.medical.AxillaryLymphNode\022\014\n\004risk\030\004 " +
       "\001(\t\022\021\n\trecommend\030\005 \001(\t\0228\n\021armpit_other_d" +
       "esc\030\006 \001(\0132\035.data.medical.ArmpitOtherDesc" +
-      "\022\026\n\016artery_checked\030\007 \003(\005\"v\n\nLeftBreast\022\022" +
-      "\n\nimpression\030\001 \001(\t\022-\n\013heat_source\030\002 \003(\0132" +
-      "\030.data.medical.HeatSource\022\025\n\rnipple_areo" +
-      "la\030\003 \001(\t\022\016\n\006armpit\030\004 \001(\t\"w\n\013RightBreast\022" +
-      "\022\n\nimpression\030\001 \001(\t\022-\n\013heat_source\030\002 \003(\013" +
-      "2\030.data.medical.HeatSource\022\025\n\rnipple_are" +
-      "ola\030\003 \001(\t\022\016\n\006armpit\030\004 \001(\t\"*\n\nHeatSource\022" +
-      "\r\n\005label\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\"O\n\021Axillar" +
-      "yLymphNode\022\n\n\002id\030\001 \001(\005\022\022\n\nrisk_level\030\002 \001" +
-      "(\t\022\032\n\022artery_description\030\003 \001(\t\"j\n\017Armpit" +
-      "OtherDesc\022\034\n\024symmetry_description\030\001 \001(\t\022" +
-      "\033\n\023uniform_description\030\002 \001(\t\022\034\n\024gradient" +
-      "_description\030\003 \001(\t\"\230\002\n\010RiskDict\022\n\n\002id\030\001 " +
-      "\001(\003\022\014\n\004code\030\002 \001(\t\022\022\n\nrisk_level\030\003 \001(\t\022\031\n" +
-      "\021check_description\030\004 \001(\t\022!\n\031check_projec" +
-      "t_description\030\005 \001(\t\022\032\n\022danger_descriptio" +
-      "n\030\006 \001(\t\022\026\n\016diet_recommend\030\007 \001(\t\022\026\n\016day_s" +
-      "uggestion\030\010 \001(\t\022\030\n\020drug_description\030\t \001(" +
-      "\t\022\033\n\023surgery_description\030\n \001(\t\022\017\n\007scienc" +
-      "e\030\013 \001(\t\022\014\n\004heat\030\014 \001(\t\"\036\n\nGetRequest\022\020\n\010c" +
-      "heck_id\030\001 \001(\t\"/\n\rGetOneRequest\022\020\n\010check_" +
-      "id\030\001 \001(\t\022\014\n\004type\030\002 \001(\t\"\"\n\016GetListRequest" +
-      "\022\020\n\010check_id\030\001 \001(\t\"\256\001\n\013GetResponse\0223\n\006re" +
-      "port\030\001 \001(\0132#.data.medical.InfraredMedica" +
-      "lReport\0221\n\014check_record\030\002 \001(\0132\033.data.med" +
-      "ical.CheckRecordVo\0227\n\ncheck_info\030\003 \003(\0132#" +
-      ".data.medical.InfraredCheckResponse\"\261\001\n\016" +
-      "GetOneResponse\0223\n\006report\030\001 \001(\0132#.data.me" +
-      "dical.InfraredMedicalReport\0221\n\014check_rec" +
-      "ord\030\002 \001(\0132\033.data.medical.CheckRecordVo\0227" +
-      "\n\ncheck_info\030\003 \003(\0132#.data.medical.Infrar" +
-      "edCheckResponse\"\262\001\n\017GetListResponse\0223\n\006r" +
-      "eport\030\001 \003(\0132#.data.medical.InfraredMedic" +
-      "alReport\0221\n\014check_record\030\002 \001(\0132\033.data.me" +
-      "dical.CheckRecordVo\0227\n\ncheck_info\030\003 \003(\0132" +
-      "#.data.medical.InfraredCheckResponse\"\206\010\n" +
-      "\025InfraredMedicalReport\022\021\n\treport_id\030\002 \001(" +
-      "\t\022\020\n\010check_id\030\003 \001(\t\022\023\n\013report_time\030\004 \001(\t" +
-      "\022\021\n\tdoctor_id\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001(\t" +
-      "\022\030\n\020last_update_time\030\007 \001(\t\022\036\n\026report_rec" +
-      "ommendations\030\010 \001(\t\022\022\n\npatient_id\030\t \001(\t\022\024" +
-      "\n\014patient_name\030\n \001(\t\022\023\n\013patient_age\030\013 \001(" +
-      "\003\022\023\n\013patient_sex\030\014 \001(\003\0224\n\ncheck_list\030\r \003" +
-      "(\0132 .western_algorithm.CheckListItem\022:\n\r" +
-      "positive_list\030\016 \003(\0132#.western_algorithm." +
-      "PositiveListItem\022>\n\021alg_positive_list\030\023 " +
-      "\003(\0132#.western_algorithm.PositiveListItem" +
-      "\0220\n\010hb_temps\030\017 \003(\0132\036.infrared_v2_algorit" +
-      "hm.HbTemps\022:\n\022ren_du_temperature\030\020 \003(\0132\036" +
-      ".infrared_v2_algorithm.HbTemps\022,\n\014sympto" +
-      "n_list\030\021 \003(\0132\026.data.medical.Syndrome\0229\n\020" +
-      "alg_sympton_list\030\024 \003(\0132\037.infrared_v2_alg" +
-      "orithm.Syndrome\0229\n\014constitution\030\022 \003(\0132#." +
-      "infrared_v2_algorithm.Constitution\022=\n\020al" +
-      "g_constitution\030\025 \003(\0132#.infrared_v2_algor" +
-      "ithm.Constitution\022\016\n\006status\030\026 \001(\003\022\023\n\013cli" +
-      "nic_code\030\027 \001(\t\022\023\n\013clinic_name\030\030 \001(\t\022\030\n\020a" +
-      "pplication_time\030\031 \001(\t\022\022\n\ncheck_time\030\032 \001(" +
-      "\t\022=\n\017sub_health_list\030\033 \003(\0132$.western_alg" +
-      "orithm.SubHealthListItem\022\014\n\004type\030\034 \001(\t\022\017" +
-      "\n\007version\030\035 \001(\t\022\024\n\014display_name\030\036 \001(\t\022\017\n" +
-      "\007content\030\037 \001(\t\022\r\n\005phone\030  \001(\t\"K\n\010Syndrom" +
-      "e\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013perform" +
-      "ance\030\003 \001(\t\022\016\n\006notice\030\004 \001(\t2\207\005\n\034InfraredM" +
-      "edicalReportService\022j\n\003Get\022\030.data.medica" +
-      "l.GetRequest\032\031.data.medical.GetResponse\"" +
-      ".\202\323\344\223\002(\022&/v1/infrared/medical/report/{ch" +
-      "eck_id}\022z\n\006GetOne\022\033.data.medical.GetOneR" +
-      "equest\032\034.data.medical.GetOneResponse\"5\202\323" +
-      "\344\223\002/\022-/v1/infrared/medical/report/{check" +
-      "_id}/{type}\022{\n\007GetList\022\034.data.medical.Ge" +
-      "tListRequest\032\035.data.medical.GetListRespo" +
-      "nse\"3\202\323\344\223\002-\022+/v1/infrared/medical/report" +
-      "/list/{check_id}\022z\n\006Create\022#.data.medica" +
-      "l.InfraredMedicalReport\032#.data.medical.I" +
-      "nfraredMedicalReport\"&\202\323\344\223\002 \"\033/v1/infrar" +
-      "ed/medical/report:\001*\022\205\001\n\006Update\022#.data.m" +
-      "edical.InfraredMedicalReport\032#.data.medi" +
-      "cal.InfraredMedicalReport\"1\202\323\344\223\002+\"&/v1/i" +
-      "nfrared/medical/report/{check_id}:\001*BR\n\014" +
-      "data.medicalB\032InfraredMedicalReportClass" +
-      "Z&gitlab.yzygs.com/physician/idl/go/data" +
-      "b\006proto3"
+      "\022,\n\016artery_checked\030\007 \003(\0132\024.data.medical." +
+      "Artery\022(\n\010position\030\010 \001(\0132\026.data.medical." +
+      "Position\022\023\n\013radio_Value\030\t \001(\t\"v\n\nLeftBre" +
+      "ast\022\022\n\nimpression\030\001 \001(\t\022-\n\013heat_source\030\002" +
+      " \003(\0132\030.data.medical.HeatSource\022\025\n\rnipple" +
+      "_areola\030\003 \001(\t\022\016\n\006armpit\030\004 \001(\t\"w\n\013RightBr" +
+      "east\022\022\n\nimpression\030\001 \001(\t\022-\n\013heat_source\030" +
+      "\002 \003(\0132\030.data.medical.HeatSource\022\025\n\rnippl" +
+      "e_areola\030\003 \001(\t\022\016\n\006armpit\030\004 \001(\t\"*\n\nHeatSo" +
+      "urce\022\r\n\005label\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\"O\n\021Ax" +
+      "illaryLymphNode\022\n\n\002id\030\001 \001(\005\022\022\n\nrisk_leve" +
+      "l\030\002 \001(\t\022\032\n\022artery_description\030\003 \001(\t\"j\n\017A" +
+      "rmpitOtherDesc\022\034\n\024symmetry_description\030\001" +
+      " \001(\t\022\033\n\023uniform_description\030\002 \001(\t\022\034\n\024gra" +
+      "dient_description\030\003 \001(\t\"\010\n\006Artery\"\n\n\010Pos" +
+      "ition\"\230\002\n\010RiskDict\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002" +
+      " \001(\t\022\022\n\nrisk_level\030\003 \001(\t\022\031\n\021check_descri" +
+      "ption\030\004 \001(\t\022!\n\031check_project_description" +
+      "\030\005 \001(\t\022\032\n\022danger_description\030\006 \001(\t\022\026\n\016di" +
+      "et_recommend\030\007 \001(\t\022\026\n\016day_suggestion\030\010 \001" +
+      "(\t\022\030\n\020drug_description\030\t \001(\t\022\033\n\023surgery_" +
+      "description\030\n \001(\t\022\017\n\007science\030\013 \001(\t\022\014\n\004he" +
+      "at\030\014 \001(\t\"\036\n\nGetRequest\022\020\n\010check_id\030\001 \001(\t" +
+      "\"/\n\rGetOneRequest\022\020\n\010check_id\030\001 \001(\t\022\014\n\004t" +
+      "ype\030\002 \001(\t\"\"\n\016GetListRequest\022\020\n\010check_id\030" +
+      "\001 \001(\t\"\256\001\n\013GetResponse\0223\n\006report\030\001 \001(\0132#." +
+      "data.medical.InfraredMedicalReport\0221\n\014ch" +
+      "eck_record\030\002 \001(\0132\033.data.medical.CheckRec" +
+      "ordVo\0227\n\ncheck_info\030\003 \003(\0132#.data.medical" +
+      ".InfraredCheckResponse\"\261\001\n\016GetOneRespons" +
+      "e\0223\n\006report\030\001 \001(\0132#.data.medical.Infrare" +
+      "dMedicalReport\0221\n\014check_record\030\002 \001(\0132\033.d" +
+      "ata.medical.CheckRecordVo\0227\n\ncheck_info\030" +
+      "\003 \003(\0132#.data.medical.InfraredCheckRespon" +
+      "se\"\262\001\n\017GetListResponse\0223\n\006report\030\001 \003(\0132#" +
+      ".data.medical.InfraredMedicalReport\0221\n\014c" +
+      "heck_record\030\002 \001(\0132\033.data.medical.CheckRe" +
+      "cordVo\0227\n\ncheck_info\030\003 \003(\0132#.data.medica" +
+      "l.InfraredCheckResponse\"\206\010\n\025InfraredMedi" +
+      "calReport\022\021\n\treport_id\030\002 \001(\t\022\020\n\010check_id" +
+      "\030\003 \001(\t\022\023\n\013report_time\030\004 \001(\t\022\021\n\tdoctor_id" +
+      "\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001(\t\022\030\n\020last_upda" +
+      "te_time\030\007 \001(\t\022\036\n\026report_recommendations\030" +
+      "\010 \001(\t\022\022\n\npatient_id\030\t \001(\t\022\024\n\014patient_nam" +
+      "e\030\n \001(\t\022\023\n\013patient_age\030\013 \001(\003\022\023\n\013patient_" +
+      "sex\030\014 \001(\003\0224\n\ncheck_list\030\r \003(\0132 .western_" +
+      "algorithm.CheckListItem\022:\n\rpositive_list" +
+      "\030\016 \003(\0132#.western_algorithm.PositiveListI" +
+      "tem\022>\n\021alg_positive_list\030\023 \003(\0132#.western" +
+      "_algorithm.PositiveListItem\0220\n\010hb_temps\030" +
+      "\017 \003(\0132\036.infrared_v2_algorithm.HbTemps\022:\n" +
+      "\022ren_du_temperature\030\020 \003(\0132\036.infrared_v2_" +
+      "algorithm.HbTemps\022,\n\014sympton_list\030\021 \003(\0132" +
+      "\026.data.medical.Syndrome\0229\n\020alg_sympton_l" +
+      "ist\030\024 \003(\0132\037.infrared_v2_algorithm.Syndro" +
+      "me\0229\n\014constitution\030\022 \003(\0132#.infrared_v2_a" +
+      "lgorithm.Constitution\022=\n\020alg_constitutio" +
+      "n\030\025 \003(\0132#.infrared_v2_algorithm.Constitu" +
+      "tion\022\016\n\006status\030\026 \001(\003\022\023\n\013clinic_code\030\027 \001(" +
+      "\t\022\023\n\013clinic_name\030\030 \001(\t\022\030\n\020application_ti" +
+      "me\030\031 \001(\t\022\022\n\ncheck_time\030\032 \001(\t\022=\n\017sub_heal" +
+      "th_list\030\033 \003(\0132$.western_algorithm.SubHea" +
+      "lthListItem\022\014\n\004type\030\034 \001(\t\022\017\n\007version\030\035 \001" +
+      "(\t\022\024\n\014display_name\030\036 \001(\t\022\017\n\007content\030\037 \001(" +
+      "\t\022\r\n\005phone\030  \001(\t\"K\n\010Syndrome\022\014\n\004name\030\001 \001" +
+      "(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013performance\030\003 \001(\t\022\016\n" +
+      "\006notice\030\004 \001(\t2\207\005\n\034InfraredMedicalReportS" +
+      "ervice\022j\n\003Get\022\030.data.medical.GetRequest\032" +
+      "\031.data.medical.GetResponse\".\202\323\344\223\002(\022&/v1/" +
+      "infrared/medical/report/{check_id}\022z\n\006Ge" +
+      "tOne\022\033.data.medical.GetOneRequest\032\034.data" +
+      ".medical.GetOneResponse\"5\202\323\344\223\002/\022-/v1/inf" +
+      "rared/medical/report/{check_id}/{type}\022{" +
+      "\n\007GetList\022\034.data.medical.GetListRequest\032" +
+      "\035.data.medical.GetListResponse\"3\202\323\344\223\002-\022+" +
+      "/v1/infrared/medical/report/list/{check_" +
+      "id}\022z\n\006Create\022#.data.medical.InfraredMed" +
+      "icalReport\032#.data.medical.InfraredMedica" +
+      "lReport\"&\202\323\344\223\002 \"\033/v1/infrared/medical/re" +
+      "port:\001*\022\205\001\n\006Update\022#.data.medical.Infrar" +
+      "edMedicalReport\032#.data.medical.InfraredM" +
+      "edicalReport\"1\202\323\344\223\002+\"&/v1/infrared/medic" +
+      "al/report/{check_id}:\001*BR\n\014data.medicalB" +
+      "\032InfraredMedicalReportClassZ&gitlab.yzyg" +
+      "s.com/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -26770,7 +28106,7 @@ public final class InfraredMedicalReportClass {
     internal_static_data_medical_BreastExamReport_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_BreastExamReport_descriptor,
-        new java.lang.String[] { "Left", "Right", "AxillaryLymphNodes", "Risk", "Recommend", "ArmpitOtherDesc", "ArteryChecked", });
+        new java.lang.String[] { "Left", "Right", "AxillaryLymphNodes", "Risk", "Recommend", "ArmpitOtherDesc", "ArteryChecked", "Position", "RadioValue", });
     internal_static_data_medical_LeftBreast_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_data_medical_LeftBreast_fieldAccessorTable = new
@@ -26801,56 +28137,68 @@ public final class InfraredMedicalReportClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ArmpitOtherDesc_descriptor,
         new java.lang.String[] { "SymmetryDescription", "UniformDescription", "GradientDescription", });
-    internal_static_data_medical_RiskDict_descriptor =
+    internal_static_data_medical_Artery_descriptor =
       getDescriptor().getMessageTypes().get(7);
+    internal_static_data_medical_Artery_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_Artery_descriptor,
+        new java.lang.String[] { });
+    internal_static_data_medical_Position_descriptor =
+      getDescriptor().getMessageTypes().get(8);
+    internal_static_data_medical_Position_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_Position_descriptor,
+        new java.lang.String[] { });
+    internal_static_data_medical_RiskDict_descriptor =
+      getDescriptor().getMessageTypes().get(9);
     internal_static_data_medical_RiskDict_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_RiskDict_descriptor,
         new java.lang.String[] { "Id", "Code", "RiskLevel", "CheckDescription", "CheckProjectDescription", "DangerDescription", "DietRecommend", "DaySuggestion", "DrugDescription", "SurgeryDescription", "Science", "Heat", });
     internal_static_data_medical_GetRequest_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_data_medical_GetRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetRequest_descriptor,
         new java.lang.String[] { "CheckId", });
     internal_static_data_medical_GetOneRequest_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_data_medical_GetOneRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetOneRequest_descriptor,
         new java.lang.String[] { "CheckId", "Type", });
     internal_static_data_medical_GetListRequest_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_data_medical_GetListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetListRequest_descriptor,
         new java.lang.String[] { "CheckId", });
     internal_static_data_medical_GetResponse_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_data_medical_GetResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetResponse_descriptor,
         new java.lang.String[] { "Report", "CheckRecord", "CheckInfo", });
     internal_static_data_medical_GetOneResponse_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_data_medical_GetOneResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetOneResponse_descriptor,
         new java.lang.String[] { "Report", "CheckRecord", "CheckInfo", });
     internal_static_data_medical_GetListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_data_medical_GetListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetListResponse_descriptor,
         new java.lang.String[] { "Report", "CheckRecord", "CheckInfo", });
     internal_static_data_medical_InfraredMedicalReport_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_data_medical_InfraredMedicalReport_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_InfraredMedicalReport_descriptor,
         new java.lang.String[] { "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", "ClinicCode", "ClinicName", "ApplicationTime", "CheckTime", "SubHealthList", "Type", "Version", "DisplayName", "Content", "Phone", });
     internal_static_data_medical_Syndrome_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_data_medical_Syndrome_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_Syndrome_descriptor,
