@@ -1271,19 +1271,6 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-     * <pre>
-     *主键id
-     * </pre>
-     *
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6bde2e9e948a9b26829371e4d0b84b94a
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -1400,19 +1387,6 @@ public final class AlgoRecord {
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-     * <pre>
-     *主键id
-     * </pre>
-     *
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6bde2e9e948a9b26829371e4d0b84b94a
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -2000,19 +1974,6 @@ public final class AlgoRecord {
 
       private long id_ ;
       /**
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-       * <pre>
-       *主键id
-       * </pre>
-       *
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6bde2e9e948a9b26829371e4d0b84b94a
        * <code>int64 id = 1;</code>
        * @return The id.
        */
@@ -2021,19 +1982,6 @@ public final class AlgoRecord {
         return id_;
       }
       /**
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-       * <pre>
-       *主键id
-       * </pre>
-       *
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6bde2e9e948a9b26829371e4d0b84b94a
        * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
@@ -2046,19 +1994,6 @@ public final class AlgoRecord {
         return this;
       }
       /**
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-       * <pre>
-       *主键id
-       * </pre>
-       *
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6bde2e9e948a9b26829371e4d0b84b94a
        * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
@@ -7167,19 +7102,6 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-     * <pre>
-     *主键
-     * </pre>
-     *
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6bde2e9e948a9b26829371e4d0b84b94a
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -7306,19 +7228,6 @@ public final class AlgoRecord {
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-     * <pre>
-     *主键
-     * </pre>
-     *
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6bde2e9e948a9b26829371e4d0b84b94a
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -7944,19 +7853,6 @@ public final class AlgoRecord {
 
       private long id_ ;
       /**
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-       * <pre>
-       *主键
-       * </pre>
-       *
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6bde2e9e948a9b26829371e4d0b84b94a
        * <code>int64 id = 1;</code>
        * @return The id.
        */
@@ -7965,19 +7861,6 @@ public final class AlgoRecord {
         return id_;
       }
       /**
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-       * <pre>
-       *主键
-       * </pre>
-       *
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6bde2e9e948a9b26829371e4d0b84b94a
        * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
@@ -7990,19 +7873,6 @@ public final class AlgoRecord {
         return this;
       }
       /**
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-       * <pre>
-       *主键
-       * </pre>
-       *
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6bde2e9e948a9b26829371e4d0b84b94a
        * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
@@ -9405,41 +9275,6 @@ public final class AlgoRecord {
       "cordRequest\022\017\n\007algo_id\030\001 \001(\003\022\017\n\007checkId\030" +
       "\002 \001(\t\022\023\n\013originParam\030\003 \001(\t\022\024\n\014requestPar" +
       "am\030\004 \001(\t\022\025\n\rresponseParam\030\005 \001(\t\"+\n\031Creat" +
-<<<<<<< HEAD
-<<<<<<< HEAD
-      "eTAlgoRecordResponse\022\016\n\006result\030\001 \001(\005\"\262\001\n" +
-      "\030UpdateTAlgoRecordRequest\022\n\n\002id\030\001 \001(\003\022\017\n" +
-      "\007algo_id\030\002 \001(\003\022\017\n\007checkId\030\003 \001(\t\022\023\n\013origi" +
-      "nParam\030\004 \001(\t\022\024\n\014requestParam\030\005 \001(\t\022\025\n\rre" +
-      "sponseParam\030\006 \001(\t\022\022\n\ncreateTime\030\007 \001(\t\022\022\n" +
-      "\nupdateTime\030\010 \001(\t\"+\n\031UpdateTAlgoRecordRe" +
-      "sponse\022\016\n\006result\030\001 \001(\005\"}\n\027QueryTAlgoReco" +
-      "rdRequest\022\n\n\002id\030\001 \001(\003\022\017\n\007checkId\030\002 \001(\t\022\021" +
-      "\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pa" +
-      "geNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"B\n\026ListAlg" +
-      "oRecordResponse\022(\n\005items\030\001 \003(\0132\031.data.me" +
-      "dical.TAlgoRecord2\370\004\n\021AlgoRecordService\022" +
-      "i\n\016GetTAlgoRecord\022#.data.medical.GetTAlg" +
-      "oRecordRequest\032\031.data.medical.TAlgoRecor" +
-      "d\"\027\202\323\344\223\002\021\022\017/v1/algo/record\022\200\001\n\021CreateTAl" +
-      "goRecord\022&.data.medical.CreateTAlgoRecor" +
-      "dRequest\032\'.data.medical.CreateTAlgoRecor" +
-      "dResponse\"\032\202\323\344\223\002\024\"\017/v1/algo/record:\001*\022\200\001" +
-      "\n\021UpdateTAlgoRecord\022&.data.medical.Updat" +
-      "eTAlgoRecordRequest\032\'.data.medical.Updat" +
-      "eTAlgoRecordResponse\"\032\202\323\344\223\002\024\032\017/v1/algo/r" +
-      "ecord:\001*\022\204\001\n\024QueryTAlgoRecordInfo\022%.data" +
-      ".medical.QueryTAlgoRecordRequest\032$.data." +
-      "medical.ListAlgoRecordResponse\"\037\202\323\344\223\002\031\"\024" +
-      "/v1/algo/record/list:\001*\022k\n\024subAlgoReceiv" +
-      "eFinish\022&.data.medical.AlgoReceiveFinish" +
-      "Request\032\'.data.medical.AlgoReceiveFinish" +
-      "Response\"\0000\001BB\n\014data.medicalB\nAlgoRecord" +
-      "Z&gitlab.yzygs.com/physician/idl/go/data" +
-      "b\006proto3"
-=======
-=======
->>>>>>> c85139f6bde2e9e948a9b26829371e4d0b84b94a
       "eTAlgoRecordResponse\022\016\n\006result\030\001 \001(\005\"\271\001\n" +
       "\030UpdateTAlgoRecordRequest\022\017\n\007algo_id\030\002 \001" +
       "(\003\022\017\n\007checkId\030\003 \001(\t\022\023\n\013originParam\030\004 \001(\t" +
@@ -9470,10 +9305,6 @@ public final class AlgoRecord {
       "eFinishResponse\"\0000\001BB\n\014data.medicalB\nAlg" +
       "oRecordZ&gitlab.yzygs.com/physician/idl/" +
       "go/datab\006proto3"
-<<<<<<< HEAD
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6bde2e9e948a9b26829371e4d0b84b94a
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
