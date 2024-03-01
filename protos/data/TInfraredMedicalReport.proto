@@ -64,7 +64,9 @@ message BreastExamReport {
   string risk = 4;
   string recommend = 5;
   ArmpitOtherDesc armpit_other_desc = 6;
-  repeated int32 artery_checked = 7;
+  repeated Artery artery_checked = 7;
+  Position position = 8;
+  string radio_Value = 9;
 }
 
 message LeftBreast {
@@ -96,6 +98,14 @@ message ArmpitOtherDesc {
   string symmetry_description = 1;
   string uniform_description = 2;
   string gradient_description = 3;
+}
+
+message Artery {
+
+}
+
+message Position {
+
 }
 
 // 风险等级对应描述及解决方案字典
