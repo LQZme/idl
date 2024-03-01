@@ -25207,6 +25207,14 @@
 					"title": "外治方案",
 					"type": "array"
 				},
+				"external_treats": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
+						"type": "object"
+					},
+					"title": "外治方案列表",
+					"type": "array"
+				},
 				"main_suit": {
 					"items": {
 						"type": "string"
