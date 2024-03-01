@@ -17,6 +17,21 @@ service InfraredMedicalReportService {
       get: "/v1/infrared/medical/report/{check_id}"
     };
   }
+
+  // 根据报告id及类型获取报告
+  rpc GetOne(GetOneRequest) returns (GetOneResponse) {
+    option (google.api.http) = {
+      get: "/v1/infrared/medical/report/{check_id}/{type}"
+    };
+  }
+
+
+  // 根据报告id获取报告
+  rpc GetList(GetListRequest) returns (GetListResponse) {
+    option (google.api.http) = {
+      get: "/v1/infrared/medical/report/list/{check_id}"
+    };
+  }
   // 创建红外医疗报告
   rpc Create(InfraredMedicalReport) returns (InfraredMedicalReport) {
     option (google.api.http) = {
@@ -37,12 +52,32 @@ message GetRequest{
   string check_id = 1;
 }
 
+message GetOneRequest {
+  string check_id = 1;
+  string type = 2;
+}
+
+message GetListRequest {
+  string check_id = 1;
+}
+
 message GetResponse{
   InfraredMedicalReport report = 1;//报告主体
   CheckRecordVo check_record = 2;//检查记录
   repeated InfraredCheckResponse check_info = 3;//检查信息
 }
 
+message GetOneResponse{
+  InfraredMedicalReport report = 1;//报告主体
+  CheckRecordVo check_record = 2;//检查记录
+  repeated InfraredCheckResponse check_info = 3;//检查信息
+}
+
+message GetListResponse{
+  repeated InfraredMedicalReport report = 1;//报告主体
+  CheckRecordVo check_record = 2;//检查记录
+  repeated InfraredCheckResponse check_info = 3;//检查信息
+}
 //报告主体
 message InfraredMedicalReport{
   int64 id = 1;
@@ -81,6 +116,17 @@ message InfraredMedicalReport{
   string check_time = 26;//检查时间
 
   repeated western_algorithm.SubHealthListItem sub_health_list = 27;//亚健康数据
+
+  // 报告类型
+  string type = 28;
+  // 报告版本号，eg：哈希值
+  string version = 29;
+
+  // 报告显示名称，eg：红外检查报告1.0
+  string display_name = 30;
+
+  // 报告内容（json）
+  string content = 31;
 }
 
 message Syndrome {

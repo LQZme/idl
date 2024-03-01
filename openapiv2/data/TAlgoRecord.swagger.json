@@ -217,6 +217,7 @@
           "type": "string",
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
           "format": "int64",
           "title": "主键"
 =======
@@ -225,6 +226,9 @@
 =======
           "format": "int64"
 >>>>>>> c85139f6... 调整id
+=======
+          "format": "int64"
+>>>>>>> c85139f6bde2e9e948a9b26829371e4d0b84b94a
         },
         "checkId": {
           "type": "string",
@@ -257,6 +261,7 @@
           "type": "string",
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
           "format": "int64",
           "title": "主键id"
 =======
@@ -265,6 +270,9 @@
 =======
           "format": "int64"
 >>>>>>> c85139f6... 调整id
+=======
+          "format": "int64"
+>>>>>>> c85139f6bde2e9e948a9b26829371e4d0b84b94a
         },
         "checkId": {
           "type": "string",
@@ -288,11 +296,6 @@
     "medicalUpdateTAlgoRecordRequest": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64",
-          "title": "主键id"
-        },
         "algo_id": {
           "type": "string",
           "format": "int64",
@@ -321,6 +324,10 @@
         "updateTime": {
           "type": "string",
           "title": "更新时间"
+        },
+        "requestId": {
+          "type": "string",
+          "title": "请求id，根据请求id更新"
         }
       }
     },

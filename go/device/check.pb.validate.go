@@ -2019,6 +2019,14 @@ func (m *CheckLastRequest) validate(all bool) error {
 		// no validation rules for VisitNo
 	}
 
+	if m.CheckType != nil {
+		// no validation rules for CheckType
+	}
+
+	if m.Project != nil {
+		// no validation rules for Project
+	}
+
 	if len(errors) > 0 {
 		return CheckLastRequestMultiError(errors)
 	}

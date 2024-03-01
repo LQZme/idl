@@ -244,6 +244,8 @@ func (m *PrescriptionBasicAndDrugInfo) validate(all bool) error {
 
 	}
 
+	// no validation rules for MechanismCode
+
 	if len(errors) > 0 {
 		return PrescriptionBasicAndDrugInfoMultiError(errors)
 	}

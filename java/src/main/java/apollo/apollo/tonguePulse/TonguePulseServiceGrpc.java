@@ -15,27 +15,27 @@ public final class TonguePulseServiceGrpc {
   public static final String SERVICE_NAME = "apollo.tongue_pulse.TonguePulseService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+  private static volatile io.grpc.MethodDescriptor<apollo.tonguePulse.TonguePulseOuterClass.ListRequest,
       apollo.tonguePulse.TonguePulseOuterClass.ListResponse> getListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "List",
-      requestType = com.google.protobuf.Empty.class,
+      requestType = apollo.tonguePulse.TonguePulseOuterClass.ListRequest.class,
       responseType = apollo.tonguePulse.TonguePulseOuterClass.ListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+  public static io.grpc.MethodDescriptor<apollo.tonguePulse.TonguePulseOuterClass.ListRequest,
       apollo.tonguePulse.TonguePulseOuterClass.ListResponse> getListMethod() {
-    io.grpc.MethodDescriptor<com.google.protobuf.Empty, apollo.tonguePulse.TonguePulseOuterClass.ListResponse> getListMethod;
+    io.grpc.MethodDescriptor<apollo.tonguePulse.TonguePulseOuterClass.ListRequest, apollo.tonguePulse.TonguePulseOuterClass.ListResponse> getListMethod;
     if ((getListMethod = TonguePulseServiceGrpc.getListMethod) == null) {
       synchronized (TonguePulseServiceGrpc.class) {
         if ((getListMethod = TonguePulseServiceGrpc.getListMethod) == null) {
           TonguePulseServiceGrpc.getListMethod = getListMethod =
-              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, apollo.tonguePulse.TonguePulseOuterClass.ListResponse>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.tonguePulse.TonguePulseOuterClass.ListRequest, apollo.tonguePulse.TonguePulseOuterClass.ListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "List"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
+                  apollo.tonguePulse.TonguePulseOuterClass.ListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.tonguePulse.TonguePulseOuterClass.ListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new TonguePulseServiceMethodDescriptorSupplier("List"))
@@ -139,6 +139,37 @@ public final class TonguePulseServiceGrpc {
     return getDeleteMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.tonguePulse.TonguePulseOuterClass.GetAiTongueRequest,
+      apollo.tonguePulse.TonguePulseOuterClass.ListResponse> getGetAiTongueMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetAiTongue",
+      requestType = apollo.tonguePulse.TonguePulseOuterClass.GetAiTongueRequest.class,
+      responseType = apollo.tonguePulse.TonguePulseOuterClass.ListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.tonguePulse.TonguePulseOuterClass.GetAiTongueRequest,
+      apollo.tonguePulse.TonguePulseOuterClass.ListResponse> getGetAiTongueMethod() {
+    io.grpc.MethodDescriptor<apollo.tonguePulse.TonguePulseOuterClass.GetAiTongueRequest, apollo.tonguePulse.TonguePulseOuterClass.ListResponse> getGetAiTongueMethod;
+    if ((getGetAiTongueMethod = TonguePulseServiceGrpc.getGetAiTongueMethod) == null) {
+      synchronized (TonguePulseServiceGrpc.class) {
+        if ((getGetAiTongueMethod = TonguePulseServiceGrpc.getGetAiTongueMethod) == null) {
+          TonguePulseServiceGrpc.getGetAiTongueMethod = getGetAiTongueMethod =
+              io.grpc.MethodDescriptor.<apollo.tonguePulse.TonguePulseOuterClass.GetAiTongueRequest, apollo.tonguePulse.TonguePulseOuterClass.ListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetAiTongue"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.tonguePulse.TonguePulseOuterClass.GetAiTongueRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.tonguePulse.TonguePulseOuterClass.ListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new TonguePulseServiceMethodDescriptorSupplier("GetAiTongue"))
+              .build();
+        }
+      }
+    }
+    return getGetAiTongueMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -192,7 +223,7 @@ public final class TonguePulseServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public void list(com.google.protobuf.Empty request,
+    public void list(apollo.tonguePulse.TonguePulseOuterClass.ListRequest request,
         io.grpc.stub.StreamObserver<apollo.tonguePulse.TonguePulseOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListMethod(), responseObserver);
     }
@@ -227,13 +258,23 @@ public final class TonguePulseServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeleteMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 获取AI舌诊
+     * </pre>
+     */
+    public void getAiTongue(apollo.tonguePulse.TonguePulseOuterClass.GetAiTongueRequest request,
+        io.grpc.stub.StreamObserver<apollo.tonguePulse.TonguePulseOuterClass.ListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetAiTongueMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
             getListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                com.google.protobuf.Empty,
+                apollo.tonguePulse.TonguePulseOuterClass.ListRequest,
                 apollo.tonguePulse.TonguePulseOuterClass.ListResponse>(
                   this, METHODID_LIST)))
           .addMethod(
@@ -257,6 +298,13 @@ public final class TonguePulseServiceGrpc {
                 apollo.tonguePulse.TonguePulseOuterClass.DeleteRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_DELETE)))
+          .addMethod(
+            getGetAiTongueMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.tonguePulse.TonguePulseOuterClass.GetAiTongueRequest,
+                apollo.tonguePulse.TonguePulseOuterClass.ListResponse>(
+                  this, METHODID_GET_AI_TONGUE)))
           .build();
     }
   }
@@ -280,7 +328,7 @@ public final class TonguePulseServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public void list(com.google.protobuf.Empty request,
+    public void list(apollo.tonguePulse.TonguePulseOuterClass.ListRequest request,
         io.grpc.stub.StreamObserver<apollo.tonguePulse.TonguePulseOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
@@ -318,6 +366,17 @@ public final class TonguePulseServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getDeleteMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 获取AI舌诊
+     * </pre>
+     */
+    public void getAiTongue(apollo.tonguePulse.TonguePulseOuterClass.GetAiTongueRequest request,
+        io.grpc.stub.StreamObserver<apollo.tonguePulse.TonguePulseOuterClass.ListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetAiTongueMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -339,7 +398,7 @@ public final class TonguePulseServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public apollo.tonguePulse.TonguePulseOuterClass.ListResponse list(com.google.protobuf.Empty request) {
+    public apollo.tonguePulse.TonguePulseOuterClass.ListResponse list(apollo.tonguePulse.TonguePulseOuterClass.ListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListMethod(), getCallOptions(), request);
     }
@@ -373,6 +432,16 @@ public final class TonguePulseServiceGrpc {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getDeleteMethod(), getCallOptions(), request);
     }
+
+    /**
+     * <pre>
+     * 获取AI舌诊
+     * </pre>
+     */
+    public apollo.tonguePulse.TonguePulseOuterClass.ListResponse getAiTongue(apollo.tonguePulse.TonguePulseOuterClass.GetAiTongueRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetAiTongueMethod(), getCallOptions(), request);
+    }
   }
 
   /**
@@ -395,7 +464,7 @@ public final class TonguePulseServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.tonguePulse.TonguePulseOuterClass.ListResponse> list(
-        com.google.protobuf.Empty request) {
+        apollo.tonguePulse.TonguePulseOuterClass.ListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request);
     }
@@ -432,12 +501,24 @@ public final class TonguePulseServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getDeleteMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 获取AI舌诊
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.tonguePulse.TonguePulseOuterClass.ListResponse> getAiTongue(
+        apollo.tonguePulse.TonguePulseOuterClass.GetAiTongueRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetAiTongueMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_LIST = 0;
   private static final int METHODID_CREATE = 1;
   private static final int METHODID_UPDATE = 2;
   private static final int METHODID_DELETE = 3;
+  private static final int METHODID_GET_AI_TONGUE = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -457,7 +538,7 @@ public final class TonguePulseServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_LIST:
-          serviceImpl.list((com.google.protobuf.Empty) request,
+          serviceImpl.list((apollo.tonguePulse.TonguePulseOuterClass.ListRequest) request,
               (io.grpc.stub.StreamObserver<apollo.tonguePulse.TonguePulseOuterClass.ListResponse>) responseObserver);
           break;
         case METHODID_CREATE:
@@ -471,6 +552,10 @@ public final class TonguePulseServiceGrpc {
         case METHODID_DELETE:
           serviceImpl.delete((apollo.tonguePulse.TonguePulseOuterClass.DeleteRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_GET_AI_TONGUE:
+          serviceImpl.getAiTongue((apollo.tonguePulse.TonguePulseOuterClass.GetAiTongueRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.tonguePulse.TonguePulseOuterClass.ListResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -537,6 +622,7 @@ public final class TonguePulseServiceGrpc {
               .addMethod(getCreateMethod())
               .addMethod(getUpdateMethod())
               .addMethod(getDeleteMethod())
+              .addMethod(getGetAiTongueMethod())
               .build();
         }
       }

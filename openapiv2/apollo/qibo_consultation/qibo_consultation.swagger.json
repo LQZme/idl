@@ -112,6 +112,72 @@
           "QiboConsultationService"
         ]
       }
+    },
+    "/v1/qibo/feedback": {
+      "post": {
+        "summary": "点赞/点踩",
+        "operationId": "QiboConsultationService_Feedback",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationQiboFeedbackRecord"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationQiboFeedbackRecord"
+            }
+          }
+        ],
+        "tags": [
+          "QiboConsultationService"
+        ]
+      }
+    },
+    "/v1/qibo/treatment_recommend": {
+      "post": {
+        "summary": "治疗推荐",
+        "operationId": "QiboConsultationService_TreatmentRecommend",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationTreatmentRecommendResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/qibo_consultationConsultationRequest"
+            }
+          }
+        ],
+        "tags": [
+          "QiboConsultationService"
+        ]
+      }
     }
   },
   "definitions": {
@@ -772,6 +838,21 @@
         },
         "content": {
           "type": "string"
+        },
+        "tongue": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "pulse": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "ai_recommend": {
+          "type": "boolean"
         }
       }
     },
@@ -783,6 +864,48 @@
           "items": {
             "type": "object",
             "$ref": "#/definitions/qibo_consultationitem"
+          }
+        }
+      }
+    },
+    "qibo_consultationDiagnosisItem": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "title": "编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "名称"
+        },
+        "value": {
+          "type": "number",
+          "format": "float",
+          "title": "药品数值"
+        },
+        "units": {
+          "type": "string",
+          "title": "单位"
+        },
+        "usage": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "data": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationDiagnosisItem"
+          }
+        },
+        "decocting_method": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationDiagnosisItem"
           }
         }
       }
@@ -808,6 +931,211 @@
           "items": {
             "type": "object",
             "$ref": "#/definitions/qibo_consultationMainSuitItem"
+          }
+        }
+      }
+    },
+    "qibo_consultationQiboFeedbackRecord": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "content": {
+          "type": "string",
+          "title": "点赞/点踩的内容"
+        },
+        "medical_record_info": {
+          "type": "string",
+          "title": "病历内容"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态, 1无 2赞 3踩"
+        },
+        "username": {
+          "type": "string",
+          "title": "操作人"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      },
+      "title": "岐伯推荐内容点赞/点踩记录表"
+    },
+    "qibo_consultationRecommend": {
+      "type": "object",
+      "properties": {
+        "medical_records": {
+          "type": "string",
+          "title": "医案原文"
+        },
+        "symptom": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationDiagnosisItem"
+          },
+          "title": "证型"
+        },
+        "chinese_disease_name": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationDiagnosisItem"
+          },
+          "title": "中医病名"
+        },
+        "western_disease_name": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationDiagnosisItem"
+          },
+          "title": "西医病名"
+        },
+        "treatment": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "治法治则"
+        },
+        "report": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "报告"
+        },
+        "provenance": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "医案出处"
+        },
+        "doctor_advice": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "医嘱"
+        },
+        "chinese_patent_medicine": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "中成药"
+        },
+        "external_treatment": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "外治方案"
+        },
+        "diet_therapy": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "食疗方案"
+        },
+        "prescription_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationDiagnosisItem"
+          },
+          "title": "处方信息"
+        },
+        "score": {
+          "type": "number",
+          "format": "float",
+          "title": "分数"
+        },
+        "main_suit": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "主诉"
+        },
+        "disease_symptom": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "症状"
+        },
+        "coated_tongue": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "舌苔"
+        },
+        "tongue_quality": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "舌质"
+        },
+        "pulse_pattern": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "脉象"
+        }
+      }
+    },
+    "qibo_consultationTreatmentRecommendResponse": {
+      "type": "object",
+      "properties": {
+        "similar_medical_recommend": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationRecommend"
+          }
+        },
+        "ai_recommend": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationRecommend"
+          }
+        },
+        "summary": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "teaching_material": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/qibo_consultationRecommend"
           }
         }
       }

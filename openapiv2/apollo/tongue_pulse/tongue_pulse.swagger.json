@@ -34,6 +34,16 @@
             }
           }
         },
+        "parameters": [
+          {
+            "name": "item_type",
+            "description": "类型 1舌象 2脉象 3AI",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
         "tags": [
           "TonguePulseService"
         ]
@@ -94,6 +104,45 @@
             "schema": {
               "$ref": "#/definitions/tongue_pulseTonguePulse"
             }
+          }
+        ],
+        "tags": [
+          "TonguePulseService"
+        ]
+      }
+    },
+    "/v1/tongue_pulse/ai_tongue": {
+      "get": {
+        "summary": "获取AI舌诊",
+        "operationId": "TonguePulseService_GetAiTongue",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/tongue_pulseListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "patient_id",
+            "description": "患者id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "outpatient_no",
+            "description": "门诊流水号",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -202,7 +251,7 @@
         "type": {
           "type": "string",
           "format": "int64",
-          "title": "类型 1舌象 2脉象"
+          "title": "类型 1舌象 2脉象 3AI"
         },
         "create_time": {
           "type": "string",

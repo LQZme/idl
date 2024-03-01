@@ -49,6 +49,37 @@
         ]
       }
     },
+    "/v1/infrared/medical/report/list/{check_id}": {
+      "get": {
+        "summary": "根据报告id获取报告",
+        "operationId": "InfraredMedicalReportService_GetList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalGetListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "InfraredMedicalReportService"
+        ]
+      }
+    },
     "/v1/infrared/medical/report/{check_id}": {
       "get": {
         "summary": "根据check id获取红外医疗报告",
@@ -260,10 +291,63 @@
                     "$ref": "#/definitions/western_algorithmSubHealthListItem"
                   },
                   "title": "亚健康数据"
+                },
+                "type": {
+                  "type": "string",
+                  "title": "报告类型"
+                },
+                "version": {
+                  "type": "string",
+                  "title": "报告版本号，eg：哈希值"
+                },
+                "display_name": {
+                  "type": "string",
+                  "title": "报告显示名称，eg：红外检查报告1.0"
+                },
+                "content": {
+                  "type": "string",
+                  "title": "报告内容（json）"
                 }
               },
               "title": "报告主体"
             }
+          }
+        ],
+        "tags": [
+          "InfraredMedicalReportService"
+        ]
+      }
+    },
+    "/v1/infrared/medical/report/{check_id}/{type}": {
+      "get": {
+        "summary": "根据报告id及类型获取报告",
+        "operationId": "InfraredMedicalReportService_GetOne",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalGetOneResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "in": "path",
+            "required": true,
+            "type": "string"
           }
         ],
         "tags": [
@@ -526,6 +610,52 @@
         }
       },
       "title": "环境信息"
+    },
+    "medicalGetListResponse": {
+      "type": "object",
+      "properties": {
+        "report": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalInfraredMedicalReport"
+          },
+          "title": "报告主体"
+        },
+        "check_record": {
+          "$ref": "#/definitions/medicalCheckRecordVo",
+          "title": "检查记录"
+        },
+        "check_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalInfraredCheckResponse"
+          },
+          "title": "检查信息"
+        }
+      }
+    },
+    "medicalGetOneResponse": {
+      "type": "object",
+      "properties": {
+        "report": {
+          "$ref": "#/definitions/medicalInfraredMedicalReport",
+          "title": "报告主体"
+        },
+        "check_record": {
+          "$ref": "#/definitions/medicalCheckRecordVo",
+          "title": "检查记录"
+        },
+        "check_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalInfraredCheckResponse"
+          },
+          "title": "检查信息"
+        }
+      }
     },
     "medicalGetResponse": {
       "type": "object",
@@ -813,6 +943,22 @@
             "$ref": "#/definitions/western_algorithmSubHealthListItem"
           },
           "title": "亚健康数据"
+        },
+        "type": {
+          "type": "string",
+          "title": "报告类型"
+        },
+        "version": {
+          "type": "string",
+          "title": "报告版本号，eg：哈希值"
+        },
+        "display_name": {
+          "type": "string",
+          "title": "报告显示名称，eg：红外检查报告1.0"
+        },
+        "content": {
+          "type": "string",
+          "title": "报告内容（json）"
         }
       },
       "title": "报告主体"

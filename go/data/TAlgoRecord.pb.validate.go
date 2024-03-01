@@ -698,8 +698,6 @@ func (m *UpdateTAlgoRecordRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Id
-
 	// no validation rules for AlgoId
 
 	// no validation rules for CheckId
@@ -713,6 +711,8 @@ func (m *UpdateTAlgoRecordRequest) validate(all bool) error {
 	// no validation rules for CreateTime
 
 	// no validation rules for UpdateTime
+
+	// no validation rules for RequestId
 
 	if len(errors) > 0 {
 		return UpdateTAlgoRecordRequestMultiError(errors)
