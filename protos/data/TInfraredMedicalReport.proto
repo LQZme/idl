@@ -67,6 +67,8 @@ message BreastExamReport {
   repeated Artery artery_checked = 7;
   Position position = 8;
   string radio_Value = 9;
+  string skin_lesions = 10;
+  string depressed = 11;
 }
 
 message LeftBreast {
