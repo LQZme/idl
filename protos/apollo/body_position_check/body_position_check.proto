@@ -44,8 +44,14 @@ message BodyPositionCheckListRequest {
 
 message BodyPositionCheckListResponse {
   repeated BodyPositionCheckItem check_before = 1;   //  检前
-  repeated BodyPositionCheckItem check_during = 2; // 检中
+  repeated BodyPositionBody check_during = 2; // 检中
   repeated BodyPositionCheckItem check_after = 3; // 检后
+}
+
+message BodyPositionBody {
+  string  position_code = 1;  //体位code
+  string  position_name = 2; //体位名称
+  repeated BodyPositionCheckItem items = 3;
 }
 
 message BodyPositionCheckSaveRequest{
