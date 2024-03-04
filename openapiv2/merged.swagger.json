@@ -17328,13 +17328,10 @@
 					"title": "检查id",
 					"type": "string"
 				},
-<<<<<<< HEAD
-=======
 				"id": {
 					"format": "int64",
 					"type": "string"
 				},
->>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
 				"message": {
 					"title": "信息",
 					"type": "string"

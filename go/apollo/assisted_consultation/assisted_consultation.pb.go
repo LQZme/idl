@@ -76,15 +76,9 @@ type MultipleDiagnosticMergingRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-<<<<<<< HEAD
-	InfraredSymptomGbCodes []string           `protobuf:"bytes,1,rep,name=infrared_symptom_gb_codes,json=infraredSymptomGbCodes,proto3" json:"infrared_symptom_gb_codes,omitempty"`                                                            //红外算法证候编码集合
-	InquiryScores          map[string]float32 `protobuf:"bytes,2,rep,name=inquiry_scores,json=inquiryScores,proto3" json:"inquiry_scores,omitempty" protobuf_key:"bytes,1,opt,name=key,proto3" protobuf_val:"fixed32,2,opt,name=value,proto3"` //问诊算法得分集合
-	CheckId                string             `protobuf:"bytes,3,opt,name=check_id,json=checkId,proto3" json:"check_id,omitempty"`                                                                                                             //检查id 目前没用到
-=======
 	InfraredSymptomGbCodes []string `protobuf:"bytes,1,rep,name=infrared_symptom_gb_codes,json=infraredSymptomGbCodes,proto3" json:"infrared_symptom_gb_codes,omitempty"` //红外算法证候编码集合
 	TongueDiagnosisGbCodes []string `protobuf:"bytes,2,rep,name=tongue_diagnosis_gb_codes,json=tongueDiagnosisGbCodes,proto3" json:"tongue_diagnosis_gb_codes,omitempty"` //舌诊算法证候编码集合
 	InquiryCodes           []string `protobuf:"bytes,3,rep,name=inquiry_codes,json=inquiryCodes,proto3" json:"inquiry_codes,omitempty"`                                   //症素code
->>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
 }
 
 func (x *MultipleDiagnosticMergingRequest) Reset() {

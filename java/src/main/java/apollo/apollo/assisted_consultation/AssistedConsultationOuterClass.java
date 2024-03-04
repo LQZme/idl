@@ -739,11 +739,7 @@ public final class AssistedConsultationOuterClass {
     int getInquiryCodesCount();
     /**
      * <pre>
-<<<<<<< HEAD
-     *检查id 目前没用到
-=======
      *症素code
->>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
      * </pre>
      *
      * <code>repeated string inquiry_codes = 3;</code>
@@ -753,11 +749,7 @@ public final class AssistedConsultationOuterClass {
     java.lang.String getInquiryCodes(int index);
     /**
      * <pre>
-<<<<<<< HEAD
-     *检查id 目前没用到
-=======
      *症素code
->>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
      * </pre>
      *
      * <code>repeated string inquiry_codes = 3;</code>
@@ -943,11 +935,7 @@ public final class AssistedConsultationOuterClass {
     }
     /**
      * <pre>
-<<<<<<< HEAD
-     *检查id 目前没用到
-=======
      *症素code
->>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
      * </pre>
      *
      * <code>repeated string inquiry_codes = 3;</code>
@@ -959,11 +947,7 @@ public final class AssistedConsultationOuterClass {
     }
     /**
      * <pre>
-<<<<<<< HEAD
-     *检查id 目前没用到
-=======
      *症素code
->>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
      * </pre>
      *
      * <code>repeated string inquiry_codes = 3;</code>
@@ -1698,11 +1682,7 @@ public final class AssistedConsultationOuterClass {
       }
       /**
        * <pre>
-<<<<<<< HEAD
-       *检查id 目前没用到
-=======
        *症素code
->>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
        * </pre>
        *
        * <code>repeated string inquiry_codes = 3;</code>
@@ -1738,11 +1718,7 @@ public final class AssistedConsultationOuterClass {
       }
       /**
        * <pre>
-<<<<<<< HEAD
-       *检查id 目前没用到
-=======
        *症素code
->>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
        * </pre>
        *
        * <code>repeated string inquiry_codes = 3;</code>
@@ -1755,11 +1731,7 @@ public final class AssistedConsultationOuterClass {
       }
       /**
        * <pre>
-<<<<<<< HEAD
-       *检查id 目前没用到
-=======
        *症素code
->>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
        * </pre>
        *
        * <code>repeated string inquiry_codes = 3;</code>
@@ -1796,11 +1768,7 @@ public final class AssistedConsultationOuterClass {
       }
       /**
        * <pre>
-<<<<<<< HEAD
-       *检查id 目前没用到
-=======
        *症素code
->>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
        * </pre>
        *
        * <code>repeated string inquiry_codes = 3;</code>
@@ -1833,11 +1801,7 @@ public final class AssistedConsultationOuterClass {
       }
       /**
        * <pre>
-<<<<<<< HEAD
-       *检查id 目前没用到
-=======
        *症素code
->>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
        * </pre>
        *
        * <code>repeated string inquiry_codes = 3;</code>
