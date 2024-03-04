@@ -146,10 +146,20 @@ public final class BodyPositionCheckOuterClass {
 
     /**
      * <pre>
+     *检查步骤 1检前 2检中 3检后
+     * </pre>
+     *
+     * <code>int64 CheckStep = 8;</code>
+     * @return The checkStep.
+     */
+    long getCheckStep();
+
+    /**
+     * <pre>
      *更新人
      * </pre>
      *
-     * <code>string operator = 8;</code>
+     * <code>string operator = 9;</code>
      * @return The operator.
      */
     java.lang.String getOperator();
@@ -158,7 +168,7 @@ public final class BodyPositionCheckOuterClass {
      *更新人
      * </pre>
      *
-     * <code>string operator = 8;</code>
+     * <code>string operator = 9;</code>
      * @return The bytes for operator.
      */
     com.google.protobuf.ByteString
@@ -169,7 +179,7 @@ public final class BodyPositionCheckOuterClass {
      *更新时间
      * </pre>
      *
-     * <code>string operation_time = 9;</code>
+     * <code>string operation_time = 10;</code>
      * @return The operationTime.
      */
     java.lang.String getOperationTime();
@@ -178,7 +188,7 @@ public final class BodyPositionCheckOuterClass {
      *更新时间
      * </pre>
      *
-     * <code>string operation_time = 9;</code>
+     * <code>string operation_time = 10;</code>
      * @return The bytes for operationTime.
      */
     com.google.protobuf.ByteString
@@ -524,7 +534,22 @@ public final class BodyPositionCheckOuterClass {
       }
     }
 
-    public static final int OPERATOR_FIELD_NUMBER = 8;
+    public static final int CHECKSTEP_FIELD_NUMBER = 8;
+    private long checkStep_ = 0L;
+    /**
+     * <pre>
+     *检查步骤 1检前 2检中 3检后
+     * </pre>
+     *
+     * <code>int64 CheckStep = 8;</code>
+     * @return The checkStep.
+     */
+    @java.lang.Override
+    public long getCheckStep() {
+      return checkStep_;
+    }
+
+    public static final int OPERATOR_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private volatile java.lang.Object operator_ = "";
     /**
@@ -532,7 +557,7 @@ public final class BodyPositionCheckOuterClass {
      *更新人
      * </pre>
      *
-     * <code>string operator = 8;</code>
+     * <code>string operator = 9;</code>
      * @return The operator.
      */
     @java.lang.Override
@@ -553,7 +578,7 @@ public final class BodyPositionCheckOuterClass {
      *更新人
      * </pre>
      *
-     * <code>string operator = 8;</code>
+     * <code>string operator = 9;</code>
      * @return The bytes for operator.
      */
     @java.lang.Override
@@ -571,7 +596,7 @@ public final class BodyPositionCheckOuterClass {
       }
     }
 
-    public static final int OPERATION_TIME_FIELD_NUMBER = 9;
+    public static final int OPERATION_TIME_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private volatile java.lang.Object operationTime_ = "";
     /**
@@ -579,7 +604,7 @@ public final class BodyPositionCheckOuterClass {
      *更新时间
      * </pre>
      *
-     * <code>string operation_time = 9;</code>
+     * <code>string operation_time = 10;</code>
      * @return The operationTime.
      */
     @java.lang.Override
@@ -600,7 +625,7 @@ public final class BodyPositionCheckOuterClass {
      *更新时间
      * </pre>
      *
-     * <code>string operation_time = 9;</code>
+     * <code>string operation_time = 10;</code>
      * @return The bytes for operationTime.
      */
     @java.lang.Override
@@ -653,11 +678,14 @@ public final class BodyPositionCheckOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, remark_);
       }
+      if (checkStep_ != 0L) {
+        output.writeInt64(8, checkStep_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, operator_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, operator_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, operationTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, operationTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -690,11 +718,15 @@ public final class BodyPositionCheckOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, remark_);
       }
+      if (checkStep_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(8, checkStep_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, operator_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, operator_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, operationTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, operationTime_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -725,6 +757,8 @@ public final class BodyPositionCheckOuterClass {
           .equals(other.getImgUrl())) return false;
       if (!getRemark()
           .equals(other.getRemark())) return false;
+      if (getCheckStep()
+          != other.getCheckStep()) return false;
       if (!getOperator()
           .equals(other.getOperator())) return false;
       if (!getOperationTime()
@@ -755,6 +789,9 @@ public final class BodyPositionCheckOuterClass {
       hash = (53 * hash) + getImgUrl().hashCode();
       hash = (37 * hash) + REMARK_FIELD_NUMBER;
       hash = (53 * hash) + getRemark().hashCode();
+      hash = (37 * hash) + CHECKSTEP_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getCheckStep());
       hash = (37 * hash) + OPERATOR_FIELD_NUMBER;
       hash = (53 * hash) + getOperator().hashCode();
       hash = (37 * hash) + OPERATION_TIME_FIELD_NUMBER;
@@ -901,6 +938,7 @@ public final class BodyPositionCheckOuterClass {
         videoUrl_ = "";
         imgUrl_ = "";
         remark_ = "";
+        checkStep_ = 0L;
         operator_ = "";
         operationTime_ = "";
         return this;
@@ -958,9 +996,12 @@ public final class BodyPositionCheckOuterClass {
           result.remark_ = remark_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.operator_ = operator_;
+          result.checkStep_ = checkStep_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.operator_ = operator_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           result.operationTime_ = operationTime_;
         }
       }
@@ -1042,14 +1083,17 @@ public final class BodyPositionCheckOuterClass {
           bitField0_ |= 0x00000040;
           onChanged();
         }
+        if (other.getCheckStep() != 0L) {
+          setCheckStep(other.getCheckStep());
+        }
         if (!other.getOperator().isEmpty()) {
           operator_ = other.operator_;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         if (!other.getOperationTime().isEmpty()) {
           operationTime_ = other.operationTime_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -1113,16 +1157,21 @@ public final class BodyPositionCheckOuterClass {
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
-              case 66: {
-                operator_ = input.readStringRequireUtf8();
+              case 64: {
+                checkStep_ = input.readInt64();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 66
+              } // case 64
               case 74: {
-                operationTime_ = input.readStringRequireUtf8();
+                operator_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
+              case 82: {
+                operationTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1724,13 +1773,57 @@ public final class BodyPositionCheckOuterClass {
         return this;
       }
 
+      private long checkStep_ ;
+      /**
+       * <pre>
+       *检查步骤 1检前 2检中 3检后
+       * </pre>
+       *
+       * <code>int64 CheckStep = 8;</code>
+       * @return The checkStep.
+       */
+      @java.lang.Override
+      public long getCheckStep() {
+        return checkStep_;
+      }
+      /**
+       * <pre>
+       *检查步骤 1检前 2检中 3检后
+       * </pre>
+       *
+       * <code>int64 CheckStep = 8;</code>
+       * @param value The checkStep to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckStep(long value) {
+
+        checkStep_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查步骤 1检前 2检中 3检后
+       * </pre>
+       *
+       * <code>int64 CheckStep = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckStep() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        checkStep_ = 0L;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object operator_ = "";
       /**
        * <pre>
        *更新人
        * </pre>
        *
-       * <code>string operator = 8;</code>
+       * <code>string operator = 9;</code>
        * @return The operator.
        */
       public java.lang.String getOperator() {
@@ -1750,7 +1843,7 @@ public final class BodyPositionCheckOuterClass {
        *更新人
        * </pre>
        *
-       * <code>string operator = 8;</code>
+       * <code>string operator = 9;</code>
        * @return The bytes for operator.
        */
       public com.google.protobuf.ByteString
@@ -1771,7 +1864,7 @@ public final class BodyPositionCheckOuterClass {
        *更新人
        * </pre>
        *
-       * <code>string operator = 8;</code>
+       * <code>string operator = 9;</code>
        * @param value The operator to set.
        * @return This builder for chaining.
        */
@@ -1779,7 +1872,7 @@ public final class BodyPositionCheckOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         operator_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -1788,12 +1881,12 @@ public final class BodyPositionCheckOuterClass {
        *更新人
        * </pre>
        *
-       * <code>string operator = 8;</code>
+       * <code>string operator = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearOperator() {
         operator_ = getDefaultInstance().getOperator();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -1802,7 +1895,7 @@ public final class BodyPositionCheckOuterClass {
        *更新人
        * </pre>
        *
-       * <code>string operator = 8;</code>
+       * <code>string operator = 9;</code>
        * @param value The bytes for operator to set.
        * @return This builder for chaining.
        */
@@ -1811,7 +1904,7 @@ public final class BodyPositionCheckOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         operator_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -1822,7 +1915,7 @@ public final class BodyPositionCheckOuterClass {
        *更新时间
        * </pre>
        *
-       * <code>string operation_time = 9;</code>
+       * <code>string operation_time = 10;</code>
        * @return The operationTime.
        */
       public java.lang.String getOperationTime() {
@@ -1842,7 +1935,7 @@ public final class BodyPositionCheckOuterClass {
        *更新时间
        * </pre>
        *
-       * <code>string operation_time = 9;</code>
+       * <code>string operation_time = 10;</code>
        * @return The bytes for operationTime.
        */
       public com.google.protobuf.ByteString
@@ -1863,7 +1956,7 @@ public final class BodyPositionCheckOuterClass {
        *更新时间
        * </pre>
        *
-       * <code>string operation_time = 9;</code>
+       * <code>string operation_time = 10;</code>
        * @param value The operationTime to set.
        * @return This builder for chaining.
        */
@@ -1871,7 +1964,7 @@ public final class BodyPositionCheckOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         operationTime_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -1880,12 +1973,12 @@ public final class BodyPositionCheckOuterClass {
        *更新时间
        * </pre>
        *
-       * <code>string operation_time = 9;</code>
+       * <code>string operation_time = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearOperationTime() {
         operationTime_ = getDefaultInstance().getOperationTime();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -1894,7 +1987,7 @@ public final class BodyPositionCheckOuterClass {
        *更新时间
        * </pre>
        *
-       * <code>string operation_time = 9;</code>
+       * <code>string operation_time = 10;</code>
        * @param value The bytes for operationTime to set.
        * @return This builder for chaining.
        */
@@ -1903,7 +1996,7 @@ public final class BodyPositionCheckOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         operationTime_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -2564,27 +2657,135 @@ public final class BodyPositionCheckOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+     * <pre>
+     *  检前
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
      */
     java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> 
-        getItemsList();
+        getCheckBeforeList();
     /**
-     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+     * <pre>
+     *  检前
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
      */
-    apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem getItems(int index);
+    apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem getCheckBefore(int index);
     /**
-     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+     * <pre>
+     *  检前
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
      */
-    int getItemsCount();
+    int getCheckBeforeCount();
     /**
-     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+     * <pre>
+     *  检前
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
      */
     java.util.List<? extends apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder> 
-        getItemsOrBuilderList();
+        getCheckBeforeOrBuilderList();
     /**
-     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+     * <pre>
+     *  检前
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
      */
-    apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder getItemsOrBuilder(
+    apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder getCheckBeforeOrBuilder(
+        int index);
+
+    /**
+     * <pre>
+     * 检中
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+     */
+    java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> 
+        getCheckDuringList();
+    /**
+     * <pre>
+     * 检中
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+     */
+    apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem getCheckDuring(int index);
+    /**
+     * <pre>
+     * 检中
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+     */
+    int getCheckDuringCount();
+    /**
+     * <pre>
+     * 检中
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+     */
+    java.util.List<? extends apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder> 
+        getCheckDuringOrBuilderList();
+    /**
+     * <pre>
+     * 检中
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+     */
+    apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder getCheckDuringOrBuilder(
+        int index);
+
+    /**
+     * <pre>
+     * 检后
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+     */
+    java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> 
+        getCheckAfterList();
+    /**
+     * <pre>
+     * 检后
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+     */
+    apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem getCheckAfter(int index);
+    /**
+     * <pre>
+     * 检后
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+     */
+    int getCheckAfterCount();
+    /**
+     * <pre>
+     * 检后
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+     */
+    java.util.List<? extends apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder> 
+        getCheckAfterOrBuilderList();
+    /**
+     * <pre>
+     * 检后
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+     */
+    apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder getCheckAfterOrBuilder(
         int index);
   }
   /**
@@ -2600,7 +2801,9 @@ public final class BodyPositionCheckOuterClass {
       super(builder);
     }
     private BodyPositionCheckListResponse() {
-      items_ = java.util.Collections.emptyList();
+      checkBefore_ = java.util.Collections.emptyList();
+      checkDuring_ = java.util.Collections.emptyList();
+      checkAfter_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -2623,45 +2826,187 @@ public final class BodyPositionCheckOuterClass {
               apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckListResponse.class, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckListResponse.Builder.class);
     }
 
-    public static final int ITEMS_FIELD_NUMBER = 1;
+    public static final int CHECK_BEFORE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> items_;
+    private java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> checkBefore_;
     /**
-     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+     * <pre>
+     *  检前
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> getItemsList() {
-      return items_;
+    public java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> getCheckBeforeList() {
+      return checkBefore_;
     }
     /**
-     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+     * <pre>
+     *  检前
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder> 
-        getItemsOrBuilderList() {
-      return items_;
+        getCheckBeforeOrBuilderList() {
+      return checkBefore_;
     }
     /**
-     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+     * <pre>
+     *  检前
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
      */
     @java.lang.Override
-    public int getItemsCount() {
-      return items_.size();
+    public int getCheckBeforeCount() {
+      return checkBefore_.size();
     }
     /**
-     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+     * <pre>
+     *  检前
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
      */
     @java.lang.Override
-    public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem getItems(int index) {
-      return items_.get(index);
+    public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem getCheckBefore(int index) {
+      return checkBefore_.get(index);
     }
     /**
-     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+     * <pre>
+     *  检前
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
      */
     @java.lang.Override
-    public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder getItemsOrBuilder(
+    public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder getCheckBeforeOrBuilder(
         int index) {
-      return items_.get(index);
+      return checkBefore_.get(index);
+    }
+
+    public static final int CHECK_DURING_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> checkDuring_;
+    /**
+     * <pre>
+     * 检中
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> getCheckDuringList() {
+      return checkDuring_;
+    }
+    /**
+     * <pre>
+     * 检中
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder> 
+        getCheckDuringOrBuilderList() {
+      return checkDuring_;
+    }
+    /**
+     * <pre>
+     * 检中
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+     */
+    @java.lang.Override
+    public int getCheckDuringCount() {
+      return checkDuring_.size();
+    }
+    /**
+     * <pre>
+     * 检中
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+     */
+    @java.lang.Override
+    public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem getCheckDuring(int index) {
+      return checkDuring_.get(index);
+    }
+    /**
+     * <pre>
+     * 检中
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+     */
+    @java.lang.Override
+    public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder getCheckDuringOrBuilder(
+        int index) {
+      return checkDuring_.get(index);
+    }
+
+    public static final int CHECK_AFTER_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> checkAfter_;
+    /**
+     * <pre>
+     * 检后
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> getCheckAfterList() {
+      return checkAfter_;
+    }
+    /**
+     * <pre>
+     * 检后
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder> 
+        getCheckAfterOrBuilderList() {
+      return checkAfter_;
+    }
+    /**
+     * <pre>
+     * 检后
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+     */
+    @java.lang.Override
+    public int getCheckAfterCount() {
+      return checkAfter_.size();
+    }
+    /**
+     * <pre>
+     * 检后
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+     */
+    @java.lang.Override
+    public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem getCheckAfter(int index) {
+      return checkAfter_.get(index);
+    }
+    /**
+     * <pre>
+     * 检后
+     * </pre>
+     *
+     * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+     */
+    @java.lang.Override
+    public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder getCheckAfterOrBuilder(
+        int index) {
+      return checkAfter_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -2678,8 +3023,14 @@ public final class BodyPositionCheckOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < items_.size(); i++) {
-        output.writeMessage(1, items_.get(i));
+      for (int i = 0; i < checkBefore_.size(); i++) {
+        output.writeMessage(1, checkBefore_.get(i));
+      }
+      for (int i = 0; i < checkDuring_.size(); i++) {
+        output.writeMessage(2, checkDuring_.get(i));
+      }
+      for (int i = 0; i < checkAfter_.size(); i++) {
+        output.writeMessage(3, checkAfter_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -2690,9 +3041,17 @@ public final class BodyPositionCheckOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      for (int i = 0; i < items_.size(); i++) {
+      for (int i = 0; i < checkBefore_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, items_.get(i));
+          .computeMessageSize(1, checkBefore_.get(i));
+      }
+      for (int i = 0; i < checkDuring_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, checkDuring_.get(i));
+      }
+      for (int i = 0; i < checkAfter_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, checkAfter_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2709,8 +3068,12 @@ public final class BodyPositionCheckOuterClass {
       }
       apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckListResponse other = (apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckListResponse) obj;
 
-      if (!getItemsList()
-          .equals(other.getItemsList())) return false;
+      if (!getCheckBeforeList()
+          .equals(other.getCheckBeforeList())) return false;
+      if (!getCheckDuringList()
+          .equals(other.getCheckDuringList())) return false;
+      if (!getCheckAfterList()
+          .equals(other.getCheckAfterList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2722,9 +3085,17 @@ public final class BodyPositionCheckOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getItemsCount() > 0) {
-        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
-        hash = (53 * hash) + getItemsList().hashCode();
+      if (getCheckBeforeCount() > 0) {
+        hash = (37 * hash) + CHECK_BEFORE_FIELD_NUMBER;
+        hash = (53 * hash) + getCheckBeforeList().hashCode();
+      }
+      if (getCheckDuringCount() > 0) {
+        hash = (37 * hash) + CHECK_DURING_FIELD_NUMBER;
+        hash = (53 * hash) + getCheckDuringList().hashCode();
+      }
+      if (getCheckAfterCount() > 0) {
+        hash = (37 * hash) + CHECK_AFTER_FIELD_NUMBER;
+        hash = (53 * hash) + getCheckAfterList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -2857,13 +3228,27 @@ public final class BodyPositionCheckOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (itemsBuilder_ == null) {
-          items_ = java.util.Collections.emptyList();
+        if (checkBeforeBuilder_ == null) {
+          checkBefore_ = java.util.Collections.emptyList();
         } else {
-          items_ = null;
-          itemsBuilder_.clear();
+          checkBefore_ = null;
+          checkBeforeBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
+        if (checkDuringBuilder_ == null) {
+          checkDuring_ = java.util.Collections.emptyList();
+        } else {
+          checkDuring_ = null;
+          checkDuringBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        if (checkAfterBuilder_ == null) {
+          checkAfter_ = java.util.Collections.emptyList();
+        } else {
+          checkAfter_ = null;
+          checkAfterBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000004);
         return this;
       }
 
@@ -2897,14 +3282,32 @@ public final class BodyPositionCheckOuterClass {
       }
 
       private void buildPartialRepeatedFields(apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckListResponse result) {
-        if (itemsBuilder_ == null) {
+        if (checkBeforeBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
-            items_ = java.util.Collections.unmodifiableList(items_);
+            checkBefore_ = java.util.Collections.unmodifiableList(checkBefore_);
             bitField0_ = (bitField0_ & ~0x00000001);
           }
-          result.items_ = items_;
+          result.checkBefore_ = checkBefore_;
         } else {
-          result.items_ = itemsBuilder_.build();
+          result.checkBefore_ = checkBeforeBuilder_.build();
+        }
+        if (checkDuringBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            checkDuring_ = java.util.Collections.unmodifiableList(checkDuring_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.checkDuring_ = checkDuring_;
+        } else {
+          result.checkDuring_ = checkDuringBuilder_.build();
+        }
+        if (checkAfterBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0)) {
+            checkAfter_ = java.util.Collections.unmodifiableList(checkAfter_);
+            bitField0_ = (bitField0_ & ~0x00000004);
+          }
+          result.checkAfter_ = checkAfter_;
+        } else {
+          result.checkAfter_ = checkAfterBuilder_.build();
         }
       }
 
@@ -2956,29 +3359,81 @@ public final class BodyPositionCheckOuterClass {
 
       public Builder mergeFrom(apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckListResponse other) {
         if (other == apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckListResponse.getDefaultInstance()) return this;
-        if (itemsBuilder_ == null) {
-          if (!other.items_.isEmpty()) {
-            if (items_.isEmpty()) {
-              items_ = other.items_;
+        if (checkBeforeBuilder_ == null) {
+          if (!other.checkBefore_.isEmpty()) {
+            if (checkBefore_.isEmpty()) {
+              checkBefore_ = other.checkBefore_;
               bitField0_ = (bitField0_ & ~0x00000001);
             } else {
-              ensureItemsIsMutable();
-              items_.addAll(other.items_);
+              ensureCheckBeforeIsMutable();
+              checkBefore_.addAll(other.checkBefore_);
             }
             onChanged();
           }
         } else {
-          if (!other.items_.isEmpty()) {
-            if (itemsBuilder_.isEmpty()) {
-              itemsBuilder_.dispose();
-              itemsBuilder_ = null;
-              items_ = other.items_;
+          if (!other.checkBefore_.isEmpty()) {
+            if (checkBeforeBuilder_.isEmpty()) {
+              checkBeforeBuilder_.dispose();
+              checkBeforeBuilder_ = null;
+              checkBefore_ = other.checkBefore_;
               bitField0_ = (bitField0_ & ~0x00000001);
-              itemsBuilder_ = 
+              checkBeforeBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getItemsFieldBuilder() : null;
+                   getCheckBeforeFieldBuilder() : null;
             } else {
-              itemsBuilder_.addAllMessages(other.items_);
+              checkBeforeBuilder_.addAllMessages(other.checkBefore_);
+            }
+          }
+        }
+        if (checkDuringBuilder_ == null) {
+          if (!other.checkDuring_.isEmpty()) {
+            if (checkDuring_.isEmpty()) {
+              checkDuring_ = other.checkDuring_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensureCheckDuringIsMutable();
+              checkDuring_.addAll(other.checkDuring_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.checkDuring_.isEmpty()) {
+            if (checkDuringBuilder_.isEmpty()) {
+              checkDuringBuilder_.dispose();
+              checkDuringBuilder_ = null;
+              checkDuring_ = other.checkDuring_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              checkDuringBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getCheckDuringFieldBuilder() : null;
+            } else {
+              checkDuringBuilder_.addAllMessages(other.checkDuring_);
+            }
+          }
+        }
+        if (checkAfterBuilder_ == null) {
+          if (!other.checkAfter_.isEmpty()) {
+            if (checkAfter_.isEmpty()) {
+              checkAfter_ = other.checkAfter_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+            } else {
+              ensureCheckAfterIsMutable();
+              checkAfter_.addAll(other.checkAfter_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.checkAfter_.isEmpty()) {
+            if (checkAfterBuilder_.isEmpty()) {
+              checkAfterBuilder_.dispose();
+              checkAfterBuilder_ = null;
+              checkAfter_ = other.checkAfter_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+              checkAfterBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getCheckAfterFieldBuilder() : null;
+            } else {
+              checkAfterBuilder_.addAllMessages(other.checkAfter_);
             }
           }
         }
@@ -3013,14 +3468,40 @@ public final class BodyPositionCheckOuterClass {
                     input.readMessage(
                         apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.parser(),
                         extensionRegistry);
-                if (itemsBuilder_ == null) {
-                  ensureItemsIsMutable();
-                  items_.add(m);
+                if (checkBeforeBuilder_ == null) {
+                  ensureCheckBeforeIsMutable();
+                  checkBefore_.add(m);
                 } else {
-                  itemsBuilder_.addMessage(m);
+                  checkBeforeBuilder_.addMessage(m);
                 }
                 break;
               } // case 10
+              case 18: {
+                apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem m =
+                    input.readMessage(
+                        apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.parser(),
+                        extensionRegistry);
+                if (checkDuringBuilder_ == null) {
+                  ensureCheckDuringIsMutable();
+                  checkDuring_.add(m);
+                } else {
+                  checkDuringBuilder_.addMessage(m);
+                }
+                break;
+              } // case 18
+              case 26: {
+                apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem m =
+                    input.readMessage(
+                        apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.parser(),
+                        extensionRegistry);
+                if (checkAfterBuilder_ == null) {
+                  ensureCheckAfterIsMutable();
+                  checkAfter_.add(m);
+                } else {
+                  checkAfterBuilder_.addMessage(m);
+                }
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3038,244 +3519,940 @@ public final class BodyPositionCheckOuterClass {
       }
       private int bitField0_;
 
-      private java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> items_ =
+      private java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> checkBefore_ =
         java.util.Collections.emptyList();
-      private void ensureItemsIsMutable() {
+      private void ensureCheckBeforeIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          items_ = new java.util.ArrayList<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem>(items_);
+          checkBefore_ = new java.util.ArrayList<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem>(checkBefore_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder> itemsBuilder_;
+          apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder> checkBeforeBuilder_;
 
       /**
-       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+       * <pre>
+       *  检前
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
        */
-      public java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> getItemsList() {
-        if (itemsBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(items_);
+      public java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> getCheckBeforeList() {
+        if (checkBeforeBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(checkBefore_);
         } else {
-          return itemsBuilder_.getMessageList();
+          return checkBeforeBuilder_.getMessageList();
         }
       }
       /**
-       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+       * <pre>
+       *  检前
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
        */
-      public int getItemsCount() {
-        if (itemsBuilder_ == null) {
-          return items_.size();
+      public int getCheckBeforeCount() {
+        if (checkBeforeBuilder_ == null) {
+          return checkBefore_.size();
         } else {
-          return itemsBuilder_.getCount();
+          return checkBeforeBuilder_.getCount();
         }
       }
       /**
-       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+       * <pre>
+       *  检前
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
        */
-      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem getItems(int index) {
-        if (itemsBuilder_ == null) {
-          return items_.get(index);
+      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem getCheckBefore(int index) {
+        if (checkBeforeBuilder_ == null) {
+          return checkBefore_.get(index);
         } else {
-          return itemsBuilder_.getMessage(index);
+          return checkBeforeBuilder_.getMessage(index);
         }
       }
       /**
-       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+       * <pre>
+       *  检前
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
        */
-      public Builder setItems(
+      public Builder setCheckBefore(
           int index, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem value) {
-        if (itemsBuilder_ == null) {
+        if (checkBeforeBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureItemsIsMutable();
-          items_.set(index, value);
+          ensureCheckBeforeIsMutable();
+          checkBefore_.set(index, value);
           onChanged();
         } else {
-          itemsBuilder_.setMessage(index, value);
+          checkBeforeBuilder_.setMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+       * <pre>
+       *  检前
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
        */
-      public Builder setItems(
+      public Builder setCheckBefore(
           int index, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder builderForValue) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.set(index, builderForValue.build());
+        if (checkBeforeBuilder_ == null) {
+          ensureCheckBeforeIsMutable();
+          checkBefore_.set(index, builderForValue.build());
           onChanged();
         } else {
-          itemsBuilder_.setMessage(index, builderForValue.build());
+          checkBeforeBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+       * <pre>
+       *  检前
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
        */
-      public Builder addItems(apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem value) {
-        if (itemsBuilder_ == null) {
+      public Builder addCheckBefore(apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem value) {
+        if (checkBeforeBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureItemsIsMutable();
-          items_.add(value);
+          ensureCheckBeforeIsMutable();
+          checkBefore_.add(value);
           onChanged();
         } else {
-          itemsBuilder_.addMessage(value);
+          checkBeforeBuilder_.addMessage(value);
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+       * <pre>
+       *  检前
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
        */
-      public Builder addItems(
+      public Builder addCheckBefore(
           int index, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem value) {
-        if (itemsBuilder_ == null) {
+        if (checkBeforeBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureItemsIsMutable();
-          items_.add(index, value);
+          ensureCheckBeforeIsMutable();
+          checkBefore_.add(index, value);
           onChanged();
         } else {
-          itemsBuilder_.addMessage(index, value);
+          checkBeforeBuilder_.addMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+       * <pre>
+       *  检前
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
        */
-      public Builder addItems(
+      public Builder addCheckBefore(
           apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder builderForValue) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.add(builderForValue.build());
+        if (checkBeforeBuilder_ == null) {
+          ensureCheckBeforeIsMutable();
+          checkBefore_.add(builderForValue.build());
           onChanged();
         } else {
-          itemsBuilder_.addMessage(builderForValue.build());
+          checkBeforeBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+       * <pre>
+       *  检前
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
        */
-      public Builder addItems(
+      public Builder addCheckBefore(
           int index, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder builderForValue) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.add(index, builderForValue.build());
+        if (checkBeforeBuilder_ == null) {
+          ensureCheckBeforeIsMutable();
+          checkBefore_.add(index, builderForValue.build());
           onChanged();
         } else {
-          itemsBuilder_.addMessage(index, builderForValue.build());
+          checkBeforeBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+       * <pre>
+       *  检前
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
        */
-      public Builder addAllItems(
+      public Builder addAllCheckBefore(
           java.lang.Iterable<? extends apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> values) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
+        if (checkBeforeBuilder_ == null) {
+          ensureCheckBeforeIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, items_);
+              values, checkBefore_);
           onChanged();
         } else {
-          itemsBuilder_.addAllMessages(values);
+          checkBeforeBuilder_.addAllMessages(values);
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+       * <pre>
+       *  检前
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
        */
-      public Builder clearItems() {
-        if (itemsBuilder_ == null) {
-          items_ = java.util.Collections.emptyList();
+      public Builder clearCheckBefore() {
+        if (checkBeforeBuilder_ == null) {
+          checkBefore_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
-          itemsBuilder_.clear();
+          checkBeforeBuilder_.clear();
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+       * <pre>
+       *  检前
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
        */
-      public Builder removeItems(int index) {
-        if (itemsBuilder_ == null) {
-          ensureItemsIsMutable();
-          items_.remove(index);
+      public Builder removeCheckBefore(int index) {
+        if (checkBeforeBuilder_ == null) {
+          ensureCheckBeforeIsMutable();
+          checkBefore_.remove(index);
           onChanged();
         } else {
-          itemsBuilder_.remove(index);
+          checkBeforeBuilder_.remove(index);
         }
         return this;
       }
       /**
-       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+       * <pre>
+       *  检前
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
        */
-      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder getItemsBuilder(
+      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder getCheckBeforeBuilder(
           int index) {
-        return getItemsFieldBuilder().getBuilder(index);
+        return getCheckBeforeFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+       * <pre>
+       *  检前
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
        */
-      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder getItemsOrBuilder(
+      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder getCheckBeforeOrBuilder(
           int index) {
-        if (itemsBuilder_ == null) {
-          return items_.get(index);  } else {
-          return itemsBuilder_.getMessageOrBuilder(index);
+        if (checkBeforeBuilder_ == null) {
+          return checkBefore_.get(index);  } else {
+          return checkBeforeBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+       * <pre>
+       *  检前
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
        */
       public java.util.List<? extends apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder> 
-           getItemsOrBuilderList() {
-        if (itemsBuilder_ != null) {
-          return itemsBuilder_.getMessageOrBuilderList();
+           getCheckBeforeOrBuilderList() {
+        if (checkBeforeBuilder_ != null) {
+          return checkBeforeBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(items_);
+          return java.util.Collections.unmodifiableList(checkBefore_);
         }
       }
       /**
-       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+       * <pre>
+       *  检前
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
        */
-      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder addItemsBuilder() {
-        return getItemsFieldBuilder().addBuilder(
+      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder addCheckBeforeBuilder() {
+        return getCheckBeforeFieldBuilder().addBuilder(
             apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+       * <pre>
+       *  检前
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
        */
-      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder addItemsBuilder(
+      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder addCheckBeforeBuilder(
           int index) {
-        return getItemsFieldBuilder().addBuilder(
+        return getCheckBeforeFieldBuilder().addBuilder(
             index, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem items = 1;</code>
+       * <pre>
+       *  检前
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_before = 1;</code>
        */
       public java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder> 
-           getItemsBuilderList() {
-        return getItemsFieldBuilder().getBuilderList();
+           getCheckBeforeBuilderList() {
+        return getCheckBeforeFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
           apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder> 
-          getItemsFieldBuilder() {
-        if (itemsBuilder_ == null) {
-          itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+          getCheckBeforeFieldBuilder() {
+        if (checkBeforeBuilder_ == null) {
+          checkBeforeBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder>(
-                  items_,
+                  checkBefore_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
-          items_ = null;
+          checkBefore_ = null;
         }
-        return itemsBuilder_;
+        return checkBeforeBuilder_;
+      }
+
+      private java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> checkDuring_ =
+        java.util.Collections.emptyList();
+      private void ensureCheckDuringIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          checkDuring_ = new java.util.ArrayList<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem>(checkDuring_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder> checkDuringBuilder_;
+
+      /**
+       * <pre>
+       * 检中
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+       */
+      public java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> getCheckDuringList() {
+        if (checkDuringBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(checkDuring_);
+        } else {
+          return checkDuringBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 检中
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+       */
+      public int getCheckDuringCount() {
+        if (checkDuringBuilder_ == null) {
+          return checkDuring_.size();
+        } else {
+          return checkDuringBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 检中
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+       */
+      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem getCheckDuring(int index) {
+        if (checkDuringBuilder_ == null) {
+          return checkDuring_.get(index);
+        } else {
+          return checkDuringBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 检中
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+       */
+      public Builder setCheckDuring(
+          int index, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem value) {
+        if (checkDuringBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCheckDuringIsMutable();
+          checkDuring_.set(index, value);
+          onChanged();
+        } else {
+          checkDuringBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 检中
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+       */
+      public Builder setCheckDuring(
+          int index, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder builderForValue) {
+        if (checkDuringBuilder_ == null) {
+          ensureCheckDuringIsMutable();
+          checkDuring_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          checkDuringBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 检中
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+       */
+      public Builder addCheckDuring(apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem value) {
+        if (checkDuringBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCheckDuringIsMutable();
+          checkDuring_.add(value);
+          onChanged();
+        } else {
+          checkDuringBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 检中
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+       */
+      public Builder addCheckDuring(
+          int index, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem value) {
+        if (checkDuringBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCheckDuringIsMutable();
+          checkDuring_.add(index, value);
+          onChanged();
+        } else {
+          checkDuringBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 检中
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+       */
+      public Builder addCheckDuring(
+          apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder builderForValue) {
+        if (checkDuringBuilder_ == null) {
+          ensureCheckDuringIsMutable();
+          checkDuring_.add(builderForValue.build());
+          onChanged();
+        } else {
+          checkDuringBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 检中
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+       */
+      public Builder addCheckDuring(
+          int index, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder builderForValue) {
+        if (checkDuringBuilder_ == null) {
+          ensureCheckDuringIsMutable();
+          checkDuring_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          checkDuringBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 检中
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+       */
+      public Builder addAllCheckDuring(
+          java.lang.Iterable<? extends apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> values) {
+        if (checkDuringBuilder_ == null) {
+          ensureCheckDuringIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, checkDuring_);
+          onChanged();
+        } else {
+          checkDuringBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 检中
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+       */
+      public Builder clearCheckDuring() {
+        if (checkDuringBuilder_ == null) {
+          checkDuring_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          checkDuringBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 检中
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+       */
+      public Builder removeCheckDuring(int index) {
+        if (checkDuringBuilder_ == null) {
+          ensureCheckDuringIsMutable();
+          checkDuring_.remove(index);
+          onChanged();
+        } else {
+          checkDuringBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 检中
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+       */
+      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder getCheckDuringBuilder(
+          int index) {
+        return getCheckDuringFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 检中
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+       */
+      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder getCheckDuringOrBuilder(
+          int index) {
+        if (checkDuringBuilder_ == null) {
+          return checkDuring_.get(index);  } else {
+          return checkDuringBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 检中
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+       */
+      public java.util.List<? extends apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder> 
+           getCheckDuringOrBuilderList() {
+        if (checkDuringBuilder_ != null) {
+          return checkDuringBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(checkDuring_);
+        }
+      }
+      /**
+       * <pre>
+       * 检中
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+       */
+      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder addCheckDuringBuilder() {
+        return getCheckDuringFieldBuilder().addBuilder(
+            apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 检中
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+       */
+      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder addCheckDuringBuilder(
+          int index) {
+        return getCheckDuringFieldBuilder().addBuilder(
+            index, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 检中
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_during = 2;</code>
+       */
+      public java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder> 
+           getCheckDuringBuilderList() {
+        return getCheckDuringFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder> 
+          getCheckDuringFieldBuilder() {
+        if (checkDuringBuilder_ == null) {
+          checkDuringBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder>(
+                  checkDuring_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          checkDuring_ = null;
+        }
+        return checkDuringBuilder_;
+      }
+
+      private java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> checkAfter_ =
+        java.util.Collections.emptyList();
+      private void ensureCheckAfterIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          checkAfter_ = new java.util.ArrayList<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem>(checkAfter_);
+          bitField0_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder> checkAfterBuilder_;
+
+      /**
+       * <pre>
+       * 检后
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+       */
+      public java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> getCheckAfterList() {
+        if (checkAfterBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(checkAfter_);
+        } else {
+          return checkAfterBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 检后
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+       */
+      public int getCheckAfterCount() {
+        if (checkAfterBuilder_ == null) {
+          return checkAfter_.size();
+        } else {
+          return checkAfterBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 检后
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+       */
+      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem getCheckAfter(int index) {
+        if (checkAfterBuilder_ == null) {
+          return checkAfter_.get(index);
+        } else {
+          return checkAfterBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 检后
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+       */
+      public Builder setCheckAfter(
+          int index, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem value) {
+        if (checkAfterBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCheckAfterIsMutable();
+          checkAfter_.set(index, value);
+          onChanged();
+        } else {
+          checkAfterBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 检后
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+       */
+      public Builder setCheckAfter(
+          int index, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder builderForValue) {
+        if (checkAfterBuilder_ == null) {
+          ensureCheckAfterIsMutable();
+          checkAfter_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          checkAfterBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 检后
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+       */
+      public Builder addCheckAfter(apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem value) {
+        if (checkAfterBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCheckAfterIsMutable();
+          checkAfter_.add(value);
+          onChanged();
+        } else {
+          checkAfterBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 检后
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+       */
+      public Builder addCheckAfter(
+          int index, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem value) {
+        if (checkAfterBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCheckAfterIsMutable();
+          checkAfter_.add(index, value);
+          onChanged();
+        } else {
+          checkAfterBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 检后
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+       */
+      public Builder addCheckAfter(
+          apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder builderForValue) {
+        if (checkAfterBuilder_ == null) {
+          ensureCheckAfterIsMutable();
+          checkAfter_.add(builderForValue.build());
+          onChanged();
+        } else {
+          checkAfterBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 检后
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+       */
+      public Builder addCheckAfter(
+          int index, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder builderForValue) {
+        if (checkAfterBuilder_ == null) {
+          ensureCheckAfterIsMutable();
+          checkAfter_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          checkAfterBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 检后
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+       */
+      public Builder addAllCheckAfter(
+          java.lang.Iterable<? extends apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem> values) {
+        if (checkAfterBuilder_ == null) {
+          ensureCheckAfterIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, checkAfter_);
+          onChanged();
+        } else {
+          checkAfterBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 检后
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+       */
+      public Builder clearCheckAfter() {
+        if (checkAfterBuilder_ == null) {
+          checkAfter_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          checkAfterBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 检后
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+       */
+      public Builder removeCheckAfter(int index) {
+        if (checkAfterBuilder_ == null) {
+          ensureCheckAfterIsMutable();
+          checkAfter_.remove(index);
+          onChanged();
+        } else {
+          checkAfterBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 检后
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+       */
+      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder getCheckAfterBuilder(
+          int index) {
+        return getCheckAfterFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 检后
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+       */
+      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder getCheckAfterOrBuilder(
+          int index) {
+        if (checkAfterBuilder_ == null) {
+          return checkAfter_.get(index);  } else {
+          return checkAfterBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 检后
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+       */
+      public java.util.List<? extends apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder> 
+           getCheckAfterOrBuilderList() {
+        if (checkAfterBuilder_ != null) {
+          return checkAfterBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(checkAfter_);
+        }
+      }
+      /**
+       * <pre>
+       * 检后
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+       */
+      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder addCheckAfterBuilder() {
+        return getCheckAfterFieldBuilder().addBuilder(
+            apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 检后
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+       */
+      public apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder addCheckAfterBuilder(
+          int index) {
+        return getCheckAfterFieldBuilder().addBuilder(
+            index, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 检后
+       * </pre>
+       *
+       * <code>repeated .apollo.body_position_check.BodyPositionCheckItem check_after = 3;</code>
+       */
+      public java.util.List<apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder> 
+           getCheckAfterBuilderList() {
+        return getCheckAfterFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder> 
+          getCheckAfterFieldBuilder() {
+        if (checkAfterBuilder_ == null) {
+          checkAfterBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItem.Builder, apollo.body_position_check.BodyPositionCheckOuterClass.BodyPositionCheckItemOrBuilder>(
+                  checkAfter_,
+                  ((bitField0_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          checkAfter_ = null;
+        }
+        return checkAfterBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -4516,6 +5693,16 @@ public final class BodyPositionCheckOuterClass {
      */
     com.google.protobuf.ByteString
         getPositionImgBytes();
+
+    /**
+     * <pre>
+     *检查步骤 1检前 2检中 3检后
+     * </pre>
+     *
+     * <code>int64 CheckStep = 12;</code>
+     * @return The checkStep.
+     */
+    long getCheckStep();
   }
   /**
    * Protobuf type {@code apollo.body_position_check.BodyPositionCheckItem}
@@ -5043,6 +6230,21 @@ public final class BodyPositionCheckOuterClass {
       }
     }
 
+    public static final int CHECKSTEP_FIELD_NUMBER = 12;
+    private long checkStep_ = 0L;
+    /**
+     * <pre>
+     *检查步骤 1检前 2检中 3检后
+     * </pre>
+     *
+     * <code>int64 CheckStep = 12;</code>
+     * @return The checkStep.
+     */
+    @java.lang.Override
+    public long getCheckStep() {
+      return checkStep_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5090,6 +6292,9 @@ public final class BodyPositionCheckOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionImg_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 11, positionImg_);
       }
+      if (checkStep_ != 0L) {
+        output.writeInt64(12, checkStep_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5133,6 +6338,10 @@ public final class BodyPositionCheckOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionImg_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, positionImg_);
       }
+      if (checkStep_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(12, checkStep_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -5170,6 +6379,8 @@ public final class BodyPositionCheckOuterClass {
           .equals(other.getPositionName())) return false;
       if (!getPositionImg()
           .equals(other.getPositionImg())) return false;
+      if (getCheckStep()
+          != other.getCheckStep()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5204,6 +6415,9 @@ public final class BodyPositionCheckOuterClass {
       hash = (53 * hash) + getPositionName().hashCode();
       hash = (37 * hash) + POSITION_IMG_FIELD_NUMBER;
       hash = (53 * hash) + getPositionImg().hashCode();
+      hash = (37 * hash) + CHECKSTEP_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getCheckStep());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5346,6 +6560,7 @@ public final class BodyPositionCheckOuterClass {
         operationTime_ = "";
         positionName_ = "";
         positionImg_ = "";
+        checkStep_ = 0L;
         return this;
       }
 
@@ -5411,6 +6626,9 @@ public final class BodyPositionCheckOuterClass {
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
           result.positionImg_ = positionImg_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.checkStep_ = checkStep_;
         }
       }
 
@@ -5511,6 +6729,9 @@ public final class BodyPositionCheckOuterClass {
           bitField0_ |= 0x00000400;
           onChanged();
         }
+        if (other.getCheckStep() != 0L) {
+          setCheckStep(other.getCheckStep());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5592,6 +6813,11 @@ public final class BodyPositionCheckOuterClass {
                 bitField0_ |= 0x00000400;
                 break;
               } // case 90
+              case 96: {
+                checkStep_ = input.readInt64();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6560,6 +7786,50 @@ public final class BodyPositionCheckOuterClass {
         onChanged();
         return this;
       }
+
+      private long checkStep_ ;
+      /**
+       * <pre>
+       *检查步骤 1检前 2检中 3检后
+       * </pre>
+       *
+       * <code>int64 CheckStep = 12;</code>
+       * @return The checkStep.
+       */
+      @java.lang.Override
+      public long getCheckStep() {
+        return checkStep_;
+      }
+      /**
+       * <pre>
+       *检查步骤 1检前 2检中 3检后
+       * </pre>
+       *
+       * <code>int64 CheckStep = 12;</code>
+       * @param value The checkStep to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckStep(long value) {
+
+        checkStep_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查步骤 1检前 2检中 3检后
+       * </pre>
+       *
+       * <code>int64 CheckStep = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckStep() {
+        bitField0_ = (bitField0_ & ~0x00000800);
+        checkStep_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -6661,35 +7931,40 @@ public final class BodyPositionCheckOuterClass {
       "\n4apollo/body_position_check/body_positi" +
       "on_check.proto\022\032apollo.body_position_che" +
       "ck\032\034google/api/annotations.proto\032\033google" +
-      "/protobuf/empty.proto\"\266\001\n\021BodyPositionCh" +
+      "/protobuf/empty.proto\"\311\001\n\021BodyPositionCh" +
       "eck\022\n\n\002id\030\001 \001(\003\022\025\n\rposition_code\030\002 \001(\t\022\022" +
       "\n\ncheck_code\030\003 \001(\t\022\014\n\004hint\030\004 \001(\t\022\021\n\tvide" +
       "o_url\030\005 \001(\t\022\017\n\007img_url\030\006 \001(\t\022\016\n\006remark\030\007" +
-      " \001(\t\022\020\n\010operator\030\010 \001(\t\022\026\n\016operation_time" +
-      "\030\t \001(\t\"2\n\034BodyPositionCheckListRequest\022\022" +
-      "\n\ncheck_code\030\001 \001(\t\"a\n\035BodyPositionCheckL" +
-      "istResponse\022@\n\005items\030\001 \003(\01321.apollo.body" +
-      "_position_check.BodyPositionCheckItem\"p\n" +
-      "\034BodyPositionCheckSaveRequest\022<\n\005items\030\001" +
-      " \003(\0132-.apollo.body_position_check.BodyPo" +
-      "sitionCheck\022\022\n\ncheck_code\030\002 \001(\t\"\347\001\n\025Body" +
-      "PositionCheckItem\022\n\n\002id\030\001 \001(\003\022\025\n\rpositio" +
-      "n_code\030\002 \001(\t\022\022\n\ncheck_code\030\003 \001(\t\022\014\n\004hint" +
-      "\030\004 \001(\t\022\021\n\tvideo_url\030\005 \001(\t\022\017\n\007img_url\030\006 \001" +
-      "(\t\022\016\n\006remark\030\007 \001(\t\022\020\n\010operator\030\010 \001(\t\022\026\n\016" +
-      "operation_time\030\t \001(\t\022\025\n\rposition_name\030\n " +
-      "\001(\t\022\024\n\014position_img\030\013 \001(\t2\267\002\n\030BodyPositi" +
-      "onCheckService\022|\n\004save\0228.apollo.body_pos" +
-      "ition_check.BodyPositionCheckSaveRequest" +
-      "\032\026.google.protobuf.Empty\"\"\202\323\344\223\002\034\"\027/v1/bo" +
-      "dy_position_check:\001*\022\234\001\n\004list\0228.apollo.b" +
-      "ody_position_check.BodyPositionCheckList" +
-      "Request\0329.apollo.body_position_check.Bod" +
-      "yPositionCheckListResponse\"\037\202\323\344\223\002\031\022\027/v1/" +
-      "body_position_checkBw\n\032apollo.body_posit" +
-      "ion_checkB\033BodyPositionCheckOuterClassZ<" +
-      "gitlab.yzygs.com/physician/idl/go/apollo" +
-      "/body_position_checkb\006proto3"
+      " \001(\t\022\021\n\tCheckStep\030\010 \001(\003\022\020\n\010operator\030\t \001(" +
+      "\t\022\026\n\016operation_time\030\n \001(\t\"2\n\034BodyPositio" +
+      "nCheckListRequest\022\022\n\ncheck_code\030\001 \001(\t\"\371\001" +
+      "\n\035BodyPositionCheckListResponse\022G\n\014check" +
+      "_before\030\001 \003(\01321.apollo.body_position_che" +
+      "ck.BodyPositionCheckItem\022G\n\014check_during" +
+      "\030\002 \003(\01321.apollo.body_position_check.Body" +
+      "PositionCheckItem\022F\n\013check_after\030\003 \003(\01321" +
+      ".apollo.body_position_check.BodyPosition" +
+      "CheckItem\"p\n\034BodyPositionCheckSaveReques" +
+      "t\022<\n\005items\030\001 \003(\0132-.apollo.body_position_" +
+      "check.BodyPositionCheck\022\022\n\ncheck_code\030\002 " +
+      "\001(\t\"\372\001\n\025BodyPositionCheckItem\022\n\n\002id\030\001 \001(" +
+      "\003\022\025\n\rposition_code\030\002 \001(\t\022\022\n\ncheck_code\030\003" +
+      " \001(\t\022\014\n\004hint\030\004 \001(\t\022\021\n\tvideo_url\030\005 \001(\t\022\017\n" +
+      "\007img_url\030\006 \001(\t\022\016\n\006remark\030\007 \001(\t\022\020\n\010operat" +
+      "or\030\010 \001(\t\022\026\n\016operation_time\030\t \001(\t\022\025\n\rposi" +
+      "tion_name\030\n \001(\t\022\024\n\014position_img\030\013 \001(\t\022\021\n" +
+      "\tCheckStep\030\014 \001(\0032\267\002\n\030BodyPositionCheckSe" +
+      "rvice\022|\n\004save\0228.apollo.body_position_che" +
+      "ck.BodyPositionCheckSaveRequest\032\026.google" +
+      ".protobuf.Empty\"\"\202\323\344\223\002\034\"\027/v1/body_positi" +
+      "on_check:\001*\022\234\001\n\004list\0228.apollo.body_posit" +
+      "ion_check.BodyPositionCheckListRequest\0329" +
+      ".apollo.body_position_check.BodyPosition" +
+      "CheckListResponse\"\037\202\323\344\223\002\031\022\027/v1/body_posi" +
+      "tion_checkBw\n\032apollo.body_position_check" +
+      "B\033BodyPositionCheckOuterClassZ<gitlab.yz" +
+      "ygs.com/physician/idl/go/apollo/body_pos" +
+      "ition_checkb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -6702,7 +7977,7 @@ public final class BodyPositionCheckOuterClass {
     internal_static_apollo_body_position_check_BodyPositionCheck_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_body_position_check_BodyPositionCheck_descriptor,
-        new java.lang.String[] { "Id", "PositionCode", "CheckCode", "Hint", "VideoUrl", "ImgUrl", "Remark", "Operator", "OperationTime", });
+        new java.lang.String[] { "Id", "PositionCode", "CheckCode", "Hint", "VideoUrl", "ImgUrl", "Remark", "CheckStep", "Operator", "OperationTime", });
     internal_static_apollo_body_position_check_BodyPositionCheckListRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_body_position_check_BodyPositionCheckListRequest_fieldAccessorTable = new
@@ -6714,7 +7989,7 @@ public final class BodyPositionCheckOuterClass {
     internal_static_apollo_body_position_check_BodyPositionCheckListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_body_position_check_BodyPositionCheckListResponse_descriptor,
-        new java.lang.String[] { "Items", });
+        new java.lang.String[] { "CheckBefore", "CheckDuring", "CheckAfter", });
     internal_static_apollo_body_position_check_BodyPositionCheckSaveRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_body_position_check_BodyPositionCheckSaveRequest_fieldAccessorTable = new
@@ -6726,7 +8001,7 @@ public final class BodyPositionCheckOuterClass {
     internal_static_apollo_body_position_check_BodyPositionCheckItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_body_position_check_BodyPositionCheckItem_descriptor,
-        new java.lang.String[] { "Id", "PositionCode", "CheckCode", "Hint", "VideoUrl", "ImgUrl", "Remark", "Operator", "OperationTime", "PositionName", "PositionImg", });
+        new java.lang.String[] { "Id", "PositionCode", "CheckCode", "Hint", "VideoUrl", "ImgUrl", "Remark", "Operator", "OperationTime", "PositionName", "PositionImg", "CheckStep", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

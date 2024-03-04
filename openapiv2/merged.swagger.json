@@ -10123,6 +10123,11 @@
 		},
 		"body_position_checkBodyPositionCheck": {
 			"properties": {
+				"CheckStep": {
+					"format": "int64",
+					"title": "检查步骤 1检前 2检中 3检后",
+					"type": "string"
+				},
 				"check_code": {
 					"title": "检查code",
 					"type": "string"
@@ -10165,6 +10170,11 @@
 		},
 		"body_position_checkBodyPositionCheckItem": {
 			"properties": {
+				"CheckStep": {
+					"format": "int64",
+					"title": "检查步骤 1检前 2检中 3检后",
+					"type": "string"
+				},
 				"check_code": {
 					"title": "检查code",
 					"type": "string"
@@ -10214,11 +10224,28 @@
 		},
 		"body_position_checkBodyPositionCheckListResponse": {
 			"properties": {
-				"items": {
+				"check_after": {
 					"items": {
 						"$ref": "#/definitions/body_position_checkBodyPositionCheckItem",
 						"type": "object"
 					},
+					"title": "检后",
+					"type": "array"
+				},
+				"check_before": {
+					"items": {
+						"$ref": "#/definitions/body_position_checkBodyPositionCheckItem",
+						"type": "object"
+					},
+					"title": "检前",
+					"type": "array"
+				},
+				"check_during": {
+					"items": {
+						"$ref": "#/definitions/body_position_checkBodyPositionCheckItem",
+						"type": "object"
+					},
+					"title": "检中",
 					"type": "array"
 				}
 			},

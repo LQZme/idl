@@ -113,6 +113,11 @@
           "type": "string",
           "title": "描述"
         },
+        "CheckStep": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查步骤 1检前 2检中 3检后"
+        },
         "operator": {
           "type": "string",
           "title": "更新人"
@@ -170,18 +175,40 @@
         "position_img": {
           "type": "string",
           "title": "体位图片"
+        },
+        "CheckStep": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查步骤 1检前 2检中 3检后"
         }
       }
     },
     "body_position_checkBodyPositionCheckListResponse": {
       "type": "object",
       "properties": {
-        "items": {
+        "check_before": {
           "type": "array",
           "items": {
             "type": "object",
             "$ref": "#/definitions/body_position_checkBodyPositionCheckItem"
-          }
+          },
+          "title": "检前"
+        },
+        "check_during": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/body_position_checkBodyPositionCheckItem"
+          },
+          "title": "检中"
+        },
+        "check_after": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/body_position_checkBodyPositionCheckItem"
+          },
+          "title": "检后"
         }
       }
     },

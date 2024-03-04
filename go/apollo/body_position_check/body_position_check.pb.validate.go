@@ -71,6 +71,8 @@ func (m *BodyPositionCheck) validate(all bool) error {
 
 	// no validation rules for Remark
 
+	// no validation rules for CheckStep
+
 	// no validation rules for Operator
 
 	// no validation rules for OperationTime
@@ -282,7 +284,7 @@ func (m *BodyPositionCheckListResponse) validate(all bool) error {
 
 	var errors []error
 
-	for idx, item := range m.GetItems() {
+	for idx, item := range m.GetCheckBefore() {
 		_, _ = idx, item
 
 		if all {
@@ -290,7 +292,7 @@ func (m *BodyPositionCheckListResponse) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, BodyPositionCheckListResponseValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
+						field:  fmt.Sprintf("CheckBefore[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -298,7 +300,7 @@ func (m *BodyPositionCheckListResponse) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, BodyPositionCheckListResponseValidationError{
-						field:  fmt.Sprintf("Items[%v]", idx),
+						field:  fmt.Sprintf("CheckBefore[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -307,7 +309,75 @@ func (m *BodyPositionCheckListResponse) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return BodyPositionCheckListResponseValidationError{
-					field:  fmt.Sprintf("Items[%v]", idx),
+					field:  fmt.Sprintf("CheckBefore[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetCheckDuring() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, BodyPositionCheckListResponseValidationError{
+						field:  fmt.Sprintf("CheckDuring[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, BodyPositionCheckListResponseValidationError{
+						field:  fmt.Sprintf("CheckDuring[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return BodyPositionCheckListResponseValidationError{
+					field:  fmt.Sprintf("CheckDuring[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetCheckAfter() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, BodyPositionCheckListResponseValidationError{
+						field:  fmt.Sprintf("CheckAfter[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, BodyPositionCheckListResponseValidationError{
+						field:  fmt.Sprintf("CheckAfter[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return BodyPositionCheckListResponseValidationError{
+					field:  fmt.Sprintf("CheckAfter[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -579,6 +649,8 @@ func (m *BodyPositionCheckItem) validate(all bool) error {
 	// no validation rules for PositionName
 
 	// no validation rules for PositionImg
+
+	// no validation rules for CheckStep
 
 	if len(errors) > 0 {
 		return BodyPositionCheckItemMultiError(errors)
