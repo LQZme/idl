@@ -16143,10 +16143,7 @@
 				},
 				"id": {
 					"format": "int64",
-<<<<<<< Updated upstream
 					"title": "主键id",
-=======
->>>>>>> Stashed changes
 					"type": "string"
 				},
 				"message": {
