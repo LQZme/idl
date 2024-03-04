@@ -45,7 +45,6 @@ func main() {
 			curDocument := &Document{}
 			err = json.Unmarshal(body, curDocument)
 			if err != nil {
-				fmt.Println(">>>>", string(body))
 				panic(err)
 			}
 			if len(curDocument.Paths) == 0 {
