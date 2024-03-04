@@ -409,6 +409,11 @@
             "type": "string"
           },
           "title": "关联报告名称 = 4;"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "id"
         }
       }
     },

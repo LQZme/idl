@@ -13737,6 +13737,11 @@
 					"title": "配置值",
 					"type": "string"
 				},
+				"id": {
+					"format": "int64",
+					"title": "id",
+					"type": "string"
+				},
 				"report_ids": {
 					"items": {
 						"type": "string"

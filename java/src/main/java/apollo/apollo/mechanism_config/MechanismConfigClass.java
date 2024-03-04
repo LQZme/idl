@@ -10263,6 +10263,16 @@ public final class MechanismConfigClass {
      */
     com.google.protobuf.ByteString
         getReportNamesBytes(int index);
+
+    /**
+     * <pre>
+     *id
+     * </pre>
+     *
+     * <code>int64 id = 7;</code>
+     * @return The id.
+     */
+    long getId();
   }
   /**
    * Protobuf type {@code apollo.mechanism_config.ConfigItems}
@@ -10601,6 +10611,21 @@ public final class MechanismConfigClass {
       return reportNames_.getByteString(index);
     }
 
+    public static final int ID_FIELD_NUMBER = 7;
+    private long id_ = 0L;
+    /**
+     * <pre>
+     *id
+     * </pre>
+     *
+     * <code>int64 id = 7;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -10632,6 +10657,9 @@ public final class MechanismConfigClass {
       }
       for (int i = 0; i < reportNames_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, reportNames_.getRaw(i));
+      }
+      if (id_ != 0L) {
+        output.writeInt64(7, id_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -10670,6 +10698,10 @@ public final class MechanismConfigClass {
         size += dataSize;
         size += 1 * getReportNamesList().size();
       }
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(7, id_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -10697,6 +10729,8 @@ public final class MechanismConfigClass {
           .equals(other.getReportIdsList())) return false;
       if (!getReportNamesList()
           .equals(other.getReportNamesList())) return false;
+      if (getId()
+          != other.getId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -10724,6 +10758,9 @@ public final class MechanismConfigClass {
         hash = (37 * hash) + REPORT_NAMES_FIELD_NUMBER;
         hash = (53 * hash) + getReportNamesList().hashCode();
       }
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -10863,6 +10900,7 @@ public final class MechanismConfigClass {
             com.google.protobuf.LazyStringArrayList.emptyList();
         reportNames_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
+        id_ = 0L;
         return this;
       }
 
@@ -10915,6 +10953,9 @@ public final class MechanismConfigClass {
         if (((from_bitField0_ & 0x00000020) != 0)) {
           reportNames_.makeImmutable();
           result.reportNames_ = reportNames_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.id_ = id_;
         }
       }
 
@@ -11002,6 +11043,9 @@ public final class MechanismConfigClass {
           }
           onChanged();
         }
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -11060,6 +11104,11 @@ public final class MechanismConfigClass {
                 reportNames_.add(s);
                 break;
               } // case 50
+              case 56: {
+                id_ = input.readInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11735,6 +11784,50 @@ public final class MechanismConfigClass {
         ensureReportNamesIsMutable();
         reportNames_.add(value);
         bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private long id_ ;
+      /**
+       * <pre>
+       *id
+       * </pre>
+       *
+       * <code>int64 id = 7;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <pre>
+       *id
+       * </pre>
+       *
+       * <code>int64 id = 7;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *id
+       * </pre>
+       *
+       * <code>int64 id = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        id_ = 0L;
         onChanged();
         return this;
       }
@@ -22952,75 +23045,75 @@ public final class MechanismConfigClass {
       "g.AuthorizeGlobalConfigRequest.Nested\032j\n" +
       "\006Nested\022\021\n\tdict_type\030\001 \001(\t\022\021\n\tdict_name\030" +
       "\002 \001(\t\022:\n\014config_items\030\004 \003(\0132$.apollo.mec" +
-      "hanism_config.ConfigItems\"\214\001\n\013ConfigItem" +
+      "hanism_config.ConfigItems\"\230\001\n\013ConfigItem" +
       "s\022\023\n\013config_code\030\001 \001(\t\022\023\n\013config_type\030\002 " +
       "\001(\t\022\023\n\013config_name\030\003 \001(\t\022\024\n\014config_value" +
       "\030\004 \001(\t\022\022\n\nreport_ids\030\005 \003(\t\022\024\n\014report_nam" +
-      "es\030\006 \003(\t\"\201\002\n\031AuthorizeMechanismRequest\022H" +
-      "\n\005items\030\001 \003(\01329.apollo.mechanism_config." +
-      "AuthorizeMechanismRequest.Nested\022\026\n\016mech" +
-      "anism_code\030\002 \001(\t\022\026\n\016mechanism_name\030\003 \001(\t" +
-      "\032j\n\006Nested\022\021\n\tdict_type\030\001 \001(\t\022\021\n\tdict_na" +
-      "me\030\002 \001(\t\022:\n\014config_items\030\004 \003(\0132$.apollo." +
-      "mechanism_config.ConfigItems\"7\n\035Mechanis" +
-      "mAuthorizeListRequest\022\026\n\016mechanism_code\030" +
-      "\001 \001(\t\"O\n%MechanismAuthorizeChangeStatusR" +
-      "equest\022\026\n\016mechanism_code\030\001 \001(\t\022\016\n\006status" +
-      "\030\002 \001(\003\"\244\001\n\027MechanismAuthorizeItems\022\n\n\002id" +
-      "\030\001 \001(\003\022\026\n\016mechanism_code\030\002 \001(\t\022\026\n\016mechan" +
-      "ism_name\030\003 \001(\t\022\016\n\006status\030\004 \001(\003\022\023\n\013config" +
-      "_item\030\005 \001(\t\022\020\n\010operator\030\006 \001(\t\022\026\n\016operati" +
-      "on_time\030\007 \001(\t\"a\n\036MechanismAuthorizeListR" +
-      "esponse\022?\n\005items\030\001 \003(\01320.apollo.mechanis" +
-      "m_config.MechanismAuthorizeItems\"R\n(Mech" +
-      "anismAuthorizeCheckDictStatusRequest\022\026\n\016" +
-      "mechanism_code\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\"4\n\032" +
-      "MechanismConfigListRequest\022\026\n\016mechanism_" +
-      "code\030\001 \001(\t\"\355\001\n\033MechanismConfigListRespon" +
-      "se\022J\n\005items\030\001 \003(\0132;.apollo.mechanism_con" +
-      "fig.MechanismConfigListResponse.Nested\022\026" +
-      "\n\016mechanism_code\030\002 \001(\t\032j\n\006Nested\022\021\n\tdict" +
-      "_type\030\001 \001(\t\022\021\n\tdict_name\030\002 \001(\t\022:\n\014config" +
-      "_items\030\003 \003(\0132$.apollo.mechanism_config.C" +
-      "onfigItems\"8\n\026RelevanceReportRequest\022\n\n\002" +
-      "id\030\001 \001(\003\022\022\n\nreport_ids\030\002 \003(\t\"?\n\027GlobalCo" +
-      "nfigListRequest\022\022\n\ncheck_name\030\003 \001(\t\022\020\n\010o" +
-      "perator\030\004 \001(\t2\202\n\n\026MechanismConfigService" +
-      "\022\210\001\n\022AuthorizeMechanism\0222.apollo.mechani" +
-      "sm_config.AuthorizeMechanismRequest\032\026.go" +
-      "ogle.protobuf.Empty\"&\202\323\344\223\002 \032\033/v1/mechani" +
-      "sm_config_change:\001*\022\202\001\n\014GlobalConfig\0225.a" +
-      "pollo.mechanism_config.AuthorizeGlobalCo" +
-      "nfigRequest\032\026.google.protobuf.Empty\"#\202\323\344" +
-      "\223\002\035\032\030/v1/global_config_change:\001*\022\234\001\n\020Glo" +
-      "balConfigList\0220.apollo.mechanism_config." +
-      "GlobalConfigListRequest\0326.apollo.mechani" +
-      "sm_config.GlobalMechanismConfigResponse\"" +
-      "\036\202\323\344\223\002\030\022\026/v1/global_config_list\022\257\001\n\026Mech" +
-      "anismAuthorizeList\0226.apollo.mechanism_co" +
-      "nfig.MechanismAuthorizeListRequest\0327.apo" +
-      "llo.mechanism_config.MechanismAuthorizeL" +
-      "istResponse\"$\202\323\344\223\002\036\022\034/v1/mechanism_autho" +
-      "rize_list\022\264\001\n\036MechanismAuthorizeChangeSt" +
-      "atus\022>.apollo.mechanism_config.Mechanism" +
-      "AuthorizeChangeStatusRequest\032\026.google.pr" +
-      "otobuf.Empty\":\202\323\344\223\0024\032//v1/mechanism_auth" +
-      "orize_change/{mechanism_code}:\001*\022\240\001\n\022Get" +
-      "MechanismConfig\0222.apollo.mechanism_confi" +
-      "g.GetMechanismConfigRequest\0323.apollo.mec" +
-      "hanism_config.GetMechanismConfigResponse" +
-      "\"!\202\323\344\223\002\033\022\031/v1/mechanism_config_list\022{\n\017R" +
-      "elevanceReport\022/.apollo.mechanism_config" +
-      ".RelevanceReportRequest\032\026.google.protobu" +
-      "f.Empty\"\037\202\323\344\223\002\031\032\024/v1/relevance_report:\001*" +
-      "\022\257\001\n\023MechanismConfigList\0223.apollo.mechan" +
-      "ism_config.MechanismConfigListRequest\0324." +
-      "apollo.mechanism_config.MechanismConfigL" +
-      "istResponse\"-\202\323\344\223\002\'\022%/v1/mechanism_confi" +
-      "g/{mechanism_code}Bj\n\027apollo.mechanism_c" +
-      "onfigB\024MechanismConfigClassZ9gitlab.yzyg" +
-      "s.com/physician/idl/go/apollo/mechanism_" +
-      "configb\006proto3"
+      "es\030\006 \003(\t\022\n\n\002id\030\007 \001(\003\"\201\002\n\031AuthorizeMechan" +
+      "ismRequest\022H\n\005items\030\001 \003(\01329.apollo.mecha" +
+      "nism_config.AuthorizeMechanismRequest.Ne" +
+      "sted\022\026\n\016mechanism_code\030\002 \001(\t\022\026\n\016mechanis" +
+      "m_name\030\003 \001(\t\032j\n\006Nested\022\021\n\tdict_type\030\001 \001(" +
+      "\t\022\021\n\tdict_name\030\002 \001(\t\022:\n\014config_items\030\004 \003" +
+      "(\0132$.apollo.mechanism_config.ConfigItems" +
+      "\"7\n\035MechanismAuthorizeListRequest\022\026\n\016mec" +
+      "hanism_code\030\001 \001(\t\"O\n%MechanismAuthorizeC" +
+      "hangeStatusRequest\022\026\n\016mechanism_code\030\001 \001" +
+      "(\t\022\016\n\006status\030\002 \001(\003\"\244\001\n\027MechanismAuthoriz" +
+      "eItems\022\n\n\002id\030\001 \001(\003\022\026\n\016mechanism_code\030\002 \001" +
+      "(\t\022\026\n\016mechanism_name\030\003 \001(\t\022\016\n\006status\030\004 \001" +
+      "(\003\022\023\n\013config_item\030\005 \001(\t\022\020\n\010operator\030\006 \001(" +
+      "\t\022\026\n\016operation_time\030\007 \001(\t\"a\n\036MechanismAu" +
+      "thorizeListResponse\022?\n\005items\030\001 \003(\01320.apo" +
+      "llo.mechanism_config.MechanismAuthorizeI" +
+      "tems\"R\n(MechanismAuthorizeCheckDictStatu" +
+      "sRequest\022\026\n\016mechanism_code\030\001 \001(\t\022\016\n\006stat" +
+      "us\030\002 \001(\003\"4\n\032MechanismConfigListRequest\022\026" +
+      "\n\016mechanism_code\030\001 \001(\t\"\355\001\n\033MechanismConf" +
+      "igListResponse\022J\n\005items\030\001 \003(\0132;.apollo.m" +
+      "echanism_config.MechanismConfigListRespo" +
+      "nse.Nested\022\026\n\016mechanism_code\030\002 \001(\t\032j\n\006Ne" +
+      "sted\022\021\n\tdict_type\030\001 \001(\t\022\021\n\tdict_name\030\002 \001" +
+      "(\t\022:\n\014config_items\030\003 \003(\0132$.apollo.mechan" +
+      "ism_config.ConfigItems\"8\n\026RelevanceRepor" +
+      "tRequest\022\n\n\002id\030\001 \001(\003\022\022\n\nreport_ids\030\002 \003(\t" +
+      "\"?\n\027GlobalConfigListRequest\022\022\n\ncheck_nam" +
+      "e\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t2\202\n\n\026MechanismC" +
+      "onfigService\022\210\001\n\022AuthorizeMechanism\0222.ap" +
+      "ollo.mechanism_config.AuthorizeMechanism" +
+      "Request\032\026.google.protobuf.Empty\"&\202\323\344\223\002 \032" +
+      "\033/v1/mechanism_config_change:\001*\022\202\001\n\014Glob" +
+      "alConfig\0225.apollo.mechanism_config.Autho" +
+      "rizeGlobalConfigRequest\032\026.google.protobu" +
+      "f.Empty\"#\202\323\344\223\002\035\032\030/v1/global_config_chang" +
+      "e:\001*\022\234\001\n\020GlobalConfigList\0220.apollo.mecha" +
+      "nism_config.GlobalConfigListRequest\0326.ap" +
+      "ollo.mechanism_config.GlobalMechanismCon" +
+      "figResponse\"\036\202\323\344\223\002\030\022\026/v1/global_config_l" +
+      "ist\022\257\001\n\026MechanismAuthorizeList\0226.apollo." +
+      "mechanism_config.MechanismAuthorizeListR" +
+      "equest\0327.apollo.mechanism_config.Mechani" +
+      "smAuthorizeListResponse\"$\202\323\344\223\002\036\022\034/v1/mec" +
+      "hanism_authorize_list\022\264\001\n\036MechanismAutho" +
+      "rizeChangeStatus\022>.apollo.mechanism_conf" +
+      "ig.MechanismAuthorizeChangeStatusRequest" +
+      "\032\026.google.protobuf.Empty\":\202\323\344\223\0024\032//v1/me" +
+      "chanism_authorize_change/{mechanism_code" +
+      "}:\001*\022\240\001\n\022GetMechanismConfig\0222.apollo.mec" +
+      "hanism_config.GetMechanismConfigRequest\032" +
+      "3.apollo.mechanism_config.GetMechanismCo" +
+      "nfigResponse\"!\202\323\344\223\002\033\022\031/v1/mechanism_conf" +
+      "ig_list\022{\n\017RelevanceReport\022/.apollo.mech" +
+      "anism_config.RelevanceReportRequest\032\026.go" +
+      "ogle.protobuf.Empty\"\037\202\323\344\223\002\031\032\024/v1/relevan" +
+      "ce_report:\001*\022\257\001\n\023MechanismConfigList\0223.a" +
+      "pollo.mechanism_config.MechanismConfigLi" +
+      "stRequest\0324.apollo.mechanism_config.Mech" +
+      "anismConfigListResponse\"-\202\323\344\223\002\'\022%/v1/mec" +
+      "hanism_config/{mechanism_code}Bj\n\027apollo" +
+      ".mechanism_configB\024MechanismConfigClassZ" +
+      "9gitlab.yzygs.com/physician/idl/go/apoll" +
+      "o/mechanism_configb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -23088,7 +23181,7 @@ public final class MechanismConfigClass {
     internal_static_apollo_mechanism_config_ConfigItems_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_ConfigItems_descriptor,
-        new java.lang.String[] { "ConfigCode", "ConfigType", "ConfigName", "ConfigValue", "ReportIds", "ReportNames", });
+        new java.lang.String[] { "ConfigCode", "ConfigType", "ConfigName", "ConfigValue", "ReportIds", "ReportNames", "Id", });
     internal_static_apollo_mechanism_config_AuthorizeMechanismRequest_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_mechanism_config_AuthorizeMechanismRequest_fieldAccessorTable = new
