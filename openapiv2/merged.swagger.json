@@ -16143,7 +16143,10 @@
 				},
 				"id": {
 					"format": "int64",
+<<<<<<< Updated upstream
 					"title": "主键id",
+=======
+>>>>>>> Stashed changes
 					"type": "string"
 				},
 				"message": {
@@ -17953,6 +17956,10 @@
 				"id": {
 					"format": "int64",
 					"title": "患者图片 id",
+					"type": "string"
+				},
+				"imagesJson": {
+					"title": "舌面、面部图像数据json",
 					"type": "string"
 				},
 				"mobile": {

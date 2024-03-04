@@ -247,8 +247,12 @@
       "properties": {
         "id": {
           "type": "string",
+<<<<<<< Updated upstream
           "format": "int64",
           "title": "主键id"
+=======
+          "format": "int64"
+>>>>>>> Stashed changes
         },
         "checkId": {
           "type": "string",
