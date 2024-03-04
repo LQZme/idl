@@ -353,6 +353,10 @@ func (m *BreastExamReport) validate(all bool) error {
 
 	// no validation rules for Radio_Value
 
+	// no validation rules for SkinLesions
+
+	// no validation rules for Depressed
+
 	if len(errors) > 0 {
 		return BreastExamReportMultiError(errors)
 	}
