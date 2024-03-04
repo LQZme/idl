@@ -2156,6 +2156,47 @@
 			}
 		},
 		"/v1/external_treat_dict": {
+<<<<<<< HEAD
+=======
+			"get": {
+				"operationId": "ExternalTreatDictService_Get",
+				"parameters": [
+					{
+						"description": "方案编码",
+						"in": "query",
+						"name": "plan_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treat_dictExternalTreatDict"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"ExternalTreatDictService"
+				]
+			}
+		},
+		"/v1/external_treatment_execution_plan": {
+>>>>>>> 094a362e81d743770a7f58d2167e3a9c27012fa6
 			"get": {
 				"operationId": "ExternalTreatDictService_Get",
 				"parameters": [
@@ -2587,6 +2628,36 @@
 					}
 				},
 				"summary": "获取可执行的方案列表",
+				"tags": [
+					"ExternalTreatmentMedicalAdviceService"
+				]
+			}
+		},
+		"/v1/external_treatment_medical_advice/search": {
+			"get": {
+				"operationId": "ExternalTreatmentMedicalAdviceService_SearchPlan",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_medical_adviceSearchPlanResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
 				"tags": [
 					"ExternalTreatmentMedicalAdviceService"
 				]
@@ -3850,16 +3921,26 @@
 				]
 			}
 		},
+<<<<<<< HEAD
 		"/v1/global_config_change": {
 			"put": {
 				"operationId": "MechanismConfigService_GlobalConfig",
+=======
+		"/v1/image_check/retry": {
+			"post": {
+				"operationId": "ImageCheckService_Retry",
+>>>>>>> 094a362e81d743770a7f58d2167e3a9c27012fa6
 				"parameters": [
 					{
 						"in": "body",
 						"name": "body",
 						"required": true,
 						"schema": {
+<<<<<<< HEAD
 							"$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigRequest"
+=======
+							"$ref": "#/definitions/image_checkRetryRequest"
+>>>>>>> 094a362e81d743770a7f58d2167e3a9c27012fa6
 						}
 					}
 				],
@@ -3867,8 +3948,12 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
+<<<<<<< HEAD
 							"properties": {},
 							"type": "object"
+=======
+							"$ref": "#/definitions/image_checkRetryResponse"
+>>>>>>> 094a362e81d743770a7f58d2167e3a9c27012fa6
 						}
 					},
 					"default": {
@@ -3878,6 +3963,7 @@
 						}
 					}
 				},
+<<<<<<< HEAD
 				"summary": "全局机构配置项启用、停用",
 				"tags": [
 					"MechanismConfigService"
@@ -3904,6 +3990,10 @@
 				"summary": "获取全局配置列表",
 				"tags": [
 					"MechanismConfigService"
+=======
+				"tags": [
+					"ImageCheckService"
+>>>>>>> 094a362e81d743770a7f58d2167e3a9c27012fa6
 				]
 			}
 		},
@@ -6580,6 +6670,37 @@
 					}
 				},
 				"summary": "更新",
+				"tags": [
+					"MedicinalMaterialService"
+				]
+			}
+		},
+		"/v1/medicinal_material/search": {
+			"get": {
+				"operationId": "MedicinalMaterialService_Search",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicinal_materialListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "搜索列表",
 				"tags": [
 					"MedicinalMaterialService"
 				]
@@ -11738,6 +11859,18 @@
 			"title": "项目材料表",
 			"type": "object"
 		},
+		"external_treatment_medical_adviceSearchPlanResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"external_treatment_planCreatePlanAllocationRequest": {
 			"properties": {
 				"items": {
@@ -12005,6 +12138,14 @@
 				},
 				"mechanism_name": {
 					"title": "机构名称",
+					"type": "string"
+				},
+				"pinyin": {
+					"title": "拼音全拼",
+					"type": "string"
+				},
+				"pinyin_mf": {
+					"title": "拼音声目",
 					"type": "string"
 				},
 				"plan_code": {
@@ -12470,6 +12611,23 @@
 						"type": "string"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"image_checkRetryRequest": {
+			"properties": {
+				"check_id": {
+					"title": "检查id",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"image_checkRetryResponse": {
+			"properties": {
+				"result": {
+					"type": "string"
 				}
 			},
 			"type": "object"

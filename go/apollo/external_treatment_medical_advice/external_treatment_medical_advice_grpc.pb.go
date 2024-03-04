@@ -31,6 +31,7 @@ type ExternalTreatmentMedicalAdviceServiceClient interface {
 	Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*ExternalTreatmentMedicalAdviceDetail, error)
 	// 获取可执行的方案列表
 	GetPlans(ctx context.Context, in *GetPlansRequest, opts ...grpc.CallOption) (*GetPlansResponse, error)
+	SearchPlan(ctx context.Context, in *SearchPlanRequest, opts ...grpc.CallOption) (*SearchPlanResponse, error)
 }
 
 type externalTreatmentMedicalAdviceServiceClient struct {
@@ -77,6 +78,15 @@ func (c *externalTreatmentMedicalAdviceServiceClient) GetPlans(ctx context.Conte
 	return out, nil
 }
 
+func (c *externalTreatmentMedicalAdviceServiceClient) SearchPlan(ctx context.Context, in *SearchPlanRequest, opts ...grpc.CallOption) (*SearchPlanResponse, error) {
+	out := new(SearchPlanResponse)
+	err := c.cc.Invoke(ctx, "/apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceService/SearchPlan", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ExternalTreatmentMedicalAdviceServiceServer is the server API for ExternalTreatmentMedicalAdviceService service.
 // All implementations must embed UnimplementedExternalTreatmentMedicalAdviceServiceServer
 // for forward compatibility
@@ -89,6 +99,7 @@ type ExternalTreatmentMedicalAdviceServiceServer interface {
 	Get(context.Context, *GetRequest) (*ExternalTreatmentMedicalAdviceDetail, error)
 	// 获取可执行的方案列表
 	GetPlans(context.Context, *GetPlansRequest) (*GetPlansResponse, error)
+	SearchPlan(context.Context, *SearchPlanRequest) (*SearchPlanResponse, error)
 	mustEmbedUnimplementedExternalTreatmentMedicalAdviceServiceServer()
 }
 
@@ -107,6 +118,9 @@ func (UnimplementedExternalTreatmentMedicalAdviceServiceServer) Get(context.Cont
 }
 func (UnimplementedExternalTreatmentMedicalAdviceServiceServer) GetPlans(context.Context, *GetPlansRequest) (*GetPlansResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetPlans not implemented")
+}
+func (UnimplementedExternalTreatmentMedicalAdviceServiceServer) SearchPlan(context.Context, *SearchPlanRequest) (*SearchPlanResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method SearchPlan not implemented")
 }
 func (UnimplementedExternalTreatmentMedicalAdviceServiceServer) mustEmbedUnimplementedExternalTreatmentMedicalAdviceServiceServer() {
 }
@@ -194,6 +208,24 @@ func _ExternalTreatmentMedicalAdviceService_GetPlans_Handler(srv interface{}, ct
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExternalTreatmentMedicalAdviceService_SearchPlan_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(SearchPlanRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatmentMedicalAdviceServiceServer).SearchPlan(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceService/SearchPlan",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatmentMedicalAdviceServiceServer).SearchPlan(ctx, req.(*SearchPlanRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ExternalTreatmentMedicalAdviceService_ServiceDesc is the grpc.ServiceDesc for ExternalTreatmentMedicalAdviceService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -216,6 +248,10 @@ var ExternalTreatmentMedicalAdviceService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetPlans",
 			Handler:    _ExternalTreatmentMedicalAdviceService_GetPlans_Handler,
+		},
+		{
+			MethodName: "SearchPlan",
+			Handler:    _ExternalTreatmentMedicalAdviceService_SearchPlan_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

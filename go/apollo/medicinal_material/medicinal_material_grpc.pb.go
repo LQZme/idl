@@ -31,6 +31,8 @@ type MedicinalMaterialServiceClient interface {
 	Update(ctx context.Context, in *MedicinalMaterial, opts ...grpc.CallOption) (*MedicinalMaterial, error)
 	// 删除
 	Delete(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 搜索列表
+	Search(ctx context.Context, in *SearchRequest, opts ...grpc.CallOption) (*ListResponse, error)
 }
 
 type medicinalMaterialServiceClient struct {
@@ -77,6 +79,15 @@ func (c *medicinalMaterialServiceClient) Delete(ctx context.Context, in *DeleteR
 	return out, nil
 }
 
+func (c *medicinalMaterialServiceClient) Search(ctx context.Context, in *SearchRequest, opts ...grpc.CallOption) (*ListResponse, error) {
+	out := new(ListResponse)
+	err := c.cc.Invoke(ctx, "/apollo.medicinal_material.MedicinalMaterialService/Search", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MedicinalMaterialServiceServer is the server API for MedicinalMaterialService service.
 // All implementations must embed UnimplementedMedicinalMaterialServiceServer
 // for forward compatibility
@@ -89,6 +100,8 @@ type MedicinalMaterialServiceServer interface {
 	Update(context.Context, *MedicinalMaterial) (*MedicinalMaterial, error)
 	// 删除
 	Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error)
+	// 搜索列表
+	Search(context.Context, *SearchRequest) (*ListResponse, error)
 	mustEmbedUnimplementedMedicinalMaterialServiceServer()
 }
 
@@ -107,6 +120,9 @@ func (UnimplementedMedicinalMaterialServiceServer) Update(context.Context, *Medi
 }
 func (UnimplementedMedicinalMaterialServiceServer) Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Delete not implemented")
+}
+func (UnimplementedMedicinalMaterialServiceServer) Search(context.Context, *SearchRequest) (*ListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Search not implemented")
 }
 func (UnimplementedMedicinalMaterialServiceServer) mustEmbedUnimplementedMedicinalMaterialServiceServer() {
 }
@@ -194,6 +210,24 @@ func _MedicinalMaterialService_Delete_Handler(srv interface{}, ctx context.Conte
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MedicinalMaterialService_Search_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(SearchRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MedicinalMaterialServiceServer).Search(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.medicinal_material.MedicinalMaterialService/Search",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MedicinalMaterialServiceServer).Search(ctx, req.(*SearchRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MedicinalMaterialService_ServiceDesc is the grpc.ServiceDesc for MedicinalMaterialService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -216,6 +250,10 @@ var MedicinalMaterialService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Delete",
 			Handler:    _MedicinalMaterialService_Delete_Handler,
+		},
+		{
+			MethodName: "Search",
+			Handler:    _MedicinalMaterialService_Search_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

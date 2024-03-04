@@ -541,6 +541,14 @@
           "type": "string",
           "format": "int64",
           "title": "项目属性， 1官方 2机构自定义"
+        },
+        "pinyin_mf": {
+          "type": "string",
+          "title": "拼音声目"
+        },
+        "pinyin": {
+          "type": "string",
+          "title": "拼音全拼"
         }
       },
       "title": "外治方案机构授权表"

@@ -139,6 +139,37 @@ public final class ExternalTreatmentMedicalAdviceServiceGrpc {
     return getGetPlansMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest,
+      apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> getSearchPlanMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "SearchPlan",
+      requestType = apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest.class,
+      responseType = apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest,
+      apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> getSearchPlanMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> getSearchPlanMethod;
+    if ((getSearchPlanMethod = ExternalTreatmentMedicalAdviceServiceGrpc.getSearchPlanMethod) == null) {
+      synchronized (ExternalTreatmentMedicalAdviceServiceGrpc.class) {
+        if ((getSearchPlanMethod = ExternalTreatmentMedicalAdviceServiceGrpc.getSearchPlanMethod) == null) {
+          ExternalTreatmentMedicalAdviceServiceGrpc.getSearchPlanMethod = getSearchPlanMethod =
+              io.grpc.MethodDescriptor.<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest, apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "SearchPlan"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ExternalTreatmentMedicalAdviceServiceMethodDescriptorSupplier("SearchPlan"))
+              .build();
+        }
+      }
+    }
+    return getSearchPlanMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -227,6 +258,13 @@ public final class ExternalTreatmentMedicalAdviceServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetPlansMethod(), responseObserver);
     }
 
+    /**
+     */
+    public void searchPlan(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSearchPlanMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -257,6 +295,13 @@ public final class ExternalTreatmentMedicalAdviceServiceGrpc {
                 apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.GetPlansRequest,
                 apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.GetPlansResponse>(
                   this, METHODID_GET_PLANS)))
+          .addMethod(
+            getSearchPlanMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest,
+                apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse>(
+                  this, METHODID_SEARCH_PLAN)))
           .build();
     }
   }
@@ -318,6 +363,14 @@ public final class ExternalTreatmentMedicalAdviceServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetPlansMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     */
+    public void searchPlan(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest request,
+        io.grpc.stub.StreamObserver<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getSearchPlanMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -372,6 +425,13 @@ public final class ExternalTreatmentMedicalAdviceServiceGrpc {
     public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.GetPlansResponse getPlans(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.GetPlansRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetPlansMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse searchPlan(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getSearchPlanMethod(), getCallOptions(), request);
     }
   }
 
@@ -432,12 +492,21 @@ public final class ExternalTreatmentMedicalAdviceServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetPlansMethod(), getCallOptions()), request);
     }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> searchPlan(
+        apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getSearchPlanMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE_UPDATE = 0;
   private static final int METHODID_DELETE = 1;
   private static final int METHODID_GET = 2;
   private static final int METHODID_GET_PLANS = 3;
+  private static final int METHODID_SEARCH_PLAN = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -471,6 +540,10 @@ public final class ExternalTreatmentMedicalAdviceServiceGrpc {
         case METHODID_GET_PLANS:
           serviceImpl.getPlans((apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.GetPlansRequest) request,
               (io.grpc.stub.StreamObserver<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.GetPlansResponse>) responseObserver);
+          break;
+        case METHODID_SEARCH_PLAN:
+          serviceImpl.searchPlan((apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -537,6 +610,7 @@ public final class ExternalTreatmentMedicalAdviceServiceGrpc {
               .addMethod(getDeleteMethod())
               .addMethod(getGetMethod())
               .addMethod(getGetPlansMethod())
+              .addMethod(getSearchPlanMethod())
               .build();
         }
       }

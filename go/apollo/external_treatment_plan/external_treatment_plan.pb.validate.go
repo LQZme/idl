@@ -83,6 +83,10 @@ func (m *ExternalTreatmentPlanAllocation) validate(all bool) error {
 
 	// no validation rules for Attribute
 
+	// no validation rules for PinyinMf
+
+	// no validation rules for Pinyin
+
 	if len(errors) > 0 {
 		return ExternalTreatmentPlanAllocationMultiError(errors)
 	}
