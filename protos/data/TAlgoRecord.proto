@@ -50,10 +50,7 @@ message AlgoReceiveFinishResponse {
 
 }
 message TAlgoRecord {
-<<<<<<< Updated upstream
   //主键id
-=======
->>>>>>> Stashed changes
   int64 id = 1;
   // 检查id
   string checkId = 2;

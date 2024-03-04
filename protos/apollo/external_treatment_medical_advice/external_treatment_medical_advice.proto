@@ -42,7 +42,7 @@ service ExternalTreatmentMedicalAdviceService {
 
 message SearchPlanRequest {
   string search_body = 1;
-  string mechanism_code = 3; // 机构code
+  string mechanism_code = 2; // 机构code
 }
 
 message SearchPlanResponse {
