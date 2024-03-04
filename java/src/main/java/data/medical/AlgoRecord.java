@@ -1271,6 +1271,15 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+<<<<<<< HEAD
+=======
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
+>>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
      * <pre>
      * 检查id
      * </pre>
@@ -1378,6 +1387,20 @@ public final class AlgoRecord {
               data.medical.AlgoRecord.TAlgoRecord.class, data.medical.AlgoRecord.TAlgoRecord.Builder.class);
     }
 
+<<<<<<< HEAD
+=======
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+>>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
     public static final int CHECKID_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object checkId_ = "";
@@ -1931,6 +1954,41 @@ public final class AlgoRecord {
       }
       private int bitField0_;
 
+<<<<<<< HEAD
+=======
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+>>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
       private java.lang.Object checkId_ = "";
       /**
        * <pre>
@@ -9194,6 +9252,7 @@ public final class AlgoRecord {
       "google/api/annotations.proto\"+\n\030AlgoRece" +
       "iveFinishRequest\022\017\n\007thirdId\030\001 \001(\t\"A\n\031Alg" +
       "oReceiveFinishResponse\022\017\n\007checkId\030\001 \001(\t\022" +
+<<<<<<< HEAD
       "\023\n\013algoVersion\030\002 \001(\t\"V\n\013TAlgoRecord\022\017\n\007c" +
       "heckId\030\002 \001(\t\022\025\n\rresponseParam\030\003 \001(\t\022\016\n\006s" +
       "tatus\030\004 \001(\005\022\017\n\007message\030\005 \001(\t\"=\n\025GetTAlgo" +
@@ -9232,6 +9291,46 @@ public final class AlgoRecord {
       "nse\"\0000\001BB\n\014data.medicalB\nAlgoRecordZ&git" +
       "lab.yzygs.com/physician/idl/go/datab\006pro" +
       "to3"
+=======
+      "\023\n\013algoVersion\030\002 \001(\t\"b\n\013TAlgoRecord\022\n\n\002i" +
+      "d\030\001 \001(\003\022\017\n\007checkId\030\002 \001(\t\022\025\n\rresponsePara" +
+      "m\030\003 \001(\t\022\016\n\006status\030\004 \001(\005\022\017\n\007message\030\005 \001(\t" +
+      "\"=\n\025GetTAlgoRecordRequest\022\017\n\007checkId\030\001 \001" +
+      "(\t\022\023\n\013algoVersion\030\002 \001(\t\"~\n\030CreateTAlgoRe" +
+      "cordRequest\022\017\n\007algo_id\030\001 \001(\003\022\017\n\007checkId\030" +
+      "\002 \001(\t\022\023\n\013originParam\030\003 \001(\t\022\024\n\014requestPar" +
+      "am\030\004 \001(\t\022\025\n\rresponseParam\030\005 \001(\t\"+\n\031Creat" +
+      "eTAlgoRecordResponse\022\016\n\006result\030\001 \001(\005\"\271\001\n" +
+      "\030UpdateTAlgoRecordRequest\022\017\n\007algo_id\030\002 \001" +
+      "(\003\022\017\n\007checkId\030\003 \001(\t\022\023\n\013originParam\030\004 \001(\t" +
+      "\022\024\n\014requestParam\030\005 \001(\t\022\025\n\rresponseParam\030" +
+      "\006 \001(\t\022\022\n\ncreateTime\030\007 \001(\t\022\022\n\nupdateTime\030" +
+      "\010 \001(\t\022\021\n\trequestId\030\t \001(\t\"+\n\031UpdateTAlgoR" +
+      "ecordResponse\022\016\n\006result\030\001 \001(\005\"}\n\027QueryTA" +
+      "lgoRecordRequest\022\n\n\002id\030\001 \001(\003\022\017\n\007checkId\030" +
+      "\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(" +
+      "\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"B\n\026" +
+      "ListAlgoRecordResponse\022(\n\005items\030\001 \003(\0132\031." +
+      "data.medical.TAlgoRecord2\370\004\n\021AlgoRecordS" +
+      "ervice\022i\n\016GetTAlgoRecord\022#.data.medical." +
+      "GetTAlgoRecordRequest\032\031.data.medical.TAl" +
+      "goRecord\"\027\202\323\344\223\002\021\022\017/v1/algo/record\022\200\001\n\021Cr" +
+      "eateTAlgoRecord\022&.data.medical.CreateTAl" +
+      "goRecordRequest\032\'.data.medical.CreateTAl" +
+      "goRecordResponse\"\032\202\323\344\223\002\024\"\017/v1/algo/recor" +
+      "d:\001*\022\200\001\n\021UpdateTAlgoRecord\022&.data.medica" +
+      "l.UpdateTAlgoRecordRequest\032\'.data.medica" +
+      "l.UpdateTAlgoRecordResponse\"\032\202\323\344\223\002\024\032\017/v1" +
+      "/algo/record:\001*\022\204\001\n\024QueryTAlgoRecordInfo" +
+      "\022%.data.medical.QueryTAlgoRecordRequest\032" +
+      "$.data.medical.ListAlgoRecordResponse\"\037\202" +
+      "\323\344\223\002\031\"\024/v1/algo/record/list:\001*\022k\n\024subAlg" +
+      "oReceiveFinish\022&.data.medical.AlgoReceiv" +
+      "eFinishRequest\032\'.data.medical.AlgoReceiv" +
+      "eFinishResponse\"\0000\001BB\n\014data.medicalB\nAlg" +
+      "oRecordZ&gitlab.yzygs.com/physician/idl/" +
+      "go/datab\006proto3"
+>>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

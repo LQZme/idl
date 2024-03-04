@@ -24,4 +24,8 @@ message ExternalTreatDict{
 message GetRequest {
   string plan_code = 1; // 方案编码
   string mechanism_code = 2; // 机构编码
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
