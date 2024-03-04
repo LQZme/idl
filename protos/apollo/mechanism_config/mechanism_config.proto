@@ -130,6 +130,7 @@ message ConfigItems {
   string  config_value = 4; // 配置值
   repeated string  report_ids = 5; //关联报告 = 4;
   repeated string  report_names = 6; //关联报告名称 = 4;
+  int64 id  = 7; //id
 }
 
 message AuthorizeMechanismRequest {
