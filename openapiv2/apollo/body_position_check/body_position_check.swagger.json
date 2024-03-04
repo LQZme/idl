@@ -82,6 +82,26 @@
     }
   },
   "definitions": {
+    "body_position_checkBodyPositionBody": {
+      "type": "object",
+      "properties": {
+        "position_code": {
+          "type": "string",
+          "title": "体位code"
+        },
+        "position_name": {
+          "type": "string",
+          "title": "体位名称"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/body_position_checkBodyPositionCheckItem"
+          }
+        }
+      }
+    },
     "body_position_checkBodyPositionCheck": {
       "type": "object",
       "properties": {
@@ -198,7 +218,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/body_position_checkBodyPositionCheckItem"
+            "$ref": "#/definitions/body_position_checkBodyPositionBody"
           },
           "title": "检中"
         },

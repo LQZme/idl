@@ -10121,6 +10121,26 @@
 			},
 			"type": "object"
 		},
+		"body_position_checkBodyPositionBody": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/body_position_checkBodyPositionCheckItem",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"position_code": {
+					"title": "体位code",
+					"type": "string"
+				},
+				"position_name": {
+					"title": "体位名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"body_position_checkBodyPositionCheck": {
 			"properties": {
 				"CheckStep": {
@@ -10242,7 +10262,7 @@
 				},
 				"check_during": {
 					"items": {
-						"$ref": "#/definitions/body_position_checkBodyPositionCheckItem",
+						"$ref": "#/definitions/body_position_checkBodyPositionBody",
 						"type": "object"
 					},
 					"title": "检中",
