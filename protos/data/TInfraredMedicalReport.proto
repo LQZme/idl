@@ -56,6 +56,58 @@ message Brain {
   string ischemic_site = 4; //区域
 }
 
+//胸腺报告初始化结构
+message BreastExamReport {
+  LeftBreast left = 1;
+  RightBreast right = 2;
+  repeated AxillaryLymphNode axillary_lymph_nodes = 3;
+  string risk = 4;
+  string recommend = 5;
+  ArmpitOtherDesc armpit_other_desc = 6;
+  repeated Artery artery_checked = 7;
+  Position position = 8;
+  string radio_Value = 9;
+}
+
+message LeftBreast {
+  string impression = 1;
+  repeated HeatSource heat_source = 2;
+  string nipple_areola = 3;
+  string armpit = 4;
+}
+
+message RightBreast {
+  string impression = 1;
+  repeated HeatSource heat_source = 2;
+  string nipple_areola = 3;
+  string armpit = 4;
+}
+
+message HeatSource {
+  string label = 1;
+  string value = 2;
+}
+
+message AxillaryLymphNode {
+  int32 id = 1;
+  string risk_level = 2;
+  string artery_description = 3;
+}
+
+message ArmpitOtherDesc {
+  string symmetry_description = 1;
+  string uniform_description = 2;
+  string gradient_description = 3;
+}
+
+message Artery {
+
+}
+
+message Position {
+
+}
+
 // 风险等级对应描述及解决方案字典
 message RiskDict {
   int64 id = 1;
