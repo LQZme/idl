@@ -128,10 +128,7 @@ type TAlgoRecord struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-<<<<<<< Updated upstream
 	// 主键id
-=======
->>>>>>> Stashed changes
 	Id int64 `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
 	// 检查id
 	CheckId string `protobuf:"bytes,2,opt,name=checkId,proto3" json:"checkId,omitempty"`
