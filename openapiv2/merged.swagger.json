@@ -2156,47 +2156,6 @@
 			}
 		},
 		"/v1/external_treat_dict": {
-<<<<<<< HEAD
-=======
-			"get": {
-				"operationId": "ExternalTreatDictService_Get",
-				"parameters": [
-					{
-						"description": "方案编码",
-						"in": "query",
-						"name": "plan_code",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "机构编码",
-						"in": "query",
-						"name": "mechanism_code",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/external_treat_dictExternalTreatDict"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"tags": [
-					"ExternalTreatDictService"
-				]
-			}
-		},
-		"/v1/external_treatment_execution_plan": {
->>>>>>> 094a362e81d743770a7f58d2167e3a9c27012fa6
 			"get": {
 				"operationId": "ExternalTreatDictService_Get",
 				"parameters": [
@@ -2640,6 +2599,13 @@
 					{
 						"in": "query",
 						"name": "search_body",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
 						"required": false,
 						"type": "string"
 					}
@@ -3921,26 +3887,16 @@
 				]
 			}
 		},
-<<<<<<< HEAD
 		"/v1/global_config_change": {
 			"put": {
 				"operationId": "MechanismConfigService_GlobalConfig",
-=======
-		"/v1/image_check/retry": {
-			"post": {
-				"operationId": "ImageCheckService_Retry",
->>>>>>> 094a362e81d743770a7f58d2167e3a9c27012fa6
 				"parameters": [
 					{
 						"in": "body",
 						"name": "body",
 						"required": true,
 						"schema": {
-<<<<<<< HEAD
 							"$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigRequest"
-=======
-							"$ref": "#/definitions/image_checkRetryRequest"
->>>>>>> 094a362e81d743770a7f58d2167e3a9c27012fa6
 						}
 					}
 				],
@@ -3948,12 +3904,8 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-<<<<<<< HEAD
 							"properties": {},
 							"type": "object"
-=======
-							"$ref": "#/definitions/image_checkRetryResponse"
->>>>>>> 094a362e81d743770a7f58d2167e3a9c27012fa6
 						}
 					},
 					"default": {
@@ -3963,7 +3915,6 @@
 						}
 					}
 				},
-<<<<<<< HEAD
 				"summary": "全局机构配置项启用、停用",
 				"tags": [
 					"MechanismConfigService"
@@ -3990,10 +3941,38 @@
 				"summary": "获取全局配置列表",
 				"tags": [
 					"MechanismConfigService"
-=======
+				]
+			}
+		},
+		"/v1/image_check/retry": {
+			"post": {
+				"operationId": "ImageCheckService_Retry",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/image_checkRetryRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/image_checkRetryResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
 				"tags": [
 					"ImageCheckService"
->>>>>>> 094a362e81d743770a7f58d2167e3a9c27012fa6
 				]
 			}
 		},
@@ -23827,6 +23806,14 @@
 				},
 				"name": {
 					"title": "名称",
+					"type": "string"
+				},
+				"pinyin": {
+					"title": "拼音全拼",
+					"type": "string"
+				},
+				"pinyin_mf": {
+					"title": "拼音声目",
 					"type": "string"
 				},
 				"shorthand_code": {
