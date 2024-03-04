@@ -1271,12 +1271,6 @@ public final class AlgoRecord {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    long getId();
-
-    /**
      * <pre>
      *主键id
      * </pre>
@@ -1397,13 +1391,10 @@ public final class AlgoRecord {
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
-<<<<<<< Updated upstream
      * <pre>
      *主键id
      * </pre>
      *
-=======
->>>>>>> Stashed changes
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -1991,13 +1982,10 @@ public final class AlgoRecord {
 
       private long id_ ;
       /**
-<<<<<<< Updated upstream
        * <pre>
        *主键id
        * </pre>
        *
-=======
->>>>>>> Stashed changes
        * <code>int64 id = 1;</code>
        * @return The id.
        */
@@ -2006,13 +1994,10 @@ public final class AlgoRecord {
         return id_;
       }
       /**
-<<<<<<< Updated upstream
        * <pre>
        *主键id
        * </pre>
        *
-=======
->>>>>>> Stashed changes
        * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
@@ -2025,13 +2010,10 @@ public final class AlgoRecord {
         return this;
       }
       /**
-<<<<<<< Updated upstream
        * <pre>
        *主键id
        * </pre>
        *
-=======
->>>>>>> Stashed changes
        * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
@@ -9234,49 +9216,6 @@ public final class AlgoRecord {
       "google/api/annotations.proto\"+\n\030AlgoRece" +
       "iveFinishRequest\022\017\n\007thirdId\030\001 \001(\t\"A\n\031Alg" +
       "oReceiveFinishResponse\022\017\n\007checkId\030\001 \001(\t\022" +
-<<<<<<< Updated upstream
-=======
-<<<<<<< HEAD
-      "\023\n\013algoVersion\030\002 \001(\t\"V\n\013TAlgoRecord\022\017\n\007c" +
-      "heckId\030\002 \001(\t\022\025\n\rresponseParam\030\003 \001(\t\022\016\n\006s" +
-      "tatus\030\004 \001(\005\022\017\n\007message\030\005 \001(\t\"=\n\025GetTAlgo" +
-      "RecordRequest\022\017\n\007checkId\030\001 \001(\t\022\023\n\013algoVe" +
-      "rsion\030\002 \001(\t\"~\n\030CreateTAlgoRecordRequest\022" +
-      "\017\n\007algo_id\030\001 \001(\003\022\017\n\007checkId\030\002 \001(\t\022\023\n\013ori" +
-      "ginParam\030\003 \001(\t\022\024\n\014requestParam\030\004 \001(\t\022\025\n\r" +
-      "responseParam\030\005 \001(\t\"+\n\031CreateTAlgoRecord" +
-      "Response\022\016\n\006result\030\001 \001(\005\"\271\001\n\030UpdateTAlgo" +
-      "RecordRequest\022\017\n\007algo_id\030\002 \001(\003\022\017\n\007checkI" +
-      "d\030\003 \001(\t\022\023\n\013originParam\030\004 \001(\t\022\024\n\014requestP" +
-      "aram\030\005 \001(\t\022\025\n\rresponseParam\030\006 \001(\t\022\022\n\ncre" +
-      "ateTime\030\007 \001(\t\022\022\n\nupdateTime\030\010 \001(\t\022\021\n\treq" +
-      "uestId\030\t \001(\t\"+\n\031UpdateTAlgoRecordRespons" +
-      "e\022\016\n\006result\030\001 \001(\005\"}\n\027QueryTAlgoRecordReq" +
-      "uest\022\n\n\002id\030\001 \001(\003\022\017\n\007checkId\030\002 \001(\t\022\021\n\tsta" +
-      "rtTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum" +
-      "\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"B\n\026ListAlgoReco" +
-      "rdResponse\022(\n\005items\030\001 \003(\0132\031.data.medical" +
-      ".TAlgoRecord2\370\004\n\021AlgoRecordService\022i\n\016Ge" +
-      "tTAlgoRecord\022#.data.medical.GetTAlgoReco" +
-      "rdRequest\032\031.data.medical.TAlgoRecord\"\027\202\323" +
-      "\344\223\002\021\022\017/v1/algo/record\022\200\001\n\021CreateTAlgoRec" +
-      "ord\022&.data.medical.CreateTAlgoRecordRequ" +
-      "est\032\'.data.medical.CreateTAlgoRecordResp" +
-      "onse\"\032\202\323\344\223\002\024\"\017/v1/algo/record:\001*\022\200\001\n\021Upd" +
-      "ateTAlgoRecord\022&.data.medical.UpdateTAlg" +
-      "oRecordRequest\032\'.data.medical.UpdateTAlg" +
-      "oRecordResponse\"\032\202\323\344\223\002\024\032\017/v1/algo/record" +
-      ":\001*\022\204\001\n\024QueryTAlgoRecordInfo\022%.data.medi" +
-      "cal.QueryTAlgoRecordRequest\032$.data.medic" +
-      "al.ListAlgoRecordResponse\"\037\202\323\344\223\002\031\"\024/v1/a" +
-      "lgo/record/list:\001*\022k\n\024subAlgoReceiveFini" +
-      "sh\022&.data.medical.AlgoReceiveFinishReque" +
-      "st\032\'.data.medical.AlgoReceiveFinishRespo" +
-      "nse\"\0000\001BB\n\014data.medicalB\nAlgoRecordZ&git" +
-      "lab.yzygs.com/physician/idl/go/datab\006pro" +
-      "to3"
-=======
->>>>>>> Stashed changes
       "\023\n\013algoVersion\030\002 \001(\t\"b\n\013TAlgoRecord\022\n\n\002i" +
       "d\030\001 \001(\003\022\017\n\007checkId\030\002 \001(\t\022\025\n\rresponsePara" +
       "m\030\003 \001(\t\022\016\n\006status\030\004 \001(\005\022\017\n\007message\030\005 \001(\t" +
@@ -9285,7 +9224,6 @@ public final class AlgoRecord {
       "cordRequest\022\017\n\007algo_id\030\001 \001(\003\022\017\n\007checkId\030" +
       "\002 \001(\t\022\023\n\013originParam\030\003 \001(\t\022\024\n\014requestPar" +
       "am\030\004 \001(\t\022\025\n\rresponseParam\030\005 \001(\t\"+\n\031Creat" +
-<<<<<<< Updated upstream
       "eTAlgoRecordResponse\022\016\n\006result\030\001 \001(\005\"\262\001\n" +
       "\030UpdateTAlgoRecordRequest\022\n\n\002id\030\001 \001(\003\022\017\n" +
       "\007algo_id\030\002 \001(\003\022\017\n\007checkId\030\003 \001(\t\022\023\n\013origi" +
@@ -9316,39 +9254,6 @@ public final class AlgoRecord {
       "Response\"\0000\001BB\n\014data.medicalB\nAlgoRecord" +
       "Z&gitlab.yzygs.com/physician/idl/go/data" +
       "b\006proto3"
-=======
-      "eTAlgoRecordResponse\022\016\n\006result\030\001 \001(\005\"\271\001\n" +
-      "\030UpdateTAlgoRecordRequest\022\017\n\007algo_id\030\002 \001" +
-      "(\003\022\017\n\007checkId\030\003 \001(\t\022\023\n\013originParam\030\004 \001(\t" +
-      "\022\024\n\014requestParam\030\005 \001(\t\022\025\n\rresponseParam\030" +
-      "\006 \001(\t\022\022\n\ncreateTime\030\007 \001(\t\022\022\n\nupdateTime\030" +
-      "\010 \001(\t\022\021\n\trequestId\030\t \001(\t\"+\n\031UpdateTAlgoR" +
-      "ecordResponse\022\016\n\006result\030\001 \001(\005\"}\n\027QueryTA" +
-      "lgoRecordRequest\022\n\n\002id\030\001 \001(\003\022\017\n\007checkId\030" +
-      "\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(" +
-      "\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\"B\n\026" +
-      "ListAlgoRecordResponse\022(\n\005items\030\001 \003(\0132\031." +
-      "data.medical.TAlgoRecord2\370\004\n\021AlgoRecordS" +
-      "ervice\022i\n\016GetTAlgoRecord\022#.data.medical." +
-      "GetTAlgoRecordRequest\032\031.data.medical.TAl" +
-      "goRecord\"\027\202\323\344\223\002\021\022\017/v1/algo/record\022\200\001\n\021Cr" +
-      "eateTAlgoRecord\022&.data.medical.CreateTAl" +
-      "goRecordRequest\032\'.data.medical.CreateTAl" +
-      "goRecordResponse\"\032\202\323\344\223\002\024\"\017/v1/algo/recor" +
-      "d:\001*\022\200\001\n\021UpdateTAlgoRecord\022&.data.medica" +
-      "l.UpdateTAlgoRecordRequest\032\'.data.medica" +
-      "l.UpdateTAlgoRecordResponse\"\032\202\323\344\223\002\024\032\017/v1" +
-      "/algo/record:\001*\022\204\001\n\024QueryTAlgoRecordInfo" +
-      "\022%.data.medical.QueryTAlgoRecordRequest\032" +
-      "$.data.medical.ListAlgoRecordResponse\"\037\202" +
-      "\323\344\223\002\031\"\024/v1/algo/record/list:\001*\022k\n\024subAlg" +
-      "oReceiveFinish\022&.data.medical.AlgoReceiv" +
-      "eFinishRequest\032\'.data.medical.AlgoReceiv" +
-      "eFinishResponse\"\0000\001BB\n\014data.medicalB\nAlg" +
-      "oRecordZ&gitlab.yzygs.com/physician/idl/" +
-      "go/datab\006proto3"
->>>>>>> c85139f6bde2e9e948a9b26829371e4d0b84b94a
->>>>>>> Stashed changes
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
