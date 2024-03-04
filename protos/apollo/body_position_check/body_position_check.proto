@@ -33,8 +33,9 @@ message BodyPositionCheck {
   string  video_url = 5;   //视频地址
   string  img_url = 6;   //图片地址
   string  remark = 7;   //描述
-  string  operator = 8; //更新人
-  string  operation_time = 9; //更新时间
+  int64 CheckStep = 8; //检查步骤 1检前 2检中 3检后
+  string  operator = 9; //更新人
+  string  operation_time = 10; //更新时间
 }
 
 message BodyPositionCheckListRequest {
@@ -42,7 +43,9 @@ message BodyPositionCheckListRequest {
 }
 
 message BodyPositionCheckListResponse {
-  repeated BodyPositionCheckItem items = 1;
+  repeated BodyPositionCheckItem check_before = 1;   //  检前
+  repeated BodyPositionCheckItem check_during = 2; // 检中
+  repeated BodyPositionCheckItem check_after = 3; // 检后
 }
 
 message BodyPositionCheckSaveRequest{
@@ -62,4 +65,5 @@ message BodyPositionCheckItem {
   string  operation_time = 9; //更新时间
   string  position_name = 10; //体位名称
   string  position_img = 11; //体位图片
+  int64 CheckStep = 12; //检查步骤 1检前 2检中 3检后
 }
