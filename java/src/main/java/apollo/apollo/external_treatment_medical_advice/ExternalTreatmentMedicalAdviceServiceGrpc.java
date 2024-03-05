@@ -259,6 +259,9 @@ public final class ExternalTreatmentMedicalAdviceServiceGrpc {
     }
 
     /**
+     * <pre>
+     * 搜索外治方案
+     * </pre>
      */
     public void searchPlan(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest request,
         io.grpc.stub.StreamObserver<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> responseObserver) {
@@ -365,6 +368,9 @@ public final class ExternalTreatmentMedicalAdviceServiceGrpc {
     }
 
     /**
+     * <pre>
+     * 搜索外治方案
+     * </pre>
      */
     public void searchPlan(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest request,
         io.grpc.stub.StreamObserver<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> responseObserver) {
@@ -428,6 +434,9 @@ public final class ExternalTreatmentMedicalAdviceServiceGrpc {
     }
 
     /**
+     * <pre>
+     * 搜索外治方案
+     * </pre>
      */
     public apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse searchPlan(apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -494,6 +503,9 @@ public final class ExternalTreatmentMedicalAdviceServiceGrpc {
     }
 
     /**
+     * <pre>
+     * 搜索外治方案
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanResponse> searchPlan(
         apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceOuterClass.SearchPlanRequest request) {

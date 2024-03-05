@@ -31,6 +31,7 @@ type ExternalTreatmentMedicalAdviceServiceClient interface {
 	Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*ExternalTreatmentMedicalAdviceDetail, error)
 	// 获取可执行的方案列表
 	GetPlans(ctx context.Context, in *GetPlansRequest, opts ...grpc.CallOption) (*GetPlansResponse, error)
+	// 搜索外治方案
 	SearchPlan(ctx context.Context, in *SearchPlanRequest, opts ...grpc.CallOption) (*SearchPlanResponse, error)
 }
 
@@ -99,6 +100,7 @@ type ExternalTreatmentMedicalAdviceServiceServer interface {
 	Get(context.Context, *GetRequest) (*ExternalTreatmentMedicalAdviceDetail, error)
 	// 获取可执行的方案列表
 	GetPlans(context.Context, *GetPlansRequest) (*GetPlansResponse, error)
+	// 搜索外治方案
 	SearchPlan(context.Context, *SearchPlanRequest) (*SearchPlanResponse, error)
 	mustEmbedUnimplementedExternalTreatmentMedicalAdviceServiceServer()
 }

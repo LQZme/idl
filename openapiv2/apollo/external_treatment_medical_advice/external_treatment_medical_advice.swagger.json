@@ -97,6 +97,7 @@
     },
     "/v1/external_treatment_medical_advice/search": {
       "get": {
+        "summary": "搜索外治方案",
         "operationId": "ExternalTreatmentMedicalAdviceService_SearchPlan",
         "responses": {
           "200": {

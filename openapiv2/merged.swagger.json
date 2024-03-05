@@ -2624,6 +2624,7 @@
 						}
 					}
 				},
+				"summary": "搜索外治方案",
 				"tags": [
 					"ExternalTreatmentMedicalAdviceService"
 				]
