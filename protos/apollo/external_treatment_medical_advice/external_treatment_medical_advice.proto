@@ -33,6 +33,7 @@ service ExternalTreatmentMedicalAdviceService {
     };
   };
 
+  // 搜索外治方案
   rpc SearchPlan(SearchPlanRequest) returns (SearchPlanResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_medical_advice/search"
