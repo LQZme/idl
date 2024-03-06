@@ -57,12 +57,11 @@
             "type": "string"
           },
           {
-            "name": "check_number",
+            "name": "check_id",
             "description": "检查编号",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "string"
           }
         ],
         "tags": [
@@ -244,6 +243,14 @@
         "creator_id": {
           "type": "string",
           "title": "创建人员ID"
+        },
+        "uuid": {
+          "type": "string",
+          "title": "提交唯一标识"
+        },
+        "check_id": {
+          "type": "string",
+          "title": "检查id"
         }
       },
       "title": "调查问卷主表"
@@ -273,10 +280,9 @@
           "format": "int64",
           "title": "病例表id"
         },
-        "check_number": {
+        "uuid": {
           "type": "string",
-          "format": "int64",
-          "title": "检查编号"
+          "title": "唯一id"
         }
       }
     }
