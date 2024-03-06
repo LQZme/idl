@@ -53,6 +53,8 @@ message SurveyInfo {
   string create_date = 6; // 创建时间
   string update_date = 7; // 更新时间
   string creator_id = 8; // 创建人员ID
+  string uuid = 9; // 提交唯一标识
+  string check_id = 10; // 检查id
 }
 
 // 用户答案表
@@ -78,12 +80,12 @@ message SurveyQuestionCreateRequest{
   string patient_id = 3; // 患者ID
   int64 survey_id = 4; //问卷主表ID
   int64 medical_record_id = 5; //病例表id
-  int64 check_number = 6; //检查编号
+  string uuid = 6; //唯一id
 }
 
 message AnswerInfoRequest  {
   string survey_code = 1; //问卷唯一标识
   string patient_id = 2; // 患者ID
   string tripartite_id = 3; //答案关联检查id
-  int64 check_number = 4; //检查编号
+  string check_id = 4; //检查编号
 }
