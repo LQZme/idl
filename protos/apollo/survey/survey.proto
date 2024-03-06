@@ -66,6 +66,7 @@ message AnswerInfo {
   int64 medical_record_id = 8; //病例表id
   string tripartite_id = 9; //答案关联检查id
   string create_date = 10; //创建时间
+  string check_id = 11; //检查编号
 }
 
 message SurveyAllResponse {
