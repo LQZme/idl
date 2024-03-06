@@ -40,6 +40,7 @@ message AnswerInfoResponse {
   string answer_content = 7; //答案序列化
   int64 medical_record_id = 8; //病例表id
   string tripartite_id = 9; //答案关联检查id
+  int64 check_number = 10; //检查编号
 }
 
 // 调查问卷主表
@@ -61,6 +62,7 @@ message AnswerInfo {
   int64 survey_id = 4; //问卷主表ID
   string survey_code = 3; //问卷唯一标识
   string answer_content = 7; //答案序列化
+  int64 check_number = 11; //检查编号
   int64 medical_record_id = 8; //病例表id
   string tripartite_id = 9; //答案关联检查id
   string create_date = 10; //创建时间
@@ -76,10 +78,12 @@ message SurveyQuestionCreateRequest{
   string patient_id = 3; // 患者ID
   int64 survey_id = 4; //问卷主表ID
   int64 medical_record_id = 5; //病例表id
+  int64 check_number = 6; //检查编号
 }
 
 message AnswerInfoRequest  {
   string survey_code = 1; //问卷唯一标识
   string patient_id = 2; // 患者ID
   string tripartite_id = 3; //答案关联检查id
+  int64 check_number = 4; //检查编号
 }
