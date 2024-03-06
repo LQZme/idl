@@ -79,7 +79,7 @@ message SurveyQuestionCreateRequest{
     string survey_code = 2; //问卷唯一标识
     string patient_id = 3; // 患者ID
     int64 survey_id = 4; //问卷主表ID
-    int64 medical_record_id = 5; //病例表id
+    string outpatient_no = 5; //就诊号
     string check_id = 6; //检查编号
   }
   repeated AnswerData items = 1;
