@@ -69,6 +69,8 @@ func (m *BodyPositionCheck) validate(all bool) error {
 
 	// no validation rules for ImgUrl
 
+	// no validation rules for AudioUrl
+
 	// no validation rules for Remark
 
 	// no validation rules for CheckStep
@@ -777,6 +779,8 @@ func (m *BodyPositionCheckItem) validate(all bool) error {
 	// no validation rules for VideoUrl
 
 	// no validation rules for ImgUrl
+
+	// no validation rules for AudioUrl
 
 	// no validation rules for Remark
 

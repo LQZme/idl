@@ -129,6 +129,10 @@
           "type": "string",
           "title": "图片地址"
         },
+        "audio_url": {
+          "type": "string",
+          "title": "音频地址"
+        },
         "remark": {
           "type": "string",
           "title": "描述"
@@ -175,6 +179,10 @@
         "img_url": {
           "type": "string",
           "title": "图片地址"
+        },
+        "audio_url": {
+          "type": "string",
+          "title": "音频地址"
         },
         "remark": {
           "type": "string",

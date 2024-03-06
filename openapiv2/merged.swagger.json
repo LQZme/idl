@@ -10148,6 +10148,10 @@
 					"title": "检查步骤 1检前 2检中 3检后",
 					"type": "string"
 				},
+				"audio_url": {
+					"title": "音频地址",
+					"type": "string"
+				},
 				"check_code": {
 					"title": "检查code",
 					"type": "string"
@@ -10193,6 +10197,10 @@
 				"CheckStep": {
 					"format": "int64",
 					"title": "检查步骤 1检前 2检中 3检后",
+					"type": "string"
+				},
+				"audio_url": {
+					"title": "音频地址",
 					"type": "string"
 				},
 				"check_code": {

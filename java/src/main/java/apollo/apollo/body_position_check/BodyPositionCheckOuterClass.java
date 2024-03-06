@@ -126,6 +126,26 @@ public final class BodyPositionCheckOuterClass {
 
     /**
      * <pre>
+     *音频地址
+     * </pre>
+     *
+     * <code>string audio_url = 11;</code>
+     * @return The audioUrl.
+     */
+    java.lang.String getAudioUrl();
+    /**
+     * <pre>
+     *音频地址
+     * </pre>
+     *
+     * <code>string audio_url = 11;</code>
+     * @return The bytes for audioUrl.
+     */
+    com.google.protobuf.ByteString
+        getAudioUrlBytes();
+
+    /**
+     * <pre>
      *描述
      * </pre>
      *
@@ -216,6 +236,7 @@ public final class BodyPositionCheckOuterClass {
       hint_ = "";
       videoUrl_ = "";
       imgUrl_ = "";
+      audioUrl_ = "";
       remark_ = "";
       operator_ = "";
       operationTime_ = "";
@@ -487,6 +508,53 @@ public final class BodyPositionCheckOuterClass {
       }
     }
 
+    public static final int AUDIO_URL_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object audioUrl_ = "";
+    /**
+     * <pre>
+     *音频地址
+     * </pre>
+     *
+     * <code>string audio_url = 11;</code>
+     * @return The audioUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getAudioUrl() {
+      java.lang.Object ref = audioUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        audioUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *音频地址
+     * </pre>
+     *
+     * <code>string audio_url = 11;</code>
+     * @return The bytes for audioUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAudioUrlBytes() {
+      java.lang.Object ref = audioUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        audioUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     public static final int REMARK_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private volatile java.lang.Object remark_ = "";
@@ -687,6 +755,9 @@ public final class BodyPositionCheckOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, operationTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(audioUrl_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, audioUrl_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -728,6 +799,9 @@ public final class BodyPositionCheckOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operationTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, operationTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(audioUrl_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, audioUrl_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -755,6 +829,8 @@ public final class BodyPositionCheckOuterClass {
           .equals(other.getVideoUrl())) return false;
       if (!getImgUrl()
           .equals(other.getImgUrl())) return false;
+      if (!getAudioUrl()
+          .equals(other.getAudioUrl())) return false;
       if (!getRemark()
           .equals(other.getRemark())) return false;
       if (getCheckStep()
@@ -787,6 +863,8 @@ public final class BodyPositionCheckOuterClass {
       hash = (53 * hash) + getVideoUrl().hashCode();
       hash = (37 * hash) + IMG_URL_FIELD_NUMBER;
       hash = (53 * hash) + getImgUrl().hashCode();
+      hash = (37 * hash) + AUDIO_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getAudioUrl().hashCode();
       hash = (37 * hash) + REMARK_FIELD_NUMBER;
       hash = (53 * hash) + getRemark().hashCode();
       hash = (37 * hash) + CHECKSTEP_FIELD_NUMBER;
@@ -937,6 +1015,7 @@ public final class BodyPositionCheckOuterClass {
         hint_ = "";
         videoUrl_ = "";
         imgUrl_ = "";
+        audioUrl_ = "";
         remark_ = "";
         checkStep_ = 0L;
         operator_ = "";
@@ -993,15 +1072,18 @@ public final class BodyPositionCheckOuterClass {
           result.imgUrl_ = imgUrl_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.remark_ = remark_;
+          result.audioUrl_ = audioUrl_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.checkStep_ = checkStep_;
+          result.remark_ = remark_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.operator_ = operator_;
+          result.checkStep_ = checkStep_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.operator_ = operator_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
           result.operationTime_ = operationTime_;
         }
       }
@@ -1078,9 +1160,14 @@ public final class BodyPositionCheckOuterClass {
           bitField0_ |= 0x00000020;
           onChanged();
         }
+        if (!other.getAudioUrl().isEmpty()) {
+          audioUrl_ = other.audioUrl_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
         if (!other.getRemark().isEmpty()) {
           remark_ = other.remark_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         if (other.getCheckStep() != 0L) {
@@ -1088,12 +1175,12 @@ public final class BodyPositionCheckOuterClass {
         }
         if (!other.getOperator().isEmpty()) {
           operator_ = other.operator_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         if (!other.getOperationTime().isEmpty()) {
           operationTime_ = other.operationTime_;
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00000400;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -1154,24 +1241,29 @@ public final class BodyPositionCheckOuterClass {
               } // case 50
               case 58: {
                 remark_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 58
               case 64: {
                 checkStep_ = input.readInt64();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 64
               case 74: {
                 operator_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 74
               case 82: {
                 operationTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 82
+              case 90: {
+                audioUrl_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1681,6 +1773,98 @@ public final class BodyPositionCheckOuterClass {
         return this;
       }
 
+      private java.lang.Object audioUrl_ = "";
+      /**
+       * <pre>
+       *音频地址
+       * </pre>
+       *
+       * <code>string audio_url = 11;</code>
+       * @return The audioUrl.
+       */
+      public java.lang.String getAudioUrl() {
+        java.lang.Object ref = audioUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          audioUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *音频地址
+       * </pre>
+       *
+       * <code>string audio_url = 11;</code>
+       * @return The bytes for audioUrl.
+       */
+      public com.google.protobuf.ByteString
+          getAudioUrlBytes() {
+        java.lang.Object ref = audioUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          audioUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *音频地址
+       * </pre>
+       *
+       * <code>string audio_url = 11;</code>
+       * @param value The audioUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAudioUrl(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        audioUrl_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *音频地址
+       * </pre>
+       *
+       * <code>string audio_url = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAudioUrl() {
+        audioUrl_ = getDefaultInstance().getAudioUrl();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *音频地址
+       * </pre>
+       *
+       * <code>string audio_url = 11;</code>
+       * @param value The bytes for audioUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAudioUrlBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        audioUrl_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object remark_ = "";
       /**
        * <pre>
@@ -1736,7 +1920,7 @@ public final class BodyPositionCheckOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         remark_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1750,7 +1934,7 @@ public final class BodyPositionCheckOuterClass {
        */
       public Builder clearRemark() {
         remark_ = getDefaultInstance().getRemark();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -1768,7 +1952,7 @@ public final class BodyPositionCheckOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         remark_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1798,7 +1982,7 @@ public final class BodyPositionCheckOuterClass {
       public Builder setCheckStep(long value) {
 
         checkStep_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -1811,7 +1995,7 @@ public final class BodyPositionCheckOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearCheckStep() {
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000100);
         checkStep_ = 0L;
         onChanged();
         return this;
@@ -1872,7 +2056,7 @@ public final class BodyPositionCheckOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         operator_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -1886,7 +2070,7 @@ public final class BodyPositionCheckOuterClass {
        */
       public Builder clearOperator() {
         operator_ = getDefaultInstance().getOperator();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -1904,7 +2088,7 @@ public final class BodyPositionCheckOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         operator_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -1964,7 +2148,7 @@ public final class BodyPositionCheckOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         operationTime_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -1978,7 +2162,7 @@ public final class BodyPositionCheckOuterClass {
        */
       public Builder clearOperationTime() {
         operationTime_ = getDefaultInstance().getOperationTime();
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
       }
@@ -1996,7 +2180,7 @@ public final class BodyPositionCheckOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         operationTime_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -6746,6 +6930,26 @@ public final class BodyPositionCheckOuterClass {
 
     /**
      * <pre>
+     *音频地址
+     * </pre>
+     *
+     * <code>string audio_url = 13;</code>
+     * @return The audioUrl.
+     */
+    java.lang.String getAudioUrl();
+    /**
+     * <pre>
+     *音频地址
+     * </pre>
+     *
+     * <code>string audio_url = 13;</code>
+     * @return The bytes for audioUrl.
+     */
+    com.google.protobuf.ByteString
+        getAudioUrlBytes();
+
+    /**
+     * <pre>
      *描述
      * </pre>
      *
@@ -6872,6 +7076,7 @@ public final class BodyPositionCheckOuterClass {
       hint_ = "";
       videoUrl_ = "";
       imgUrl_ = "";
+      audioUrl_ = "";
       remark_ = "";
       operator_ = "";
       operationTime_ = "";
@@ -7139,6 +7344,53 @@ public final class BodyPositionCheckOuterClass {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         imgUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int AUDIO_URL_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object audioUrl_ = "";
+    /**
+     * <pre>
+     *音频地址
+     * </pre>
+     *
+     * <code>string audio_url = 13;</code>
+     * @return The audioUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getAudioUrl() {
+      java.lang.Object ref = audioUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        audioUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *音频地址
+     * </pre>
+     *
+     * <code>string audio_url = 13;</code>
+     * @return The bytes for audioUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAudioUrlBytes() {
+      java.lang.Object ref = audioUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        audioUrl_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -7445,6 +7697,9 @@ public final class BodyPositionCheckOuterClass {
       if (checkStep_ != 0L) {
         output.writeInt64(12, checkStep_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(audioUrl_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, audioUrl_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -7492,6 +7747,9 @@ public final class BodyPositionCheckOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(12, checkStep_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(audioUrl_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, audioUrl_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -7519,6 +7777,8 @@ public final class BodyPositionCheckOuterClass {
           .equals(other.getVideoUrl())) return false;
       if (!getImgUrl()
           .equals(other.getImgUrl())) return false;
+      if (!getAudioUrl()
+          .equals(other.getAudioUrl())) return false;
       if (!getRemark()
           .equals(other.getRemark())) return false;
       if (!getOperator()
@@ -7555,6 +7815,8 @@ public final class BodyPositionCheckOuterClass {
       hash = (53 * hash) + getVideoUrl().hashCode();
       hash = (37 * hash) + IMG_URL_FIELD_NUMBER;
       hash = (53 * hash) + getImgUrl().hashCode();
+      hash = (37 * hash) + AUDIO_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getAudioUrl().hashCode();
       hash = (37 * hash) + REMARK_FIELD_NUMBER;
       hash = (53 * hash) + getRemark().hashCode();
       hash = (37 * hash) + OPERATOR_FIELD_NUMBER;
@@ -7705,6 +7967,7 @@ public final class BodyPositionCheckOuterClass {
         hint_ = "";
         videoUrl_ = "";
         imgUrl_ = "";
+        audioUrl_ = "";
         remark_ = "";
         operator_ = "";
         operationTime_ = "";
@@ -7763,21 +8026,24 @@ public final class BodyPositionCheckOuterClass {
           result.imgUrl_ = imgUrl_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.remark_ = remark_;
+          result.audioUrl_ = audioUrl_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.operator_ = operator_;
+          result.remark_ = remark_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.operationTime_ = operationTime_;
+          result.operator_ = operator_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.positionName_ = positionName_;
+          result.operationTime_ = operationTime_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.positionImg_ = positionImg_;
+          result.positionName_ = positionName_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.positionImg_ = positionImg_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
           result.checkStep_ = checkStep_;
         }
       }
@@ -7854,29 +8120,34 @@ public final class BodyPositionCheckOuterClass {
           bitField0_ |= 0x00000020;
           onChanged();
         }
+        if (!other.getAudioUrl().isEmpty()) {
+          audioUrl_ = other.audioUrl_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
         if (!other.getRemark().isEmpty()) {
           remark_ = other.remark_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         if (!other.getOperator().isEmpty()) {
           operator_ = other.operator_;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         if (!other.getOperationTime().isEmpty()) {
           operationTime_ = other.operationTime_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         if (!other.getPositionName().isEmpty()) {
           positionName_ = other.positionName_;
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00000400;
           onChanged();
         }
         if (!other.getPositionImg().isEmpty()) {
           positionImg_ = other.positionImg_;
-          bitField0_ |= 0x00000400;
+          bitField0_ |= 0x00000800;
           onChanged();
         }
         if (other.getCheckStep() != 0L) {
@@ -7940,34 +8211,39 @@ public final class BodyPositionCheckOuterClass {
               } // case 50
               case 58: {
                 remark_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 58
               case 66: {
                 operator_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 66
               case 74: {
                 operationTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 74
               case 82: {
                 positionName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 82
               case 90: {
                 positionImg_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 90
               case 96: {
                 checkStep_ = input.readInt64();
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 96
+              case 106: {
+                audioUrl_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -8477,6 +8753,98 @@ public final class BodyPositionCheckOuterClass {
         return this;
       }
 
+      private java.lang.Object audioUrl_ = "";
+      /**
+       * <pre>
+       *音频地址
+       * </pre>
+       *
+       * <code>string audio_url = 13;</code>
+       * @return The audioUrl.
+       */
+      public java.lang.String getAudioUrl() {
+        java.lang.Object ref = audioUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          audioUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *音频地址
+       * </pre>
+       *
+       * <code>string audio_url = 13;</code>
+       * @return The bytes for audioUrl.
+       */
+      public com.google.protobuf.ByteString
+          getAudioUrlBytes() {
+        java.lang.Object ref = audioUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          audioUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *音频地址
+       * </pre>
+       *
+       * <code>string audio_url = 13;</code>
+       * @param value The audioUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAudioUrl(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        audioUrl_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *音频地址
+       * </pre>
+       *
+       * <code>string audio_url = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAudioUrl() {
+        audioUrl_ = getDefaultInstance().getAudioUrl();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *音频地址
+       * </pre>
+       *
+       * <code>string audio_url = 13;</code>
+       * @param value The bytes for audioUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAudioUrlBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        audioUrl_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object remark_ = "";
       /**
        * <pre>
@@ -8532,7 +8900,7 @@ public final class BodyPositionCheckOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         remark_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -8546,7 +8914,7 @@ public final class BodyPositionCheckOuterClass {
        */
       public Builder clearRemark() {
         remark_ = getDefaultInstance().getRemark();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -8564,7 +8932,7 @@ public final class BodyPositionCheckOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         remark_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -8624,7 +8992,7 @@ public final class BodyPositionCheckOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         operator_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -8638,7 +9006,7 @@ public final class BodyPositionCheckOuterClass {
        */
       public Builder clearOperator() {
         operator_ = getDefaultInstance().getOperator();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -8656,7 +9024,7 @@ public final class BodyPositionCheckOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         operator_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -8716,7 +9084,7 @@ public final class BodyPositionCheckOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         operationTime_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -8730,7 +9098,7 @@ public final class BodyPositionCheckOuterClass {
        */
       public Builder clearOperationTime() {
         operationTime_ = getDefaultInstance().getOperationTime();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -8748,7 +9116,7 @@ public final class BodyPositionCheckOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         operationTime_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -8808,7 +9176,7 @@ public final class BodyPositionCheckOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         positionName_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -8822,7 +9190,7 @@ public final class BodyPositionCheckOuterClass {
        */
       public Builder clearPositionName() {
         positionName_ = getDefaultInstance().getPositionName();
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
       }
@@ -8840,7 +9208,7 @@ public final class BodyPositionCheckOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         positionName_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -8900,7 +9268,7 @@ public final class BodyPositionCheckOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         positionImg_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -8914,7 +9282,7 @@ public final class BodyPositionCheckOuterClass {
        */
       public Builder clearPositionImg() {
         positionImg_ = getDefaultInstance().getPositionImg();
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000800);
         onChanged();
         return this;
       }
@@ -8932,7 +9300,7 @@ public final class BodyPositionCheckOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         positionImg_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -8962,7 +9330,7 @@ public final class BodyPositionCheckOuterClass {
       public Builder setCheckStep(long value) {
 
         checkStep_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -8975,7 +9343,7 @@ public final class BodyPositionCheckOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearCheckStep() {
-        bitField0_ = (bitField0_ & ~0x00000800);
+        bitField0_ = (bitField0_ & ~0x00001000);
         checkStep_ = 0L;
         onChanged();
         return this;
@@ -9086,43 +9454,44 @@ public final class BodyPositionCheckOuterClass {
       "\n4apollo/body_position_check/body_positi" +
       "on_check.proto\022\032apollo.body_position_che" +
       "ck\032\034google/api/annotations.proto\032\033google" +
-      "/protobuf/empty.proto\"\311\001\n\021BodyPositionCh" +
+      "/protobuf/empty.proto\"\334\001\n\021BodyPositionCh" +
       "eck\022\n\n\002id\030\001 \001(\003\022\025\n\rposition_code\030\002 \001(\t\022\022" +
       "\n\ncheck_code\030\003 \001(\t\022\014\n\004hint\030\004 \001(\t\022\021\n\tvide" +
-      "o_url\030\005 \001(\t\022\017\n\007img_url\030\006 \001(\t\022\016\n\006remark\030\007" +
-      " \001(\t\022\021\n\tCheckStep\030\010 \001(\003\022\020\n\010operator\030\t \001(" +
-      "\t\022\026\n\016operation_time\030\n \001(\t\"2\n\034BodyPositio" +
-      "nCheckListRequest\022\022\n\ncheck_code\030\001 \001(\t\"\364\001" +
-      "\n\035BodyPositionCheckListResponse\022G\n\014check" +
-      "_before\030\001 \003(\01321.apollo.body_position_che" +
-      "ck.BodyPositionCheckItem\022B\n\014check_during" +
-      "\030\002 \003(\0132,.apollo.body_position_check.Body" +
-      "PositionBody\022F\n\013check_after\030\003 \003(\01321.apol" +
-      "lo.body_position_check.BodyPositionCheck" +
-      "Item\"\202\001\n\020BodyPositionBody\022\025\n\rposition_co" +
-      "de\030\001 \001(\t\022\025\n\rposition_name\030\002 \001(\t\022@\n\005items" +
-      "\030\003 \003(\01321.apollo.body_position_check.Body" +
-      "PositionCheckItem\"p\n\034BodyPositionCheckSa" +
-      "veRequest\022<\n\005items\030\001 \003(\0132-.apollo.body_p" +
-      "osition_check.BodyPositionCheck\022\022\n\ncheck" +
-      "_code\030\002 \001(\t\"\372\001\n\025BodyPositionCheckItem\022\n\n" +
-      "\002id\030\001 \001(\003\022\025\n\rposition_code\030\002 \001(\t\022\022\n\nchec" +
-      "k_code\030\003 \001(\t\022\014\n\004hint\030\004 \001(\t\022\021\n\tvideo_url\030" +
-      "\005 \001(\t\022\017\n\007img_url\030\006 \001(\t\022\016\n\006remark\030\007 \001(\t\022\020" +
-      "\n\010operator\030\010 \001(\t\022\026\n\016operation_time\030\t \001(\t" +
-      "\022\025\n\rposition_name\030\n \001(\t\022\024\n\014position_img\030" +
-      "\013 \001(\t\022\021\n\tCheckStep\030\014 \001(\0032\267\002\n\030BodyPositio" +
-      "nCheckService\022|\n\004save\0228.apollo.body_posi" +
-      "tion_check.BodyPositionCheckSaveRequest\032" +
-      "\026.google.protobuf.Empty\"\"\202\323\344\223\002\034\"\027/v1/bod" +
-      "y_position_check:\001*\022\234\001\n\004list\0228.apollo.bo" +
-      "dy_position_check.BodyPositionCheckListR" +
-      "equest\0329.apollo.body_position_check.Body" +
-      "PositionCheckListResponse\"\037\202\323\344\223\002\031\022\027/v1/b" +
-      "ody_position_checkBw\n\032apollo.body_positi" +
-      "on_checkB\033BodyPositionCheckOuterClassZ<g" +
-      "itlab.yzygs.com/physician/idl/go/apollo/" +
-      "body_position_checkb\006proto3"
+      "o_url\030\005 \001(\t\022\017\n\007img_url\030\006 \001(\t\022\021\n\taudio_ur" +
+      "l\030\013 \001(\t\022\016\n\006remark\030\007 \001(\t\022\021\n\tCheckStep\030\010 \001" +
+      "(\003\022\020\n\010operator\030\t \001(\t\022\026\n\016operation_time\030\n" +
+      " \001(\t\"2\n\034BodyPositionCheckListRequest\022\022\n\n" +
+      "check_code\030\001 \001(\t\"\364\001\n\035BodyPositionCheckLi" +
+      "stResponse\022G\n\014check_before\030\001 \003(\01321.apoll" +
+      "o.body_position_check.BodyPositionCheckI" +
+      "tem\022B\n\014check_during\030\002 \003(\0132,.apollo.body_" +
+      "position_check.BodyPositionBody\022F\n\013check" +
+      "_after\030\003 \003(\01321.apollo.body_position_chec" +
+      "k.BodyPositionCheckItem\"\202\001\n\020BodyPosition" +
+      "Body\022\025\n\rposition_code\030\001 \001(\t\022\025\n\rposition_" +
+      "name\030\002 \001(\t\022@\n\005items\030\003 \003(\01321.apollo.body_" +
+      "position_check.BodyPositionCheckItem\"p\n\034" +
+      "BodyPositionCheckSaveRequest\022<\n\005items\030\001 " +
+      "\003(\0132-.apollo.body_position_check.BodyPos" +
+      "itionCheck\022\022\n\ncheck_code\030\002 \001(\t\"\215\002\n\025BodyP" +
+      "ositionCheckItem\022\n\n\002id\030\001 \001(\003\022\025\n\rposition" +
+      "_code\030\002 \001(\t\022\022\n\ncheck_code\030\003 \001(\t\022\014\n\004hint\030" +
+      "\004 \001(\t\022\021\n\tvideo_url\030\005 \001(\t\022\017\n\007img_url\030\006 \001(" +
+      "\t\022\021\n\taudio_url\030\r \001(\t\022\016\n\006remark\030\007 \001(\t\022\020\n\010" +
+      "operator\030\010 \001(\t\022\026\n\016operation_time\030\t \001(\t\022\025" +
+      "\n\rposition_name\030\n \001(\t\022\024\n\014position_img\030\013 " +
+      "\001(\t\022\021\n\tCheckStep\030\014 \001(\0032\267\002\n\030BodyPositionC" +
+      "heckService\022|\n\004save\0228.apollo.body_positi" +
+      "on_check.BodyPositionCheckSaveRequest\032\026." +
+      "google.protobuf.Empty\"\"\202\323\344\223\002\034\"\027/v1/body_" +
+      "position_check:\001*\022\234\001\n\004list\0228.apollo.body" +
+      "_position_check.BodyPositionCheckListReq" +
+      "uest\0329.apollo.body_position_check.BodyPo" +
+      "sitionCheckListResponse\"\037\202\323\344\223\002\031\022\027/v1/bod" +
+      "y_position_checkBw\n\032apollo.body_position" +
+      "_checkB\033BodyPositionCheckOuterClassZ<git" +
+      "lab.yzygs.com/physician/idl/go/apollo/bo" +
+      "dy_position_checkb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -9135,7 +9504,7 @@ public final class BodyPositionCheckOuterClass {
     internal_static_apollo_body_position_check_BodyPositionCheck_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_body_position_check_BodyPositionCheck_descriptor,
-        new java.lang.String[] { "Id", "PositionCode", "CheckCode", "Hint", "VideoUrl", "ImgUrl", "Remark", "CheckStep", "Operator", "OperationTime", });
+        new java.lang.String[] { "Id", "PositionCode", "CheckCode", "Hint", "VideoUrl", "ImgUrl", "AudioUrl", "Remark", "CheckStep", "Operator", "OperationTime", });
     internal_static_apollo_body_position_check_BodyPositionCheckListRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_body_position_check_BodyPositionCheckListRequest_fieldAccessorTable = new
@@ -9165,7 +9534,7 @@ public final class BodyPositionCheckOuterClass {
     internal_static_apollo_body_position_check_BodyPositionCheckItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_body_position_check_BodyPositionCheckItem_descriptor,
-        new java.lang.String[] { "Id", "PositionCode", "CheckCode", "Hint", "VideoUrl", "ImgUrl", "Remark", "Operator", "OperationTime", "PositionName", "PositionImg", "CheckStep", });
+        new java.lang.String[] { "Id", "PositionCode", "CheckCode", "Hint", "VideoUrl", "ImgUrl", "AudioUrl", "Remark", "Operator", "OperationTime", "PositionName", "PositionImg", "CheckStep", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
