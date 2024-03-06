@@ -9475,9 +9475,8 @@
 					"title": "检查编号",
 					"type": "string"
 				},
-				"medical_record_id": {
-					"format": "int64",
-					"title": "病例表id",
+				"outpatient_no": {
+					"title": "就诊号",
 					"type": "string"
 				},
 				"patient_id": {

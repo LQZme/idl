@@ -6160,13 +6160,23 @@ public final class SurveyClass {
 
       /**
        * <pre>
-       *病例表id
+       *就诊号
        * </pre>
        *
-       * <code>int64 medical_record_id = 5;</code>
-       * @return The medicalRecordId.
+       * <code>string outpatient_no = 5;</code>
+       * @return The outpatientNo.
        */
-      long getMedicalRecordId();
+      java.lang.String getOutpatientNo();
+      /**
+       * <pre>
+       *就诊号
+       * </pre>
+       *
+       * <code>string outpatient_no = 5;</code>
+       * @return The bytes for outpatientNo.
+       */
+      com.google.protobuf.ByteString
+          getOutpatientNoBytes();
 
       /**
        * <pre>
@@ -6204,6 +6214,7 @@ public final class SurveyClass {
         answerContent_ = "";
         surveyCode_ = "";
         patientId_ = "";
+        outpatientNo_ = "";
         checkId_ = "";
       }
 
@@ -6383,19 +6394,51 @@ public final class SurveyClass {
         return surveyId_;
       }
 
-      public static final int MEDICAL_RECORD_ID_FIELD_NUMBER = 5;
-      private long medicalRecordId_ = 0L;
+      public static final int OUTPATIENT_NO_FIELD_NUMBER = 5;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object outpatientNo_ = "";
       /**
        * <pre>
-       *病例表id
+       *就诊号
        * </pre>
        *
-       * <code>int64 medical_record_id = 5;</code>
-       * @return The medicalRecordId.
+       * <code>string outpatient_no = 5;</code>
+       * @return The outpatientNo.
        */
       @java.lang.Override
-      public long getMedicalRecordId() {
-        return medicalRecordId_;
+      public java.lang.String getOutpatientNo() {
+        java.lang.Object ref = outpatientNo_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          outpatientNo_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       *就诊号
+       * </pre>
+       *
+       * <code>string outpatient_no = 5;</code>
+       * @return The bytes for outpatientNo.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getOutpatientNoBytes() {
+        java.lang.Object ref = outpatientNo_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          outpatientNo_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
       }
 
       public static final int CHECK_ID_FIELD_NUMBER = 6;
@@ -6471,8 +6514,8 @@ public final class SurveyClass {
         if (surveyId_ != 0L) {
           output.writeInt64(4, surveyId_);
         }
-        if (medicalRecordId_ != 0L) {
-          output.writeInt64(5, medicalRecordId_);
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 5, outpatientNo_);
         }
         if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
           com.google.protobuf.GeneratedMessageV3.writeString(output, 6, checkId_);
@@ -6499,9 +6542,8 @@ public final class SurveyClass {
           size += com.google.protobuf.CodedOutputStream
             .computeInt64Size(4, surveyId_);
         }
-        if (medicalRecordId_ != 0L) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeInt64Size(5, medicalRecordId_);
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, outpatientNo_);
         }
         if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
           size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, checkId_);
@@ -6529,8 +6571,8 @@ public final class SurveyClass {
             .equals(other.getPatientId())) return false;
         if (getSurveyId()
             != other.getSurveyId()) return false;
-        if (getMedicalRecordId()
-            != other.getMedicalRecordId()) return false;
+        if (!getOutpatientNo()
+            .equals(other.getOutpatientNo())) return false;
         if (!getCheckId()
             .equals(other.getCheckId())) return false;
         if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -6553,9 +6595,8 @@ public final class SurveyClass {
         hash = (37 * hash) + SURVEY_ID_FIELD_NUMBER;
         hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
             getSurveyId());
-        hash = (37 * hash) + MEDICAL_RECORD_ID_FIELD_NUMBER;
-        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-            getMedicalRecordId());
+        hash = (37 * hash) + OUTPATIENT_NO_FIELD_NUMBER;
+        hash = (53 * hash) + getOutpatientNo().hashCode();
         hash = (37 * hash) + CHECK_ID_FIELD_NUMBER;
         hash = (53 * hash) + getCheckId().hashCode();
         hash = (29 * hash) + getUnknownFields().hashCode();
@@ -6693,7 +6734,7 @@ public final class SurveyClass {
           surveyCode_ = "";
           patientId_ = "";
           surveyId_ = 0L;
-          medicalRecordId_ = 0L;
+          outpatientNo_ = "";
           checkId_ = "";
           return this;
         }
@@ -6741,7 +6782,7 @@ public final class SurveyClass {
             result.surveyId_ = surveyId_;
           }
           if (((from_bitField0_ & 0x00000010) != 0)) {
-            result.medicalRecordId_ = medicalRecordId_;
+            result.outpatientNo_ = outpatientNo_;
           }
           if (((from_bitField0_ & 0x00000020) != 0)) {
             result.checkId_ = checkId_;
@@ -6810,8 +6851,10 @@ public final class SurveyClass {
           if (other.getSurveyId() != 0L) {
             setSurveyId(other.getSurveyId());
           }
-          if (other.getMedicalRecordId() != 0L) {
-            setMedicalRecordId(other.getMedicalRecordId());
+          if (!other.getOutpatientNo().isEmpty()) {
+            outpatientNo_ = other.outpatientNo_;
+            bitField0_ |= 0x00000010;
+            onChanged();
           }
           if (!other.getCheckId().isEmpty()) {
             checkId_ = other.checkId_;
@@ -6864,11 +6907,11 @@ public final class SurveyClass {
                   bitField0_ |= 0x00000008;
                   break;
                 } // case 32
-                case 40: {
-                  medicalRecordId_ = input.readInt64();
+                case 42: {
+                  outpatientNo_ = input.readStringRequireUtf8();
                   bitField0_ |= 0x00000010;
                   break;
-                } // case 40
+                } // case 42
                 case 50: {
                   checkId_ = input.readStringRequireUtf8();
                   bitField0_ |= 0x00000020;
@@ -7211,46 +7254,94 @@ public final class SurveyClass {
           return this;
         }
 
-        private long medicalRecordId_ ;
+        private java.lang.Object outpatientNo_ = "";
         /**
          * <pre>
-         *病例表id
+         *就诊号
          * </pre>
          *
-         * <code>int64 medical_record_id = 5;</code>
-         * @return The medicalRecordId.
+         * <code>string outpatient_no = 5;</code>
+         * @return The outpatientNo.
          */
-        @java.lang.Override
-        public long getMedicalRecordId() {
-          return medicalRecordId_;
+        public java.lang.String getOutpatientNo() {
+          java.lang.Object ref = outpatientNo_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            outpatientNo_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
         }
         /**
          * <pre>
-         *病例表id
+         *就诊号
          * </pre>
          *
-         * <code>int64 medical_record_id = 5;</code>
-         * @param value The medicalRecordId to set.
+         * <code>string outpatient_no = 5;</code>
+         * @return The bytes for outpatientNo.
+         */
+        public com.google.protobuf.ByteString
+            getOutpatientNoBytes() {
+          java.lang.Object ref = outpatientNo_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            outpatientNo_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         *就诊号
+         * </pre>
+         *
+         * <code>string outpatient_no = 5;</code>
+         * @param value The outpatientNo to set.
          * @return This builder for chaining.
          */
-        public Builder setMedicalRecordId(long value) {
-
-          medicalRecordId_ = value;
+        public Builder setOutpatientNo(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          outpatientNo_ = value;
           bitField0_ |= 0x00000010;
           onChanged();
           return this;
         }
         /**
          * <pre>
-         *病例表id
+         *就诊号
          * </pre>
          *
-         * <code>int64 medical_record_id = 5;</code>
+         * <code>string outpatient_no = 5;</code>
          * @return This builder for chaining.
          */
-        public Builder clearMedicalRecordId() {
+        public Builder clearOutpatientNo() {
+          outpatientNo_ = getDefaultInstance().getOutpatientNo();
           bitField0_ = (bitField0_ & ~0x00000010);
-          medicalRecordId_ = 0L;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *就诊号
+         * </pre>
+         *
+         * <code>string outpatient_no = 5;</code>
+         * @param value The bytes for outpatientNo to set.
+         * @return This builder for chaining.
+         */
+        public Builder setOutpatientNoBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          outpatientNo_ = value;
+          bitField0_ |= 0x00000010;
           onChanged();
           return this;
         }
@@ -9331,26 +9422,26 @@ public final class SurveyClass {
       "d_id\030\010 \001(\003\022\025\n\rtripartite_id\030\t \001(\t\022\023\n\013cre" +
       "ate_date\030\n \001(\t\022\020\n\010check_id\030\013 \001(\t\"=\n\021Surv" +
       "eyAllResponse\022(\n\005items\030\001 \003(\0132\031.apollo.su" +
-      "rvey.SurveyInfo\"\363\001\n\033SurveyQuestionCreate" +
+      "rvey.SurveyInfo\"\357\001\n\033SurveyQuestionCreate" +
       "Request\022D\n\005items\030\001 \003(\01325.apollo.survey.S" +
-      "urveyQuestionCreateRequest.AnswerData\032\215\001" +
+      "urveyQuestionCreateRequest.AnswerData\032\211\001" +
       "\n\nAnswerData\022\026\n\016answer_content\030\001 \001(\t\022\023\n\013" +
       "survey_code\030\002 \001(\t\022\022\n\npatient_id\030\003 \001(\t\022\021\n" +
-      "\tsurvey_id\030\004 \001(\003\022\031\n\021medical_record_id\030\005 " +
-      "\001(\003\022\020\n\010check_id\030\006 \001(\t\"e\n\021AnswerInfoReque" +
-      "st\022\023\n\013survey_code\030\001 \001(\t\022\022\n\npatient_id\030\002 " +
-      "\001(\t\022\025\n\rtripartite_id\030\003 \001(\t\022\020\n\010check_id\030\004" +
-      " \001(\t2\327\002\n\rSurveyService\022^\n\tSurveyAll\022\026.go" +
-      "ogle.protobuf.Empty\032 .apollo.survey.Surv" +
-      "eyAllResponse\"\027\202\323\344\223\002\021\022\017/v1/survey_list\022z" +
-      "\n\024SurveyQuestionCreate\022*.apollo.survey.S" +
-      "urveyQuestionCreateRequest\032\026.google.prot" +
-      "obuf.Empty\"\036\202\323\344\223\002\030\"\023/v1/survey_question:" +
-      "\001*\022j\n\nAnswerInfo\022 .apollo.survey.AnswerI" +
-      "nfoRequest\032!.apollo.survey.AnswerInfoRes" +
-      "ponse\"\027\202\323\344\223\002\021\022\017/v1/answer_infoBM\n\rapollo" +
-      ".surveyB\013SurveyClassZ/gitlab.yzygs.com/p" +
-      "hysician/idl/go/apollo/surveyb\006proto3"
+      "\tsurvey_id\030\004 \001(\003\022\025\n\routpatient_no\030\005 \001(\t\022" +
+      "\020\n\010check_id\030\006 \001(\t\"e\n\021AnswerInfoRequest\022\023" +
+      "\n\013survey_code\030\001 \001(\t\022\022\n\npatient_id\030\002 \001(\t\022" +
+      "\025\n\rtripartite_id\030\003 \001(\t\022\020\n\010check_id\030\004 \001(\t" +
+      "2\327\002\n\rSurveyService\022^\n\tSurveyAll\022\026.google" +
+      ".protobuf.Empty\032 .apollo.survey.SurveyAl" +
+      "lResponse\"\027\202\323\344\223\002\021\022\017/v1/survey_list\022z\n\024Su" +
+      "rveyQuestionCreate\022*.apollo.survey.Surve" +
+      "yQuestionCreateRequest\032\026.google.protobuf" +
+      ".Empty\"\036\202\323\344\223\002\030\"\023/v1/survey_question:\001*\022j" +
+      "\n\nAnswerInfo\022 .apollo.survey.AnswerInfoR" +
+      "equest\032!.apollo.survey.AnswerInfoRespons" +
+      "e\"\027\202\323\344\223\002\021\022\017/v1/answer_infoBM\n\rapollo.sur" +
+      "veyB\013SurveyClassZ/gitlab.yzygs.com/physi" +
+      "cian/idl/go/apollo/surveyb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -9394,7 +9485,7 @@ public final class SurveyClass {
     internal_static_apollo_survey_SurveyQuestionCreateRequest_AnswerData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_survey_SurveyQuestionCreateRequest_AnswerData_descriptor,
-        new java.lang.String[] { "AnswerContent", "SurveyCode", "PatientId", "SurveyId", "MedicalRecordId", "CheckId", });
+        new java.lang.String[] { "AnswerContent", "SurveyCode", "PatientId", "SurveyId", "OutpatientNo", "CheckId", });
     internal_static_apollo_survey_AnswerInfoRequest_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_survey_AnswerInfoRequest_fieldAccessorTable = new

@@ -802,7 +802,7 @@ func (m *SurveyQuestionCreateRequest_AnswerData) validate(all bool) error {
 
 	// no validation rules for SurveyId
 
-	// no validation rules for MedicalRecordId
+	// no validation rules for OutpatientNo
 
 	// no validation rules for CheckId
 

@@ -148,10 +148,9 @@
           "format": "int64",
           "title": "问卷主表ID"
         },
-        "medical_record_id": {
+        "outpatient_no": {
           "type": "string",
-          "format": "int64",
-          "title": "病例表id"
+          "title": "就诊号"
         },
         "check_id": {
           "type": "string",
