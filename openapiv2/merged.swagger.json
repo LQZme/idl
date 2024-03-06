@@ -9465,6 +9465,37 @@
 		}
 	},
 	"definitions": {
+		"SurveyQuestionCreateRequestAnswerData": {
+			"properties": {
+				"answer_content": {
+					"title": "答案序列化",
+					"type": "string"
+				},
+				"check_id": {
+					"title": "检查编号",
+					"type": "string"
+				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病例表id",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者ID",
+					"type": "string"
+				},
+				"survey_code": {
+					"title": "问卷唯一标识",
+					"type": "string"
+				},
+				"survey_id": {
+					"format": "int64",
+					"title": "问卷主表ID",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"SystemDictResponseNested": {
 			"properties": {
 				"dict_items": {
@@ -26143,10 +26174,6 @@
 				"update_date": {
 					"title": "更新时间",
 					"type": "string"
-				},
-				"uuid": {
-					"title": "提交唯一标识",
-					"type": "string"
 				}
 			},
 			"title": "调查问卷主表",
@@ -26154,31 +26181,12 @@
 		},
 		"surveySurveyQuestionCreateRequest": {
 			"properties": {
-				"answer_content": {
-					"title": "答案序列化",
-					"type": "string"
-				},
-				"medical_record_id": {
-					"format": "int64",
-					"title": "病例表id",
-					"type": "string"
-				},
-				"patient_id": {
-					"title": "患者ID",
-					"type": "string"
-				},
-				"survey_code": {
-					"title": "问卷唯一标识",
-					"type": "string"
-				},
-				"survey_id": {
-					"format": "int64",
-					"title": "问卷主表ID",
-					"type": "string"
-				},
-				"uuid": {
-					"title": "唯一id",
-					"type": "string"
+				"items": {
+					"items": {
+						"$ref": "#/definitions/SurveyQuestionCreateRequestAnswerData",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"

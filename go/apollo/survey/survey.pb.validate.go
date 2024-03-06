@@ -191,8 +191,6 @@ func (m *SurveyInfo) validate(all bool) error {
 
 	// no validation rules for CreatorId
 
-	// no validation rules for Uuid
-
 	// no validation rules for CheckId
 
 	if len(errors) > 0 {
@@ -547,17 +545,39 @@ func (m *SurveyQuestionCreateRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for AnswerContent
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
 
-	// no validation rules for SurveyCode
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, SurveyQuestionCreateRequestValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, SurveyQuestionCreateRequestValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return SurveyQuestionCreateRequestValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
 
-	// no validation rules for PatientId
-
-	// no validation rules for SurveyId
-
-	// no validation rules for MedicalRecordId
-
-	// no validation rules for Uuid
+	}
 
 	if len(errors) > 0 {
 		return SurveyQuestionCreateRequestMultiError(errors)
@@ -749,3 +769,121 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = AnswerInfoRequestValidationError{}
+
+// Validate checks the field values on SurveyQuestionCreateRequest_AnswerData
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the first error encountered is returned, or nil if
+// there are no violations.
+func (m *SurveyQuestionCreateRequest_AnswerData) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on
+// SurveyQuestionCreateRequest_AnswerData with the rules defined in the proto
+// definition for this message. If any rules are violated, the result is a
+// list of violation errors wrapped in
+// SurveyQuestionCreateRequest_AnswerDataMultiError, or nil if none found.
+func (m *SurveyQuestionCreateRequest_AnswerData) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SurveyQuestionCreateRequest_AnswerData) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for AnswerContent
+
+	// no validation rules for SurveyCode
+
+	// no validation rules for PatientId
+
+	// no validation rules for SurveyId
+
+	// no validation rules for MedicalRecordId
+
+	// no validation rules for CheckId
+
+	if len(errors) > 0 {
+		return SurveyQuestionCreateRequest_AnswerDataMultiError(errors)
+	}
+
+	return nil
+}
+
+// SurveyQuestionCreateRequest_AnswerDataMultiError is an error wrapping
+// multiple validation errors returned by
+// SurveyQuestionCreateRequest_AnswerData.ValidateAll() if the designated
+// constraints aren't met.
+type SurveyQuestionCreateRequest_AnswerDataMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SurveyQuestionCreateRequest_AnswerDataMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SurveyQuestionCreateRequest_AnswerDataMultiError) AllErrors() []error { return m }
+
+// SurveyQuestionCreateRequest_AnswerDataValidationError is the validation
+// error returned by SurveyQuestionCreateRequest_AnswerData.Validate if the
+// designated constraints aren't met.
+type SurveyQuestionCreateRequest_AnswerDataValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SurveyQuestionCreateRequest_AnswerDataValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SurveyQuestionCreateRequest_AnswerDataValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SurveyQuestionCreateRequest_AnswerDataValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SurveyQuestionCreateRequest_AnswerDataValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SurveyQuestionCreateRequest_AnswerDataValidationError) ErrorName() string {
+	return "SurveyQuestionCreateRequest_AnswerDataValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SurveyQuestionCreateRequest_AnswerDataValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSurveyQuestionCreateRequest_AnswerData.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SurveyQuestionCreateRequest_AnswerDataValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SurveyQuestionCreateRequest_AnswerDataValidationError{}
