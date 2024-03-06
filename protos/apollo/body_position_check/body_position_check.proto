@@ -32,7 +32,7 @@ message BodyPositionCheck {
   string  hint = 4;   //提示语
   string  video_url = 5;   //视频地址
   string  img_url = 6;   //图片地址
-  string  audio_url = 11;   //图片地址
+  string  audio_url = 11;   //音频地址
   string  remark = 7;   //描述
   int64 CheckStep = 8; //检查步骤 1检前 2检中 3检后
   string  operator = 9; //更新人
@@ -67,7 +67,7 @@ message BodyPositionCheckItem {
   string  hint = 4;   //提示语
   string  video_url = 5;   //视频地址
   string  img_url = 6;   //图片地址
-  string  audio_url = 13;   //图片地址
+  string  audio_url = 13;   //音频地址
   string  remark = 7;   //描述
   string  operator = 8; //更新人
   string  operation_time = 9; //更新时间
