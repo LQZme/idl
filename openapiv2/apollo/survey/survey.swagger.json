@@ -220,9 +220,8 @@
           "type": "string",
           "title": "答案关联检查id"
         },
-        "check_number": {
+        "check_id": {
           "type": "string",
-          "format": "int64",
           "title": "检查编号"
         }
       }

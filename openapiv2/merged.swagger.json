@@ -26090,8 +26090,7 @@
 					"title": "答案序列化",
 					"type": "string"
 				},
-				"check_number": {
-					"format": "int64",
+				"check_id": {
 					"title": "检查编号",
 					"type": "string"
 				},

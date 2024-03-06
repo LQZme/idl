@@ -71,7 +71,7 @@ func (m *AnswerInfoResponse) validate(all bool) error {
 
 	// no validation rules for TripartiteId
 
-	// no validation rules for CheckNumber
+	// no validation rules for CheckId
 
 	if len(errors) > 0 {
 		return AnswerInfoResponseMultiError(errors)
@@ -301,8 +301,6 @@ func (m *AnswerInfo) validate(all bool) error {
 	// no validation rules for SurveyCode
 
 	// no validation rules for AnswerContent
-
-	// no validation rules for CheckNumber
 
 	// no validation rules for MedicalRecordId
 
