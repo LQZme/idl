@@ -308,6 +308,8 @@ func (m *AnswerInfo) validate(all bool) error {
 
 	// no validation rules for CreateDate
 
+	// no validation rules for CheckId
+
 	if len(errors) > 0 {
 		return AnswerInfoMultiError(errors)
 	}
