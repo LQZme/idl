@@ -55,6 +55,14 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "check_number",
+            "description": "检查编号",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
           }
         ],
         "tags": [
@@ -181,6 +189,11 @@
         "tripartite_id": {
           "type": "string",
           "title": "答案关联检查id"
+        },
+        "check_number": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查编号"
         }
       }
     },
@@ -259,6 +272,11 @@
           "type": "string",
           "format": "int64",
           "title": "病例表id"
+        },
+        "check_number": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查编号"
         }
       }
     }

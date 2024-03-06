@@ -71,6 +71,8 @@ func (m *AnswerInfoResponse) validate(all bool) error {
 
 	// no validation rules for TripartiteId
 
+	// no validation rules for CheckNumber
+
 	if len(errors) > 0 {
 		return AnswerInfoResponseMultiError(errors)
 	}
@@ -297,6 +299,8 @@ func (m *AnswerInfo) validate(all bool) error {
 	// no validation rules for SurveyCode
 
 	// no validation rules for AnswerContent
+
+	// no validation rules for CheckNumber
 
 	// no validation rules for MedicalRecordId
 
@@ -549,6 +553,8 @@ func (m *SurveyQuestionCreateRequest) validate(all bool) error {
 
 	// no validation rules for MedicalRecordId
 
+	// no validation rules for CheckNumber
+
 	if len(errors) > 0 {
 		return SurveyQuestionCreateRequestMultiError(errors)
 	}
@@ -657,6 +663,8 @@ func (m *AnswerInfoRequest) validate(all bool) error {
 	// no validation rules for PatientId
 
 	// no validation rules for TripartiteId
+
+	// no validation rules for CheckNumber
 
 	if len(errors) > 0 {
 		return AnswerInfoRequestMultiError(errors)
