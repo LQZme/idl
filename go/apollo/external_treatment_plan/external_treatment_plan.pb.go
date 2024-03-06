@@ -347,6 +347,53 @@ func (x *ChangeStatusRequest) GetStatus() int64 {
 	return 0
 }
 
+type BatchChangeStatusRequest struct {
+	state         protoimpl.MessageState
+	sizeCache     protoimpl.SizeCache
+	unknownFields protoimpl.UnknownFields
+
+	Id []int64 `protobuf:"varint,1,rep,packed,name=id,proto3" json:"id,omitempty"`
+}
+
+func (x *BatchChangeStatusRequest) Reset() {
+	*x = BatchChangeStatusRequest{}
+	if protoimpl.UnsafeEnabled {
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[4]
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		ms.StoreMessageInfo(mi)
+	}
+}
+
+func (x *BatchChangeStatusRequest) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*BatchChangeStatusRequest) ProtoMessage() {}
+
+func (x *BatchChangeStatusRequest) ProtoReflect() protoreflect.Message {
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[4]
+	if protoimpl.UnsafeEnabled && x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use BatchChangeStatusRequest.ProtoReflect.Descriptor instead.
+func (*BatchChangeStatusRequest) Descriptor() ([]byte, []int) {
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{4}
+}
+
+func (x *BatchChangeStatusRequest) GetId() []int64 {
+	if x != nil {
+		return x.Id
+	}
+	return nil
+}
+
 type ChangePlanStatusRequest struct {
 	state         protoimpl.MessageState
 	sizeCache     protoimpl.SizeCache
@@ -359,7 +406,7 @@ type ChangePlanStatusRequest struct {
 func (x *ChangePlanStatusRequest) Reset() {
 	*x = ChangePlanStatusRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[4]
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[5]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -372,7 +419,7 @@ func (x *ChangePlanStatusRequest) String() string {
 func (*ChangePlanStatusRequest) ProtoMessage() {}
 
 func (x *ChangePlanStatusRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[4]
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[5]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -385,7 +432,7 @@ func (x *ChangePlanStatusRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ChangePlanStatusRequest.ProtoReflect.Descriptor instead.
 func (*ChangePlanStatusRequest) Descriptor() ([]byte, []int) {
-	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{4}
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{5}
 }
 
 func (x *ChangePlanStatusRequest) GetCode() string {
@@ -400,6 +447,53 @@ func (x *ChangePlanStatusRequest) GetStatus() int64 {
 		return x.Status
 	}
 	return 0
+}
+
+type BatchChangePlanStatusRequest struct {
+	state         protoimpl.MessageState
+	sizeCache     protoimpl.SizeCache
+	unknownFields protoimpl.UnknownFields
+
+	Code []string `protobuf:"bytes,1,rep,name=code,proto3" json:"code,omitempty"` // 方案编码
+}
+
+func (x *BatchChangePlanStatusRequest) Reset() {
+	*x = BatchChangePlanStatusRequest{}
+	if protoimpl.UnsafeEnabled {
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[6]
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		ms.StoreMessageInfo(mi)
+	}
+}
+
+func (x *BatchChangePlanStatusRequest) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*BatchChangePlanStatusRequest) ProtoMessage() {}
+
+func (x *BatchChangePlanStatusRequest) ProtoReflect() protoreflect.Message {
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[6]
+	if protoimpl.UnsafeEnabled && x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use BatchChangePlanStatusRequest.ProtoReflect.Descriptor instead.
+func (*BatchChangePlanStatusRequest) Descriptor() ([]byte, []int) {
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{6}
+}
+
+func (x *BatchChangePlanStatusRequest) GetCode() []string {
+	if x != nil {
+		return x.Code
+	}
+	return nil
 }
 
 type ListPlanAllocationRequest struct {
@@ -424,7 +518,7 @@ type ListPlanAllocationRequest struct {
 func (x *ListPlanAllocationRequest) Reset() {
 	*x = ListPlanAllocationRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[5]
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[7]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -437,7 +531,7 @@ func (x *ListPlanAllocationRequest) String() string {
 func (*ListPlanAllocationRequest) ProtoMessage() {}
 
 func (x *ListPlanAllocationRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[5]
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[7]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -450,7 +544,7 @@ func (x *ListPlanAllocationRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListPlanAllocationRequest.ProtoReflect.Descriptor instead.
 func (*ListPlanAllocationRequest) Descriptor() ([]byte, []int) {
-	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{5}
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{7}
 }
 
 func (x *ListPlanAllocationRequest) GetPage() int64 {
@@ -549,7 +643,7 @@ type ListPlanAllocationResponse struct {
 func (x *ListPlanAllocationResponse) Reset() {
 	*x = ListPlanAllocationResponse{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[6]
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[8]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -562,7 +656,7 @@ func (x *ListPlanAllocationResponse) String() string {
 func (*ListPlanAllocationResponse) ProtoMessage() {}
 
 func (x *ListPlanAllocationResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[6]
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[8]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -575,7 +669,7 @@ func (x *ListPlanAllocationResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListPlanAllocationResponse.ProtoReflect.Descriptor instead.
 func (*ListPlanAllocationResponse) Descriptor() ([]byte, []int) {
-	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{6}
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{8}
 }
 
 func (x *ListPlanAllocationResponse) GetTotal() int64 {
@@ -610,7 +704,7 @@ type ListPlanRequest struct {
 func (x *ListPlanRequest) Reset() {
 	*x = ListPlanRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[7]
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[9]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -623,7 +717,7 @@ func (x *ListPlanRequest) String() string {
 func (*ListPlanRequest) ProtoMessage() {}
 
 func (x *ListPlanRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[7]
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[9]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -636,7 +730,7 @@ func (x *ListPlanRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListPlanRequest.ProtoReflect.Descriptor instead.
 func (*ListPlanRequest) Descriptor() ([]byte, []int) {
-	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{7}
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{9}
 }
 
 func (x *ListPlanRequest) GetPage() int64 {
@@ -707,7 +801,7 @@ type ListPlanResponse struct {
 func (x *ListPlanResponse) Reset() {
 	*x = ListPlanResponse{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[8]
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[10]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -720,7 +814,7 @@ func (x *ListPlanResponse) String() string {
 func (*ListPlanResponse) ProtoMessage() {}
 
 func (x *ListPlanResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[8]
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[10]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -733,7 +827,7 @@ func (x *ListPlanResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListPlanResponse.ProtoReflect.Descriptor instead.
 func (*ListPlanResponse) Descriptor() ([]byte, []int) {
-	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{8}
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{10}
 }
 
 func (x *ListPlanResponse) GetTotal() int64 {
@@ -793,7 +887,7 @@ type ExternalTreatmentPlan struct {
 func (x *ExternalTreatmentPlan) Reset() {
 	*x = ExternalTreatmentPlan{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[9]
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[11]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -806,7 +900,7 @@ func (x *ExternalTreatmentPlan) String() string {
 func (*ExternalTreatmentPlan) ProtoMessage() {}
 
 func (x *ExternalTreatmentPlan) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[9]
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[11]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -819,7 +913,7 @@ func (x *ExternalTreatmentPlan) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ExternalTreatmentPlan.ProtoReflect.Descriptor instead.
 func (*ExternalTreatmentPlan) Descriptor() ([]byte, []int) {
-	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{9}
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{11}
 }
 
 func (x *ExternalTreatmentPlan) GetCode() string {
@@ -1067,7 +1161,7 @@ type ServiceInfo struct {
 func (x *ServiceInfo) Reset() {
 	*x = ServiceInfo{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[10]
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[12]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1080,7 +1174,7 @@ func (x *ServiceInfo) String() string {
 func (*ServiceInfo) ProtoMessage() {}
 
 func (x *ServiceInfo) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[10]
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[12]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1093,7 +1187,7 @@ func (x *ServiceInfo) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ServiceInfo.ProtoReflect.Descriptor instead.
 func (*ServiceInfo) Descriptor() ([]byte, []int) {
-	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{10}
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{12}
 }
 
 func (x *ServiceInfo) GetName() string {
@@ -1142,7 +1236,7 @@ type MassageStep struct {
 func (x *MassageStep) Reset() {
 	*x = MassageStep{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[11]
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[13]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1155,7 +1249,7 @@ func (x *MassageStep) String() string {
 func (*MassageStep) ProtoMessage() {}
 
 func (x *MassageStep) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[11]
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[13]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1168,7 +1262,7 @@ func (x *MassageStep) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use MassageStep.ProtoReflect.Descriptor instead.
 func (*MassageStep) Descriptor() ([]byte, []int) {
-	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{11}
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{13}
 }
 
 func (x *MassageStep) GetContent() string {
@@ -1243,7 +1337,7 @@ type PotStep struct {
 func (x *PotStep) Reset() {
 	*x = PotStep{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[12]
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[14]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1256,7 +1350,7 @@ func (x *PotStep) String() string {
 func (*PotStep) ProtoMessage() {}
 
 func (x *PotStep) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[12]
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[14]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1269,7 +1363,7 @@ func (x *PotStep) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PotStep.ProtoReflect.Descriptor instead.
 func (*PotStep) Descriptor() ([]byte, []int) {
-	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{12}
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{14}
 }
 
 func (x *PotStep) GetContent() string {
@@ -1330,7 +1424,7 @@ type MoxibustionStep struct {
 func (x *MoxibustionStep) Reset() {
 	*x = MoxibustionStep{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[13]
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[15]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1343,7 +1437,7 @@ func (x *MoxibustionStep) String() string {
 func (*MoxibustionStep) ProtoMessage() {}
 
 func (x *MoxibustionStep) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[13]
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[15]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1356,7 +1450,7 @@ func (x *MoxibustionStep) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use MoxibustionStep.ProtoReflect.Descriptor instead.
 func (*MoxibustionStep) Descriptor() ([]byte, []int) {
-	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{13}
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{15}
 }
 
 func (x *MoxibustionStep) GetContent() string {
@@ -1408,7 +1502,7 @@ type PhysicalStep struct {
 func (x *PhysicalStep) Reset() {
 	*x = PhysicalStep{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[14]
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[16]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1421,7 +1515,7 @@ func (x *PhysicalStep) String() string {
 func (*PhysicalStep) ProtoMessage() {}
 
 func (x *PhysicalStep) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[14]
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[16]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1434,7 +1528,7 @@ func (x *PhysicalStep) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PhysicalStep.ProtoReflect.Descriptor instead.
 func (*PhysicalStep) Descriptor() ([]byte, []int) {
-	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{14}
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{16}
 }
 
 func (x *PhysicalStep) GetName() string {
@@ -1476,7 +1570,7 @@ type PatStep struct {
 func (x *PatStep) Reset() {
 	*x = PatStep{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[15]
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[17]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1489,7 +1583,7 @@ func (x *PatStep) String() string {
 func (*PatStep) ProtoMessage() {}
 
 func (x *PatStep) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[15]
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[17]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1502,7 +1596,7 @@ func (x *PatStep) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PatStep.ProtoReflect.Descriptor instead.
 func (*PatStep) Descriptor() ([]byte, []int) {
-	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{15}
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{17}
 }
 
 func (x *PatStep) GetContent() string {
@@ -1579,7 +1673,7 @@ type FiveSStep struct {
 func (x *FiveSStep) Reset() {
 	*x = FiveSStep{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[16]
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[18]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1592,7 +1686,7 @@ func (x *FiveSStep) String() string {
 func (*FiveSStep) ProtoMessage() {}
 
 func (x *FiveSStep) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[16]
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[18]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1605,7 +1699,7 @@ func (x *FiveSStep) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use FiveSStep.ProtoReflect.Descriptor instead.
 func (*FiveSStep) Descriptor() ([]byte, []int) {
-	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{16}
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{18}
 }
 
 func (x *FiveSStep) GetContent() string {
@@ -1668,7 +1762,7 @@ type DeletePlanRequest struct {
 func (x *DeletePlanRequest) Reset() {
 	*x = DeletePlanRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[17]
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[19]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1681,7 +1775,7 @@ func (x *DeletePlanRequest) String() string {
 func (*DeletePlanRequest) ProtoMessage() {}
 
 func (x *DeletePlanRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[17]
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[19]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1694,7 +1788,7 @@ func (x *DeletePlanRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeletePlanRequest.ProtoReflect.Descriptor instead.
 func (*DeletePlanRequest) Descriptor() ([]byte, []int) {
-	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{17}
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{19}
 }
 
 func (x *DeletePlanRequest) GetId() int64 {
@@ -1725,7 +1819,7 @@ type ExternalTreatExecPlan struct {
 func (x *ExternalTreatExecPlan) Reset() {
 	*x = ExternalTreatExecPlan{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[18]
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[20]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1738,7 +1832,7 @@ func (x *ExternalTreatExecPlan) String() string {
 func (*ExternalTreatExecPlan) ProtoMessage() {}
 
 func (x *ExternalTreatExecPlan) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[18]
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[20]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1751,7 +1845,7 @@ func (x *ExternalTreatExecPlan) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ExternalTreatExecPlan.ProtoReflect.Descriptor instead.
 func (*ExternalTreatExecPlan) Descriptor() ([]byte, []int) {
-	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{18}
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{20}
 }
 
 func (x *ExternalTreatExecPlan) GetId() int64 {
@@ -1842,7 +1936,7 @@ type GetPlanByCodeRequest struct {
 func (x *GetPlanByCodeRequest) Reset() {
 	*x = GetPlanByCodeRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[19]
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[21]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1855,7 +1949,7 @@ func (x *GetPlanByCodeRequest) String() string {
 func (*GetPlanByCodeRequest) ProtoMessage() {}
 
 func (x *GetPlanByCodeRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[19]
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[21]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1868,7 +1962,7 @@ func (x *GetPlanByCodeRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetPlanByCodeRequest.ProtoReflect.Descriptor instead.
 func (*GetPlanByCodeRequest) Descriptor() ([]byte, []int) {
-	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{19}
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{21}
 }
 
 func (x *GetPlanByCodeRequest) GetPlanCode() string {
@@ -1890,7 +1984,7 @@ type MechanismInfo struct {
 func (x *MechanismInfo) Reset() {
 	*x = MechanismInfo{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[20]
+		mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[22]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -1903,7 +1997,7 @@ func (x *MechanismInfo) String() string {
 func (*MechanismInfo) ProtoMessage() {}
 
 func (x *MechanismInfo) ProtoReflect() protoreflect.Message {
-	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[20]
+	mi := &file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[22]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1916,7 +2010,7 @@ func (x *MechanismInfo) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use MechanismInfo.ProtoReflect.Descriptor instead.
 func (*MechanismInfo) Descriptor() ([]byte, []int) {
-	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{20}
+	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZIP(), []int{22}
 }
 
 func (x *MechanismInfo) GetMechanismCode() string {
@@ -1992,12 +2086,18 @@ var file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDesc = 
 	0x0a, 0x13, 0x43, 0x68, 0x61, 0x6e, 0x67, 0x65, 0x53, 0x74, 0x61, 0x74, 0x75, 0x73, 0x52, 0x65,
 	0x71, 0x75, 0x65, 0x73, 0x74, 0x12, 0x0e, 0x0a, 0x02, 0x69, 0x64, 0x18, 0x01, 0x20, 0x01, 0x28,
 	0x03, 0x52, 0x02, 0x69, 0x64, 0x12, 0x16, 0x0a, 0x06, 0x73, 0x74, 0x61, 0x74, 0x75, 0x73, 0x18,
-	0x02, 0x20, 0x01, 0x28, 0x03, 0x52, 0x06, 0x73, 0x74, 0x61, 0x74, 0x75, 0x73, 0x22, 0x45, 0x0a,
-	0x17, 0x43, 0x68, 0x61, 0x6e, 0x67, 0x65, 0x50, 0x6c, 0x61, 0x6e, 0x53, 0x74, 0x61, 0x74, 0x75,
-	0x73, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x12, 0x12, 0x0a, 0x04, 0x63, 0x6f, 0x64, 0x65,
-	0x18, 0x01, 0x20, 0x01, 0x28, 0x09, 0x52, 0x04, 0x63, 0x6f, 0x64, 0x65, 0x12, 0x16, 0x0a, 0x06,
-	0x73, 0x74, 0x61, 0x74, 0x75, 0x73, 0x18, 0x02, 0x20, 0x01, 0x28, 0x03, 0x52, 0x06, 0x73, 0x74,
-	0x61, 0x74, 0x75, 0x73, 0x22, 0xee, 0x02, 0x0a, 0x19, 0x4c, 0x69, 0x73, 0x74, 0x50, 0x6c, 0x61,
+	0x02, 0x20, 0x01, 0x28, 0x03, 0x52, 0x06, 0x73, 0x74, 0x61, 0x74, 0x75, 0x73, 0x22, 0x2a, 0x0a,
+	0x18, 0x42, 0x61, 0x74, 0x63, 0x68, 0x43, 0x68, 0x61, 0x6e, 0x67, 0x65, 0x53, 0x74, 0x61, 0x74,
+	0x75, 0x73, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x12, 0x0e, 0x0a, 0x02, 0x69, 0x64, 0x18,
+	0x01, 0x20, 0x03, 0x28, 0x03, 0x52, 0x02, 0x69, 0x64, 0x22, 0x45, 0x0a, 0x17, 0x43, 0x68, 0x61,
+	0x6e, 0x67, 0x65, 0x50, 0x6c, 0x61, 0x6e, 0x53, 0x74, 0x61, 0x74, 0x75, 0x73, 0x52, 0x65, 0x71,
+	0x75, 0x65, 0x73, 0x74, 0x12, 0x12, 0x0a, 0x04, 0x63, 0x6f, 0x64, 0x65, 0x18, 0x01, 0x20, 0x01,
+	0x28, 0x09, 0x52, 0x04, 0x63, 0x6f, 0x64, 0x65, 0x12, 0x16, 0x0a, 0x06, 0x73, 0x74, 0x61, 0x74,
+	0x75, 0x73, 0x18, 0x02, 0x20, 0x01, 0x28, 0x03, 0x52, 0x06, 0x73, 0x74, 0x61, 0x74, 0x75, 0x73,
+	0x22, 0x32, 0x0a, 0x1c, 0x42, 0x61, 0x74, 0x63, 0x68, 0x43, 0x68, 0x61, 0x6e, 0x67, 0x65, 0x50,
+	0x6c, 0x61, 0x6e, 0x53, 0x74, 0x61, 0x74, 0x75, 0x73, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74,
+	0x12, 0x12, 0x0a, 0x04, 0x63, 0x6f, 0x64, 0x65, 0x18, 0x01, 0x20, 0x03, 0x28, 0x09, 0x52, 0x04,
+	0x63, 0x6f, 0x64, 0x65, 0x22, 0xee, 0x02, 0x0a, 0x19, 0x4c, 0x69, 0x73, 0x74, 0x50, 0x6c, 0x61,
 	0x6e, 0x41, 0x6c, 0x6c, 0x6f, 0x63, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x52, 0x65, 0x71, 0x75, 0x65,
 	0x73, 0x74, 0x12, 0x12, 0x0a, 0x04, 0x70, 0x61, 0x67, 0x65, 0x18, 0x01, 0x20, 0x01, 0x28, 0x03,
 	0x52, 0x04, 0x70, 0x61, 0x67, 0x65, 0x12, 0x1b, 0x0a, 0x09, 0x70, 0x61, 0x67, 0x65, 0x5f, 0x73,
@@ -2262,7 +2362,7 @@ var file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDesc = 
 	0x28, 0x09, 0x52, 0x0d, 0x6d, 0x65, 0x63, 0x68, 0x61, 0x6e, 0x69, 0x73, 0x6d, 0x43, 0x6f, 0x64,
 	0x65, 0x12, 0x25, 0x0a, 0x0e, 0x6d, 0x65, 0x63, 0x68, 0x61, 0x6e, 0x69, 0x73, 0x6d, 0x5f, 0x6e,
 	0x61, 0x6d, 0x65, 0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0d, 0x6d, 0x65, 0x63, 0x68, 0x61,
-	0x6e, 0x69, 0x73, 0x6d, 0x4e, 0x61, 0x6d, 0x65, 0x32, 0xae, 0x06, 0x0a, 0x1c, 0x45, 0x78, 0x74,
+	0x6e, 0x69, 0x73, 0x6d, 0x4e, 0x61, 0x6d, 0x65, 0x32, 0xc8, 0x07, 0x0a, 0x1c, 0x45, 0x78, 0x74,
 	0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c,
 	0x61, 0x6e, 0x53, 0x65, 0x72, 0x76, 0x69, 0x63, 0x65, 0x12, 0xa9, 0x01, 0x0a, 0x09, 0x47, 0x65,
 	0x74, 0x42, 0x79, 0x43, 0x6f, 0x64, 0x65, 0x12, 0x34, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f,
@@ -2293,85 +2393,105 @@ var file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDesc = 
 	0x75, 0x66, 0x2e, 0x45, 0x6d, 0x70, 0x74, 0x79, 0x22, 0x2d, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x27,
 	0x1a, 0x22, 0x2f, 0x76, 0x31, 0x2f, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74,
 	0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2f, 0x7b, 0x63,
-	0x6f, 0x64, 0x65, 0x7d, 0x3a, 0x01, 0x2a, 0x12, 0x9e, 0x01, 0x0a, 0x06, 0x43, 0x72, 0x65, 0x61,
-	0x74, 0x65, 0x12, 0x35, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65,
-	0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70,
-	0x6c, 0x61, 0x6e, 0x2e, 0x45, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72, 0x65, 0x61,
-	0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x1a, 0x35, 0x2e, 0x61, 0x70, 0x6f, 0x6c,
-	0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61,
-	0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x45, 0x78, 0x74, 0x65, 0x72,
-	0x6e, 0x61, 0x6c, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e,
-	0x22, 0x26, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x20, 0x22, 0x1b, 0x2f, 0x76, 0x31, 0x2f, 0x65, 0x78,
-	0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74,
-	0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x3a, 0x01, 0x2a, 0x12, 0x9e, 0x01, 0x0a, 0x06, 0x55, 0x70, 0x64,
-	0x61, 0x74, 0x65, 0x12, 0x35, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74,
+	0x6f, 0x64, 0x65, 0x7d, 0x3a, 0x01, 0x2a, 0x12, 0x97, 0x01, 0x0a, 0x11, 0x42, 0x61, 0x74, 0x63,
+	0x68, 0x43, 0x68, 0x61, 0x6e, 0x67, 0x65, 0x53, 0x74, 0x61, 0x74, 0x75, 0x73, 0x12, 0x3c, 0x2e,
+	0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f,
+	0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x42,
+	0x61, 0x74, 0x63, 0x68, 0x43, 0x68, 0x61, 0x6e, 0x67, 0x65, 0x50, 0x6c, 0x61, 0x6e, 0x53, 0x74,
+	0x61, 0x74, 0x75, 0x73, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x16, 0x2e, 0x67, 0x6f,
+	0x6f, 0x67, 0x6c, 0x65, 0x2e, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x62, 0x75, 0x66, 0x2e, 0x45, 0x6d,
+	0x70, 0x74, 0x79, 0x22, 0x2c, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x26, 0x1a, 0x21, 0x2f, 0x76, 0x31,
+	0x2f, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d,
+	0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2f, 0x62, 0x61, 0x74, 0x63, 0x68, 0x3a, 0x01,
+	0x2a, 0x12, 0x9e, 0x01, 0x0a, 0x06, 0x43, 0x72, 0x65, 0x61, 0x74, 0x65, 0x12, 0x35, 0x2e, 0x61,
+	0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74,
+	0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x45, 0x78,
+	0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50,
+	0x6c, 0x61, 0x6e, 0x1a, 0x35, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74,
 	0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f,
 	0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x45, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72, 0x65,
-	0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x1a, 0x35, 0x2e, 0x61, 0x70, 0x6f,
-	0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65,
-	0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x45, 0x78, 0x74, 0x65,
-	0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61,
-	0x6e, 0x22, 0x26, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x20, 0x1a, 0x1b, 0x2f, 0x76, 0x31, 0x2f, 0x65,
-	0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e,
-	0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x3a, 0x01, 0x2a, 0x32, 0xb5, 0x04, 0x0a, 0x26, 0x45, 0x78,
-	0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50,
-	0x6c, 0x61, 0x6e, 0x41, 0x6c, 0x6c, 0x6f, 0x63, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x53, 0x65, 0x72,
-	0x76, 0x69, 0x63, 0x65, 0x12, 0x84, 0x01, 0x0a, 0x06, 0x43, 0x72, 0x65, 0x61, 0x74, 0x65, 0x12,
-	0x3b, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61,
-	0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e,
-	0x2e, 0x43, 0x72, 0x65, 0x61, 0x74, 0x65, 0x50, 0x6c, 0x61, 0x6e, 0x41, 0x6c, 0x6c, 0x6f, 0x63,
-	0x61, 0x74, 0x69, 0x6f, 0x6e, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x3b, 0x2e, 0x61,
-	0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74,
-	0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x43, 0x72,
-	0x65, 0x61, 0x74, 0x65, 0x50, 0x6c, 0x61, 0x6e, 0x41, 0x6c, 0x6c, 0x6f, 0x63, 0x61, 0x74, 0x69,
-	0x6f, 0x6e, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x22, 0x00, 0x12, 0x7f, 0x0a, 0x04, 0x4c,
-	0x69, 0x73, 0x74, 0x12, 0x39, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74,
-	0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f,
-	0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x4c, 0x69, 0x73, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x41, 0x6c, 0x6c,
-	0x6f, 0x63, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x3a,
-	0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c,
-	0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e,
-	0x4c, 0x69, 0x73, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x41, 0x6c, 0x6c, 0x6f, 0x63, 0x61, 0x74, 0x69,
-	0x6f, 0x6e, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22, 0x00, 0x12, 0x93, 0x01, 0x0a,
-	0x0c, 0x43, 0x68, 0x61, 0x6e, 0x67, 0x65, 0x53, 0x74, 0x61, 0x74, 0x75, 0x73, 0x12, 0x33, 0x2e,
+	0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x22, 0x26, 0x82, 0xd3, 0xe4, 0x93,
+	0x02, 0x20, 0x22, 0x1b, 0x2f, 0x76, 0x31, 0x2f, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c,
+	0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x3a,
+	0x01, 0x2a, 0x12, 0x9e, 0x01, 0x0a, 0x06, 0x55, 0x70, 0x64, 0x61, 0x74, 0x65, 0x12, 0x35, 0x2e,
 	0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f,
-	0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x43,
-	0x68, 0x61, 0x6e, 0x67, 0x65, 0x53, 0x74, 0x61, 0x74, 0x75, 0x73, 0x52, 0x65, 0x71, 0x75, 0x65,
-	0x73, 0x74, 0x1a, 0x16, 0x2e, 0x67, 0x6f, 0x6f, 0x67, 0x6c, 0x65, 0x2e, 0x70, 0x72, 0x6f, 0x74,
-	0x6f, 0x62, 0x75, 0x66, 0x2e, 0x45, 0x6d, 0x70, 0x74, 0x79, 0x22, 0x36, 0x82, 0xd3, 0xe4, 0x93,
-	0x02, 0x30, 0x1a, 0x2b, 0x2f, 0x76, 0x31, 0x2f, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c,
-	0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x5f,
-	0x61, 0x6c, 0x6c, 0x6f, 0x63, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x2f, 0x7b, 0x69, 0x64, 0x7d, 0x3a,
-	0x01, 0x2a, 0x12, 0x6d, 0x0a, 0x14, 0x55, 0x70, 0x64, 0x61, 0x74, 0x65, 0x50, 0x6c, 0x61, 0x6e,
-	0x41, 0x6c, 0x6c, 0x6f, 0x63, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x12, 0x3b, 0x2e, 0x61, 0x70, 0x6f,
-	0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65,
-	0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x55, 0x70, 0x64, 0x61,
-	0x74, 0x65, 0x50, 0x6c, 0x61, 0x6e, 0x41, 0x6c, 0x6c, 0x6f, 0x63, 0x61, 0x74, 0x69, 0x6f, 0x6e,
-	0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x16, 0x2e, 0x67, 0x6f, 0x6f, 0x67, 0x6c, 0x65,
-	0x2e, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x62, 0x75, 0x66, 0x2e, 0x45, 0x6d, 0x70, 0x74, 0x79, 0x22,
-	0x00, 0x32, 0xdd, 0x01, 0x0a, 0x20, 0x45, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72,
-	0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x45, 0x78, 0x65, 0x63, 0x50, 0x6c, 0x61, 0x6e, 0x53,
-	0x65, 0x72, 0x76, 0x69, 0x63, 0x65, 0x12, 0x5c, 0x0a, 0x0b, 0x41, 0x64, 0x64, 0x45, 0x78, 0x65,
-	0x63, 0x50, 0x6c, 0x61, 0x6e, 0x12, 0x35, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65,
-	0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e,
-	0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x45, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54,
-	0x72, 0x65, 0x61, 0x74, 0x45, 0x78, 0x65, 0x63, 0x50, 0x6c, 0x61, 0x6e, 0x1a, 0x16, 0x2e, 0x67,
+	0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x45,
+	0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74,
+	0x50, 0x6c, 0x61, 0x6e, 0x1a, 0x35, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78,
+	0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74,
+	0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x45, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72,
+	0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x22, 0x26, 0x82, 0xd3, 0xe4,
+	0x93, 0x02, 0x20, 0x1a, 0x1b, 0x2f, 0x76, 0x31, 0x2f, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61,
+	0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e,
+	0x3a, 0x01, 0x2a, 0x32, 0xd6, 0x05, 0x0a, 0x26, 0x45, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c,
+	0x54, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x41, 0x6c, 0x6c,
+	0x6f, 0x63, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x53, 0x65, 0x72, 0x76, 0x69, 0x63, 0x65, 0x12, 0x84,
+	0x01, 0x0a, 0x06, 0x43, 0x72, 0x65, 0x61, 0x74, 0x65, 0x12, 0x3b, 0x2e, 0x61, 0x70, 0x6f, 0x6c,
+	0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61,
+	0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x43, 0x72, 0x65, 0x61, 0x74,
+	0x65, 0x50, 0x6c, 0x61, 0x6e, 0x41, 0x6c, 0x6c, 0x6f, 0x63, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x52,
+	0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x3b, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e,
+	0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65,
+	0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x43, 0x72, 0x65, 0x61, 0x74, 0x65, 0x50, 0x6c,
+	0x61, 0x6e, 0x41, 0x6c, 0x6c, 0x6f, 0x63, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x52, 0x65, 0x71, 0x75,
+	0x65, 0x73, 0x74, 0x22, 0x00, 0x12, 0x7f, 0x0a, 0x04, 0x4c, 0x69, 0x73, 0x74, 0x12, 0x39, 0x2e,
+	0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f,
+	0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x4c,
+	0x69, 0x73, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x41, 0x6c, 0x6c, 0x6f, 0x63, 0x61, 0x74, 0x69, 0x6f,
+	0x6e, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x3a, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c,
+	0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74,
+	0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x4c, 0x69, 0x73, 0x74, 0x50, 0x6c,
+	0x61, 0x6e, 0x41, 0x6c, 0x6c, 0x6f, 0x63, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x52, 0x65, 0x73, 0x70,
+	0x6f, 0x6e, 0x73, 0x65, 0x22, 0x00, 0x12, 0x93, 0x01, 0x0a, 0x0c, 0x43, 0x68, 0x61, 0x6e, 0x67,
+	0x65, 0x53, 0x74, 0x61, 0x74, 0x75, 0x73, 0x12, 0x33, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f,
+	0x2e, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d,
+	0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x43, 0x68, 0x61, 0x6e, 0x67, 0x65, 0x53,
+	0x74, 0x61, 0x74, 0x75, 0x73, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x16, 0x2e, 0x67,
 	0x6f, 0x6f, 0x67, 0x6c, 0x65, 0x2e, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x62, 0x75, 0x66, 0x2e, 0x45,
-	0x6d, 0x70, 0x74, 0x79, 0x12, 0x5b, 0x0a, 0x0e, 0x52, 0x65, 0x6d, 0x6f, 0x76, 0x65, 0x45, 0x78,
-	0x65, 0x63, 0x50, 0x6c, 0x61, 0x6e, 0x12, 0x31, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e,
-	0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65,
-	0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x44, 0x65, 0x6c, 0x65, 0x74, 0x65, 0x50, 0x6c,
-	0x61, 0x6e, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x16, 0x2e, 0x67, 0x6f, 0x6f, 0x67,
-	0x6c, 0x65, 0x2e, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x62, 0x75, 0x66, 0x2e, 0x45, 0x6d, 0x70, 0x74,
-	0x79, 0x42, 0x83, 0x01, 0x0a, 0x1e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74,
-	0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f,
-	0x70, 0x6c, 0x61, 0x6e, 0x42, 0x1f, 0x45, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72,
-	0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x4f, 0x75, 0x74, 0x65, 0x72,
-	0x43, 0x6c, 0x61, 0x73, 0x73, 0x5a, 0x40, 0x67, 0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e, 0x79, 0x7a,
-	0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63, 0x69, 0x61,
-	0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67, 0x6f, 0x2f, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2f,
-	0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65,
-	0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
+	0x6d, 0x70, 0x74, 0x79, 0x22, 0x36, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x30, 0x1a, 0x2b, 0x2f, 0x76,
+	0x31, 0x2f, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74,
+	0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x5f, 0x61, 0x6c, 0x6c, 0x6f, 0x63, 0x61,
+	0x74, 0x69, 0x6f, 0x6e, 0x2f, 0x7b, 0x69, 0x64, 0x7d, 0x3a, 0x01, 0x2a, 0x12, 0x9e, 0x01, 0x0a,
+	0x11, 0x42, 0x61, 0x74, 0x63, 0x68, 0x43, 0x68, 0x61, 0x6e, 0x67, 0x65, 0x53, 0x74, 0x61, 0x74,
+	0x75, 0x73, 0x12, 0x38, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65,
+	0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70,
+	0x6c, 0x61, 0x6e, 0x2e, 0x42, 0x61, 0x74, 0x63, 0x68, 0x43, 0x68, 0x61, 0x6e, 0x67, 0x65, 0x53,
+	0x74, 0x61, 0x74, 0x75, 0x73, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x16, 0x2e, 0x67,
+	0x6f, 0x6f, 0x67, 0x6c, 0x65, 0x2e, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x62, 0x75, 0x66, 0x2e, 0x45,
+	0x6d, 0x70, 0x74, 0x79, 0x22, 0x37, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x31, 0x1a, 0x2c, 0x2f, 0x76,
+	0x31, 0x2f, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74,
+	0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x5f, 0x61, 0x6c, 0x6c, 0x6f, 0x63, 0x61,
+	0x74, 0x69, 0x6f, 0x6e, 0x2f, 0x62, 0x61, 0x74, 0x63, 0x68, 0x3a, 0x01, 0x2a, 0x12, 0x6d, 0x0a,
+	0x14, 0x55, 0x70, 0x64, 0x61, 0x74, 0x65, 0x50, 0x6c, 0x61, 0x6e, 0x41, 0x6c, 0x6c, 0x6f, 0x63,
+	0x61, 0x74, 0x69, 0x6f, 0x6e, 0x12, 0x3b, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65,
+	0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e,
+	0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x2e, 0x55, 0x70, 0x64, 0x61, 0x74, 0x65, 0x50, 0x6c, 0x61,
+	0x6e, 0x41, 0x6c, 0x6c, 0x6f, 0x63, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x52, 0x65, 0x71, 0x75, 0x65,
+	0x73, 0x74, 0x1a, 0x16, 0x2e, 0x67, 0x6f, 0x6f, 0x67, 0x6c, 0x65, 0x2e, 0x70, 0x72, 0x6f, 0x74,
+	0x6f, 0x62, 0x75, 0x66, 0x2e, 0x45, 0x6d, 0x70, 0x74, 0x79, 0x22, 0x00, 0x32, 0xdd, 0x01, 0x0a,
+	0x20, 0x45, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65,
+	0x6e, 0x74, 0x45, 0x78, 0x65, 0x63, 0x50, 0x6c, 0x61, 0x6e, 0x53, 0x65, 0x72, 0x76, 0x69, 0x63,
+	0x65, 0x12, 0x5c, 0x0a, 0x0b, 0x41, 0x64, 0x64, 0x45, 0x78, 0x65, 0x63, 0x50, 0x6c, 0x61, 0x6e,
+	0x12, 0x35, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e,
+	0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61,
+	0x6e, 0x2e, 0x45, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72, 0x65, 0x61, 0x74, 0x45,
+	0x78, 0x65, 0x63, 0x50, 0x6c, 0x61, 0x6e, 0x1a, 0x16, 0x2e, 0x67, 0x6f, 0x6f, 0x67, 0x6c, 0x65,
+	0x2e, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x62, 0x75, 0x66, 0x2e, 0x45, 0x6d, 0x70, 0x74, 0x79, 0x12,
+	0x5b, 0x0a, 0x0e, 0x52, 0x65, 0x6d, 0x6f, 0x76, 0x65, 0x45, 0x78, 0x65, 0x63, 0x50, 0x6c, 0x61,
+	0x6e, 0x12, 0x31, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65, 0x72,
+	0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c,
+	0x61, 0x6e, 0x2e, 0x44, 0x65, 0x6c, 0x65, 0x74, 0x65, 0x50, 0x6c, 0x61, 0x6e, 0x52, 0x65, 0x71,
+	0x75, 0x65, 0x73, 0x74, 0x1a, 0x16, 0x2e, 0x67, 0x6f, 0x6f, 0x67, 0x6c, 0x65, 0x2e, 0x70, 0x72,
+	0x6f, 0x74, 0x6f, 0x62, 0x75, 0x66, 0x2e, 0x45, 0x6d, 0x70, 0x74, 0x79, 0x42, 0x83, 0x01, 0x0a,
+	0x1e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x65, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c,
+	0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c, 0x61, 0x6e, 0x42,
+	0x1f, 0x45, 0x78, 0x74, 0x65, 0x72, 0x6e, 0x61, 0x6c, 0x54, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65,
+	0x6e, 0x74, 0x50, 0x6c, 0x61, 0x6e, 0x4f, 0x75, 0x74, 0x65, 0x72, 0x43, 0x6c, 0x61, 0x73, 0x73,
+	0x5a, 0x40, 0x67, 0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e, 0x79, 0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63,
+	0x6f, 0x6d, 0x2f, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63, 0x69, 0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c,
+	0x2f, 0x67, 0x6f, 0x2f, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2f, 0x65, 0x78, 0x74, 0x65, 0x72,
+	0x6e, 0x61, 0x6c, 0x5f, 0x74, 0x72, 0x65, 0x61, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x70, 0x6c,
+	0x61, 0x6e, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
 }
 
 var (
@@ -2386,67 +2506,73 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescGZ
 	return file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDescData
 }
 
-var file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes = make([]protoimpl.MessageInfo, 21)
+var file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes = make([]protoimpl.MessageInfo, 23)
 var file_apollo_external_treatment_plan_external_treatment_plan_proto_goTypes = []interface{}{
 	(*ExternalTreatmentPlanAllocation)(nil), // 0: apollo.external_treatment_plan.ExternalTreatmentPlanAllocation
 	(*UpdatePlanAllocationRequest)(nil),     // 1: apollo.external_treatment_plan.UpdatePlanAllocationRequest
 	(*CreatePlanAllocationRequest)(nil),     // 2: apollo.external_treatment_plan.CreatePlanAllocationRequest
 	(*ChangeStatusRequest)(nil),             // 3: apollo.external_treatment_plan.ChangeStatusRequest
-	(*ChangePlanStatusRequest)(nil),         // 4: apollo.external_treatment_plan.ChangePlanStatusRequest
-	(*ListPlanAllocationRequest)(nil),       // 5: apollo.external_treatment_plan.ListPlanAllocationRequest
-	(*ListPlanAllocationResponse)(nil),      // 6: apollo.external_treatment_plan.ListPlanAllocationResponse
-	(*ListPlanRequest)(nil),                 // 7: apollo.external_treatment_plan.ListPlanRequest
-	(*ListPlanResponse)(nil),                // 8: apollo.external_treatment_plan.ListPlanResponse
-	(*ExternalTreatmentPlan)(nil),           // 9: apollo.external_treatment_plan.ExternalTreatmentPlan
-	(*ServiceInfo)(nil),                     // 10: apollo.external_treatment_plan.ServiceInfo
-	(*MassageStep)(nil),                     // 11: apollo.external_treatment_plan.MassageStep
-	(*PotStep)(nil),                         // 12: apollo.external_treatment_plan.PotStep
-	(*MoxibustionStep)(nil),                 // 13: apollo.external_treatment_plan.MoxibustionStep
-	(*PhysicalStep)(nil),                    // 14: apollo.external_treatment_plan.PhysicalStep
-	(*PatStep)(nil),                         // 15: apollo.external_treatment_plan.PatStep
-	(*FiveSStep)(nil),                       // 16: apollo.external_treatment_plan.FiveSStep
-	(*DeletePlanRequest)(nil),               // 17: apollo.external_treatment_plan.DeletePlanRequest
-	(*ExternalTreatExecPlan)(nil),           // 18: apollo.external_treatment_plan.ExternalTreatExecPlan
-	(*GetPlanByCodeRequest)(nil),            // 19: apollo.external_treatment_plan.GetPlanByCodeRequest
-	(*MechanismInfo)(nil),                   // 20: apollo.external_treatment_plan.MechanismInfo
-	(*emptypb.Empty)(nil),                   // 21: google.protobuf.Empty
+	(*BatchChangeStatusRequest)(nil),        // 4: apollo.external_treatment_plan.BatchChangeStatusRequest
+	(*ChangePlanStatusRequest)(nil),         // 5: apollo.external_treatment_plan.ChangePlanStatusRequest
+	(*BatchChangePlanStatusRequest)(nil),    // 6: apollo.external_treatment_plan.BatchChangePlanStatusRequest
+	(*ListPlanAllocationRequest)(nil),       // 7: apollo.external_treatment_plan.ListPlanAllocationRequest
+	(*ListPlanAllocationResponse)(nil),      // 8: apollo.external_treatment_plan.ListPlanAllocationResponse
+	(*ListPlanRequest)(nil),                 // 9: apollo.external_treatment_plan.ListPlanRequest
+	(*ListPlanResponse)(nil),                // 10: apollo.external_treatment_plan.ListPlanResponse
+	(*ExternalTreatmentPlan)(nil),           // 11: apollo.external_treatment_plan.ExternalTreatmentPlan
+	(*ServiceInfo)(nil),                     // 12: apollo.external_treatment_plan.ServiceInfo
+	(*MassageStep)(nil),                     // 13: apollo.external_treatment_plan.MassageStep
+	(*PotStep)(nil),                         // 14: apollo.external_treatment_plan.PotStep
+	(*MoxibustionStep)(nil),                 // 15: apollo.external_treatment_plan.MoxibustionStep
+	(*PhysicalStep)(nil),                    // 16: apollo.external_treatment_plan.PhysicalStep
+	(*PatStep)(nil),                         // 17: apollo.external_treatment_plan.PatStep
+	(*FiveSStep)(nil),                       // 18: apollo.external_treatment_plan.FiveSStep
+	(*DeletePlanRequest)(nil),               // 19: apollo.external_treatment_plan.DeletePlanRequest
+	(*ExternalTreatExecPlan)(nil),           // 20: apollo.external_treatment_plan.ExternalTreatExecPlan
+	(*GetPlanByCodeRequest)(nil),            // 21: apollo.external_treatment_plan.GetPlanByCodeRequest
+	(*MechanismInfo)(nil),                   // 22: apollo.external_treatment_plan.MechanismInfo
+	(*emptypb.Empty)(nil),                   // 23: google.protobuf.Empty
 }
 var file_apollo_external_treatment_plan_external_treatment_plan_proto_depIdxs = []int32{
 	0,  // 0: apollo.external_treatment_plan.CreatePlanAllocationRequest.items:type_name -> apollo.external_treatment_plan.ExternalTreatmentPlanAllocation
 	0,  // 1: apollo.external_treatment_plan.ListPlanAllocationResponse.items:type_name -> apollo.external_treatment_plan.ExternalTreatmentPlanAllocation
-	9,  // 2: apollo.external_treatment_plan.ListPlanResponse.items:type_name -> apollo.external_treatment_plan.ExternalTreatmentPlan
-	10, // 3: apollo.external_treatment_plan.ExternalTreatmentPlan.services:type_name -> apollo.external_treatment_plan.ServiceInfo
-	11, // 4: apollo.external_treatment_plan.ExternalTreatmentPlan.massage_steps:type_name -> apollo.external_treatment_plan.MassageStep
-	12, // 5: apollo.external_treatment_plan.ExternalTreatmentPlan.pot_steps:type_name -> apollo.external_treatment_plan.PotStep
-	13, // 6: apollo.external_treatment_plan.ExternalTreatmentPlan.moxibustion_steps:type_name -> apollo.external_treatment_plan.MoxibustionStep
-	14, // 7: apollo.external_treatment_plan.ExternalTreatmentPlan.physical_steps:type_name -> apollo.external_treatment_plan.PhysicalStep
-	15, // 8: apollo.external_treatment_plan.ExternalTreatmentPlan.pat_steps:type_name -> apollo.external_treatment_plan.PatStep
-	16, // 9: apollo.external_treatment_plan.ExternalTreatmentPlan.life_energy_steps:type_name -> apollo.external_treatment_plan.FiveSStep
-	16, // 10: apollo.external_treatment_plan.ExternalTreatmentPlan.regulate_steps:type_name -> apollo.external_treatment_plan.FiveSStep
-	19, // 11: apollo.external_treatment_plan.ExternalTreatmentPlanService.GetByCode:input_type -> apollo.external_treatment_plan.GetPlanByCodeRequest
-	7,  // 12: apollo.external_treatment_plan.ExternalTreatmentPlanService.List:input_type -> apollo.external_treatment_plan.ListPlanRequest
-	4,  // 13: apollo.external_treatment_plan.ExternalTreatmentPlanService.ChangeStatus:input_type -> apollo.external_treatment_plan.ChangePlanStatusRequest
-	9,  // 14: apollo.external_treatment_plan.ExternalTreatmentPlanService.Create:input_type -> apollo.external_treatment_plan.ExternalTreatmentPlan
-	9,  // 15: apollo.external_treatment_plan.ExternalTreatmentPlanService.Update:input_type -> apollo.external_treatment_plan.ExternalTreatmentPlan
-	2,  // 16: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.Create:input_type -> apollo.external_treatment_plan.CreatePlanAllocationRequest
-	5,  // 17: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.List:input_type -> apollo.external_treatment_plan.ListPlanAllocationRequest
-	3,  // 18: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.ChangeStatus:input_type -> apollo.external_treatment_plan.ChangeStatusRequest
-	1,  // 19: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.UpdatePlanAllocation:input_type -> apollo.external_treatment_plan.UpdatePlanAllocationRequest
-	18, // 20: apollo.external_treatment_plan.ExternalTreatmentExecPlanService.AddExecPlan:input_type -> apollo.external_treatment_plan.ExternalTreatExecPlan
-	17, // 21: apollo.external_treatment_plan.ExternalTreatmentExecPlanService.RemoveExecPlan:input_type -> apollo.external_treatment_plan.DeletePlanRequest
-	9,  // 22: apollo.external_treatment_plan.ExternalTreatmentPlanService.GetByCode:output_type -> apollo.external_treatment_plan.ExternalTreatmentPlan
-	8,  // 23: apollo.external_treatment_plan.ExternalTreatmentPlanService.List:output_type -> apollo.external_treatment_plan.ListPlanResponse
-	21, // 24: apollo.external_treatment_plan.ExternalTreatmentPlanService.ChangeStatus:output_type -> google.protobuf.Empty
-	9,  // 25: apollo.external_treatment_plan.ExternalTreatmentPlanService.Create:output_type -> apollo.external_treatment_plan.ExternalTreatmentPlan
-	9,  // 26: apollo.external_treatment_plan.ExternalTreatmentPlanService.Update:output_type -> apollo.external_treatment_plan.ExternalTreatmentPlan
-	2,  // 27: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.Create:output_type -> apollo.external_treatment_plan.CreatePlanAllocationRequest
-	6,  // 28: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.List:output_type -> apollo.external_treatment_plan.ListPlanAllocationResponse
-	21, // 29: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.ChangeStatus:output_type -> google.protobuf.Empty
-	21, // 30: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.UpdatePlanAllocation:output_type -> google.protobuf.Empty
-	21, // 31: apollo.external_treatment_plan.ExternalTreatmentExecPlanService.AddExecPlan:output_type -> google.protobuf.Empty
-	21, // 32: apollo.external_treatment_plan.ExternalTreatmentExecPlanService.RemoveExecPlan:output_type -> google.protobuf.Empty
-	22, // [22:33] is the sub-list for method output_type
-	11, // [11:22] is the sub-list for method input_type
+	11, // 2: apollo.external_treatment_plan.ListPlanResponse.items:type_name -> apollo.external_treatment_plan.ExternalTreatmentPlan
+	12, // 3: apollo.external_treatment_plan.ExternalTreatmentPlan.services:type_name -> apollo.external_treatment_plan.ServiceInfo
+	13, // 4: apollo.external_treatment_plan.ExternalTreatmentPlan.massage_steps:type_name -> apollo.external_treatment_plan.MassageStep
+	14, // 5: apollo.external_treatment_plan.ExternalTreatmentPlan.pot_steps:type_name -> apollo.external_treatment_plan.PotStep
+	15, // 6: apollo.external_treatment_plan.ExternalTreatmentPlan.moxibustion_steps:type_name -> apollo.external_treatment_plan.MoxibustionStep
+	16, // 7: apollo.external_treatment_plan.ExternalTreatmentPlan.physical_steps:type_name -> apollo.external_treatment_plan.PhysicalStep
+	17, // 8: apollo.external_treatment_plan.ExternalTreatmentPlan.pat_steps:type_name -> apollo.external_treatment_plan.PatStep
+	18, // 9: apollo.external_treatment_plan.ExternalTreatmentPlan.life_energy_steps:type_name -> apollo.external_treatment_plan.FiveSStep
+	18, // 10: apollo.external_treatment_plan.ExternalTreatmentPlan.regulate_steps:type_name -> apollo.external_treatment_plan.FiveSStep
+	21, // 11: apollo.external_treatment_plan.ExternalTreatmentPlanService.GetByCode:input_type -> apollo.external_treatment_plan.GetPlanByCodeRequest
+	9,  // 12: apollo.external_treatment_plan.ExternalTreatmentPlanService.List:input_type -> apollo.external_treatment_plan.ListPlanRequest
+	5,  // 13: apollo.external_treatment_plan.ExternalTreatmentPlanService.ChangeStatus:input_type -> apollo.external_treatment_plan.ChangePlanStatusRequest
+	6,  // 14: apollo.external_treatment_plan.ExternalTreatmentPlanService.BatchChangeStatus:input_type -> apollo.external_treatment_plan.BatchChangePlanStatusRequest
+	11, // 15: apollo.external_treatment_plan.ExternalTreatmentPlanService.Create:input_type -> apollo.external_treatment_plan.ExternalTreatmentPlan
+	11, // 16: apollo.external_treatment_plan.ExternalTreatmentPlanService.Update:input_type -> apollo.external_treatment_plan.ExternalTreatmentPlan
+	2,  // 17: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.Create:input_type -> apollo.external_treatment_plan.CreatePlanAllocationRequest
+	7,  // 18: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.List:input_type -> apollo.external_treatment_plan.ListPlanAllocationRequest
+	3,  // 19: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.ChangeStatus:input_type -> apollo.external_treatment_plan.ChangeStatusRequest
+	4,  // 20: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.BatchChangeStatus:input_type -> apollo.external_treatment_plan.BatchChangeStatusRequest
+	1,  // 21: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.UpdatePlanAllocation:input_type -> apollo.external_treatment_plan.UpdatePlanAllocationRequest
+	20, // 22: apollo.external_treatment_plan.ExternalTreatmentExecPlanService.AddExecPlan:input_type -> apollo.external_treatment_plan.ExternalTreatExecPlan
+	19, // 23: apollo.external_treatment_plan.ExternalTreatmentExecPlanService.RemoveExecPlan:input_type -> apollo.external_treatment_plan.DeletePlanRequest
+	11, // 24: apollo.external_treatment_plan.ExternalTreatmentPlanService.GetByCode:output_type -> apollo.external_treatment_plan.ExternalTreatmentPlan
+	10, // 25: apollo.external_treatment_plan.ExternalTreatmentPlanService.List:output_type -> apollo.external_treatment_plan.ListPlanResponse
+	23, // 26: apollo.external_treatment_plan.ExternalTreatmentPlanService.ChangeStatus:output_type -> google.protobuf.Empty
+	23, // 27: apollo.external_treatment_plan.ExternalTreatmentPlanService.BatchChangeStatus:output_type -> google.protobuf.Empty
+	11, // 28: apollo.external_treatment_plan.ExternalTreatmentPlanService.Create:output_type -> apollo.external_treatment_plan.ExternalTreatmentPlan
+	11, // 29: apollo.external_treatment_plan.ExternalTreatmentPlanService.Update:output_type -> apollo.external_treatment_plan.ExternalTreatmentPlan
+	2,  // 30: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.Create:output_type -> apollo.external_treatment_plan.CreatePlanAllocationRequest
+	8,  // 31: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.List:output_type -> apollo.external_treatment_plan.ListPlanAllocationResponse
+	23, // 32: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.ChangeStatus:output_type -> google.protobuf.Empty
+	23, // 33: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.BatchChangeStatus:output_type -> google.protobuf.Empty
+	23, // 34: apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService.UpdatePlanAllocation:output_type -> google.protobuf.Empty
+	23, // 35: apollo.external_treatment_plan.ExternalTreatmentExecPlanService.AddExecPlan:output_type -> google.protobuf.Empty
+	23, // 36: apollo.external_treatment_plan.ExternalTreatmentExecPlanService.RemoveExecPlan:output_type -> google.protobuf.Empty
+	24, // [24:37] is the sub-list for method output_type
+	11, // [11:24] is the sub-list for method input_type
 	11, // [11:11] is the sub-list for extension type_name
 	11, // [11:11] is the sub-list for extension extendee
 	0,  // [0:11] is the sub-list for field type_name
@@ -2507,7 +2633,7 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 			}
 		}
 		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[4].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*ChangePlanStatusRequest); i {
+			switch v := v.(*BatchChangeStatusRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2519,7 +2645,7 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 			}
 		}
 		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[5].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*ListPlanAllocationRequest); i {
+			switch v := v.(*ChangePlanStatusRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2531,7 +2657,7 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 			}
 		}
 		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[6].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*ListPlanAllocationResponse); i {
+			switch v := v.(*BatchChangePlanStatusRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2543,7 +2669,7 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 			}
 		}
 		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[7].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*ListPlanRequest); i {
+			switch v := v.(*ListPlanAllocationRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2555,7 +2681,7 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 			}
 		}
 		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[8].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*ListPlanResponse); i {
+			switch v := v.(*ListPlanAllocationResponse); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2567,7 +2693,7 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 			}
 		}
 		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[9].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*ExternalTreatmentPlan); i {
+			switch v := v.(*ListPlanRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2579,7 +2705,7 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 			}
 		}
 		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[10].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*ServiceInfo); i {
+			switch v := v.(*ListPlanResponse); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2591,7 +2717,7 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 			}
 		}
 		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[11].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*MassageStep); i {
+			switch v := v.(*ExternalTreatmentPlan); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2603,7 +2729,7 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 			}
 		}
 		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[12].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*PotStep); i {
+			switch v := v.(*ServiceInfo); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2615,7 +2741,7 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 			}
 		}
 		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[13].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*MoxibustionStep); i {
+			switch v := v.(*MassageStep); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2627,7 +2753,7 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 			}
 		}
 		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[14].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*PhysicalStep); i {
+			switch v := v.(*PotStep); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2639,7 +2765,7 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 			}
 		}
 		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[15].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*PatStep); i {
+			switch v := v.(*MoxibustionStep); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2651,7 +2777,7 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 			}
 		}
 		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[16].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*FiveSStep); i {
+			switch v := v.(*PhysicalStep); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2663,7 +2789,7 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 			}
 		}
 		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[17].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*DeletePlanRequest); i {
+			switch v := v.(*PatStep); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2675,7 +2801,7 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 			}
 		}
 		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[18].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*ExternalTreatExecPlan); i {
+			switch v := v.(*FiveSStep); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2687,7 +2813,7 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 			}
 		}
 		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[19].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*GetPlanByCodeRequest); i {
+			switch v := v.(*DeletePlanRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -2699,6 +2825,30 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 			}
 		}
 		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[20].Exporter = func(v interface{}, i int) interface{} {
+			switch v := v.(*ExternalTreatExecPlan); i {
+			case 0:
+				return &v.state
+			case 1:
+				return &v.sizeCache
+			case 2:
+				return &v.unknownFields
+			default:
+				return nil
+			}
+		}
+		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[21].Exporter = func(v interface{}, i int) interface{} {
+			switch v := v.(*GetPlanByCodeRequest); i {
+			case 0:
+				return &v.state
+			case 1:
+				return &v.sizeCache
+			case 2:
+				return &v.unknownFields
+			default:
+				return nil
+			}
+		}
+		file_apollo_external_treatment_plan_external_treatment_plan_proto_msgTypes[22].Exporter = func(v interface{}, i int) interface{} {
 			switch v := v.(*MechanismInfo); i {
 			case 0:
 				return &v.state
@@ -2717,7 +2867,7 @@ func file_apollo_external_treatment_plan_external_treatment_plan_proto_init() {
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: file_apollo_external_treatment_plan_external_treatment_plan_proto_rawDesc,
 			NumEnums:      0,
-			NumMessages:   21,
+			NumMessages:   23,
 			NumExtensions: 0,
 			NumServices:   3,
 		},

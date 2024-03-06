@@ -2809,6 +2809,40 @@
 				]
 			}
 		},
+		"/v1/external_treatment_plan/batch": {
+			"put": {
+				"operationId": "ExternalTreatmentPlanService_BatchChangeStatus",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planBatchChangePlanStatusRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量启用、停用",
+				"tags": [
+					"ExternalTreatmentPlanService"
+				]
+			}
+		},
 		"/v1/external_treatment_plan/{code}": {
 			"put": {
 				"operationId": "ExternalTreatmentPlanService_ChangeStatus",
@@ -2999,6 +3033,40 @@
 				"summary": "创建外治方案配置",
 				"tags": [
 					"ExternalTreatmentAllocationService"
+				]
+			}
+		},
+		"/v1/external_treatment_plan_allocation/batch": {
+			"put": {
+				"operationId": "ExternalTreatmentPlanAllocationService_BatchChangeStatus",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planBatchChangeStatusRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量启用、停用",
+				"tags": [
+					"ExternalTreatmentPlanAllocationService"
 				]
 			}
 		},
@@ -11845,6 +11913,30 @@
 					"items": {
 						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
 						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatment_planBatchChangePlanStatusRequest": {
+			"properties": {
+				"code": {
+					"items": {
+						"type": "string"
+					},
+					"title": "方案编码",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"external_treatment_planBatchChangeStatusRequest": {
+			"properties": {
+				"id": {
+					"items": {
+						"format": "int64",
+						"type": "string"
 					},
 					"type": "array"
 				}

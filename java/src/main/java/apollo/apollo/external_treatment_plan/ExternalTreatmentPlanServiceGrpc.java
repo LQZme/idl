@@ -108,6 +108,37 @@ public final class ExternalTreatmentPlanServiceGrpc {
     return getChangeStatusMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.BatchChangePlanStatusRequest,
+      com.google.protobuf.Empty> getBatchChangeStatusMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "BatchChangeStatus",
+      requestType = apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.BatchChangePlanStatusRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.BatchChangePlanStatusRequest,
+      com.google.protobuf.Empty> getBatchChangeStatusMethod() {
+    io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.BatchChangePlanStatusRequest, com.google.protobuf.Empty> getBatchChangeStatusMethod;
+    if ((getBatchChangeStatusMethod = ExternalTreatmentPlanServiceGrpc.getBatchChangeStatusMethod) == null) {
+      synchronized (ExternalTreatmentPlanServiceGrpc.class) {
+        if ((getBatchChangeStatusMethod = ExternalTreatmentPlanServiceGrpc.getBatchChangeStatusMethod) == null) {
+          ExternalTreatmentPlanServiceGrpc.getBatchChangeStatusMethod = getBatchChangeStatusMethod =
+              io.grpc.MethodDescriptor.<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.BatchChangePlanStatusRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "BatchChangeStatus"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.BatchChangePlanStatusRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new ExternalTreatmentPlanServiceMethodDescriptorSupplier("BatchChangeStatus"))
+              .build();
+        }
+      }
+    }
+    return getBatchChangeStatusMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan,
       apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> getCreateMethod;
 
@@ -250,6 +281,16 @@ public final class ExternalTreatmentPlanServiceGrpc {
 
     /**
      * <pre>
+     * 批量启用、停用
+     * </pre>
+     */
+    public void batchChangeStatus(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.BatchChangePlanStatusRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getBatchChangeStatusMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 创建
      * </pre>
      */
@@ -291,6 +332,13 @@ public final class ExternalTreatmentPlanServiceGrpc {
                 apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangePlanStatusRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_CHANGE_STATUS)))
+          .addMethod(
+            getBatchChangeStatusMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.BatchChangePlanStatusRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_BATCH_CHANGE_STATUS)))
           .addMethod(
             getCreateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -358,6 +406,17 @@ public final class ExternalTreatmentPlanServiceGrpc {
 
     /**
      * <pre>
+     * 批量启用、停用
+     * </pre>
+     */
+    public void batchChangeStatus(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.BatchChangePlanStatusRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getBatchChangeStatusMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      * 创建
      * </pre>
      */
@@ -421,6 +480,16 @@ public final class ExternalTreatmentPlanServiceGrpc {
     public com.google.protobuf.Empty changeStatus(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangePlanStatusRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getChangeStatusMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 批量启用、停用
+     * </pre>
+     */
+    public com.google.protobuf.Empty batchChangeStatus(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.BatchChangePlanStatusRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getBatchChangeStatusMethod(), getCallOptions(), request);
     }
 
     /**
@@ -493,6 +562,17 @@ public final class ExternalTreatmentPlanServiceGrpc {
 
     /**
      * <pre>
+     * 批量启用、停用
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> batchChangeStatus(
+        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.BatchChangePlanStatusRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getBatchChangeStatusMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 创建
      * </pre>
      */
@@ -517,8 +597,9 @@ public final class ExternalTreatmentPlanServiceGrpc {
   private static final int METHODID_GET_BY_CODE = 0;
   private static final int METHODID_LIST = 1;
   private static final int METHODID_CHANGE_STATUS = 2;
-  private static final int METHODID_CREATE = 3;
-  private static final int METHODID_UPDATE = 4;
+  private static final int METHODID_BATCH_CHANGE_STATUS = 3;
+  private static final int METHODID_CREATE = 4;
+  private static final int METHODID_UPDATE = 5;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -547,6 +628,10 @@ public final class ExternalTreatmentPlanServiceGrpc {
           break;
         case METHODID_CHANGE_STATUS:
           serviceImpl.changeStatus((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ChangePlanStatusRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_BATCH_CHANGE_STATUS:
+          serviceImpl.batchChangeStatus((apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.BatchChangePlanStatusRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_CREATE:
@@ -621,6 +706,7 @@ public final class ExternalTreatmentPlanServiceGrpc {
               .addMethod(getGetByCodeMethod())
               .addMethod(getListMethod())
               .addMethod(getChangeStatusMethod())
+              .addMethod(getBatchChangeStatusMethod())
               .addMethod(getCreateMethod())
               .addMethod(getUpdateMethod())
               .build();
