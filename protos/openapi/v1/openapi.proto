@@ -1,0 +1,96 @@
+syntax = "proto3";
+
+package openapi.v1;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/openapi/v1";
+option java_package = "openapiV1";
+option java_outer_classname = "OpenapiV1Class";
+
+import "google/api/annotations.proto";
+import "validate/validate.proto";
+import "data/TMedicalRecordUserInfo.proto";
+import "data/TMedicalRecordOutpatient.proto";
+
+service Openapi{
+  //认证
+  rpc Auth(AuthRequest) returns (AuthResponse);
+  //患者
+  //创建患者主索引
+  rpc PatientCreate(data.medical.CreateTMedicalRecordUserInfoRequest)returns(data.medical.CreateTMedicalRecordUserInfoResponse){
+    option (google.api.http) = {
+      post: "/openapi/v1/patient"
+      body: "*"
+    };
+  };
+  rpc PatientUpdate(data.medical.UpdateTMedicalRecordUserInfoRequest)returns(data.medical.UpdateTMedicalRecordUserInfoResponse){
+    option (google.api.http) = {
+      put: "/openapi/v1/patient/{patientId}"
+      body: "*"
+    };
+  };
+  rpc PatientGet(data.medical.GetTMedicalRecordUserInfoRequest)returns(data.medical.TMedicalRecordUserInfo){
+    option (google.api.http) = {
+      get: "/openapi/v1/patient/{patientId}"
+    };
+  };
+  rpc PatientList(data.medical.QueryTMedicalRecordUserInfoRequest)returns(data.medical.ListMedicalRecordUserInfoResponse){
+    option (google.api.http) = {
+      get: "/openapi/v1/patient"
+    };
+  };
+  //患者病历
+  //创建患者病历
+  rpc PatientMedicalRecordCreate(data.medical.CreateTMedicalRecordOutpatientRequest)returns(data.medical.CreateTMedicalRecordOutpatientResponse){
+    option (google.api.http) = {
+      post: "/openapi/v1/patient/medical/record"
+      body: "*"
+    };
+  };
+  //更新患者病历
+  rpc PatientMedicalRecordUpdate(data.medical.UpdateTMedicalRecordOutpatientRequest)returns(data.medical.UpdateTMedicalRecordOutpatientResponse){
+    option (google.api.http) = {
+      put: "/openapi/v1/patient/medical/record/{outpatientId}"
+      body: "*"
+    };
+  };
+  //获取患者病历详情
+  rpc PatientMedicalRecordGet(data.medical.GetTMedicalRecordOutpatientRequest)returns(data.medical.TMedicalRecordOutpatient){
+    option (google.api.http) = {
+      get: "/openapi/v1/patient/medical/record/{outpatientId}"
+    };
+  };
+  //获取患者历史病例列表
+  rpc PatientMedicalRecordList(data.medical.QueryTMedicalRecordOutpatientRequest)returns(data.medical.ListMedicalRecordOutpatientResponse){
+    option (google.api.http) = {
+      get: "/openapi/v1/patient/medical/record"
+    };
+  };
+  //病例归档 todo
+  //检查
+  //根据机构号获取支持的检查类型 todo
+  //根据机构号获取某个类型检查配置的报告列表 todo
+  //创建检查 todo
+  //取消检查 todo
+  //根据检查号检查详情 todo
+  //根据患者号和机构号获取患者做过的检查，支持检查类型、事件等条件筛选
+  //根据检查号获取检查生成的报告列表 todo
+  //根据检查号红外检查原始图像数据 todo
+  //根据检查号和算法标志获取算法结果 todo
+
+  //外治
+  //获取全部外治类型 todo
+  //获取机构支持的外治方案列表 todo
+  //获取机构支持的外治详情 todo
+  //创建外治订单 todo
+  //取消外治订单 todo
+}
+//认证请求
+message AuthRequest{
+  string ak = 1;//ID服务颁发的ak
+  string sk = 2;//ID服务颁发的sk
+}
+//认证结果
+message AuthResponse{
+  string token = 1;//认证token，加入http请求的Authorization中，Authorization: Bearer ${token}
+  int64 expiredTime = 2;//token有效时长
+}

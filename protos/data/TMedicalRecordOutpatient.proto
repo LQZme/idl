@@ -189,6 +189,7 @@ message TMedicalRecordOutpatient {
 message GetTMedicalRecordOutpatientRequest {
   int64 id = 1;
   string patientId = 2;
+  string outpatientId = 3;//病例号
 }
 
 message CreateTMedicalRecordOutpatientRequest {
