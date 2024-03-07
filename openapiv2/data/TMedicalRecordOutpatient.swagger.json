@@ -144,6 +144,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "outpatientId",
+            "description": "病例号",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
