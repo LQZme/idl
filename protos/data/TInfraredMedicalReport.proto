@@ -69,6 +69,8 @@ message BreastExamReport {
   string radio_Value = 9;
   string skin_lesions = 10;
   string depressed = 11;
+  string degreeNum = 12;
+  string compareState = 13;
 }
 
 message LeftBreast {
