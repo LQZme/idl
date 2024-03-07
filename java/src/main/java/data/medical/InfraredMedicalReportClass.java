@@ -1333,6 +1333,30 @@ public final class InfraredMedicalReportClass {
      */
     com.google.protobuf.ByteString
         getDepressedBytes();
+
+    /**
+     * <code>string degreeNum = 12;</code>
+     * @return The degreeNum.
+     */
+    java.lang.String getDegreeNum();
+    /**
+     * <code>string degreeNum = 12;</code>
+     * @return The bytes for degreeNum.
+     */
+    com.google.protobuf.ByteString
+        getDegreeNumBytes();
+
+    /**
+     * <code>string compareState = 13;</code>
+     * @return The compareState.
+     */
+    java.lang.String getCompareState();
+    /**
+     * <code>string compareState = 13;</code>
+     * @return The bytes for compareState.
+     */
+    com.google.protobuf.ByteString
+        getCompareStateBytes();
   }
   /**
    * <pre>
@@ -1358,6 +1382,8 @@ public final class InfraredMedicalReportClass {
       radioValue_ = "";
       skinLesions_ = "";
       depressed_ = "";
+      degreeNum_ = "";
+      compareState_ = "";
     }
 
     @java.lang.Override
@@ -1761,6 +1787,84 @@ public final class InfraredMedicalReportClass {
       }
     }
 
+    public static final int DEGREENUM_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object degreeNum_ = "";
+    /**
+     * <code>string degreeNum = 12;</code>
+     * @return The degreeNum.
+     */
+    @java.lang.Override
+    public java.lang.String getDegreeNum() {
+      java.lang.Object ref = degreeNum_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        degreeNum_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string degreeNum = 12;</code>
+     * @return The bytes for degreeNum.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDegreeNumBytes() {
+      java.lang.Object ref = degreeNum_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        degreeNum_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int COMPARESTATE_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object compareState_ = "";
+    /**
+     * <code>string compareState = 13;</code>
+     * @return The compareState.
+     */
+    @java.lang.Override
+    public java.lang.String getCompareState() {
+      java.lang.Object ref = compareState_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        compareState_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string compareState = 13;</code>
+     * @return The bytes for compareState.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCompareStateBytes() {
+      java.lang.Object ref = compareState_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        compareState_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1807,6 +1911,12 @@ public final class InfraredMedicalReportClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(depressed_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 11, depressed_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(degreeNum_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, degreeNum_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(compareState_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, compareState_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1855,6 +1965,12 @@ public final class InfraredMedicalReportClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(depressed_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, depressed_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(degreeNum_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, degreeNum_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(compareState_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, compareState_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1905,6 +2021,10 @@ public final class InfraredMedicalReportClass {
           .equals(other.getSkinLesions())) return false;
       if (!getDepressed()
           .equals(other.getDepressed())) return false;
+      if (!getDegreeNum()
+          .equals(other.getDegreeNum())) return false;
+      if (!getCompareState()
+          .equals(other.getCompareState())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1950,6 +2070,10 @@ public final class InfraredMedicalReportClass {
       hash = (53 * hash) + getSkinLesions().hashCode();
       hash = (37 * hash) + DEPRESSED_FIELD_NUMBER;
       hash = (53 * hash) + getDepressed().hashCode();
+      hash = (37 * hash) + DEGREENUM_FIELD_NUMBER;
+      hash = (53 * hash) + getDegreeNum().hashCode();
+      hash = (37 * hash) + COMPARESTATE_FIELD_NUMBER;
+      hash = (53 * hash) + getCompareState().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2124,6 +2248,8 @@ public final class InfraredMedicalReportClass {
         radioValue_ = "";
         skinLesions_ = "";
         depressed_ = "";
+        degreeNum_ = "";
+        compareState_ = "";
         return this;
       }
 
@@ -2213,6 +2339,12 @@ public final class InfraredMedicalReportClass {
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
           result.depressed_ = depressed_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.degreeNum_ = degreeNum_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.compareState_ = compareState_;
         }
       }
 
@@ -2349,6 +2481,16 @@ public final class InfraredMedicalReportClass {
           bitField0_ |= 0x00000400;
           onChanged();
         }
+        if (!other.getDegreeNum().isEmpty()) {
+          degreeNum_ = other.degreeNum_;
+          bitField0_ |= 0x00000800;
+          onChanged();
+        }
+        if (!other.getCompareState().isEmpty()) {
+          compareState_ = other.compareState_;
+          bitField0_ |= 0x00001000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -2454,6 +2596,16 @@ public final class InfraredMedicalReportClass {
                 bitField0_ |= 0x00000400;
                 break;
               } // case 90
+              case 98: {
+                degreeNum_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 98
+              case 106: {
+                compareState_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3783,6 +3935,150 @@ public final class InfraredMedicalReportClass {
         checkByteStringIsUtf8(value);
         depressed_ = value;
         bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object degreeNum_ = "";
+      /**
+       * <code>string degreeNum = 12;</code>
+       * @return The degreeNum.
+       */
+      public java.lang.String getDegreeNum() {
+        java.lang.Object ref = degreeNum_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          degreeNum_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string degreeNum = 12;</code>
+       * @return The bytes for degreeNum.
+       */
+      public com.google.protobuf.ByteString
+          getDegreeNumBytes() {
+        java.lang.Object ref = degreeNum_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          degreeNum_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string degreeNum = 12;</code>
+       * @param value The degreeNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDegreeNum(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        degreeNum_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string degreeNum = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDegreeNum() {
+        degreeNum_ = getDefaultInstance().getDegreeNum();
+        bitField0_ = (bitField0_ & ~0x00000800);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string degreeNum = 12;</code>
+       * @param value The bytes for degreeNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDegreeNumBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        degreeNum_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object compareState_ = "";
+      /**
+       * <code>string compareState = 13;</code>
+       * @return The compareState.
+       */
+      public java.lang.String getCompareState() {
+        java.lang.Object ref = compareState_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          compareState_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string compareState = 13;</code>
+       * @return The bytes for compareState.
+       */
+      public com.google.protobuf.ByteString
+          getCompareStateBytes() {
+        java.lang.Object ref = compareState_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          compareState_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string compareState = 13;</code>
+       * @param value The compareState to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCompareState(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        compareState_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string compareState = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCompareState() {
+        compareState_ = getDefaultInstance().getCompareState();
+        bitField0_ = (bitField0_ & ~0x00001000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string compareState = 13;</code>
+       * @param value The bytes for compareState to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCompareStateBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        compareState_ = value;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -28290,7 +28586,7 @@ public final class InfraredMedicalReportClass {
       "/infrared_v2_algorithm/infrared_v2_algor" +
       "ithm.proto\"[\n\005Brain\022\022\n\nrisk_level\030\001 \001(\t\022" +
       "\031\n\021check_description\030\002 \001(\t\022\014\n\004heat\030\003 \001(\t" +
-      "\022\025\n\rischemic_site\030\004 \001(\t\"\224\003\n\020BreastExamRe" +
+      "\022\025\n\rischemic_site\030\004 \001(\t\"\275\003\n\020BreastExamRe" +
       "port\022&\n\004left\030\001 \001(\0132\030.data.medical.LeftBr" +
       "east\022(\n\005right\030\002 \001(\0132\031.data.medical.Right" +
       "Breast\022=\n\024axillary_lymph_nodes\030\003 \003(\0132\037.d" +
@@ -28300,89 +28596,90 @@ public final class InfraredMedicalReportClass {
       "\022,\n\016artery_checked\030\007 \003(\0132\024.data.medical." +
       "Artery\022(\n\010position\030\010 \001(\0132\026.data.medical." +
       "Position\022\023\n\013radio_Value\030\t \001(\t\022\024\n\014skin_le" +
-      "sions\030\n \001(\t\022\021\n\tdepressed\030\013 \001(\t\"v\n\nLeftBr" +
-      "east\022\022\n\nimpression\030\001 \001(\t\022-\n\013heat_source\030" +
-      "\002 \003(\0132\030.data.medical.HeatSource\022\025\n\rnippl" +
-      "e_areola\030\003 \001(\t\022\016\n\006armpit\030\004 \001(\t\"w\n\013RightB" +
+      "sions\030\n \001(\t\022\021\n\tdepressed\030\013 \001(\t\022\021\n\tdegree" +
+      "Num\030\014 \001(\t\022\024\n\014compareState\030\r \001(\t\"v\n\nLeftB" +
       "reast\022\022\n\nimpression\030\001 \001(\t\022-\n\013heat_source" +
       "\030\002 \003(\0132\030.data.medical.HeatSource\022\025\n\rnipp" +
-      "le_areola\030\003 \001(\t\022\016\n\006armpit\030\004 \001(\t\"*\n\nHeatS" +
-      "ource\022\r\n\005label\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\"O\n\021A" +
-      "xillaryLymphNode\022\n\n\002id\030\001 \001(\005\022\022\n\nrisk_lev" +
-      "el\030\002 \001(\t\022\032\n\022artery_description\030\003 \001(\t\"j\n\017" +
-      "ArmpitOtherDesc\022\034\n\024symmetry_description\030" +
-      "\001 \001(\t\022\033\n\023uniform_description\030\002 \001(\t\022\034\n\024gr" +
-      "adient_description\030\003 \001(\t\"\010\n\006Artery\"\n\n\010Po" +
-      "sition\"\230\002\n\010RiskDict\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030" +
-      "\002 \001(\t\022\022\n\nrisk_level\030\003 \001(\t\022\031\n\021check_descr" +
-      "iption\030\004 \001(\t\022!\n\031check_project_descriptio" +
-      "n\030\005 \001(\t\022\032\n\022danger_description\030\006 \001(\t\022\026\n\016d" +
-      "iet_recommend\030\007 \001(\t\022\026\n\016day_suggestion\030\010 " +
-      "\001(\t\022\030\n\020drug_description\030\t \001(\t\022\033\n\023surgery" +
-      "_description\030\n \001(\t\022\017\n\007science\030\013 \001(\t\022\014\n\004h" +
-      "eat\030\014 \001(\t\"\036\n\nGetRequest\022\020\n\010check_id\030\001 \001(" +
-      "\t\"/\n\rGetOneRequest\022\020\n\010check_id\030\001 \001(\t\022\014\n\004" +
-      "type\030\002 \001(\t\"\"\n\016GetListRequest\022\020\n\010check_id" +
-      "\030\001 \001(\t\"\256\001\n\013GetResponse\0223\n\006report\030\001 \001(\0132#" +
-      ".data.medical.InfraredMedicalReport\0221\n\014c" +
-      "heck_record\030\002 \001(\0132\033.data.medical.CheckRe" +
-      "cordVo\0227\n\ncheck_info\030\003 \003(\0132#.data.medica" +
-      "l.InfraredCheckResponse\"\261\001\n\016GetOneRespon" +
-      "se\0223\n\006report\030\001 \001(\0132#.data.medical.Infrar" +
-      "edMedicalReport\0221\n\014check_record\030\002 \001(\0132\033." +
-      "data.medical.CheckRecordVo\0227\n\ncheck_info" +
-      "\030\003 \003(\0132#.data.medical.InfraredCheckRespo" +
-      "nse\"\262\001\n\017GetListResponse\0223\n\006report\030\001 \003(\0132" +
+      "le_areola\030\003 \001(\t\022\016\n\006armpit\030\004 \001(\t\"w\n\013Right" +
+      "Breast\022\022\n\nimpression\030\001 \001(\t\022-\n\013heat_sourc" +
+      "e\030\002 \003(\0132\030.data.medical.HeatSource\022\025\n\rnip" +
+      "ple_areola\030\003 \001(\t\022\016\n\006armpit\030\004 \001(\t\"*\n\nHeat" +
+      "Source\022\r\n\005label\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\"O\n\021" +
+      "AxillaryLymphNode\022\n\n\002id\030\001 \001(\005\022\022\n\nrisk_le" +
+      "vel\030\002 \001(\t\022\032\n\022artery_description\030\003 \001(\t\"j\n" +
+      "\017ArmpitOtherDesc\022\034\n\024symmetry_description" +
+      "\030\001 \001(\t\022\033\n\023uniform_description\030\002 \001(\t\022\034\n\024g" +
+      "radient_description\030\003 \001(\t\"\010\n\006Artery\"\n\n\010P" +
+      "osition\"\230\002\n\010RiskDict\022\n\n\002id\030\001 \001(\003\022\014\n\004code" +
+      "\030\002 \001(\t\022\022\n\nrisk_level\030\003 \001(\t\022\031\n\021check_desc" +
+      "ription\030\004 \001(\t\022!\n\031check_project_descripti" +
+      "on\030\005 \001(\t\022\032\n\022danger_description\030\006 \001(\t\022\026\n\016" +
+      "diet_recommend\030\007 \001(\t\022\026\n\016day_suggestion\030\010" +
+      " \001(\t\022\030\n\020drug_description\030\t \001(\t\022\033\n\023surger" +
+      "y_description\030\n \001(\t\022\017\n\007science\030\013 \001(\t\022\014\n\004" +
+      "heat\030\014 \001(\t\"\036\n\nGetRequest\022\020\n\010check_id\030\001 \001" +
+      "(\t\"/\n\rGetOneRequest\022\020\n\010check_id\030\001 \001(\t\022\014\n" +
+      "\004type\030\002 \001(\t\"\"\n\016GetListRequest\022\020\n\010check_i" +
+      "d\030\001 \001(\t\"\256\001\n\013GetResponse\0223\n\006report\030\001 \001(\0132" +
       "#.data.medical.InfraredMedicalReport\0221\n\014" +
       "check_record\030\002 \001(\0132\033.data.medical.CheckR" +
       "ecordVo\0227\n\ncheck_info\030\003 \003(\0132#.data.medic" +
-      "al.InfraredCheckResponse\"\206\010\n\025InfraredMed" +
-      "icalReport\022\021\n\treport_id\030\002 \001(\t\022\020\n\010check_i" +
-      "d\030\003 \001(\t\022\023\n\013report_time\030\004 \001(\t\022\021\n\tdoctor_i" +
-      "d\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001(\t\022\030\n\020last_upd" +
-      "ate_time\030\007 \001(\t\022\036\n\026report_recommendations" +
-      "\030\010 \001(\t\022\022\n\npatient_id\030\t \001(\t\022\024\n\014patient_na" +
-      "me\030\n \001(\t\022\023\n\013patient_age\030\013 \001(\003\022\023\n\013patient" +
-      "_sex\030\014 \001(\003\0224\n\ncheck_list\030\r \003(\0132 .western" +
-      "_algorithm.CheckListItem\022:\n\rpositive_lis" +
-      "t\030\016 \003(\0132#.western_algorithm.PositiveList" +
-      "Item\022>\n\021alg_positive_list\030\023 \003(\0132#.wester" +
-      "n_algorithm.PositiveListItem\0220\n\010hb_temps" +
-      "\030\017 \003(\0132\036.infrared_v2_algorithm.HbTemps\022:" +
-      "\n\022ren_du_temperature\030\020 \003(\0132\036.infrared_v2" +
-      "_algorithm.HbTemps\022,\n\014sympton_list\030\021 \003(\013" +
-      "2\026.data.medical.Syndrome\0229\n\020alg_sympton_" +
-      "list\030\024 \003(\0132\037.infrared_v2_algorithm.Syndr" +
-      "ome\0229\n\014constitution\030\022 \003(\0132#.infrared_v2_" +
-      "algorithm.Constitution\022=\n\020alg_constituti" +
-      "on\030\025 \003(\0132#.infrared_v2_algorithm.Constit" +
-      "ution\022\016\n\006status\030\026 \001(\003\022\023\n\013clinic_code\030\027 \001" +
-      "(\t\022\023\n\013clinic_name\030\030 \001(\t\022\030\n\020application_t" +
-      "ime\030\031 \001(\t\022\022\n\ncheck_time\030\032 \001(\t\022=\n\017sub_hea" +
-      "lth_list\030\033 \003(\0132$.western_algorithm.SubHe" +
-      "althListItem\022\014\n\004type\030\034 \001(\t\022\017\n\007version\030\035 " +
-      "\001(\t\022\024\n\014display_name\030\036 \001(\t\022\017\n\007content\030\037 \001" +
-      "(\t\022\r\n\005phone\030  \001(\t\"K\n\010Syndrome\022\014\n\004name\030\001 " +
-      "\001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013performance\030\003 \001(\t\022\016" +
-      "\n\006notice\030\004 \001(\t2\207\005\n\034InfraredMedicalReport" +
-      "Service\022j\n\003Get\022\030.data.medical.GetRequest" +
-      "\032\031.data.medical.GetResponse\".\202\323\344\223\002(\022&/v1" +
-      "/infrared/medical/report/{check_id}\022z\n\006G" +
-      "etOne\022\033.data.medical.GetOneRequest\032\034.dat" +
-      "a.medical.GetOneResponse\"5\202\323\344\223\002/\022-/v1/in" +
-      "frared/medical/report/{check_id}/{type}\022" +
-      "{\n\007GetList\022\034.data.medical.GetListRequest" +
-      "\032\035.data.medical.GetListResponse\"3\202\323\344\223\002-\022" +
-      "+/v1/infrared/medical/report/list/{check" +
-      "_id}\022z\n\006Create\022#.data.medical.InfraredMe" +
-      "dicalReport\032#.data.medical.InfraredMedic" +
-      "alReport\"&\202\323\344\223\002 \"\033/v1/infrared/medical/r" +
-      "eport:\001*\022\205\001\n\006Update\022#.data.medical.Infra" +
-      "redMedicalReport\032#.data.medical.Infrared" +
-      "MedicalReport\"1\202\323\344\223\002+\"&/v1/infrared/medi" +
-      "cal/report/{check_id}:\001*BR\n\014data.medical" +
-      "B\032InfraredMedicalReportClassZ&gitlab.yzy" +
-      "gs.com/physician/idl/go/datab\006proto3"
+      "al.InfraredCheckResponse\"\261\001\n\016GetOneRespo" +
+      "nse\0223\n\006report\030\001 \001(\0132#.data.medical.Infra" +
+      "redMedicalReport\0221\n\014check_record\030\002 \001(\0132\033" +
+      ".data.medical.CheckRecordVo\0227\n\ncheck_inf" +
+      "o\030\003 \003(\0132#.data.medical.InfraredCheckResp" +
+      "onse\"\262\001\n\017GetListResponse\0223\n\006report\030\001 \003(\013" +
+      "2#.data.medical.InfraredMedicalReport\0221\n" +
+      "\014check_record\030\002 \001(\0132\033.data.medical.Check" +
+      "RecordVo\0227\n\ncheck_info\030\003 \003(\0132#.data.medi" +
+      "cal.InfraredCheckResponse\"\206\010\n\025InfraredMe" +
+      "dicalReport\022\021\n\treport_id\030\002 \001(\t\022\020\n\010check_" +
+      "id\030\003 \001(\t\022\023\n\013report_time\030\004 \001(\t\022\021\n\tdoctor_" +
+      "id\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001(\t\022\030\n\020last_up" +
+      "date_time\030\007 \001(\t\022\036\n\026report_recommendation" +
+      "s\030\010 \001(\t\022\022\n\npatient_id\030\t \001(\t\022\024\n\014patient_n" +
+      "ame\030\n \001(\t\022\023\n\013patient_age\030\013 \001(\003\022\023\n\013patien" +
+      "t_sex\030\014 \001(\003\0224\n\ncheck_list\030\r \003(\0132 .wester" +
+      "n_algorithm.CheckListItem\022:\n\rpositive_li" +
+      "st\030\016 \003(\0132#.western_algorithm.PositiveLis" +
+      "tItem\022>\n\021alg_positive_list\030\023 \003(\0132#.weste" +
+      "rn_algorithm.PositiveListItem\0220\n\010hb_temp" +
+      "s\030\017 \003(\0132\036.infrared_v2_algorithm.HbTemps\022" +
+      ":\n\022ren_du_temperature\030\020 \003(\0132\036.infrared_v" +
+      "2_algorithm.HbTemps\022,\n\014sympton_list\030\021 \003(" +
+      "\0132\026.data.medical.Syndrome\0229\n\020alg_sympton" +
+      "_list\030\024 \003(\0132\037.infrared_v2_algorithm.Synd" +
+      "rome\0229\n\014constitution\030\022 \003(\0132#.infrared_v2" +
+      "_algorithm.Constitution\022=\n\020alg_constitut" +
+      "ion\030\025 \003(\0132#.infrared_v2_algorithm.Consti" +
+      "tution\022\016\n\006status\030\026 \001(\003\022\023\n\013clinic_code\030\027 " +
+      "\001(\t\022\023\n\013clinic_name\030\030 \001(\t\022\030\n\020application_" +
+      "time\030\031 \001(\t\022\022\n\ncheck_time\030\032 \001(\t\022=\n\017sub_he" +
+      "alth_list\030\033 \003(\0132$.western_algorithm.SubH" +
+      "ealthListItem\022\014\n\004type\030\034 \001(\t\022\017\n\007version\030\035" +
+      " \001(\t\022\024\n\014display_name\030\036 \001(\t\022\017\n\007content\030\037 " +
+      "\001(\t\022\r\n\005phone\030  \001(\t\"K\n\010Syndrome\022\014\n\004name\030\001" +
+      " \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013performance\030\003 \001(\t\022" +
+      "\016\n\006notice\030\004 \001(\t2\207\005\n\034InfraredMedicalRepor" +
+      "tService\022j\n\003Get\022\030.data.medical.GetReques" +
+      "t\032\031.data.medical.GetResponse\".\202\323\344\223\002(\022&/v" +
+      "1/infrared/medical/report/{check_id}\022z\n\006" +
+      "GetOne\022\033.data.medical.GetOneRequest\032\034.da" +
+      "ta.medical.GetOneResponse\"5\202\323\344\223\002/\022-/v1/i" +
+      "nfrared/medical/report/{check_id}/{type}" +
+      "\022{\n\007GetList\022\034.data.medical.GetListReques" +
+      "t\032\035.data.medical.GetListResponse\"3\202\323\344\223\002-" +
+      "\022+/v1/infrared/medical/report/list/{chec" +
+      "k_id}\022z\n\006Create\022#.data.medical.InfraredM" +
+      "edicalReport\032#.data.medical.InfraredMedi" +
+      "calReport\"&\202\323\344\223\002 \"\033/v1/infrared/medical/" +
+      "report:\001*\022\205\001\n\006Update\022#.data.medical.Infr" +
+      "aredMedicalReport\032#.data.medical.Infrare" +
+      "dMedicalReport\"1\202\323\344\223\002+\"&/v1/infrared/med" +
+      "ical/report/{check_id}:\001*BR\n\014data.medica" +
+      "lB\032InfraredMedicalReportClassZ&gitlab.yz" +
+      "ygs.com/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -28403,7 +28700,7 @@ public final class InfraredMedicalReportClass {
     internal_static_data_medical_BreastExamReport_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_BreastExamReport_descriptor,
-        new java.lang.String[] { "Left", "Right", "AxillaryLymphNodes", "Risk", "Recommend", "ArmpitOtherDesc", "ArteryChecked", "Position", "RadioValue", "SkinLesions", "Depressed", });
+        new java.lang.String[] { "Left", "Right", "AxillaryLymphNodes", "Risk", "Recommend", "ArmpitOtherDesc", "ArteryChecked", "Position", "RadioValue", "SkinLesions", "Depressed", "DegreeNum", "CompareState", });
     internal_static_data_medical_LeftBreast_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_data_medical_LeftBreast_fieldAccessorTable = new
