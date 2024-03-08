@@ -4527,6 +4527,40 @@
 				]
 			}
 		},
+		"/v1/mechanism/opt/init": {
+			"get": {
+				"operationId": "MechanismOptInfoService_init",
+				"parameters": [
+					{
+						"description": "机构编码",
+						"format": "int32",
+						"in": "query",
+						"name": "mechanismCode",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "机构模块初始化",
+				"tags": [
+					"MechanismOptInfoService"
+				]
+			}
+		},
 		"/v1/mechanism_authorize_change/{mechanism_code}": {
 			"put": {
 				"operationId": "MechanismConfigService_MechanismAuthorizeChangeStatus",
