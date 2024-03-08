@@ -4533,11 +4533,10 @@
 				"parameters": [
 					{
 						"description": "机构编码",
-						"format": "int32",
 						"in": "query",
 						"name": "mechanismCode",
 						"required": false,
-						"type": "integer"
+						"type": "string"
 					}
 				],
 				"responses": {
