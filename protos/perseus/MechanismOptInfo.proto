@@ -20,6 +20,6 @@ service MechanismOptInfoService{
 
 message MechanismOptInfoInit{
 
-  int32 mechanismCode = 1; //机构编码
+  string mechanismCode = 1; //机构编码
 
 }
