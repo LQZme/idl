@@ -1,0 +1,25 @@
+syntax = "proto3";
+package perseus;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/perseus";
+option java_package = "perseus";
+option java_outer_classname = "Perseus";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/wrappers.proto";
+
+service MechanismOptInfoService{
+
+  //机构模块初始化
+  rpc init(MechanismOptInfoInit) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      get: "/v1/mechanism/opt/init"
+    };
+  };
+}
+
+message MechanismOptInfoInit{
+
+  int32 mechanismCode = 1; //机构编码
+
+}
