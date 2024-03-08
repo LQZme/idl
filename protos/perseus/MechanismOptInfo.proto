@@ -23,6 +23,13 @@ service MechanismOptInfoService{
       get: "/v1/mechanism/opt/page"
     };
   };
+
+  //二级菜单下拉列表
+  rpc mechanismMenuList(MechanismMenuList) returns(MechanismOptInfoPageResponse) {
+    option (google.api.http) = {
+      get: "/v1/mechanism/menu/list"
+    };
+  };
 }
 
 message MechanismOptInfoInit{
@@ -66,5 +73,25 @@ message MechanismOptInfoPageResponseResult{
   string updaterName = 5; //更新人
 
   string updateTime = 6; //更新时间
+
+}
+
+message MechanismMenuList{
+
+  int32 mechanismId = 1; //机构id
+
+}
+
+message MechanismMenuListResponse{
+
+  repeated MechanismMenuListResponseResult menuList = 1;//菜单集合
+
+}
+
+message MechanismMenuListResponseResult{
+
+  int32 id = 1 ; //菜单id
+
+  string name = 2; //菜单名称
 
 }
