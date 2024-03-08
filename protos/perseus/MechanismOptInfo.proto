@@ -16,6 +16,13 @@ service MechanismOptInfoService{
       get: "/v1/mechanism/opt/init"
     };
   };
+
+  //机构模块分页
+  rpc mechanismOptPage(MechanismOptInfoPageQuery) returns(MechanismOptInfoPageResponse) {
+    option (google.api.http) = {
+      get: "/v1/mechanism/opt/page"
+    };
+  };
 }
 
 message MechanismOptInfoInit{
@@ -25,5 +32,39 @@ message MechanismOptInfoInit{
   string userId = 2; //操作人
 
   string userName = 3; //操作人名称
+
+}
+
+message MechanismOptInfoPageQuery{
+
+  string mechanismCode = 1; //机构编码
+
+  int32 pageNo = 2; //页码
+
+  int32 pageSize = 3; //页量
+
+}
+
+message MechanismOptInfoPageResponse{
+
+  int32 total = 1; //总数量
+
+  repeated MechanismOptInfoPageResponseResult items = 2 ; // 分页数据
+
+}
+
+message MechanismOptInfoPageResponseResult{
+
+  int32 mechanismId = 1; //机构id
+
+  string mechanismCode = 2; //机构编码
+
+  string mechanismName = 3; //机构名称
+
+  string mechanismMenuOptName = 4; //机构模块操作项名称
+
+  string updaterName = 5; //更新人
+
+  string updateTime = 6; //更新时间
 
 }
