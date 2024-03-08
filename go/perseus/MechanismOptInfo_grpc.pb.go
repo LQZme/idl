@@ -25,6 +25,8 @@ const _ = grpc.SupportPackageIsVersion7
 type MechanismOptInfoServiceClient interface {
 	// 机构模块初始化
 	Init(ctx context.Context, in *MechanismOptInfoInit, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 机构模块分页
+	MechanismOptPage(ctx context.Context, in *MechanismOptInfoPageQuery, opts ...grpc.CallOption) (*MechanismOptInfoPageResponse, error)
 }
 
 type mechanismOptInfoServiceClient struct {
@@ -44,12 +46,23 @@ func (c *mechanismOptInfoServiceClient) Init(ctx context.Context, in *MechanismO
 	return out, nil
 }
 
+func (c *mechanismOptInfoServiceClient) MechanismOptPage(ctx context.Context, in *MechanismOptInfoPageQuery, opts ...grpc.CallOption) (*MechanismOptInfoPageResponse, error) {
+	out := new(MechanismOptInfoPageResponse)
+	err := c.cc.Invoke(ctx, "/perseus.MechanismOptInfoService/mechanismOptPage", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MechanismOptInfoServiceServer is the server API for MechanismOptInfoService service.
 // All implementations must embed UnimplementedMechanismOptInfoServiceServer
 // for forward compatibility
 type MechanismOptInfoServiceServer interface {
 	// 机构模块初始化
 	Init(context.Context, *MechanismOptInfoInit) (*emptypb.Empty, error)
+	// 机构模块分页
+	MechanismOptPage(context.Context, *MechanismOptInfoPageQuery) (*MechanismOptInfoPageResponse, error)
 	mustEmbedUnimplementedMechanismOptInfoServiceServer()
 }
 
@@ -59,6 +72,9 @@ type UnimplementedMechanismOptInfoServiceServer struct {
 
 func (UnimplementedMechanismOptInfoServiceServer) Init(context.Context, *MechanismOptInfoInit) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Init not implemented")
+}
+func (UnimplementedMechanismOptInfoServiceServer) MechanismOptPage(context.Context, *MechanismOptInfoPageQuery) (*MechanismOptInfoPageResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method MechanismOptPage not implemented")
 }
 func (UnimplementedMechanismOptInfoServiceServer) mustEmbedUnimplementedMechanismOptInfoServiceServer() {
 }
@@ -92,6 +108,24 @@ func _MechanismOptInfoService_Init_Handler(srv interface{}, ctx context.Context,
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MechanismOptInfoService_MechanismOptPage_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(MechanismOptInfoPageQuery)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MechanismOptInfoServiceServer).MechanismOptPage(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/perseus.MechanismOptInfoService/mechanismOptPage",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MechanismOptInfoServiceServer).MechanismOptPage(ctx, req.(*MechanismOptInfoPageQuery))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MechanismOptInfoService_ServiceDesc is the grpc.ServiceDesc for MechanismOptInfoService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -102,6 +136,10 @@ var MechanismOptInfoService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "init",
 			Handler:    _MechanismOptInfoService_Init_Handler,
+		},
+		{
+			MethodName: "mechanismOptPage",
+			Handler:    _MechanismOptInfoService_MechanismOptPage_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

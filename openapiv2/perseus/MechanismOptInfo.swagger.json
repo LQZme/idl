@@ -62,9 +62,105 @@
           "MechanismOptInfoService"
         ]
       }
+    },
+    "/v1/mechanism/opt/page": {
+      "get": {
+        "summary": "机构模块分页",
+        "operationId": "MechanismOptInfoService_mechanismOptPage",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/perseusMechanismOptInfoPageResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanismCode",
+            "description": "机构编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "pageNo",
+            "description": "页码",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "pageSize",
+            "description": "页量",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "MechanismOptInfoService"
+        ]
+      }
     }
   },
   "definitions": {
+    "perseusMechanismOptInfoPageResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总数量"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusMechanismOptInfoPageResponseResult"
+          },
+          "title": "分页数据"
+        }
+      }
+    },
+    "perseusMechanismOptInfoPageResponseResult": {
+      "type": "object",
+      "properties": {
+        "mechanismId": {
+          "type": "integer",
+          "format": "int32",
+          "title": "机构id"
+        },
+        "mechanismCode": {
+          "type": "string",
+          "title": "机构编码"
+        },
+        "mechanismName": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "mechanismMenuOptName": {
+          "type": "string",
+          "title": "机构模块操作项名称"
+        },
+        "updaterName": {
+          "type": "string",
+          "title": "更新人"
+        },
+        "updateTime": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
     "protobufAny": {
       "type": "object",
       "properties": {
