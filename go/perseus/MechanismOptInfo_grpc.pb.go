@@ -28,7 +28,7 @@ type MechanismOptInfoServiceClient interface {
 	// 机构模块分页
 	MechanismOptPage(ctx context.Context, in *MechanismOptInfoPageQuery, opts ...grpc.CallOption) (*MechanismOptInfoPageResponse, error)
 	// 二级菜单下拉列表
-	MechanismMenuList(ctx context.Context, in *MechanismMenuList, opts ...grpc.CallOption) (*MechanismOptInfoPageResponse, error)
+	MechanismMenuList(ctx context.Context, in *MechanismMenuList, opts ...grpc.CallOption) (*MechanismMenuListResponse, error)
 }
 
 type mechanismOptInfoServiceClient struct {
@@ -57,8 +57,8 @@ func (c *mechanismOptInfoServiceClient) MechanismOptPage(ctx context.Context, in
 	return out, nil
 }
 
-func (c *mechanismOptInfoServiceClient) MechanismMenuList(ctx context.Context, in *MechanismMenuList, opts ...grpc.CallOption) (*MechanismOptInfoPageResponse, error) {
-	out := new(MechanismOptInfoPageResponse)
+func (c *mechanismOptInfoServiceClient) MechanismMenuList(ctx context.Context, in *MechanismMenuList, opts ...grpc.CallOption) (*MechanismMenuListResponse, error) {
+	out := new(MechanismMenuListResponse)
 	err := c.cc.Invoke(ctx, "/perseus.MechanismOptInfoService/mechanismMenuList", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -75,7 +75,7 @@ type MechanismOptInfoServiceServer interface {
 	// 机构模块分页
 	MechanismOptPage(context.Context, *MechanismOptInfoPageQuery) (*MechanismOptInfoPageResponse, error)
 	// 二级菜单下拉列表
-	MechanismMenuList(context.Context, *MechanismMenuList) (*MechanismOptInfoPageResponse, error)
+	MechanismMenuList(context.Context, *MechanismMenuList) (*MechanismMenuListResponse, error)
 	mustEmbedUnimplementedMechanismOptInfoServiceServer()
 }
 
@@ -89,7 +89,7 @@ func (UnimplementedMechanismOptInfoServiceServer) Init(context.Context, *Mechani
 func (UnimplementedMechanismOptInfoServiceServer) MechanismOptPage(context.Context, *MechanismOptInfoPageQuery) (*MechanismOptInfoPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MechanismOptPage not implemented")
 }
-func (UnimplementedMechanismOptInfoServiceServer) MechanismMenuList(context.Context, *MechanismMenuList) (*MechanismOptInfoPageResponse, error) {
+func (UnimplementedMechanismOptInfoServiceServer) MechanismMenuList(context.Context, *MechanismMenuList) (*MechanismMenuListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MechanismMenuList not implemented")
 }
 func (UnimplementedMechanismOptInfoServiceServer) mustEmbedUnimplementedMechanismOptInfoServiceServer() {

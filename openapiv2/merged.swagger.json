@@ -4544,7 +4544,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/perseusMechanismOptInfoPageResponse"
+							"$ref": "#/definitions/perseusMechanismMenuListResponse"
 						}
 					},
 					"default": {
@@ -24600,6 +24600,33 @@
 				},
 				"sex": {
 					"title": "患者性别",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMechanismMenuListResponse": {
+			"properties": {
+				"menuList": {
+					"items": {
+						"$ref": "#/definitions/perseusMechanismMenuListResponseResult",
+						"type": "object"
+					},
+					"title": "菜单集合",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMechanismMenuListResponseResult": {
+			"properties": {
+				"id": {
+					"format": "int32",
+					"title": "菜单id",
+					"type": "integer"
+				},
+				"name": {
+					"title": "菜单名称",
 					"type": "string"
 				}
 			},

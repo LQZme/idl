@@ -6277,18 +6277,18 @@ public final class Perseus {
       "nuListResponse\022:\n\010menuList\030\001 \003(\0132(.perse" +
       "us.MechanismMenuListResponseResult\";\n\037Me" +
       "chanismMenuListResponseResult\022\n\n\002id\030\001 \001(" +
-      "\005\022\014\n\004name\030\002 \001(\t2\360\002\n\027MechanismOptInfoServ" +
+      "\005\022\014\n\004name\030\002 \001(\t2\355\002\n\027MechanismOptInfoServ" +
       "ice\022]\n\004init\022\035.perseus.MechanismOptInfoIn" +
       "it\032\026.google.protobuf.Empty\"\036\202\323\344\223\002\030\022\026/v1/" +
       "mechanism/opt/init\022}\n\020mechanismOptPage\022\"" +
       ".perseus.MechanismOptInfoPageQuery\032%.per" +
       "seus.MechanismOptInfoPageResponse\"\036\202\323\344\223\002" +
-      "\030\022\026/v1/mechanism/opt/page\022w\n\021mechanismMe" +
-      "nuList\022\032.perseus.MechanismMenuList\032%.per" +
-      "seus.MechanismOptInfoPageResponse\"\037\202\323\344\223\002" +
-      "\031\022\027/v1/mechanism/menu/listB=\n\007perseusB\007P" +
-      "erseusZ)gitlab.yzygs.com/physician/idl/g" +
-      "o/perseusb\006proto3"
+      "\030\022\026/v1/mechanism/opt/page\022t\n\021mechanismMe" +
+      "nuList\022\032.perseus.MechanismMenuList\032\".per" +
+      "seus.MechanismMenuListResponse\"\037\202\323\344\223\002\031\022\027" +
+      "/v1/mechanism/menu/listB=\n\007perseusB\007Pers" +
+      "eusZ)gitlab.yzygs.com/physician/idl/go/p" +
+      "erseusb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
