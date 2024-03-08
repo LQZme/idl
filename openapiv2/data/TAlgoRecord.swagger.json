@@ -244,6 +244,10 @@
     "medicalTAlgoRecord": {
       "type": "object",
       "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
         "checkId": {
           "type": "string",
           "title": "检查id"
