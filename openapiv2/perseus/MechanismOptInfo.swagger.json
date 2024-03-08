@@ -42,6 +42,20 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "userId",
+            "description": "操作人",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "userName",
+            "description": "操作人名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
