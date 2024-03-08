@@ -25,7 +25,7 @@ service MechanismOptInfoService{
   };
 
   //二级菜单下拉列表
-  rpc mechanismMenuList(MechanismMenuList) returns(MechanismOptInfoPageResponse) {
+  rpc mechanismMenuList(MechanismMenuList) returns(MechanismMenuListResponse) {
     option (google.api.http) = {
       get: "/v1/mechanism/menu/list"
     };
