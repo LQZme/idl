@@ -4537,6 +4537,20 @@
 						"name": "mechanismCode",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "操作人",
+						"in": "query",
+						"name": "userId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "操作人名称",
+						"in": "query",
+						"name": "userName",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {

@@ -59,6 +59,10 @@ func (m *MechanismOptInfoInit) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
+	// no validation rules for UserId
+
+	// no validation rules for UserName
+
 	if len(errors) > 0 {
 		return MechanismOptInfoInitMultiError(errors)
 	}
