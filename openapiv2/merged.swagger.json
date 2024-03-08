@@ -4527,6 +4527,39 @@
 				]
 			}
 		},
+		"/v1/mechanism/menu/list": {
+			"get": {
+				"operationId": "MechanismOptInfoService_mechanismMenuList",
+				"parameters": [
+					{
+						"description": "机构id",
+						"format": "int32",
+						"in": "query",
+						"name": "mechanismId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusMechanismOptInfoPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "二级菜单下拉列表",
+				"tags": [
+					"MechanismOptInfoService"
+				]
+			}
+		},
 		"/v1/mechanism/opt/init": {
 			"get": {
 				"operationId": "MechanismOptInfoService_init",

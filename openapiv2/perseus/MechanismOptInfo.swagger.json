@@ -16,6 +16,39 @@
     "application/json"
   ],
   "paths": {
+    "/v1/mechanism/menu/list": {
+      "get": {
+        "summary": "二级菜单下拉列表",
+        "operationId": "MechanismOptInfoService_mechanismMenuList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/perseusMechanismOptInfoPageResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanismId",
+            "description": "机构id",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "MechanismOptInfoService"
+        ]
+      }
+    },
     "/v1/mechanism/opt/init": {
       "get": {
         "summary": "机构模块初始化",

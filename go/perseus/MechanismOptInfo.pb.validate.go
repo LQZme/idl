@@ -506,3 +506,350 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = MechanismOptInfoPageResponseResultValidationError{}
+
+// Validate checks the field values on MechanismMenuList with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *MechanismMenuList) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MechanismMenuList with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// MechanismMenuListMultiError, or nil if none found.
+func (m *MechanismMenuList) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MechanismMenuList) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismId
+
+	if len(errors) > 0 {
+		return MechanismMenuListMultiError(errors)
+	}
+
+	return nil
+}
+
+// MechanismMenuListMultiError is an error wrapping multiple validation errors
+// returned by MechanismMenuList.ValidateAll() if the designated constraints
+// aren't met.
+type MechanismMenuListMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MechanismMenuListMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MechanismMenuListMultiError) AllErrors() []error { return m }
+
+// MechanismMenuListValidationError is the validation error returned by
+// MechanismMenuList.Validate if the designated constraints aren't met.
+type MechanismMenuListValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MechanismMenuListValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MechanismMenuListValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MechanismMenuListValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MechanismMenuListValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MechanismMenuListValidationError) ErrorName() string {
+	return "MechanismMenuListValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e MechanismMenuListValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMechanismMenuList.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MechanismMenuListValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MechanismMenuListValidationError{}
+
+// Validate checks the field values on MechanismMenuListResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *MechanismMenuListResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MechanismMenuListResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// MechanismMenuListResponseMultiError, or nil if none found.
+func (m *MechanismMenuListResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MechanismMenuListResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetMenuList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, MechanismMenuListResponseValidationError{
+						field:  fmt.Sprintf("MenuList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, MechanismMenuListResponseValidationError{
+						field:  fmt.Sprintf("MenuList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return MechanismMenuListResponseValidationError{
+					field:  fmt.Sprintf("MenuList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return MechanismMenuListResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// MechanismMenuListResponseMultiError is an error wrapping multiple validation
+// errors returned by MechanismMenuListResponse.ValidateAll() if the
+// designated constraints aren't met.
+type MechanismMenuListResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MechanismMenuListResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MechanismMenuListResponseMultiError) AllErrors() []error { return m }
+
+// MechanismMenuListResponseValidationError is the validation error returned by
+// MechanismMenuListResponse.Validate if the designated constraints aren't met.
+type MechanismMenuListResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MechanismMenuListResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MechanismMenuListResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MechanismMenuListResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MechanismMenuListResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MechanismMenuListResponseValidationError) ErrorName() string {
+	return "MechanismMenuListResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e MechanismMenuListResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMechanismMenuListResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MechanismMenuListResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MechanismMenuListResponseValidationError{}
+
+// Validate checks the field values on MechanismMenuListResponseResult with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *MechanismMenuListResponseResult) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MechanismMenuListResponseResult with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// MechanismMenuListResponseResultMultiError, or nil if none found.
+func (m *MechanismMenuListResponseResult) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MechanismMenuListResponseResult) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for Name
+
+	if len(errors) > 0 {
+		return MechanismMenuListResponseResultMultiError(errors)
+	}
+
+	return nil
+}
+
+// MechanismMenuListResponseResultMultiError is an error wrapping multiple
+// validation errors returned by MechanismMenuListResponseResult.ValidateAll()
+// if the designated constraints aren't met.
+type MechanismMenuListResponseResultMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MechanismMenuListResponseResultMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MechanismMenuListResponseResultMultiError) AllErrors() []error { return m }
+
+// MechanismMenuListResponseResultValidationError is the validation error
+// returned by MechanismMenuListResponseResult.Validate if the designated
+// constraints aren't met.
+type MechanismMenuListResponseResultValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MechanismMenuListResponseResultValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MechanismMenuListResponseResultValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MechanismMenuListResponseResultValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MechanismMenuListResponseResultValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MechanismMenuListResponseResultValidationError) ErrorName() string {
+	return "MechanismMenuListResponseResultValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e MechanismMenuListResponseResultValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMechanismMenuListResponseResult.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MechanismMenuListResponseResultValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MechanismMenuListResponseResultValidationError{}
