@@ -142,3 +142,367 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = MechanismOptInfoInitValidationError{}
+
+// Validate checks the field values on MechanismOptInfoPageQuery with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *MechanismOptInfoPageQuery) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MechanismOptInfoPageQuery with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// MechanismOptInfoPageQueryMultiError, or nil if none found.
+func (m *MechanismOptInfoPageQuery) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MechanismOptInfoPageQuery) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for PageNo
+
+	// no validation rules for PageSize
+
+	if len(errors) > 0 {
+		return MechanismOptInfoPageQueryMultiError(errors)
+	}
+
+	return nil
+}
+
+// MechanismOptInfoPageQueryMultiError is an error wrapping multiple validation
+// errors returned by MechanismOptInfoPageQuery.ValidateAll() if the
+// designated constraints aren't met.
+type MechanismOptInfoPageQueryMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MechanismOptInfoPageQueryMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MechanismOptInfoPageQueryMultiError) AllErrors() []error { return m }
+
+// MechanismOptInfoPageQueryValidationError is the validation error returned by
+// MechanismOptInfoPageQuery.Validate if the designated constraints aren't met.
+type MechanismOptInfoPageQueryValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MechanismOptInfoPageQueryValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MechanismOptInfoPageQueryValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MechanismOptInfoPageQueryValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MechanismOptInfoPageQueryValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MechanismOptInfoPageQueryValidationError) ErrorName() string {
+	return "MechanismOptInfoPageQueryValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e MechanismOptInfoPageQueryValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMechanismOptInfoPageQuery.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MechanismOptInfoPageQueryValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MechanismOptInfoPageQueryValidationError{}
+
+// Validate checks the field values on MechanismOptInfoPageResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *MechanismOptInfoPageResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MechanismOptInfoPageResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// MechanismOptInfoPageResponseMultiError, or nil if none found.
+func (m *MechanismOptInfoPageResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MechanismOptInfoPageResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Total
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, MechanismOptInfoPageResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, MechanismOptInfoPageResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return MechanismOptInfoPageResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return MechanismOptInfoPageResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// MechanismOptInfoPageResponseMultiError is an error wrapping multiple
+// validation errors returned by MechanismOptInfoPageResponse.ValidateAll() if
+// the designated constraints aren't met.
+type MechanismOptInfoPageResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MechanismOptInfoPageResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MechanismOptInfoPageResponseMultiError) AllErrors() []error { return m }
+
+// MechanismOptInfoPageResponseValidationError is the validation error returned
+// by MechanismOptInfoPageResponse.Validate if the designated constraints
+// aren't met.
+type MechanismOptInfoPageResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MechanismOptInfoPageResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MechanismOptInfoPageResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MechanismOptInfoPageResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MechanismOptInfoPageResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MechanismOptInfoPageResponseValidationError) ErrorName() string {
+	return "MechanismOptInfoPageResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e MechanismOptInfoPageResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMechanismOptInfoPageResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MechanismOptInfoPageResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MechanismOptInfoPageResponseValidationError{}
+
+// Validate checks the field values on MechanismOptInfoPageResponseResult with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *MechanismOptInfoPageResponseResult) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MechanismOptInfoPageResponseResult
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// MechanismOptInfoPageResponseResultMultiError, or nil if none found.
+func (m *MechanismOptInfoPageResponseResult) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MechanismOptInfoPageResponseResult) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismId
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismName
+
+	// no validation rules for MechanismMenuOptName
+
+	// no validation rules for UpdaterName
+
+	// no validation rules for UpdateTime
+
+	if len(errors) > 0 {
+		return MechanismOptInfoPageResponseResultMultiError(errors)
+	}
+
+	return nil
+}
+
+// MechanismOptInfoPageResponseResultMultiError is an error wrapping multiple
+// validation errors returned by
+// MechanismOptInfoPageResponseResult.ValidateAll() if the designated
+// constraints aren't met.
+type MechanismOptInfoPageResponseResultMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MechanismOptInfoPageResponseResultMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MechanismOptInfoPageResponseResultMultiError) AllErrors() []error { return m }
+
+// MechanismOptInfoPageResponseResultValidationError is the validation error
+// returned by MechanismOptInfoPageResponseResult.Validate if the designated
+// constraints aren't met.
+type MechanismOptInfoPageResponseResultValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MechanismOptInfoPageResponseResultValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MechanismOptInfoPageResponseResultValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MechanismOptInfoPageResponseResultValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MechanismOptInfoPageResponseResultValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MechanismOptInfoPageResponseResultValidationError) ErrorName() string {
+	return "MechanismOptInfoPageResponseResultValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e MechanismOptInfoPageResponseResultValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMechanismOptInfoPageResponseResult.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MechanismOptInfoPageResponseResultValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MechanismOptInfoPageResponseResultValidationError{}

@@ -4574,6 +4574,54 @@
 				]
 			}
 		},
+		"/v1/mechanism/opt/page": {
+			"get": {
+				"operationId": "MechanismOptInfoService_mechanismOptPage",
+				"parameters": [
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "mechanismCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "页码",
+						"format": "int32",
+						"in": "query",
+						"name": "pageNo",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "页量",
+						"format": "int32",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusMechanismOptInfoPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "机构模块分页",
+				"tags": [
+					"MechanismOptInfoService"
+				]
+			}
+		},
 		"/v1/mechanism_authorize_change/{mechanism_code}": {
 			"put": {
 				"operationId": "MechanismConfigService_MechanismAuthorizeChangeStatus",
@@ -24519,6 +24567,54 @@
 				},
 				"sex": {
 					"title": "患者性别",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMechanismOptInfoPageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/perseusMechanismOptInfoPageResponseResult",
+						"type": "object"
+					},
+					"title": "分页数据",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数量",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMechanismOptInfoPageResponseResult": {
+			"properties": {
+				"mechanismCode": {
+					"title": "机构编码",
+					"type": "string"
+				},
+				"mechanismId": {
+					"format": "int32",
+					"title": "机构id",
+					"type": "integer"
+				},
+				"mechanismMenuOptName": {
+					"title": "机构模块操作项名称",
+					"type": "string"
+				},
+				"mechanismName": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"updateTime": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"updaterName": {
+					"title": "更新人",
 					"type": "string"
 				}
 			},
