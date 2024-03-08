@@ -22,4 +22,8 @@ message MechanismOptInfoInit{
 
   string mechanismCode = 1; //机构编码
 
+  string userId = 2; //操作人
+
+  string userName = 3; //操作人名称
+
 }
