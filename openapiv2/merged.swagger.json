@@ -13772,14 +13772,6 @@
 					},
 					"title": "配置列表",
 					"type": "array"
-				},
-				"dict_name": {
-					"title": "字典名称",
-					"type": "string"
-				},
-				"dict_type": {
-					"title": "字典类型  'check' 检查",
-					"type": "string"
 				}
 			},
 			"type": "object"
@@ -13800,6 +13792,14 @@
 				},
 				"config_value": {
 					"title": "配置值",
+					"type": "string"
+				},
+				"dict_name": {
+					"title": "字典名称",
+					"type": "string"
+				},
+				"dict_type": {
+					"title": "字典类型  'check' 检查",
 					"type": "string"
 				},
 				"id": {
@@ -13828,35 +13828,10 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/mechanism_configGetMechanismConfigResponseNested",
-						"type": "object"
-					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"mechanism_configGetMechanismConfigResponseNested": {
-			"properties": {
-				"config_items": {
-					"items": {
 						"$ref": "#/definitions/mechanism_configConfigItems",
 						"type": "object"
 					},
-					"title": "配置列表",
 					"type": "array"
-				},
-				"dict_name": {
-					"title": "字典名称",
-					"type": "string"
-				},
-				"dict_type": {
-					"title": "字典类型  'check' 检查",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
 				}
 			},
 			"type": "object"
@@ -13865,31 +13840,10 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/mechanism_configGlobalMechanismConfigResponseNested",
-						"type": "object"
-					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"mechanism_configGlobalMechanismConfigResponseNested": {
-			"properties": {
-				"config_items": {
-					"items": {
 						"$ref": "#/definitions/mechanism_configConfigItems",
 						"type": "object"
 					},
-					"title": "配置列表",
 					"type": "array"
-				},
-				"dict_name": {
-					"title": "字典名称",
-					"type": "string"
-				},
-				"dict_type": {
-					"title": "字典类型  'check' 检查",
-					"type": "string"
 				}
 			},
 			"type": "object"

@@ -359,14 +359,6 @@
     "mechanism_configAuthorizeMechanismRequestNested": {
       "type": "object",
       "properties": {
-        "dict_type": {
-          "type": "string",
-          "title": "字典类型  'check' 检查"
-        },
-        "dict_name": {
-          "type": "string",
-          "title": "字典名称"
-        },
         "config_items": {
           "type": "array",
           "items": {
@@ -396,6 +388,14 @@
           "type": "string",
           "title": "配置值"
         },
+        "dict_type": {
+          "type": "string",
+          "title": "字典类型  'check' 检查"
+        },
+        "dict_name": {
+          "type": "string",
+          "title": "字典名称"
+        },
         "report_ids": {
           "type": "array",
           "items": {
@@ -424,33 +424,8 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/mechanism_configGetMechanismConfigResponseNested"
-          }
-        }
-      }
-    },
-    "mechanism_configGetMechanismConfigResponseNested": {
-      "type": "object",
-      "properties": {
-        "dict_type": {
-          "type": "string",
-          "title": "字典类型  'check' 检查"
-        },
-        "dict_name": {
-          "type": "string",
-          "title": "字典名称"
-        },
-        "mechanism_code": {
-          "type": "string",
-          "title": "机构code"
-        },
-        "config_items": {
-          "type": "array",
-          "items": {
-            "type": "object",
             "$ref": "#/definitions/mechanism_configConfigItems"
-          },
-          "title": "配置列表"
+          }
         }
       }
     },
@@ -461,29 +436,8 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/mechanism_configGlobalMechanismConfigResponseNested"
-          }
-        }
-      }
-    },
-    "mechanism_configGlobalMechanismConfigResponseNested": {
-      "type": "object",
-      "properties": {
-        "dict_type": {
-          "type": "string",
-          "title": "字典类型  'check' 检查"
-        },
-        "dict_name": {
-          "type": "string",
-          "title": "字典名称"
-        },
-        "config_items": {
-          "type": "array",
-          "items": {
-            "type": "object",
             "$ref": "#/definitions/mechanism_configConfigItems"
-          },
-          "title": "配置列表"
+          }
         }
       }
     },
