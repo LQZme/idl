@@ -352,6 +352,11 @@
           "type": "string",
           "title": "操作模块名称"
         },
+        "parentId": {
+          "type": "integer",
+          "format": "int32",
+          "title": "父级节点编码"
+        },
         "parentCode": {
           "type": "string",
           "title": "父级节点编码"
