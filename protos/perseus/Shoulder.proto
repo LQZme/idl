@@ -1,0 +1,39 @@
+syntax = "proto3";
+package perseus;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/perseus";
+option java_package = "perseus";
+option java_outer_classname = "Perseus";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/wrappers.proto";
+
+service ShoulderService{
+
+  // 疼痛6标签使用情况
+  rpc painLabelList(painLabelListQuery) returns(painLabelListQueryResponse) {
+    option (google.api.http) = {
+      get: "/v1/pain/label/list"
+    };
+  };
+}
+
+message painLabelListQuery{
+
+  string medicalRecordId = 1; //问诊单id
+
+}
+
+message painLabelListQueryResponse{
+
+  bool askUse = 1;
+
+  int32 observe = 2;
+
+  bool touch = 3;
+
+  bool inspect = 4;
+
+  bool diagnosis = 5;
+
+}

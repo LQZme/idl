@@ -52,13 +52,6 @@ service MechanismOptInfoService{
       get: "/v1/menu/opt/list"
     };
   };
-
-  // 疼痛6标签使用情况
-  rpc painLabelList(painLabelListQuery) returns(painLabelListQueryResponse) {
-    option (google.api.http) = {
-      get: "/v1/pain/label/list"
-    };
-  };
 }
 
 message MechanismOptInfoInit{
@@ -199,24 +192,4 @@ message menuOptListQueryResponseResult{
   string buttonCode = 1; //操作项编码
 
   string buttonName = 2; //操作项名称
-}
-
-message painLabelListQuery{
-
-  string medicalRecordId = 1; //问诊单id
-
-}
-
-message painLabelListQueryResponse{
-
-  bool askUse = 1;
-
-  int32 observe = 2;
-
-  bool touch = 3;
-
-  bool inspect = 4;
-
-  bool diagnosis = 5;
-
 }
