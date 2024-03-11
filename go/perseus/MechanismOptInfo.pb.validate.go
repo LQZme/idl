@@ -1142,6 +1142,8 @@ func (m *MechanismMenuOptInfoPageResponseResult) validate(all bool) error {
 
 	// no validation rules for Name
 
+	// no validation rules for ParentId
+
 	// no validation rules for ParentCode
 
 	// no validation rules for ParentName

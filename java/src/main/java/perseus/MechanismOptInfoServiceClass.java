@@ -8255,7 +8255,17 @@ public final class MechanismOptInfoServiceClass {
      *父级节点编码
      * </pre>
      *
-     * <code>string parentCode = 6;</code>
+     * <code>int32 parentId = 6;</code>
+     * @return The parentId.
+     */
+    int getParentId();
+
+    /**
+     * <pre>
+     *父级节点编码
+     * </pre>
+     *
+     * <code>string parentCode = 7;</code>
      * @return The parentCode.
      */
     java.lang.String getParentCode();
@@ -8264,7 +8274,7 @@ public final class MechanismOptInfoServiceClass {
      *父级节点编码
      * </pre>
      *
-     * <code>string parentCode = 6;</code>
+     * <code>string parentCode = 7;</code>
      * @return The bytes for parentCode.
      */
     com.google.protobuf.ByteString
@@ -8275,7 +8285,7 @@ public final class MechanismOptInfoServiceClass {
      *父级节点米名称
      * </pre>
      *
-     * <code>string parentName = 7;</code>
+     * <code>string parentName = 8;</code>
      * @return The parentName.
      */
     java.lang.String getParentName();
@@ -8284,7 +8294,7 @@ public final class MechanismOptInfoServiceClass {
      *父级节点米名称
      * </pre>
      *
-     * <code>string parentName = 7;</code>
+     * <code>string parentName = 8;</code>
      * @return The bytes for parentName.
      */
     com.google.protobuf.ByteString
@@ -8295,7 +8305,7 @@ public final class MechanismOptInfoServiceClass {
      *授权码
      * </pre>
      *
-     * <code>string authCode = 8;</code>
+     * <code>string authCode = 9;</code>
      * @return The authCode.
      */
     java.lang.String getAuthCode();
@@ -8304,7 +8314,7 @@ public final class MechanismOptInfoServiceClass {
      *授权码
      * </pre>
      *
-     * <code>string authCode = 8;</code>
+     * <code>string authCode = 9;</code>
      * @return The bytes for authCode.
      */
     com.google.protobuf.ByteString
@@ -8315,7 +8325,7 @@ public final class MechanismOptInfoServiceClass {
      *配置类型
      * </pre>
      *
-     * <code>string configType = 9;</code>
+     * <code>string configType = 10;</code>
      * @return The configType.
      */
     java.lang.String getConfigType();
@@ -8324,7 +8334,7 @@ public final class MechanismOptInfoServiceClass {
      *配置类型
      * </pre>
      *
-     * <code>string configType = 9;</code>
+     * <code>string configType = 10;</code>
      * @return The bytes for configType.
      */
     com.google.protobuf.ByteString
@@ -8335,7 +8345,7 @@ public final class MechanismOptInfoServiceClass {
      *配置内容(0:显示 1：不显示)
      * </pre>
      *
-     * <code>string configValue = 10;</code>
+     * <code>string configValue = 11;</code>
      * @return The configValue.
      */
     java.lang.String getConfigValue();
@@ -8344,7 +8354,7 @@ public final class MechanismOptInfoServiceClass {
      *配置内容(0:显示 1：不显示)
      * </pre>
      *
-     * <code>string configValue = 10;</code>
+     * <code>string configValue = 11;</code>
      * @return The bytes for configValue.
      */
     com.google.protobuf.ByteString
@@ -8597,7 +8607,22 @@ public final class MechanismOptInfoServiceClass {
       }
     }
 
-    public static final int PARENTCODE_FIELD_NUMBER = 6;
+    public static final int PARENTID_FIELD_NUMBER = 6;
+    private int parentId_ = 0;
+    /**
+     * <pre>
+     *父级节点编码
+     * </pre>
+     *
+     * <code>int32 parentId = 6;</code>
+     * @return The parentId.
+     */
+    @java.lang.Override
+    public int getParentId() {
+      return parentId_;
+    }
+
+    public static final int PARENTCODE_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private volatile java.lang.Object parentCode_ = "";
     /**
@@ -8605,7 +8630,7 @@ public final class MechanismOptInfoServiceClass {
      *父级节点编码
      * </pre>
      *
-     * <code>string parentCode = 6;</code>
+     * <code>string parentCode = 7;</code>
      * @return The parentCode.
      */
     @java.lang.Override
@@ -8626,7 +8651,7 @@ public final class MechanismOptInfoServiceClass {
      *父级节点编码
      * </pre>
      *
-     * <code>string parentCode = 6;</code>
+     * <code>string parentCode = 7;</code>
      * @return The bytes for parentCode.
      */
     @java.lang.Override
@@ -8644,7 +8669,7 @@ public final class MechanismOptInfoServiceClass {
       }
     }
 
-    public static final int PARENTNAME_FIELD_NUMBER = 7;
+    public static final int PARENTNAME_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private volatile java.lang.Object parentName_ = "";
     /**
@@ -8652,7 +8677,7 @@ public final class MechanismOptInfoServiceClass {
      *父级节点米名称
      * </pre>
      *
-     * <code>string parentName = 7;</code>
+     * <code>string parentName = 8;</code>
      * @return The parentName.
      */
     @java.lang.Override
@@ -8673,7 +8698,7 @@ public final class MechanismOptInfoServiceClass {
      *父级节点米名称
      * </pre>
      *
-     * <code>string parentName = 7;</code>
+     * <code>string parentName = 8;</code>
      * @return The bytes for parentName.
      */
     @java.lang.Override
@@ -8691,7 +8716,7 @@ public final class MechanismOptInfoServiceClass {
       }
     }
 
-    public static final int AUTHCODE_FIELD_NUMBER = 8;
+    public static final int AUTHCODE_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private volatile java.lang.Object authCode_ = "";
     /**
@@ -8699,7 +8724,7 @@ public final class MechanismOptInfoServiceClass {
      *授权码
      * </pre>
      *
-     * <code>string authCode = 8;</code>
+     * <code>string authCode = 9;</code>
      * @return The authCode.
      */
     @java.lang.Override
@@ -8720,7 +8745,7 @@ public final class MechanismOptInfoServiceClass {
      *授权码
      * </pre>
      *
-     * <code>string authCode = 8;</code>
+     * <code>string authCode = 9;</code>
      * @return The bytes for authCode.
      */
     @java.lang.Override
@@ -8738,7 +8763,7 @@ public final class MechanismOptInfoServiceClass {
       }
     }
 
-    public static final int CONFIGTYPE_FIELD_NUMBER = 9;
+    public static final int CONFIGTYPE_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private volatile java.lang.Object configType_ = "";
     /**
@@ -8746,7 +8771,7 @@ public final class MechanismOptInfoServiceClass {
      *配置类型
      * </pre>
      *
-     * <code>string configType = 9;</code>
+     * <code>string configType = 10;</code>
      * @return The configType.
      */
     @java.lang.Override
@@ -8767,7 +8792,7 @@ public final class MechanismOptInfoServiceClass {
      *配置类型
      * </pre>
      *
-     * <code>string configType = 9;</code>
+     * <code>string configType = 10;</code>
      * @return The bytes for configType.
      */
     @java.lang.Override
@@ -8785,7 +8810,7 @@ public final class MechanismOptInfoServiceClass {
       }
     }
 
-    public static final int CONFIGVALUE_FIELD_NUMBER = 10;
+    public static final int CONFIGVALUE_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private volatile java.lang.Object configValue_ = "";
     /**
@@ -8793,7 +8818,7 @@ public final class MechanismOptInfoServiceClass {
      *配置内容(0:显示 1：不显示)
      * </pre>
      *
-     * <code>string configValue = 10;</code>
+     * <code>string configValue = 11;</code>
      * @return The configValue.
      */
     @java.lang.Override
@@ -8814,7 +8839,7 @@ public final class MechanismOptInfoServiceClass {
      *配置内容(0:显示 1：不显示)
      * </pre>
      *
-     * <code>string configValue = 10;</code>
+     * <code>string configValue = 11;</code>
      * @return The bytes for configValue.
      */
     @java.lang.Override
@@ -8861,20 +8886,23 @@ public final class MechanismOptInfoServiceClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, name_);
       }
+      if (parentId_ != 0) {
+        output.writeInt32(6, parentId_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(parentCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, parentCode_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, parentCode_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(parentName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, parentName_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, parentName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(authCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, authCode_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, authCode_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configType_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, configType_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, configType_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configValue_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, configValue_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, configValue_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -8901,20 +8929,24 @@ public final class MechanismOptInfoServiceClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, name_);
       }
+      if (parentId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(6, parentId_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(parentCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, parentCode_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, parentCode_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(parentName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, parentName_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, parentName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(authCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, authCode_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, authCode_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configType_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, configType_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, configType_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configValue_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, configValue_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, configValue_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -8941,6 +8973,8 @@ public final class MechanismOptInfoServiceClass {
           .equals(other.getCode())) return false;
       if (!getName()
           .equals(other.getName())) return false;
+      if (getParentId()
+          != other.getParentId()) return false;
       if (!getParentCode()
           .equals(other.getParentCode())) return false;
       if (!getParentName()
@@ -8972,6 +9006,8 @@ public final class MechanismOptInfoServiceClass {
       hash = (53 * hash) + getCode().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + PARENTID_FIELD_NUMBER;
+      hash = (53 * hash) + getParentId();
       hash = (37 * hash) + PARENTCODE_FIELD_NUMBER;
       hash = (53 * hash) + getParentCode().hashCode();
       hash = (37 * hash) + PARENTNAME_FIELD_NUMBER;
@@ -9118,6 +9154,7 @@ public final class MechanismOptInfoServiceClass {
         mechanismMenuName_ = "";
         code_ = "";
         name_ = "";
+        parentId_ = 0;
         parentCode_ = "";
         parentName_ = "";
         authCode_ = "";
@@ -9172,18 +9209,21 @@ public final class MechanismOptInfoServiceClass {
           result.name_ = name_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.parentCode_ = parentCode_;
+          result.parentId_ = parentId_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.parentName_ = parentName_;
+          result.parentCode_ = parentCode_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.authCode_ = authCode_;
+          result.parentName_ = parentName_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.configType_ = configType_;
+          result.authCode_ = authCode_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.configType_ = configType_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
           result.configValue_ = configValue_;
         }
       }
@@ -9255,29 +9295,32 @@ public final class MechanismOptInfoServiceClass {
           bitField0_ |= 0x00000010;
           onChanged();
         }
+        if (other.getParentId() != 0) {
+          setParentId(other.getParentId());
+        }
         if (!other.getParentCode().isEmpty()) {
           parentCode_ = other.parentCode_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         if (!other.getParentName().isEmpty()) {
           parentName_ = other.parentName_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         if (!other.getAuthCode().isEmpty()) {
           authCode_ = other.authCode_;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         if (!other.getConfigType().isEmpty()) {
           configType_ = other.configType_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         if (!other.getConfigValue().isEmpty()) {
           configValue_ = other.configValue_;
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00000400;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -9331,31 +9374,36 @@ public final class MechanismOptInfoServiceClass {
                 bitField0_ |= 0x00000010;
                 break;
               } // case 42
-              case 50: {
-                parentCode_ = input.readStringRequireUtf8();
+              case 48: {
+                parentId_ = input.readInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 50
+              } // case 48
               case 58: {
-                parentName_ = input.readStringRequireUtf8();
+                parentCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
               case 66: {
-                authCode_ = input.readStringRequireUtf8();
+                parentName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000080;
                 break;
               } // case 66
               case 74: {
-                configType_ = input.readStringRequireUtf8();
+                authCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
               case 82: {
-                configValue_ = input.readStringRequireUtf8();
+                configType_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000200;
                 break;
               } // case 82
+              case 90: {
+                configValue_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -9785,13 +9833,57 @@ public final class MechanismOptInfoServiceClass {
         return this;
       }
 
+      private int parentId_ ;
+      /**
+       * <pre>
+       *父级节点编码
+       * </pre>
+       *
+       * <code>int32 parentId = 6;</code>
+       * @return The parentId.
+       */
+      @java.lang.Override
+      public int getParentId() {
+        return parentId_;
+      }
+      /**
+       * <pre>
+       *父级节点编码
+       * </pre>
+       *
+       * <code>int32 parentId = 6;</code>
+       * @param value The parentId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setParentId(int value) {
+
+        parentId_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *父级节点编码
+       * </pre>
+       *
+       * <code>int32 parentId = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearParentId() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        parentId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object parentCode_ = "";
       /**
        * <pre>
        *父级节点编码
        * </pre>
        *
-       * <code>string parentCode = 6;</code>
+       * <code>string parentCode = 7;</code>
        * @return The parentCode.
        */
       public java.lang.String getParentCode() {
@@ -9811,7 +9903,7 @@ public final class MechanismOptInfoServiceClass {
        *父级节点编码
        * </pre>
        *
-       * <code>string parentCode = 6;</code>
+       * <code>string parentCode = 7;</code>
        * @return The bytes for parentCode.
        */
       public com.google.protobuf.ByteString
@@ -9832,7 +9924,7 @@ public final class MechanismOptInfoServiceClass {
        *父级节点编码
        * </pre>
        *
-       * <code>string parentCode = 6;</code>
+       * <code>string parentCode = 7;</code>
        * @param value The parentCode to set.
        * @return This builder for chaining.
        */
@@ -9840,7 +9932,7 @@ public final class MechanismOptInfoServiceClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         parentCode_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -9849,12 +9941,12 @@ public final class MechanismOptInfoServiceClass {
        *父级节点编码
        * </pre>
        *
-       * <code>string parentCode = 6;</code>
+       * <code>string parentCode = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearParentCode() {
         parentCode_ = getDefaultInstance().getParentCode();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -9863,7 +9955,7 @@ public final class MechanismOptInfoServiceClass {
        *父级节点编码
        * </pre>
        *
-       * <code>string parentCode = 6;</code>
+       * <code>string parentCode = 7;</code>
        * @param value The bytes for parentCode to set.
        * @return This builder for chaining.
        */
@@ -9872,7 +9964,7 @@ public final class MechanismOptInfoServiceClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         parentCode_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -9883,7 +9975,7 @@ public final class MechanismOptInfoServiceClass {
        *父级节点米名称
        * </pre>
        *
-       * <code>string parentName = 7;</code>
+       * <code>string parentName = 8;</code>
        * @return The parentName.
        */
       public java.lang.String getParentName() {
@@ -9903,7 +9995,7 @@ public final class MechanismOptInfoServiceClass {
        *父级节点米名称
        * </pre>
        *
-       * <code>string parentName = 7;</code>
+       * <code>string parentName = 8;</code>
        * @return The bytes for parentName.
        */
       public com.google.protobuf.ByteString
@@ -9924,7 +10016,7 @@ public final class MechanismOptInfoServiceClass {
        *父级节点米名称
        * </pre>
        *
-       * <code>string parentName = 7;</code>
+       * <code>string parentName = 8;</code>
        * @param value The parentName to set.
        * @return This builder for chaining.
        */
@@ -9932,7 +10024,7 @@ public final class MechanismOptInfoServiceClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         parentName_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -9941,12 +10033,12 @@ public final class MechanismOptInfoServiceClass {
        *父级节点米名称
        * </pre>
        *
-       * <code>string parentName = 7;</code>
+       * <code>string parentName = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearParentName() {
         parentName_ = getDefaultInstance().getParentName();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -9955,7 +10047,7 @@ public final class MechanismOptInfoServiceClass {
        *父级节点米名称
        * </pre>
        *
-       * <code>string parentName = 7;</code>
+       * <code>string parentName = 8;</code>
        * @param value The bytes for parentName to set.
        * @return This builder for chaining.
        */
@@ -9964,7 +10056,7 @@ public final class MechanismOptInfoServiceClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         parentName_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -9975,7 +10067,7 @@ public final class MechanismOptInfoServiceClass {
        *授权码
        * </pre>
        *
-       * <code>string authCode = 8;</code>
+       * <code>string authCode = 9;</code>
        * @return The authCode.
        */
       public java.lang.String getAuthCode() {
@@ -9995,7 +10087,7 @@ public final class MechanismOptInfoServiceClass {
        *授权码
        * </pre>
        *
-       * <code>string authCode = 8;</code>
+       * <code>string authCode = 9;</code>
        * @return The bytes for authCode.
        */
       public com.google.protobuf.ByteString
@@ -10016,7 +10108,7 @@ public final class MechanismOptInfoServiceClass {
        *授权码
        * </pre>
        *
-       * <code>string authCode = 8;</code>
+       * <code>string authCode = 9;</code>
        * @param value The authCode to set.
        * @return This builder for chaining.
        */
@@ -10024,7 +10116,7 @@ public final class MechanismOptInfoServiceClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         authCode_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -10033,12 +10125,12 @@ public final class MechanismOptInfoServiceClass {
        *授权码
        * </pre>
        *
-       * <code>string authCode = 8;</code>
+       * <code>string authCode = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearAuthCode() {
         authCode_ = getDefaultInstance().getAuthCode();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -10047,7 +10139,7 @@ public final class MechanismOptInfoServiceClass {
        *授权码
        * </pre>
        *
-       * <code>string authCode = 8;</code>
+       * <code>string authCode = 9;</code>
        * @param value The bytes for authCode to set.
        * @return This builder for chaining.
        */
@@ -10056,7 +10148,7 @@ public final class MechanismOptInfoServiceClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         authCode_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -10067,7 +10159,7 @@ public final class MechanismOptInfoServiceClass {
        *配置类型
        * </pre>
        *
-       * <code>string configType = 9;</code>
+       * <code>string configType = 10;</code>
        * @return The configType.
        */
       public java.lang.String getConfigType() {
@@ -10087,7 +10179,7 @@ public final class MechanismOptInfoServiceClass {
        *配置类型
        * </pre>
        *
-       * <code>string configType = 9;</code>
+       * <code>string configType = 10;</code>
        * @return The bytes for configType.
        */
       public com.google.protobuf.ByteString
@@ -10108,7 +10200,7 @@ public final class MechanismOptInfoServiceClass {
        *配置类型
        * </pre>
        *
-       * <code>string configType = 9;</code>
+       * <code>string configType = 10;</code>
        * @param value The configType to set.
        * @return This builder for chaining.
        */
@@ -10116,7 +10208,7 @@ public final class MechanismOptInfoServiceClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         configType_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -10125,12 +10217,12 @@ public final class MechanismOptInfoServiceClass {
        *配置类型
        * </pre>
        *
-       * <code>string configType = 9;</code>
+       * <code>string configType = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearConfigType() {
         configType_ = getDefaultInstance().getConfigType();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -10139,7 +10231,7 @@ public final class MechanismOptInfoServiceClass {
        *配置类型
        * </pre>
        *
-       * <code>string configType = 9;</code>
+       * <code>string configType = 10;</code>
        * @param value The bytes for configType to set.
        * @return This builder for chaining.
        */
@@ -10148,7 +10240,7 @@ public final class MechanismOptInfoServiceClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         configType_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -10159,7 +10251,7 @@ public final class MechanismOptInfoServiceClass {
        *配置内容(0:显示 1：不显示)
        * </pre>
        *
-       * <code>string configValue = 10;</code>
+       * <code>string configValue = 11;</code>
        * @return The configValue.
        */
       public java.lang.String getConfigValue() {
@@ -10179,7 +10271,7 @@ public final class MechanismOptInfoServiceClass {
        *配置内容(0:显示 1：不显示)
        * </pre>
        *
-       * <code>string configValue = 10;</code>
+       * <code>string configValue = 11;</code>
        * @return The bytes for configValue.
        */
       public com.google.protobuf.ByteString
@@ -10200,7 +10292,7 @@ public final class MechanismOptInfoServiceClass {
        *配置内容(0:显示 1：不显示)
        * </pre>
        *
-       * <code>string configValue = 10;</code>
+       * <code>string configValue = 11;</code>
        * @param value The configValue to set.
        * @return This builder for chaining.
        */
@@ -10208,7 +10300,7 @@ public final class MechanismOptInfoServiceClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         configValue_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -10217,12 +10309,12 @@ public final class MechanismOptInfoServiceClass {
        *配置内容(0:显示 1：不显示)
        * </pre>
        *
-       * <code>string configValue = 10;</code>
+       * <code>string configValue = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearConfigValue() {
         configValue_ = getDefaultInstance().getConfigValue();
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
       }
@@ -10231,7 +10323,7 @@ public final class MechanismOptInfoServiceClass {
        *配置内容(0:显示 1：不显示)
        * </pre>
        *
-       * <code>string configValue = 10;</code>
+       * <code>string configValue = 11;</code>
        * @param value The bytes for configValue to set.
        * @return This builder for chaining.
        */
@@ -10240,7 +10332,7 @@ public final class MechanismOptInfoServiceClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         configValue_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -13898,42 +13990,42 @@ public final class MechanismOptInfoServiceClass {
       "\004 \001(\005\022\020\n\010pageSize\030\005 \001(\005\"q\n MechanismMenu" +
       "OptInfoPageResponse\022\r\n\005total\030\001 \001(\005\022>\n\005it" +
       "ems\030\002 \003(\0132/.perseus.MechanismMenuOptInfo" +
-      "PageResponseResult\"\351\001\n&MechanismMenuOptI" +
+      "PageResponseResult\"\373\001\n&MechanismMenuOptI" +
       "nfoPageResponseResult\022\n\n\002id\030\001 \001(\005\022\031\n\021mec" +
       "hanismMenuCode\030\002 \001(\t\022\031\n\021mechanismMenuNam" +
-      "e\030\003 \001(\t\022\014\n\004code\030\004 \001(\t\022\014\n\004name\030\005 \001(\t\022\022\n\np" +
-      "arentCode\030\006 \001(\t\022\022\n\nparentName\030\007 \001(\t\022\020\n\010a" +
-      "uthCode\030\010 \001(\t\022\022\n\nconfigType\030\t \001(\t\022\023\n\013con" +
-      "figValue\030\n \001(\t\"_\n\032mechanismMenuOptModify" +
-      "Body\022\n\n\002id\030\001 \001(\005\022\023\n\013configValue\030\002 \001(\t\022\016\n" +
-      "\006userId\030\003 \001(\t\022\020\n\010userName\030\004 \001(\t\"D\n\020menuO" +
-      "ptListQuery\022\025\n\rmechanismCode\030\003 \001(\t\022\031\n\021me" +
-      "chanismMenuCode\030\004 \001(\t\"R\n\030menuOptListQuer" +
-      "yResponse\0226\n\005items\030\001 \003(\0132\'.perseus.menuO" +
-      "ptListQueryResponseResult\"H\n\036menuOptList" +
-      "QueryResponseResult\022\022\n\nbuttonCode\030\001 \001(\t\022" +
-      "\022\n\nbuttonName\030\002 \001(\t2\347\005\n\027MechanismOptInfo" +
-      "Service\022]\n\004init\022\035.perseus.MechanismOptIn" +
-      "foInit\032\026.google.protobuf.Empty\"\036\202\323\344\223\002\030\022\026" +
-      "/v1/mechanism/opt/init\022}\n\020mechanismOptPa" +
-      "ge\022\".perseus.MechanismOptInfoPageQuery\032%" +
-      ".perseus.MechanismOptInfoPageResponse\"\036\202" +
-      "\323\344\223\002\030\022\026/v1/mechanism/opt/page\022t\n\021mechani" +
-      "smMenuList\022\032.perseus.MechanismMenuList\032\"" +
-      ".perseus.MechanismMenuListResponse\"\037\202\323\344\223" +
-      "\002\031\022\027/v1/mechanism/menu/list\022\216\001\n\024mechanis" +
-      "mMenuOptPage\022&.perseus.MechanismMenuOptI" +
-      "nfoPageQuery\032).perseus.MechanismMenuOptI" +
-      "nfoPageResponse\"#\202\323\344\223\002\035\022\033/v1/mechanism/m" +
-      "enu/opt/page\022\177\n\026mechanismMenuOptModify\022#" +
-      ".perseus.mechanismMenuOptModifyBody\032\026.go" +
-      "ogle.protobuf.Empty\"(\202\323\344\223\002\"\"\035/v1/mechani" +
-      "sm/menu/opt/modify:\001*\022f\n\013menuOptList\022\031.p" +
-      "erseus.menuOptListQuery\032!.perseus.menuOp" +
-      "tListQueryResponse\"\031\202\323\344\223\002\023\022\021/v1/menu/opt" +
-      "/listBR\n\007perseusB\034MechanismOptInfoServic" +
-      "eClassZ)gitlab.yzygs.com/physician/idl/g" +
-      "o/perseusb\006proto3"
+      "e\030\003 \001(\t\022\014\n\004code\030\004 \001(\t\022\014\n\004name\030\005 \001(\t\022\020\n\010p" +
+      "arentId\030\006 \001(\005\022\022\n\nparentCode\030\007 \001(\t\022\022\n\npar" +
+      "entName\030\010 \001(\t\022\020\n\010authCode\030\t \001(\t\022\022\n\nconfi" +
+      "gType\030\n \001(\t\022\023\n\013configValue\030\013 \001(\t\"_\n\032mech" +
+      "anismMenuOptModifyBody\022\n\n\002id\030\001 \001(\005\022\023\n\013co" +
+      "nfigValue\030\002 \001(\t\022\016\n\006userId\030\003 \001(\t\022\020\n\010userN" +
+      "ame\030\004 \001(\t\"D\n\020menuOptListQuery\022\025\n\rmechani" +
+      "smCode\030\003 \001(\t\022\031\n\021mechanismMenuCode\030\004 \001(\t\"" +
+      "R\n\030menuOptListQueryResponse\0226\n\005items\030\001 \003" +
+      "(\0132\'.perseus.menuOptListQueryResponseRes" +
+      "ult\"H\n\036menuOptListQueryResponseResult\022\022\n" +
+      "\nbuttonCode\030\001 \001(\t\022\022\n\nbuttonName\030\002 \001(\t2\347\005" +
+      "\n\027MechanismOptInfoService\022]\n\004init\022\035.pers" +
+      "eus.MechanismOptInfoInit\032\026.google.protob" +
+      "uf.Empty\"\036\202\323\344\223\002\030\022\026/v1/mechanism/opt/init" +
+      "\022}\n\020mechanismOptPage\022\".perseus.Mechanism" +
+      "OptInfoPageQuery\032%.perseus.MechanismOptI" +
+      "nfoPageResponse\"\036\202\323\344\223\002\030\022\026/v1/mechanism/o" +
+      "pt/page\022t\n\021mechanismMenuList\022\032.perseus.M" +
+      "echanismMenuList\032\".perseus.MechanismMenu" +
+      "ListResponse\"\037\202\323\344\223\002\031\022\027/v1/mechanism/menu" +
+      "/list\022\216\001\n\024mechanismMenuOptPage\022&.perseus" +
+      ".MechanismMenuOptInfoPageQuery\032).perseus" +
+      ".MechanismMenuOptInfoPageResponse\"#\202\323\344\223\002" +
+      "\035\022\033/v1/mechanism/menu/opt/page\022\177\n\026mechan" +
+      "ismMenuOptModify\022#.perseus.mechanismMenu" +
+      "OptModifyBody\032\026.google.protobuf.Empty\"(\202" +
+      "\323\344\223\002\"\"\035/v1/mechanism/menu/opt/modify:\001*\022" +
+      "f\n\013menuOptList\022\031.perseus.menuOptListQuer" +
+      "y\032!.perseus.menuOptListQueryResponse\"\031\202\323" +
+      "\344\223\002\023\022\021/v1/menu/opt/listBR\n\007perseusB\034Mech" +
+      "anismOptInfoServiceClassZ)gitlab.yzygs.c" +
+      "om/physician/idl/go/perseusb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -14001,7 +14093,7 @@ public final class MechanismOptInfoServiceClass {
     internal_static_perseus_MechanismMenuOptInfoPageResponseResult_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_MechanismMenuOptInfoPageResponseResult_descriptor,
-        new java.lang.String[] { "Id", "MechanismMenuCode", "MechanismMenuName", "Code", "Name", "ParentCode", "ParentName", "AuthCode", "ConfigType", "ConfigValue", });
+        new java.lang.String[] { "Id", "MechanismMenuCode", "MechanismMenuName", "Code", "Name", "ParentId", "ParentCode", "ParentName", "AuthCode", "ConfigType", "ConfigValue", });
     internal_static_perseus_mechanismMenuOptModifyBody_descriptor =
       getDescriptor().getMessageTypes().get(10);
     internal_static_perseus_mechanismMenuOptModifyBody_fieldAccessorTable = new

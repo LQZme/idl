@@ -24859,6 +24859,11 @@
 					"title": "父级节点编码",
 					"type": "string"
 				},
+				"parentId": {
+					"format": "int32",
+					"title": "父级节点编码",
+					"type": "integer"
+				},
 				"parentName": {
 					"title": "父级节点米名称",
 					"type": "string"
