@@ -30,6 +30,35 @@ service MechanismOptInfoService{
       get: "/v1/mechanism/menu/list"
     };
   };
+
+  //模块配置-编辑详情-分页
+  rpc mechanismMenuOptPage(MechanismMenuOptInfoPageQuery) returns(MechanismMenuOptInfoPageResponse) {
+    option (google.api.http) = {
+      get: "/v1/mechanism/menu/opt/page"
+    };
+  };
+
+  // 模块配置-编辑
+  rpc mechanismMenuOptModify(mechanismMenuOptModifyBody) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/mechanism/menu/opt/modify"
+      body: "*"
+    };
+  };
+
+  // 菜单下模块展示控制
+  rpc menuOptList(menuOptListQuery) returns(menuOptListQueryResponse) {
+    option (google.api.http) = {
+      get: "/v1/menu/opt/list"
+    };
+  };
+
+  // 疼痛6标签使用情况
+  rpc painLabelList(painLabelListQuery) returns(painLabelListQueryResponse) {
+    option (google.api.http) = {
+      get: "/v1/pain/label/list"
+    };
+  };
 }
 
 message MechanismOptInfoInit{
@@ -93,5 +122,101 @@ message MechanismMenuListResponseResult{
   int32 id = 1 ; //菜单id
 
   string name = 2; //菜单名称
+
+}
+
+message MechanismMenuOptInfoPageQuery{
+
+  string mechanismCode = 1; //机构编码
+
+  string mechanismMenuCode = 2; //二级菜单编码(非必填)
+
+  string param = 3; //模块操作项检索内容
+
+  int32 pageNo = 4; //页码
+
+  int32 pageSize = 5; //页量
+
+}
+
+message MechanismMenuOptInfoPageResponse{
+
+  int32 total = 1; //总数量
+
+  repeated MechanismMenuOptInfoPageResponseResult items = 2 ; // 分页数据
+
+}
+
+message MechanismMenuOptInfoPageResponseResult{
+
+  int32 id = 1; //操作模块数据id
+
+  string mechanismMenuCode = 2; //二级菜单编码
+
+  string mechanismMenuName = 3; //二级菜单名称
+
+  string code = 4; //操作模块编码
+
+  string name = 5; //操作模块名称
+
+  string parentCode = 6; //父级节点编码
+
+  string parentName = 7; //父级节点米名称
+
+  string authCode = 8; //授权码
+
+  string configType = 9; //配置类型
+
+  string configValue = 10; //配置内容(0:显示 1：不显示)
+}
+
+message mechanismMenuOptModifyBody{
+
+  int32 id = 1; //操作模块数据id
+
+  string configValue = 2; //配置内容
+
+  string userId = 3; //操作人
+
+  string userName = 4; //操作人名称
+}
+
+message menuOptListQuery{
+
+  string mechanismCode = 3; //机构编码
+
+  string mechanismMenuCode = 4; //机构二级菜单编码
+
+}
+
+message menuOptListQueryResponse{
+
+  repeated menuOptListQueryResponseResult items = 1 ; // 分页数据
+}
+
+message menuOptListQueryResponseResult{
+
+  string buttonCode = 1; //操作项编码
+
+  string buttonName = 2; //操作项名称
+}
+
+message painLabelListQuery{
+
+  string medicalRecordId = 1; //问诊单id
+
+}
+
+message painLabelListQueryResponse{
+
+  bool askUse = 1;
+
+  int32 observe = 2;
+
+  bool touch = 3;
+
+  bool inspect = 4;
+
+  bool diagnosis = 5;
 
 }
