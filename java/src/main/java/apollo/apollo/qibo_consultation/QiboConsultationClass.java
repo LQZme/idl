@@ -18080,6 +18080,56 @@ public final class QiboConsultationClass {
      */
     com.google.protobuf.ByteString
         getUpdateTimeBytes();
+
+    /**
+     * <pre>
+     * 患者id
+     * </pre>
+     *
+     * <code>string patient_id = 10;</code>
+     * @return The patientId.
+     */
+    java.lang.String getPatientId();
+    /**
+     * <pre>
+     * 患者id
+     * </pre>
+     *
+     * <code>string patient_id = 10;</code>
+     * @return The bytes for patientId.
+     */
+    com.google.protobuf.ByteString
+        getPatientIdBytes();
+
+    /**
+     * <pre>
+     * 患者姓名
+     * </pre>
+     *
+     * <code>string patient_name = 11;</code>
+     * @return The patientName.
+     */
+    java.lang.String getPatientName();
+    /**
+     * <pre>
+     * 患者姓名
+     * </pre>
+     *
+     * <code>string patient_name = 11;</code>
+     * @return The bytes for patientName.
+     */
+    com.google.protobuf.ByteString
+        getPatientNameBytes();
+
+    /**
+     * <pre>
+     * 患者年龄
+     * </pre>
+     *
+     * <code>int64 patient_age = 12;</code>
+     * @return The patientAge.
+     */
+    long getPatientAge();
   }
   /**
    * <pre>
@@ -18105,6 +18155,8 @@ public final class QiboConsultationClass {
       mechanismName_ = "";
       createTime_ = "";
       updateTime_ = "";
+      patientId_ = "";
+      patientName_ = "";
     }
 
     @java.lang.Override
@@ -18482,6 +18534,115 @@ public final class QiboConsultationClass {
       }
     }
 
+    public static final int PATIENT_ID_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientId_ = "";
+    /**
+     * <pre>
+     * 患者id
+     * </pre>
+     *
+     * <code>string patient_id = 10;</code>
+     * @return The patientId.
+     */
+    @java.lang.Override
+    public java.lang.String getPatientId() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 患者id
+     * </pre>
+     *
+     * <code>string patient_id = 10;</code>
+     * @return The bytes for patientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientIdBytes() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PATIENT_NAME_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientName_ = "";
+    /**
+     * <pre>
+     * 患者姓名
+     * </pre>
+     *
+     * <code>string patient_name = 11;</code>
+     * @return The patientName.
+     */
+    @java.lang.Override
+    public java.lang.String getPatientName() {
+      java.lang.Object ref = patientName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 患者姓名
+     * </pre>
+     *
+     * <code>string patient_name = 11;</code>
+     * @return The bytes for patientName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientNameBytes() {
+      java.lang.Object ref = patientName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PATIENT_AGE_FIELD_NUMBER = 12;
+    private long patientAge_ = 0L;
+    /**
+     * <pre>
+     * 患者年龄
+     * </pre>
+     *
+     * <code>int64 patient_age = 12;</code>
+     * @return The patientAge.
+     */
+    @java.lang.Override
+    public long getPatientAge() {
+      return patientAge_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -18523,6 +18684,15 @@ public final class QiboConsultationClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, updateTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, patientName_);
+      }
+      if (patientAge_ != 0L) {
+        output.writeInt64(12, patientAge_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -18561,6 +18731,16 @@ public final class QiboConsultationClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, updateTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, patientName_);
+      }
+      if (patientAge_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(12, patientAge_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -18594,6 +18774,12 @@ public final class QiboConsultationClass {
           .equals(other.getCreateTime())) return false;
       if (!getUpdateTime()
           .equals(other.getUpdateTime())) return false;
+      if (!getPatientId()
+          .equals(other.getPatientId())) return false;
+      if (!getPatientName()
+          .equals(other.getPatientName())) return false;
+      if (getPatientAge()
+          != other.getPatientAge()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -18625,6 +18811,13 @@ public final class QiboConsultationClass {
       hash = (53 * hash) + getCreateTime().hashCode();
       hash = (37 * hash) + UPDATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getUpdateTime().hashCode();
+      hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientId().hashCode();
+      hash = (37 * hash) + PATIENT_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientName().hashCode();
+      hash = (37 * hash) + PATIENT_AGE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPatientAge());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -18769,6 +18962,9 @@ public final class QiboConsultationClass {
         mechanismName_ = "";
         createTime_ = "";
         updateTime_ = "";
+        patientId_ = "";
+        patientName_ = "";
+        patientAge_ = 0L;
         return this;
       }
 
@@ -18828,6 +19024,15 @@ public final class QiboConsultationClass {
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.updateTime_ = updateTime_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.patientId_ = patientId_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.patientName_ = patientName_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.patientAge_ = patientAge_;
         }
       }
 
@@ -18916,6 +19121,19 @@ public final class QiboConsultationClass {
           bitField0_ |= 0x00000100;
           onChanged();
         }
+        if (!other.getPatientId().isEmpty()) {
+          patientId_ = other.patientId_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        if (!other.getPatientName().isEmpty()) {
+          patientName_ = other.patientName_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
+        if (other.getPatientAge() != 0L) {
+          setPatientAge(other.getPatientAge());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -18987,6 +19205,21 @@ public final class QiboConsultationClass {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
+              case 82: {
+                patientId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
+              case 90: {
+                patientName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 90
+              case 96: {
+                patientAge_ = input.readInt64();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -19720,6 +19953,234 @@ public final class QiboConsultationClass {
         checkByteStringIsUtf8(value);
         updateTime_ = value;
         bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object patientId_ = "";
+      /**
+       * <pre>
+       * 患者id
+       * </pre>
+       *
+       * <code>string patient_id = 10;</code>
+       * @return The patientId.
+       */
+      public java.lang.String getPatientId() {
+        java.lang.Object ref = patientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 患者id
+       * </pre>
+       *
+       * <code>string patient_id = 10;</code>
+       * @return The bytes for patientId.
+       */
+      public com.google.protobuf.ByteString
+          getPatientIdBytes() {
+        java.lang.Object ref = patientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 患者id
+       * </pre>
+       *
+       * <code>string patient_id = 10;</code>
+       * @param value The patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientId_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者id
+       * </pre>
+       *
+       * <code>string patient_id = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientId() {
+        patientId_ = getDefaultInstance().getPatientId();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者id
+       * </pre>
+       *
+       * <code>string patient_id = 10;</code>
+       * @param value The bytes for patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientId_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object patientName_ = "";
+      /**
+       * <pre>
+       * 患者姓名
+       * </pre>
+       *
+       * <code>string patient_name = 11;</code>
+       * @return The patientName.
+       */
+      public java.lang.String getPatientName() {
+        java.lang.Object ref = patientName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 患者姓名
+       * </pre>
+       *
+       * <code>string patient_name = 11;</code>
+       * @return The bytes for patientName.
+       */
+      public com.google.protobuf.ByteString
+          getPatientNameBytes() {
+        java.lang.Object ref = patientName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 患者姓名
+       * </pre>
+       *
+       * <code>string patient_name = 11;</code>
+       * @param value The patientName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientName_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者姓名
+       * </pre>
+       *
+       * <code>string patient_name = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientName() {
+        patientName_ = getDefaultInstance().getPatientName();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者姓名
+       * </pre>
+       *
+       * <code>string patient_name = 11;</code>
+       * @param value The bytes for patientName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientName_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
+      private long patientAge_ ;
+      /**
+       * <pre>
+       * 患者年龄
+       * </pre>
+       *
+       * <code>int64 patient_age = 12;</code>
+       * @return The patientAge.
+       */
+      @java.lang.Override
+      public long getPatientAge() {
+        return patientAge_;
+      }
+      /**
+       * <pre>
+       * 患者年龄
+       * </pre>
+       *
+       * <code>int64 patient_age = 12;</code>
+       * @param value The patientAge to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientAge(long value) {
+
+        patientAge_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者年龄
+       * </pre>
+       *
+       * <code>int64 patient_age = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientAge() {
+        bitField0_ = (bitField0_ & ~0x00000800);
+        patientAge_ = 0L;
         onChanged();
         return this;
       }
@@ -22057,43 +22518,45 @@ public final class QiboConsultationClass {
       "age\030\005 \003(\t\0225\n\004data\030\006 \003(\0132\'.apollo.qibo_co" +
       "nsultation.DiagnosisItem\022A\n\020decocting_me" +
       "thod\030\007 \003(\0132\'.apollo.qibo_consultation.Di" +
-      "agnosisItem\"\312\001\n\022QiboFeedbackRecord\022\n\n\002id" +
+      "agnosisItem\"\211\002\n\022QiboFeedbackRecord\022\n\n\002id" +
       "\030\001 \001(\003\022\017\n\007content\030\002 \001(\t\022\033\n\023medical_recor" +
       "d_info\030\003 \001(\t\022\016\n\006status\030\010 \001(\003\022\020\n\010username" +
       "\030\004 \001(\t\022\026\n\016mechanism_code\030\005 \001(\t\022\026\n\016mechan" +
       "ism_name\030\006 \001(\t\022\023\n\013create_time\030\007 \001(\t\022\023\n\013u" +
-      "pdate_time\030\t \001(\t\"0\n\032GetLastChecksStatusR" +
-      "equest\022\022\n\npatient_id\030\001 \001(\t\"Q\n\033GetLastChe" +
-      "cksStatusResponse\0222\n\005items\030\001 \003(\0132#.apoll" +
-      "o.qibo_consultation.CheckInfo\"A\n\tCheckIn" +
-      "fo\022\020\n\010check_id\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\022\022\n\n" +
-      "check_type\030\003 \001(\0032\243\007\n\027QiboConsultationSer" +
-      "vice\022\217\001\n\014Consultation\022-.apollo.qibo_cons" +
-      "ultation.ConsultationRequest\032..apollo.qi" +
-      "bo_consultation.ConsultationResponse\" \202\323" +
-      "\344\223\002\032\"\025/v1/qibo/consultation:\001*\022\212\001\n\010MainS" +
-      "uit\022).apollo.qibo_consultation.MainSuitR" +
-      "equest\032*.apollo.qibo_consultation.MainSu" +
-      "itResponse\"\'\202\323\344\223\002!\022\037/v1/qibo/consultatio" +
-      "n/main_suit\022\237\001\n\tDiagnosis\022-.apollo.qibo_" +
-      "consultation.ConsultationRequest\032D.apoll" +
-      "o.assisted_consultation.GetDiseaseInfoAn" +
-      "dTreatmentPlanResponse\"\035\202\323\344\223\002\027\"\022/v1/qibo" +
-      "/diagnosis:\001*\022\242\001\n\022TreatmentRecommend\022-.a" +
-      "pollo.qibo_consultation.ConsultationRequ" +
-      "est\0324.apollo.qibo_consultation.Treatment" +
-      "RecommendResponse\"\'\202\323\344\223\002!\"\034/v1/qibo/trea" +
-      "tment_recommend:\001*\022\204\001\n\010Feedback\022,.apollo" +
-      ".qibo_consultation.QiboFeedbackRecord\032,." +
-      "apollo.qibo_consultation.QiboFeedbackRec" +
-      "ord\"\034\202\323\344\223\002\026\"\021/v1/qibo/feedback:\001*\022\232\001\n\rGe" +
-      "tLastChecks\0224.apollo.qibo_consultation.G" +
-      "etLastChecksStatusRequest\0325.apollo.qibo_" +
-      "consultation.GetLastChecksStatusResponse" +
-      "\"\034\202\323\344\223\002\026\022\024/v1/qibo/last_checksBm\n\030apollo" +
-      ".qibo_consultationB\025QiboConsultationClas" +
-      "sZ:gitlab.yzygs.com/physician/idl/go/apo" +
-      "llo/qibo_consultationb\006proto3"
+      "pdate_time\030\t \001(\t\022\022\n\npatient_id\030\n \001(\t\022\024\n\014" +
+      "patient_name\030\013 \001(\t\022\023\n\013patient_age\030\014 \001(\003\"" +
+      "0\n\032GetLastChecksStatusRequest\022\022\n\npatient" +
+      "_id\030\001 \001(\t\"Q\n\033GetLastChecksStatusResponse" +
+      "\0222\n\005items\030\001 \003(\0132#.apollo.qibo_consultati" +
+      "on.CheckInfo\"A\n\tCheckInfo\022\020\n\010check_id\030\001 " +
+      "\001(\t\022\016\n\006status\030\002 \001(\003\022\022\n\ncheck_type\030\003 \001(\0032" +
+      "\243\007\n\027QiboConsultationService\022\217\001\n\014Consulta" +
+      "tion\022-.apollo.qibo_consultation.Consulta" +
+      "tionRequest\032..apollo.qibo_consultation.C" +
+      "onsultationResponse\" \202\323\344\223\002\032\"\025/v1/qibo/co" +
+      "nsultation:\001*\022\212\001\n\010MainSuit\022).apollo.qibo" +
+      "_consultation.MainSuitRequest\032*.apollo.q" +
+      "ibo_consultation.MainSuitResponse\"\'\202\323\344\223\002" +
+      "!\022\037/v1/qibo/consultation/main_suit\022\237\001\n\tD" +
+      "iagnosis\022-.apollo.qibo_consultation.Cons" +
+      "ultationRequest\032D.apollo.assisted_consul" +
+      "tation.GetDiseaseInfoAndTreatmentPlanRes" +
+      "ponse\"\035\202\323\344\223\002\027\"\022/v1/qibo/diagnosis:\001*\022\242\001\n" +
+      "\022TreatmentRecommend\022-.apollo.qibo_consul" +
+      "tation.ConsultationRequest\0324.apollo.qibo" +
+      "_consultation.TreatmentRecommendResponse" +
+      "\"\'\202\323\344\223\002!\"\034/v1/qibo/treatment_recommend:\001" +
+      "*\022\204\001\n\010Feedback\022,.apollo.qibo_consultatio" +
+      "n.QiboFeedbackRecord\032,.apollo.qibo_consu" +
+      "ltation.QiboFeedbackRecord\"\034\202\323\344\223\002\026\"\021/v1/" +
+      "qibo/feedback:\001*\022\232\001\n\rGetLastChecks\0224.apo" +
+      "llo.qibo_consultation.GetLastChecksStatu" +
+      "sRequest\0325.apollo.qibo_consultation.GetL" +
+      "astChecksStatusResponse\"\034\202\323\344\223\002\026\022\024/v1/qib" +
+      "o/last_checksBm\n\030apollo.qibo_consultatio" +
+      "nB\025QiboConsultationClassZ:gitlab.yzygs.c" +
+      "om/physician/idl/go/apollo/qibo_consulta" +
+      "tionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -22161,7 +22624,7 @@ public final class QiboConsultationClass {
     internal_static_apollo_qibo_consultation_QiboFeedbackRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_QiboFeedbackRecord_descriptor,
-        new java.lang.String[] { "Id", "Content", "MedicalRecordInfo", "Status", "Username", "MechanismCode", "MechanismName", "CreateTime", "UpdateTime", });
+        new java.lang.String[] { "Id", "Content", "MedicalRecordInfo", "Status", "Username", "MechanismCode", "MechanismName", "CreateTime", "UpdateTime", "PatientId", "PatientName", "PatientAge", });
     internal_static_apollo_qibo_consultation_GetLastChecksStatusRequest_descriptor =
       getDescriptor().getMessageTypes().get(10);
     internal_static_apollo_qibo_consultation_GetLastChecksStatusRequest_fieldAccessorTable = new
