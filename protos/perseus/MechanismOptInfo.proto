@@ -153,15 +153,17 @@ message MechanismMenuOptInfoPageResponseResult{
 
   string name = 5; //操作模块名称
 
-  string parentCode = 6; //父级节点编码
+  int32 parentId = 6; //父级节点编码
 
-  string parentName = 7; //父级节点米名称
+  string parentCode = 7; //父级节点编码
 
-  string authCode = 8; //授权码
+  string parentName = 8; //父级节点米名称
 
-  string configType = 9; //配置类型
+  string authCode = 9; //授权码
 
-  string configValue = 10; //配置内容(0:显示 1：不显示)
+  string configType = 10; //配置类型
+
+  string configValue = 11; //配置内容(0:显示 1：不显示)
 }
 
 message mechanismMenuOptModifyBody{
