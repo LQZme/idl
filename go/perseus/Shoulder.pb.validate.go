@@ -161,7 +161,7 @@ func (m *PainLabelListQueryResponse) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for AskUse
+	// no validation rules for Ask
 
 	// no validation rules for Observe
 

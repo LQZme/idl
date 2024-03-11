@@ -54,7 +54,7 @@
     "perseuspainLabelListQueryResponse": {
       "type": "object",
       "properties": {
-        "askUse": {
+        "ask": {
           "type": "boolean"
         },
         "observe": {
