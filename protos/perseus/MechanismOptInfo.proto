@@ -121,9 +121,9 @@ message MechanismMenuListResponseResult{
 
 message MechanismMenuOptInfoPageQuery{
 
-  string mechanismCode = 1; //机构编码
+  int32 mechanismId = 1; //机构编码
 
-  string mechanismMenuCode = 2; //二级菜单编码(非必填)
+  int32 mechanismMenuId = 2; //二级菜单编码(非必填)
 
   string param = 3; //模块操作项检索内容
 
