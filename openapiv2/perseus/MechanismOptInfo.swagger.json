@@ -103,18 +103,20 @@
         },
         "parameters": [
           {
-            "name": "mechanismCode",
+            "name": "mechanismId",
             "description": "机构编码",
             "in": "query",
             "required": false,
-            "type": "string"
+            "type": "integer",
+            "format": "int32"
           },
           {
-            "name": "mechanismMenuCode",
+            "name": "mechanismMenuId",
             "description": "二级菜单编码(非必填)",
             "in": "query",
             "required": false,
-            "type": "string"
+            "type": "integer",
+            "format": "int32"
           },
           {
             "name": "param",
