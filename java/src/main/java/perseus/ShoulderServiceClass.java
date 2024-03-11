@@ -515,10 +515,10 @@ public final class ShoulderServiceClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool askUse = 1;</code>
-     * @return The askUse.
+     * <code>bool ask = 1;</code>
+     * @return The ask.
      */
-    boolean getAskUse();
+    boolean getAsk();
 
     /**
      * <code>int32 observe = 2;</code>
@@ -579,15 +579,15 @@ public final class ShoulderServiceClass {
               perseus.ShoulderServiceClass.painLabelListQueryResponse.class, perseus.ShoulderServiceClass.painLabelListQueryResponse.Builder.class);
     }
 
-    public static final int ASKUSE_FIELD_NUMBER = 1;
-    private boolean askUse_ = false;
+    public static final int ASK_FIELD_NUMBER = 1;
+    private boolean ask_ = false;
     /**
-     * <code>bool askUse = 1;</code>
-     * @return The askUse.
+     * <code>bool ask = 1;</code>
+     * @return The ask.
      */
     @java.lang.Override
-    public boolean getAskUse() {
-      return askUse_;
+    public boolean getAsk() {
+      return ask_;
     }
 
     public static final int OBSERVE_FIELD_NUMBER = 2;
@@ -648,8 +648,8 @@ public final class ShoulderServiceClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (askUse_ != false) {
-        output.writeBool(1, askUse_);
+      if (ask_ != false) {
+        output.writeBool(1, ask_);
       }
       if (observe_ != 0) {
         output.writeInt32(2, observe_);
@@ -672,9 +672,9 @@ public final class ShoulderServiceClass {
       if (size != -1) return size;
 
       size = 0;
-      if (askUse_ != false) {
+      if (ask_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, askUse_);
+          .computeBoolSize(1, ask_);
       }
       if (observe_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -707,8 +707,8 @@ public final class ShoulderServiceClass {
       }
       perseus.ShoulderServiceClass.painLabelListQueryResponse other = (perseus.ShoulderServiceClass.painLabelListQueryResponse) obj;
 
-      if (getAskUse()
-          != other.getAskUse()) return false;
+      if (getAsk()
+          != other.getAsk()) return false;
       if (getObserve()
           != other.getObserve()) return false;
       if (getTouch()
@@ -728,9 +728,9 @@ public final class ShoulderServiceClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ASKUSE_FIELD_NUMBER;
+      hash = (37 * hash) + ASK_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getAskUse());
+          getAsk());
       hash = (37 * hash) + OBSERVE_FIELD_NUMBER;
       hash = (53 * hash) + getObserve();
       hash = (37 * hash) + TOUCH_FIELD_NUMBER;
@@ -873,7 +873,7 @@ public final class ShoulderServiceClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        askUse_ = false;
+        ask_ = false;
         observe_ = 0;
         touch_ = false;
         inspect_ = false;
@@ -912,7 +912,7 @@ public final class ShoulderServiceClass {
       private void buildPartial0(perseus.ShoulderServiceClass.painLabelListQueryResponse result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.askUse_ = askUse_;
+          result.ask_ = ask_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.observe_ = observe_;
@@ -972,8 +972,8 @@ public final class ShoulderServiceClass {
 
       public Builder mergeFrom(perseus.ShoulderServiceClass.painLabelListQueryResponse other) {
         if (other == perseus.ShoulderServiceClass.painLabelListQueryResponse.getDefaultInstance()) return this;
-        if (other.getAskUse() != false) {
-          setAskUse(other.getAskUse());
+        if (other.getAsk() != false) {
+          setAsk(other.getAsk());
         }
         if (other.getObserve() != 0) {
           setObserve(other.getObserve());
@@ -1014,7 +1014,7 @@ public final class ShoulderServiceClass {
                 done = true;
                 break;
               case 8: {
-                askUse_ = input.readBool();
+                ask_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
@@ -1055,34 +1055,34 @@ public final class ShoulderServiceClass {
       }
       private int bitField0_;
 
-      private boolean askUse_ ;
+      private boolean ask_ ;
       /**
-       * <code>bool askUse = 1;</code>
-       * @return The askUse.
+       * <code>bool ask = 1;</code>
+       * @return The ask.
        */
       @java.lang.Override
-      public boolean getAskUse() {
-        return askUse_;
+      public boolean getAsk() {
+        return ask_;
       }
       /**
-       * <code>bool askUse = 1;</code>
-       * @param value The askUse to set.
+       * <code>bool ask = 1;</code>
+       * @param value The ask to set.
        * @return This builder for chaining.
        */
-      public Builder setAskUse(boolean value) {
+      public Builder setAsk(boolean value) {
 
-        askUse_ = value;
+        ask_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool askUse = 1;</code>
+       * <code>bool ask = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAskUse() {
+      public Builder clearAsk() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        askUse_ = false;
+        ask_ = false;
         onChanged();
         return this;
       }
@@ -1301,15 +1301,15 @@ public final class ShoulderServiceClass {
       "e/api/annotations.proto\032\033google/protobuf" +
       "/empty.proto\032\036google/protobuf/wrappers.p" +
       "roto\"-\n\022painLabelListQuery\022\027\n\017medicalRec" +
-      "ordId\030\001 \001(\005\"p\n\032painLabelListQueryRespons" +
-      "e\022\016\n\006askUse\030\001 \001(\010\022\017\n\007observe\030\002 \001(\005\022\r\n\005to" +
-      "uch\030\003 \001(\010\022\017\n\007inspect\030\004 \001(\010\022\021\n\tdiagnosis\030" +
-      "\005 \001(\0102\201\001\n\017ShoulderService\022n\n\rpainLabelLi" +
-      "st\022\033.perseus.painLabelListQuery\032#.perseu" +
-      "s.painLabelListQueryResponse\"\033\202\323\344\223\002\025\022\023/v" +
-      "1/pain/label/listBJ\n\007perseusB\024ShoulderSe" +
-      "rviceClassZ)gitlab.yzygs.com/physician/i" +
-      "dl/go/perseusb\006proto3"
+      "ordId\030\001 \001(\005\"m\n\032painLabelListQueryRespons" +
+      "e\022\013\n\003ask\030\001 \001(\010\022\017\n\007observe\030\002 \001(\005\022\r\n\005touch" +
+      "\030\003 \001(\010\022\017\n\007inspect\030\004 \001(\010\022\021\n\tdiagnosis\030\005 \001" +
+      "(\0102\201\001\n\017ShoulderService\022n\n\rpainLabelList\022" +
+      "\033.perseus.painLabelListQuery\032#.perseus.p" +
+      "ainLabelListQueryResponse\"\033\202\323\344\223\002\025\022\023/v1/p" +
+      "ain/label/listBJ\n\007perseusB\024ShoulderServi" +
+      "ceClassZ)gitlab.yzygs.com/physician/idl/" +
+      "go/perseusb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1329,7 +1329,7 @@ public final class ShoulderServiceClass {
     internal_static_perseus_painLabelListQueryResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_painLabelListQueryResponse_descriptor,
-        new java.lang.String[] { "AskUse", "Observe", "Touch", "Inspect", "Diagnosis", });
+        new java.lang.String[] { "Ask", "Observe", "Touch", "Inspect", "Diagnosis", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
