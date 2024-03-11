@@ -15,29 +15,29 @@ public final class ShoulderServiceGrpc {
   public static final String SERVICE_NAME = "perseus.ShoulderService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<perseus.Perseus.painLabelListQuery,
-      perseus.Perseus.painLabelListQueryResponse> getPainLabelListMethod;
+  private static volatile io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.painLabelListQuery,
+      perseus.ShoulderServiceClass.painLabelListQueryResponse> getPainLabelListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "painLabelList",
-      requestType = perseus.Perseus.painLabelListQuery.class,
-      responseType = perseus.Perseus.painLabelListQueryResponse.class,
+      requestType = perseus.ShoulderServiceClass.painLabelListQuery.class,
+      responseType = perseus.ShoulderServiceClass.painLabelListQueryResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<perseus.Perseus.painLabelListQuery,
-      perseus.Perseus.painLabelListQueryResponse> getPainLabelListMethod() {
-    io.grpc.MethodDescriptor<perseus.Perseus.painLabelListQuery, perseus.Perseus.painLabelListQueryResponse> getPainLabelListMethod;
+  public static io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.painLabelListQuery,
+      perseus.ShoulderServiceClass.painLabelListQueryResponse> getPainLabelListMethod() {
+    io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.painLabelListQuery, perseus.ShoulderServiceClass.painLabelListQueryResponse> getPainLabelListMethod;
     if ((getPainLabelListMethod = ShoulderServiceGrpc.getPainLabelListMethod) == null) {
       synchronized (ShoulderServiceGrpc.class) {
         if ((getPainLabelListMethod = ShoulderServiceGrpc.getPainLabelListMethod) == null) {
           ShoulderServiceGrpc.getPainLabelListMethod = getPainLabelListMethod =
-              io.grpc.MethodDescriptor.<perseus.Perseus.painLabelListQuery, perseus.Perseus.painLabelListQueryResponse>newBuilder()
+              io.grpc.MethodDescriptor.<perseus.ShoulderServiceClass.painLabelListQuery, perseus.ShoulderServiceClass.painLabelListQueryResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "painLabelList"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  perseus.Perseus.painLabelListQuery.getDefaultInstance()))
+                  perseus.ShoulderServiceClass.painLabelListQuery.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  perseus.Perseus.painLabelListQueryResponse.getDefaultInstance()))
+                  perseus.ShoulderServiceClass.painLabelListQueryResponse.getDefaultInstance()))
               .setSchemaDescriptor(new ShoulderServiceMethodDescriptorSupplier("painLabelList"))
               .build();
         }
@@ -99,8 +99,8 @@ public final class ShoulderServiceGrpc {
      * 疼痛6标签使用情况
      * </pre>
      */
-    public void painLabelList(perseus.Perseus.painLabelListQuery request,
-        io.grpc.stub.StreamObserver<perseus.Perseus.painLabelListQueryResponse> responseObserver) {
+    public void painLabelList(perseus.ShoulderServiceClass.painLabelListQuery request,
+        io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.painLabelListQueryResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPainLabelListMethod(), responseObserver);
     }
 
@@ -110,8 +110,8 @@ public final class ShoulderServiceGrpc {
             getPainLabelListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                perseus.Perseus.painLabelListQuery,
-                perseus.Perseus.painLabelListQueryResponse>(
+                perseus.ShoulderServiceClass.painLabelListQuery,
+                perseus.ShoulderServiceClass.painLabelListQueryResponse>(
                   this, METHODID_PAIN_LABEL_LIST)))
           .build();
     }
@@ -136,8 +136,8 @@ public final class ShoulderServiceGrpc {
      * 疼痛6标签使用情况
      * </pre>
      */
-    public void painLabelList(perseus.Perseus.painLabelListQuery request,
-        io.grpc.stub.StreamObserver<perseus.Perseus.painLabelListQueryResponse> responseObserver) {
+    public void painLabelList(perseus.ShoulderServiceClass.painLabelListQuery request,
+        io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.painLabelListQueryResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getPainLabelListMethod(), getCallOptions()), request, responseObserver);
     }
@@ -162,7 +162,7 @@ public final class ShoulderServiceGrpc {
      * 疼痛6标签使用情况
      * </pre>
      */
-    public perseus.Perseus.painLabelListQueryResponse painLabelList(perseus.Perseus.painLabelListQuery request) {
+    public perseus.ShoulderServiceClass.painLabelListQueryResponse painLabelList(perseus.ShoulderServiceClass.painLabelListQuery request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getPainLabelListMethod(), getCallOptions(), request);
     }
@@ -187,8 +187,8 @@ public final class ShoulderServiceGrpc {
      * 疼痛6标签使用情况
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<perseus.Perseus.painLabelListQueryResponse> painLabelList(
-        perseus.Perseus.painLabelListQuery request) {
+    public com.google.common.util.concurrent.ListenableFuture<perseus.ShoulderServiceClass.painLabelListQueryResponse> painLabelList(
+        perseus.ShoulderServiceClass.painLabelListQuery request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getPainLabelListMethod(), getCallOptions()), request);
     }
@@ -214,8 +214,8 @@ public final class ShoulderServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_PAIN_LABEL_LIST:
-          serviceImpl.painLabelList((perseus.Perseus.painLabelListQuery) request,
-              (io.grpc.stub.StreamObserver<perseus.Perseus.painLabelListQueryResponse>) responseObserver);
+          serviceImpl.painLabelList((perseus.ShoulderServiceClass.painLabelListQuery) request,
+              (io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.painLabelListQueryResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -239,7 +239,7 @@ public final class ShoulderServiceGrpc {
 
     @java.lang.Override
     public com.google.protobuf.Descriptors.FileDescriptor getFileDescriptor() {
-      return perseus.Perseus.getDescriptor();
+      return perseus.ShoulderServiceClass.getDescriptor();
     }
 
     @java.lang.Override
