@@ -3,8 +3,8 @@
 
 package perseus;
 
-public final class Perseus {
-  private Perseus() {}
+public final class ShoulderServiceClass {
+  private ShoulderServiceClass() {}
   public static void registerAllExtensions(
       com.google.protobuf.ExtensionRegistryLite registry) {
   }
@@ -63,15 +63,15 @@ public final class Perseus {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return perseus.Perseus.internal_static_perseus_painLabelListQuery_descriptor;
+      return perseus.ShoulderServiceClass.internal_static_perseus_painLabelListQuery_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return perseus.Perseus.internal_static_perseus_painLabelListQuery_fieldAccessorTable
+      return perseus.ShoulderServiceClass.internal_static_perseus_painLabelListQuery_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              perseus.Perseus.painLabelListQuery.class, perseus.Perseus.painLabelListQuery.Builder.class);
+              perseus.ShoulderServiceClass.painLabelListQuery.class, perseus.ShoulderServiceClass.painLabelListQuery.Builder.class);
     }
 
     public static final int MEDICALRECORDID_FIELD_NUMBER = 1;
@@ -160,10 +160,10 @@ public final class Perseus {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof perseus.Perseus.painLabelListQuery)) {
+      if (!(obj instanceof perseus.ShoulderServiceClass.painLabelListQuery)) {
         return super.equals(obj);
       }
-      perseus.Perseus.painLabelListQuery other = (perseus.Perseus.painLabelListQuery) obj;
+      perseus.ShoulderServiceClass.painLabelListQuery other = (perseus.ShoulderServiceClass.painLabelListQuery) obj;
 
       if (!getMedicalRecordId()
           .equals(other.getMedicalRecordId())) return false;
@@ -185,44 +185,44 @@ public final class Perseus {
       return hash;
     }
 
-    public static perseus.Perseus.painLabelListQuery parseFrom(
+    public static perseus.ShoulderServiceClass.painLabelListQuery parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static perseus.Perseus.painLabelListQuery parseFrom(
+    public static perseus.ShoulderServiceClass.painLabelListQuery parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static perseus.Perseus.painLabelListQuery parseFrom(
+    public static perseus.ShoulderServiceClass.painLabelListQuery parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static perseus.Perseus.painLabelListQuery parseFrom(
+    public static perseus.ShoulderServiceClass.painLabelListQuery parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static perseus.Perseus.painLabelListQuery parseFrom(byte[] data)
+    public static perseus.ShoulderServiceClass.painLabelListQuery parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static perseus.Perseus.painLabelListQuery parseFrom(
+    public static perseus.ShoulderServiceClass.painLabelListQuery parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static perseus.Perseus.painLabelListQuery parseFrom(java.io.InputStream input)
+    public static perseus.ShoulderServiceClass.painLabelListQuery parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static perseus.Perseus.painLabelListQuery parseFrom(
+    public static perseus.ShoulderServiceClass.painLabelListQuery parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -230,26 +230,26 @@ public final class Perseus {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static perseus.Perseus.painLabelListQuery parseDelimitedFrom(java.io.InputStream input)
+    public static perseus.ShoulderServiceClass.painLabelListQuery parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static perseus.Perseus.painLabelListQuery parseDelimitedFrom(
+    public static perseus.ShoulderServiceClass.painLabelListQuery parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static perseus.Perseus.painLabelListQuery parseFrom(
+    public static perseus.ShoulderServiceClass.painLabelListQuery parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static perseus.Perseus.painLabelListQuery parseFrom(
+    public static perseus.ShoulderServiceClass.painLabelListQuery parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -262,7 +262,7 @@ public final class Perseus {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(perseus.Perseus.painLabelListQuery prototype) {
+    public static Builder newBuilder(perseus.ShoulderServiceClass.painLabelListQuery prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -283,21 +283,21 @@ public final class Perseus {
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
         // @@protoc_insertion_point(builder_implements:perseus.painLabelListQuery)
-        perseus.Perseus.painLabelListQueryOrBuilder {
+        perseus.ShoulderServiceClass.painLabelListQueryOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return perseus.Perseus.internal_static_perseus_painLabelListQuery_descriptor;
+        return perseus.ShoulderServiceClass.internal_static_perseus_painLabelListQuery_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return perseus.Perseus.internal_static_perseus_painLabelListQuery_fieldAccessorTable
+        return perseus.ShoulderServiceClass.internal_static_perseus_painLabelListQuery_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                perseus.Perseus.painLabelListQuery.class, perseus.Perseus.painLabelListQuery.Builder.class);
+                perseus.ShoulderServiceClass.painLabelListQuery.class, perseus.ShoulderServiceClass.painLabelListQuery.Builder.class);
       }
 
-      // Construct using perseus.Perseus.painLabelListQuery.newBuilder()
+      // Construct using perseus.ShoulderServiceClass.painLabelListQuery.newBuilder()
       private Builder() {
 
       }
@@ -318,17 +318,17 @@ public final class Perseus {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return perseus.Perseus.internal_static_perseus_painLabelListQuery_descriptor;
+        return perseus.ShoulderServiceClass.internal_static_perseus_painLabelListQuery_descriptor;
       }
 
       @java.lang.Override
-      public perseus.Perseus.painLabelListQuery getDefaultInstanceForType() {
-        return perseus.Perseus.painLabelListQuery.getDefaultInstance();
+      public perseus.ShoulderServiceClass.painLabelListQuery getDefaultInstanceForType() {
+        return perseus.ShoulderServiceClass.painLabelListQuery.getDefaultInstance();
       }
 
       @java.lang.Override
-      public perseus.Perseus.painLabelListQuery build() {
-        perseus.Perseus.painLabelListQuery result = buildPartial();
+      public perseus.ShoulderServiceClass.painLabelListQuery build() {
+        perseus.ShoulderServiceClass.painLabelListQuery result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -336,14 +336,14 @@ public final class Perseus {
       }
 
       @java.lang.Override
-      public perseus.Perseus.painLabelListQuery buildPartial() {
-        perseus.Perseus.painLabelListQuery result = new perseus.Perseus.painLabelListQuery(this);
+      public perseus.ShoulderServiceClass.painLabelListQuery buildPartial() {
+        perseus.ShoulderServiceClass.painLabelListQuery result = new perseus.ShoulderServiceClass.painLabelListQuery(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(perseus.Perseus.painLabelListQuery result) {
+      private void buildPartial0(perseus.ShoulderServiceClass.painLabelListQuery result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.medicalRecordId_ = medicalRecordId_;
@@ -384,16 +384,16 @@ public final class Perseus {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof perseus.Perseus.painLabelListQuery) {
-          return mergeFrom((perseus.Perseus.painLabelListQuery)other);
+        if (other instanceof perseus.ShoulderServiceClass.painLabelListQuery) {
+          return mergeFrom((perseus.ShoulderServiceClass.painLabelListQuery)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(perseus.Perseus.painLabelListQuery other) {
-        if (other == perseus.Perseus.painLabelListQuery.getDefaultInstance()) return this;
+      public Builder mergeFrom(perseus.ShoulderServiceClass.painLabelListQuery other) {
+        if (other == perseus.ShoulderServiceClass.painLabelListQuery.getDefaultInstance()) return this;
         if (!other.getMedicalRecordId().isEmpty()) {
           medicalRecordId_ = other.medicalRecordId_;
           bitField0_ |= 0x00000001;
@@ -555,12 +555,12 @@ public final class Perseus {
     }
 
     // @@protoc_insertion_point(class_scope:perseus.painLabelListQuery)
-    private static final perseus.Perseus.painLabelListQuery DEFAULT_INSTANCE;
+    private static final perseus.ShoulderServiceClass.painLabelListQuery DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new perseus.Perseus.painLabelListQuery();
+      DEFAULT_INSTANCE = new perseus.ShoulderServiceClass.painLabelListQuery();
     }
 
-    public static perseus.Perseus.painLabelListQuery getDefaultInstance() {
+    public static perseus.ShoulderServiceClass.painLabelListQuery getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
@@ -596,7 +596,7 @@ public final class Perseus {
     }
 
     @java.lang.Override
-    public perseus.Perseus.painLabelListQuery getDefaultInstanceForType() {
+    public perseus.ShoulderServiceClass.painLabelListQuery getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -660,15 +660,15 @@ public final class Perseus {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return perseus.Perseus.internal_static_perseus_painLabelListQueryResponse_descriptor;
+      return perseus.ShoulderServiceClass.internal_static_perseus_painLabelListQueryResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return perseus.Perseus.internal_static_perseus_painLabelListQueryResponse_fieldAccessorTable
+      return perseus.ShoulderServiceClass.internal_static_perseus_painLabelListQueryResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              perseus.Perseus.painLabelListQueryResponse.class, perseus.Perseus.painLabelListQueryResponse.Builder.class);
+              perseus.ShoulderServiceClass.painLabelListQueryResponse.class, perseus.ShoulderServiceClass.painLabelListQueryResponse.Builder.class);
     }
 
     public static final int ASKUSE_FIELD_NUMBER = 1;
@@ -794,10 +794,10 @@ public final class Perseus {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof perseus.Perseus.painLabelListQueryResponse)) {
+      if (!(obj instanceof perseus.ShoulderServiceClass.painLabelListQueryResponse)) {
         return super.equals(obj);
       }
-      perseus.Perseus.painLabelListQueryResponse other = (perseus.Perseus.painLabelListQueryResponse) obj;
+      perseus.ShoulderServiceClass.painLabelListQueryResponse other = (perseus.ShoulderServiceClass.painLabelListQueryResponse) obj;
 
       if (getAskUse()
           != other.getAskUse()) return false;
@@ -839,44 +839,44 @@ public final class Perseus {
       return hash;
     }
 
-    public static perseus.Perseus.painLabelListQueryResponse parseFrom(
+    public static perseus.ShoulderServiceClass.painLabelListQueryResponse parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static perseus.Perseus.painLabelListQueryResponse parseFrom(
+    public static perseus.ShoulderServiceClass.painLabelListQueryResponse parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static perseus.Perseus.painLabelListQueryResponse parseFrom(
+    public static perseus.ShoulderServiceClass.painLabelListQueryResponse parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static perseus.Perseus.painLabelListQueryResponse parseFrom(
+    public static perseus.ShoulderServiceClass.painLabelListQueryResponse parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static perseus.Perseus.painLabelListQueryResponse parseFrom(byte[] data)
+    public static perseus.ShoulderServiceClass.painLabelListQueryResponse parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static perseus.Perseus.painLabelListQueryResponse parseFrom(
+    public static perseus.ShoulderServiceClass.painLabelListQueryResponse parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static perseus.Perseus.painLabelListQueryResponse parseFrom(java.io.InputStream input)
+    public static perseus.ShoulderServiceClass.painLabelListQueryResponse parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static perseus.Perseus.painLabelListQueryResponse parseFrom(
+    public static perseus.ShoulderServiceClass.painLabelListQueryResponse parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -884,26 +884,26 @@ public final class Perseus {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static perseus.Perseus.painLabelListQueryResponse parseDelimitedFrom(java.io.InputStream input)
+    public static perseus.ShoulderServiceClass.painLabelListQueryResponse parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static perseus.Perseus.painLabelListQueryResponse parseDelimitedFrom(
+    public static perseus.ShoulderServiceClass.painLabelListQueryResponse parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static perseus.Perseus.painLabelListQueryResponse parseFrom(
+    public static perseus.ShoulderServiceClass.painLabelListQueryResponse parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static perseus.Perseus.painLabelListQueryResponse parseFrom(
+    public static perseus.ShoulderServiceClass.painLabelListQueryResponse parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -916,7 +916,7 @@ public final class Perseus {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(perseus.Perseus.painLabelListQueryResponse prototype) {
+    public static Builder newBuilder(perseus.ShoulderServiceClass.painLabelListQueryResponse prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -937,21 +937,21 @@ public final class Perseus {
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
         // @@protoc_insertion_point(builder_implements:perseus.painLabelListQueryResponse)
-        perseus.Perseus.painLabelListQueryResponseOrBuilder {
+        perseus.ShoulderServiceClass.painLabelListQueryResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return perseus.Perseus.internal_static_perseus_painLabelListQueryResponse_descriptor;
+        return perseus.ShoulderServiceClass.internal_static_perseus_painLabelListQueryResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return perseus.Perseus.internal_static_perseus_painLabelListQueryResponse_fieldAccessorTable
+        return perseus.ShoulderServiceClass.internal_static_perseus_painLabelListQueryResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                perseus.Perseus.painLabelListQueryResponse.class, perseus.Perseus.painLabelListQueryResponse.Builder.class);
+                perseus.ShoulderServiceClass.painLabelListQueryResponse.class, perseus.ShoulderServiceClass.painLabelListQueryResponse.Builder.class);
       }
 
-      // Construct using perseus.Perseus.painLabelListQueryResponse.newBuilder()
+      // Construct using perseus.ShoulderServiceClass.painLabelListQueryResponse.newBuilder()
       private Builder() {
 
       }
@@ -976,17 +976,17 @@ public final class Perseus {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return perseus.Perseus.internal_static_perseus_painLabelListQueryResponse_descriptor;
+        return perseus.ShoulderServiceClass.internal_static_perseus_painLabelListQueryResponse_descriptor;
       }
 
       @java.lang.Override
-      public perseus.Perseus.painLabelListQueryResponse getDefaultInstanceForType() {
-        return perseus.Perseus.painLabelListQueryResponse.getDefaultInstance();
+      public perseus.ShoulderServiceClass.painLabelListQueryResponse getDefaultInstanceForType() {
+        return perseus.ShoulderServiceClass.painLabelListQueryResponse.getDefaultInstance();
       }
 
       @java.lang.Override
-      public perseus.Perseus.painLabelListQueryResponse build() {
-        perseus.Perseus.painLabelListQueryResponse result = buildPartial();
+      public perseus.ShoulderServiceClass.painLabelListQueryResponse build() {
+        perseus.ShoulderServiceClass.painLabelListQueryResponse result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -994,14 +994,14 @@ public final class Perseus {
       }
 
       @java.lang.Override
-      public perseus.Perseus.painLabelListQueryResponse buildPartial() {
-        perseus.Perseus.painLabelListQueryResponse result = new perseus.Perseus.painLabelListQueryResponse(this);
+      public perseus.ShoulderServiceClass.painLabelListQueryResponse buildPartial() {
+        perseus.ShoulderServiceClass.painLabelListQueryResponse result = new perseus.ShoulderServiceClass.painLabelListQueryResponse(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(perseus.Perseus.painLabelListQueryResponse result) {
+      private void buildPartial0(perseus.ShoulderServiceClass.painLabelListQueryResponse result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.askUse_ = askUse_;
@@ -1054,16 +1054,16 @@ public final class Perseus {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof perseus.Perseus.painLabelListQueryResponse) {
-          return mergeFrom((perseus.Perseus.painLabelListQueryResponse)other);
+        if (other instanceof perseus.ShoulderServiceClass.painLabelListQueryResponse) {
+          return mergeFrom((perseus.ShoulderServiceClass.painLabelListQueryResponse)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(perseus.Perseus.painLabelListQueryResponse other) {
-        if (other == perseus.Perseus.painLabelListQueryResponse.getDefaultInstance()) return this;
+      public Builder mergeFrom(perseus.ShoulderServiceClass.painLabelListQueryResponse other) {
+        if (other == perseus.ShoulderServiceClass.painLabelListQueryResponse.getDefaultInstance()) return this;
         if (other.getAskUse() != false) {
           setAskUse(other.getAskUse());
         }
@@ -1323,12 +1323,12 @@ public final class Perseus {
     }
 
     // @@protoc_insertion_point(class_scope:perseus.painLabelListQueryResponse)
-    private static final perseus.Perseus.painLabelListQueryResponse DEFAULT_INSTANCE;
+    private static final perseus.ShoulderServiceClass.painLabelListQueryResponse DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new perseus.Perseus.painLabelListQueryResponse();
+      DEFAULT_INSTANCE = new perseus.ShoulderServiceClass.painLabelListQueryResponse();
     }
 
-    public static perseus.Perseus.painLabelListQueryResponse getDefaultInstance() {
+    public static perseus.ShoulderServiceClass.painLabelListQueryResponse getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
@@ -1364,7 +1364,7 @@ public final class Perseus {
     }
 
     @java.lang.Override
-    public perseus.Perseus.painLabelListQueryResponse getDefaultInstanceForType() {
+    public perseus.ShoulderServiceClass.painLabelListQueryResponse getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -1399,9 +1399,9 @@ public final class Perseus {
       "\005 \001(\0102\201\001\n\017ShoulderService\022n\n\rpainLabelLi" +
       "st\022\033.perseus.painLabelListQuery\032#.perseu" +
       "s.painLabelListQueryResponse\"\033\202\323\344\223\002\025\022\023/v" +
-      "1/pain/label/listB=\n\007perseusB\007PerseusZ)g" +
-      "itlab.yzygs.com/physician/idl/go/perseus" +
-      "b\006proto3"
+      "1/pain/label/listBJ\n\007perseusB\024ShoulderSe" +
+      "rviceClassZ)gitlab.yzygs.com/physician/i" +
+      "dl/go/perseusb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
