@@ -7703,7 +7703,7 @@
 		},
 		"/v1/pain/label/list": {
 			"get": {
-				"operationId": "MechanismOptInfoService_painLabelList",
+				"operationId": "ShoulderService_painLabelList",
 				"parameters": [
 					{
 						"description": "问诊单id",
@@ -7729,7 +7729,7 @@
 				},
 				"summary": "疼痛6标签使用情况",
 				"tags": [
-					"MechanismOptInfoService"
+					"ShoulderService"
 				]
 			}
 		},

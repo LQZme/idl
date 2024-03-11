@@ -278,38 +278,6 @@
           "MechanismOptInfoService"
         ]
       }
-    },
-    "/v1/pain/label/list": {
-      "get": {
-        "summary": "疼痛6标签使用情况",
-        "operationId": "MechanismOptInfoService_painLabelList",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/perseuspainLabelListQueryResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "medicalRecordId",
-            "description": "问诊单id",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          }
-        ],
-        "tags": [
-          "MechanismOptInfoService"
-        ]
-      }
     }
   },
   "definitions": {
@@ -497,27 +465,6 @@
         "buttonName": {
           "type": "string",
           "title": "操作项名称"
-        }
-      }
-    },
-    "perseuspainLabelListQueryResponse": {
-      "type": "object",
-      "properties": {
-        "askUse": {
-          "type": "boolean"
-        },
-        "observe": {
-          "type": "integer",
-          "format": "int32"
-        },
-        "touch": {
-          "type": "boolean"
-        },
-        "inspect": {
-          "type": "boolean"
-        },
-        "diagnosis": {
-          "type": "boolean"
         }
       }
     },
