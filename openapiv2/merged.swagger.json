@@ -7707,10 +7707,11 @@
 				"parameters": [
 					{
 						"description": "问诊单id",
+						"format": "int32",
 						"in": "query",
 						"name": "medicalRecordId",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					}
 				],
 				"responses": {

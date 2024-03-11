@@ -40,7 +40,8 @@
             "description": "问诊单id",
             "in": "query",
             "required": false,
-            "type": "string"
+            "type": "integer",
+            "format": "int32"
           }
         ],
         "tags": [
