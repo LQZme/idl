@@ -4560,6 +4560,102 @@
 				]
 			}
 		},
+		"/v1/mechanism/menu/opt/modify": {
+			"post": {
+				"operationId": "MechanismOptInfoService_mechanismMenuOptModify",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/perseusmechanismMenuOptModifyBody"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "模块配置-编辑",
+				"tags": [
+					"MechanismOptInfoService"
+				]
+			}
+		},
+		"/v1/mechanism/menu/opt/page": {
+			"get": {
+				"operationId": "MechanismOptInfoService_mechanismMenuOptPage",
+				"parameters": [
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "mechanismCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "二级菜单编码(非必填)",
+						"in": "query",
+						"name": "mechanismMenuCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "模块操作项检索内容",
+						"in": "query",
+						"name": "param",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "页码",
+						"format": "int32",
+						"in": "query",
+						"name": "pageNo",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "页量",
+						"format": "int32",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusMechanismMenuOptInfoPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "模块配置-编辑详情-分页",
+				"tags": [
+					"MechanismOptInfoService"
+				]
+			}
+		},
 		"/v1/mechanism/opt/init": {
 			"get": {
 				"operationId": "MechanismOptInfoService_init",
@@ -7131,6 +7227,45 @@
 				]
 			}
 		},
+		"/v1/menu/opt/list": {
+			"get": {
+				"operationId": "MechanismOptInfoService_menuOptList",
+				"parameters": [
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "mechanismCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构二级菜单编码",
+						"in": "query",
+						"name": "mechanismMenuCode",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusmenuOptListQueryResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "菜单下模块展示控制",
+				"tags": [
+					"MechanismOptInfoService"
+				]
+			}
+		},
 		"/v1/occupation": {
 			"get": {
 				"operationId": "OccupationService_List",
@@ -7563,6 +7698,38 @@
 				"summary": "获取详情",
 				"tags": [
 					"OverExternalTreatmentExecutionPlanService"
+				]
+			}
+		},
+		"/v1/pain/label/list": {
+			"get": {
+				"operationId": "MechanismOptInfoService_painLabelList",
+				"parameters": [
+					{
+						"description": "问诊单id",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseuspainLabelListQueryResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "疼痛6标签使用情况",
+				"tags": [
+					"MechanismOptInfoService"
 				]
 			}
 		},
@@ -24632,6 +24799,70 @@
 			},
 			"type": "object"
 		},
+		"perseusMechanismMenuOptInfoPageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/perseusMechanismMenuOptInfoPageResponseResult",
+						"type": "object"
+					},
+					"title": "分页数据",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数量",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMechanismMenuOptInfoPageResponseResult": {
+			"properties": {
+				"authCode": {
+					"title": "授权码",
+					"type": "string"
+				},
+				"code": {
+					"title": "操作模块编码",
+					"type": "string"
+				},
+				"configType": {
+					"title": "配置类型",
+					"type": "string"
+				},
+				"configValue": {
+					"title": "配置内容(0:显示 1：不显示)",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"title": "操作模块数据id",
+					"type": "integer"
+				},
+				"mechanismMenuCode": {
+					"title": "二级菜单编码",
+					"type": "string"
+				},
+				"mechanismMenuName": {
+					"title": "二级菜单名称",
+					"type": "string"
+				},
+				"name": {
+					"title": "操作模块名称",
+					"type": "string"
+				},
+				"parentCode": {
+					"title": "父级节点编码",
+					"type": "string"
+				},
+				"parentName": {
+					"title": "父级节点米名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"perseusMechanismOptInfoPageResponse": {
 			"properties": {
 				"items": {
@@ -24676,6 +24907,75 @@
 				"updaterName": {
 					"title": "更新人",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusmechanismMenuOptModifyBody": {
+			"properties": {
+				"configValue": {
+					"title": "配置内容",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"title": "操作模块数据id",
+					"type": "integer"
+				},
+				"userId": {
+					"title": "操作人",
+					"type": "string"
+				},
+				"userName": {
+					"title": "操作人名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusmenuOptListQueryResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/perseusmenuOptListQueryResponseResult",
+						"type": "object"
+					},
+					"title": "分页数据",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusmenuOptListQueryResponseResult": {
+			"properties": {
+				"buttonCode": {
+					"title": "操作项编码",
+					"type": "string"
+				},
+				"buttonName": {
+					"title": "操作项名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseuspainLabelListQueryResponse": {
+			"properties": {
+				"askUse": {
+					"type": "boolean"
+				},
+				"diagnosis": {
+					"type": "boolean"
+				},
+				"inspect": {
+					"type": "boolean"
+				},
+				"observe": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"touch": {
+					"type": "boolean"
 				}
 			},
 			"type": "object"

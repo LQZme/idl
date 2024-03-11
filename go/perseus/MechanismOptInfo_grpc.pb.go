@@ -29,6 +29,14 @@ type MechanismOptInfoServiceClient interface {
 	MechanismOptPage(ctx context.Context, in *MechanismOptInfoPageQuery, opts ...grpc.CallOption) (*MechanismOptInfoPageResponse, error)
 	// 二级菜单下拉列表
 	MechanismMenuList(ctx context.Context, in *MechanismMenuList, opts ...grpc.CallOption) (*MechanismMenuListResponse, error)
+	// 模块配置-编辑详情-分页
+	MechanismMenuOptPage(ctx context.Context, in *MechanismMenuOptInfoPageQuery, opts ...grpc.CallOption) (*MechanismMenuOptInfoPageResponse, error)
+	// 模块配置-编辑
+	MechanismMenuOptModify(ctx context.Context, in *MechanismMenuOptModifyBody, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 菜单下模块展示控制
+	MenuOptList(ctx context.Context, in *MenuOptListQuery, opts ...grpc.CallOption) (*MenuOptListQueryResponse, error)
+	// 疼痛6标签使用情况
+	PainLabelList(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*PainLabelListQueryResponse, error)
 }
 
 type mechanismOptInfoServiceClient struct {
@@ -66,6 +74,42 @@ func (c *mechanismOptInfoServiceClient) MechanismMenuList(ctx context.Context, i
 	return out, nil
 }
 
+func (c *mechanismOptInfoServiceClient) MechanismMenuOptPage(ctx context.Context, in *MechanismMenuOptInfoPageQuery, opts ...grpc.CallOption) (*MechanismMenuOptInfoPageResponse, error) {
+	out := new(MechanismMenuOptInfoPageResponse)
+	err := c.cc.Invoke(ctx, "/perseus.MechanismOptInfoService/mechanismMenuOptPage", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *mechanismOptInfoServiceClient) MechanismMenuOptModify(ctx context.Context, in *MechanismMenuOptModifyBody, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/perseus.MechanismOptInfoService/mechanismMenuOptModify", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *mechanismOptInfoServiceClient) MenuOptList(ctx context.Context, in *MenuOptListQuery, opts ...grpc.CallOption) (*MenuOptListQueryResponse, error) {
+	out := new(MenuOptListQueryResponse)
+	err := c.cc.Invoke(ctx, "/perseus.MechanismOptInfoService/menuOptList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *mechanismOptInfoServiceClient) PainLabelList(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*PainLabelListQueryResponse, error) {
+	out := new(PainLabelListQueryResponse)
+	err := c.cc.Invoke(ctx, "/perseus.MechanismOptInfoService/painLabelList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MechanismOptInfoServiceServer is the server API for MechanismOptInfoService service.
 // All implementations must embed UnimplementedMechanismOptInfoServiceServer
 // for forward compatibility
@@ -76,6 +120,14 @@ type MechanismOptInfoServiceServer interface {
 	MechanismOptPage(context.Context, *MechanismOptInfoPageQuery) (*MechanismOptInfoPageResponse, error)
 	// 二级菜单下拉列表
 	MechanismMenuList(context.Context, *MechanismMenuList) (*MechanismMenuListResponse, error)
+	// 模块配置-编辑详情-分页
+	MechanismMenuOptPage(context.Context, *MechanismMenuOptInfoPageQuery) (*MechanismMenuOptInfoPageResponse, error)
+	// 模块配置-编辑
+	MechanismMenuOptModify(context.Context, *MechanismMenuOptModifyBody) (*emptypb.Empty, error)
+	// 菜单下模块展示控制
+	MenuOptList(context.Context, *MenuOptListQuery) (*MenuOptListQueryResponse, error)
+	// 疼痛6标签使用情况
+	PainLabelList(context.Context, *PainLabelListQuery) (*PainLabelListQueryResponse, error)
 	mustEmbedUnimplementedMechanismOptInfoServiceServer()
 }
 
@@ -91,6 +143,18 @@ func (UnimplementedMechanismOptInfoServiceServer) MechanismOptPage(context.Conte
 }
 func (UnimplementedMechanismOptInfoServiceServer) MechanismMenuList(context.Context, *MechanismMenuList) (*MechanismMenuListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MechanismMenuList not implemented")
+}
+func (UnimplementedMechanismOptInfoServiceServer) MechanismMenuOptPage(context.Context, *MechanismMenuOptInfoPageQuery) (*MechanismMenuOptInfoPageResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method MechanismMenuOptPage not implemented")
+}
+func (UnimplementedMechanismOptInfoServiceServer) MechanismMenuOptModify(context.Context, *MechanismMenuOptModifyBody) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method MechanismMenuOptModify not implemented")
+}
+func (UnimplementedMechanismOptInfoServiceServer) MenuOptList(context.Context, *MenuOptListQuery) (*MenuOptListQueryResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method MenuOptList not implemented")
+}
+func (UnimplementedMechanismOptInfoServiceServer) PainLabelList(context.Context, *PainLabelListQuery) (*PainLabelListQueryResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method PainLabelList not implemented")
 }
 func (UnimplementedMechanismOptInfoServiceServer) mustEmbedUnimplementedMechanismOptInfoServiceServer() {
 }
@@ -160,6 +224,78 @@ func _MechanismOptInfoService_MechanismMenuList_Handler(srv interface{}, ctx con
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MechanismOptInfoService_MechanismMenuOptPage_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(MechanismMenuOptInfoPageQuery)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MechanismOptInfoServiceServer).MechanismMenuOptPage(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/perseus.MechanismOptInfoService/mechanismMenuOptPage",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MechanismOptInfoServiceServer).MechanismMenuOptPage(ctx, req.(*MechanismMenuOptInfoPageQuery))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MechanismOptInfoService_MechanismMenuOptModify_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(MechanismMenuOptModifyBody)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MechanismOptInfoServiceServer).MechanismMenuOptModify(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/perseus.MechanismOptInfoService/mechanismMenuOptModify",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MechanismOptInfoServiceServer).MechanismMenuOptModify(ctx, req.(*MechanismMenuOptModifyBody))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MechanismOptInfoService_MenuOptList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(MenuOptListQuery)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MechanismOptInfoServiceServer).MenuOptList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/perseus.MechanismOptInfoService/menuOptList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MechanismOptInfoServiceServer).MenuOptList(ctx, req.(*MenuOptListQuery))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MechanismOptInfoService_PainLabelList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(PainLabelListQuery)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MechanismOptInfoServiceServer).PainLabelList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/perseus.MechanismOptInfoService/painLabelList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MechanismOptInfoServiceServer).PainLabelList(ctx, req.(*PainLabelListQuery))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MechanismOptInfoService_ServiceDesc is the grpc.ServiceDesc for MechanismOptInfoService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -178,6 +314,22 @@ var MechanismOptInfoService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "mechanismMenuList",
 			Handler:    _MechanismOptInfoService_MechanismMenuList_Handler,
+		},
+		{
+			MethodName: "mechanismMenuOptPage",
+			Handler:    _MechanismOptInfoService_MechanismMenuOptPage_Handler,
+		},
+		{
+			MethodName: "mechanismMenuOptModify",
+			Handler:    _MechanismOptInfoService_MechanismMenuOptModify_Handler,
+		},
+		{
+			MethodName: "menuOptList",
+			Handler:    _MechanismOptInfoService_MenuOptList_Handler,
+		},
+		{
+			MethodName: "painLabelList",
+			Handler:    _MechanismOptInfoService_PainLabelList_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
