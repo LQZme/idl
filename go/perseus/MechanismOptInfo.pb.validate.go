@@ -876,9 +876,9 @@ func (m *MechanismMenuOptInfoPageQuery) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for MechanismCode
+	// no validation rules for MechanismId
 
-	// no validation rules for MechanismMenuCode
+	// no validation rules for MechanismMenuId
 
 	// no validation rules for Param
 
