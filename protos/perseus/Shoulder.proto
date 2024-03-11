@@ -20,7 +20,7 @@ service ShoulderService{
 
 message painLabelListQuery{
 
-  string medicalRecordId = 1; //问诊单id
+  int32 medicalRecordId = 1; //问诊单id
 
 }
 
