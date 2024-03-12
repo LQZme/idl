@@ -182,6 +182,8 @@ message SaveTouchAnswerRequest {
   repeated Muscle muscle = 2;
   // 肌腱
   repeated MuscleTendon muscleTendon = 3;
+  // 就诊单号
+  int32 medicalRecordId = 4;
 }
 message Bone {
   // 骨骼部位
