@@ -61,7 +61,6 @@ message TAlgoRecord {
   string message = 5;
 }
 
-
 message GetTAlgoRecordRequest {
   string checkId = 1;
   string algoVersion = 2;
