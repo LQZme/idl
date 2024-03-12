@@ -21716,7 +21716,7 @@ public final class InfraredMedicalReportClass {
         if (((from_bitField0_ & 0x40000000) != 0)) {
           result.content_ = content_;
         }
-        if (((from_bitField0_ & 0x40000000) != 0)) {
+        if (((from_bitField0_ & 0x80000000) != 0)) {
           result.phone_ = phone_;
         }
       }
@@ -22124,7 +22124,7 @@ public final class InfraredMedicalReportClass {
         }
         if (!other.getPhone().isEmpty()) {
           phone_ = other.phone_;
-          bitField0_ |= 0x40000000;
+          bitField0_ |= 0x80000000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -22390,7 +22390,7 @@ public final class InfraredMedicalReportClass {
               } // case 250
               case 258: {
                 phone_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x40000000;
+                bitField0_ |= 0x80000000;
                 break;
               } // case 258
               default: {
@@ -27313,7 +27313,7 @@ public final class InfraredMedicalReportClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         phone_ = value;
-        bitField0_ |= 0x40000000;
+        bitField0_ |= 0x80000000;
         onChanged();
         return this;
       }
@@ -27327,7 +27327,7 @@ public final class InfraredMedicalReportClass {
        */
       public Builder clearPhone() {
         phone_ = getDefaultInstance().getPhone();
-        bitField0_ = (bitField0_ & ~0x40000000);
+        bitField0_ = (bitField0_ & ~0x80000000);
         onChanged();
         return this;
       }
@@ -27345,7 +27345,7 @@ public final class InfraredMedicalReportClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         phone_ = value;
-        bitField0_ |= 0x40000000;
+        bitField0_ |= 0x80000000;
         onChanged();
         return this;
       }
@@ -28706,8 +28706,7 @@ public final class InfraredMedicalReportClass {
       "2#.data.medical.InfraredMedicalReport\0221\n" +
       "\014check_record\030\002 \001(\0132\033.data.medical.Check" +
       "RecordVo\0227\n\ncheck_info\030\003 \003(\0132#.data.medi" +
-<<<<<<< HEAD
-      "cal.InfraredCheckResponse\"\203\010\n\025InfraredMe" +
+      "cal.InfraredCheckResponse\"\222\010\n\025InfraredMe" +
       "dicalReport\022\n\n\002id\030\001 \001(\003\022\021\n\treport_id\030\002 \001" +
       "(\t\022\020\n\010check_id\030\003 \001(\t\022\023\n\013report_time\030\004 \001(" +
       "\t\022\021\n\tdoctor_id\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001(" +
@@ -28733,76 +28732,28 @@ public final class InfraredMedicalReportClass {
       "(\t\022=\n\017sub_health_list\030\033 \003(\0132$.western_al" +
       "gorithm.SubHealthListItem\022\014\n\004type\030\034 \001(\t\022" +
       "\017\n\007version\030\035 \001(\t\022\024\n\014display_name\030\036 \001(\t\022\017" +
-      "\n\007content\030\037 \001(\t\"K\n\010Syndrome\022\014\n\004name\030\001 \001(" +
-      "\t\022\014\n\004code\030\002 \001(\t\022\023\n\013performance\030\003 \001(\t\022\016\n\006" +
-      "notice\030\004 \001(\t2\207\005\n\034InfraredMedicalReportSe" +
-      "rvice\022j\n\003Get\022\030.data.medical.GetRequest\032\031" +
-      ".data.medical.GetResponse\".\202\323\344\223\002(\022&/v1/i" +
-      "nfrared/medical/report/{check_id}\022z\n\006Get" +
-      "One\022\033.data.medical.GetOneRequest\032\034.data." +
-      "medical.GetOneResponse\"5\202\323\344\223\002/\022-/v1/infr" +
-      "ared/medical/report/{check_id}/{type}\022{\n" +
-      "\007GetList\022\034.data.medical.GetListRequest\032\035" +
-      ".data.medical.GetListResponse\"3\202\323\344\223\002-\022+/" +
-      "v1/infrared/medical/report/list/{check_i" +
-      "d}\022z\n\006Create\022#.data.medical.InfraredMedi" +
-      "calReport\032#.data.medical.InfraredMedical" +
-      "Report\"&\202\323\344\223\002 \"\033/v1/infrared/medical/rep" +
-      "ort:\001*\022\205\001\n\006Update\022#.data.medical.Infrare" +
-      "dMedicalReport\032#.data.medical.InfraredMe" +
-      "dicalReport\"1\202\323\344\223\002+\"&/v1/infrared/medica" +
-      "l/report/{check_id}:\001*BR\n\014data.medicalB\032" +
-      "InfraredMedicalReportClassZ&gitlab.yzygs" +
-      ".com/physician/idl/go/datab\006proto3"
-=======
-      "cal.InfraredCheckResponse\"\206\010\n\025InfraredMe" +
-      "dicalReport\022\021\n\treport_id\030\002 \001(\t\022\020\n\010check_" +
-      "id\030\003 \001(\t\022\023\n\013report_time\030\004 \001(\t\022\021\n\tdoctor_" +
-      "id\030\005 \001(\t\022\023\n\013doctor_name\030\006 \001(\t\022\030\n\020last_up" +
-      "date_time\030\007 \001(\t\022\036\n\026report_recommendation" +
-      "s\030\010 \001(\t\022\022\n\npatient_id\030\t \001(\t\022\024\n\014patient_n" +
-      "ame\030\n \001(\t\022\023\n\013patient_age\030\013 \001(\003\022\023\n\013patien" +
-      "t_sex\030\014 \001(\003\0224\n\ncheck_list\030\r \003(\0132 .wester" +
-      "n_algorithm.CheckListItem\022:\n\rpositive_li" +
-      "st\030\016 \003(\0132#.western_algorithm.PositiveLis" +
-      "tItem\022>\n\021alg_positive_list\030\023 \003(\0132#.weste" +
-      "rn_algorithm.PositiveListItem\0220\n\010hb_temp" +
-      "s\030\017 \003(\0132\036.infrared_v2_algorithm.HbTemps\022" +
-      ":\n\022ren_du_temperature\030\020 \003(\0132\036.infrared_v" +
-      "2_algorithm.HbTemps\022,\n\014sympton_list\030\021 \003(" +
-      "\0132\026.data.medical.Syndrome\0229\n\020alg_sympton" +
-      "_list\030\024 \003(\0132\037.infrared_v2_algorithm.Synd" +
-      "rome\0229\n\014constitution\030\022 \003(\0132#.infrared_v2" +
-      "_algorithm.Constitution\022=\n\020alg_constitut" +
-      "ion\030\025 \003(\0132#.infrared_v2_algorithm.Consti" +
-      "tution\022\016\n\006status\030\026 \001(\003\022\023\n\013clinic_code\030\027 " +
-      "\001(\t\022\023\n\013clinic_name\030\030 \001(\t\022\030\n\020application_" +
-      "time\030\031 \001(\t\022\022\n\ncheck_time\030\032 \001(\t\022=\n\017sub_he" +
-      "alth_list\030\033 \003(\0132$.western_algorithm.SubH" +
-      "ealthListItem\022\014\n\004type\030\034 \001(\t\022\017\n\007version\030\035" +
-      " \001(\t\022\024\n\014display_name\030\036 \001(\t\022\017\n\007content\030\037 " +
-      "\001(\t\022\r\n\005phone\030  \001(\t\"K\n\010Syndrome\022\014\n\004name\030\001" +
-      " \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013performance\030\003 \001(\t\022" +
-      "\016\n\006notice\030\004 \001(\t2\207\005\n\034InfraredMedicalRepor" +
-      "tService\022j\n\003Get\022\030.data.medical.GetReques" +
-      "t\032\031.data.medical.GetResponse\".\202\323\344\223\002(\022&/v" +
-      "1/infrared/medical/report/{check_id}\022z\n\006" +
-      "GetOne\022\033.data.medical.GetOneRequest\032\034.da" +
-      "ta.medical.GetOneResponse\"5\202\323\344\223\002/\022-/v1/i" +
-      "nfrared/medical/report/{check_id}/{type}" +
-      "\022{\n\007GetList\022\034.data.medical.GetListReques" +
-      "t\032\035.data.medical.GetListResponse\"3\202\323\344\223\002-" +
-      "\022+/v1/infrared/medical/report/list/{chec" +
-      "k_id}\022z\n\006Create\022#.data.medical.InfraredM" +
-      "edicalReport\032#.data.medical.InfraredMedi" +
-      "calReport\"&\202\323\344\223\002 \"\033/v1/infrared/medical/" +
-      "report:\001*\022\205\001\n\006Update\022#.data.medical.Infr" +
-      "aredMedicalReport\032#.data.medical.Infrare" +
-      "dMedicalReport\"1\202\323\344\223\002+\"&/v1/infrared/med" +
-      "ical/report/{check_id}:\001*BR\n\014data.medica" +
-      "lB\032InfraredMedicalReportClassZ&gitlab.yz" +
-      "ygs.com/physician/idl/go/datab\006proto3"
->>>>>>> 40f6f6820898364adc3f1ca6037bfe45e4b98bb3
+      "\n\007content\030\037 \001(\t\022\r\n\005phone\030  \001(\t\"K\n\010Syndro" +
+      "me\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\023\n\013perfor" +
+      "mance\030\003 \001(\t\022\016\n\006notice\030\004 \001(\t2\207\005\n\034Infrared" +
+      "MedicalReportService\022j\n\003Get\022\030.data.medic" +
+      "al.GetRequest\032\031.data.medical.GetResponse" +
+      "\".\202\323\344\223\002(\022&/v1/infrared/medical/report/{c" +
+      "heck_id}\022z\n\006GetOne\022\033.data.medical.GetOne" +
+      "Request\032\034.data.medical.GetOneResponse\"5\202" +
+      "\323\344\223\002/\022-/v1/infrared/medical/report/{chec" +
+      "k_id}/{type}\022{\n\007GetList\022\034.data.medical.G" +
+      "etListRequest\032\035.data.medical.GetListResp" +
+      "onse\"3\202\323\344\223\002-\022+/v1/infrared/medical/repor" +
+      "t/list/{check_id}\022z\n\006Create\022#.data.medic" +
+      "al.InfraredMedicalReport\032#.data.medical." +
+      "InfraredMedicalReport\"&\202\323\344\223\002 \"\033/v1/infra" +
+      "red/medical/report:\001*\022\205\001\n\006Update\022#.data." +
+      "medical.InfraredMedicalReport\032#.data.med" +
+      "ical.InfraredMedicalReport\"1\202\323\344\223\002+\"&/v1/" +
+      "infrared/medical/report/{check_id}:\001*BR\n" +
+      "\014data.medicalB\032InfraredMedicalReportClas" +
+      "sZ&gitlab.yzygs.com/physician/idl/go/dat" +
+      "ab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -28913,11 +28864,7 @@ public final class InfraredMedicalReportClass {
     internal_static_data_medical_InfraredMedicalReport_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_InfraredMedicalReport_descriptor,
-<<<<<<< HEAD
-        new java.lang.String[] { "Id", "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", "ClinicCode", "ClinicName", "ApplicationTime", "CheckTime", "SubHealthList", "Type", "Version", "DisplayName", "Content", });
-=======
-        new java.lang.String[] { "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", "ClinicCode", "ClinicName", "ApplicationTime", "CheckTime", "SubHealthList", "Type", "Version", "DisplayName", "Content", "Phone", });
->>>>>>> 40f6f6820898364adc3f1ca6037bfe45e4b98bb3
+        new java.lang.String[] { "Id", "ReportId", "CheckId", "ReportTime", "DoctorId", "DoctorName", "LastUpdateTime", "ReportRecommendations", "PatientId", "PatientName", "PatientAge", "PatientSex", "CheckList", "PositiveList", "AlgPositiveList", "HbTemps", "RenDuTemperature", "SymptonList", "AlgSymptonList", "Constitution", "AlgConstitution", "Status", "ClinicCode", "ClinicName", "ApplicationTime", "CheckTime", "SubHealthList", "Type", "Version", "DisplayName", "Content", "Phone", });
     internal_static_data_medical_Syndrome_descriptor =
       getDescriptor().getMessageTypes().get(17);
     internal_static_data_medical_Syndrome_fieldAccessorTable = new
