@@ -25442,6 +25442,11 @@
 					"title": "骨标志位",
 					"type": "array"
 				},
+				"medicalRecordId": {
+					"format": "int32",
+					"title": "就诊单号",
+					"type": "integer"
+				},
 				"muscle": {
 					"items": {
 						"$ref": "#/definitions/perseusMuscle",

@@ -557,6 +557,11 @@
             "$ref": "#/definitions/perseusMuscleTendon"
           },
           "title": "肌腱"
+        },
+        "medicalRecordId": {
+          "type": "integer",
+          "format": "int32",
+          "title": "就诊单号"
         }
       }
     },
