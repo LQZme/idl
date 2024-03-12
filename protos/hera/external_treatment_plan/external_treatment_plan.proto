@@ -17,6 +17,9 @@ service GlobalExternalTreatmentPlanService {
     };
   };
   // 获取方案列表
+
+
+
   rpc List(apollo.external_treatment_plan.ListPlanRequest) returns(apollo.external_treatment_plan.ListPlanResponse) {
     option (google.api.http) = {
       get: "/v1/global/external_treatment_plan"

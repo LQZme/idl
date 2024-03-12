@@ -6,10 +6,21 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/openapi/v1";
 option java_package = "openapiV1";
 option java_outer_classname = "OpenapiV1Class";
 
+import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "validate/validate.proto";
 import "data/TMedicalRecordUserInfo.proto";
 import "data/TMedicalRecordOutpatient.proto";
+import "data/TInfraredCheck.proto";
+import "data/TAlgoRecord.proto";
+import "data/TInfraredMedicalReport.proto";
+import "apollo/external_treatment_plan/external_treatment_plan.proto";
+import "apollo/external_treatment_medical_advice/external_treatment_medical_advice.proto";
+import "zeus/medical_record/medical_record.proto";
+import "apollo/check_dict/check_dict.proto";
+import "apollo/report/report.proto";
+import "apollo/examination_medical_advice/examination_medical_advice.proto";
+import "device/check.proto";
 
 service Openapi{
   //认证
@@ -65,24 +76,110 @@ service Openapi{
       get: "/openapi/v1/patient/medical/record"
     };
   };
-  //病例归档 todo
+  //病例归档
+  rpc MedicalRecordFile(zeus.medical_record.UpdateMedicalRecordRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      post: "/openapi/v1/patient/medical/record/file"
+      body:"*"
+    };
+  };
+
   //检查
-  //根据机构号获取支持的检查类型 todo
-  //根据机构号获取某个类型检查配置的报告列表 todo
-  //创建检查 todo
-  //取消检查 todo
+  //根据机构号获取支持的检查类型
+  rpc CheckTypeFromMechanism(apollo.check_dict.MechanismCheckDictRequest) returns (apollo.check_dict.CheckDictListResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/check/mechanism"
+    };
+  }
+
+  //根据机构号获取某个类型检查配置的报告列表
+  rpc CheckReportFromMechanism(apollo.report.MechanismCheckReq) returns(apollo.report.ListResponse){
+    option (google.api.http) = {
+      get: "/openapi/v1/check/mechanism/report"
+    };
+  };
+
+  //开立检查
+  rpc CreatePatientCheck(apollo.examination_medical_advice.CreateRequest) returns(apollo.examination_medical_advice.CreateResponse){
+    option (google.api.http) = {
+      post: "/openapi/v1/check"
+      body:"*"
+    };
+  };
+
+  //取消检查
+  rpc CancelPatientCheck(apollo.examination_medical_advice.CheckID) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      get: "/openapi/v1/check/cancel"
+    };
+  };
   //根据检查号检查详情 todo
+
   //根据患者号和机构号获取患者做过的检查，支持检查类型、事件等条件筛选
-  //根据检查号获取检查生成的报告列表 todo
-  //根据检查号红外检查原始图像数据 todo
-  //根据检查号和算法标志获取算法结果 todo
+  rpc CheckList(device.ClinicCheckQueryDtoRequest) returns (device.CheckInfoListVoPageResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/check/query"
+    };
+  };
+
+  //根据检查号获取检查生成的报告列表
+  rpc GetList(data.medical.GetListRequest) returns (data.medical.GetListResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/infrared/medical/report/list/{check_id}"
+    };
+  }
+  //根据检查号红外检查原始图像数据
+  rpc InfraredImage(data.medical.GetTInfraredCheckRequest) returns (data.medical.ListInfraredCheckResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/infrared/check/{checkId}"
+    };
+  }
+
+  //根据检查号和算法标志获取算法结果
+  rpc GetTAlgoRecord(data.medical.GetTAlgoRecordRequest) returns (data.medical.TAlgoRecord) {
+    option (google.api.http) = {
+      get: "/openapi/v1/algo/record"
+    };
+  };
 
   //外治
-  //获取全部外治类型 todo
-  //获取机构支持的外治方案列表 todo
-  //获取机构支持的外治详情 todo
-  //创建外治订单 todo
-  //取消外治订单 todo
+  //获取全部外治类型
+  rpc ExternalTreatmentPlanTypeGet(google.protobuf.Empty) returns(apollo.external_treatment_plan.ExternalTreatmentPlanTypeResp){
+    option (google.api.http) = {
+      get: "/openapi/v1//external_treatment_plan/type"
+    };
+  }
+  //获取机构支持的外治方案列表
+  rpc ExternalTreatmentPlanMechanism(apollo.external_treatment_medical_advice.SearchPlanRequest) returns (apollo.external_treatment_medical_advice.SearchPlanResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1//external_treatment_plan/mechanism"
+    };
+  };
+  // 搜索外治方案
+  rpc ExternalTreatmentPlanList(apollo.external_treatment_plan.ListPlanRequest) returns(apollo.external_treatment_plan.ListPlanResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1//external_treatment_plan/list"
+    };
+  };
+  //获取机构支持的外治详情
+  rpc ExternalTreatmentPlanInfo(apollo.external_treatment_plan.ExternalTreatmentPlanInfoReq) returns(apollo.external_treatment_plan.ExternalTreatmentPlan) {
+    option (google.api.http) = {
+      get: "/openapi/v1//external_treatment_plan/info"
+    };
+  };
+  //创建外治订单
+  rpc ExternalTreatmentPlanCreate(apollo.external_treatment_plan.ExternalTreatmentPlan) returns(apollo.external_treatment_plan.ExternalTreatmentPlan) {
+    option (google.api.http) = {
+      post: "/openapi/v1//external_treatment_plan"
+      body: "*"
+    };
+  };
+  //取消外治订单
+  rpc ExternalTreatmentPlanCancel(apollo.external_treatment_plan.ExternalTreatmentPlanCancelReq) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/openapi/v1//external_treatment_plan/cancel/{code}"
+    };
+  }
 }
 //认证请求
 message AuthRequest{

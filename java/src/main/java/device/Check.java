@@ -27340,7 +27340,7 @@ public final class Check {
       "ckType\030\004 \001(\005H\003\210\001\001\022\024\n\007project\030\005 \001(\005H\004\210\001\001B" +
       "\014\n\n_patientIdB\r\n\013_clinicCodeB\n\n\010_visitNo" +
       "B\014\n\n_checkTypeB\n\n\010_project\"%\n\025CheckIdSta" +
-      "tusResponse\022\014\n\004flag\030\001 \001(\0102\266\010\n\014CheckServi" +
+      "tusResponse\022\014\n\004flag\030\001 \001(\0102\274\t\n\014CheckServi" +
       "ce\022u\n\016UploadInfrared\022\033.device.InfraredDa" +
       "taRequest\032\032.device.InfraredVoResponse\"*\202" +
       "\323\344\223\002$\"\037/infrared-check/infrared/upload:\001" +
@@ -27367,9 +27367,12 @@ public final class Check {
       "-check/updateStatusByCheckId:\001*\022q\n\014GetLa" +
       "stCheck\022\030.device.CheckLastRequest\032\025.devi" +
       "ce.CheckRecordVo\"0\202\323\344\223\002*\022(/infrared-chec" +
-      "k/clinicCheck/getLastCheckB9\n\006deviceB\005Ch" +
-      "eckZ(gitlab.yzygs.com/physician/idl/go/d" +
-      "eviceb\006proto3"
+      "k/clinicCheck/getLastCheck\022\203\001\n\025GetLastCh" +
+      "eckAllStatus\022\030.device.CheckLastRequest\032\025" +
+      ".device.CheckRecordVo\"9\202\323\344\223\0023\0221/infrared" +
+      "-check/clinicCheck/getLastCheckAllStatus" +
+      "B9\n\006deviceB\005CheckZ(gitlab.yzygs.com/phys" +
+      "ician/idl/go/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
