@@ -25041,11 +25041,11 @@
 		},
 		"perseusBone": {
 			"properties": {
-				"location": {
+				"id": {
 					"title": "骨骼部位",
 					"type": "string"
 				},
-				"property": {
+				"yType": {
 					"title": "阴阳属性",
 					"type": "string"
 				}
@@ -25198,24 +25198,11 @@
 		},
 		"perseusMuscle": {
 			"properties": {
-				"location": {
+				"id": {
 					"title": "肌肉部位",
 					"type": "string"
 				},
-				"property": {
-					"title": "阴阳属性",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"perseusMuscleTendon": {
-			"properties": {
-				"location": {
-					"title": "肌腱部位",
-					"type": "string"
-				},
-				"property": {
+				"yType": {
 					"title": "阴阳属性",
 					"type": "string"
 				}
@@ -25233,75 +25220,74 @@
 		},
 		"perseusQueryInquiryAnswerResponse": {
 			"properties": {
-				"bodySymptom": {
-					"items": {
-						"type": "string"
-					},
-					"title": "存在其余症状",
-					"type": "array"
-				},
-				"degree": {
-					"items": {
-						"type": "string"
-					},
-					"title": "疼痛程度",
-					"type": "array"
-				},
-				"duration": {
-					"items": {
-						"type": "string"
-					},
-					"title": "疼痛持续时长",
-					"type": "array"
-				},
-				"existTraumaHistory": {
-					"format": "int32",
-					"title": "是否有外伤史 1:有  2:没有",
-					"type": "integer"
-				},
-				"limitation": {
+				"limited": {
 					"items": {
 						"type": "string"
 					},
 					"title": "肩部活动是否有受限",
 					"type": "array"
 				},
-				"nature": {
+				"medicalHistory": {
+					"items": {
+						"type": "string"
+					},
+					"title": "存在其余症状",
+					"type": "array"
+				},
+				"painDuration": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛持续时长",
+					"type": "array"
+				},
+				"painLevel": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛程度",
+					"type": "array"
+				},
+				"painNature": {
 					"items": {
 						"type": "string"
 					},
 					"title": "疼痛性质",
 					"type": "array"
 				},
-				"painSite": {
+				"painfulArea": {
 					"items": {
 						"type": "string"
 					},
 					"title": "疼痛部位",
 					"type": "array"
 				},
-				"pulseTaking": {
+				"pulseCondition": {
 					"items": {
 						"type": "string"
 					},
 					"title": "脉诊",
 					"type": "array"
 				},
-				"symptom": {
+				"shoulderSymptoms": {
 					"items": {
 						"type": "string"
 					},
 					"title": "肩部存在症状",
 					"type": "array"
 				},
-				"tongueDiagnosis": {
+				"tongueImage": {
 					"items": {
 						"type": "string"
 					},
 					"title": "舌诊",
 					"type": "array"
 				},
-				"traumaHistory": {
+				"trauma": {
+					"title": "是否有外伤史 1:有  2:没有",
+					"type": "boolean"
+				},
+				"traumaDescribe": {
 					"title": "外伤史的详细内容",
 					"type": "string"
 				}
@@ -25310,7 +25296,7 @@
 		},
 		"perseusQueryTouchAnswerFormUserResponse": {
 			"properties": {
-				"bones": {
+				"bone": {
 					"items": {
 						"$ref": "#/definitions/perseusBone",
 						"type": "object"
@@ -25326,9 +25312,9 @@
 					"title": "肌肉",
 					"type": "array"
 				},
-				"muscleTendon": {
+				"tendon": {
 					"items": {
-						"$ref": "#/definitions/perseusMuscleTendon",
+						"$ref": "#/definitions/perseusTendon",
 						"type": "object"
 					},
 					"title": "肌腱",
@@ -25365,37 +25351,18 @@
 		},
 		"perseusSaveInquiryAnswerRequest": {
 			"properties": {
-				"bodySymptom": {
-					"items": {
-						"type": "string"
-					},
-					"title": "存在其余症状",
-					"type": "array"
-				},
-				"degree": {
-					"items": {
-						"type": "string"
-					},
-					"title": "疼痛程度",
-					"type": "array"
-				},
-				"duration": {
-					"items": {
-						"type": "string"
-					},
-					"title": "疼痛持续时长",
-					"type": "array"
-				},
-				"existTraumaHistory": {
-					"format": "int32",
-					"title": "是否有外伤史 1:有  2:没有",
-					"type": "integer"
-				},
-				"limitation": {
+				"limited": {
 					"items": {
 						"type": "string"
 					},
 					"title": "肩部活动是否有受限",
+					"type": "array"
+				},
+				"medicalHistory": {
+					"items": {
+						"type": "string"
+					},
+					"title": "存在其余症状",
 					"type": "array"
 				},
 				"medicalRecordId": {
@@ -25403,42 +25370,60 @@
 					"title": "就诊单号",
 					"type": "integer"
 				},
-				"nature": {
+				"painDuration": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛持续时长",
+					"type": "array"
+				},
+				"painLevel": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛程度",
+					"type": "array"
+				},
+				"painNature": {
 					"items": {
 						"type": "string"
 					},
 					"title": "疼痛性质",
 					"type": "array"
 				},
-				"painSite": {
+				"painfulArea": {
 					"items": {
 						"type": "string"
 					},
 					"title": "疼痛部位",
 					"type": "array"
 				},
-				"pulseTaking": {
+				"pulseCondition": {
 					"items": {
 						"type": "string"
 					},
-					"title": "脉诊code",
+					"title": "脉诊",
 					"type": "array"
 				},
-				"symptom": {
+				"shoulderSymptoms": {
 					"items": {
 						"type": "string"
 					},
 					"title": "肩部存在症状",
 					"type": "array"
 				},
-				"tongueDiagnosis": {
+				"tongueImage": {
 					"items": {
 						"type": "string"
 					},
-					"title": "舌诊code",
+					"title": "舌诊",
 					"type": "array"
 				},
-				"traumaHistory": {
+				"trauma": {
+					"title": "是否有外伤史 1:有  2:没有",
+					"type": "boolean"
+				},
+				"traumaDescribe": {
 					"title": "外伤史的详细内容",
 					"type": "string"
 				}
@@ -25456,13 +25441,17 @@
 		},
 		"perseusSaveTouchAnswerRequest": {
 			"properties": {
-				"bones": {
+				"bone": {
 					"items": {
 						"$ref": "#/definitions/perseusBone",
 						"type": "object"
 					},
 					"title": "骨标志位",
 					"type": "array"
+				},
+				"checkType": {
+					"title": "检查类型",
+					"type": "string"
 				},
 				"medicalRecordId": {
 					"format": "int32",
@@ -25477,9 +25466,9 @@
 					"title": "肌肉",
 					"type": "array"
 				},
-				"muscleTendon": {
+				"tendon": {
 					"items": {
-						"$ref": "#/definitions/perseusMuscleTendon",
+						"$ref": "#/definitions/perseusTendon",
 						"type": "object"
 					},
 					"title": "肌腱",
@@ -25517,6 +25506,19 @@
 				"result": {
 					"title": "true 保存成功 false 保存失败",
 					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"perseusTendon": {
+			"properties": {
+				"id": {
+					"title": "肌腱部位",
+					"type": "string"
+				},
+				"yType": {
+					"title": "阴阳属性",
+					"type": "string"
 				}
 			},
 			"type": "object"
