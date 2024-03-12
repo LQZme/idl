@@ -10,11 +10,16 @@ import "google/protobuf/empty.proto";
 
 service SystemDictService {
   // 获取配置项字典列表
-  rpc List(google.protobuf.Empty) returns(SystemDictResponse) {
+  rpc List(SystemDictServiceRequest) returns(SystemDictResponse) {
     option (google.api.http) = {
       get: "/v1/system_dict"
     };
   };
+}
+
+message SystemDictServiceRequest {
+  int64 page = 1;
+  int64 page_size = 2;
 }
 
 message SystemDictResponse {
@@ -24,6 +29,7 @@ message SystemDictResponse {
     repeated DictItem dict_items = 3;
   }
   repeated Nested items = 1;
+  int64 total = 2; // 总数
 }
 
 message DictItem {
