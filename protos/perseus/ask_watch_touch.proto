@@ -8,7 +8,8 @@ option java_outer_classname = "ShoulderPain";
 import "google/api/annotations.proto";
 import "google/protobuf/wrappers.proto";
 
-service ShoulderPainService {
+// 问、望、触 问卷相关service
+service AskWatchTouchService {
 
   // 获取问诊问卷答案内容
   rpc QueryInquiryAnswer(QueryInquiryAnswerRequest) returns (QueryInquiryAnswerResponse) {
