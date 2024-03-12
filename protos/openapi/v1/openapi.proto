@@ -145,38 +145,38 @@ service Openapi{
   //获取全部外治类型
   rpc ExternalTreatmentPlanTypeGet(google.protobuf.Empty) returns(apollo.external_treatment_plan.ExternalTreatmentPlanTypeResp){
     option (google.api.http) = {
-      get: "/openapi/v1//external_treatment_plan/type"
+      get: "/openapi/v1/external_treatment_plan/type"
     };
   }
   //获取机构支持的外治方案列表
   rpc ExternalTreatmentPlanMechanism(apollo.external_treatment_medical_advice.SearchPlanRequest) returns (apollo.external_treatment_medical_advice.SearchPlanResponse) {
     option (google.api.http) = {
-      get: "/openapi/v1//external_treatment_plan/mechanism"
+      get: "/openapi/v1/external_treatment_plan/mechanism"
     };
   };
   // 搜索外治方案
   rpc ExternalTreatmentPlanList(apollo.external_treatment_plan.ListPlanRequest) returns(apollo.external_treatment_plan.ListPlanResponse) {
     option (google.api.http) = {
-      get: "/openapi/v1//external_treatment_plan/list"
+      get: "/openapi/v1/external_treatment_plan/list"
     };
   };
   //获取机构支持的外治详情
   rpc ExternalTreatmentPlanInfo(apollo.external_treatment_plan.ExternalTreatmentPlanInfoReq) returns(apollo.external_treatment_plan.ExternalTreatmentPlan) {
     option (google.api.http) = {
-      get: "/openapi/v1//external_treatment_plan/info"
+      get: "/openapi/v1/external_treatment_plan/info"
     };
   };
   //创建外治订单
   rpc ExternalTreatmentPlanCreate(apollo.external_treatment_plan.ExternalTreatmentPlan) returns(apollo.external_treatment_plan.ExternalTreatmentPlan) {
     option (google.api.http) = {
-      post: "/openapi/v1//external_treatment_plan"
+      post: "/openapi/v1/external_treatment_plan"
       body: "*"
     };
   };
   //取消外治订单
   rpc ExternalTreatmentPlanCancel(apollo.external_treatment_plan.ExternalTreatmentPlanCancelReq) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      put: "/openapi/v1//external_treatment_plan/cancel/{code}"
+      put: "/openapi/v1/external_treatment_plan/cancel/{code}"
     };
   }
 }
