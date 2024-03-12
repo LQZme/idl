@@ -50,6 +50,7 @@ message AlgoReceiveFinishResponse {
 
 }
 message TAlgoRecord {
+  int64 id = 1;
   // 检查id
   string checkId = 2;
   // 响应参数

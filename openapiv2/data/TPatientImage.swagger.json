@@ -218,6 +218,10 @@
         "checkId": {
           "type": "string",
           "title": "检查id"
+        },
+        "imagesJson": {
+          "type": "string",
+          "title": "舌面、面部图像数据json"
         }
       }
     },

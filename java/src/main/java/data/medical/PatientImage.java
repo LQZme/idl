@@ -14,6 +14,714 @@ public final class PatientImage {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface ImageInfoOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.ImageInfo)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string path = 1;</code>
+     * @return The path.
+     */
+    java.lang.String getPath();
+    /**
+     * <code>string path = 1;</code>
+     * @return The bytes for path.
+     */
+    com.google.protobuf.ByteString
+        getPathBytes();
+
+    /**
+     * <code>string position = 2;</code>
+     * @return The position.
+     */
+    java.lang.String getPosition();
+    /**
+     * <code>string position = 2;</code>
+     * @return The bytes for position.
+     */
+    com.google.protobuf.ByteString
+        getPositionBytes();
+  }
+  /**
+   * <pre>
+   * 舌面、面部图像数据
+   * </pre>
+   *
+   * Protobuf type {@code data.medical.ImageInfo}
+   */
+  public static final class ImageInfo extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.ImageInfo)
+      ImageInfoOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ImageInfo.newBuilder() to construct.
+    private ImageInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ImageInfo() {
+      path_ = "";
+      position_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ImageInfo();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.PatientImage.internal_static_data_medical_ImageInfo_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.PatientImage.internal_static_data_medical_ImageInfo_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.PatientImage.ImageInfo.class, data.medical.PatientImage.ImageInfo.Builder.class);
+    }
+
+    public static final int PATH_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object path_ = "";
+    /**
+     * <code>string path = 1;</code>
+     * @return The path.
+     */
+    @java.lang.Override
+    public java.lang.String getPath() {
+      java.lang.Object ref = path_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        path_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string path = 1;</code>
+     * @return The bytes for path.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPathBytes() {
+      java.lang.Object ref = path_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        path_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int POSITION_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object position_ = "";
+    /**
+     * <code>string position = 2;</code>
+     * @return The position.
+     */
+    @java.lang.Override
+    public java.lang.String getPosition() {
+      java.lang.Object ref = position_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        position_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string position = 2;</code>
+     * @return The bytes for position.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPositionBytes() {
+      java.lang.Object ref = position_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        position_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(path_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, path_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(position_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, position_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(path_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, path_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(position_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, position_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.PatientImage.ImageInfo)) {
+        return super.equals(obj);
+      }
+      data.medical.PatientImage.ImageInfo other = (data.medical.PatientImage.ImageInfo) obj;
+
+      if (!getPath()
+          .equals(other.getPath())) return false;
+      if (!getPosition()
+          .equals(other.getPosition())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PATH_FIELD_NUMBER;
+      hash = (53 * hash) + getPath().hashCode();
+      hash = (37 * hash) + POSITION_FIELD_NUMBER;
+      hash = (53 * hash) + getPosition().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.PatientImage.ImageInfo parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.PatientImage.ImageInfo parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.PatientImage.ImageInfo parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.PatientImage.ImageInfo parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.PatientImage.ImageInfo parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.PatientImage.ImageInfo parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.PatientImage.ImageInfo parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.PatientImage.ImageInfo parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.PatientImage.ImageInfo parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.PatientImage.ImageInfo parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.PatientImage.ImageInfo parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.PatientImage.ImageInfo parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.PatientImage.ImageInfo prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * 舌面、面部图像数据
+     * </pre>
+     *
+     * Protobuf type {@code data.medical.ImageInfo}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.ImageInfo)
+        data.medical.PatientImage.ImageInfoOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.PatientImage.internal_static_data_medical_ImageInfo_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.PatientImage.internal_static_data_medical_ImageInfo_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.PatientImage.ImageInfo.class, data.medical.PatientImage.ImageInfo.Builder.class);
+      }
+
+      // Construct using data.medical.PatientImage.ImageInfo.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        path_ = "";
+        position_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.PatientImage.internal_static_data_medical_ImageInfo_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.PatientImage.ImageInfo getDefaultInstanceForType() {
+        return data.medical.PatientImage.ImageInfo.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.PatientImage.ImageInfo build() {
+        data.medical.PatientImage.ImageInfo result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.PatientImage.ImageInfo buildPartial() {
+        data.medical.PatientImage.ImageInfo result = new data.medical.PatientImage.ImageInfo(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(data.medical.PatientImage.ImageInfo result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.path_ = path_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.position_ = position_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.PatientImage.ImageInfo) {
+          return mergeFrom((data.medical.PatientImage.ImageInfo)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.PatientImage.ImageInfo other) {
+        if (other == data.medical.PatientImage.ImageInfo.getDefaultInstance()) return this;
+        if (!other.getPath().isEmpty()) {
+          path_ = other.path_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getPosition().isEmpty()) {
+          position_ = other.position_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                path_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                position_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object path_ = "";
+      /**
+       * <code>string path = 1;</code>
+       * @return The path.
+       */
+      public java.lang.String getPath() {
+        java.lang.Object ref = path_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          path_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string path = 1;</code>
+       * @return The bytes for path.
+       */
+      public com.google.protobuf.ByteString
+          getPathBytes() {
+        java.lang.Object ref = path_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          path_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string path = 1;</code>
+       * @param value The path to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPath(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        path_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string path = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPath() {
+        path_ = getDefaultInstance().getPath();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string path = 1;</code>
+       * @param value The bytes for path to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPathBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        path_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object position_ = "";
+      /**
+       * <code>string position = 2;</code>
+       * @return The position.
+       */
+      public java.lang.String getPosition() {
+        java.lang.Object ref = position_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          position_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string position = 2;</code>
+       * @return The bytes for position.
+       */
+      public com.google.protobuf.ByteString
+          getPositionBytes() {
+        java.lang.Object ref = position_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          position_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string position = 2;</code>
+       * @param value The position to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPosition(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        position_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string position = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPosition() {
+        position_ = getDefaultInstance().getPosition();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string position = 2;</code>
+       * @param value The bytes for position to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPositionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        position_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.ImageInfo)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.ImageInfo)
+    private static final data.medical.PatientImage.ImageInfo DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.PatientImage.ImageInfo();
+    }
+
+    public static data.medical.PatientImage.ImageInfo getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ImageInfo>
+        PARSER = new com.google.protobuf.AbstractParser<ImageInfo>() {
+      @java.lang.Override
+      public ImageInfo parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ImageInfo> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ImageInfo> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.PatientImage.ImageInfo getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface TPatientImageOrBuilder extends
       // @@protoc_insertion_point(interface_extends:data.medical.TPatientImage)
       com.google.protobuf.MessageOrBuilder {
@@ -147,6 +855,26 @@ public final class PatientImage {
      */
     com.google.protobuf.ByteString
         getCheckIdBytes();
+
+    /**
+     * <pre>
+     * 舌面、面部图像数据json
+     * </pre>
+     *
+     * <code>string imagesJson = 8;</code>
+     * @return The imagesJson.
+     */
+    java.lang.String getImagesJson();
+    /**
+     * <pre>
+     * 舌面、面部图像数据json
+     * </pre>
+     *
+     * <code>string imagesJson = 8;</code>
+     * @return The bytes for imagesJson.
+     */
+    com.google.protobuf.ByteString
+        getImagesJsonBytes();
   }
   /**
    * Protobuf type {@code data.medical.TPatientImage}
@@ -167,6 +895,7 @@ public final class PatientImage {
       dataJson_ = "";
       createTime_ = "";
       checkId_ = "";
+      imagesJson_ = "";
     }
 
     @java.lang.Override
@@ -486,6 +1215,53 @@ public final class PatientImage {
       }
     }
 
+    public static final int IMAGESJSON_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object imagesJson_ = "";
+    /**
+     * <pre>
+     * 舌面、面部图像数据json
+     * </pre>
+     *
+     * <code>string imagesJson = 8;</code>
+     * @return The imagesJson.
+     */
+    @java.lang.Override
+    public java.lang.String getImagesJson() {
+      java.lang.Object ref = imagesJson_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        imagesJson_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 舌面、面部图像数据json
+     * </pre>
+     *
+     * <code>string imagesJson = 8;</code>
+     * @return The bytes for imagesJson.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getImagesJsonBytes() {
+      java.lang.Object ref = imagesJson_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        imagesJson_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -521,6 +1297,9 @@ public final class PatientImage {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, checkId_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(imagesJson_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, imagesJson_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -552,6 +1331,9 @@ public final class PatientImage {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, checkId_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(imagesJson_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, imagesJson_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -581,6 +1363,8 @@ public final class PatientImage {
           .equals(other.getCreateTime())) return false;
       if (!getCheckId()
           .equals(other.getCheckId())) return false;
+      if (!getImagesJson()
+          .equals(other.getImagesJson())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -607,6 +1391,8 @@ public final class PatientImage {
       hash = (53 * hash) + getCreateTime().hashCode();
       hash = (37 * hash) + CHECKID_FIELD_NUMBER;
       hash = (53 * hash) + getCheckId().hashCode();
+      hash = (37 * hash) + IMAGESJSON_FIELD_NUMBER;
+      hash = (53 * hash) + getImagesJson().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -745,6 +1531,7 @@ public final class PatientImage {
         dataJson_ = "";
         createTime_ = "";
         checkId_ = "";
+        imagesJson_ = "";
         return this;
       }
 
@@ -798,6 +1585,9 @@ public final class PatientImage {
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.checkId_ = checkId_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.imagesJson_ = imagesJson_;
         }
       }
 
@@ -878,6 +1668,11 @@ public final class PatientImage {
           bitField0_ |= 0x00000040;
           onChanged();
         }
+        if (!other.getImagesJson().isEmpty()) {
+          imagesJson_ = other.imagesJson_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -939,6 +1734,11 @@ public final class PatientImage {
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
+              case 66: {
+                imagesJson_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1548,6 +2348,98 @@ public final class PatientImage {
         checkByteStringIsUtf8(value);
         checkId_ = value;
         bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object imagesJson_ = "";
+      /**
+       * <pre>
+       * 舌面、面部图像数据json
+       * </pre>
+       *
+       * <code>string imagesJson = 8;</code>
+       * @return The imagesJson.
+       */
+      public java.lang.String getImagesJson() {
+        java.lang.Object ref = imagesJson_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          imagesJson_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 舌面、面部图像数据json
+       * </pre>
+       *
+       * <code>string imagesJson = 8;</code>
+       * @return The bytes for imagesJson.
+       */
+      public com.google.protobuf.ByteString
+          getImagesJsonBytes() {
+        java.lang.Object ref = imagesJson_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          imagesJson_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 舌面、面部图像数据json
+       * </pre>
+       *
+       * <code>string imagesJson = 8;</code>
+       * @param value The imagesJson to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImagesJson(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        imagesJson_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 舌面、面部图像数据json
+       * </pre>
+       *
+       * <code>string imagesJson = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearImagesJson() {
+        imagesJson_ = getDefaultInstance().getImagesJson();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 舌面、面部图像数据json
+       * </pre>
+       *
+       * <code>string imagesJson = 8;</code>
+       * @param value The bytes for imagesJson to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImagesJsonBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        imagesJson_ = value;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -6556,6 +7448,11 @@ public final class PatientImage {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_ImageInfo_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_ImageInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_TPatientImage_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -6600,81 +7497,89 @@ public final class PatientImage {
   static {
     java.lang.String[] descriptorData = {
       "\n\030data/TPatientImage.proto\022\014data.medical" +
-      "\032\034google/api/annotations.proto\"\215\001\n\rTPati" +
-      "entImage\022\n\n\002id\030\001 \001(\003\022\016\n\006mobile\030\002 \001(\t\022\023\n\013" +
-      "hardwareNum\030\003 \001(\t\022\024\n\014doctorMobile\030\004 \001(\t\022" +
-      "\020\n\010dataJson\030\005 \001(\t\022\022\n\ncreateTime\030\006 \001(\t\022\017\n" +
-      "\007checkId\030\007 \001(\t\"*\n\027GetTPatientImageReques" +
-      "t\022\017\n\007checkId\030\001 \001(\t\")\n\026patientImageSubReq" +
-      "uest\022\017\n\007thirdId\030\001 \001(\t\"\'\n\027patientImageSub" +
-      "Response\022\014\n\004data\030\001 \001(\t\"-\n\033CreateTPatient" +
-      "ImageResponse\022\016\n\006result\030\001 \001(\005\"\272\001\n\031QueryT" +
-      "PatientImageRequest\022\n\n\002id\030\001 \001(\003\022\016\n\006mobil" +
-      "e\030\002 \001(\t\022\023\n\013hardwareNum\030\003 \001(\t\022\024\n\014doctorMo" +
-      "bile\030\004 \001(\t\022\021\n\tstartTime\030\005 \001(\t\022\017\n\007endTime" +
-      "\030\006 \001(\t\022\017\n\007pageNum\030\007 \001(\005\022\020\n\010pageSize\030\010 \001(" +
-      "\005\022\017\n\007checkId\030\t \001(\t\"U\n\030ListPatientImageRe" +
-      "sponse\022*\n\005items\030\001 \003(\0132\033.data.medical.TPa" +
-      "tientImage\022\r\n\005count\030\002 \001(\0032\204\004\n\023PatientIma" +
-      "geService\022{\n\020GetTPatientImage\022%.data.med" +
-      "ical.GetTPatientImageRequest\032\033.data.medi" +
-      "cal.TPatientImage\"#\202\323\344\223\002\035\022\033/v1/patient/i" +
-      "mage/{checkId}\022\200\001\n\023CreateTPatientImage\022\033" +
-      ".data.medical.TPatientImage\032).data.medic" +
-      "al.CreateTPatientImageResponse\"!\202\323\344\223\002\033\"\026" +
-      "/v1/patient/image/info:\001*\022\210\001\n\022QueryTPati" +
-      "entImage\022\'.data.medical.QueryTPatientIma" +
-      "geRequest\032&.data.medical.ListPatientImag" +
-      "eResponse\"!\202\323\344\223\002\033\"\026/v1/patient/image/lis" +
-      "t:\001*\022b\n\017subPatientImage\022$.data.medical.p" +
-      "atientImageSubRequest\032%.data.medical.pat" +
-      "ientImageSubResponse\"\0000\001BD\n\014data.medical" +
-      "B\014PatientImageZ&gitlab.yzygs.com/physici" +
-      "an/idl/go/datab\006proto3"
+      "\032\034google/api/annotations.proto\"+\n\tImageI" +
+      "nfo\022\014\n\004path\030\001 \001(\t\022\020\n\010position\030\002 \001(\t\"\241\001\n\r" +
+      "TPatientImage\022\n\n\002id\030\001 \001(\003\022\016\n\006mobile\030\002 \001(" +
+      "\t\022\023\n\013hardwareNum\030\003 \001(\t\022\024\n\014doctorMobile\030\004" +
+      " \001(\t\022\020\n\010dataJson\030\005 \001(\t\022\022\n\ncreateTime\030\006 \001" +
+      "(\t\022\017\n\007checkId\030\007 \001(\t\022\022\n\nimagesJson\030\010 \001(\t\"" +
+      "*\n\027GetTPatientImageRequest\022\017\n\007checkId\030\001 " +
+      "\001(\t\")\n\026patientImageSubRequest\022\017\n\007thirdId" +
+      "\030\001 \001(\t\"\'\n\027patientImageSubResponse\022\014\n\004dat" +
+      "a\030\001 \001(\t\"-\n\033CreateTPatientImageResponse\022\016" +
+      "\n\006result\030\001 \001(\005\"\272\001\n\031QueryTPatientImageReq" +
+      "uest\022\n\n\002id\030\001 \001(\003\022\016\n\006mobile\030\002 \001(\t\022\023\n\013hard" +
+      "wareNum\030\003 \001(\t\022\024\n\014doctorMobile\030\004 \001(\t\022\021\n\ts" +
+      "tartTime\030\005 \001(\t\022\017\n\007endTime\030\006 \001(\t\022\017\n\007pageN" +
+      "um\030\007 \001(\005\022\020\n\010pageSize\030\010 \001(\005\022\017\n\007checkId\030\t " +
+      "\001(\t\"U\n\030ListPatientImageResponse\022*\n\005items" +
+      "\030\001 \003(\0132\033.data.medical.TPatientImage\022\r\n\005c" +
+      "ount\030\002 \001(\0032\204\004\n\023PatientImageService\022{\n\020Ge" +
+      "tTPatientImage\022%.data.medical.GetTPatien" +
+      "tImageRequest\032\033.data.medical.TPatientIma" +
+      "ge\"#\202\323\344\223\002\035\022\033/v1/patient/image/{checkId}\022" +
+      "\200\001\n\023CreateTPatientImage\022\033.data.medical.T" +
+      "PatientImage\032).data.medical.CreateTPatie" +
+      "ntImageResponse\"!\202\323\344\223\002\033\"\026/v1/patient/ima" +
+      "ge/info:\001*\022\210\001\n\022QueryTPatientImage\022\'.data" +
+      ".medical.QueryTPatientImageRequest\032&.dat" +
+      "a.medical.ListPatientImageResponse\"!\202\323\344\223" +
+      "\002\033\"\026/v1/patient/image/list:\001*\022b\n\017subPati" +
+      "entImage\022$.data.medical.patientImageSubR" +
+      "equest\032%.data.medical.patientImageSubRes" +
+      "ponse\"\0000\001BD\n\014data.medicalB\014PatientImageZ" +
+      "&gitlab.yzygs.com/physician/idl/go/datab" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.api.AnnotationsProto.getDescriptor(),
         });
-    internal_static_data_medical_TPatientImage_descriptor =
+    internal_static_data_medical_ImageInfo_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_data_medical_ImageInfo_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_ImageInfo_descriptor,
+        new java.lang.String[] { "Path", "Position", });
+    internal_static_data_medical_TPatientImage_descriptor =
+      getDescriptor().getMessageTypes().get(1);
     internal_static_data_medical_TPatientImage_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TPatientImage_descriptor,
-        new java.lang.String[] { "Id", "Mobile", "HardwareNum", "DoctorMobile", "DataJson", "CreateTime", "CheckId", });
+        new java.lang.String[] { "Id", "Mobile", "HardwareNum", "DoctorMobile", "DataJson", "CreateTime", "CheckId", "ImagesJson", });
     internal_static_data_medical_GetTPatientImageRequest_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(2);
     internal_static_data_medical_GetTPatientImageRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetTPatientImageRequest_descriptor,
         new java.lang.String[] { "CheckId", });
     internal_static_data_medical_patientImageSubRequest_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_data_medical_patientImageSubRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_patientImageSubRequest_descriptor,
         new java.lang.String[] { "ThirdId", });
     internal_static_data_medical_patientImageSubResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_data_medical_patientImageSubResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_patientImageSubResponse_descriptor,
         new java.lang.String[] { "Data", });
     internal_static_data_medical_CreateTPatientImageResponse_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_data_medical_CreateTPatientImageResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTPatientImageResponse_descriptor,
         new java.lang.String[] { "Result", });
     internal_static_data_medical_QueryTPatientImageRequest_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_data_medical_QueryTPatientImageRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_QueryTPatientImageRequest_descriptor,
         new java.lang.String[] { "Id", "Mobile", "HardwareNum", "DoctorMobile", "StartTime", "EndTime", "PageNum", "PageSize", "CheckId", });
     internal_static_data_medical_ListPatientImageResponse_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_ListPatientImageResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListPatientImageResponse_descriptor,
