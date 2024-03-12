@@ -229,9 +229,6 @@ public final class GlobalExternalTreatmentPlanServiceGrpc {
     }
 
     /**
-     * <pre>
-     * 获取方案列表
-     * </pre>
      */
     public void list(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest request,
         io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> responseObserver) {
@@ -335,9 +332,6 @@ public final class GlobalExternalTreatmentPlanServiceGrpc {
     }
 
     /**
-     * <pre>
-     * 获取方案列表
-     * </pre>
      */
     public void list(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest request,
         io.grpc.stub.StreamObserver<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> responseObserver) {
@@ -404,9 +398,6 @@ public final class GlobalExternalTreatmentPlanServiceGrpc {
     }
 
     /**
-     * <pre>
-     * 获取方案列表
-     * </pre>
      */
     public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse list(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -470,9 +461,6 @@ public final class GlobalExternalTreatmentPlanServiceGrpc {
     }
 
     /**
-     * <pre>
-     * 获取方案列表
-     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanResponse> list(
         apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ListPlanRequest request) {

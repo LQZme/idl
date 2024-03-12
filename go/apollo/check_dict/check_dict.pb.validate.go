@@ -1049,3 +1049,111 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = CheckDictInfoRequestValidationError{}
+
+// Validate checks the field values on MechanismCheckDictRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *MechanismCheckDictRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MechanismCheckDictRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// MechanismCheckDictRequestMultiError, or nil if none found.
+func (m *MechanismCheckDictRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MechanismCheckDictRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Page
+
+	// no validation rules for PageSize
+
+	// no validation rules for MechanismCode
+
+	if len(errors) > 0 {
+		return MechanismCheckDictRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// MechanismCheckDictRequestMultiError is an error wrapping multiple validation
+// errors returned by MechanismCheckDictRequest.ValidateAll() if the
+// designated constraints aren't met.
+type MechanismCheckDictRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MechanismCheckDictRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MechanismCheckDictRequestMultiError) AllErrors() []error { return m }
+
+// MechanismCheckDictRequestValidationError is the validation error returned by
+// MechanismCheckDictRequest.Validate if the designated constraints aren't met.
+type MechanismCheckDictRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MechanismCheckDictRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MechanismCheckDictRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MechanismCheckDictRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MechanismCheckDictRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MechanismCheckDictRequestValidationError) ErrorName() string {
+	return "MechanismCheckDictRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e MechanismCheckDictRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMechanismCheckDictRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MechanismCheckDictRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MechanismCheckDictRequestValidationError{}
