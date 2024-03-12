@@ -1,0 +1,208 @@
+syntax = "proto3";
+
+package perseus;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/perseus";
+option java_package = "perseus";
+option java_outer_classname = "ShoulderPain";
+import "google/api/annotations.proto";
+import "google/protobuf/wrappers.proto";
+
+service ShoulderPainService {
+
+  // 获取问诊问卷答案内容
+  rpc QueryInquiryAnswer(QueryInquiryAnswerRequest) returns (QueryInquiryAnswerResponse) {
+    option (google.api.http) = {
+      get: "/queryInquiryAnswer"
+    };
+  }
+
+  // 保存问诊问卷结果
+  rpc SaveInquiryAnswer(SaveInquiryAnswerRequest) returns (SaveInquiryAnswerResponse) {
+    option (google.api.http) = {
+      post: "/saveInquiryAnswer"
+      bode: "*"
+    };
+  }
+
+  // 获取红外报告检查情况
+  rpc QueryInfraredReport(QueryInfraredReportRequest) returns(QueryInfraredReportResponse){
+    option (google.api.http) = {
+      get: "/queryInfraredReport"
+    };
+  }
+
+  // 保存望诊结果
+  rpc SaveObservationResult(SaveObservationRequest) returns (SaveObservationResponse) {
+    option (google.api.http) = {
+      post: "/saveObservationResult"
+      bode: "*"
+    };
+  }
+
+  // 获取算法推荐的触诊问卷结果
+  rpc QueryTouchAnswerFromAi(QueryTouchAnswerFromAiRequest) returns (QueryTouchAnswerFromAiResponse) {
+    option (google.api.http) = {
+      get: "/queryTouchAnswerFromAi"
+    };
+  }
+
+  // 获取触诊问卷结果
+  rpc QueryTouchAnswerFormUser(QueryTouchAnswerFormUserRequest) returns (QueryTouchAnswerFormUserResponse) {
+    option (google.api.http) = {
+      get: "/queryTouchAnswerFromUser"
+    };
+  }
+
+  // 保存触诊问卷结果
+  rpc SaveTouchAnswer(SaveTouchAnswerRequest) returns (SaveTouchAnswerResponse) {
+    option (google.api.http) = {
+      post: "/saveTouchAnswer"
+      bode: "*"
+    };
+  }
+}
+
+message QueryInquiryAnswerRequest {
+  // 就诊单号
+  int32 medicalRecordId = 1;
+}
+
+message QueryInquiryAnswerResponse {
+    // 存在其余症状
+    repeated string bodySymptom = 1;
+    // 疼痛程度
+    repeated string degree = 2;
+    // 疼痛持续时长
+    repeated string duration = 3;
+    // 肩部活动是否有受限
+    repeated string limitation = 4;
+    // 疼痛性质
+    repeated string nature = 5;
+    // 疼痛部位
+    repeated string painSite = 6;
+    // 脉诊
+    repeated string pulseTaking = 7;
+    // 肩部存在症状
+    repeated string symptom = 8;
+    // 舌诊
+    repeated string tongueDiagnosis = 9;
+    // 是否有外伤史 1:有  2:没有
+    optional int32 existTraumaHistory = 10;
+    // 外伤史的详细内容
+    optional string traumaHistory = 11;
+}
+
+message SaveInquiryAnswerRequest {
+  // 就诊单号
+  int32 medicalRecordId = 1;
+  // 疼痛部位
+  repeated string painSite = 2;
+  // 肩部活动是否有受限
+  repeated string limitation = 3;
+  // 是否有外伤史 1:有  2:没有
+  optional int32 existTraumaHistory = 4;
+  // 外伤史的详细内容
+  optional string traumaHistory = 5;
+  // 疼痛持续时长
+  repeated string duration = 6;
+  // 疼痛性质
+  repeated string nature = 7;
+  // 疼痛程度
+  repeated string degree = 8;
+  // 肩部存在症状
+  repeated string symptom = 9;
+  // 存在其余症状
+  repeated string bodySymptom = 10;
+  // 舌诊code
+  repeated string tongueDiagnosis = 11;
+  // 脉诊code
+  repeated string pulseTaking = 12;
+}
+
+message SaveInquiryAnswerResponse {
+  // true 保存成功 false 保存失败
+  bool result = 1;
+}
+
+message QueryInfraredReportRequest{
+  // 就诊单号
+  int32 medicalRecordId = 1;
+}
+
+message QueryInfraredReportResponse {
+  // a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+  string watchStatus = 1;
+}
+
+message SaveObservationRequest {
+  // 就诊单号
+  int32 medicalRecordId = 1;
+  // 勾选检查项目 0:未勾选 1:勾选全身检查
+  int32 checkProject = 2;
+}
+
+message SaveObservationResponse {
+  // true 保存成功 false 保存失败
+  bool result = 1;
+}
+
+message QueryTouchAnswerFromAiRequest {
+  // 就诊单号
+  int32 medicalRecordId = 1;
+}
+
+message QueryTouchAnswerFromAiResponse {
+  // 算法返回的推荐结果名称,以 , 分隔
+  string name = 1;
+  // 算法返回的推荐结果code,以 , 分隔
+  string code = 2;
+}
+
+message QueryTouchAnswerFormUserRequest {
+  // 就诊单号
+  int32 medicalRecordId = 1;
+}
+
+message QueryTouchAnswerFormUserResponse {
+  // 骨标志位
+  repeated Bone bones = 1;
+  // 肌肉
+  repeated Muscle muscle = 2;
+  // 肌腱
+  repeated MuscleTendon muscleTendon = 3;
+}
+
+message SaveTouchAnswerRequest {
+  // 骨标志位
+  repeated Bone bones = 1;
+  // 肌肉
+  repeated Muscle muscle = 2;
+  // 肌腱
+  repeated MuscleTendon muscleTendon = 3;
+}
+message Bone {
+  // 骨骼部位
+  string location = 1;
+  // 阴阳属性
+  string property = 2;
+}
+
+message Muscle {
+  // 肌肉部位
+  string location = 1;
+  // 阴阳属性
+  string property = 2;
+}
+
+message MuscleTendon {
+  // 肌腱部位
+  string location = 1;
+  // 阴阳属性
+  string property = 2;
+}
+
+message SaveTouchAnswerResponse {
+  // true 保存成功 false 保存失败
+  bool result = 1;
+}
