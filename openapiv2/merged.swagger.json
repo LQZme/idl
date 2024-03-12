@@ -9511,24 +9511,6 @@
 			},
 			"type": "object"
 		},
-		"SystemDictResponseNested": {
-			"properties": {
-				"dict_items": {
-					"items": {
-						"$ref": "#/definitions/system_dictDictItem",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"dict_type": {
-					"type": "string"
-				},
-				"type_name": {
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"agency_push_switchAgencyPushSwitch": {
 			"properties": {
 				"agency_code": {
@@ -26272,6 +26254,9 @@
 				"dict_name": {
 					"type": "string"
 				},
+				"dict_type": {
+					"type": "string"
+				},
 				"remark": {
 					"type": "string"
 				},
@@ -26280,6 +26265,9 @@
 						"type": "string"
 					},
 					"type": "array"
+				},
+				"type_name": {
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -26288,7 +26276,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/SystemDictResponseNested",
+						"$ref": "#/definitions/system_dictDictItem",
 						"type": "object"
 					},
 					"type": "array"

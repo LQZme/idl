@@ -57,24 +57,6 @@
     }
   },
   "definitions": {
-    "SystemDictResponseNested": {
-      "type": "object",
-      "properties": {
-        "dict_type": {
-          "type": "string"
-        },
-        "type_name": {
-          "type": "string"
-        },
-        "dict_items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/system_dictDictItem"
-          }
-        }
-      }
-    },
     "protobufAny": {
       "type": "object",
       "properties": {
@@ -120,6 +102,12 @@
           "items": {
             "type": "string"
           }
+        },
+        "dict_type": {
+          "type": "string"
+        },
+        "type_name": {
+          "type": "string"
         }
       }
     },
@@ -130,7 +118,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/SystemDictResponseNested"
+            "$ref": "#/definitions/system_dictDictItem"
           }
         },
         "total": {
