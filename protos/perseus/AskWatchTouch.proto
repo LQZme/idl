@@ -78,54 +78,54 @@ message QueryInquiryAnswerRequest {
 
 message QueryInquiryAnswerResponse {
     // 存在其余症状
-    repeated string bodySymptom = 1;
+    repeated string medicalHistory = 1;
     // 疼痛程度
-    repeated string degree = 2;
+    repeated string painLevel = 2;
     // 疼痛持续时长
-    repeated string duration = 3;
+    repeated string painDuration = 3;
     // 肩部活动是否有受限
-    repeated string limitation = 4;
+    repeated string limited = 4;
     // 疼痛性质
-    repeated string nature = 5;
+    repeated string painNature = 5;
     // 疼痛部位
-    repeated string painSite = 6;
+    repeated string painfulArea = 6;
     // 脉诊
-    repeated string pulseTaking = 7;
+    repeated string pulseCondition = 7;
     // 肩部存在症状
-    repeated string symptom = 8;
+    repeated string shoulderSymptoms = 8;
     // 舌诊
-    repeated string tongueDiagnosis = 9;
+    repeated string tongueImage = 9;
     // 是否有外伤史 1:有  2:没有
-    optional int32 existTraumaHistory = 10;
+    optional bool trauma = 10;
     // 外伤史的详细内容
-    optional string traumaHistory = 11;
+    optional string traumaDescribe = 11;
 }
 
 message SaveInquiryAnswerRequest {
   // 就诊单号
   int32 medicalRecordId = 1;
-  // 疼痛部位
-  repeated string painSite = 2;
-  // 肩部活动是否有受限
-  repeated string limitation = 3;
-  // 是否有外伤史 1:有  2:没有
-  optional int32 existTraumaHistory = 4;
-  // 外伤史的详细内容
-  optional string traumaHistory = 5;
-  // 疼痛持续时长
-  repeated string duration = 6;
-  // 疼痛性质
-  repeated string nature = 7;
   // 疼痛程度
-  repeated string degree = 8;
+  repeated string painLevel = 2;
+  // 疼痛持续时长
+  repeated string painDuration = 3;
+  // 肩部活动是否有受限
+  repeated string limited = 4;
+  // 疼痛性质
+  repeated string painNature = 5;
+  // 疼痛部位
+  repeated string painfulArea = 6;
+  // 脉诊
+  repeated string pulseCondition = 7;
   // 肩部存在症状
-  repeated string symptom = 9;
+  repeated string shoulderSymptoms = 8;
+  // 舌诊
+  repeated string tongueImage = 9;
+  // 是否有外伤史 1:有  2:没有
+  optional bool trauma = 10;
+  // 外伤史的详细内容
+  optional string traumaDescribe = 11;
   // 存在其余症状
-  repeated string bodySymptom = 10;
-  // 舌诊code
-  repeated string tongueDiagnosis = 11;
-  // 脉诊code
-  repeated string pulseTaking = 12;
+  repeated string medicalHistory = 12;
 }
 
 message SaveInquiryAnswerResponse {
@@ -186,42 +186,44 @@ message QueryTouchAnswerFormUserRequest {
 
 message QueryTouchAnswerFormUserResponse {
   // 骨标志位
-  repeated Bone bones = 1;
+  repeated Bone bone = 1;
   // 肌肉
   repeated Muscle muscle = 2;
   // 肌腱
-  repeated MuscleTendon muscleTendon = 3;
+  repeated Tendon tendon = 3;
 }
 
 message SaveTouchAnswerRequest {
   // 骨标志位
-  repeated Bone bones = 1;
+  repeated Bone bone = 1;
   // 肌肉
   repeated Muscle muscle = 2;
   // 肌腱
-  repeated MuscleTendon muscleTendon = 3;
+  repeated Tendon tendon = 3;
   // 就诊单号
   int32 medicalRecordId = 4;
+  // 检查类型
+  string checkType = 5;
 }
 message Bone {
   // 骨骼部位
-  string location = 1;
+  string id = 1;
   // 阴阳属性
-  string property = 2;
+  string yType = 2;
 }
 
 message Muscle {
   // 肌肉部位
-  string location = 1;
+  string id = 1;
   // 阴阳属性
-  string property = 2;
+  string yType = 2;
 }
 
-message MuscleTendon {
+message Tendon {
   // 肌腱部位
-  string location = 1;
+  string id = 1;
   // 阴阳属性
-  string property = 2;
+  string yType = 2;
 }
 
 message SaveTouchAnswerResponse {
