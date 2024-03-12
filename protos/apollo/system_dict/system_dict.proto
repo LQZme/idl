@@ -23,12 +23,7 @@ message SystemDictServiceRequest {
 }
 
 message SystemDictResponse {
-  message Nested {
-    string dict_type = 1;
-    string type_name = 2;
-    repeated DictItem dict_items = 3;
-  }
-  repeated Nested items = 1;
+  repeated DictItem items = 1;
   int64 total = 2; // 总数
 }
 
@@ -37,4 +32,6 @@ message DictItem {
     string dict_name = 2;
     string remark = 3;
     repeated string survey = 4;
+    string dict_type = 5;
+    string type_name = 6;
 }
