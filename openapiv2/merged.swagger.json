@@ -2158,6 +2158,7 @@
 		"/v1/external_treat_dict": {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 >>>>>>> eee02f1f7bd6fd92b1547f3f3543c50b381ee8aa
 			"get": {
@@ -2201,6 +2202,8 @@
 <<<<<<< HEAD
 =======
 >>>>>>> c85139f6bde2e9e948a9b26829371e4d0b84b94a
+=======
+>>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
 			"get": {
 				"operationId": "ExternalTreatDictService_Get",
 				"parameters": [
@@ -14593,13 +14596,19 @@
 					"type": "string"
 				},
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
 				"id": {
 					"format": "int64",
 					"title": "主键id",
 					"type": "string"
 				},
+<<<<<<< HEAD
 >>>>>>> eee02f1f7bd6fd92b1547f3f3543c50b381ee8aa
+=======
+>>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
 				"medicalOrganizationCode": {
 					"title": "医疗机构组织机构代码WS218-2002",
 					"type": "string"
@@ -14691,13 +14700,19 @@
 					"type": "string"
 				},
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
 				"subSno": {
 					"format": "int32",
 					"title": "药材索引",
 					"type": "integer"
 				},
+<<<<<<< HEAD
 >>>>>>> eee02f1f7bd6fd92b1547f3f3543c50b381ee8aa
+=======
+>>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
 				"tmcDecoctionCount": {
 					"title": "中药饮片剂数",
 					"type": "string"
@@ -17420,6 +17435,7 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 					"title": "主键",
 =======
 >>>>>>> c85139f6... 调整id
@@ -17427,6 +17443,8 @@
 >>>>>>> c85139f6bde2e9e948a9b26829371e4d0b84b94a
 =======
 >>>>>>> eee02f1f7bd6fd92b1547f3f3543c50b381ee8aa
+=======
+>>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
 					"type": "string"
 				},
 				"pageNum": {
@@ -18000,13 +18018,6 @@
 <<<<<<< HEAD
 				"id": {
 					"format": "int64",
-<<<<<<< HEAD
-<<<<<<< HEAD
-					"title": "主键id",
-=======
->>>>>>> c85139f6... 调整id
-=======
->>>>>>> c85139f6bde2e9e948a9b26829371e4d0b84b94a
 					"type": "string"
 				},
 =======
@@ -18714,6 +18725,28 @@
 					"type": "string"
 				},
 				"heartRate": {
+<<<<<<< HEAD
+=======
+					"format": "int32",
+					"title": "心率",
+					"type": "integer"
+				},
+				"height": {
+					"format": "double",
+					"title": "身高",
+					"type": "number"
+				},
+				"homeEmr": {
+					"title": "********素问业务字段**********\n家族史",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "主键id",
+					"type": "string"
+				},
+				"isAllergic": {
+>>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
 					"format": "int32",
 					"title": "心率",
 					"type": "integer"
@@ -21885,13 +21918,19 @@
 					"type": "string"
 				},
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
 				"subSno": {
 					"format": "int32",
 					"title": "药材索引",
 					"type": "integer"
 				},
+<<<<<<< HEAD
 >>>>>>> eee02f1f7bd6fd92b1547f3f3543c50b381ee8aa
+=======
+>>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
 				"tmcDecoctionCount": {
 					"title": "中药饮片剂数",
 					"type": "string"

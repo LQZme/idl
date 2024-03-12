@@ -219,6 +219,7 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
           "format": "int64",
           "title": "主键"
 =======
@@ -233,6 +234,9 @@
 =======
           "format": "int64"
 >>>>>>> eee02f1f7bd6fd92b1547f3f3543c50b381ee8aa
+=======
+          "format": "int64"
+>>>>>>> 0f7d1c248a81f376a8ed1bd359b9f3524651989f
         },
         "checkId": {
           "type": "string",
@@ -264,20 +268,7 @@
 <<<<<<< HEAD
         "id": {
           "type": "string",
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-          "format": "int64",
-          "title": "主键id"
-=======
           "format": "int64"
->>>>>>> c85139f6... 调整id
-=======
-          "format": "int64"
->>>>>>> c85139f6... 调整id
-=======
-          "format": "int64"
->>>>>>> c85139f6bde2e9e948a9b26829371e4d0b84b94a
         },
 =======
 >>>>>>> eee02f1f7bd6fd92b1547f3f3543c50b381ee8aa
