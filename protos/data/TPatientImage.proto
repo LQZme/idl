@@ -32,6 +32,11 @@ service PatientImageService {
   //订阅三方数据服务
   rpc subPatientImage (patientImageSubRequest) returns (stream patientImageSubResponse) {};
 }
+// 舌面、面部图像数据
+message ImageInfo {
+  string path = 1;
+  string position = 2;
+}
 
 message TPatientImage {
   //患者图片 id
@@ -48,6 +53,8 @@ message TPatientImage {
   string createTime = 6;
   //检查id
   string checkId = 7;
+  // 舌面、面部图像数据json
+  string imagesJson = 8;
 }
 
 

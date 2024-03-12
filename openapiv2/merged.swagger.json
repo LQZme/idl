@@ -17359,6 +17359,10 @@
 					"title": "检查id",
 					"type": "string"
 				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
 				"message": {
 					"title": "信息",
 					"type": "string"
@@ -19219,6 +19223,10 @@
 				"id": {
 					"format": "int64",
 					"title": "患者图片 id",
+					"type": "string"
+				},
+				"imagesJson": {
+					"title": "舌面、面部图像数据json",
 					"type": "string"
 				},
 				"mobile": {
