@@ -34,10 +34,16 @@ service AskWatchTouchService {
     };
   }
 
-  // 保存望诊结果
-  rpc SaveObservationResult(SaveObservationRequest) returns (SaveObservationResponse) {
+  // 获取望诊结果
+  rpc QueryWatchAnswer(QueryWatchAnswerRequest) returns (QueryWatchAnswerResponse) {
     option (google.api.http) = {
-      post: "/saveObservationResult"
+      get: "/queryWatchAnswer"
+    };
+  }
+  // 保存望诊结果
+  rpc SaveWatchResult(SaveWatchRequest) returns (SaveWatchResponse) {
+    option (google.api.http) = {
+      post: "/saveWatchResult"
       body: "*"
     };
   }
@@ -137,14 +143,26 @@ message QueryInfraredReportResponse {
   string watchStatus = 1;
 }
 
-message SaveObservationRequest {
+message QueryWatchAnswerRequest {
+  // 就诊单号
+  int32 medicalRecordId = 1;
+}
+
+message QueryWatchAnswerResponse {
+  // a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+  string watchStatus = 1;
+  // 勾选检查项目 0:未勾选 1:勾选全身检查
+  string checkProject = 2;
+}
+
+message SaveWatchRequest {
   // 就诊单号
   int32 medicalRecordId = 1;
   // 勾选检查项目 0:未勾选 1:勾选全身检查
   int32 checkProject = 2;
 }
 
-message SaveObservationResponse {
+message SaveWatchResponse {
   // true 保存成功 false 保存失败
   bool result = 1;
 }
