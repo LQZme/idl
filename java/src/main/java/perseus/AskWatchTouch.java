@@ -519,417 +519,417 @@ public final class AskWatchTouch {
      * 存在其余症状
      * </pre>
      *
-     * <code>repeated string bodySymptom = 1;</code>
-     * @return A list containing the bodySymptom.
+     * <code>repeated string medicalHistory = 1;</code>
+     * @return A list containing the medicalHistory.
      */
     java.util.List<java.lang.String>
-        getBodySymptomList();
+        getMedicalHistoryList();
     /**
      * <pre>
      * 存在其余症状
      * </pre>
      *
-     * <code>repeated string bodySymptom = 1;</code>
-     * @return The count of bodySymptom.
+     * <code>repeated string medicalHistory = 1;</code>
+     * @return The count of medicalHistory.
      */
-    int getBodySymptomCount();
+    int getMedicalHistoryCount();
     /**
      * <pre>
      * 存在其余症状
      * </pre>
      *
-     * <code>repeated string bodySymptom = 1;</code>
+     * <code>repeated string medicalHistory = 1;</code>
      * @param index The index of the element to return.
-     * @return The bodySymptom at the given index.
+     * @return The medicalHistory at the given index.
      */
-    java.lang.String getBodySymptom(int index);
+    java.lang.String getMedicalHistory(int index);
     /**
      * <pre>
      * 存在其余症状
      * </pre>
      *
-     * <code>repeated string bodySymptom = 1;</code>
+     * <code>repeated string medicalHistory = 1;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the bodySymptom at the given index.
+     * @return The bytes of the medicalHistory at the given index.
      */
     com.google.protobuf.ByteString
-        getBodySymptomBytes(int index);
+        getMedicalHistoryBytes(int index);
 
     /**
      * <pre>
      * 疼痛程度
      * </pre>
      *
-     * <code>repeated string degree = 2;</code>
-     * @return A list containing the degree.
+     * <code>repeated string painLevel = 2;</code>
+     * @return A list containing the painLevel.
      */
     java.util.List<java.lang.String>
-        getDegreeList();
+        getPainLevelList();
     /**
      * <pre>
      * 疼痛程度
      * </pre>
      *
-     * <code>repeated string degree = 2;</code>
-     * @return The count of degree.
+     * <code>repeated string painLevel = 2;</code>
+     * @return The count of painLevel.
      */
-    int getDegreeCount();
+    int getPainLevelCount();
     /**
      * <pre>
      * 疼痛程度
      * </pre>
      *
-     * <code>repeated string degree = 2;</code>
+     * <code>repeated string painLevel = 2;</code>
      * @param index The index of the element to return.
-     * @return The degree at the given index.
+     * @return The painLevel at the given index.
      */
-    java.lang.String getDegree(int index);
+    java.lang.String getPainLevel(int index);
     /**
      * <pre>
      * 疼痛程度
      * </pre>
      *
-     * <code>repeated string degree = 2;</code>
+     * <code>repeated string painLevel = 2;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the degree at the given index.
+     * @return The bytes of the painLevel at the given index.
      */
     com.google.protobuf.ByteString
-        getDegreeBytes(int index);
+        getPainLevelBytes(int index);
 
     /**
      * <pre>
      * 疼痛持续时长
      * </pre>
      *
-     * <code>repeated string duration = 3;</code>
-     * @return A list containing the duration.
+     * <code>repeated string painDuration = 3;</code>
+     * @return A list containing the painDuration.
      */
     java.util.List<java.lang.String>
-        getDurationList();
+        getPainDurationList();
     /**
      * <pre>
      * 疼痛持续时长
      * </pre>
      *
-     * <code>repeated string duration = 3;</code>
-     * @return The count of duration.
+     * <code>repeated string painDuration = 3;</code>
+     * @return The count of painDuration.
      */
-    int getDurationCount();
+    int getPainDurationCount();
     /**
      * <pre>
      * 疼痛持续时长
      * </pre>
      *
-     * <code>repeated string duration = 3;</code>
+     * <code>repeated string painDuration = 3;</code>
      * @param index The index of the element to return.
-     * @return The duration at the given index.
+     * @return The painDuration at the given index.
      */
-    java.lang.String getDuration(int index);
+    java.lang.String getPainDuration(int index);
     /**
      * <pre>
      * 疼痛持续时长
      * </pre>
      *
-     * <code>repeated string duration = 3;</code>
+     * <code>repeated string painDuration = 3;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the duration at the given index.
+     * @return The bytes of the painDuration at the given index.
      */
     com.google.protobuf.ByteString
-        getDurationBytes(int index);
+        getPainDurationBytes(int index);
 
     /**
      * <pre>
      * 肩部活动是否有受限
      * </pre>
      *
-     * <code>repeated string limitation = 4;</code>
-     * @return A list containing the limitation.
+     * <code>repeated string limited = 4;</code>
+     * @return A list containing the limited.
      */
     java.util.List<java.lang.String>
-        getLimitationList();
+        getLimitedList();
     /**
      * <pre>
      * 肩部活动是否有受限
      * </pre>
      *
-     * <code>repeated string limitation = 4;</code>
-     * @return The count of limitation.
+     * <code>repeated string limited = 4;</code>
+     * @return The count of limited.
      */
-    int getLimitationCount();
+    int getLimitedCount();
     /**
      * <pre>
      * 肩部活动是否有受限
      * </pre>
      *
-     * <code>repeated string limitation = 4;</code>
+     * <code>repeated string limited = 4;</code>
      * @param index The index of the element to return.
-     * @return The limitation at the given index.
+     * @return The limited at the given index.
      */
-    java.lang.String getLimitation(int index);
+    java.lang.String getLimited(int index);
     /**
      * <pre>
      * 肩部活动是否有受限
      * </pre>
      *
-     * <code>repeated string limitation = 4;</code>
+     * <code>repeated string limited = 4;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the limitation at the given index.
+     * @return The bytes of the limited at the given index.
      */
     com.google.protobuf.ByteString
-        getLimitationBytes(int index);
+        getLimitedBytes(int index);
 
     /**
      * <pre>
      * 疼痛性质
      * </pre>
      *
-     * <code>repeated string nature = 5;</code>
-     * @return A list containing the nature.
+     * <code>repeated string painNature = 5;</code>
+     * @return A list containing the painNature.
      */
     java.util.List<java.lang.String>
-        getNatureList();
+        getPainNatureList();
     /**
      * <pre>
      * 疼痛性质
      * </pre>
      *
-     * <code>repeated string nature = 5;</code>
-     * @return The count of nature.
+     * <code>repeated string painNature = 5;</code>
+     * @return The count of painNature.
      */
-    int getNatureCount();
+    int getPainNatureCount();
     /**
      * <pre>
      * 疼痛性质
      * </pre>
      *
-     * <code>repeated string nature = 5;</code>
+     * <code>repeated string painNature = 5;</code>
      * @param index The index of the element to return.
-     * @return The nature at the given index.
+     * @return The painNature at the given index.
      */
-    java.lang.String getNature(int index);
+    java.lang.String getPainNature(int index);
     /**
      * <pre>
      * 疼痛性质
      * </pre>
      *
-     * <code>repeated string nature = 5;</code>
+     * <code>repeated string painNature = 5;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the nature at the given index.
+     * @return The bytes of the painNature at the given index.
      */
     com.google.protobuf.ByteString
-        getNatureBytes(int index);
+        getPainNatureBytes(int index);
 
     /**
      * <pre>
      * 疼痛部位
      * </pre>
      *
-     * <code>repeated string painSite = 6;</code>
-     * @return A list containing the painSite.
+     * <code>repeated string painfulArea = 6;</code>
+     * @return A list containing the painfulArea.
      */
     java.util.List<java.lang.String>
-        getPainSiteList();
+        getPainfulAreaList();
     /**
      * <pre>
      * 疼痛部位
      * </pre>
      *
-     * <code>repeated string painSite = 6;</code>
-     * @return The count of painSite.
+     * <code>repeated string painfulArea = 6;</code>
+     * @return The count of painfulArea.
      */
-    int getPainSiteCount();
+    int getPainfulAreaCount();
     /**
      * <pre>
      * 疼痛部位
      * </pre>
      *
-     * <code>repeated string painSite = 6;</code>
+     * <code>repeated string painfulArea = 6;</code>
      * @param index The index of the element to return.
-     * @return The painSite at the given index.
+     * @return The painfulArea at the given index.
      */
-    java.lang.String getPainSite(int index);
+    java.lang.String getPainfulArea(int index);
     /**
      * <pre>
      * 疼痛部位
      * </pre>
      *
-     * <code>repeated string painSite = 6;</code>
+     * <code>repeated string painfulArea = 6;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the painSite at the given index.
+     * @return The bytes of the painfulArea at the given index.
      */
     com.google.protobuf.ByteString
-        getPainSiteBytes(int index);
+        getPainfulAreaBytes(int index);
 
     /**
      * <pre>
      * 脉诊
      * </pre>
      *
-     * <code>repeated string pulseTaking = 7;</code>
-     * @return A list containing the pulseTaking.
+     * <code>repeated string pulseCondition = 7;</code>
+     * @return A list containing the pulseCondition.
      */
     java.util.List<java.lang.String>
-        getPulseTakingList();
+        getPulseConditionList();
     /**
      * <pre>
      * 脉诊
      * </pre>
      *
-     * <code>repeated string pulseTaking = 7;</code>
-     * @return The count of pulseTaking.
+     * <code>repeated string pulseCondition = 7;</code>
+     * @return The count of pulseCondition.
      */
-    int getPulseTakingCount();
+    int getPulseConditionCount();
     /**
      * <pre>
      * 脉诊
      * </pre>
      *
-     * <code>repeated string pulseTaking = 7;</code>
+     * <code>repeated string pulseCondition = 7;</code>
      * @param index The index of the element to return.
-     * @return The pulseTaking at the given index.
+     * @return The pulseCondition at the given index.
      */
-    java.lang.String getPulseTaking(int index);
+    java.lang.String getPulseCondition(int index);
     /**
      * <pre>
      * 脉诊
      * </pre>
      *
-     * <code>repeated string pulseTaking = 7;</code>
+     * <code>repeated string pulseCondition = 7;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the pulseTaking at the given index.
+     * @return The bytes of the pulseCondition at the given index.
      */
     com.google.protobuf.ByteString
-        getPulseTakingBytes(int index);
+        getPulseConditionBytes(int index);
 
     /**
      * <pre>
      * 肩部存在症状
      * </pre>
      *
-     * <code>repeated string symptom = 8;</code>
-     * @return A list containing the symptom.
+     * <code>repeated string shoulderSymptoms = 8;</code>
+     * @return A list containing the shoulderSymptoms.
      */
     java.util.List<java.lang.String>
-        getSymptomList();
+        getShoulderSymptomsList();
     /**
      * <pre>
      * 肩部存在症状
      * </pre>
      *
-     * <code>repeated string symptom = 8;</code>
-     * @return The count of symptom.
+     * <code>repeated string shoulderSymptoms = 8;</code>
+     * @return The count of shoulderSymptoms.
      */
-    int getSymptomCount();
+    int getShoulderSymptomsCount();
     /**
      * <pre>
      * 肩部存在症状
      * </pre>
      *
-     * <code>repeated string symptom = 8;</code>
+     * <code>repeated string shoulderSymptoms = 8;</code>
      * @param index The index of the element to return.
-     * @return The symptom at the given index.
+     * @return The shoulderSymptoms at the given index.
      */
-    java.lang.String getSymptom(int index);
+    java.lang.String getShoulderSymptoms(int index);
     /**
      * <pre>
      * 肩部存在症状
      * </pre>
      *
-     * <code>repeated string symptom = 8;</code>
+     * <code>repeated string shoulderSymptoms = 8;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the symptom at the given index.
+     * @return The bytes of the shoulderSymptoms at the given index.
      */
     com.google.protobuf.ByteString
-        getSymptomBytes(int index);
+        getShoulderSymptomsBytes(int index);
 
     /**
      * <pre>
      * 舌诊
      * </pre>
      *
-     * <code>repeated string tongueDiagnosis = 9;</code>
-     * @return A list containing the tongueDiagnosis.
+     * <code>repeated string tongueImage = 9;</code>
+     * @return A list containing the tongueImage.
      */
     java.util.List<java.lang.String>
-        getTongueDiagnosisList();
+        getTongueImageList();
     /**
      * <pre>
      * 舌诊
      * </pre>
      *
-     * <code>repeated string tongueDiagnosis = 9;</code>
-     * @return The count of tongueDiagnosis.
+     * <code>repeated string tongueImage = 9;</code>
+     * @return The count of tongueImage.
      */
-    int getTongueDiagnosisCount();
+    int getTongueImageCount();
     /**
      * <pre>
      * 舌诊
      * </pre>
      *
-     * <code>repeated string tongueDiagnosis = 9;</code>
+     * <code>repeated string tongueImage = 9;</code>
      * @param index The index of the element to return.
-     * @return The tongueDiagnosis at the given index.
+     * @return The tongueImage at the given index.
      */
-    java.lang.String getTongueDiagnosis(int index);
+    java.lang.String getTongueImage(int index);
     /**
      * <pre>
      * 舌诊
      * </pre>
      *
-     * <code>repeated string tongueDiagnosis = 9;</code>
+     * <code>repeated string tongueImage = 9;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the tongueDiagnosis at the given index.
+     * @return The bytes of the tongueImage at the given index.
      */
     com.google.protobuf.ByteString
-        getTongueDiagnosisBytes(int index);
+        getTongueImageBytes(int index);
 
     /**
      * <pre>
      * 是否有外伤史 1:有  2:没有
      * </pre>
      *
-     * <code>optional int32 existTraumaHistory = 10;</code>
-     * @return Whether the existTraumaHistory field is set.
+     * <code>optional bool trauma = 10;</code>
+     * @return Whether the trauma field is set.
      */
-    boolean hasExistTraumaHistory();
+    boolean hasTrauma();
     /**
      * <pre>
      * 是否有外伤史 1:有  2:没有
      * </pre>
      *
-     * <code>optional int32 existTraumaHistory = 10;</code>
-     * @return The existTraumaHistory.
+     * <code>optional bool trauma = 10;</code>
+     * @return The trauma.
      */
-    int getExistTraumaHistory();
+    boolean getTrauma();
 
     /**
      * <pre>
      * 外伤史的详细内容
      * </pre>
      *
-     * <code>optional string traumaHistory = 11;</code>
-     * @return Whether the traumaHistory field is set.
+     * <code>optional string traumaDescribe = 11;</code>
+     * @return Whether the traumaDescribe field is set.
      */
-    boolean hasTraumaHistory();
+    boolean hasTraumaDescribe();
     /**
      * <pre>
      * 外伤史的详细内容
      * </pre>
      *
-     * <code>optional string traumaHistory = 11;</code>
-     * @return The traumaHistory.
+     * <code>optional string traumaDescribe = 11;</code>
+     * @return The traumaDescribe.
      */
-    java.lang.String getTraumaHistory();
+    java.lang.String getTraumaDescribe();
     /**
      * <pre>
      * 外伤史的详细内容
      * </pre>
      *
-     * <code>optional string traumaHistory = 11;</code>
-     * @return The bytes for traumaHistory.
+     * <code>optional string traumaDescribe = 11;</code>
+     * @return The bytes for traumaDescribe.
      */
     com.google.protobuf.ByteString
-        getTraumaHistoryBytes();
+        getTraumaDescribeBytes();
   }
   /**
    * Protobuf type {@code perseus.QueryInquiryAnswerResponse}
@@ -944,25 +944,25 @@ public final class AskWatchTouch {
       super(builder);
     }
     private QueryInquiryAnswerResponse() {
-      bodySymptom_ =
+      medicalHistory_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      degree_ =
+      painLevel_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      duration_ =
+      painDuration_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      limitation_ =
+      limited_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      nature_ =
+      painNature_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      painSite_ =
+      painfulArea_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      pulseTaking_ =
+      pulseCondition_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      symptom_ =
+      shoulderSymptoms_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      tongueDiagnosis_ =
+      tongueImage_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      traumaHistory_ = "";
+      traumaDescribe_ = "";
     }
 
     @java.lang.Override
@@ -986,495 +986,495 @@ public final class AskWatchTouch {
     }
 
     private int bitField0_;
-    public static final int BODYSYMPTOM_FIELD_NUMBER = 1;
+    public static final int MEDICALHISTORY_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList bodySymptom_ =
+    private com.google.protobuf.LazyStringArrayList medicalHistory_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 存在其余症状
      * </pre>
      *
-     * <code>repeated string bodySymptom = 1;</code>
-     * @return A list containing the bodySymptom.
+     * <code>repeated string medicalHistory = 1;</code>
+     * @return A list containing the medicalHistory.
      */
     public com.google.protobuf.ProtocolStringList
-        getBodySymptomList() {
-      return bodySymptom_;
+        getMedicalHistoryList() {
+      return medicalHistory_;
     }
     /**
      * <pre>
      * 存在其余症状
      * </pre>
      *
-     * <code>repeated string bodySymptom = 1;</code>
-     * @return The count of bodySymptom.
+     * <code>repeated string medicalHistory = 1;</code>
+     * @return The count of medicalHistory.
      */
-    public int getBodySymptomCount() {
-      return bodySymptom_.size();
+    public int getMedicalHistoryCount() {
+      return medicalHistory_.size();
     }
     /**
      * <pre>
      * 存在其余症状
      * </pre>
      *
-     * <code>repeated string bodySymptom = 1;</code>
+     * <code>repeated string medicalHistory = 1;</code>
      * @param index The index of the element to return.
-     * @return The bodySymptom at the given index.
+     * @return The medicalHistory at the given index.
      */
-    public java.lang.String getBodySymptom(int index) {
-      return bodySymptom_.get(index);
+    public java.lang.String getMedicalHistory(int index) {
+      return medicalHistory_.get(index);
     }
     /**
      * <pre>
      * 存在其余症状
      * </pre>
      *
-     * <code>repeated string bodySymptom = 1;</code>
+     * <code>repeated string medicalHistory = 1;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the bodySymptom at the given index.
+     * @return The bytes of the medicalHistory at the given index.
      */
     public com.google.protobuf.ByteString
-        getBodySymptomBytes(int index) {
-      return bodySymptom_.getByteString(index);
+        getMedicalHistoryBytes(int index) {
+      return medicalHistory_.getByteString(index);
     }
 
-    public static final int DEGREE_FIELD_NUMBER = 2;
+    public static final int PAINLEVEL_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList degree_ =
+    private com.google.protobuf.LazyStringArrayList painLevel_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 疼痛程度
      * </pre>
      *
-     * <code>repeated string degree = 2;</code>
-     * @return A list containing the degree.
+     * <code>repeated string painLevel = 2;</code>
+     * @return A list containing the painLevel.
      */
     public com.google.protobuf.ProtocolStringList
-        getDegreeList() {
-      return degree_;
+        getPainLevelList() {
+      return painLevel_;
     }
     /**
      * <pre>
      * 疼痛程度
      * </pre>
      *
-     * <code>repeated string degree = 2;</code>
-     * @return The count of degree.
+     * <code>repeated string painLevel = 2;</code>
+     * @return The count of painLevel.
      */
-    public int getDegreeCount() {
-      return degree_.size();
+    public int getPainLevelCount() {
+      return painLevel_.size();
     }
     /**
      * <pre>
      * 疼痛程度
      * </pre>
      *
-     * <code>repeated string degree = 2;</code>
+     * <code>repeated string painLevel = 2;</code>
      * @param index The index of the element to return.
-     * @return The degree at the given index.
+     * @return The painLevel at the given index.
      */
-    public java.lang.String getDegree(int index) {
-      return degree_.get(index);
+    public java.lang.String getPainLevel(int index) {
+      return painLevel_.get(index);
     }
     /**
      * <pre>
      * 疼痛程度
      * </pre>
      *
-     * <code>repeated string degree = 2;</code>
+     * <code>repeated string painLevel = 2;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the degree at the given index.
+     * @return The bytes of the painLevel at the given index.
      */
     public com.google.protobuf.ByteString
-        getDegreeBytes(int index) {
-      return degree_.getByteString(index);
+        getPainLevelBytes(int index) {
+      return painLevel_.getByteString(index);
     }
 
-    public static final int DURATION_FIELD_NUMBER = 3;
+    public static final int PAINDURATION_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList duration_ =
+    private com.google.protobuf.LazyStringArrayList painDuration_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 疼痛持续时长
      * </pre>
      *
-     * <code>repeated string duration = 3;</code>
-     * @return A list containing the duration.
+     * <code>repeated string painDuration = 3;</code>
+     * @return A list containing the painDuration.
      */
     public com.google.protobuf.ProtocolStringList
-        getDurationList() {
-      return duration_;
+        getPainDurationList() {
+      return painDuration_;
     }
     /**
      * <pre>
      * 疼痛持续时长
      * </pre>
      *
-     * <code>repeated string duration = 3;</code>
-     * @return The count of duration.
+     * <code>repeated string painDuration = 3;</code>
+     * @return The count of painDuration.
      */
-    public int getDurationCount() {
-      return duration_.size();
+    public int getPainDurationCount() {
+      return painDuration_.size();
     }
     /**
      * <pre>
      * 疼痛持续时长
      * </pre>
      *
-     * <code>repeated string duration = 3;</code>
+     * <code>repeated string painDuration = 3;</code>
      * @param index The index of the element to return.
-     * @return The duration at the given index.
+     * @return The painDuration at the given index.
      */
-    public java.lang.String getDuration(int index) {
-      return duration_.get(index);
+    public java.lang.String getPainDuration(int index) {
+      return painDuration_.get(index);
     }
     /**
      * <pre>
      * 疼痛持续时长
      * </pre>
      *
-     * <code>repeated string duration = 3;</code>
+     * <code>repeated string painDuration = 3;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the duration at the given index.
+     * @return The bytes of the painDuration at the given index.
      */
     public com.google.protobuf.ByteString
-        getDurationBytes(int index) {
-      return duration_.getByteString(index);
+        getPainDurationBytes(int index) {
+      return painDuration_.getByteString(index);
     }
 
-    public static final int LIMITATION_FIELD_NUMBER = 4;
+    public static final int LIMITED_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList limitation_ =
+    private com.google.protobuf.LazyStringArrayList limited_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 肩部活动是否有受限
      * </pre>
      *
-     * <code>repeated string limitation = 4;</code>
-     * @return A list containing the limitation.
+     * <code>repeated string limited = 4;</code>
+     * @return A list containing the limited.
      */
     public com.google.protobuf.ProtocolStringList
-        getLimitationList() {
-      return limitation_;
+        getLimitedList() {
+      return limited_;
     }
     /**
      * <pre>
      * 肩部活动是否有受限
      * </pre>
      *
-     * <code>repeated string limitation = 4;</code>
-     * @return The count of limitation.
+     * <code>repeated string limited = 4;</code>
+     * @return The count of limited.
      */
-    public int getLimitationCount() {
-      return limitation_.size();
+    public int getLimitedCount() {
+      return limited_.size();
     }
     /**
      * <pre>
      * 肩部活动是否有受限
      * </pre>
      *
-     * <code>repeated string limitation = 4;</code>
+     * <code>repeated string limited = 4;</code>
      * @param index The index of the element to return.
-     * @return The limitation at the given index.
+     * @return The limited at the given index.
      */
-    public java.lang.String getLimitation(int index) {
-      return limitation_.get(index);
+    public java.lang.String getLimited(int index) {
+      return limited_.get(index);
     }
     /**
      * <pre>
      * 肩部活动是否有受限
      * </pre>
      *
-     * <code>repeated string limitation = 4;</code>
+     * <code>repeated string limited = 4;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the limitation at the given index.
+     * @return The bytes of the limited at the given index.
      */
     public com.google.protobuf.ByteString
-        getLimitationBytes(int index) {
-      return limitation_.getByteString(index);
+        getLimitedBytes(int index) {
+      return limited_.getByteString(index);
     }
 
-    public static final int NATURE_FIELD_NUMBER = 5;
+    public static final int PAINNATURE_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList nature_ =
+    private com.google.protobuf.LazyStringArrayList painNature_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 疼痛性质
      * </pre>
      *
-     * <code>repeated string nature = 5;</code>
-     * @return A list containing the nature.
+     * <code>repeated string painNature = 5;</code>
+     * @return A list containing the painNature.
      */
     public com.google.protobuf.ProtocolStringList
-        getNatureList() {
-      return nature_;
+        getPainNatureList() {
+      return painNature_;
     }
     /**
      * <pre>
      * 疼痛性质
      * </pre>
      *
-     * <code>repeated string nature = 5;</code>
-     * @return The count of nature.
+     * <code>repeated string painNature = 5;</code>
+     * @return The count of painNature.
      */
-    public int getNatureCount() {
-      return nature_.size();
+    public int getPainNatureCount() {
+      return painNature_.size();
     }
     /**
      * <pre>
      * 疼痛性质
      * </pre>
      *
-     * <code>repeated string nature = 5;</code>
+     * <code>repeated string painNature = 5;</code>
      * @param index The index of the element to return.
-     * @return The nature at the given index.
+     * @return The painNature at the given index.
      */
-    public java.lang.String getNature(int index) {
-      return nature_.get(index);
+    public java.lang.String getPainNature(int index) {
+      return painNature_.get(index);
     }
     /**
      * <pre>
      * 疼痛性质
      * </pre>
      *
-     * <code>repeated string nature = 5;</code>
+     * <code>repeated string painNature = 5;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the nature at the given index.
+     * @return The bytes of the painNature at the given index.
      */
     public com.google.protobuf.ByteString
-        getNatureBytes(int index) {
-      return nature_.getByteString(index);
+        getPainNatureBytes(int index) {
+      return painNature_.getByteString(index);
     }
 
-    public static final int PAINSITE_FIELD_NUMBER = 6;
+    public static final int PAINFULAREA_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList painSite_ =
+    private com.google.protobuf.LazyStringArrayList painfulArea_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 疼痛部位
      * </pre>
      *
-     * <code>repeated string painSite = 6;</code>
-     * @return A list containing the painSite.
+     * <code>repeated string painfulArea = 6;</code>
+     * @return A list containing the painfulArea.
      */
     public com.google.protobuf.ProtocolStringList
-        getPainSiteList() {
-      return painSite_;
+        getPainfulAreaList() {
+      return painfulArea_;
     }
     /**
      * <pre>
      * 疼痛部位
      * </pre>
      *
-     * <code>repeated string painSite = 6;</code>
-     * @return The count of painSite.
+     * <code>repeated string painfulArea = 6;</code>
+     * @return The count of painfulArea.
      */
-    public int getPainSiteCount() {
-      return painSite_.size();
+    public int getPainfulAreaCount() {
+      return painfulArea_.size();
     }
     /**
      * <pre>
      * 疼痛部位
      * </pre>
      *
-     * <code>repeated string painSite = 6;</code>
+     * <code>repeated string painfulArea = 6;</code>
      * @param index The index of the element to return.
-     * @return The painSite at the given index.
+     * @return The painfulArea at the given index.
      */
-    public java.lang.String getPainSite(int index) {
-      return painSite_.get(index);
+    public java.lang.String getPainfulArea(int index) {
+      return painfulArea_.get(index);
     }
     /**
      * <pre>
      * 疼痛部位
      * </pre>
      *
-     * <code>repeated string painSite = 6;</code>
+     * <code>repeated string painfulArea = 6;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the painSite at the given index.
+     * @return The bytes of the painfulArea at the given index.
      */
     public com.google.protobuf.ByteString
-        getPainSiteBytes(int index) {
-      return painSite_.getByteString(index);
+        getPainfulAreaBytes(int index) {
+      return painfulArea_.getByteString(index);
     }
 
-    public static final int PULSETAKING_FIELD_NUMBER = 7;
+    public static final int PULSECONDITION_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList pulseTaking_ =
+    private com.google.protobuf.LazyStringArrayList pulseCondition_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 脉诊
      * </pre>
      *
-     * <code>repeated string pulseTaking = 7;</code>
-     * @return A list containing the pulseTaking.
+     * <code>repeated string pulseCondition = 7;</code>
+     * @return A list containing the pulseCondition.
      */
     public com.google.protobuf.ProtocolStringList
-        getPulseTakingList() {
-      return pulseTaking_;
+        getPulseConditionList() {
+      return pulseCondition_;
     }
     /**
      * <pre>
      * 脉诊
      * </pre>
      *
-     * <code>repeated string pulseTaking = 7;</code>
-     * @return The count of pulseTaking.
+     * <code>repeated string pulseCondition = 7;</code>
+     * @return The count of pulseCondition.
      */
-    public int getPulseTakingCount() {
-      return pulseTaking_.size();
+    public int getPulseConditionCount() {
+      return pulseCondition_.size();
     }
     /**
      * <pre>
      * 脉诊
      * </pre>
      *
-     * <code>repeated string pulseTaking = 7;</code>
+     * <code>repeated string pulseCondition = 7;</code>
      * @param index The index of the element to return.
-     * @return The pulseTaking at the given index.
+     * @return The pulseCondition at the given index.
      */
-    public java.lang.String getPulseTaking(int index) {
-      return pulseTaking_.get(index);
+    public java.lang.String getPulseCondition(int index) {
+      return pulseCondition_.get(index);
     }
     /**
      * <pre>
      * 脉诊
      * </pre>
      *
-     * <code>repeated string pulseTaking = 7;</code>
+     * <code>repeated string pulseCondition = 7;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the pulseTaking at the given index.
+     * @return The bytes of the pulseCondition at the given index.
      */
     public com.google.protobuf.ByteString
-        getPulseTakingBytes(int index) {
-      return pulseTaking_.getByteString(index);
+        getPulseConditionBytes(int index) {
+      return pulseCondition_.getByteString(index);
     }
 
-    public static final int SYMPTOM_FIELD_NUMBER = 8;
+    public static final int SHOULDERSYMPTOMS_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList symptom_ =
+    private com.google.protobuf.LazyStringArrayList shoulderSymptoms_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 肩部存在症状
      * </pre>
      *
-     * <code>repeated string symptom = 8;</code>
-     * @return A list containing the symptom.
+     * <code>repeated string shoulderSymptoms = 8;</code>
+     * @return A list containing the shoulderSymptoms.
      */
     public com.google.protobuf.ProtocolStringList
-        getSymptomList() {
-      return symptom_;
+        getShoulderSymptomsList() {
+      return shoulderSymptoms_;
     }
     /**
      * <pre>
      * 肩部存在症状
      * </pre>
      *
-     * <code>repeated string symptom = 8;</code>
-     * @return The count of symptom.
+     * <code>repeated string shoulderSymptoms = 8;</code>
+     * @return The count of shoulderSymptoms.
      */
-    public int getSymptomCount() {
-      return symptom_.size();
+    public int getShoulderSymptomsCount() {
+      return shoulderSymptoms_.size();
     }
     /**
      * <pre>
      * 肩部存在症状
      * </pre>
      *
-     * <code>repeated string symptom = 8;</code>
+     * <code>repeated string shoulderSymptoms = 8;</code>
      * @param index The index of the element to return.
-     * @return The symptom at the given index.
+     * @return The shoulderSymptoms at the given index.
      */
-    public java.lang.String getSymptom(int index) {
-      return symptom_.get(index);
+    public java.lang.String getShoulderSymptoms(int index) {
+      return shoulderSymptoms_.get(index);
     }
     /**
      * <pre>
      * 肩部存在症状
      * </pre>
      *
-     * <code>repeated string symptom = 8;</code>
+     * <code>repeated string shoulderSymptoms = 8;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the symptom at the given index.
+     * @return The bytes of the shoulderSymptoms at the given index.
      */
     public com.google.protobuf.ByteString
-        getSymptomBytes(int index) {
-      return symptom_.getByteString(index);
+        getShoulderSymptomsBytes(int index) {
+      return shoulderSymptoms_.getByteString(index);
     }
 
-    public static final int TONGUEDIAGNOSIS_FIELD_NUMBER = 9;
+    public static final int TONGUEIMAGE_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList tongueDiagnosis_ =
+    private com.google.protobuf.LazyStringArrayList tongueImage_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 舌诊
      * </pre>
      *
-     * <code>repeated string tongueDiagnosis = 9;</code>
-     * @return A list containing the tongueDiagnosis.
+     * <code>repeated string tongueImage = 9;</code>
+     * @return A list containing the tongueImage.
      */
     public com.google.protobuf.ProtocolStringList
-        getTongueDiagnosisList() {
-      return tongueDiagnosis_;
+        getTongueImageList() {
+      return tongueImage_;
     }
     /**
      * <pre>
      * 舌诊
      * </pre>
      *
-     * <code>repeated string tongueDiagnosis = 9;</code>
-     * @return The count of tongueDiagnosis.
+     * <code>repeated string tongueImage = 9;</code>
+     * @return The count of tongueImage.
      */
-    public int getTongueDiagnosisCount() {
-      return tongueDiagnosis_.size();
+    public int getTongueImageCount() {
+      return tongueImage_.size();
     }
     /**
      * <pre>
      * 舌诊
      * </pre>
      *
-     * <code>repeated string tongueDiagnosis = 9;</code>
+     * <code>repeated string tongueImage = 9;</code>
      * @param index The index of the element to return.
-     * @return The tongueDiagnosis at the given index.
+     * @return The tongueImage at the given index.
      */
-    public java.lang.String getTongueDiagnosis(int index) {
-      return tongueDiagnosis_.get(index);
+    public java.lang.String getTongueImage(int index) {
+      return tongueImage_.get(index);
     }
     /**
      * <pre>
      * 舌诊
      * </pre>
      *
-     * <code>repeated string tongueDiagnosis = 9;</code>
+     * <code>repeated string tongueImage = 9;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the tongueDiagnosis at the given index.
+     * @return The bytes of the tongueImage at the given index.
      */
     public com.google.protobuf.ByteString
-        getTongueDiagnosisBytes(int index) {
-      return tongueDiagnosis_.getByteString(index);
+        getTongueImageBytes(int index) {
+      return tongueImage_.getByteString(index);
     }
 
-    public static final int EXISTTRAUMAHISTORY_FIELD_NUMBER = 10;
-    private int existTraumaHistory_ = 0;
+    public static final int TRAUMA_FIELD_NUMBER = 10;
+    private boolean trauma_ = false;
     /**
      * <pre>
      * 是否有外伤史 1:有  2:没有
      * </pre>
      *
-     * <code>optional int32 existTraumaHistory = 10;</code>
-     * @return Whether the existTraumaHistory field is set.
+     * <code>optional bool trauma = 10;</code>
+     * @return Whether the trauma field is set.
      */
     @java.lang.Override
-    public boolean hasExistTraumaHistory() {
+    public boolean hasTrauma() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
@@ -1482,27 +1482,27 @@ public final class AskWatchTouch {
      * 是否有外伤史 1:有  2:没有
      * </pre>
      *
-     * <code>optional int32 existTraumaHistory = 10;</code>
-     * @return The existTraumaHistory.
+     * <code>optional bool trauma = 10;</code>
+     * @return The trauma.
      */
     @java.lang.Override
-    public int getExistTraumaHistory() {
-      return existTraumaHistory_;
+    public boolean getTrauma() {
+      return trauma_;
     }
 
-    public static final int TRAUMAHISTORY_FIELD_NUMBER = 11;
+    public static final int TRAUMADESCRIBE_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object traumaHistory_ = "";
+    private volatile java.lang.Object traumaDescribe_ = "";
     /**
      * <pre>
      * 外伤史的详细内容
      * </pre>
      *
-     * <code>optional string traumaHistory = 11;</code>
-     * @return Whether the traumaHistory field is set.
+     * <code>optional string traumaDescribe = 11;</code>
+     * @return Whether the traumaDescribe field is set.
      */
     @java.lang.Override
-    public boolean hasTraumaHistory() {
+    public boolean hasTraumaDescribe() {
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
@@ -1510,19 +1510,19 @@ public final class AskWatchTouch {
      * 外伤史的详细内容
      * </pre>
      *
-     * <code>optional string traumaHistory = 11;</code>
-     * @return The traumaHistory.
+     * <code>optional string traumaDescribe = 11;</code>
+     * @return The traumaDescribe.
      */
     @java.lang.Override
-    public java.lang.String getTraumaHistory() {
-      java.lang.Object ref = traumaHistory_;
+    public java.lang.String getTraumaDescribe() {
+      java.lang.Object ref = traumaDescribe_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        traumaHistory_ = s;
+        traumaDescribe_ = s;
         return s;
       }
     }
@@ -1531,18 +1531,18 @@ public final class AskWatchTouch {
      * 外伤史的详细内容
      * </pre>
      *
-     * <code>optional string traumaHistory = 11;</code>
-     * @return The bytes for traumaHistory.
+     * <code>optional string traumaDescribe = 11;</code>
+     * @return The bytes for traumaDescribe.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getTraumaHistoryBytes() {
-      java.lang.Object ref = traumaHistory_;
+        getTraumaDescribeBytes() {
+      java.lang.Object ref = traumaDescribe_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        traumaHistory_ = b;
+        traumaDescribe_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -1563,38 +1563,38 @@ public final class AskWatchTouch {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < bodySymptom_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, bodySymptom_.getRaw(i));
+      for (int i = 0; i < medicalHistory_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, medicalHistory_.getRaw(i));
       }
-      for (int i = 0; i < degree_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, degree_.getRaw(i));
+      for (int i = 0; i < painLevel_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, painLevel_.getRaw(i));
       }
-      for (int i = 0; i < duration_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, duration_.getRaw(i));
+      for (int i = 0; i < painDuration_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, painDuration_.getRaw(i));
       }
-      for (int i = 0; i < limitation_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, limitation_.getRaw(i));
+      for (int i = 0; i < limited_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, limited_.getRaw(i));
       }
-      for (int i = 0; i < nature_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, nature_.getRaw(i));
+      for (int i = 0; i < painNature_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, painNature_.getRaw(i));
       }
-      for (int i = 0; i < painSite_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, painSite_.getRaw(i));
+      for (int i = 0; i < painfulArea_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, painfulArea_.getRaw(i));
       }
-      for (int i = 0; i < pulseTaking_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, pulseTaking_.getRaw(i));
+      for (int i = 0; i < pulseCondition_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, pulseCondition_.getRaw(i));
       }
-      for (int i = 0; i < symptom_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, symptom_.getRaw(i));
+      for (int i = 0; i < shoulderSymptoms_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, shoulderSymptoms_.getRaw(i));
       }
-      for (int i = 0; i < tongueDiagnosis_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, tongueDiagnosis_.getRaw(i));
+      for (int i = 0; i < tongueImage_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, tongueImage_.getRaw(i));
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeInt32(10, existTraumaHistory_);
+        output.writeBool(10, trauma_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, traumaHistory_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, traumaDescribe_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1607,82 +1607,82 @@ public final class AskWatchTouch {
       size = 0;
       {
         int dataSize = 0;
-        for (int i = 0; i < bodySymptom_.size(); i++) {
-          dataSize += computeStringSizeNoTag(bodySymptom_.getRaw(i));
+        for (int i = 0; i < medicalHistory_.size(); i++) {
+          dataSize += computeStringSizeNoTag(medicalHistory_.getRaw(i));
         }
         size += dataSize;
-        size += 1 * getBodySymptomList().size();
+        size += 1 * getMedicalHistoryList().size();
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < degree_.size(); i++) {
-          dataSize += computeStringSizeNoTag(degree_.getRaw(i));
+        for (int i = 0; i < painLevel_.size(); i++) {
+          dataSize += computeStringSizeNoTag(painLevel_.getRaw(i));
         }
         size += dataSize;
-        size += 1 * getDegreeList().size();
+        size += 1 * getPainLevelList().size();
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < duration_.size(); i++) {
-          dataSize += computeStringSizeNoTag(duration_.getRaw(i));
+        for (int i = 0; i < painDuration_.size(); i++) {
+          dataSize += computeStringSizeNoTag(painDuration_.getRaw(i));
         }
         size += dataSize;
-        size += 1 * getDurationList().size();
+        size += 1 * getPainDurationList().size();
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < limitation_.size(); i++) {
-          dataSize += computeStringSizeNoTag(limitation_.getRaw(i));
+        for (int i = 0; i < limited_.size(); i++) {
+          dataSize += computeStringSizeNoTag(limited_.getRaw(i));
         }
         size += dataSize;
-        size += 1 * getLimitationList().size();
+        size += 1 * getLimitedList().size();
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < nature_.size(); i++) {
-          dataSize += computeStringSizeNoTag(nature_.getRaw(i));
+        for (int i = 0; i < painNature_.size(); i++) {
+          dataSize += computeStringSizeNoTag(painNature_.getRaw(i));
         }
         size += dataSize;
-        size += 1 * getNatureList().size();
+        size += 1 * getPainNatureList().size();
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < painSite_.size(); i++) {
-          dataSize += computeStringSizeNoTag(painSite_.getRaw(i));
+        for (int i = 0; i < painfulArea_.size(); i++) {
+          dataSize += computeStringSizeNoTag(painfulArea_.getRaw(i));
         }
         size += dataSize;
-        size += 1 * getPainSiteList().size();
+        size += 1 * getPainfulAreaList().size();
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < pulseTaking_.size(); i++) {
-          dataSize += computeStringSizeNoTag(pulseTaking_.getRaw(i));
+        for (int i = 0; i < pulseCondition_.size(); i++) {
+          dataSize += computeStringSizeNoTag(pulseCondition_.getRaw(i));
         }
         size += dataSize;
-        size += 1 * getPulseTakingList().size();
+        size += 1 * getPulseConditionList().size();
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < symptom_.size(); i++) {
-          dataSize += computeStringSizeNoTag(symptom_.getRaw(i));
+        for (int i = 0; i < shoulderSymptoms_.size(); i++) {
+          dataSize += computeStringSizeNoTag(shoulderSymptoms_.getRaw(i));
         }
         size += dataSize;
-        size += 1 * getSymptomList().size();
+        size += 1 * getShoulderSymptomsList().size();
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < tongueDiagnosis_.size(); i++) {
-          dataSize += computeStringSizeNoTag(tongueDiagnosis_.getRaw(i));
+        for (int i = 0; i < tongueImage_.size(); i++) {
+          dataSize += computeStringSizeNoTag(tongueImage_.getRaw(i));
         }
         size += dataSize;
-        size += 1 * getTongueDiagnosisList().size();
+        size += 1 * getTongueImageList().size();
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(10, existTraumaHistory_);
+          .computeBoolSize(10, trauma_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, traumaHistory_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, traumaDescribe_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1699,33 +1699,33 @@ public final class AskWatchTouch {
       }
       perseus.AskWatchTouch.QueryInquiryAnswerResponse other = (perseus.AskWatchTouch.QueryInquiryAnswerResponse) obj;
 
-      if (!getBodySymptomList()
-          .equals(other.getBodySymptomList())) return false;
-      if (!getDegreeList()
-          .equals(other.getDegreeList())) return false;
-      if (!getDurationList()
-          .equals(other.getDurationList())) return false;
-      if (!getLimitationList()
-          .equals(other.getLimitationList())) return false;
-      if (!getNatureList()
-          .equals(other.getNatureList())) return false;
-      if (!getPainSiteList()
-          .equals(other.getPainSiteList())) return false;
-      if (!getPulseTakingList()
-          .equals(other.getPulseTakingList())) return false;
-      if (!getSymptomList()
-          .equals(other.getSymptomList())) return false;
-      if (!getTongueDiagnosisList()
-          .equals(other.getTongueDiagnosisList())) return false;
-      if (hasExistTraumaHistory() != other.hasExistTraumaHistory()) return false;
-      if (hasExistTraumaHistory()) {
-        if (getExistTraumaHistory()
-            != other.getExistTraumaHistory()) return false;
+      if (!getMedicalHistoryList()
+          .equals(other.getMedicalHistoryList())) return false;
+      if (!getPainLevelList()
+          .equals(other.getPainLevelList())) return false;
+      if (!getPainDurationList()
+          .equals(other.getPainDurationList())) return false;
+      if (!getLimitedList()
+          .equals(other.getLimitedList())) return false;
+      if (!getPainNatureList()
+          .equals(other.getPainNatureList())) return false;
+      if (!getPainfulAreaList()
+          .equals(other.getPainfulAreaList())) return false;
+      if (!getPulseConditionList()
+          .equals(other.getPulseConditionList())) return false;
+      if (!getShoulderSymptomsList()
+          .equals(other.getShoulderSymptomsList())) return false;
+      if (!getTongueImageList()
+          .equals(other.getTongueImageList())) return false;
+      if (hasTrauma() != other.hasTrauma()) return false;
+      if (hasTrauma()) {
+        if (getTrauma()
+            != other.getTrauma()) return false;
       }
-      if (hasTraumaHistory() != other.hasTraumaHistory()) return false;
-      if (hasTraumaHistory()) {
-        if (!getTraumaHistory()
-            .equals(other.getTraumaHistory())) return false;
+      if (hasTraumaDescribe() != other.hasTraumaDescribe()) return false;
+      if (hasTraumaDescribe()) {
+        if (!getTraumaDescribe()
+            .equals(other.getTraumaDescribe())) return false;
       }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -1738,49 +1738,50 @@ public final class AskWatchTouch {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getBodySymptomCount() > 0) {
-        hash = (37 * hash) + BODYSYMPTOM_FIELD_NUMBER;
-        hash = (53 * hash) + getBodySymptomList().hashCode();
+      if (getMedicalHistoryCount() > 0) {
+        hash = (37 * hash) + MEDICALHISTORY_FIELD_NUMBER;
+        hash = (53 * hash) + getMedicalHistoryList().hashCode();
       }
-      if (getDegreeCount() > 0) {
-        hash = (37 * hash) + DEGREE_FIELD_NUMBER;
-        hash = (53 * hash) + getDegreeList().hashCode();
+      if (getPainLevelCount() > 0) {
+        hash = (37 * hash) + PAINLEVEL_FIELD_NUMBER;
+        hash = (53 * hash) + getPainLevelList().hashCode();
       }
-      if (getDurationCount() > 0) {
-        hash = (37 * hash) + DURATION_FIELD_NUMBER;
-        hash = (53 * hash) + getDurationList().hashCode();
+      if (getPainDurationCount() > 0) {
+        hash = (37 * hash) + PAINDURATION_FIELD_NUMBER;
+        hash = (53 * hash) + getPainDurationList().hashCode();
       }
-      if (getLimitationCount() > 0) {
-        hash = (37 * hash) + LIMITATION_FIELD_NUMBER;
-        hash = (53 * hash) + getLimitationList().hashCode();
+      if (getLimitedCount() > 0) {
+        hash = (37 * hash) + LIMITED_FIELD_NUMBER;
+        hash = (53 * hash) + getLimitedList().hashCode();
       }
-      if (getNatureCount() > 0) {
-        hash = (37 * hash) + NATURE_FIELD_NUMBER;
-        hash = (53 * hash) + getNatureList().hashCode();
+      if (getPainNatureCount() > 0) {
+        hash = (37 * hash) + PAINNATURE_FIELD_NUMBER;
+        hash = (53 * hash) + getPainNatureList().hashCode();
       }
-      if (getPainSiteCount() > 0) {
-        hash = (37 * hash) + PAINSITE_FIELD_NUMBER;
-        hash = (53 * hash) + getPainSiteList().hashCode();
+      if (getPainfulAreaCount() > 0) {
+        hash = (37 * hash) + PAINFULAREA_FIELD_NUMBER;
+        hash = (53 * hash) + getPainfulAreaList().hashCode();
       }
-      if (getPulseTakingCount() > 0) {
-        hash = (37 * hash) + PULSETAKING_FIELD_NUMBER;
-        hash = (53 * hash) + getPulseTakingList().hashCode();
+      if (getPulseConditionCount() > 0) {
+        hash = (37 * hash) + PULSECONDITION_FIELD_NUMBER;
+        hash = (53 * hash) + getPulseConditionList().hashCode();
       }
-      if (getSymptomCount() > 0) {
-        hash = (37 * hash) + SYMPTOM_FIELD_NUMBER;
-        hash = (53 * hash) + getSymptomList().hashCode();
+      if (getShoulderSymptomsCount() > 0) {
+        hash = (37 * hash) + SHOULDERSYMPTOMS_FIELD_NUMBER;
+        hash = (53 * hash) + getShoulderSymptomsList().hashCode();
       }
-      if (getTongueDiagnosisCount() > 0) {
-        hash = (37 * hash) + TONGUEDIAGNOSIS_FIELD_NUMBER;
-        hash = (53 * hash) + getTongueDiagnosisList().hashCode();
+      if (getTongueImageCount() > 0) {
+        hash = (37 * hash) + TONGUEIMAGE_FIELD_NUMBER;
+        hash = (53 * hash) + getTongueImageList().hashCode();
       }
-      if (hasExistTraumaHistory()) {
-        hash = (37 * hash) + EXISTTRAUMAHISTORY_FIELD_NUMBER;
-        hash = (53 * hash) + getExistTraumaHistory();
+      if (hasTrauma()) {
+        hash = (37 * hash) + TRAUMA_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getTrauma());
       }
-      if (hasTraumaHistory()) {
-        hash = (37 * hash) + TRAUMAHISTORY_FIELD_NUMBER;
-        hash = (53 * hash) + getTraumaHistory().hashCode();
+      if (hasTraumaDescribe()) {
+        hash = (37 * hash) + TRAUMADESCRIBE_FIELD_NUMBER;
+        hash = (53 * hash) + getTraumaDescribe().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -1913,26 +1914,26 @@ public final class AskWatchTouch {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        bodySymptom_ =
+        medicalHistory_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        degree_ =
+        painLevel_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        duration_ =
+        painDuration_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        limitation_ =
+        limited_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        nature_ =
+        painNature_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        painSite_ =
+        painfulArea_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        pulseTaking_ =
+        pulseCondition_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        symptom_ =
+        shoulderSymptoms_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        tongueDiagnosis_ =
+        tongueImage_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        existTraumaHistory_ = 0;
-        traumaHistory_ = "";
+        trauma_ = false;
+        traumaDescribe_ = "";
         return this;
       }
 
@@ -1967,48 +1968,48 @@ public final class AskWatchTouch {
       private void buildPartial0(perseus.AskWatchTouch.QueryInquiryAnswerResponse result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          bodySymptom_.makeImmutable();
-          result.bodySymptom_ = bodySymptom_;
+          medicalHistory_.makeImmutable();
+          result.medicalHistory_ = medicalHistory_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          degree_.makeImmutable();
-          result.degree_ = degree_;
+          painLevel_.makeImmutable();
+          result.painLevel_ = painLevel_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          duration_.makeImmutable();
-          result.duration_ = duration_;
+          painDuration_.makeImmutable();
+          result.painDuration_ = painDuration_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          limitation_.makeImmutable();
-          result.limitation_ = limitation_;
+          limited_.makeImmutable();
+          result.limited_ = limited_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          nature_.makeImmutable();
-          result.nature_ = nature_;
+          painNature_.makeImmutable();
+          result.painNature_ = painNature_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          painSite_.makeImmutable();
-          result.painSite_ = painSite_;
+          painfulArea_.makeImmutable();
+          result.painfulArea_ = painfulArea_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          pulseTaking_.makeImmutable();
-          result.pulseTaking_ = pulseTaking_;
+          pulseCondition_.makeImmutable();
+          result.pulseCondition_ = pulseCondition_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          symptom_.makeImmutable();
-          result.symptom_ = symptom_;
+          shoulderSymptoms_.makeImmutable();
+          result.shoulderSymptoms_ = shoulderSymptoms_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          tongueDiagnosis_.makeImmutable();
-          result.tongueDiagnosis_ = tongueDiagnosis_;
+          tongueImage_.makeImmutable();
+          result.tongueImage_ = tongueImage_;
         }
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.existTraumaHistory_ = existTraumaHistory_;
+          result.trauma_ = trauma_;
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.traumaHistory_ = traumaHistory_;
+          result.traumaDescribe_ = traumaDescribe_;
           to_bitField0_ |= 0x00000002;
         }
         result.bitField0_ |= to_bitField0_;
@@ -2058,101 +2059,101 @@ public final class AskWatchTouch {
 
       public Builder mergeFrom(perseus.AskWatchTouch.QueryInquiryAnswerResponse other) {
         if (other == perseus.AskWatchTouch.QueryInquiryAnswerResponse.getDefaultInstance()) return this;
-        if (!other.bodySymptom_.isEmpty()) {
-          if (bodySymptom_.isEmpty()) {
-            bodySymptom_ = other.bodySymptom_;
+        if (!other.medicalHistory_.isEmpty()) {
+          if (medicalHistory_.isEmpty()) {
+            medicalHistory_ = other.medicalHistory_;
             bitField0_ |= 0x00000001;
           } else {
-            ensureBodySymptomIsMutable();
-            bodySymptom_.addAll(other.bodySymptom_);
+            ensureMedicalHistoryIsMutable();
+            medicalHistory_.addAll(other.medicalHistory_);
           }
           onChanged();
         }
-        if (!other.degree_.isEmpty()) {
-          if (degree_.isEmpty()) {
-            degree_ = other.degree_;
+        if (!other.painLevel_.isEmpty()) {
+          if (painLevel_.isEmpty()) {
+            painLevel_ = other.painLevel_;
             bitField0_ |= 0x00000002;
           } else {
-            ensureDegreeIsMutable();
-            degree_.addAll(other.degree_);
+            ensurePainLevelIsMutable();
+            painLevel_.addAll(other.painLevel_);
           }
           onChanged();
         }
-        if (!other.duration_.isEmpty()) {
-          if (duration_.isEmpty()) {
-            duration_ = other.duration_;
+        if (!other.painDuration_.isEmpty()) {
+          if (painDuration_.isEmpty()) {
+            painDuration_ = other.painDuration_;
             bitField0_ |= 0x00000004;
           } else {
-            ensureDurationIsMutable();
-            duration_.addAll(other.duration_);
+            ensurePainDurationIsMutable();
+            painDuration_.addAll(other.painDuration_);
           }
           onChanged();
         }
-        if (!other.limitation_.isEmpty()) {
-          if (limitation_.isEmpty()) {
-            limitation_ = other.limitation_;
+        if (!other.limited_.isEmpty()) {
+          if (limited_.isEmpty()) {
+            limited_ = other.limited_;
             bitField0_ |= 0x00000008;
           } else {
-            ensureLimitationIsMutable();
-            limitation_.addAll(other.limitation_);
+            ensureLimitedIsMutable();
+            limited_.addAll(other.limited_);
           }
           onChanged();
         }
-        if (!other.nature_.isEmpty()) {
-          if (nature_.isEmpty()) {
-            nature_ = other.nature_;
+        if (!other.painNature_.isEmpty()) {
+          if (painNature_.isEmpty()) {
+            painNature_ = other.painNature_;
             bitField0_ |= 0x00000010;
           } else {
-            ensureNatureIsMutable();
-            nature_.addAll(other.nature_);
+            ensurePainNatureIsMutable();
+            painNature_.addAll(other.painNature_);
           }
           onChanged();
         }
-        if (!other.painSite_.isEmpty()) {
-          if (painSite_.isEmpty()) {
-            painSite_ = other.painSite_;
+        if (!other.painfulArea_.isEmpty()) {
+          if (painfulArea_.isEmpty()) {
+            painfulArea_ = other.painfulArea_;
             bitField0_ |= 0x00000020;
           } else {
-            ensurePainSiteIsMutable();
-            painSite_.addAll(other.painSite_);
+            ensurePainfulAreaIsMutable();
+            painfulArea_.addAll(other.painfulArea_);
           }
           onChanged();
         }
-        if (!other.pulseTaking_.isEmpty()) {
-          if (pulseTaking_.isEmpty()) {
-            pulseTaking_ = other.pulseTaking_;
+        if (!other.pulseCondition_.isEmpty()) {
+          if (pulseCondition_.isEmpty()) {
+            pulseCondition_ = other.pulseCondition_;
             bitField0_ |= 0x00000040;
           } else {
-            ensurePulseTakingIsMutable();
-            pulseTaking_.addAll(other.pulseTaking_);
+            ensurePulseConditionIsMutable();
+            pulseCondition_.addAll(other.pulseCondition_);
           }
           onChanged();
         }
-        if (!other.symptom_.isEmpty()) {
-          if (symptom_.isEmpty()) {
-            symptom_ = other.symptom_;
+        if (!other.shoulderSymptoms_.isEmpty()) {
+          if (shoulderSymptoms_.isEmpty()) {
+            shoulderSymptoms_ = other.shoulderSymptoms_;
             bitField0_ |= 0x00000080;
           } else {
-            ensureSymptomIsMutable();
-            symptom_.addAll(other.symptom_);
+            ensureShoulderSymptomsIsMutable();
+            shoulderSymptoms_.addAll(other.shoulderSymptoms_);
           }
           onChanged();
         }
-        if (!other.tongueDiagnosis_.isEmpty()) {
-          if (tongueDiagnosis_.isEmpty()) {
-            tongueDiagnosis_ = other.tongueDiagnosis_;
+        if (!other.tongueImage_.isEmpty()) {
+          if (tongueImage_.isEmpty()) {
+            tongueImage_ = other.tongueImage_;
             bitField0_ |= 0x00000100;
           } else {
-            ensureTongueDiagnosisIsMutable();
-            tongueDiagnosis_.addAll(other.tongueDiagnosis_);
+            ensureTongueImageIsMutable();
+            tongueImage_.addAll(other.tongueImage_);
           }
           onChanged();
         }
-        if (other.hasExistTraumaHistory()) {
-          setExistTraumaHistory(other.getExistTraumaHistory());
+        if (other.hasTrauma()) {
+          setTrauma(other.getTrauma());
         }
-        if (other.hasTraumaHistory()) {
-          traumaHistory_ = other.traumaHistory_;
+        if (other.hasTraumaDescribe()) {
+          traumaDescribe_ = other.traumaDescribe_;
           bitField0_ |= 0x00000400;
           onChanged();
         }
@@ -2184,65 +2185,65 @@ public final class AskWatchTouch {
                 break;
               case 10: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensureBodySymptomIsMutable();
-                bodySymptom_.add(s);
+                ensureMedicalHistoryIsMutable();
+                medicalHistory_.add(s);
                 break;
               } // case 10
               case 18: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensureDegreeIsMutable();
-                degree_.add(s);
+                ensurePainLevelIsMutable();
+                painLevel_.add(s);
                 break;
               } // case 18
               case 26: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensureDurationIsMutable();
-                duration_.add(s);
+                ensurePainDurationIsMutable();
+                painDuration_.add(s);
                 break;
               } // case 26
               case 34: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensureLimitationIsMutable();
-                limitation_.add(s);
+                ensureLimitedIsMutable();
+                limited_.add(s);
                 break;
               } // case 34
               case 42: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensureNatureIsMutable();
-                nature_.add(s);
+                ensurePainNatureIsMutable();
+                painNature_.add(s);
                 break;
               } // case 42
               case 50: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensurePainSiteIsMutable();
-                painSite_.add(s);
+                ensurePainfulAreaIsMutable();
+                painfulArea_.add(s);
                 break;
               } // case 50
               case 58: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensurePulseTakingIsMutable();
-                pulseTaking_.add(s);
+                ensurePulseConditionIsMutable();
+                pulseCondition_.add(s);
                 break;
               } // case 58
               case 66: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensureSymptomIsMutable();
-                symptom_.add(s);
+                ensureShoulderSymptomsIsMutable();
+                shoulderSymptoms_.add(s);
                 break;
               } // case 66
               case 74: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensureTongueDiagnosisIsMutable();
-                tongueDiagnosis_.add(s);
+                ensureTongueImageIsMutable();
+                tongueImage_.add(s);
                 break;
               } // case 74
               case 80: {
-                existTraumaHistory_ = input.readInt32();
+                trauma_ = input.readBool();
                 bitField0_ |= 0x00000200;
                 break;
               } // case 80
               case 90: {
-                traumaHistory_ = input.readStringRequireUtf8();
+                traumaDescribe_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000400;
                 break;
               } // case 90
@@ -2263,11 +2264,11 @@ public final class AskWatchTouch {
       }
       private int bitField0_;
 
-      private com.google.protobuf.LazyStringArrayList bodySymptom_ =
+      private com.google.protobuf.LazyStringArrayList medicalHistory_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureBodySymptomIsMutable() {
-        if (!bodySymptom_.isModifiable()) {
-          bodySymptom_ = new com.google.protobuf.LazyStringArrayList(bodySymptom_);
+      private void ensureMedicalHistoryIsMutable() {
+        if (!medicalHistory_.isModifiable()) {
+          medicalHistory_ = new com.google.protobuf.LazyStringArrayList(medicalHistory_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -2276,65 +2277,65 @@ public final class AskWatchTouch {
        * 存在其余症状
        * </pre>
        *
-       * <code>repeated string bodySymptom = 1;</code>
-       * @return A list containing the bodySymptom.
+       * <code>repeated string medicalHistory = 1;</code>
+       * @return A list containing the medicalHistory.
        */
       public com.google.protobuf.ProtocolStringList
-          getBodySymptomList() {
-        bodySymptom_.makeImmutable();
-        return bodySymptom_;
+          getMedicalHistoryList() {
+        medicalHistory_.makeImmutable();
+        return medicalHistory_;
       }
       /**
        * <pre>
        * 存在其余症状
        * </pre>
        *
-       * <code>repeated string bodySymptom = 1;</code>
-       * @return The count of bodySymptom.
+       * <code>repeated string medicalHistory = 1;</code>
+       * @return The count of medicalHistory.
        */
-      public int getBodySymptomCount() {
-        return bodySymptom_.size();
+      public int getMedicalHistoryCount() {
+        return medicalHistory_.size();
       }
       /**
        * <pre>
        * 存在其余症状
        * </pre>
        *
-       * <code>repeated string bodySymptom = 1;</code>
+       * <code>repeated string medicalHistory = 1;</code>
        * @param index The index of the element to return.
-       * @return The bodySymptom at the given index.
+       * @return The medicalHistory at the given index.
        */
-      public java.lang.String getBodySymptom(int index) {
-        return bodySymptom_.get(index);
+      public java.lang.String getMedicalHistory(int index) {
+        return medicalHistory_.get(index);
       }
       /**
        * <pre>
        * 存在其余症状
        * </pre>
        *
-       * <code>repeated string bodySymptom = 1;</code>
+       * <code>repeated string medicalHistory = 1;</code>
        * @param index The index of the value to return.
-       * @return The bytes of the bodySymptom at the given index.
+       * @return The bytes of the medicalHistory at the given index.
        */
       public com.google.protobuf.ByteString
-          getBodySymptomBytes(int index) {
-        return bodySymptom_.getByteString(index);
+          getMedicalHistoryBytes(int index) {
+        return medicalHistory_.getByteString(index);
       }
       /**
        * <pre>
        * 存在其余症状
        * </pre>
        *
-       * <code>repeated string bodySymptom = 1;</code>
+       * <code>repeated string medicalHistory = 1;</code>
        * @param index The index to set the value at.
-       * @param value The bodySymptom to set.
+       * @param value The medicalHistory to set.
        * @return This builder for chaining.
        */
-      public Builder setBodySymptom(
+      public Builder setMedicalHistory(
           int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureBodySymptomIsMutable();
-        bodySymptom_.set(index, value);
+        ensureMedicalHistoryIsMutable();
+        medicalHistory_.set(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -2344,15 +2345,15 @@ public final class AskWatchTouch {
        * 存在其余症状
        * </pre>
        *
-       * <code>repeated string bodySymptom = 1;</code>
-       * @param value The bodySymptom to add.
+       * <code>repeated string medicalHistory = 1;</code>
+       * @param value The medicalHistory to add.
        * @return This builder for chaining.
        */
-      public Builder addBodySymptom(
+      public Builder addMedicalHistory(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureBodySymptomIsMutable();
-        bodySymptom_.add(value);
+        ensureMedicalHistoryIsMutable();
+        medicalHistory_.add(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -2362,15 +2363,15 @@ public final class AskWatchTouch {
        * 存在其余症状
        * </pre>
        *
-       * <code>repeated string bodySymptom = 1;</code>
-       * @param values The bodySymptom to add.
+       * <code>repeated string medicalHistory = 1;</code>
+       * @param values The medicalHistory to add.
        * @return This builder for chaining.
        */
-      public Builder addAllBodySymptom(
+      public Builder addAllMedicalHistory(
           java.lang.Iterable<java.lang.String> values) {
-        ensureBodySymptomIsMutable();
+        ensureMedicalHistoryIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, bodySymptom_);
+            values, medicalHistory_);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -2380,11 +2381,11 @@ public final class AskWatchTouch {
        * 存在其余症状
        * </pre>
        *
-       * <code>repeated string bodySymptom = 1;</code>
+       * <code>repeated string medicalHistory = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBodySymptom() {
-        bodySymptom_ =
+      public Builder clearMedicalHistory() {
+        medicalHistory_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000001);;
         onChanged();
@@ -2395,26 +2396,26 @@ public final class AskWatchTouch {
        * 存在其余症状
        * </pre>
        *
-       * <code>repeated string bodySymptom = 1;</code>
-       * @param value The bytes of the bodySymptom to add.
+       * <code>repeated string medicalHistory = 1;</code>
+       * @param value The bytes of the medicalHistory to add.
        * @return This builder for chaining.
        */
-      public Builder addBodySymptomBytes(
+      public Builder addMedicalHistoryBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensureBodySymptomIsMutable();
-        bodySymptom_.add(value);
+        ensureMedicalHistoryIsMutable();
+        medicalHistory_.add(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList degree_ =
+      private com.google.protobuf.LazyStringArrayList painLevel_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureDegreeIsMutable() {
-        if (!degree_.isModifiable()) {
-          degree_ = new com.google.protobuf.LazyStringArrayList(degree_);
+      private void ensurePainLevelIsMutable() {
+        if (!painLevel_.isModifiable()) {
+          painLevel_ = new com.google.protobuf.LazyStringArrayList(painLevel_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -2423,65 +2424,65 @@ public final class AskWatchTouch {
        * 疼痛程度
        * </pre>
        *
-       * <code>repeated string degree = 2;</code>
-       * @return A list containing the degree.
+       * <code>repeated string painLevel = 2;</code>
+       * @return A list containing the painLevel.
        */
       public com.google.protobuf.ProtocolStringList
-          getDegreeList() {
-        degree_.makeImmutable();
-        return degree_;
+          getPainLevelList() {
+        painLevel_.makeImmutable();
+        return painLevel_;
       }
       /**
        * <pre>
        * 疼痛程度
        * </pre>
        *
-       * <code>repeated string degree = 2;</code>
-       * @return The count of degree.
+       * <code>repeated string painLevel = 2;</code>
+       * @return The count of painLevel.
        */
-      public int getDegreeCount() {
-        return degree_.size();
+      public int getPainLevelCount() {
+        return painLevel_.size();
       }
       /**
        * <pre>
        * 疼痛程度
        * </pre>
        *
-       * <code>repeated string degree = 2;</code>
+       * <code>repeated string painLevel = 2;</code>
        * @param index The index of the element to return.
-       * @return The degree at the given index.
+       * @return The painLevel at the given index.
        */
-      public java.lang.String getDegree(int index) {
-        return degree_.get(index);
+      public java.lang.String getPainLevel(int index) {
+        return painLevel_.get(index);
       }
       /**
        * <pre>
        * 疼痛程度
        * </pre>
        *
-       * <code>repeated string degree = 2;</code>
+       * <code>repeated string painLevel = 2;</code>
        * @param index The index of the value to return.
-       * @return The bytes of the degree at the given index.
+       * @return The bytes of the painLevel at the given index.
        */
       public com.google.protobuf.ByteString
-          getDegreeBytes(int index) {
-        return degree_.getByteString(index);
+          getPainLevelBytes(int index) {
+        return painLevel_.getByteString(index);
       }
       /**
        * <pre>
        * 疼痛程度
        * </pre>
        *
-       * <code>repeated string degree = 2;</code>
+       * <code>repeated string painLevel = 2;</code>
        * @param index The index to set the value at.
-       * @param value The degree to set.
+       * @param value The painLevel to set.
        * @return This builder for chaining.
        */
-      public Builder setDegree(
+      public Builder setPainLevel(
           int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureDegreeIsMutable();
-        degree_.set(index, value);
+        ensurePainLevelIsMutable();
+        painLevel_.set(index, value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -2491,15 +2492,15 @@ public final class AskWatchTouch {
        * 疼痛程度
        * </pre>
        *
-       * <code>repeated string degree = 2;</code>
-       * @param value The degree to add.
+       * <code>repeated string painLevel = 2;</code>
+       * @param value The painLevel to add.
        * @return This builder for chaining.
        */
-      public Builder addDegree(
+      public Builder addPainLevel(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureDegreeIsMutable();
-        degree_.add(value);
+        ensurePainLevelIsMutable();
+        painLevel_.add(value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -2509,15 +2510,15 @@ public final class AskWatchTouch {
        * 疼痛程度
        * </pre>
        *
-       * <code>repeated string degree = 2;</code>
-       * @param values The degree to add.
+       * <code>repeated string painLevel = 2;</code>
+       * @param values The painLevel to add.
        * @return This builder for chaining.
        */
-      public Builder addAllDegree(
+      public Builder addAllPainLevel(
           java.lang.Iterable<java.lang.String> values) {
-        ensureDegreeIsMutable();
+        ensurePainLevelIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, degree_);
+            values, painLevel_);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -2527,11 +2528,11 @@ public final class AskWatchTouch {
        * 疼痛程度
        * </pre>
        *
-       * <code>repeated string degree = 2;</code>
+       * <code>repeated string painLevel = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDegree() {
-        degree_ =
+      public Builder clearPainLevel() {
+        painLevel_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000002);;
         onChanged();
@@ -2542,26 +2543,26 @@ public final class AskWatchTouch {
        * 疼痛程度
        * </pre>
        *
-       * <code>repeated string degree = 2;</code>
-       * @param value The bytes of the degree to add.
+       * <code>repeated string painLevel = 2;</code>
+       * @param value The bytes of the painLevel to add.
        * @return This builder for chaining.
        */
-      public Builder addDegreeBytes(
+      public Builder addPainLevelBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensureDegreeIsMutable();
-        degree_.add(value);
+        ensurePainLevelIsMutable();
+        painLevel_.add(value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList duration_ =
+      private com.google.protobuf.LazyStringArrayList painDuration_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureDurationIsMutable() {
-        if (!duration_.isModifiable()) {
-          duration_ = new com.google.protobuf.LazyStringArrayList(duration_);
+      private void ensurePainDurationIsMutable() {
+        if (!painDuration_.isModifiable()) {
+          painDuration_ = new com.google.protobuf.LazyStringArrayList(painDuration_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -2570,65 +2571,65 @@ public final class AskWatchTouch {
        * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string duration = 3;</code>
-       * @return A list containing the duration.
+       * <code>repeated string painDuration = 3;</code>
+       * @return A list containing the painDuration.
        */
       public com.google.protobuf.ProtocolStringList
-          getDurationList() {
-        duration_.makeImmutable();
-        return duration_;
+          getPainDurationList() {
+        painDuration_.makeImmutable();
+        return painDuration_;
       }
       /**
        * <pre>
        * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string duration = 3;</code>
-       * @return The count of duration.
+       * <code>repeated string painDuration = 3;</code>
+       * @return The count of painDuration.
        */
-      public int getDurationCount() {
-        return duration_.size();
+      public int getPainDurationCount() {
+        return painDuration_.size();
       }
       /**
        * <pre>
        * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string duration = 3;</code>
+       * <code>repeated string painDuration = 3;</code>
        * @param index The index of the element to return.
-       * @return The duration at the given index.
+       * @return The painDuration at the given index.
        */
-      public java.lang.String getDuration(int index) {
-        return duration_.get(index);
+      public java.lang.String getPainDuration(int index) {
+        return painDuration_.get(index);
       }
       /**
        * <pre>
        * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string duration = 3;</code>
+       * <code>repeated string painDuration = 3;</code>
        * @param index The index of the value to return.
-       * @return The bytes of the duration at the given index.
+       * @return The bytes of the painDuration at the given index.
        */
       public com.google.protobuf.ByteString
-          getDurationBytes(int index) {
-        return duration_.getByteString(index);
+          getPainDurationBytes(int index) {
+        return painDuration_.getByteString(index);
       }
       /**
        * <pre>
        * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string duration = 3;</code>
+       * <code>repeated string painDuration = 3;</code>
        * @param index The index to set the value at.
-       * @param value The duration to set.
+       * @param value The painDuration to set.
        * @return This builder for chaining.
        */
-      public Builder setDuration(
+      public Builder setPainDuration(
           int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureDurationIsMutable();
-        duration_.set(index, value);
+        ensurePainDurationIsMutable();
+        painDuration_.set(index, value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -2638,15 +2639,15 @@ public final class AskWatchTouch {
        * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string duration = 3;</code>
-       * @param value The duration to add.
+       * <code>repeated string painDuration = 3;</code>
+       * @param value The painDuration to add.
        * @return This builder for chaining.
        */
-      public Builder addDuration(
+      public Builder addPainDuration(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureDurationIsMutable();
-        duration_.add(value);
+        ensurePainDurationIsMutable();
+        painDuration_.add(value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -2656,15 +2657,15 @@ public final class AskWatchTouch {
        * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string duration = 3;</code>
-       * @param values The duration to add.
+       * <code>repeated string painDuration = 3;</code>
+       * @param values The painDuration to add.
        * @return This builder for chaining.
        */
-      public Builder addAllDuration(
+      public Builder addAllPainDuration(
           java.lang.Iterable<java.lang.String> values) {
-        ensureDurationIsMutable();
+        ensurePainDurationIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, duration_);
+            values, painDuration_);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -2674,11 +2675,11 @@ public final class AskWatchTouch {
        * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string duration = 3;</code>
+       * <code>repeated string painDuration = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDuration() {
-        duration_ =
+      public Builder clearPainDuration() {
+        painDuration_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000004);;
         onChanged();
@@ -2689,26 +2690,26 @@ public final class AskWatchTouch {
        * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string duration = 3;</code>
-       * @param value The bytes of the duration to add.
+       * <code>repeated string painDuration = 3;</code>
+       * @param value The bytes of the painDuration to add.
        * @return This builder for chaining.
        */
-      public Builder addDurationBytes(
+      public Builder addPainDurationBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensureDurationIsMutable();
-        duration_.add(value);
+        ensurePainDurationIsMutable();
+        painDuration_.add(value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList limitation_ =
+      private com.google.protobuf.LazyStringArrayList limited_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureLimitationIsMutable() {
-        if (!limitation_.isModifiable()) {
-          limitation_ = new com.google.protobuf.LazyStringArrayList(limitation_);
+      private void ensureLimitedIsMutable() {
+        if (!limited_.isModifiable()) {
+          limited_ = new com.google.protobuf.LazyStringArrayList(limited_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -2717,65 +2718,65 @@ public final class AskWatchTouch {
        * 肩部活动是否有受限
        * </pre>
        *
-       * <code>repeated string limitation = 4;</code>
-       * @return A list containing the limitation.
+       * <code>repeated string limited = 4;</code>
+       * @return A list containing the limited.
        */
       public com.google.protobuf.ProtocolStringList
-          getLimitationList() {
-        limitation_.makeImmutable();
-        return limitation_;
+          getLimitedList() {
+        limited_.makeImmutable();
+        return limited_;
       }
       /**
        * <pre>
        * 肩部活动是否有受限
        * </pre>
        *
-       * <code>repeated string limitation = 4;</code>
-       * @return The count of limitation.
+       * <code>repeated string limited = 4;</code>
+       * @return The count of limited.
        */
-      public int getLimitationCount() {
-        return limitation_.size();
+      public int getLimitedCount() {
+        return limited_.size();
       }
       /**
        * <pre>
        * 肩部活动是否有受限
        * </pre>
        *
-       * <code>repeated string limitation = 4;</code>
+       * <code>repeated string limited = 4;</code>
        * @param index The index of the element to return.
-       * @return The limitation at the given index.
+       * @return The limited at the given index.
        */
-      public java.lang.String getLimitation(int index) {
-        return limitation_.get(index);
+      public java.lang.String getLimited(int index) {
+        return limited_.get(index);
       }
       /**
        * <pre>
        * 肩部活动是否有受限
        * </pre>
        *
-       * <code>repeated string limitation = 4;</code>
+       * <code>repeated string limited = 4;</code>
        * @param index The index of the value to return.
-       * @return The bytes of the limitation at the given index.
+       * @return The bytes of the limited at the given index.
        */
       public com.google.protobuf.ByteString
-          getLimitationBytes(int index) {
-        return limitation_.getByteString(index);
+          getLimitedBytes(int index) {
+        return limited_.getByteString(index);
       }
       /**
        * <pre>
        * 肩部活动是否有受限
        * </pre>
        *
-       * <code>repeated string limitation = 4;</code>
+       * <code>repeated string limited = 4;</code>
        * @param index The index to set the value at.
-       * @param value The limitation to set.
+       * @param value The limited to set.
        * @return This builder for chaining.
        */
-      public Builder setLimitation(
+      public Builder setLimited(
           int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureLimitationIsMutable();
-        limitation_.set(index, value);
+        ensureLimitedIsMutable();
+        limited_.set(index, value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -2785,15 +2786,15 @@ public final class AskWatchTouch {
        * 肩部活动是否有受限
        * </pre>
        *
-       * <code>repeated string limitation = 4;</code>
-       * @param value The limitation to add.
+       * <code>repeated string limited = 4;</code>
+       * @param value The limited to add.
        * @return This builder for chaining.
        */
-      public Builder addLimitation(
+      public Builder addLimited(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureLimitationIsMutable();
-        limitation_.add(value);
+        ensureLimitedIsMutable();
+        limited_.add(value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -2803,15 +2804,15 @@ public final class AskWatchTouch {
        * 肩部活动是否有受限
        * </pre>
        *
-       * <code>repeated string limitation = 4;</code>
-       * @param values The limitation to add.
+       * <code>repeated string limited = 4;</code>
+       * @param values The limited to add.
        * @return This builder for chaining.
        */
-      public Builder addAllLimitation(
+      public Builder addAllLimited(
           java.lang.Iterable<java.lang.String> values) {
-        ensureLimitationIsMutable();
+        ensureLimitedIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, limitation_);
+            values, limited_);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -2821,11 +2822,11 @@ public final class AskWatchTouch {
        * 肩部活动是否有受限
        * </pre>
        *
-       * <code>repeated string limitation = 4;</code>
+       * <code>repeated string limited = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLimitation() {
-        limitation_ =
+      public Builder clearLimited() {
+        limited_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000008);;
         onChanged();
@@ -2836,26 +2837,26 @@ public final class AskWatchTouch {
        * 肩部活动是否有受限
        * </pre>
        *
-       * <code>repeated string limitation = 4;</code>
-       * @param value The bytes of the limitation to add.
+       * <code>repeated string limited = 4;</code>
+       * @param value The bytes of the limited to add.
        * @return This builder for chaining.
        */
-      public Builder addLimitationBytes(
+      public Builder addLimitedBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensureLimitationIsMutable();
-        limitation_.add(value);
+        ensureLimitedIsMutable();
+        limited_.add(value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList nature_ =
+      private com.google.protobuf.LazyStringArrayList painNature_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureNatureIsMutable() {
-        if (!nature_.isModifiable()) {
-          nature_ = new com.google.protobuf.LazyStringArrayList(nature_);
+      private void ensurePainNatureIsMutable() {
+        if (!painNature_.isModifiable()) {
+          painNature_ = new com.google.protobuf.LazyStringArrayList(painNature_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -2864,65 +2865,65 @@ public final class AskWatchTouch {
        * 疼痛性质
        * </pre>
        *
-       * <code>repeated string nature = 5;</code>
-       * @return A list containing the nature.
+       * <code>repeated string painNature = 5;</code>
+       * @return A list containing the painNature.
        */
       public com.google.protobuf.ProtocolStringList
-          getNatureList() {
-        nature_.makeImmutable();
-        return nature_;
+          getPainNatureList() {
+        painNature_.makeImmutable();
+        return painNature_;
       }
       /**
        * <pre>
        * 疼痛性质
        * </pre>
        *
-       * <code>repeated string nature = 5;</code>
-       * @return The count of nature.
+       * <code>repeated string painNature = 5;</code>
+       * @return The count of painNature.
        */
-      public int getNatureCount() {
-        return nature_.size();
+      public int getPainNatureCount() {
+        return painNature_.size();
       }
       /**
        * <pre>
        * 疼痛性质
        * </pre>
        *
-       * <code>repeated string nature = 5;</code>
+       * <code>repeated string painNature = 5;</code>
        * @param index The index of the element to return.
-       * @return The nature at the given index.
+       * @return The painNature at the given index.
        */
-      public java.lang.String getNature(int index) {
-        return nature_.get(index);
+      public java.lang.String getPainNature(int index) {
+        return painNature_.get(index);
       }
       /**
        * <pre>
        * 疼痛性质
        * </pre>
        *
-       * <code>repeated string nature = 5;</code>
+       * <code>repeated string painNature = 5;</code>
        * @param index The index of the value to return.
-       * @return The bytes of the nature at the given index.
+       * @return The bytes of the painNature at the given index.
        */
       public com.google.protobuf.ByteString
-          getNatureBytes(int index) {
-        return nature_.getByteString(index);
+          getPainNatureBytes(int index) {
+        return painNature_.getByteString(index);
       }
       /**
        * <pre>
        * 疼痛性质
        * </pre>
        *
-       * <code>repeated string nature = 5;</code>
+       * <code>repeated string painNature = 5;</code>
        * @param index The index to set the value at.
-       * @param value The nature to set.
+       * @param value The painNature to set.
        * @return This builder for chaining.
        */
-      public Builder setNature(
+      public Builder setPainNature(
           int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureNatureIsMutable();
-        nature_.set(index, value);
+        ensurePainNatureIsMutable();
+        painNature_.set(index, value);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
@@ -2932,15 +2933,15 @@ public final class AskWatchTouch {
        * 疼痛性质
        * </pre>
        *
-       * <code>repeated string nature = 5;</code>
-       * @param value The nature to add.
+       * <code>repeated string painNature = 5;</code>
+       * @param value The painNature to add.
        * @return This builder for chaining.
        */
-      public Builder addNature(
+      public Builder addPainNature(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureNatureIsMutable();
-        nature_.add(value);
+        ensurePainNatureIsMutable();
+        painNature_.add(value);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
@@ -2950,15 +2951,15 @@ public final class AskWatchTouch {
        * 疼痛性质
        * </pre>
        *
-       * <code>repeated string nature = 5;</code>
-       * @param values The nature to add.
+       * <code>repeated string painNature = 5;</code>
+       * @param values The painNature to add.
        * @return This builder for chaining.
        */
-      public Builder addAllNature(
+      public Builder addAllPainNature(
           java.lang.Iterable<java.lang.String> values) {
-        ensureNatureIsMutable();
+        ensurePainNatureIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, nature_);
+            values, painNature_);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
@@ -2968,11 +2969,11 @@ public final class AskWatchTouch {
        * 疼痛性质
        * </pre>
        *
-       * <code>repeated string nature = 5;</code>
+       * <code>repeated string painNature = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearNature() {
-        nature_ =
+      public Builder clearPainNature() {
+        painNature_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000010);;
         onChanged();
@@ -2983,26 +2984,26 @@ public final class AskWatchTouch {
        * 疼痛性质
        * </pre>
        *
-       * <code>repeated string nature = 5;</code>
-       * @param value The bytes of the nature to add.
+       * <code>repeated string painNature = 5;</code>
+       * @param value The bytes of the painNature to add.
        * @return This builder for chaining.
        */
-      public Builder addNatureBytes(
+      public Builder addPainNatureBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensureNatureIsMutable();
-        nature_.add(value);
+        ensurePainNatureIsMutable();
+        painNature_.add(value);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList painSite_ =
+      private com.google.protobuf.LazyStringArrayList painfulArea_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensurePainSiteIsMutable() {
-        if (!painSite_.isModifiable()) {
-          painSite_ = new com.google.protobuf.LazyStringArrayList(painSite_);
+      private void ensurePainfulAreaIsMutable() {
+        if (!painfulArea_.isModifiable()) {
+          painfulArea_ = new com.google.protobuf.LazyStringArrayList(painfulArea_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -3011,65 +3012,65 @@ public final class AskWatchTouch {
        * 疼痛部位
        * </pre>
        *
-       * <code>repeated string painSite = 6;</code>
-       * @return A list containing the painSite.
+       * <code>repeated string painfulArea = 6;</code>
+       * @return A list containing the painfulArea.
        */
       public com.google.protobuf.ProtocolStringList
-          getPainSiteList() {
-        painSite_.makeImmutable();
-        return painSite_;
+          getPainfulAreaList() {
+        painfulArea_.makeImmutable();
+        return painfulArea_;
       }
       /**
        * <pre>
        * 疼痛部位
        * </pre>
        *
-       * <code>repeated string painSite = 6;</code>
-       * @return The count of painSite.
+       * <code>repeated string painfulArea = 6;</code>
+       * @return The count of painfulArea.
        */
-      public int getPainSiteCount() {
-        return painSite_.size();
+      public int getPainfulAreaCount() {
+        return painfulArea_.size();
       }
       /**
        * <pre>
        * 疼痛部位
        * </pre>
        *
-       * <code>repeated string painSite = 6;</code>
+       * <code>repeated string painfulArea = 6;</code>
        * @param index The index of the element to return.
-       * @return The painSite at the given index.
+       * @return The painfulArea at the given index.
        */
-      public java.lang.String getPainSite(int index) {
-        return painSite_.get(index);
+      public java.lang.String getPainfulArea(int index) {
+        return painfulArea_.get(index);
       }
       /**
        * <pre>
        * 疼痛部位
        * </pre>
        *
-       * <code>repeated string painSite = 6;</code>
+       * <code>repeated string painfulArea = 6;</code>
        * @param index The index of the value to return.
-       * @return The bytes of the painSite at the given index.
+       * @return The bytes of the painfulArea at the given index.
        */
       public com.google.protobuf.ByteString
-          getPainSiteBytes(int index) {
-        return painSite_.getByteString(index);
+          getPainfulAreaBytes(int index) {
+        return painfulArea_.getByteString(index);
       }
       /**
        * <pre>
        * 疼痛部位
        * </pre>
        *
-       * <code>repeated string painSite = 6;</code>
+       * <code>repeated string painfulArea = 6;</code>
        * @param index The index to set the value at.
-       * @param value The painSite to set.
+       * @param value The painfulArea to set.
        * @return This builder for chaining.
        */
-      public Builder setPainSite(
+      public Builder setPainfulArea(
           int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensurePainSiteIsMutable();
-        painSite_.set(index, value);
+        ensurePainfulAreaIsMutable();
+        painfulArea_.set(index, value);
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
@@ -3079,15 +3080,15 @@ public final class AskWatchTouch {
        * 疼痛部位
        * </pre>
        *
-       * <code>repeated string painSite = 6;</code>
-       * @param value The painSite to add.
+       * <code>repeated string painfulArea = 6;</code>
+       * @param value The painfulArea to add.
        * @return This builder for chaining.
        */
-      public Builder addPainSite(
+      public Builder addPainfulArea(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensurePainSiteIsMutable();
-        painSite_.add(value);
+        ensurePainfulAreaIsMutable();
+        painfulArea_.add(value);
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
@@ -3097,15 +3098,15 @@ public final class AskWatchTouch {
        * 疼痛部位
        * </pre>
        *
-       * <code>repeated string painSite = 6;</code>
-       * @param values The painSite to add.
+       * <code>repeated string painfulArea = 6;</code>
+       * @param values The painfulArea to add.
        * @return This builder for chaining.
        */
-      public Builder addAllPainSite(
+      public Builder addAllPainfulArea(
           java.lang.Iterable<java.lang.String> values) {
-        ensurePainSiteIsMutable();
+        ensurePainfulAreaIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, painSite_);
+            values, painfulArea_);
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
@@ -3115,11 +3116,11 @@ public final class AskWatchTouch {
        * 疼痛部位
        * </pre>
        *
-       * <code>repeated string painSite = 6;</code>
+       * <code>repeated string painfulArea = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPainSite() {
-        painSite_ =
+      public Builder clearPainfulArea() {
+        painfulArea_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000020);;
         onChanged();
@@ -3130,26 +3131,26 @@ public final class AskWatchTouch {
        * 疼痛部位
        * </pre>
        *
-       * <code>repeated string painSite = 6;</code>
-       * @param value The bytes of the painSite to add.
+       * <code>repeated string painfulArea = 6;</code>
+       * @param value The bytes of the painfulArea to add.
        * @return This builder for chaining.
        */
-      public Builder addPainSiteBytes(
+      public Builder addPainfulAreaBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensurePainSiteIsMutable();
-        painSite_.add(value);
+        ensurePainfulAreaIsMutable();
+        painfulArea_.add(value);
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList pulseTaking_ =
+      private com.google.protobuf.LazyStringArrayList pulseCondition_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensurePulseTakingIsMutable() {
-        if (!pulseTaking_.isModifiable()) {
-          pulseTaking_ = new com.google.protobuf.LazyStringArrayList(pulseTaking_);
+      private void ensurePulseConditionIsMutable() {
+        if (!pulseCondition_.isModifiable()) {
+          pulseCondition_ = new com.google.protobuf.LazyStringArrayList(pulseCondition_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -3158,65 +3159,65 @@ public final class AskWatchTouch {
        * 脉诊
        * </pre>
        *
-       * <code>repeated string pulseTaking = 7;</code>
-       * @return A list containing the pulseTaking.
+       * <code>repeated string pulseCondition = 7;</code>
+       * @return A list containing the pulseCondition.
        */
       public com.google.protobuf.ProtocolStringList
-          getPulseTakingList() {
-        pulseTaking_.makeImmutable();
-        return pulseTaking_;
+          getPulseConditionList() {
+        pulseCondition_.makeImmutable();
+        return pulseCondition_;
       }
       /**
        * <pre>
        * 脉诊
        * </pre>
        *
-       * <code>repeated string pulseTaking = 7;</code>
-       * @return The count of pulseTaking.
+       * <code>repeated string pulseCondition = 7;</code>
+       * @return The count of pulseCondition.
        */
-      public int getPulseTakingCount() {
-        return pulseTaking_.size();
+      public int getPulseConditionCount() {
+        return pulseCondition_.size();
       }
       /**
        * <pre>
        * 脉诊
        * </pre>
        *
-       * <code>repeated string pulseTaking = 7;</code>
+       * <code>repeated string pulseCondition = 7;</code>
        * @param index The index of the element to return.
-       * @return The pulseTaking at the given index.
+       * @return The pulseCondition at the given index.
        */
-      public java.lang.String getPulseTaking(int index) {
-        return pulseTaking_.get(index);
+      public java.lang.String getPulseCondition(int index) {
+        return pulseCondition_.get(index);
       }
       /**
        * <pre>
        * 脉诊
        * </pre>
        *
-       * <code>repeated string pulseTaking = 7;</code>
+       * <code>repeated string pulseCondition = 7;</code>
        * @param index The index of the value to return.
-       * @return The bytes of the pulseTaking at the given index.
+       * @return The bytes of the pulseCondition at the given index.
        */
       public com.google.protobuf.ByteString
-          getPulseTakingBytes(int index) {
-        return pulseTaking_.getByteString(index);
+          getPulseConditionBytes(int index) {
+        return pulseCondition_.getByteString(index);
       }
       /**
        * <pre>
        * 脉诊
        * </pre>
        *
-       * <code>repeated string pulseTaking = 7;</code>
+       * <code>repeated string pulseCondition = 7;</code>
        * @param index The index to set the value at.
-       * @param value The pulseTaking to set.
+       * @param value The pulseCondition to set.
        * @return This builder for chaining.
        */
-      public Builder setPulseTaking(
+      public Builder setPulseCondition(
           int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensurePulseTakingIsMutable();
-        pulseTaking_.set(index, value);
+        ensurePulseConditionIsMutable();
+        pulseCondition_.set(index, value);
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
@@ -3226,15 +3227,15 @@ public final class AskWatchTouch {
        * 脉诊
        * </pre>
        *
-       * <code>repeated string pulseTaking = 7;</code>
-       * @param value The pulseTaking to add.
+       * <code>repeated string pulseCondition = 7;</code>
+       * @param value The pulseCondition to add.
        * @return This builder for chaining.
        */
-      public Builder addPulseTaking(
+      public Builder addPulseCondition(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensurePulseTakingIsMutable();
-        pulseTaking_.add(value);
+        ensurePulseConditionIsMutable();
+        pulseCondition_.add(value);
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
@@ -3244,15 +3245,15 @@ public final class AskWatchTouch {
        * 脉诊
        * </pre>
        *
-       * <code>repeated string pulseTaking = 7;</code>
-       * @param values The pulseTaking to add.
+       * <code>repeated string pulseCondition = 7;</code>
+       * @param values The pulseCondition to add.
        * @return This builder for chaining.
        */
-      public Builder addAllPulseTaking(
+      public Builder addAllPulseCondition(
           java.lang.Iterable<java.lang.String> values) {
-        ensurePulseTakingIsMutable();
+        ensurePulseConditionIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, pulseTaking_);
+            values, pulseCondition_);
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
@@ -3262,11 +3263,11 @@ public final class AskWatchTouch {
        * 脉诊
        * </pre>
        *
-       * <code>repeated string pulseTaking = 7;</code>
+       * <code>repeated string pulseCondition = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPulseTaking() {
-        pulseTaking_ =
+      public Builder clearPulseCondition() {
+        pulseCondition_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000040);;
         onChanged();
@@ -3277,26 +3278,26 @@ public final class AskWatchTouch {
        * 脉诊
        * </pre>
        *
-       * <code>repeated string pulseTaking = 7;</code>
-       * @param value The bytes of the pulseTaking to add.
+       * <code>repeated string pulseCondition = 7;</code>
+       * @param value The bytes of the pulseCondition to add.
        * @return This builder for chaining.
        */
-      public Builder addPulseTakingBytes(
+      public Builder addPulseConditionBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensurePulseTakingIsMutable();
-        pulseTaking_.add(value);
+        ensurePulseConditionIsMutable();
+        pulseCondition_.add(value);
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList symptom_ =
+      private com.google.protobuf.LazyStringArrayList shoulderSymptoms_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureSymptomIsMutable() {
-        if (!symptom_.isModifiable()) {
-          symptom_ = new com.google.protobuf.LazyStringArrayList(symptom_);
+      private void ensureShoulderSymptomsIsMutable() {
+        if (!shoulderSymptoms_.isModifiable()) {
+          shoulderSymptoms_ = new com.google.protobuf.LazyStringArrayList(shoulderSymptoms_);
         }
         bitField0_ |= 0x00000080;
       }
@@ -3305,65 +3306,65 @@ public final class AskWatchTouch {
        * 肩部存在症状
        * </pre>
        *
-       * <code>repeated string symptom = 8;</code>
-       * @return A list containing the symptom.
+       * <code>repeated string shoulderSymptoms = 8;</code>
+       * @return A list containing the shoulderSymptoms.
        */
       public com.google.protobuf.ProtocolStringList
-          getSymptomList() {
-        symptom_.makeImmutable();
-        return symptom_;
+          getShoulderSymptomsList() {
+        shoulderSymptoms_.makeImmutable();
+        return shoulderSymptoms_;
       }
       /**
        * <pre>
        * 肩部存在症状
        * </pre>
        *
-       * <code>repeated string symptom = 8;</code>
-       * @return The count of symptom.
+       * <code>repeated string shoulderSymptoms = 8;</code>
+       * @return The count of shoulderSymptoms.
        */
-      public int getSymptomCount() {
-        return symptom_.size();
+      public int getShoulderSymptomsCount() {
+        return shoulderSymptoms_.size();
       }
       /**
        * <pre>
        * 肩部存在症状
        * </pre>
        *
-       * <code>repeated string symptom = 8;</code>
+       * <code>repeated string shoulderSymptoms = 8;</code>
        * @param index The index of the element to return.
-       * @return The symptom at the given index.
+       * @return The shoulderSymptoms at the given index.
        */
-      public java.lang.String getSymptom(int index) {
-        return symptom_.get(index);
+      public java.lang.String getShoulderSymptoms(int index) {
+        return shoulderSymptoms_.get(index);
       }
       /**
        * <pre>
        * 肩部存在症状
        * </pre>
        *
-       * <code>repeated string symptom = 8;</code>
+       * <code>repeated string shoulderSymptoms = 8;</code>
        * @param index The index of the value to return.
-       * @return The bytes of the symptom at the given index.
+       * @return The bytes of the shoulderSymptoms at the given index.
        */
       public com.google.protobuf.ByteString
-          getSymptomBytes(int index) {
-        return symptom_.getByteString(index);
+          getShoulderSymptomsBytes(int index) {
+        return shoulderSymptoms_.getByteString(index);
       }
       /**
        * <pre>
        * 肩部存在症状
        * </pre>
        *
-       * <code>repeated string symptom = 8;</code>
+       * <code>repeated string shoulderSymptoms = 8;</code>
        * @param index The index to set the value at.
-       * @param value The symptom to set.
+       * @param value The shoulderSymptoms to set.
        * @return This builder for chaining.
        */
-      public Builder setSymptom(
+      public Builder setShoulderSymptoms(
           int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureSymptomIsMutable();
-        symptom_.set(index, value);
+        ensureShoulderSymptomsIsMutable();
+        shoulderSymptoms_.set(index, value);
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
@@ -3373,15 +3374,15 @@ public final class AskWatchTouch {
        * 肩部存在症状
        * </pre>
        *
-       * <code>repeated string symptom = 8;</code>
-       * @param value The symptom to add.
+       * <code>repeated string shoulderSymptoms = 8;</code>
+       * @param value The shoulderSymptoms to add.
        * @return This builder for chaining.
        */
-      public Builder addSymptom(
+      public Builder addShoulderSymptoms(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureSymptomIsMutable();
-        symptom_.add(value);
+        ensureShoulderSymptomsIsMutable();
+        shoulderSymptoms_.add(value);
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
@@ -3391,15 +3392,15 @@ public final class AskWatchTouch {
        * 肩部存在症状
        * </pre>
        *
-       * <code>repeated string symptom = 8;</code>
-       * @param values The symptom to add.
+       * <code>repeated string shoulderSymptoms = 8;</code>
+       * @param values The shoulderSymptoms to add.
        * @return This builder for chaining.
        */
-      public Builder addAllSymptom(
+      public Builder addAllShoulderSymptoms(
           java.lang.Iterable<java.lang.String> values) {
-        ensureSymptomIsMutable();
+        ensureShoulderSymptomsIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, symptom_);
+            values, shoulderSymptoms_);
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
@@ -3409,11 +3410,11 @@ public final class AskWatchTouch {
        * 肩部存在症状
        * </pre>
        *
-       * <code>repeated string symptom = 8;</code>
+       * <code>repeated string shoulderSymptoms = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearSymptom() {
-        symptom_ =
+      public Builder clearShoulderSymptoms() {
+        shoulderSymptoms_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000080);;
         onChanged();
@@ -3424,26 +3425,26 @@ public final class AskWatchTouch {
        * 肩部存在症状
        * </pre>
        *
-       * <code>repeated string symptom = 8;</code>
-       * @param value The bytes of the symptom to add.
+       * <code>repeated string shoulderSymptoms = 8;</code>
+       * @param value The bytes of the shoulderSymptoms to add.
        * @return This builder for chaining.
        */
-      public Builder addSymptomBytes(
+      public Builder addShoulderSymptomsBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensureSymptomIsMutable();
-        symptom_.add(value);
+        ensureShoulderSymptomsIsMutable();
+        shoulderSymptoms_.add(value);
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList tongueDiagnosis_ =
+      private com.google.protobuf.LazyStringArrayList tongueImage_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureTongueDiagnosisIsMutable() {
-        if (!tongueDiagnosis_.isModifiable()) {
-          tongueDiagnosis_ = new com.google.protobuf.LazyStringArrayList(tongueDiagnosis_);
+      private void ensureTongueImageIsMutable() {
+        if (!tongueImage_.isModifiable()) {
+          tongueImage_ = new com.google.protobuf.LazyStringArrayList(tongueImage_);
         }
         bitField0_ |= 0x00000100;
       }
@@ -3452,65 +3453,65 @@ public final class AskWatchTouch {
        * 舌诊
        * </pre>
        *
-       * <code>repeated string tongueDiagnosis = 9;</code>
-       * @return A list containing the tongueDiagnosis.
+       * <code>repeated string tongueImage = 9;</code>
+       * @return A list containing the tongueImage.
        */
       public com.google.protobuf.ProtocolStringList
-          getTongueDiagnosisList() {
-        tongueDiagnosis_.makeImmutable();
-        return tongueDiagnosis_;
+          getTongueImageList() {
+        tongueImage_.makeImmutable();
+        return tongueImage_;
       }
       /**
        * <pre>
        * 舌诊
        * </pre>
        *
-       * <code>repeated string tongueDiagnosis = 9;</code>
-       * @return The count of tongueDiagnosis.
+       * <code>repeated string tongueImage = 9;</code>
+       * @return The count of tongueImage.
        */
-      public int getTongueDiagnosisCount() {
-        return tongueDiagnosis_.size();
+      public int getTongueImageCount() {
+        return tongueImage_.size();
       }
       /**
        * <pre>
        * 舌诊
        * </pre>
        *
-       * <code>repeated string tongueDiagnosis = 9;</code>
+       * <code>repeated string tongueImage = 9;</code>
        * @param index The index of the element to return.
-       * @return The tongueDiagnosis at the given index.
+       * @return The tongueImage at the given index.
        */
-      public java.lang.String getTongueDiagnosis(int index) {
-        return tongueDiagnosis_.get(index);
+      public java.lang.String getTongueImage(int index) {
+        return tongueImage_.get(index);
       }
       /**
        * <pre>
        * 舌诊
        * </pre>
        *
-       * <code>repeated string tongueDiagnosis = 9;</code>
+       * <code>repeated string tongueImage = 9;</code>
        * @param index The index of the value to return.
-       * @return The bytes of the tongueDiagnosis at the given index.
+       * @return The bytes of the tongueImage at the given index.
        */
       public com.google.protobuf.ByteString
-          getTongueDiagnosisBytes(int index) {
-        return tongueDiagnosis_.getByteString(index);
+          getTongueImageBytes(int index) {
+        return tongueImage_.getByteString(index);
       }
       /**
        * <pre>
        * 舌诊
        * </pre>
        *
-       * <code>repeated string tongueDiagnosis = 9;</code>
+       * <code>repeated string tongueImage = 9;</code>
        * @param index The index to set the value at.
-       * @param value The tongueDiagnosis to set.
+       * @param value The tongueImage to set.
        * @return This builder for chaining.
        */
-      public Builder setTongueDiagnosis(
+      public Builder setTongueImage(
           int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureTongueDiagnosisIsMutable();
-        tongueDiagnosis_.set(index, value);
+        ensureTongueImageIsMutable();
+        tongueImage_.set(index, value);
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
@@ -3520,15 +3521,15 @@ public final class AskWatchTouch {
        * 舌诊
        * </pre>
        *
-       * <code>repeated string tongueDiagnosis = 9;</code>
-       * @param value The tongueDiagnosis to add.
+       * <code>repeated string tongueImage = 9;</code>
+       * @param value The tongueImage to add.
        * @return This builder for chaining.
        */
-      public Builder addTongueDiagnosis(
+      public Builder addTongueImage(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureTongueDiagnosisIsMutable();
-        tongueDiagnosis_.add(value);
+        ensureTongueImageIsMutable();
+        tongueImage_.add(value);
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
@@ -3538,15 +3539,15 @@ public final class AskWatchTouch {
        * 舌诊
        * </pre>
        *
-       * <code>repeated string tongueDiagnosis = 9;</code>
-       * @param values The tongueDiagnosis to add.
+       * <code>repeated string tongueImage = 9;</code>
+       * @param values The tongueImage to add.
        * @return This builder for chaining.
        */
-      public Builder addAllTongueDiagnosis(
+      public Builder addAllTongueImage(
           java.lang.Iterable<java.lang.String> values) {
-        ensureTongueDiagnosisIsMutable();
+        ensureTongueImageIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, tongueDiagnosis_);
+            values, tongueImage_);
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
@@ -3556,11 +3557,11 @@ public final class AskWatchTouch {
        * 舌诊
        * </pre>
        *
-       * <code>repeated string tongueDiagnosis = 9;</code>
+       * <code>repeated string tongueImage = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearTongueDiagnosis() {
-        tongueDiagnosis_ =
+      public Builder clearTongueImage() {
+        tongueImage_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000100);;
         onChanged();
@@ -3571,32 +3572,32 @@ public final class AskWatchTouch {
        * 舌诊
        * </pre>
        *
-       * <code>repeated string tongueDiagnosis = 9;</code>
-       * @param value The bytes of the tongueDiagnosis to add.
+       * <code>repeated string tongueImage = 9;</code>
+       * @param value The bytes of the tongueImage to add.
        * @return This builder for chaining.
        */
-      public Builder addTongueDiagnosisBytes(
+      public Builder addTongueImageBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensureTongueDiagnosisIsMutable();
-        tongueDiagnosis_.add(value);
+        ensureTongueImageIsMutable();
+        tongueImage_.add(value);
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
 
-      private int existTraumaHistory_ ;
+      private boolean trauma_ ;
       /**
        * <pre>
        * 是否有外伤史 1:有  2:没有
        * </pre>
        *
-       * <code>optional int32 existTraumaHistory = 10;</code>
-       * @return Whether the existTraumaHistory field is set.
+       * <code>optional bool trauma = 10;</code>
+       * @return Whether the trauma field is set.
        */
       @java.lang.Override
-      public boolean hasExistTraumaHistory() {
+      public boolean hasTrauma() {
         return ((bitField0_ & 0x00000200) != 0);
       }
       /**
@@ -3604,25 +3605,25 @@ public final class AskWatchTouch {
        * 是否有外伤史 1:有  2:没有
        * </pre>
        *
-       * <code>optional int32 existTraumaHistory = 10;</code>
-       * @return The existTraumaHistory.
+       * <code>optional bool trauma = 10;</code>
+       * @return The trauma.
        */
       @java.lang.Override
-      public int getExistTraumaHistory() {
-        return existTraumaHistory_;
+      public boolean getTrauma() {
+        return trauma_;
       }
       /**
        * <pre>
        * 是否有外伤史 1:有  2:没有
        * </pre>
        *
-       * <code>optional int32 existTraumaHistory = 10;</code>
-       * @param value The existTraumaHistory to set.
+       * <code>optional bool trauma = 10;</code>
+       * @param value The trauma to set.
        * @return This builder for chaining.
        */
-      public Builder setExistTraumaHistory(int value) {
+      public Builder setTrauma(boolean value) {
 
-        existTraumaHistory_ = value;
+        trauma_ = value;
         bitField0_ |= 0x00000200;
         onChanged();
         return this;
@@ -3632,26 +3633,26 @@ public final class AskWatchTouch {
        * 是否有外伤史 1:有  2:没有
        * </pre>
        *
-       * <code>optional int32 existTraumaHistory = 10;</code>
+       * <code>optional bool trauma = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder clearExistTraumaHistory() {
+      public Builder clearTrauma() {
         bitField0_ = (bitField0_ & ~0x00000200);
-        existTraumaHistory_ = 0;
+        trauma_ = false;
         onChanged();
         return this;
       }
 
-      private java.lang.Object traumaHistory_ = "";
+      private java.lang.Object traumaDescribe_ = "";
       /**
        * <pre>
        * 外伤史的详细内容
        * </pre>
        *
-       * <code>optional string traumaHistory = 11;</code>
-       * @return Whether the traumaHistory field is set.
+       * <code>optional string traumaDescribe = 11;</code>
+       * @return Whether the traumaDescribe field is set.
        */
-      public boolean hasTraumaHistory() {
+      public boolean hasTraumaDescribe() {
         return ((bitField0_ & 0x00000400) != 0);
       }
       /**
@@ -3659,16 +3660,16 @@ public final class AskWatchTouch {
        * 外伤史的详细内容
        * </pre>
        *
-       * <code>optional string traumaHistory = 11;</code>
-       * @return The traumaHistory.
+       * <code>optional string traumaDescribe = 11;</code>
+       * @return The traumaDescribe.
        */
-      public java.lang.String getTraumaHistory() {
-        java.lang.Object ref = traumaHistory_;
+      public java.lang.String getTraumaDescribe() {
+        java.lang.Object ref = traumaDescribe_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          traumaHistory_ = s;
+          traumaDescribe_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -3679,17 +3680,17 @@ public final class AskWatchTouch {
        * 外伤史的详细内容
        * </pre>
        *
-       * <code>optional string traumaHistory = 11;</code>
-       * @return The bytes for traumaHistory.
+       * <code>optional string traumaDescribe = 11;</code>
+       * @return The bytes for traumaDescribe.
        */
       public com.google.protobuf.ByteString
-          getTraumaHistoryBytes() {
-        java.lang.Object ref = traumaHistory_;
+          getTraumaDescribeBytes() {
+        java.lang.Object ref = traumaDescribe_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          traumaHistory_ = b;
+          traumaDescribe_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -3700,14 +3701,14 @@ public final class AskWatchTouch {
        * 外伤史的详细内容
        * </pre>
        *
-       * <code>optional string traumaHistory = 11;</code>
-       * @param value The traumaHistory to set.
+       * <code>optional string traumaDescribe = 11;</code>
+       * @param value The traumaDescribe to set.
        * @return This builder for chaining.
        */
-      public Builder setTraumaHistory(
+      public Builder setTraumaDescribe(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        traumaHistory_ = value;
+        traumaDescribe_ = value;
         bitField0_ |= 0x00000400;
         onChanged();
         return this;
@@ -3717,11 +3718,11 @@ public final class AskWatchTouch {
        * 外伤史的详细内容
        * </pre>
        *
-       * <code>optional string traumaHistory = 11;</code>
+       * <code>optional string traumaDescribe = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearTraumaHistory() {
-        traumaHistory_ = getDefaultInstance().getTraumaHistory();
+      public Builder clearTraumaDescribe() {
+        traumaDescribe_ = getDefaultInstance().getTraumaDescribe();
         bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
@@ -3731,15 +3732,15 @@ public final class AskWatchTouch {
        * 外伤史的详细内容
        * </pre>
        *
-       * <code>optional string traumaHistory = 11;</code>
-       * @param value The bytes for traumaHistory to set.
+       * <code>optional string traumaDescribe = 11;</code>
+       * @param value The bytes for traumaDescribe to set.
        * @return This builder for chaining.
        */
-      public Builder setTraumaHistoryBytes(
+      public Builder setTraumaDescribeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        traumaHistory_ = value;
+        traumaDescribe_ = value;
         bitField0_ |= 0x00000400;
         onChanged();
         return this;
@@ -3824,420 +3825,420 @@ public final class AskWatchTouch {
 
     /**
      * <pre>
-     * 疼痛部位
+     * 疼痛程度
      * </pre>
      *
-     * <code>repeated string painSite = 2;</code>
-     * @return A list containing the painSite.
+     * <code>repeated string painLevel = 2;</code>
+     * @return A list containing the painLevel.
      */
     java.util.List<java.lang.String>
-        getPainSiteList();
+        getPainLevelList();
     /**
      * <pre>
-     * 疼痛部位
+     * 疼痛程度
      * </pre>
      *
-     * <code>repeated string painSite = 2;</code>
-     * @return The count of painSite.
+     * <code>repeated string painLevel = 2;</code>
+     * @return The count of painLevel.
      */
-    int getPainSiteCount();
+    int getPainLevelCount();
     /**
      * <pre>
-     * 疼痛部位
+     * 疼痛程度
      * </pre>
      *
-     * <code>repeated string painSite = 2;</code>
+     * <code>repeated string painLevel = 2;</code>
      * @param index The index of the element to return.
-     * @return The painSite at the given index.
+     * @return The painLevel at the given index.
      */
-    java.lang.String getPainSite(int index);
+    java.lang.String getPainLevel(int index);
     /**
      * <pre>
-     * 疼痛部位
+     * 疼痛程度
      * </pre>
      *
-     * <code>repeated string painSite = 2;</code>
+     * <code>repeated string painLevel = 2;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the painSite at the given index.
+     * @return The bytes of the painLevel at the given index.
      */
     com.google.protobuf.ByteString
-        getPainSiteBytes(int index);
+        getPainLevelBytes(int index);
+
+    /**
+     * <pre>
+     * 疼痛持续时长
+     * </pre>
+     *
+     * <code>repeated string painDuration = 3;</code>
+     * @return A list containing the painDuration.
+     */
+    java.util.List<java.lang.String>
+        getPainDurationList();
+    /**
+     * <pre>
+     * 疼痛持续时长
+     * </pre>
+     *
+     * <code>repeated string painDuration = 3;</code>
+     * @return The count of painDuration.
+     */
+    int getPainDurationCount();
+    /**
+     * <pre>
+     * 疼痛持续时长
+     * </pre>
+     *
+     * <code>repeated string painDuration = 3;</code>
+     * @param index The index of the element to return.
+     * @return The painDuration at the given index.
+     */
+    java.lang.String getPainDuration(int index);
+    /**
+     * <pre>
+     * 疼痛持续时长
+     * </pre>
+     *
+     * <code>repeated string painDuration = 3;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the painDuration at the given index.
+     */
+    com.google.protobuf.ByteString
+        getPainDurationBytes(int index);
 
     /**
      * <pre>
      * 肩部活动是否有受限
      * </pre>
      *
-     * <code>repeated string limitation = 3;</code>
-     * @return A list containing the limitation.
+     * <code>repeated string limited = 4;</code>
+     * @return A list containing the limited.
      */
     java.util.List<java.lang.String>
-        getLimitationList();
+        getLimitedList();
     /**
      * <pre>
      * 肩部活动是否有受限
      * </pre>
      *
-     * <code>repeated string limitation = 3;</code>
-     * @return The count of limitation.
+     * <code>repeated string limited = 4;</code>
+     * @return The count of limited.
      */
-    int getLimitationCount();
+    int getLimitedCount();
     /**
      * <pre>
      * 肩部活动是否有受限
      * </pre>
      *
-     * <code>repeated string limitation = 3;</code>
+     * <code>repeated string limited = 4;</code>
      * @param index The index of the element to return.
-     * @return The limitation at the given index.
+     * @return The limited at the given index.
      */
-    java.lang.String getLimitation(int index);
+    java.lang.String getLimited(int index);
     /**
      * <pre>
      * 肩部活动是否有受限
      * </pre>
      *
-     * <code>repeated string limitation = 3;</code>
+     * <code>repeated string limited = 4;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the limitation at the given index.
+     * @return The bytes of the limited at the given index.
      */
     com.google.protobuf.ByteString
-        getLimitationBytes(int index);
+        getLimitedBytes(int index);
+
+    /**
+     * <pre>
+     * 疼痛性质
+     * </pre>
+     *
+     * <code>repeated string painNature = 5;</code>
+     * @return A list containing the painNature.
+     */
+    java.util.List<java.lang.String>
+        getPainNatureList();
+    /**
+     * <pre>
+     * 疼痛性质
+     * </pre>
+     *
+     * <code>repeated string painNature = 5;</code>
+     * @return The count of painNature.
+     */
+    int getPainNatureCount();
+    /**
+     * <pre>
+     * 疼痛性质
+     * </pre>
+     *
+     * <code>repeated string painNature = 5;</code>
+     * @param index The index of the element to return.
+     * @return The painNature at the given index.
+     */
+    java.lang.String getPainNature(int index);
+    /**
+     * <pre>
+     * 疼痛性质
+     * </pre>
+     *
+     * <code>repeated string painNature = 5;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the painNature at the given index.
+     */
+    com.google.protobuf.ByteString
+        getPainNatureBytes(int index);
+
+    /**
+     * <pre>
+     * 疼痛部位
+     * </pre>
+     *
+     * <code>repeated string painfulArea = 6;</code>
+     * @return A list containing the painfulArea.
+     */
+    java.util.List<java.lang.String>
+        getPainfulAreaList();
+    /**
+     * <pre>
+     * 疼痛部位
+     * </pre>
+     *
+     * <code>repeated string painfulArea = 6;</code>
+     * @return The count of painfulArea.
+     */
+    int getPainfulAreaCount();
+    /**
+     * <pre>
+     * 疼痛部位
+     * </pre>
+     *
+     * <code>repeated string painfulArea = 6;</code>
+     * @param index The index of the element to return.
+     * @return The painfulArea at the given index.
+     */
+    java.lang.String getPainfulArea(int index);
+    /**
+     * <pre>
+     * 疼痛部位
+     * </pre>
+     *
+     * <code>repeated string painfulArea = 6;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the painfulArea at the given index.
+     */
+    com.google.protobuf.ByteString
+        getPainfulAreaBytes(int index);
+
+    /**
+     * <pre>
+     * 脉诊
+     * </pre>
+     *
+     * <code>repeated string pulseCondition = 7;</code>
+     * @return A list containing the pulseCondition.
+     */
+    java.util.List<java.lang.String>
+        getPulseConditionList();
+    /**
+     * <pre>
+     * 脉诊
+     * </pre>
+     *
+     * <code>repeated string pulseCondition = 7;</code>
+     * @return The count of pulseCondition.
+     */
+    int getPulseConditionCount();
+    /**
+     * <pre>
+     * 脉诊
+     * </pre>
+     *
+     * <code>repeated string pulseCondition = 7;</code>
+     * @param index The index of the element to return.
+     * @return The pulseCondition at the given index.
+     */
+    java.lang.String getPulseCondition(int index);
+    /**
+     * <pre>
+     * 脉诊
+     * </pre>
+     *
+     * <code>repeated string pulseCondition = 7;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the pulseCondition at the given index.
+     */
+    com.google.protobuf.ByteString
+        getPulseConditionBytes(int index);
+
+    /**
+     * <pre>
+     * 肩部存在症状
+     * </pre>
+     *
+     * <code>repeated string shoulderSymptoms = 8;</code>
+     * @return A list containing the shoulderSymptoms.
+     */
+    java.util.List<java.lang.String>
+        getShoulderSymptomsList();
+    /**
+     * <pre>
+     * 肩部存在症状
+     * </pre>
+     *
+     * <code>repeated string shoulderSymptoms = 8;</code>
+     * @return The count of shoulderSymptoms.
+     */
+    int getShoulderSymptomsCount();
+    /**
+     * <pre>
+     * 肩部存在症状
+     * </pre>
+     *
+     * <code>repeated string shoulderSymptoms = 8;</code>
+     * @param index The index of the element to return.
+     * @return The shoulderSymptoms at the given index.
+     */
+    java.lang.String getShoulderSymptoms(int index);
+    /**
+     * <pre>
+     * 肩部存在症状
+     * </pre>
+     *
+     * <code>repeated string shoulderSymptoms = 8;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the shoulderSymptoms at the given index.
+     */
+    com.google.protobuf.ByteString
+        getShoulderSymptomsBytes(int index);
+
+    /**
+     * <pre>
+     * 舌诊
+     * </pre>
+     *
+     * <code>repeated string tongueImage = 9;</code>
+     * @return A list containing the tongueImage.
+     */
+    java.util.List<java.lang.String>
+        getTongueImageList();
+    /**
+     * <pre>
+     * 舌诊
+     * </pre>
+     *
+     * <code>repeated string tongueImage = 9;</code>
+     * @return The count of tongueImage.
+     */
+    int getTongueImageCount();
+    /**
+     * <pre>
+     * 舌诊
+     * </pre>
+     *
+     * <code>repeated string tongueImage = 9;</code>
+     * @param index The index of the element to return.
+     * @return The tongueImage at the given index.
+     */
+    java.lang.String getTongueImage(int index);
+    /**
+     * <pre>
+     * 舌诊
+     * </pre>
+     *
+     * <code>repeated string tongueImage = 9;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the tongueImage at the given index.
+     */
+    com.google.protobuf.ByteString
+        getTongueImageBytes(int index);
 
     /**
      * <pre>
      * 是否有外伤史 1:有  2:没有
      * </pre>
      *
-     * <code>optional int32 existTraumaHistory = 4;</code>
-     * @return Whether the existTraumaHistory field is set.
+     * <code>optional bool trauma = 10;</code>
+     * @return Whether the trauma field is set.
      */
-    boolean hasExistTraumaHistory();
+    boolean hasTrauma();
     /**
      * <pre>
      * 是否有外伤史 1:有  2:没有
      * </pre>
      *
-     * <code>optional int32 existTraumaHistory = 4;</code>
-     * @return The existTraumaHistory.
+     * <code>optional bool trauma = 10;</code>
+     * @return The trauma.
      */
-    int getExistTraumaHistory();
+    boolean getTrauma();
 
     /**
      * <pre>
      * 外伤史的详细内容
      * </pre>
      *
-     * <code>optional string traumaHistory = 5;</code>
-     * @return Whether the traumaHistory field is set.
+     * <code>optional string traumaDescribe = 11;</code>
+     * @return Whether the traumaDescribe field is set.
      */
-    boolean hasTraumaHistory();
+    boolean hasTraumaDescribe();
     /**
      * <pre>
      * 外伤史的详细内容
      * </pre>
      *
-     * <code>optional string traumaHistory = 5;</code>
-     * @return The traumaHistory.
+     * <code>optional string traumaDescribe = 11;</code>
+     * @return The traumaDescribe.
      */
-    java.lang.String getTraumaHistory();
+    java.lang.String getTraumaDescribe();
     /**
      * <pre>
      * 外伤史的详细内容
      * </pre>
      *
-     * <code>optional string traumaHistory = 5;</code>
-     * @return The bytes for traumaHistory.
+     * <code>optional string traumaDescribe = 11;</code>
+     * @return The bytes for traumaDescribe.
      */
     com.google.protobuf.ByteString
-        getTraumaHistoryBytes();
-
-    /**
-     * <pre>
-     * 疼痛持续时长
-     * </pre>
-     *
-     * <code>repeated string duration = 6;</code>
-     * @return A list containing the duration.
-     */
-    java.util.List<java.lang.String>
-        getDurationList();
-    /**
-     * <pre>
-     * 疼痛持续时长
-     * </pre>
-     *
-     * <code>repeated string duration = 6;</code>
-     * @return The count of duration.
-     */
-    int getDurationCount();
-    /**
-     * <pre>
-     * 疼痛持续时长
-     * </pre>
-     *
-     * <code>repeated string duration = 6;</code>
-     * @param index The index of the element to return.
-     * @return The duration at the given index.
-     */
-    java.lang.String getDuration(int index);
-    /**
-     * <pre>
-     * 疼痛持续时长
-     * </pre>
-     *
-     * <code>repeated string duration = 6;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the duration at the given index.
-     */
-    com.google.protobuf.ByteString
-        getDurationBytes(int index);
-
-    /**
-     * <pre>
-     * 疼痛性质
-     * </pre>
-     *
-     * <code>repeated string nature = 7;</code>
-     * @return A list containing the nature.
-     */
-    java.util.List<java.lang.String>
-        getNatureList();
-    /**
-     * <pre>
-     * 疼痛性质
-     * </pre>
-     *
-     * <code>repeated string nature = 7;</code>
-     * @return The count of nature.
-     */
-    int getNatureCount();
-    /**
-     * <pre>
-     * 疼痛性质
-     * </pre>
-     *
-     * <code>repeated string nature = 7;</code>
-     * @param index The index of the element to return.
-     * @return The nature at the given index.
-     */
-    java.lang.String getNature(int index);
-    /**
-     * <pre>
-     * 疼痛性质
-     * </pre>
-     *
-     * <code>repeated string nature = 7;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the nature at the given index.
-     */
-    com.google.protobuf.ByteString
-        getNatureBytes(int index);
-
-    /**
-     * <pre>
-     * 疼痛程度
-     * </pre>
-     *
-     * <code>repeated string degree = 8;</code>
-     * @return A list containing the degree.
-     */
-    java.util.List<java.lang.String>
-        getDegreeList();
-    /**
-     * <pre>
-     * 疼痛程度
-     * </pre>
-     *
-     * <code>repeated string degree = 8;</code>
-     * @return The count of degree.
-     */
-    int getDegreeCount();
-    /**
-     * <pre>
-     * 疼痛程度
-     * </pre>
-     *
-     * <code>repeated string degree = 8;</code>
-     * @param index The index of the element to return.
-     * @return The degree at the given index.
-     */
-    java.lang.String getDegree(int index);
-    /**
-     * <pre>
-     * 疼痛程度
-     * </pre>
-     *
-     * <code>repeated string degree = 8;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the degree at the given index.
-     */
-    com.google.protobuf.ByteString
-        getDegreeBytes(int index);
-
-    /**
-     * <pre>
-     * 肩部存在症状
-     * </pre>
-     *
-     * <code>repeated string symptom = 9;</code>
-     * @return A list containing the symptom.
-     */
-    java.util.List<java.lang.String>
-        getSymptomList();
-    /**
-     * <pre>
-     * 肩部存在症状
-     * </pre>
-     *
-     * <code>repeated string symptom = 9;</code>
-     * @return The count of symptom.
-     */
-    int getSymptomCount();
-    /**
-     * <pre>
-     * 肩部存在症状
-     * </pre>
-     *
-     * <code>repeated string symptom = 9;</code>
-     * @param index The index of the element to return.
-     * @return The symptom at the given index.
-     */
-    java.lang.String getSymptom(int index);
-    /**
-     * <pre>
-     * 肩部存在症状
-     * </pre>
-     *
-     * <code>repeated string symptom = 9;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the symptom at the given index.
-     */
-    com.google.protobuf.ByteString
-        getSymptomBytes(int index);
+        getTraumaDescribeBytes();
 
     /**
      * <pre>
      * 存在其余症状
      * </pre>
      *
-     * <code>repeated string bodySymptom = 10;</code>
-     * @return A list containing the bodySymptom.
+     * <code>repeated string medicalHistory = 12;</code>
+     * @return A list containing the medicalHistory.
      */
     java.util.List<java.lang.String>
-        getBodySymptomList();
+        getMedicalHistoryList();
     /**
      * <pre>
      * 存在其余症状
      * </pre>
      *
-     * <code>repeated string bodySymptom = 10;</code>
-     * @return The count of bodySymptom.
+     * <code>repeated string medicalHistory = 12;</code>
+     * @return The count of medicalHistory.
      */
-    int getBodySymptomCount();
+    int getMedicalHistoryCount();
     /**
      * <pre>
      * 存在其余症状
      * </pre>
      *
-     * <code>repeated string bodySymptom = 10;</code>
+     * <code>repeated string medicalHistory = 12;</code>
      * @param index The index of the element to return.
-     * @return The bodySymptom at the given index.
+     * @return The medicalHistory at the given index.
      */
-    java.lang.String getBodySymptom(int index);
+    java.lang.String getMedicalHistory(int index);
     /**
      * <pre>
      * 存在其余症状
      * </pre>
      *
-     * <code>repeated string bodySymptom = 10;</code>
+     * <code>repeated string medicalHistory = 12;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the bodySymptom at the given index.
+     * @return The bytes of the medicalHistory at the given index.
      */
     com.google.protobuf.ByteString
-        getBodySymptomBytes(int index);
-
-    /**
-     * <pre>
-     * 舌诊code
-     * </pre>
-     *
-     * <code>repeated string tongueDiagnosis = 11;</code>
-     * @return A list containing the tongueDiagnosis.
-     */
-    java.util.List<java.lang.String>
-        getTongueDiagnosisList();
-    /**
-     * <pre>
-     * 舌诊code
-     * </pre>
-     *
-     * <code>repeated string tongueDiagnosis = 11;</code>
-     * @return The count of tongueDiagnosis.
-     */
-    int getTongueDiagnosisCount();
-    /**
-     * <pre>
-     * 舌诊code
-     * </pre>
-     *
-     * <code>repeated string tongueDiagnosis = 11;</code>
-     * @param index The index of the element to return.
-     * @return The tongueDiagnosis at the given index.
-     */
-    java.lang.String getTongueDiagnosis(int index);
-    /**
-     * <pre>
-     * 舌诊code
-     * </pre>
-     *
-     * <code>repeated string tongueDiagnosis = 11;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the tongueDiagnosis at the given index.
-     */
-    com.google.protobuf.ByteString
-        getTongueDiagnosisBytes(int index);
-
-    /**
-     * <pre>
-     * 脉诊code
-     * </pre>
-     *
-     * <code>repeated string pulseTaking = 12;</code>
-     * @return A list containing the pulseTaking.
-     */
-    java.util.List<java.lang.String>
-        getPulseTakingList();
-    /**
-     * <pre>
-     * 脉诊code
-     * </pre>
-     *
-     * <code>repeated string pulseTaking = 12;</code>
-     * @return The count of pulseTaking.
-     */
-    int getPulseTakingCount();
-    /**
-     * <pre>
-     * 脉诊code
-     * </pre>
-     *
-     * <code>repeated string pulseTaking = 12;</code>
-     * @param index The index of the element to return.
-     * @return The pulseTaking at the given index.
-     */
-    java.lang.String getPulseTaking(int index);
-    /**
-     * <pre>
-     * 脉诊code
-     * </pre>
-     *
-     * <code>repeated string pulseTaking = 12;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the pulseTaking at the given index.
-     */
-    com.google.protobuf.ByteString
-        getPulseTakingBytes(int index);
+        getMedicalHistoryBytes(int index);
   }
   /**
    * Protobuf type {@code perseus.SaveInquiryAnswerRequest}
@@ -4252,24 +4253,24 @@ public final class AskWatchTouch {
       super(builder);
     }
     private SaveInquiryAnswerRequest() {
-      painSite_ =
+      painLevel_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      limitation_ =
+      painDuration_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      traumaHistory_ = "";
-      duration_ =
+      limited_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      nature_ =
+      painNature_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      degree_ =
+      painfulArea_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      symptom_ =
+      pulseCondition_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      bodySymptom_ =
+      shoulderSymptoms_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      tongueDiagnosis_ =
+      tongueImage_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      pulseTaking_ =
+      traumaDescribe_ = "";
+      medicalHistory_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
@@ -4309,124 +4310,442 @@ public final class AskWatchTouch {
       return medicalRecordId_;
     }
 
-    public static final int PAINSITE_FIELD_NUMBER = 2;
+    public static final int PAINLEVEL_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList painSite_ =
+    private com.google.protobuf.LazyStringArrayList painLevel_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <pre>
+     * 疼痛程度
+     * </pre>
+     *
+     * <code>repeated string painLevel = 2;</code>
+     * @return A list containing the painLevel.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getPainLevelList() {
+      return painLevel_;
+    }
+    /**
+     * <pre>
+     * 疼痛程度
+     * </pre>
+     *
+     * <code>repeated string painLevel = 2;</code>
+     * @return The count of painLevel.
+     */
+    public int getPainLevelCount() {
+      return painLevel_.size();
+    }
+    /**
+     * <pre>
+     * 疼痛程度
+     * </pre>
+     *
+     * <code>repeated string painLevel = 2;</code>
+     * @param index The index of the element to return.
+     * @return The painLevel at the given index.
+     */
+    public java.lang.String getPainLevel(int index) {
+      return painLevel_.get(index);
+    }
+    /**
+     * <pre>
+     * 疼痛程度
+     * </pre>
+     *
+     * <code>repeated string painLevel = 2;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the painLevel at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getPainLevelBytes(int index) {
+      return painLevel_.getByteString(index);
+    }
+
+    public static final int PAINDURATION_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList painDuration_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <pre>
+     * 疼痛持续时长
+     * </pre>
+     *
+     * <code>repeated string painDuration = 3;</code>
+     * @return A list containing the painDuration.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getPainDurationList() {
+      return painDuration_;
+    }
+    /**
+     * <pre>
+     * 疼痛持续时长
+     * </pre>
+     *
+     * <code>repeated string painDuration = 3;</code>
+     * @return The count of painDuration.
+     */
+    public int getPainDurationCount() {
+      return painDuration_.size();
+    }
+    /**
+     * <pre>
+     * 疼痛持续时长
+     * </pre>
+     *
+     * <code>repeated string painDuration = 3;</code>
+     * @param index The index of the element to return.
+     * @return The painDuration at the given index.
+     */
+    public java.lang.String getPainDuration(int index) {
+      return painDuration_.get(index);
+    }
+    /**
+     * <pre>
+     * 疼痛持续时长
+     * </pre>
+     *
+     * <code>repeated string painDuration = 3;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the painDuration at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getPainDurationBytes(int index) {
+      return painDuration_.getByteString(index);
+    }
+
+    public static final int LIMITED_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList limited_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <pre>
+     * 肩部活动是否有受限
+     * </pre>
+     *
+     * <code>repeated string limited = 4;</code>
+     * @return A list containing the limited.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getLimitedList() {
+      return limited_;
+    }
+    /**
+     * <pre>
+     * 肩部活动是否有受限
+     * </pre>
+     *
+     * <code>repeated string limited = 4;</code>
+     * @return The count of limited.
+     */
+    public int getLimitedCount() {
+      return limited_.size();
+    }
+    /**
+     * <pre>
+     * 肩部活动是否有受限
+     * </pre>
+     *
+     * <code>repeated string limited = 4;</code>
+     * @param index The index of the element to return.
+     * @return The limited at the given index.
+     */
+    public java.lang.String getLimited(int index) {
+      return limited_.get(index);
+    }
+    /**
+     * <pre>
+     * 肩部活动是否有受限
+     * </pre>
+     *
+     * <code>repeated string limited = 4;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the limited at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getLimitedBytes(int index) {
+      return limited_.getByteString(index);
+    }
+
+    public static final int PAINNATURE_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList painNature_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <pre>
+     * 疼痛性质
+     * </pre>
+     *
+     * <code>repeated string painNature = 5;</code>
+     * @return A list containing the painNature.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getPainNatureList() {
+      return painNature_;
+    }
+    /**
+     * <pre>
+     * 疼痛性质
+     * </pre>
+     *
+     * <code>repeated string painNature = 5;</code>
+     * @return The count of painNature.
+     */
+    public int getPainNatureCount() {
+      return painNature_.size();
+    }
+    /**
+     * <pre>
+     * 疼痛性质
+     * </pre>
+     *
+     * <code>repeated string painNature = 5;</code>
+     * @param index The index of the element to return.
+     * @return The painNature at the given index.
+     */
+    public java.lang.String getPainNature(int index) {
+      return painNature_.get(index);
+    }
+    /**
+     * <pre>
+     * 疼痛性质
+     * </pre>
+     *
+     * <code>repeated string painNature = 5;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the painNature at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getPainNatureBytes(int index) {
+      return painNature_.getByteString(index);
+    }
+
+    public static final int PAINFULAREA_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList painfulArea_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 疼痛部位
      * </pre>
      *
-     * <code>repeated string painSite = 2;</code>
-     * @return A list containing the painSite.
+     * <code>repeated string painfulArea = 6;</code>
+     * @return A list containing the painfulArea.
      */
     public com.google.protobuf.ProtocolStringList
-        getPainSiteList() {
-      return painSite_;
+        getPainfulAreaList() {
+      return painfulArea_;
     }
     /**
      * <pre>
      * 疼痛部位
      * </pre>
      *
-     * <code>repeated string painSite = 2;</code>
-     * @return The count of painSite.
+     * <code>repeated string painfulArea = 6;</code>
+     * @return The count of painfulArea.
      */
-    public int getPainSiteCount() {
-      return painSite_.size();
+    public int getPainfulAreaCount() {
+      return painfulArea_.size();
     }
     /**
      * <pre>
      * 疼痛部位
      * </pre>
      *
-     * <code>repeated string painSite = 2;</code>
+     * <code>repeated string painfulArea = 6;</code>
      * @param index The index of the element to return.
-     * @return The painSite at the given index.
+     * @return The painfulArea at the given index.
      */
-    public java.lang.String getPainSite(int index) {
-      return painSite_.get(index);
+    public java.lang.String getPainfulArea(int index) {
+      return painfulArea_.get(index);
     }
     /**
      * <pre>
      * 疼痛部位
      * </pre>
      *
-     * <code>repeated string painSite = 2;</code>
+     * <code>repeated string painfulArea = 6;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the painSite at the given index.
+     * @return The bytes of the painfulArea at the given index.
      */
     public com.google.protobuf.ByteString
-        getPainSiteBytes(int index) {
-      return painSite_.getByteString(index);
+        getPainfulAreaBytes(int index) {
+      return painfulArea_.getByteString(index);
     }
 
-    public static final int LIMITATION_FIELD_NUMBER = 3;
+    public static final int PULSECONDITION_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList limitation_ =
+    private com.google.protobuf.LazyStringArrayList pulseCondition_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
-     * 肩部活动是否有受限
+     * 脉诊
      * </pre>
      *
-     * <code>repeated string limitation = 3;</code>
-     * @return A list containing the limitation.
+     * <code>repeated string pulseCondition = 7;</code>
+     * @return A list containing the pulseCondition.
      */
     public com.google.protobuf.ProtocolStringList
-        getLimitationList() {
-      return limitation_;
+        getPulseConditionList() {
+      return pulseCondition_;
     }
     /**
      * <pre>
-     * 肩部活动是否有受限
+     * 脉诊
      * </pre>
      *
-     * <code>repeated string limitation = 3;</code>
-     * @return The count of limitation.
+     * <code>repeated string pulseCondition = 7;</code>
+     * @return The count of pulseCondition.
      */
-    public int getLimitationCount() {
-      return limitation_.size();
+    public int getPulseConditionCount() {
+      return pulseCondition_.size();
     }
     /**
      * <pre>
-     * 肩部活动是否有受限
+     * 脉诊
      * </pre>
      *
-     * <code>repeated string limitation = 3;</code>
+     * <code>repeated string pulseCondition = 7;</code>
      * @param index The index of the element to return.
-     * @return The limitation at the given index.
+     * @return The pulseCondition at the given index.
      */
-    public java.lang.String getLimitation(int index) {
-      return limitation_.get(index);
+    public java.lang.String getPulseCondition(int index) {
+      return pulseCondition_.get(index);
     }
     /**
      * <pre>
-     * 肩部活动是否有受限
+     * 脉诊
      * </pre>
      *
-     * <code>repeated string limitation = 3;</code>
+     * <code>repeated string pulseCondition = 7;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the limitation at the given index.
+     * @return The bytes of the pulseCondition at the given index.
      */
     public com.google.protobuf.ByteString
-        getLimitationBytes(int index) {
-      return limitation_.getByteString(index);
+        getPulseConditionBytes(int index) {
+      return pulseCondition_.getByteString(index);
     }
 
-    public static final int EXISTTRAUMAHISTORY_FIELD_NUMBER = 4;
-    private int existTraumaHistory_ = 0;
+    public static final int SHOULDERSYMPTOMS_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList shoulderSymptoms_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <pre>
+     * 肩部存在症状
+     * </pre>
+     *
+     * <code>repeated string shoulderSymptoms = 8;</code>
+     * @return A list containing the shoulderSymptoms.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getShoulderSymptomsList() {
+      return shoulderSymptoms_;
+    }
+    /**
+     * <pre>
+     * 肩部存在症状
+     * </pre>
+     *
+     * <code>repeated string shoulderSymptoms = 8;</code>
+     * @return The count of shoulderSymptoms.
+     */
+    public int getShoulderSymptomsCount() {
+      return shoulderSymptoms_.size();
+    }
+    /**
+     * <pre>
+     * 肩部存在症状
+     * </pre>
+     *
+     * <code>repeated string shoulderSymptoms = 8;</code>
+     * @param index The index of the element to return.
+     * @return The shoulderSymptoms at the given index.
+     */
+    public java.lang.String getShoulderSymptoms(int index) {
+      return shoulderSymptoms_.get(index);
+    }
+    /**
+     * <pre>
+     * 肩部存在症状
+     * </pre>
+     *
+     * <code>repeated string shoulderSymptoms = 8;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the shoulderSymptoms at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getShoulderSymptomsBytes(int index) {
+      return shoulderSymptoms_.getByteString(index);
+    }
+
+    public static final int TONGUEIMAGE_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList tongueImage_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <pre>
+     * 舌诊
+     * </pre>
+     *
+     * <code>repeated string tongueImage = 9;</code>
+     * @return A list containing the tongueImage.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getTongueImageList() {
+      return tongueImage_;
+    }
+    /**
+     * <pre>
+     * 舌诊
+     * </pre>
+     *
+     * <code>repeated string tongueImage = 9;</code>
+     * @return The count of tongueImage.
+     */
+    public int getTongueImageCount() {
+      return tongueImage_.size();
+    }
+    /**
+     * <pre>
+     * 舌诊
+     * </pre>
+     *
+     * <code>repeated string tongueImage = 9;</code>
+     * @param index The index of the element to return.
+     * @return The tongueImage at the given index.
+     */
+    public java.lang.String getTongueImage(int index) {
+      return tongueImage_.get(index);
+    }
+    /**
+     * <pre>
+     * 舌诊
+     * </pre>
+     *
+     * <code>repeated string tongueImage = 9;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the tongueImage at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getTongueImageBytes(int index) {
+      return tongueImage_.getByteString(index);
+    }
+
+    public static final int TRAUMA_FIELD_NUMBER = 10;
+    private boolean trauma_ = false;
     /**
      * <pre>
      * 是否有外伤史 1:有  2:没有
      * </pre>
      *
-     * <code>optional int32 existTraumaHistory = 4;</code>
-     * @return Whether the existTraumaHistory field is set.
+     * <code>optional bool trauma = 10;</code>
+     * @return Whether the trauma field is set.
      */
     @java.lang.Override
-    public boolean hasExistTraumaHistory() {
+    public boolean hasTrauma() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
@@ -4434,27 +4753,27 @@ public final class AskWatchTouch {
      * 是否有外伤史 1:有  2:没有
      * </pre>
      *
-     * <code>optional int32 existTraumaHistory = 4;</code>
-     * @return The existTraumaHistory.
+     * <code>optional bool trauma = 10;</code>
+     * @return The trauma.
      */
     @java.lang.Override
-    public int getExistTraumaHistory() {
-      return existTraumaHistory_;
+    public boolean getTrauma() {
+      return trauma_;
     }
 
-    public static final int TRAUMAHISTORY_FIELD_NUMBER = 5;
+    public static final int TRAUMADESCRIBE_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object traumaHistory_ = "";
+    private volatile java.lang.Object traumaDescribe_ = "";
     /**
      * <pre>
      * 外伤史的详细内容
      * </pre>
      *
-     * <code>optional string traumaHistory = 5;</code>
-     * @return Whether the traumaHistory field is set.
+     * <code>optional string traumaDescribe = 11;</code>
+     * @return Whether the traumaDescribe field is set.
      */
     @java.lang.Override
-    public boolean hasTraumaHistory() {
+    public boolean hasTraumaDescribe() {
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
@@ -4462,19 +4781,19 @@ public final class AskWatchTouch {
      * 外伤史的详细内容
      * </pre>
      *
-     * <code>optional string traumaHistory = 5;</code>
-     * @return The traumaHistory.
+     * <code>optional string traumaDescribe = 11;</code>
+     * @return The traumaDescribe.
      */
     @java.lang.Override
-    public java.lang.String getTraumaHistory() {
-      java.lang.Object ref = traumaHistory_;
+    public java.lang.String getTraumaDescribe() {
+      java.lang.Object ref = traumaDescribe_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        traumaHistory_ = s;
+        traumaDescribe_ = s;
         return s;
       }
     }
@@ -4483,393 +4802,75 @@ public final class AskWatchTouch {
      * 外伤史的详细内容
      * </pre>
      *
-     * <code>optional string traumaHistory = 5;</code>
-     * @return The bytes for traumaHistory.
+     * <code>optional string traumaDescribe = 11;</code>
+     * @return The bytes for traumaDescribe.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getTraumaHistoryBytes() {
-      java.lang.Object ref = traumaHistory_;
+        getTraumaDescribeBytes() {
+      java.lang.Object ref = traumaDescribe_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        traumaHistory_ = b;
+        traumaDescribe_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int DURATION_FIELD_NUMBER = 6;
+    public static final int MEDICALHISTORY_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList duration_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-    /**
-     * <pre>
-     * 疼痛持续时长
-     * </pre>
-     *
-     * <code>repeated string duration = 6;</code>
-     * @return A list containing the duration.
-     */
-    public com.google.protobuf.ProtocolStringList
-        getDurationList() {
-      return duration_;
-    }
-    /**
-     * <pre>
-     * 疼痛持续时长
-     * </pre>
-     *
-     * <code>repeated string duration = 6;</code>
-     * @return The count of duration.
-     */
-    public int getDurationCount() {
-      return duration_.size();
-    }
-    /**
-     * <pre>
-     * 疼痛持续时长
-     * </pre>
-     *
-     * <code>repeated string duration = 6;</code>
-     * @param index The index of the element to return.
-     * @return The duration at the given index.
-     */
-    public java.lang.String getDuration(int index) {
-      return duration_.get(index);
-    }
-    /**
-     * <pre>
-     * 疼痛持续时长
-     * </pre>
-     *
-     * <code>repeated string duration = 6;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the duration at the given index.
-     */
-    public com.google.protobuf.ByteString
-        getDurationBytes(int index) {
-      return duration_.getByteString(index);
-    }
-
-    public static final int NATURE_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList nature_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-    /**
-     * <pre>
-     * 疼痛性质
-     * </pre>
-     *
-     * <code>repeated string nature = 7;</code>
-     * @return A list containing the nature.
-     */
-    public com.google.protobuf.ProtocolStringList
-        getNatureList() {
-      return nature_;
-    }
-    /**
-     * <pre>
-     * 疼痛性质
-     * </pre>
-     *
-     * <code>repeated string nature = 7;</code>
-     * @return The count of nature.
-     */
-    public int getNatureCount() {
-      return nature_.size();
-    }
-    /**
-     * <pre>
-     * 疼痛性质
-     * </pre>
-     *
-     * <code>repeated string nature = 7;</code>
-     * @param index The index of the element to return.
-     * @return The nature at the given index.
-     */
-    public java.lang.String getNature(int index) {
-      return nature_.get(index);
-    }
-    /**
-     * <pre>
-     * 疼痛性质
-     * </pre>
-     *
-     * <code>repeated string nature = 7;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the nature at the given index.
-     */
-    public com.google.protobuf.ByteString
-        getNatureBytes(int index) {
-      return nature_.getByteString(index);
-    }
-
-    public static final int DEGREE_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList degree_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-    /**
-     * <pre>
-     * 疼痛程度
-     * </pre>
-     *
-     * <code>repeated string degree = 8;</code>
-     * @return A list containing the degree.
-     */
-    public com.google.protobuf.ProtocolStringList
-        getDegreeList() {
-      return degree_;
-    }
-    /**
-     * <pre>
-     * 疼痛程度
-     * </pre>
-     *
-     * <code>repeated string degree = 8;</code>
-     * @return The count of degree.
-     */
-    public int getDegreeCount() {
-      return degree_.size();
-    }
-    /**
-     * <pre>
-     * 疼痛程度
-     * </pre>
-     *
-     * <code>repeated string degree = 8;</code>
-     * @param index The index of the element to return.
-     * @return The degree at the given index.
-     */
-    public java.lang.String getDegree(int index) {
-      return degree_.get(index);
-    }
-    /**
-     * <pre>
-     * 疼痛程度
-     * </pre>
-     *
-     * <code>repeated string degree = 8;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the degree at the given index.
-     */
-    public com.google.protobuf.ByteString
-        getDegreeBytes(int index) {
-      return degree_.getByteString(index);
-    }
-
-    public static final int SYMPTOM_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList symptom_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-    /**
-     * <pre>
-     * 肩部存在症状
-     * </pre>
-     *
-     * <code>repeated string symptom = 9;</code>
-     * @return A list containing the symptom.
-     */
-    public com.google.protobuf.ProtocolStringList
-        getSymptomList() {
-      return symptom_;
-    }
-    /**
-     * <pre>
-     * 肩部存在症状
-     * </pre>
-     *
-     * <code>repeated string symptom = 9;</code>
-     * @return The count of symptom.
-     */
-    public int getSymptomCount() {
-      return symptom_.size();
-    }
-    /**
-     * <pre>
-     * 肩部存在症状
-     * </pre>
-     *
-     * <code>repeated string symptom = 9;</code>
-     * @param index The index of the element to return.
-     * @return The symptom at the given index.
-     */
-    public java.lang.String getSymptom(int index) {
-      return symptom_.get(index);
-    }
-    /**
-     * <pre>
-     * 肩部存在症状
-     * </pre>
-     *
-     * <code>repeated string symptom = 9;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the symptom at the given index.
-     */
-    public com.google.protobuf.ByteString
-        getSymptomBytes(int index) {
-      return symptom_.getByteString(index);
-    }
-
-    public static final int BODYSYMPTOM_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList bodySymptom_ =
+    private com.google.protobuf.LazyStringArrayList medicalHistory_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 存在其余症状
      * </pre>
      *
-     * <code>repeated string bodySymptom = 10;</code>
-     * @return A list containing the bodySymptom.
+     * <code>repeated string medicalHistory = 12;</code>
+     * @return A list containing the medicalHistory.
      */
     public com.google.protobuf.ProtocolStringList
-        getBodySymptomList() {
-      return bodySymptom_;
+        getMedicalHistoryList() {
+      return medicalHistory_;
     }
     /**
      * <pre>
      * 存在其余症状
      * </pre>
      *
-     * <code>repeated string bodySymptom = 10;</code>
-     * @return The count of bodySymptom.
+     * <code>repeated string medicalHistory = 12;</code>
+     * @return The count of medicalHistory.
      */
-    public int getBodySymptomCount() {
-      return bodySymptom_.size();
+    public int getMedicalHistoryCount() {
+      return medicalHistory_.size();
     }
     /**
      * <pre>
      * 存在其余症状
      * </pre>
      *
-     * <code>repeated string bodySymptom = 10;</code>
+     * <code>repeated string medicalHistory = 12;</code>
      * @param index The index of the element to return.
-     * @return The bodySymptom at the given index.
+     * @return The medicalHistory at the given index.
      */
-    public java.lang.String getBodySymptom(int index) {
-      return bodySymptom_.get(index);
+    public java.lang.String getMedicalHistory(int index) {
+      return medicalHistory_.get(index);
     }
     /**
      * <pre>
      * 存在其余症状
      * </pre>
      *
-     * <code>repeated string bodySymptom = 10;</code>
+     * <code>repeated string medicalHistory = 12;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the bodySymptom at the given index.
+     * @return The bytes of the medicalHistory at the given index.
      */
     public com.google.protobuf.ByteString
-        getBodySymptomBytes(int index) {
-      return bodySymptom_.getByteString(index);
-    }
-
-    public static final int TONGUEDIAGNOSIS_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList tongueDiagnosis_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-    /**
-     * <pre>
-     * 舌诊code
-     * </pre>
-     *
-     * <code>repeated string tongueDiagnosis = 11;</code>
-     * @return A list containing the tongueDiagnosis.
-     */
-    public com.google.protobuf.ProtocolStringList
-        getTongueDiagnosisList() {
-      return tongueDiagnosis_;
-    }
-    /**
-     * <pre>
-     * 舌诊code
-     * </pre>
-     *
-     * <code>repeated string tongueDiagnosis = 11;</code>
-     * @return The count of tongueDiagnosis.
-     */
-    public int getTongueDiagnosisCount() {
-      return tongueDiagnosis_.size();
-    }
-    /**
-     * <pre>
-     * 舌诊code
-     * </pre>
-     *
-     * <code>repeated string tongueDiagnosis = 11;</code>
-     * @param index The index of the element to return.
-     * @return The tongueDiagnosis at the given index.
-     */
-    public java.lang.String getTongueDiagnosis(int index) {
-      return tongueDiagnosis_.get(index);
-    }
-    /**
-     * <pre>
-     * 舌诊code
-     * </pre>
-     *
-     * <code>repeated string tongueDiagnosis = 11;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the tongueDiagnosis at the given index.
-     */
-    public com.google.protobuf.ByteString
-        getTongueDiagnosisBytes(int index) {
-      return tongueDiagnosis_.getByteString(index);
-    }
-
-    public static final int PULSETAKING_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList pulseTaking_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-    /**
-     * <pre>
-     * 脉诊code
-     * </pre>
-     *
-     * <code>repeated string pulseTaking = 12;</code>
-     * @return A list containing the pulseTaking.
-     */
-    public com.google.protobuf.ProtocolStringList
-        getPulseTakingList() {
-      return pulseTaking_;
-    }
-    /**
-     * <pre>
-     * 脉诊code
-     * </pre>
-     *
-     * <code>repeated string pulseTaking = 12;</code>
-     * @return The count of pulseTaking.
-     */
-    public int getPulseTakingCount() {
-      return pulseTaking_.size();
-    }
-    /**
-     * <pre>
-     * 脉诊code
-     * </pre>
-     *
-     * <code>repeated string pulseTaking = 12;</code>
-     * @param index The index of the element to return.
-     * @return The pulseTaking at the given index.
-     */
-    public java.lang.String getPulseTaking(int index) {
-      return pulseTaking_.get(index);
-    }
-    /**
-     * <pre>
-     * 脉诊code
-     * </pre>
-     *
-     * <code>repeated string pulseTaking = 12;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the pulseTaking at the given index.
-     */
-    public com.google.protobuf.ByteString
-        getPulseTakingBytes(int index) {
-      return pulseTaking_.getByteString(index);
+        getMedicalHistoryBytes(int index) {
+      return medicalHistory_.getByteString(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -4889,38 +4890,38 @@ public final class AskWatchTouch {
       if (medicalRecordId_ != 0) {
         output.writeInt32(1, medicalRecordId_);
       }
-      for (int i = 0; i < painSite_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, painSite_.getRaw(i));
+      for (int i = 0; i < painLevel_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, painLevel_.getRaw(i));
       }
-      for (int i = 0; i < limitation_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, limitation_.getRaw(i));
+      for (int i = 0; i < painDuration_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, painDuration_.getRaw(i));
+      }
+      for (int i = 0; i < limited_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, limited_.getRaw(i));
+      }
+      for (int i = 0; i < painNature_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, painNature_.getRaw(i));
+      }
+      for (int i = 0; i < painfulArea_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, painfulArea_.getRaw(i));
+      }
+      for (int i = 0; i < pulseCondition_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, pulseCondition_.getRaw(i));
+      }
+      for (int i = 0; i < shoulderSymptoms_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, shoulderSymptoms_.getRaw(i));
+      }
+      for (int i = 0; i < tongueImage_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, tongueImage_.getRaw(i));
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeInt32(4, existTraumaHistory_);
+        output.writeBool(10, trauma_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, traumaHistory_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, traumaDescribe_);
       }
-      for (int i = 0; i < duration_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, duration_.getRaw(i));
-      }
-      for (int i = 0; i < nature_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, nature_.getRaw(i));
-      }
-      for (int i = 0; i < degree_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, degree_.getRaw(i));
-      }
-      for (int i = 0; i < symptom_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, symptom_.getRaw(i));
-      }
-      for (int i = 0; i < bodySymptom_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, bodySymptom_.getRaw(i));
-      }
-      for (int i = 0; i < tongueDiagnosis_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, tongueDiagnosis_.getRaw(i));
-      }
-      for (int i = 0; i < pulseTaking_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, pulseTaking_.getRaw(i));
+      for (int i = 0; i < medicalHistory_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, medicalHistory_.getRaw(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -4937,82 +4938,82 @@ public final class AskWatchTouch {
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < painSite_.size(); i++) {
-          dataSize += computeStringSizeNoTag(painSite_.getRaw(i));
+        for (int i = 0; i < painLevel_.size(); i++) {
+          dataSize += computeStringSizeNoTag(painLevel_.getRaw(i));
         }
         size += dataSize;
-        size += 1 * getPainSiteList().size();
+        size += 1 * getPainLevelList().size();
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < limitation_.size(); i++) {
-          dataSize += computeStringSizeNoTag(limitation_.getRaw(i));
+        for (int i = 0; i < painDuration_.size(); i++) {
+          dataSize += computeStringSizeNoTag(painDuration_.getRaw(i));
         }
         size += dataSize;
-        size += 1 * getLimitationList().size();
+        size += 1 * getPainDurationList().size();
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < limited_.size(); i++) {
+          dataSize += computeStringSizeNoTag(limited_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getLimitedList().size();
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < painNature_.size(); i++) {
+          dataSize += computeStringSizeNoTag(painNature_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getPainNatureList().size();
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < painfulArea_.size(); i++) {
+          dataSize += computeStringSizeNoTag(painfulArea_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getPainfulAreaList().size();
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < pulseCondition_.size(); i++) {
+          dataSize += computeStringSizeNoTag(pulseCondition_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getPulseConditionList().size();
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < shoulderSymptoms_.size(); i++) {
+          dataSize += computeStringSizeNoTag(shoulderSymptoms_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getShoulderSymptomsList().size();
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < tongueImage_.size(); i++) {
+          dataSize += computeStringSizeNoTag(tongueImage_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getTongueImageList().size();
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(4, existTraumaHistory_);
+          .computeBoolSize(10, trauma_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, traumaHistory_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, traumaDescribe_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < duration_.size(); i++) {
-          dataSize += computeStringSizeNoTag(duration_.getRaw(i));
+        for (int i = 0; i < medicalHistory_.size(); i++) {
+          dataSize += computeStringSizeNoTag(medicalHistory_.getRaw(i));
         }
         size += dataSize;
-        size += 1 * getDurationList().size();
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < nature_.size(); i++) {
-          dataSize += computeStringSizeNoTag(nature_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getNatureList().size();
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < degree_.size(); i++) {
-          dataSize += computeStringSizeNoTag(degree_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getDegreeList().size();
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < symptom_.size(); i++) {
-          dataSize += computeStringSizeNoTag(symptom_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getSymptomList().size();
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < bodySymptom_.size(); i++) {
-          dataSize += computeStringSizeNoTag(bodySymptom_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getBodySymptomList().size();
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < tongueDiagnosis_.size(); i++) {
-          dataSize += computeStringSizeNoTag(tongueDiagnosis_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getTongueDiagnosisList().size();
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < pulseTaking_.size(); i++) {
-          dataSize += computeStringSizeNoTag(pulseTaking_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getPulseTakingList().size();
+        size += 1 * getMedicalHistoryList().size();
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5031,34 +5032,34 @@ public final class AskWatchTouch {
 
       if (getMedicalRecordId()
           != other.getMedicalRecordId()) return false;
-      if (!getPainSiteList()
-          .equals(other.getPainSiteList())) return false;
-      if (!getLimitationList()
-          .equals(other.getLimitationList())) return false;
-      if (hasExistTraumaHistory() != other.hasExistTraumaHistory()) return false;
-      if (hasExistTraumaHistory()) {
-        if (getExistTraumaHistory()
-            != other.getExistTraumaHistory()) return false;
+      if (!getPainLevelList()
+          .equals(other.getPainLevelList())) return false;
+      if (!getPainDurationList()
+          .equals(other.getPainDurationList())) return false;
+      if (!getLimitedList()
+          .equals(other.getLimitedList())) return false;
+      if (!getPainNatureList()
+          .equals(other.getPainNatureList())) return false;
+      if (!getPainfulAreaList()
+          .equals(other.getPainfulAreaList())) return false;
+      if (!getPulseConditionList()
+          .equals(other.getPulseConditionList())) return false;
+      if (!getShoulderSymptomsList()
+          .equals(other.getShoulderSymptomsList())) return false;
+      if (!getTongueImageList()
+          .equals(other.getTongueImageList())) return false;
+      if (hasTrauma() != other.hasTrauma()) return false;
+      if (hasTrauma()) {
+        if (getTrauma()
+            != other.getTrauma()) return false;
       }
-      if (hasTraumaHistory() != other.hasTraumaHistory()) return false;
-      if (hasTraumaHistory()) {
-        if (!getTraumaHistory()
-            .equals(other.getTraumaHistory())) return false;
+      if (hasTraumaDescribe() != other.hasTraumaDescribe()) return false;
+      if (hasTraumaDescribe()) {
+        if (!getTraumaDescribe()
+            .equals(other.getTraumaDescribe())) return false;
       }
-      if (!getDurationList()
-          .equals(other.getDurationList())) return false;
-      if (!getNatureList()
-          .equals(other.getNatureList())) return false;
-      if (!getDegreeList()
-          .equals(other.getDegreeList())) return false;
-      if (!getSymptomList()
-          .equals(other.getSymptomList())) return false;
-      if (!getBodySymptomList()
-          .equals(other.getBodySymptomList())) return false;
-      if (!getTongueDiagnosisList()
-          .equals(other.getTongueDiagnosisList())) return false;
-      if (!getPulseTakingList()
-          .equals(other.getPulseTakingList())) return false;
+      if (!getMedicalHistoryList()
+          .equals(other.getMedicalHistoryList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5072,49 +5073,50 @@ public final class AskWatchTouch {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + MEDICALRECORDID_FIELD_NUMBER;
       hash = (53 * hash) + getMedicalRecordId();
-      if (getPainSiteCount() > 0) {
-        hash = (37 * hash) + PAINSITE_FIELD_NUMBER;
-        hash = (53 * hash) + getPainSiteList().hashCode();
+      if (getPainLevelCount() > 0) {
+        hash = (37 * hash) + PAINLEVEL_FIELD_NUMBER;
+        hash = (53 * hash) + getPainLevelList().hashCode();
       }
-      if (getLimitationCount() > 0) {
-        hash = (37 * hash) + LIMITATION_FIELD_NUMBER;
-        hash = (53 * hash) + getLimitationList().hashCode();
+      if (getPainDurationCount() > 0) {
+        hash = (37 * hash) + PAINDURATION_FIELD_NUMBER;
+        hash = (53 * hash) + getPainDurationList().hashCode();
       }
-      if (hasExistTraumaHistory()) {
-        hash = (37 * hash) + EXISTTRAUMAHISTORY_FIELD_NUMBER;
-        hash = (53 * hash) + getExistTraumaHistory();
+      if (getLimitedCount() > 0) {
+        hash = (37 * hash) + LIMITED_FIELD_NUMBER;
+        hash = (53 * hash) + getLimitedList().hashCode();
       }
-      if (hasTraumaHistory()) {
-        hash = (37 * hash) + TRAUMAHISTORY_FIELD_NUMBER;
-        hash = (53 * hash) + getTraumaHistory().hashCode();
+      if (getPainNatureCount() > 0) {
+        hash = (37 * hash) + PAINNATURE_FIELD_NUMBER;
+        hash = (53 * hash) + getPainNatureList().hashCode();
       }
-      if (getDurationCount() > 0) {
-        hash = (37 * hash) + DURATION_FIELD_NUMBER;
-        hash = (53 * hash) + getDurationList().hashCode();
+      if (getPainfulAreaCount() > 0) {
+        hash = (37 * hash) + PAINFULAREA_FIELD_NUMBER;
+        hash = (53 * hash) + getPainfulAreaList().hashCode();
       }
-      if (getNatureCount() > 0) {
-        hash = (37 * hash) + NATURE_FIELD_NUMBER;
-        hash = (53 * hash) + getNatureList().hashCode();
+      if (getPulseConditionCount() > 0) {
+        hash = (37 * hash) + PULSECONDITION_FIELD_NUMBER;
+        hash = (53 * hash) + getPulseConditionList().hashCode();
       }
-      if (getDegreeCount() > 0) {
-        hash = (37 * hash) + DEGREE_FIELD_NUMBER;
-        hash = (53 * hash) + getDegreeList().hashCode();
+      if (getShoulderSymptomsCount() > 0) {
+        hash = (37 * hash) + SHOULDERSYMPTOMS_FIELD_NUMBER;
+        hash = (53 * hash) + getShoulderSymptomsList().hashCode();
       }
-      if (getSymptomCount() > 0) {
-        hash = (37 * hash) + SYMPTOM_FIELD_NUMBER;
-        hash = (53 * hash) + getSymptomList().hashCode();
+      if (getTongueImageCount() > 0) {
+        hash = (37 * hash) + TONGUEIMAGE_FIELD_NUMBER;
+        hash = (53 * hash) + getTongueImageList().hashCode();
       }
-      if (getBodySymptomCount() > 0) {
-        hash = (37 * hash) + BODYSYMPTOM_FIELD_NUMBER;
-        hash = (53 * hash) + getBodySymptomList().hashCode();
+      if (hasTrauma()) {
+        hash = (37 * hash) + TRAUMA_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getTrauma());
       }
-      if (getTongueDiagnosisCount() > 0) {
-        hash = (37 * hash) + TONGUEDIAGNOSIS_FIELD_NUMBER;
-        hash = (53 * hash) + getTongueDiagnosisList().hashCode();
+      if (hasTraumaDescribe()) {
+        hash = (37 * hash) + TRAUMADESCRIBE_FIELD_NUMBER;
+        hash = (53 * hash) + getTraumaDescribe().hashCode();
       }
-      if (getPulseTakingCount() > 0) {
-        hash = (37 * hash) + PULSETAKING_FIELD_NUMBER;
-        hash = (53 * hash) + getPulseTakingList().hashCode();
+      if (getMedicalHistoryCount() > 0) {
+        hash = (37 * hash) + MEDICALHISTORY_FIELD_NUMBER;
+        hash = (53 * hash) + getMedicalHistoryList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -5248,25 +5250,25 @@ public final class AskWatchTouch {
         super.clear();
         bitField0_ = 0;
         medicalRecordId_ = 0;
-        painSite_ =
+        painLevel_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        limitation_ =
+        painDuration_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        existTraumaHistory_ = 0;
-        traumaHistory_ = "";
-        duration_ =
+        limited_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        nature_ =
+        painNature_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        degree_ =
+        painfulArea_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        symptom_ =
+        pulseCondition_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        bodySymptom_ =
+        shoulderSymptoms_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        tongueDiagnosis_ =
+        tongueImage_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        pulseTaking_ =
+        trauma_ = false;
+        traumaDescribe_ = "";
+        medicalHistory_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
         return this;
       }
@@ -5305,49 +5307,49 @@ public final class AskWatchTouch {
           result.medicalRecordId_ = medicalRecordId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          painSite_.makeImmutable();
-          result.painSite_ = painSite_;
+          painLevel_.makeImmutable();
+          result.painLevel_ = painLevel_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          limitation_.makeImmutable();
-          result.limitation_ = limitation_;
+          painDuration_.makeImmutable();
+          result.painDuration_ = painDuration_;
         }
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.existTraumaHistory_ = existTraumaHistory_;
-          to_bitField0_ |= 0x00000001;
+          limited_.makeImmutable();
+          result.limited_ = limited_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.traumaHistory_ = traumaHistory_;
-          to_bitField0_ |= 0x00000002;
+          painNature_.makeImmutable();
+          result.painNature_ = painNature_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          duration_.makeImmutable();
-          result.duration_ = duration_;
+          painfulArea_.makeImmutable();
+          result.painfulArea_ = painfulArea_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          nature_.makeImmutable();
-          result.nature_ = nature_;
+          pulseCondition_.makeImmutable();
+          result.pulseCondition_ = pulseCondition_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          degree_.makeImmutable();
-          result.degree_ = degree_;
+          shoulderSymptoms_.makeImmutable();
+          result.shoulderSymptoms_ = shoulderSymptoms_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          symptom_.makeImmutable();
-          result.symptom_ = symptom_;
+          tongueImage_.makeImmutable();
+          result.tongueImage_ = tongueImage_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          bodySymptom_.makeImmutable();
-          result.bodySymptom_ = bodySymptom_;
+          result.trauma_ = trauma_;
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          tongueDiagnosis_.makeImmutable();
-          result.tongueDiagnosis_ = tongueDiagnosis_;
+          result.traumaDescribe_ = traumaDescribe_;
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
-          pulseTaking_.makeImmutable();
-          result.pulseTaking_ = pulseTaking_;
+          medicalHistory_.makeImmutable();
+          result.medicalHistory_ = medicalHistory_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -5399,101 +5401,101 @@ public final class AskWatchTouch {
         if (other.getMedicalRecordId() != 0) {
           setMedicalRecordId(other.getMedicalRecordId());
         }
-        if (!other.painSite_.isEmpty()) {
-          if (painSite_.isEmpty()) {
-            painSite_ = other.painSite_;
+        if (!other.painLevel_.isEmpty()) {
+          if (painLevel_.isEmpty()) {
+            painLevel_ = other.painLevel_;
             bitField0_ |= 0x00000002;
           } else {
-            ensurePainSiteIsMutable();
-            painSite_.addAll(other.painSite_);
+            ensurePainLevelIsMutable();
+            painLevel_.addAll(other.painLevel_);
           }
           onChanged();
         }
-        if (!other.limitation_.isEmpty()) {
-          if (limitation_.isEmpty()) {
-            limitation_ = other.limitation_;
+        if (!other.painDuration_.isEmpty()) {
+          if (painDuration_.isEmpty()) {
+            painDuration_ = other.painDuration_;
             bitField0_ |= 0x00000004;
           } else {
-            ensureLimitationIsMutable();
-            limitation_.addAll(other.limitation_);
+            ensurePainDurationIsMutable();
+            painDuration_.addAll(other.painDuration_);
           }
           onChanged();
         }
-        if (other.hasExistTraumaHistory()) {
-          setExistTraumaHistory(other.getExistTraumaHistory());
-        }
-        if (other.hasTraumaHistory()) {
-          traumaHistory_ = other.traumaHistory_;
-          bitField0_ |= 0x00000010;
+        if (!other.limited_.isEmpty()) {
+          if (limited_.isEmpty()) {
+            limited_ = other.limited_;
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureLimitedIsMutable();
+            limited_.addAll(other.limited_);
+          }
           onChanged();
         }
-        if (!other.duration_.isEmpty()) {
-          if (duration_.isEmpty()) {
-            duration_ = other.duration_;
+        if (!other.painNature_.isEmpty()) {
+          if (painNature_.isEmpty()) {
+            painNature_ = other.painNature_;
+            bitField0_ |= 0x00000010;
+          } else {
+            ensurePainNatureIsMutable();
+            painNature_.addAll(other.painNature_);
+          }
+          onChanged();
+        }
+        if (!other.painfulArea_.isEmpty()) {
+          if (painfulArea_.isEmpty()) {
+            painfulArea_ = other.painfulArea_;
             bitField0_ |= 0x00000020;
           } else {
-            ensureDurationIsMutable();
-            duration_.addAll(other.duration_);
+            ensurePainfulAreaIsMutable();
+            painfulArea_.addAll(other.painfulArea_);
           }
           onChanged();
         }
-        if (!other.nature_.isEmpty()) {
-          if (nature_.isEmpty()) {
-            nature_ = other.nature_;
+        if (!other.pulseCondition_.isEmpty()) {
+          if (pulseCondition_.isEmpty()) {
+            pulseCondition_ = other.pulseCondition_;
             bitField0_ |= 0x00000040;
           } else {
-            ensureNatureIsMutable();
-            nature_.addAll(other.nature_);
+            ensurePulseConditionIsMutable();
+            pulseCondition_.addAll(other.pulseCondition_);
           }
           onChanged();
         }
-        if (!other.degree_.isEmpty()) {
-          if (degree_.isEmpty()) {
-            degree_ = other.degree_;
+        if (!other.shoulderSymptoms_.isEmpty()) {
+          if (shoulderSymptoms_.isEmpty()) {
+            shoulderSymptoms_ = other.shoulderSymptoms_;
             bitField0_ |= 0x00000080;
           } else {
-            ensureDegreeIsMutable();
-            degree_.addAll(other.degree_);
+            ensureShoulderSymptomsIsMutable();
+            shoulderSymptoms_.addAll(other.shoulderSymptoms_);
           }
           onChanged();
         }
-        if (!other.symptom_.isEmpty()) {
-          if (symptom_.isEmpty()) {
-            symptom_ = other.symptom_;
+        if (!other.tongueImage_.isEmpty()) {
+          if (tongueImage_.isEmpty()) {
+            tongueImage_ = other.tongueImage_;
             bitField0_ |= 0x00000100;
           } else {
-            ensureSymptomIsMutable();
-            symptom_.addAll(other.symptom_);
+            ensureTongueImageIsMutable();
+            tongueImage_.addAll(other.tongueImage_);
           }
           onChanged();
         }
-        if (!other.bodySymptom_.isEmpty()) {
-          if (bodySymptom_.isEmpty()) {
-            bodySymptom_ = other.bodySymptom_;
-            bitField0_ |= 0x00000200;
-          } else {
-            ensureBodySymptomIsMutable();
-            bodySymptom_.addAll(other.bodySymptom_);
-          }
+        if (other.hasTrauma()) {
+          setTrauma(other.getTrauma());
+        }
+        if (other.hasTraumaDescribe()) {
+          traumaDescribe_ = other.traumaDescribe_;
+          bitField0_ |= 0x00000400;
           onChanged();
         }
-        if (!other.tongueDiagnosis_.isEmpty()) {
-          if (tongueDiagnosis_.isEmpty()) {
-            tongueDiagnosis_ = other.tongueDiagnosis_;
-            bitField0_ |= 0x00000400;
-          } else {
-            ensureTongueDiagnosisIsMutable();
-            tongueDiagnosis_.addAll(other.tongueDiagnosis_);
-          }
-          onChanged();
-        }
-        if (!other.pulseTaking_.isEmpty()) {
-          if (pulseTaking_.isEmpty()) {
-            pulseTaking_ = other.pulseTaking_;
+        if (!other.medicalHistory_.isEmpty()) {
+          if (medicalHistory_.isEmpty()) {
+            medicalHistory_ = other.medicalHistory_;
             bitField0_ |= 0x00000800;
           } else {
-            ensurePulseTakingIsMutable();
-            pulseTaking_.addAll(other.pulseTaking_);
+            ensureMedicalHistoryIsMutable();
+            medicalHistory_.addAll(other.medicalHistory_);
           }
           onChanged();
         }
@@ -5530,66 +5532,66 @@ public final class AskWatchTouch {
               } // case 8
               case 18: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensurePainSiteIsMutable();
-                painSite_.add(s);
+                ensurePainLevelIsMutable();
+                painLevel_.add(s);
                 break;
               } // case 18
               case 26: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensureLimitationIsMutable();
-                limitation_.add(s);
+                ensurePainDurationIsMutable();
+                painDuration_.add(s);
                 break;
               } // case 26
-              case 32: {
-                existTraumaHistory_ = input.readInt32();
-                bitField0_ |= 0x00000008;
+              case 34: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureLimitedIsMutable();
+                limited_.add(s);
                 break;
-              } // case 32
+              } // case 34
               case 42: {
-                traumaHistory_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensurePainNatureIsMutable();
+                painNature_.add(s);
                 break;
               } // case 42
               case 50: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensureDurationIsMutable();
-                duration_.add(s);
+                ensurePainfulAreaIsMutable();
+                painfulArea_.add(s);
                 break;
               } // case 50
               case 58: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensureNatureIsMutable();
-                nature_.add(s);
+                ensurePulseConditionIsMutable();
+                pulseCondition_.add(s);
                 break;
               } // case 58
               case 66: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensureDegreeIsMutable();
-                degree_.add(s);
+                ensureShoulderSymptomsIsMutable();
+                shoulderSymptoms_.add(s);
                 break;
               } // case 66
               case 74: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensureSymptomIsMutable();
-                symptom_.add(s);
+                ensureTongueImageIsMutable();
+                tongueImage_.add(s);
                 break;
               } // case 74
-              case 82: {
-                java.lang.String s = input.readStringRequireUtf8();
-                ensureBodySymptomIsMutable();
-                bodySymptom_.add(s);
+              case 80: {
+                trauma_ = input.readBool();
+                bitField0_ |= 0x00000200;
                 break;
-              } // case 82
+              } // case 80
               case 90: {
-                java.lang.String s = input.readStringRequireUtf8();
-                ensureTongueDiagnosisIsMutable();
-                tongueDiagnosis_.add(s);
+                traumaDescribe_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
                 break;
               } // case 90
               case 98: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensurePulseTakingIsMutable();
-                pulseTaking_.add(s);
+                ensureMedicalHistoryIsMutable();
+                medicalHistory_.add(s);
                 break;
               } // case 98
               default: {
@@ -5653,128 +5655,128 @@ public final class AskWatchTouch {
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList painSite_ =
+      private com.google.protobuf.LazyStringArrayList painLevel_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensurePainSiteIsMutable() {
-        if (!painSite_.isModifiable()) {
-          painSite_ = new com.google.protobuf.LazyStringArrayList(painSite_);
+      private void ensurePainLevelIsMutable() {
+        if (!painLevel_.isModifiable()) {
+          painLevel_ = new com.google.protobuf.LazyStringArrayList(painLevel_);
         }
         bitField0_ |= 0x00000002;
       }
       /**
        * <pre>
-       * 疼痛部位
+       * 疼痛程度
        * </pre>
        *
-       * <code>repeated string painSite = 2;</code>
-       * @return A list containing the painSite.
+       * <code>repeated string painLevel = 2;</code>
+       * @return A list containing the painLevel.
        */
       public com.google.protobuf.ProtocolStringList
-          getPainSiteList() {
-        painSite_.makeImmutable();
-        return painSite_;
+          getPainLevelList() {
+        painLevel_.makeImmutable();
+        return painLevel_;
       }
       /**
        * <pre>
-       * 疼痛部位
+       * 疼痛程度
        * </pre>
        *
-       * <code>repeated string painSite = 2;</code>
-       * @return The count of painSite.
+       * <code>repeated string painLevel = 2;</code>
+       * @return The count of painLevel.
        */
-      public int getPainSiteCount() {
-        return painSite_.size();
+      public int getPainLevelCount() {
+        return painLevel_.size();
       }
       /**
        * <pre>
-       * 疼痛部位
+       * 疼痛程度
        * </pre>
        *
-       * <code>repeated string painSite = 2;</code>
+       * <code>repeated string painLevel = 2;</code>
        * @param index The index of the element to return.
-       * @return The painSite at the given index.
+       * @return The painLevel at the given index.
        */
-      public java.lang.String getPainSite(int index) {
-        return painSite_.get(index);
+      public java.lang.String getPainLevel(int index) {
+        return painLevel_.get(index);
       }
       /**
        * <pre>
-       * 疼痛部位
+       * 疼痛程度
        * </pre>
        *
-       * <code>repeated string painSite = 2;</code>
+       * <code>repeated string painLevel = 2;</code>
        * @param index The index of the value to return.
-       * @return The bytes of the painSite at the given index.
+       * @return The bytes of the painLevel at the given index.
        */
       public com.google.protobuf.ByteString
-          getPainSiteBytes(int index) {
-        return painSite_.getByteString(index);
+          getPainLevelBytes(int index) {
+        return painLevel_.getByteString(index);
       }
       /**
        * <pre>
-       * 疼痛部位
+       * 疼痛程度
        * </pre>
        *
-       * <code>repeated string painSite = 2;</code>
+       * <code>repeated string painLevel = 2;</code>
        * @param index The index to set the value at.
-       * @param value The painSite to set.
+       * @param value The painLevel to set.
        * @return This builder for chaining.
        */
-      public Builder setPainSite(
+      public Builder setPainLevel(
           int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensurePainSiteIsMutable();
-        painSite_.set(index, value);
+        ensurePainLevelIsMutable();
+        painLevel_.set(index, value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 疼痛部位
+       * 疼痛程度
        * </pre>
        *
-       * <code>repeated string painSite = 2;</code>
-       * @param value The painSite to add.
+       * <code>repeated string painLevel = 2;</code>
+       * @param value The painLevel to add.
        * @return This builder for chaining.
        */
-      public Builder addPainSite(
+      public Builder addPainLevel(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensurePainSiteIsMutable();
-        painSite_.add(value);
+        ensurePainLevelIsMutable();
+        painLevel_.add(value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 疼痛部位
+       * 疼痛程度
        * </pre>
        *
-       * <code>repeated string painSite = 2;</code>
-       * @param values The painSite to add.
+       * <code>repeated string painLevel = 2;</code>
+       * @param values The painLevel to add.
        * @return This builder for chaining.
        */
-      public Builder addAllPainSite(
+      public Builder addAllPainLevel(
           java.lang.Iterable<java.lang.String> values) {
-        ensurePainSiteIsMutable();
+        ensurePainLevelIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, painSite_);
+            values, painLevel_);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 疼痛部位
+       * 疼痛程度
        * </pre>
        *
-       * <code>repeated string painSite = 2;</code>
+       * <code>repeated string painLevel = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPainSite() {
-        painSite_ =
+      public Builder clearPainLevel() {
+        painLevel_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000002);;
         onChanged();
@@ -5782,146 +5784,146 @@ public final class AskWatchTouch {
       }
       /**
        * <pre>
-       * 疼痛部位
+       * 疼痛程度
        * </pre>
        *
-       * <code>repeated string painSite = 2;</code>
-       * @param value The bytes of the painSite to add.
+       * <code>repeated string painLevel = 2;</code>
+       * @param value The bytes of the painLevel to add.
        * @return This builder for chaining.
        */
-      public Builder addPainSiteBytes(
+      public Builder addPainLevelBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensurePainSiteIsMutable();
-        painSite_.add(value);
+        ensurePainLevelIsMutable();
+        painLevel_.add(value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList limitation_ =
+      private com.google.protobuf.LazyStringArrayList painDuration_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureLimitationIsMutable() {
-        if (!limitation_.isModifiable()) {
-          limitation_ = new com.google.protobuf.LazyStringArrayList(limitation_);
+      private void ensurePainDurationIsMutable() {
+        if (!painDuration_.isModifiable()) {
+          painDuration_ = new com.google.protobuf.LazyStringArrayList(painDuration_);
         }
         bitField0_ |= 0x00000004;
       }
       /**
        * <pre>
-       * 肩部活动是否有受限
+       * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string limitation = 3;</code>
-       * @return A list containing the limitation.
+       * <code>repeated string painDuration = 3;</code>
+       * @return A list containing the painDuration.
        */
       public com.google.protobuf.ProtocolStringList
-          getLimitationList() {
-        limitation_.makeImmutable();
-        return limitation_;
+          getPainDurationList() {
+        painDuration_.makeImmutable();
+        return painDuration_;
       }
       /**
        * <pre>
-       * 肩部活动是否有受限
+       * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string limitation = 3;</code>
-       * @return The count of limitation.
+       * <code>repeated string painDuration = 3;</code>
+       * @return The count of painDuration.
        */
-      public int getLimitationCount() {
-        return limitation_.size();
+      public int getPainDurationCount() {
+        return painDuration_.size();
       }
       /**
        * <pre>
-       * 肩部活动是否有受限
+       * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string limitation = 3;</code>
+       * <code>repeated string painDuration = 3;</code>
        * @param index The index of the element to return.
-       * @return The limitation at the given index.
+       * @return The painDuration at the given index.
        */
-      public java.lang.String getLimitation(int index) {
-        return limitation_.get(index);
+      public java.lang.String getPainDuration(int index) {
+        return painDuration_.get(index);
       }
       /**
        * <pre>
-       * 肩部活动是否有受限
+       * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string limitation = 3;</code>
+       * <code>repeated string painDuration = 3;</code>
        * @param index The index of the value to return.
-       * @return The bytes of the limitation at the given index.
+       * @return The bytes of the painDuration at the given index.
        */
       public com.google.protobuf.ByteString
-          getLimitationBytes(int index) {
-        return limitation_.getByteString(index);
+          getPainDurationBytes(int index) {
+        return painDuration_.getByteString(index);
       }
       /**
        * <pre>
-       * 肩部活动是否有受限
+       * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string limitation = 3;</code>
+       * <code>repeated string painDuration = 3;</code>
        * @param index The index to set the value at.
-       * @param value The limitation to set.
+       * @param value The painDuration to set.
        * @return This builder for chaining.
        */
-      public Builder setLimitation(
+      public Builder setPainDuration(
           int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureLimitationIsMutable();
-        limitation_.set(index, value);
+        ensurePainDurationIsMutable();
+        painDuration_.set(index, value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 肩部活动是否有受限
+       * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string limitation = 3;</code>
-       * @param value The limitation to add.
+       * <code>repeated string painDuration = 3;</code>
+       * @param value The painDuration to add.
        * @return This builder for chaining.
        */
-      public Builder addLimitation(
+      public Builder addPainDuration(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureLimitationIsMutable();
-        limitation_.add(value);
+        ensurePainDurationIsMutable();
+        painDuration_.add(value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 肩部活动是否有受限
+       * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string limitation = 3;</code>
-       * @param values The limitation to add.
+       * <code>repeated string painDuration = 3;</code>
+       * @param values The painDuration to add.
        * @return This builder for chaining.
        */
-      public Builder addAllLimitation(
+      public Builder addAllPainDuration(
           java.lang.Iterable<java.lang.String> values) {
-        ensureLimitationIsMutable();
+        ensurePainDurationIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, limitation_);
+            values, painDuration_);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 肩部活动是否有受限
+       * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string limitation = 3;</code>
+       * <code>repeated string painDuration = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLimitation() {
-        limitation_ =
+      public Builder clearPainDuration() {
+        painDuration_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000004);;
         onChanged();
@@ -5929,107 +5931,989 @@ public final class AskWatchTouch {
       }
       /**
        * <pre>
-       * 肩部活动是否有受限
+       * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string limitation = 3;</code>
-       * @param value The bytes of the limitation to add.
+       * <code>repeated string painDuration = 3;</code>
+       * @param value The bytes of the painDuration to add.
        * @return This builder for chaining.
        */
-      public Builder addLimitationBytes(
+      public Builder addPainDurationBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensureLimitationIsMutable();
-        limitation_.add(value);
+        ensurePainDurationIsMutable();
+        painDuration_.add(value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
 
-      private int existTraumaHistory_ ;
-      /**
-       * <pre>
-       * 是否有外伤史 1:有  2:没有
-       * </pre>
-       *
-       * <code>optional int32 existTraumaHistory = 4;</code>
-       * @return Whether the existTraumaHistory field is set.
-       */
-      @java.lang.Override
-      public boolean hasExistTraumaHistory() {
-        return ((bitField0_ & 0x00000008) != 0);
+      private com.google.protobuf.LazyStringArrayList limited_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureLimitedIsMutable() {
+        if (!limited_.isModifiable()) {
+          limited_ = new com.google.protobuf.LazyStringArrayList(limited_);
+        }
+        bitField0_ |= 0x00000008;
       }
       /**
        * <pre>
-       * 是否有外伤史 1:有  2:没有
+       * 肩部活动是否有受限
        * </pre>
        *
-       * <code>optional int32 existTraumaHistory = 4;</code>
-       * @return The existTraumaHistory.
+       * <code>repeated string limited = 4;</code>
+       * @return A list containing the limited.
        */
-      @java.lang.Override
-      public int getExistTraumaHistory() {
-        return existTraumaHistory_;
+      public com.google.protobuf.ProtocolStringList
+          getLimitedList() {
+        limited_.makeImmutable();
+        return limited_;
       }
       /**
        * <pre>
-       * 是否有外伤史 1:有  2:没有
+       * 肩部活动是否有受限
        * </pre>
        *
-       * <code>optional int32 existTraumaHistory = 4;</code>
-       * @param value The existTraumaHistory to set.
+       * <code>repeated string limited = 4;</code>
+       * @return The count of limited.
+       */
+      public int getLimitedCount() {
+        return limited_.size();
+      }
+      /**
+       * <pre>
+       * 肩部活动是否有受限
+       * </pre>
+       *
+       * <code>repeated string limited = 4;</code>
+       * @param index The index of the element to return.
+       * @return The limited at the given index.
+       */
+      public java.lang.String getLimited(int index) {
+        return limited_.get(index);
+      }
+      /**
+       * <pre>
+       * 肩部活动是否有受限
+       * </pre>
+       *
+       * <code>repeated string limited = 4;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the limited at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getLimitedBytes(int index) {
+        return limited_.getByteString(index);
+      }
+      /**
+       * <pre>
+       * 肩部活动是否有受限
+       * </pre>
+       *
+       * <code>repeated string limited = 4;</code>
+       * @param index The index to set the value at.
+       * @param value The limited to set.
        * @return This builder for chaining.
        */
-      public Builder setExistTraumaHistory(int value) {
-
-        existTraumaHistory_ = value;
+      public Builder setLimited(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureLimitedIsMutable();
+        limited_.set(index, value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 是否有外伤史 1:有  2:没有
+       * 肩部活动是否有受限
        * </pre>
        *
-       * <code>optional int32 existTraumaHistory = 4;</code>
+       * <code>repeated string limited = 4;</code>
+       * @param value The limited to add.
        * @return This builder for chaining.
        */
-      public Builder clearExistTraumaHistory() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        existTraumaHistory_ = 0;
+      public Builder addLimited(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureLimitedIsMutable();
+        limited_.add(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 肩部活动是否有受限
+       * </pre>
+       *
+       * <code>repeated string limited = 4;</code>
+       * @param values The limited to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllLimited(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureLimitedIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, limited_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 肩部活动是否有受限
+       * </pre>
+       *
+       * <code>repeated string limited = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLimited() {
+        limited_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000008);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 肩部活动是否有受限
+       * </pre>
+       *
+       * <code>repeated string limited = 4;</code>
+       * @param value The bytes of the limited to add.
+       * @return This builder for chaining.
+       */
+      public Builder addLimitedBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureLimitedIsMutable();
+        limited_.add(value);
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
 
-      private java.lang.Object traumaHistory_ = "";
+      private com.google.protobuf.LazyStringArrayList painNature_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensurePainNatureIsMutable() {
+        if (!painNature_.isModifiable()) {
+          painNature_ = new com.google.protobuf.LazyStringArrayList(painNature_);
+        }
+        bitField0_ |= 0x00000010;
+      }
+      /**
+       * <pre>
+       * 疼痛性质
+       * </pre>
+       *
+       * <code>repeated string painNature = 5;</code>
+       * @return A list containing the painNature.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getPainNatureList() {
+        painNature_.makeImmutable();
+        return painNature_;
+      }
+      /**
+       * <pre>
+       * 疼痛性质
+       * </pre>
+       *
+       * <code>repeated string painNature = 5;</code>
+       * @return The count of painNature.
+       */
+      public int getPainNatureCount() {
+        return painNature_.size();
+      }
+      /**
+       * <pre>
+       * 疼痛性质
+       * </pre>
+       *
+       * <code>repeated string painNature = 5;</code>
+       * @param index The index of the element to return.
+       * @return The painNature at the given index.
+       */
+      public java.lang.String getPainNature(int index) {
+        return painNature_.get(index);
+      }
+      /**
+       * <pre>
+       * 疼痛性质
+       * </pre>
+       *
+       * <code>repeated string painNature = 5;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the painNature at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getPainNatureBytes(int index) {
+        return painNature_.getByteString(index);
+      }
+      /**
+       * <pre>
+       * 疼痛性质
+       * </pre>
+       *
+       * <code>repeated string painNature = 5;</code>
+       * @param index The index to set the value at.
+       * @param value The painNature to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPainNature(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensurePainNatureIsMutable();
+        painNature_.set(index, value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 疼痛性质
+       * </pre>
+       *
+       * <code>repeated string painNature = 5;</code>
+       * @param value The painNature to add.
+       * @return This builder for chaining.
+       */
+      public Builder addPainNature(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensurePainNatureIsMutable();
+        painNature_.add(value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 疼痛性质
+       * </pre>
+       *
+       * <code>repeated string painNature = 5;</code>
+       * @param values The painNature to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllPainNature(
+          java.lang.Iterable<java.lang.String> values) {
+        ensurePainNatureIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, painNature_);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 疼痛性质
+       * </pre>
+       *
+       * <code>repeated string painNature = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPainNature() {
+        painNature_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000010);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 疼痛性质
+       * </pre>
+       *
+       * <code>repeated string painNature = 5;</code>
+       * @param value The bytes of the painNature to add.
+       * @return This builder for chaining.
+       */
+      public Builder addPainNatureBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensurePainNatureIsMutable();
+        painNature_.add(value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.LazyStringArrayList painfulArea_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensurePainfulAreaIsMutable() {
+        if (!painfulArea_.isModifiable()) {
+          painfulArea_ = new com.google.protobuf.LazyStringArrayList(painfulArea_);
+        }
+        bitField0_ |= 0x00000020;
+      }
+      /**
+       * <pre>
+       * 疼痛部位
+       * </pre>
+       *
+       * <code>repeated string painfulArea = 6;</code>
+       * @return A list containing the painfulArea.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getPainfulAreaList() {
+        painfulArea_.makeImmutable();
+        return painfulArea_;
+      }
+      /**
+       * <pre>
+       * 疼痛部位
+       * </pre>
+       *
+       * <code>repeated string painfulArea = 6;</code>
+       * @return The count of painfulArea.
+       */
+      public int getPainfulAreaCount() {
+        return painfulArea_.size();
+      }
+      /**
+       * <pre>
+       * 疼痛部位
+       * </pre>
+       *
+       * <code>repeated string painfulArea = 6;</code>
+       * @param index The index of the element to return.
+       * @return The painfulArea at the given index.
+       */
+      public java.lang.String getPainfulArea(int index) {
+        return painfulArea_.get(index);
+      }
+      /**
+       * <pre>
+       * 疼痛部位
+       * </pre>
+       *
+       * <code>repeated string painfulArea = 6;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the painfulArea at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getPainfulAreaBytes(int index) {
+        return painfulArea_.getByteString(index);
+      }
+      /**
+       * <pre>
+       * 疼痛部位
+       * </pre>
+       *
+       * <code>repeated string painfulArea = 6;</code>
+       * @param index The index to set the value at.
+       * @param value The painfulArea to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPainfulArea(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensurePainfulAreaIsMutable();
+        painfulArea_.set(index, value);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 疼痛部位
+       * </pre>
+       *
+       * <code>repeated string painfulArea = 6;</code>
+       * @param value The painfulArea to add.
+       * @return This builder for chaining.
+       */
+      public Builder addPainfulArea(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensurePainfulAreaIsMutable();
+        painfulArea_.add(value);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 疼痛部位
+       * </pre>
+       *
+       * <code>repeated string painfulArea = 6;</code>
+       * @param values The painfulArea to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllPainfulArea(
+          java.lang.Iterable<java.lang.String> values) {
+        ensurePainfulAreaIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, painfulArea_);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 疼痛部位
+       * </pre>
+       *
+       * <code>repeated string painfulArea = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPainfulArea() {
+        painfulArea_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000020);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 疼痛部位
+       * </pre>
+       *
+       * <code>repeated string painfulArea = 6;</code>
+       * @param value The bytes of the painfulArea to add.
+       * @return This builder for chaining.
+       */
+      public Builder addPainfulAreaBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensurePainfulAreaIsMutable();
+        painfulArea_.add(value);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.LazyStringArrayList pulseCondition_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensurePulseConditionIsMutable() {
+        if (!pulseCondition_.isModifiable()) {
+          pulseCondition_ = new com.google.protobuf.LazyStringArrayList(pulseCondition_);
+        }
+        bitField0_ |= 0x00000040;
+      }
+      /**
+       * <pre>
+       * 脉诊
+       * </pre>
+       *
+       * <code>repeated string pulseCondition = 7;</code>
+       * @return A list containing the pulseCondition.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getPulseConditionList() {
+        pulseCondition_.makeImmutable();
+        return pulseCondition_;
+      }
+      /**
+       * <pre>
+       * 脉诊
+       * </pre>
+       *
+       * <code>repeated string pulseCondition = 7;</code>
+       * @return The count of pulseCondition.
+       */
+      public int getPulseConditionCount() {
+        return pulseCondition_.size();
+      }
+      /**
+       * <pre>
+       * 脉诊
+       * </pre>
+       *
+       * <code>repeated string pulseCondition = 7;</code>
+       * @param index The index of the element to return.
+       * @return The pulseCondition at the given index.
+       */
+      public java.lang.String getPulseCondition(int index) {
+        return pulseCondition_.get(index);
+      }
+      /**
+       * <pre>
+       * 脉诊
+       * </pre>
+       *
+       * <code>repeated string pulseCondition = 7;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the pulseCondition at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getPulseConditionBytes(int index) {
+        return pulseCondition_.getByteString(index);
+      }
+      /**
+       * <pre>
+       * 脉诊
+       * </pre>
+       *
+       * <code>repeated string pulseCondition = 7;</code>
+       * @param index The index to set the value at.
+       * @param value The pulseCondition to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPulseCondition(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensurePulseConditionIsMutable();
+        pulseCondition_.set(index, value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉诊
+       * </pre>
+       *
+       * <code>repeated string pulseCondition = 7;</code>
+       * @param value The pulseCondition to add.
+       * @return This builder for chaining.
+       */
+      public Builder addPulseCondition(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensurePulseConditionIsMutable();
+        pulseCondition_.add(value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉诊
+       * </pre>
+       *
+       * <code>repeated string pulseCondition = 7;</code>
+       * @param values The pulseCondition to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllPulseCondition(
+          java.lang.Iterable<java.lang.String> values) {
+        ensurePulseConditionIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, pulseCondition_);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉诊
+       * </pre>
+       *
+       * <code>repeated string pulseCondition = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPulseCondition() {
+        pulseCondition_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000040);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉诊
+       * </pre>
+       *
+       * <code>repeated string pulseCondition = 7;</code>
+       * @param value The bytes of the pulseCondition to add.
+       * @return This builder for chaining.
+       */
+      public Builder addPulseConditionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensurePulseConditionIsMutable();
+        pulseCondition_.add(value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.LazyStringArrayList shoulderSymptoms_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureShoulderSymptomsIsMutable() {
+        if (!shoulderSymptoms_.isModifiable()) {
+          shoulderSymptoms_ = new com.google.protobuf.LazyStringArrayList(shoulderSymptoms_);
+        }
+        bitField0_ |= 0x00000080;
+      }
+      /**
+       * <pre>
+       * 肩部存在症状
+       * </pre>
+       *
+       * <code>repeated string shoulderSymptoms = 8;</code>
+       * @return A list containing the shoulderSymptoms.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getShoulderSymptomsList() {
+        shoulderSymptoms_.makeImmutable();
+        return shoulderSymptoms_;
+      }
+      /**
+       * <pre>
+       * 肩部存在症状
+       * </pre>
+       *
+       * <code>repeated string shoulderSymptoms = 8;</code>
+       * @return The count of shoulderSymptoms.
+       */
+      public int getShoulderSymptomsCount() {
+        return shoulderSymptoms_.size();
+      }
+      /**
+       * <pre>
+       * 肩部存在症状
+       * </pre>
+       *
+       * <code>repeated string shoulderSymptoms = 8;</code>
+       * @param index The index of the element to return.
+       * @return The shoulderSymptoms at the given index.
+       */
+      public java.lang.String getShoulderSymptoms(int index) {
+        return shoulderSymptoms_.get(index);
+      }
+      /**
+       * <pre>
+       * 肩部存在症状
+       * </pre>
+       *
+       * <code>repeated string shoulderSymptoms = 8;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the shoulderSymptoms at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getShoulderSymptomsBytes(int index) {
+        return shoulderSymptoms_.getByteString(index);
+      }
+      /**
+       * <pre>
+       * 肩部存在症状
+       * </pre>
+       *
+       * <code>repeated string shoulderSymptoms = 8;</code>
+       * @param index The index to set the value at.
+       * @param value The shoulderSymptoms to set.
+       * @return This builder for chaining.
+       */
+      public Builder setShoulderSymptoms(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureShoulderSymptomsIsMutable();
+        shoulderSymptoms_.set(index, value);
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 肩部存在症状
+       * </pre>
+       *
+       * <code>repeated string shoulderSymptoms = 8;</code>
+       * @param value The shoulderSymptoms to add.
+       * @return This builder for chaining.
+       */
+      public Builder addShoulderSymptoms(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureShoulderSymptomsIsMutable();
+        shoulderSymptoms_.add(value);
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 肩部存在症状
+       * </pre>
+       *
+       * <code>repeated string shoulderSymptoms = 8;</code>
+       * @param values The shoulderSymptoms to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllShoulderSymptoms(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureShoulderSymptomsIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, shoulderSymptoms_);
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 肩部存在症状
+       * </pre>
+       *
+       * <code>repeated string shoulderSymptoms = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearShoulderSymptoms() {
+        shoulderSymptoms_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000080);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 肩部存在症状
+       * </pre>
+       *
+       * <code>repeated string shoulderSymptoms = 8;</code>
+       * @param value The bytes of the shoulderSymptoms to add.
+       * @return This builder for chaining.
+       */
+      public Builder addShoulderSymptomsBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureShoulderSymptomsIsMutable();
+        shoulderSymptoms_.add(value);
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.LazyStringArrayList tongueImage_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureTongueImageIsMutable() {
+        if (!tongueImage_.isModifiable()) {
+          tongueImage_ = new com.google.protobuf.LazyStringArrayList(tongueImage_);
+        }
+        bitField0_ |= 0x00000100;
+      }
+      /**
+       * <pre>
+       * 舌诊
+       * </pre>
+       *
+       * <code>repeated string tongueImage = 9;</code>
+       * @return A list containing the tongueImage.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getTongueImageList() {
+        tongueImage_.makeImmutable();
+        return tongueImage_;
+      }
+      /**
+       * <pre>
+       * 舌诊
+       * </pre>
+       *
+       * <code>repeated string tongueImage = 9;</code>
+       * @return The count of tongueImage.
+       */
+      public int getTongueImageCount() {
+        return tongueImage_.size();
+      }
+      /**
+       * <pre>
+       * 舌诊
+       * </pre>
+       *
+       * <code>repeated string tongueImage = 9;</code>
+       * @param index The index of the element to return.
+       * @return The tongueImage at the given index.
+       */
+      public java.lang.String getTongueImage(int index) {
+        return tongueImage_.get(index);
+      }
+      /**
+       * <pre>
+       * 舌诊
+       * </pre>
+       *
+       * <code>repeated string tongueImage = 9;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the tongueImage at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getTongueImageBytes(int index) {
+        return tongueImage_.getByteString(index);
+      }
+      /**
+       * <pre>
+       * 舌诊
+       * </pre>
+       *
+       * <code>repeated string tongueImage = 9;</code>
+       * @param index The index to set the value at.
+       * @param value The tongueImage to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTongueImage(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureTongueImageIsMutable();
+        tongueImage_.set(index, value);
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 舌诊
+       * </pre>
+       *
+       * <code>repeated string tongueImage = 9;</code>
+       * @param value The tongueImage to add.
+       * @return This builder for chaining.
+       */
+      public Builder addTongueImage(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureTongueImageIsMutable();
+        tongueImage_.add(value);
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 舌诊
+       * </pre>
+       *
+       * <code>repeated string tongueImage = 9;</code>
+       * @param values The tongueImage to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllTongueImage(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureTongueImageIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, tongueImage_);
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 舌诊
+       * </pre>
+       *
+       * <code>repeated string tongueImage = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTongueImage() {
+        tongueImage_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000100);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 舌诊
+       * </pre>
+       *
+       * <code>repeated string tongueImage = 9;</code>
+       * @param value The bytes of the tongueImage to add.
+       * @return This builder for chaining.
+       */
+      public Builder addTongueImageBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureTongueImageIsMutable();
+        tongueImage_.add(value);
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private boolean trauma_ ;
+      /**
+       * <pre>
+       * 是否有外伤史 1:有  2:没有
+       * </pre>
+       *
+       * <code>optional bool trauma = 10;</code>
+       * @return Whether the trauma field is set.
+       */
+      @java.lang.Override
+      public boolean hasTrauma() {
+        return ((bitField0_ & 0x00000200) != 0);
+      }
+      /**
+       * <pre>
+       * 是否有外伤史 1:有  2:没有
+       * </pre>
+       *
+       * <code>optional bool trauma = 10;</code>
+       * @return The trauma.
+       */
+      @java.lang.Override
+      public boolean getTrauma() {
+        return trauma_;
+      }
+      /**
+       * <pre>
+       * 是否有外伤史 1:有  2:没有
+       * </pre>
+       *
+       * <code>optional bool trauma = 10;</code>
+       * @param value The trauma to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTrauma(boolean value) {
+
+        trauma_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 是否有外伤史 1:有  2:没有
+       * </pre>
+       *
+       * <code>optional bool trauma = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTrauma() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        trauma_ = false;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object traumaDescribe_ = "";
       /**
        * <pre>
        * 外伤史的详细内容
        * </pre>
        *
-       * <code>optional string traumaHistory = 5;</code>
-       * @return Whether the traumaHistory field is set.
+       * <code>optional string traumaDescribe = 11;</code>
+       * @return Whether the traumaDescribe field is set.
        */
-      public boolean hasTraumaHistory() {
-        return ((bitField0_ & 0x00000010) != 0);
+      public boolean hasTraumaDescribe() {
+        return ((bitField0_ & 0x00000400) != 0);
       }
       /**
        * <pre>
        * 外伤史的详细内容
        * </pre>
        *
-       * <code>optional string traumaHistory = 5;</code>
-       * @return The traumaHistory.
+       * <code>optional string traumaDescribe = 11;</code>
+       * @return The traumaDescribe.
        */
-      public java.lang.String getTraumaHistory() {
-        java.lang.Object ref = traumaHistory_;
+      public java.lang.String getTraumaDescribe() {
+        java.lang.Object ref = traumaDescribe_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          traumaHistory_ = s;
+          traumaDescribe_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -6040,17 +6924,17 @@ public final class AskWatchTouch {
        * 外伤史的详细内容
        * </pre>
        *
-       * <code>optional string traumaHistory = 5;</code>
-       * @return The bytes for traumaHistory.
+       * <code>optional string traumaDescribe = 11;</code>
+       * @return The bytes for traumaDescribe.
        */
       public com.google.protobuf.ByteString
-          getTraumaHistoryBytes() {
-        java.lang.Object ref = traumaHistory_;
+          getTraumaDescribeBytes() {
+        java.lang.Object ref = traumaDescribe_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          traumaHistory_ = b;
+          traumaDescribe_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -6061,15 +6945,15 @@ public final class AskWatchTouch {
        * 外伤史的详细内容
        * </pre>
        *
-       * <code>optional string traumaHistory = 5;</code>
-       * @param value The traumaHistory to set.
+       * <code>optional string traumaDescribe = 11;</code>
+       * @param value The traumaDescribe to set.
        * @return This builder for chaining.
        */
-      public Builder setTraumaHistory(
+      public Builder setTraumaDescribe(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        traumaHistory_ = value;
-        bitField0_ |= 0x00000010;
+        traumaDescribe_ = value;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -6078,12 +6962,12 @@ public final class AskWatchTouch {
        * 外伤史的详细内容
        * </pre>
        *
-       * <code>optional string traumaHistory = 5;</code>
+       * <code>optional string traumaDescribe = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearTraumaHistory() {
-        traumaHistory_ = getDefaultInstance().getTraumaHistory();
-        bitField0_ = (bitField0_ & ~0x00000010);
+      public Builder clearTraumaDescribe() {
+        traumaDescribe_ = getDefaultInstance().getTraumaDescribe();
+        bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
       }
@@ -6092,1024 +6976,142 @@ public final class AskWatchTouch {
        * 外伤史的详细内容
        * </pre>
        *
-       * <code>optional string traumaHistory = 5;</code>
-       * @param value The bytes for traumaHistory to set.
+       * <code>optional string traumaDescribe = 11;</code>
+       * @param value The bytes for traumaDescribe to set.
        * @return This builder for chaining.
        */
-      public Builder setTraumaHistoryBytes(
+      public Builder setTraumaDescribeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        traumaHistory_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.LazyStringArrayList duration_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureDurationIsMutable() {
-        if (!duration_.isModifiable()) {
-          duration_ = new com.google.protobuf.LazyStringArrayList(duration_);
-        }
-        bitField0_ |= 0x00000020;
-      }
-      /**
-       * <pre>
-       * 疼痛持续时长
-       * </pre>
-       *
-       * <code>repeated string duration = 6;</code>
-       * @return A list containing the duration.
-       */
-      public com.google.protobuf.ProtocolStringList
-          getDurationList() {
-        duration_.makeImmutable();
-        return duration_;
-      }
-      /**
-       * <pre>
-       * 疼痛持续时长
-       * </pre>
-       *
-       * <code>repeated string duration = 6;</code>
-       * @return The count of duration.
-       */
-      public int getDurationCount() {
-        return duration_.size();
-      }
-      /**
-       * <pre>
-       * 疼痛持续时长
-       * </pre>
-       *
-       * <code>repeated string duration = 6;</code>
-       * @param index The index of the element to return.
-       * @return The duration at the given index.
-       */
-      public java.lang.String getDuration(int index) {
-        return duration_.get(index);
-      }
-      /**
-       * <pre>
-       * 疼痛持续时长
-       * </pre>
-       *
-       * <code>repeated string duration = 6;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the duration at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getDurationBytes(int index) {
-        return duration_.getByteString(index);
-      }
-      /**
-       * <pre>
-       * 疼痛持续时长
-       * </pre>
-       *
-       * <code>repeated string duration = 6;</code>
-       * @param index The index to set the value at.
-       * @param value The duration to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDuration(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureDurationIsMutable();
-        duration_.set(index, value);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛持续时长
-       * </pre>
-       *
-       * <code>repeated string duration = 6;</code>
-       * @param value The duration to add.
-       * @return This builder for chaining.
-       */
-      public Builder addDuration(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureDurationIsMutable();
-        duration_.add(value);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛持续时长
-       * </pre>
-       *
-       * <code>repeated string duration = 6;</code>
-       * @param values The duration to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllDuration(
-          java.lang.Iterable<java.lang.String> values) {
-        ensureDurationIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, duration_);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛持续时长
-       * </pre>
-       *
-       * <code>repeated string duration = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDuration() {
-        duration_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000020);;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛持续时长
-       * </pre>
-       *
-       * <code>repeated string duration = 6;</code>
-       * @param value The bytes of the duration to add.
-       * @return This builder for chaining.
-       */
-      public Builder addDurationBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        ensureDurationIsMutable();
-        duration_.add(value);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.LazyStringArrayList nature_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureNatureIsMutable() {
-        if (!nature_.isModifiable()) {
-          nature_ = new com.google.protobuf.LazyStringArrayList(nature_);
-        }
-        bitField0_ |= 0x00000040;
-      }
-      /**
-       * <pre>
-       * 疼痛性质
-       * </pre>
-       *
-       * <code>repeated string nature = 7;</code>
-       * @return A list containing the nature.
-       */
-      public com.google.protobuf.ProtocolStringList
-          getNatureList() {
-        nature_.makeImmutable();
-        return nature_;
-      }
-      /**
-       * <pre>
-       * 疼痛性质
-       * </pre>
-       *
-       * <code>repeated string nature = 7;</code>
-       * @return The count of nature.
-       */
-      public int getNatureCount() {
-        return nature_.size();
-      }
-      /**
-       * <pre>
-       * 疼痛性质
-       * </pre>
-       *
-       * <code>repeated string nature = 7;</code>
-       * @param index The index of the element to return.
-       * @return The nature at the given index.
-       */
-      public java.lang.String getNature(int index) {
-        return nature_.get(index);
-      }
-      /**
-       * <pre>
-       * 疼痛性质
-       * </pre>
-       *
-       * <code>repeated string nature = 7;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the nature at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getNatureBytes(int index) {
-        return nature_.getByteString(index);
-      }
-      /**
-       * <pre>
-       * 疼痛性质
-       * </pre>
-       *
-       * <code>repeated string nature = 7;</code>
-       * @param index The index to set the value at.
-       * @param value The nature to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNature(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureNatureIsMutable();
-        nature_.set(index, value);
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛性质
-       * </pre>
-       *
-       * <code>repeated string nature = 7;</code>
-       * @param value The nature to add.
-       * @return This builder for chaining.
-       */
-      public Builder addNature(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureNatureIsMutable();
-        nature_.add(value);
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛性质
-       * </pre>
-       *
-       * <code>repeated string nature = 7;</code>
-       * @param values The nature to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllNature(
-          java.lang.Iterable<java.lang.String> values) {
-        ensureNatureIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, nature_);
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛性质
-       * </pre>
-       *
-       * <code>repeated string nature = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNature() {
-        nature_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000040);;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛性质
-       * </pre>
-       *
-       * <code>repeated string nature = 7;</code>
-       * @param value The bytes of the nature to add.
-       * @return This builder for chaining.
-       */
-      public Builder addNatureBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        ensureNatureIsMutable();
-        nature_.add(value);
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.LazyStringArrayList degree_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureDegreeIsMutable() {
-        if (!degree_.isModifiable()) {
-          degree_ = new com.google.protobuf.LazyStringArrayList(degree_);
-        }
-        bitField0_ |= 0x00000080;
-      }
-      /**
-       * <pre>
-       * 疼痛程度
-       * </pre>
-       *
-       * <code>repeated string degree = 8;</code>
-       * @return A list containing the degree.
-       */
-      public com.google.protobuf.ProtocolStringList
-          getDegreeList() {
-        degree_.makeImmutable();
-        return degree_;
-      }
-      /**
-       * <pre>
-       * 疼痛程度
-       * </pre>
-       *
-       * <code>repeated string degree = 8;</code>
-       * @return The count of degree.
-       */
-      public int getDegreeCount() {
-        return degree_.size();
-      }
-      /**
-       * <pre>
-       * 疼痛程度
-       * </pre>
-       *
-       * <code>repeated string degree = 8;</code>
-       * @param index The index of the element to return.
-       * @return The degree at the given index.
-       */
-      public java.lang.String getDegree(int index) {
-        return degree_.get(index);
-      }
-      /**
-       * <pre>
-       * 疼痛程度
-       * </pre>
-       *
-       * <code>repeated string degree = 8;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the degree at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getDegreeBytes(int index) {
-        return degree_.getByteString(index);
-      }
-      /**
-       * <pre>
-       * 疼痛程度
-       * </pre>
-       *
-       * <code>repeated string degree = 8;</code>
-       * @param index The index to set the value at.
-       * @param value The degree to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDegree(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureDegreeIsMutable();
-        degree_.set(index, value);
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛程度
-       * </pre>
-       *
-       * <code>repeated string degree = 8;</code>
-       * @param value The degree to add.
-       * @return This builder for chaining.
-       */
-      public Builder addDegree(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureDegreeIsMutable();
-        degree_.add(value);
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛程度
-       * </pre>
-       *
-       * <code>repeated string degree = 8;</code>
-       * @param values The degree to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllDegree(
-          java.lang.Iterable<java.lang.String> values) {
-        ensureDegreeIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, degree_);
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛程度
-       * </pre>
-       *
-       * <code>repeated string degree = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDegree() {
-        degree_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000080);;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛程度
-       * </pre>
-       *
-       * <code>repeated string degree = 8;</code>
-       * @param value The bytes of the degree to add.
-       * @return This builder for chaining.
-       */
-      public Builder addDegreeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        ensureDegreeIsMutable();
-        degree_.add(value);
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.LazyStringArrayList symptom_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureSymptomIsMutable() {
-        if (!symptom_.isModifiable()) {
-          symptom_ = new com.google.protobuf.LazyStringArrayList(symptom_);
-        }
-        bitField0_ |= 0x00000100;
-      }
-      /**
-       * <pre>
-       * 肩部存在症状
-       * </pre>
-       *
-       * <code>repeated string symptom = 9;</code>
-       * @return A list containing the symptom.
-       */
-      public com.google.protobuf.ProtocolStringList
-          getSymptomList() {
-        symptom_.makeImmutable();
-        return symptom_;
-      }
-      /**
-       * <pre>
-       * 肩部存在症状
-       * </pre>
-       *
-       * <code>repeated string symptom = 9;</code>
-       * @return The count of symptom.
-       */
-      public int getSymptomCount() {
-        return symptom_.size();
-      }
-      /**
-       * <pre>
-       * 肩部存在症状
-       * </pre>
-       *
-       * <code>repeated string symptom = 9;</code>
-       * @param index The index of the element to return.
-       * @return The symptom at the given index.
-       */
-      public java.lang.String getSymptom(int index) {
-        return symptom_.get(index);
-      }
-      /**
-       * <pre>
-       * 肩部存在症状
-       * </pre>
-       *
-       * <code>repeated string symptom = 9;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the symptom at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getSymptomBytes(int index) {
-        return symptom_.getByteString(index);
-      }
-      /**
-       * <pre>
-       * 肩部存在症状
-       * </pre>
-       *
-       * <code>repeated string symptom = 9;</code>
-       * @param index The index to set the value at.
-       * @param value The symptom to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSymptom(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureSymptomIsMutable();
-        symptom_.set(index, value);
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 肩部存在症状
-       * </pre>
-       *
-       * <code>repeated string symptom = 9;</code>
-       * @param value The symptom to add.
-       * @return This builder for chaining.
-       */
-      public Builder addSymptom(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureSymptomIsMutable();
-        symptom_.add(value);
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 肩部存在症状
-       * </pre>
-       *
-       * <code>repeated string symptom = 9;</code>
-       * @param values The symptom to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllSymptom(
-          java.lang.Iterable<java.lang.String> values) {
-        ensureSymptomIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, symptom_);
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 肩部存在症状
-       * </pre>
-       *
-       * <code>repeated string symptom = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSymptom() {
-        symptom_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000100);;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 肩部存在症状
-       * </pre>
-       *
-       * <code>repeated string symptom = 9;</code>
-       * @param value The bytes of the symptom to add.
-       * @return This builder for chaining.
-       */
-      public Builder addSymptomBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        ensureSymptomIsMutable();
-        symptom_.add(value);
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.LazyStringArrayList bodySymptom_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureBodySymptomIsMutable() {
-        if (!bodySymptom_.isModifiable()) {
-          bodySymptom_ = new com.google.protobuf.LazyStringArrayList(bodySymptom_);
-        }
-        bitField0_ |= 0x00000200;
-      }
-      /**
-       * <pre>
-       * 存在其余症状
-       * </pre>
-       *
-       * <code>repeated string bodySymptom = 10;</code>
-       * @return A list containing the bodySymptom.
-       */
-      public com.google.protobuf.ProtocolStringList
-          getBodySymptomList() {
-        bodySymptom_.makeImmutable();
-        return bodySymptom_;
-      }
-      /**
-       * <pre>
-       * 存在其余症状
-       * </pre>
-       *
-       * <code>repeated string bodySymptom = 10;</code>
-       * @return The count of bodySymptom.
-       */
-      public int getBodySymptomCount() {
-        return bodySymptom_.size();
-      }
-      /**
-       * <pre>
-       * 存在其余症状
-       * </pre>
-       *
-       * <code>repeated string bodySymptom = 10;</code>
-       * @param index The index of the element to return.
-       * @return The bodySymptom at the given index.
-       */
-      public java.lang.String getBodySymptom(int index) {
-        return bodySymptom_.get(index);
-      }
-      /**
-       * <pre>
-       * 存在其余症状
-       * </pre>
-       *
-       * <code>repeated string bodySymptom = 10;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the bodySymptom at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getBodySymptomBytes(int index) {
-        return bodySymptom_.getByteString(index);
-      }
-      /**
-       * <pre>
-       * 存在其余症状
-       * </pre>
-       *
-       * <code>repeated string bodySymptom = 10;</code>
-       * @param index The index to set the value at.
-       * @param value The bodySymptom to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBodySymptom(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureBodySymptomIsMutable();
-        bodySymptom_.set(index, value);
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 存在其余症状
-       * </pre>
-       *
-       * <code>repeated string bodySymptom = 10;</code>
-       * @param value The bodySymptom to add.
-       * @return This builder for chaining.
-       */
-      public Builder addBodySymptom(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureBodySymptomIsMutable();
-        bodySymptom_.add(value);
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 存在其余症状
-       * </pre>
-       *
-       * <code>repeated string bodySymptom = 10;</code>
-       * @param values The bodySymptom to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllBodySymptom(
-          java.lang.Iterable<java.lang.String> values) {
-        ensureBodySymptomIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, bodySymptom_);
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 存在其余症状
-       * </pre>
-       *
-       * <code>repeated string bodySymptom = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBodySymptom() {
-        bodySymptom_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000200);;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 存在其余症状
-       * </pre>
-       *
-       * <code>repeated string bodySymptom = 10;</code>
-       * @param value The bytes of the bodySymptom to add.
-       * @return This builder for chaining.
-       */
-      public Builder addBodySymptomBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        ensureBodySymptomIsMutable();
-        bodySymptom_.add(value);
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.LazyStringArrayList tongueDiagnosis_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureTongueDiagnosisIsMutable() {
-        if (!tongueDiagnosis_.isModifiable()) {
-          tongueDiagnosis_ = new com.google.protobuf.LazyStringArrayList(tongueDiagnosis_);
-        }
-        bitField0_ |= 0x00000400;
-      }
-      /**
-       * <pre>
-       * 舌诊code
-       * </pre>
-       *
-       * <code>repeated string tongueDiagnosis = 11;</code>
-       * @return A list containing the tongueDiagnosis.
-       */
-      public com.google.protobuf.ProtocolStringList
-          getTongueDiagnosisList() {
-        tongueDiagnosis_.makeImmutable();
-        return tongueDiagnosis_;
-      }
-      /**
-       * <pre>
-       * 舌诊code
-       * </pre>
-       *
-       * <code>repeated string tongueDiagnosis = 11;</code>
-       * @return The count of tongueDiagnosis.
-       */
-      public int getTongueDiagnosisCount() {
-        return tongueDiagnosis_.size();
-      }
-      /**
-       * <pre>
-       * 舌诊code
-       * </pre>
-       *
-       * <code>repeated string tongueDiagnosis = 11;</code>
-       * @param index The index of the element to return.
-       * @return The tongueDiagnosis at the given index.
-       */
-      public java.lang.String getTongueDiagnosis(int index) {
-        return tongueDiagnosis_.get(index);
-      }
-      /**
-       * <pre>
-       * 舌诊code
-       * </pre>
-       *
-       * <code>repeated string tongueDiagnosis = 11;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the tongueDiagnosis at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getTongueDiagnosisBytes(int index) {
-        return tongueDiagnosis_.getByteString(index);
-      }
-      /**
-       * <pre>
-       * 舌诊code
-       * </pre>
-       *
-       * <code>repeated string tongueDiagnosis = 11;</code>
-       * @param index The index to set the value at.
-       * @param value The tongueDiagnosis to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTongueDiagnosis(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureTongueDiagnosisIsMutable();
-        tongueDiagnosis_.set(index, value);
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 舌诊code
-       * </pre>
-       *
-       * <code>repeated string tongueDiagnosis = 11;</code>
-       * @param value The tongueDiagnosis to add.
-       * @return This builder for chaining.
-       */
-      public Builder addTongueDiagnosis(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureTongueDiagnosisIsMutable();
-        tongueDiagnosis_.add(value);
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 舌诊code
-       * </pre>
-       *
-       * <code>repeated string tongueDiagnosis = 11;</code>
-       * @param values The tongueDiagnosis to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllTongueDiagnosis(
-          java.lang.Iterable<java.lang.String> values) {
-        ensureTongueDiagnosisIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, tongueDiagnosis_);
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 舌诊code
-       * </pre>
-       *
-       * <code>repeated string tongueDiagnosis = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTongueDiagnosis() {
-        tongueDiagnosis_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000400);;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 舌诊code
-       * </pre>
-       *
-       * <code>repeated string tongueDiagnosis = 11;</code>
-       * @param value The bytes of the tongueDiagnosis to add.
-       * @return This builder for chaining.
-       */
-      public Builder addTongueDiagnosisBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        ensureTongueDiagnosisIsMutable();
-        tongueDiagnosis_.add(value);
+        traumaDescribe_ = value;
         bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList pulseTaking_ =
+      private com.google.protobuf.LazyStringArrayList medicalHistory_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensurePulseTakingIsMutable() {
-        if (!pulseTaking_.isModifiable()) {
-          pulseTaking_ = new com.google.protobuf.LazyStringArrayList(pulseTaking_);
+      private void ensureMedicalHistoryIsMutable() {
+        if (!medicalHistory_.isModifiable()) {
+          medicalHistory_ = new com.google.protobuf.LazyStringArrayList(medicalHistory_);
         }
         bitField0_ |= 0x00000800;
       }
       /**
        * <pre>
-       * 脉诊code
+       * 存在其余症状
        * </pre>
        *
-       * <code>repeated string pulseTaking = 12;</code>
-       * @return A list containing the pulseTaking.
+       * <code>repeated string medicalHistory = 12;</code>
+       * @return A list containing the medicalHistory.
        */
       public com.google.protobuf.ProtocolStringList
-          getPulseTakingList() {
-        pulseTaking_.makeImmutable();
-        return pulseTaking_;
+          getMedicalHistoryList() {
+        medicalHistory_.makeImmutable();
+        return medicalHistory_;
       }
       /**
        * <pre>
-       * 脉诊code
+       * 存在其余症状
        * </pre>
        *
-       * <code>repeated string pulseTaking = 12;</code>
-       * @return The count of pulseTaking.
+       * <code>repeated string medicalHistory = 12;</code>
+       * @return The count of medicalHistory.
        */
-      public int getPulseTakingCount() {
-        return pulseTaking_.size();
+      public int getMedicalHistoryCount() {
+        return medicalHistory_.size();
       }
       /**
        * <pre>
-       * 脉诊code
+       * 存在其余症状
        * </pre>
        *
-       * <code>repeated string pulseTaking = 12;</code>
+       * <code>repeated string medicalHistory = 12;</code>
        * @param index The index of the element to return.
-       * @return The pulseTaking at the given index.
+       * @return The medicalHistory at the given index.
        */
-      public java.lang.String getPulseTaking(int index) {
-        return pulseTaking_.get(index);
+      public java.lang.String getMedicalHistory(int index) {
+        return medicalHistory_.get(index);
       }
       /**
        * <pre>
-       * 脉诊code
+       * 存在其余症状
        * </pre>
        *
-       * <code>repeated string pulseTaking = 12;</code>
+       * <code>repeated string medicalHistory = 12;</code>
        * @param index The index of the value to return.
-       * @return The bytes of the pulseTaking at the given index.
+       * @return The bytes of the medicalHistory at the given index.
        */
       public com.google.protobuf.ByteString
-          getPulseTakingBytes(int index) {
-        return pulseTaking_.getByteString(index);
+          getMedicalHistoryBytes(int index) {
+        return medicalHistory_.getByteString(index);
       }
       /**
        * <pre>
-       * 脉诊code
+       * 存在其余症状
        * </pre>
        *
-       * <code>repeated string pulseTaking = 12;</code>
+       * <code>repeated string medicalHistory = 12;</code>
        * @param index The index to set the value at.
-       * @param value The pulseTaking to set.
+       * @param value The medicalHistory to set.
        * @return This builder for chaining.
        */
-      public Builder setPulseTaking(
+      public Builder setMedicalHistory(
           int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensurePulseTakingIsMutable();
-        pulseTaking_.set(index, value);
+        ensureMedicalHistoryIsMutable();
+        medicalHistory_.set(index, value);
         bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 脉诊code
+       * 存在其余症状
        * </pre>
        *
-       * <code>repeated string pulseTaking = 12;</code>
-       * @param value The pulseTaking to add.
+       * <code>repeated string medicalHistory = 12;</code>
+       * @param value The medicalHistory to add.
        * @return This builder for chaining.
        */
-      public Builder addPulseTaking(
+      public Builder addMedicalHistory(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensurePulseTakingIsMutable();
-        pulseTaking_.add(value);
+        ensureMedicalHistoryIsMutable();
+        medicalHistory_.add(value);
         bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 脉诊code
+       * 存在其余症状
        * </pre>
        *
-       * <code>repeated string pulseTaking = 12;</code>
-       * @param values The pulseTaking to add.
+       * <code>repeated string medicalHistory = 12;</code>
+       * @param values The medicalHistory to add.
        * @return This builder for chaining.
        */
-      public Builder addAllPulseTaking(
+      public Builder addAllMedicalHistory(
           java.lang.Iterable<java.lang.String> values) {
-        ensurePulseTakingIsMutable();
+        ensureMedicalHistoryIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, pulseTaking_);
+            values, medicalHistory_);
         bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 脉诊code
+       * 存在其余症状
        * </pre>
        *
-       * <code>repeated string pulseTaking = 12;</code>
+       * <code>repeated string medicalHistory = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPulseTaking() {
-        pulseTaking_ =
+      public Builder clearMedicalHistory() {
+        medicalHistory_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000800);;
         onChanged();
@@ -7117,19 +7119,19 @@ public final class AskWatchTouch {
       }
       /**
        * <pre>
-       * 脉诊code
+       * 存在其余症状
        * </pre>
        *
-       * <code>repeated string pulseTaking = 12;</code>
-       * @param value The bytes of the pulseTaking to add.
+       * <code>repeated string medicalHistory = 12;</code>
+       * @param value The bytes of the medicalHistory to add.
        * @return This builder for chaining.
        */
-      public Builder addPulseTakingBytes(
+      public Builder addMedicalHistoryBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensurePulseTakingIsMutable();
-        pulseTaking_.add(value);
+        ensureMedicalHistoryIsMutable();
+        medicalHistory_.add(value);
         bitField0_ |= 0x00000800;
         onChanged();
         return this;
@@ -12905,43 +12907,43 @@ public final class AskWatchTouch {
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
     java.util.List<perseus.AskWatchTouch.Bone> 
-        getBonesList();
+        getBoneList();
     /**
      * <pre>
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
-    perseus.AskWatchTouch.Bone getBones(int index);
+    perseus.AskWatchTouch.Bone getBone(int index);
     /**
      * <pre>
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
-    int getBonesCount();
+    int getBoneCount();
     /**
      * <pre>
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
     java.util.List<? extends perseus.AskWatchTouch.BoneOrBuilder> 
-        getBonesOrBuilderList();
+        getBoneOrBuilderList();
     /**
      * <pre>
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
-    perseus.AskWatchTouch.BoneOrBuilder getBonesOrBuilder(
+    perseus.AskWatchTouch.BoneOrBuilder getBoneOrBuilder(
         int index);
 
     /**
@@ -12993,43 +12995,43 @@ public final class AskWatchTouch {
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
-    java.util.List<perseus.AskWatchTouch.MuscleTendon> 
-        getMuscleTendonList();
+    java.util.List<perseus.AskWatchTouch.Tendon> 
+        getTendonList();
     /**
      * <pre>
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
-    perseus.AskWatchTouch.MuscleTendon getMuscleTendon(int index);
+    perseus.AskWatchTouch.Tendon getTendon(int index);
     /**
      * <pre>
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
-    int getMuscleTendonCount();
+    int getTendonCount();
     /**
      * <pre>
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
-    java.util.List<? extends perseus.AskWatchTouch.MuscleTendonOrBuilder> 
-        getMuscleTendonOrBuilderList();
+    java.util.List<? extends perseus.AskWatchTouch.TendonOrBuilder> 
+        getTendonOrBuilderList();
     /**
      * <pre>
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
-    perseus.AskWatchTouch.MuscleTendonOrBuilder getMuscleTendonOrBuilder(
+    perseus.AskWatchTouch.TendonOrBuilder getTendonOrBuilder(
         int index);
   }
   /**
@@ -13045,9 +13047,9 @@ public final class AskWatchTouch {
       super(builder);
     }
     private QueryTouchAnswerFormUserResponse() {
-      bones_ = java.util.Collections.emptyList();
+      bone_ = java.util.Collections.emptyList();
       muscle_ = java.util.Collections.emptyList();
-      muscleTendon_ = java.util.Collections.emptyList();
+      tendon_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -13070,65 +13072,65 @@ public final class AskWatchTouch {
               perseus.AskWatchTouch.QueryTouchAnswerFormUserResponse.class, perseus.AskWatchTouch.QueryTouchAnswerFormUserResponse.Builder.class);
     }
 
-    public static final int BONES_FIELD_NUMBER = 1;
+    public static final int BONE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<perseus.AskWatchTouch.Bone> bones_;
+    private java.util.List<perseus.AskWatchTouch.Bone> bone_;
     /**
      * <pre>
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<perseus.AskWatchTouch.Bone> getBonesList() {
-      return bones_;
+    public java.util.List<perseus.AskWatchTouch.Bone> getBoneList() {
+      return bone_;
     }
     /**
      * <pre>
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends perseus.AskWatchTouch.BoneOrBuilder> 
-        getBonesOrBuilderList() {
-      return bones_;
+        getBoneOrBuilderList() {
+      return bone_;
     }
     /**
      * <pre>
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
     @java.lang.Override
-    public int getBonesCount() {
-      return bones_.size();
+    public int getBoneCount() {
+      return bone_.size();
     }
     /**
      * <pre>
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
     @java.lang.Override
-    public perseus.AskWatchTouch.Bone getBones(int index) {
-      return bones_.get(index);
+    public perseus.AskWatchTouch.Bone getBone(int index) {
+      return bone_.get(index);
     }
     /**
      * <pre>
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
     @java.lang.Override
-    public perseus.AskWatchTouch.BoneOrBuilder getBonesOrBuilder(
+    public perseus.AskWatchTouch.BoneOrBuilder getBoneOrBuilder(
         int index) {
-      return bones_.get(index);
+      return bone_.get(index);
     }
 
     public static final int MUSCLE_FIELD_NUMBER = 2;
@@ -13192,65 +13194,65 @@ public final class AskWatchTouch {
       return muscle_.get(index);
     }
 
-    public static final int MUSCLETENDON_FIELD_NUMBER = 3;
+    public static final int TENDON_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private java.util.List<perseus.AskWatchTouch.MuscleTendon> muscleTendon_;
+    private java.util.List<perseus.AskWatchTouch.Tendon> tendon_;
     /**
      * <pre>
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
     @java.lang.Override
-    public java.util.List<perseus.AskWatchTouch.MuscleTendon> getMuscleTendonList() {
-      return muscleTendon_;
+    public java.util.List<perseus.AskWatchTouch.Tendon> getTendonList() {
+      return tendon_;
     }
     /**
      * <pre>
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends perseus.AskWatchTouch.MuscleTendonOrBuilder> 
-        getMuscleTendonOrBuilderList() {
-      return muscleTendon_;
+    public java.util.List<? extends perseus.AskWatchTouch.TendonOrBuilder> 
+        getTendonOrBuilderList() {
+      return tendon_;
     }
     /**
      * <pre>
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
     @java.lang.Override
-    public int getMuscleTendonCount() {
-      return muscleTendon_.size();
+    public int getTendonCount() {
+      return tendon_.size();
     }
     /**
      * <pre>
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
     @java.lang.Override
-    public perseus.AskWatchTouch.MuscleTendon getMuscleTendon(int index) {
-      return muscleTendon_.get(index);
+    public perseus.AskWatchTouch.Tendon getTendon(int index) {
+      return tendon_.get(index);
     }
     /**
      * <pre>
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
     @java.lang.Override
-    public perseus.AskWatchTouch.MuscleTendonOrBuilder getMuscleTendonOrBuilder(
+    public perseus.AskWatchTouch.TendonOrBuilder getTendonOrBuilder(
         int index) {
-      return muscleTendon_.get(index);
+      return tendon_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -13267,14 +13269,14 @@ public final class AskWatchTouch {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < bones_.size(); i++) {
-        output.writeMessage(1, bones_.get(i));
+      for (int i = 0; i < bone_.size(); i++) {
+        output.writeMessage(1, bone_.get(i));
       }
       for (int i = 0; i < muscle_.size(); i++) {
         output.writeMessage(2, muscle_.get(i));
       }
-      for (int i = 0; i < muscleTendon_.size(); i++) {
-        output.writeMessage(3, muscleTendon_.get(i));
+      for (int i = 0; i < tendon_.size(); i++) {
+        output.writeMessage(3, tendon_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -13285,17 +13287,17 @@ public final class AskWatchTouch {
       if (size != -1) return size;
 
       size = 0;
-      for (int i = 0; i < bones_.size(); i++) {
+      for (int i = 0; i < bone_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, bones_.get(i));
+          .computeMessageSize(1, bone_.get(i));
       }
       for (int i = 0; i < muscle_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2, muscle_.get(i));
       }
-      for (int i = 0; i < muscleTendon_.size(); i++) {
+      for (int i = 0; i < tendon_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, muscleTendon_.get(i));
+          .computeMessageSize(3, tendon_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -13312,12 +13314,12 @@ public final class AskWatchTouch {
       }
       perseus.AskWatchTouch.QueryTouchAnswerFormUserResponse other = (perseus.AskWatchTouch.QueryTouchAnswerFormUserResponse) obj;
 
-      if (!getBonesList()
-          .equals(other.getBonesList())) return false;
+      if (!getBoneList()
+          .equals(other.getBoneList())) return false;
       if (!getMuscleList()
           .equals(other.getMuscleList())) return false;
-      if (!getMuscleTendonList()
-          .equals(other.getMuscleTendonList())) return false;
+      if (!getTendonList()
+          .equals(other.getTendonList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -13329,17 +13331,17 @@ public final class AskWatchTouch {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getBonesCount() > 0) {
-        hash = (37 * hash) + BONES_FIELD_NUMBER;
-        hash = (53 * hash) + getBonesList().hashCode();
+      if (getBoneCount() > 0) {
+        hash = (37 * hash) + BONE_FIELD_NUMBER;
+        hash = (53 * hash) + getBoneList().hashCode();
       }
       if (getMuscleCount() > 0) {
         hash = (37 * hash) + MUSCLE_FIELD_NUMBER;
         hash = (53 * hash) + getMuscleList().hashCode();
       }
-      if (getMuscleTendonCount() > 0) {
-        hash = (37 * hash) + MUSCLETENDON_FIELD_NUMBER;
-        hash = (53 * hash) + getMuscleTendonList().hashCode();
+      if (getTendonCount() > 0) {
+        hash = (37 * hash) + TENDON_FIELD_NUMBER;
+        hash = (53 * hash) + getTendonList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -13472,11 +13474,11 @@ public final class AskWatchTouch {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (bonesBuilder_ == null) {
-          bones_ = java.util.Collections.emptyList();
+        if (boneBuilder_ == null) {
+          bone_ = java.util.Collections.emptyList();
         } else {
-          bones_ = null;
-          bonesBuilder_.clear();
+          bone_ = null;
+          boneBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
         if (muscleBuilder_ == null) {
@@ -13486,11 +13488,11 @@ public final class AskWatchTouch {
           muscleBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
-        if (muscleTendonBuilder_ == null) {
-          muscleTendon_ = java.util.Collections.emptyList();
+        if (tendonBuilder_ == null) {
+          tendon_ = java.util.Collections.emptyList();
         } else {
-          muscleTendon_ = null;
-          muscleTendonBuilder_.clear();
+          tendon_ = null;
+          tendonBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);
         return this;
@@ -13526,14 +13528,14 @@ public final class AskWatchTouch {
       }
 
       private void buildPartialRepeatedFields(perseus.AskWatchTouch.QueryTouchAnswerFormUserResponse result) {
-        if (bonesBuilder_ == null) {
+        if (boneBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
-            bones_ = java.util.Collections.unmodifiableList(bones_);
+            bone_ = java.util.Collections.unmodifiableList(bone_);
             bitField0_ = (bitField0_ & ~0x00000001);
           }
-          result.bones_ = bones_;
+          result.bone_ = bone_;
         } else {
-          result.bones_ = bonesBuilder_.build();
+          result.bone_ = boneBuilder_.build();
         }
         if (muscleBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0)) {
@@ -13544,14 +13546,14 @@ public final class AskWatchTouch {
         } else {
           result.muscle_ = muscleBuilder_.build();
         }
-        if (muscleTendonBuilder_ == null) {
+        if (tendonBuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0)) {
-            muscleTendon_ = java.util.Collections.unmodifiableList(muscleTendon_);
+            tendon_ = java.util.Collections.unmodifiableList(tendon_);
             bitField0_ = (bitField0_ & ~0x00000004);
           }
-          result.muscleTendon_ = muscleTendon_;
+          result.tendon_ = tendon_;
         } else {
-          result.muscleTendon_ = muscleTendonBuilder_.build();
+          result.tendon_ = tendonBuilder_.build();
         }
       }
 
@@ -13603,29 +13605,29 @@ public final class AskWatchTouch {
 
       public Builder mergeFrom(perseus.AskWatchTouch.QueryTouchAnswerFormUserResponse other) {
         if (other == perseus.AskWatchTouch.QueryTouchAnswerFormUserResponse.getDefaultInstance()) return this;
-        if (bonesBuilder_ == null) {
-          if (!other.bones_.isEmpty()) {
-            if (bones_.isEmpty()) {
-              bones_ = other.bones_;
+        if (boneBuilder_ == null) {
+          if (!other.bone_.isEmpty()) {
+            if (bone_.isEmpty()) {
+              bone_ = other.bone_;
               bitField0_ = (bitField0_ & ~0x00000001);
             } else {
-              ensureBonesIsMutable();
-              bones_.addAll(other.bones_);
+              ensureBoneIsMutable();
+              bone_.addAll(other.bone_);
             }
             onChanged();
           }
         } else {
-          if (!other.bones_.isEmpty()) {
-            if (bonesBuilder_.isEmpty()) {
-              bonesBuilder_.dispose();
-              bonesBuilder_ = null;
-              bones_ = other.bones_;
+          if (!other.bone_.isEmpty()) {
+            if (boneBuilder_.isEmpty()) {
+              boneBuilder_.dispose();
+              boneBuilder_ = null;
+              bone_ = other.bone_;
               bitField0_ = (bitField0_ & ~0x00000001);
-              bonesBuilder_ = 
+              boneBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getBonesFieldBuilder() : null;
+                   getBoneFieldBuilder() : null;
             } else {
-              bonesBuilder_.addAllMessages(other.bones_);
+              boneBuilder_.addAllMessages(other.bone_);
             }
           }
         }
@@ -13655,29 +13657,29 @@ public final class AskWatchTouch {
             }
           }
         }
-        if (muscleTendonBuilder_ == null) {
-          if (!other.muscleTendon_.isEmpty()) {
-            if (muscleTendon_.isEmpty()) {
-              muscleTendon_ = other.muscleTendon_;
+        if (tendonBuilder_ == null) {
+          if (!other.tendon_.isEmpty()) {
+            if (tendon_.isEmpty()) {
+              tendon_ = other.tendon_;
               bitField0_ = (bitField0_ & ~0x00000004);
             } else {
-              ensureMuscleTendonIsMutable();
-              muscleTendon_.addAll(other.muscleTendon_);
+              ensureTendonIsMutable();
+              tendon_.addAll(other.tendon_);
             }
             onChanged();
           }
         } else {
-          if (!other.muscleTendon_.isEmpty()) {
-            if (muscleTendonBuilder_.isEmpty()) {
-              muscleTendonBuilder_.dispose();
-              muscleTendonBuilder_ = null;
-              muscleTendon_ = other.muscleTendon_;
+          if (!other.tendon_.isEmpty()) {
+            if (tendonBuilder_.isEmpty()) {
+              tendonBuilder_.dispose();
+              tendonBuilder_ = null;
+              tendon_ = other.tendon_;
               bitField0_ = (bitField0_ & ~0x00000004);
-              muscleTendonBuilder_ = 
+              tendonBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getMuscleTendonFieldBuilder() : null;
+                   getTendonFieldBuilder() : null;
             } else {
-              muscleTendonBuilder_.addAllMessages(other.muscleTendon_);
+              tendonBuilder_.addAllMessages(other.tendon_);
             }
           }
         }
@@ -13712,11 +13714,11 @@ public final class AskWatchTouch {
                     input.readMessage(
                         perseus.AskWatchTouch.Bone.parser(),
                         extensionRegistry);
-                if (bonesBuilder_ == null) {
-                  ensureBonesIsMutable();
-                  bones_.add(m);
+                if (boneBuilder_ == null) {
+                  ensureBoneIsMutable();
+                  bone_.add(m);
                 } else {
-                  bonesBuilder_.addMessage(m);
+                  boneBuilder_.addMessage(m);
                 }
                 break;
               } // case 10
@@ -13734,15 +13736,15 @@ public final class AskWatchTouch {
                 break;
               } // case 18
               case 26: {
-                perseus.AskWatchTouch.MuscleTendon m =
+                perseus.AskWatchTouch.Tendon m =
                     input.readMessage(
-                        perseus.AskWatchTouch.MuscleTendon.parser(),
+                        perseus.AskWatchTouch.Tendon.parser(),
                         extensionRegistry);
-                if (muscleTendonBuilder_ == null) {
-                  ensureMuscleTendonIsMutable();
-                  muscleTendon_.add(m);
+                if (tendonBuilder_ == null) {
+                  ensureTendonIsMutable();
+                  tendon_.add(m);
                 } else {
-                  muscleTendonBuilder_.addMessage(m);
+                  tendonBuilder_.addMessage(m);
                 }
                 break;
               } // case 26
@@ -13763,30 +13765,30 @@ public final class AskWatchTouch {
       }
       private int bitField0_;
 
-      private java.util.List<perseus.AskWatchTouch.Bone> bones_ =
+      private java.util.List<perseus.AskWatchTouch.Bone> bone_ =
         java.util.Collections.emptyList();
-      private void ensureBonesIsMutable() {
+      private void ensureBoneIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          bones_ = new java.util.ArrayList<perseus.AskWatchTouch.Bone>(bones_);
+          bone_ = new java.util.ArrayList<perseus.AskWatchTouch.Bone>(bone_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          perseus.AskWatchTouch.Bone, perseus.AskWatchTouch.Bone.Builder, perseus.AskWatchTouch.BoneOrBuilder> bonesBuilder_;
+          perseus.AskWatchTouch.Bone, perseus.AskWatchTouch.Bone.Builder, perseus.AskWatchTouch.BoneOrBuilder> boneBuilder_;
 
       /**
        * <pre>
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public java.util.List<perseus.AskWatchTouch.Bone> getBonesList() {
-        if (bonesBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(bones_);
+      public java.util.List<perseus.AskWatchTouch.Bone> getBoneList() {
+        if (boneBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(bone_);
         } else {
-          return bonesBuilder_.getMessageList();
+          return boneBuilder_.getMessageList();
         }
       }
       /**
@@ -13794,13 +13796,13 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public int getBonesCount() {
-        if (bonesBuilder_ == null) {
-          return bones_.size();
+      public int getBoneCount() {
+        if (boneBuilder_ == null) {
+          return bone_.size();
         } else {
-          return bonesBuilder_.getCount();
+          return boneBuilder_.getCount();
         }
       }
       /**
@@ -13808,13 +13810,13 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public perseus.AskWatchTouch.Bone getBones(int index) {
-        if (bonesBuilder_ == null) {
-          return bones_.get(index);
+      public perseus.AskWatchTouch.Bone getBone(int index) {
+        if (boneBuilder_ == null) {
+          return bone_.get(index);
         } else {
-          return bonesBuilder_.getMessage(index);
+          return boneBuilder_.getMessage(index);
         }
       }
       /**
@@ -13822,19 +13824,19 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public Builder setBones(
+      public Builder setBone(
           int index, perseus.AskWatchTouch.Bone value) {
-        if (bonesBuilder_ == null) {
+        if (boneBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureBonesIsMutable();
-          bones_.set(index, value);
+          ensureBoneIsMutable();
+          bone_.set(index, value);
           onChanged();
         } else {
-          bonesBuilder_.setMessage(index, value);
+          boneBuilder_.setMessage(index, value);
         }
         return this;
       }
@@ -13843,16 +13845,16 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public Builder setBones(
+      public Builder setBone(
           int index, perseus.AskWatchTouch.Bone.Builder builderForValue) {
-        if (bonesBuilder_ == null) {
-          ensureBonesIsMutable();
-          bones_.set(index, builderForValue.build());
+        if (boneBuilder_ == null) {
+          ensureBoneIsMutable();
+          bone_.set(index, builderForValue.build());
           onChanged();
         } else {
-          bonesBuilder_.setMessage(index, builderForValue.build());
+          boneBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -13861,18 +13863,18 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public Builder addBones(perseus.AskWatchTouch.Bone value) {
-        if (bonesBuilder_ == null) {
+      public Builder addBone(perseus.AskWatchTouch.Bone value) {
+        if (boneBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureBonesIsMutable();
-          bones_.add(value);
+          ensureBoneIsMutable();
+          bone_.add(value);
           onChanged();
         } else {
-          bonesBuilder_.addMessage(value);
+          boneBuilder_.addMessage(value);
         }
         return this;
       }
@@ -13881,19 +13883,19 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public Builder addBones(
+      public Builder addBone(
           int index, perseus.AskWatchTouch.Bone value) {
-        if (bonesBuilder_ == null) {
+        if (boneBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureBonesIsMutable();
-          bones_.add(index, value);
+          ensureBoneIsMutable();
+          bone_.add(index, value);
           onChanged();
         } else {
-          bonesBuilder_.addMessage(index, value);
+          boneBuilder_.addMessage(index, value);
         }
         return this;
       }
@@ -13902,16 +13904,16 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public Builder addBones(
+      public Builder addBone(
           perseus.AskWatchTouch.Bone.Builder builderForValue) {
-        if (bonesBuilder_ == null) {
-          ensureBonesIsMutable();
-          bones_.add(builderForValue.build());
+        if (boneBuilder_ == null) {
+          ensureBoneIsMutable();
+          bone_.add(builderForValue.build());
           onChanged();
         } else {
-          bonesBuilder_.addMessage(builderForValue.build());
+          boneBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
@@ -13920,16 +13922,16 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public Builder addBones(
+      public Builder addBone(
           int index, perseus.AskWatchTouch.Bone.Builder builderForValue) {
-        if (bonesBuilder_ == null) {
-          ensureBonesIsMutable();
-          bones_.add(index, builderForValue.build());
+        if (boneBuilder_ == null) {
+          ensureBoneIsMutable();
+          bone_.add(index, builderForValue.build());
           onChanged();
         } else {
-          bonesBuilder_.addMessage(index, builderForValue.build());
+          boneBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -13938,17 +13940,17 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public Builder addAllBones(
+      public Builder addAllBone(
           java.lang.Iterable<? extends perseus.AskWatchTouch.Bone> values) {
-        if (bonesBuilder_ == null) {
-          ensureBonesIsMutable();
+        if (boneBuilder_ == null) {
+          ensureBoneIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, bones_);
+              values, bone_);
           onChanged();
         } else {
-          bonesBuilder_.addAllMessages(values);
+          boneBuilder_.addAllMessages(values);
         }
         return this;
       }
@@ -13957,15 +13959,15 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public Builder clearBones() {
-        if (bonesBuilder_ == null) {
-          bones_ = java.util.Collections.emptyList();
+      public Builder clearBone() {
+        if (boneBuilder_ == null) {
+          bone_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
-          bonesBuilder_.clear();
+          boneBuilder_.clear();
         }
         return this;
       }
@@ -13974,15 +13976,15 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public Builder removeBones(int index) {
-        if (bonesBuilder_ == null) {
-          ensureBonesIsMutable();
-          bones_.remove(index);
+      public Builder removeBone(int index) {
+        if (boneBuilder_ == null) {
+          ensureBoneIsMutable();
+          bone_.remove(index);
           onChanged();
         } else {
-          bonesBuilder_.remove(index);
+          boneBuilder_.remove(index);
         }
         return this;
       }
@@ -13991,24 +13993,24 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public perseus.AskWatchTouch.Bone.Builder getBonesBuilder(
+      public perseus.AskWatchTouch.Bone.Builder getBoneBuilder(
           int index) {
-        return getBonesFieldBuilder().getBuilder(index);
+        return getBoneFieldBuilder().getBuilder(index);
       }
       /**
        * <pre>
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public perseus.AskWatchTouch.BoneOrBuilder getBonesOrBuilder(
+      public perseus.AskWatchTouch.BoneOrBuilder getBoneOrBuilder(
           int index) {
-        if (bonesBuilder_ == null) {
-          return bones_.get(index);  } else {
-          return bonesBuilder_.getMessageOrBuilder(index);
+        if (boneBuilder_ == null) {
+          return bone_.get(index);  } else {
+          return boneBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
@@ -14016,14 +14018,14 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
       public java.util.List<? extends perseus.AskWatchTouch.BoneOrBuilder> 
-           getBonesOrBuilderList() {
-        if (bonesBuilder_ != null) {
-          return bonesBuilder_.getMessageOrBuilderList();
+           getBoneOrBuilderList() {
+        if (boneBuilder_ != null) {
+          return boneBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(bones_);
+          return java.util.Collections.unmodifiableList(bone_);
         }
       }
       /**
@@ -14031,10 +14033,10 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public perseus.AskWatchTouch.Bone.Builder addBonesBuilder() {
-        return getBonesFieldBuilder().addBuilder(
+      public perseus.AskWatchTouch.Bone.Builder addBoneBuilder() {
+        return getBoneFieldBuilder().addBuilder(
             perseus.AskWatchTouch.Bone.getDefaultInstance());
       }
       /**
@@ -14042,11 +14044,11 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public perseus.AskWatchTouch.Bone.Builder addBonesBuilder(
+      public perseus.AskWatchTouch.Bone.Builder addBoneBuilder(
           int index) {
-        return getBonesFieldBuilder().addBuilder(
+        return getBoneFieldBuilder().addBuilder(
             index, perseus.AskWatchTouch.Bone.getDefaultInstance());
       }
       /**
@@ -14054,25 +14056,25 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
       public java.util.List<perseus.AskWatchTouch.Bone.Builder> 
-           getBonesBuilderList() {
-        return getBonesFieldBuilder().getBuilderList();
+           getBoneBuilderList() {
+        return getBoneFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
           perseus.AskWatchTouch.Bone, perseus.AskWatchTouch.Bone.Builder, perseus.AskWatchTouch.BoneOrBuilder> 
-          getBonesFieldBuilder() {
-        if (bonesBuilder_ == null) {
-          bonesBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+          getBoneFieldBuilder() {
+        if (boneBuilder_ == null) {
+          boneBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               perseus.AskWatchTouch.Bone, perseus.AskWatchTouch.Bone.Builder, perseus.AskWatchTouch.BoneOrBuilder>(
-                  bones_,
+                  bone_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
-          bones_ = null;
+          bone_ = null;
         }
-        return bonesBuilder_;
+        return boneBuilder_;
       }
 
       private java.util.List<perseus.AskWatchTouch.Muscle> muscle_ =
@@ -14387,30 +14389,30 @@ public final class AskWatchTouch {
         return muscleBuilder_;
       }
 
-      private java.util.List<perseus.AskWatchTouch.MuscleTendon> muscleTendon_ =
+      private java.util.List<perseus.AskWatchTouch.Tendon> tendon_ =
         java.util.Collections.emptyList();
-      private void ensureMuscleTendonIsMutable() {
+      private void ensureTendonIsMutable() {
         if (!((bitField0_ & 0x00000004) != 0)) {
-          muscleTendon_ = new java.util.ArrayList<perseus.AskWatchTouch.MuscleTendon>(muscleTendon_);
+          tendon_ = new java.util.ArrayList<perseus.AskWatchTouch.Tendon>(tendon_);
           bitField0_ |= 0x00000004;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          perseus.AskWatchTouch.MuscleTendon, perseus.AskWatchTouch.MuscleTendon.Builder, perseus.AskWatchTouch.MuscleTendonOrBuilder> muscleTendonBuilder_;
+          perseus.AskWatchTouch.Tendon, perseus.AskWatchTouch.Tendon.Builder, perseus.AskWatchTouch.TendonOrBuilder> tendonBuilder_;
 
       /**
        * <pre>
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public java.util.List<perseus.AskWatchTouch.MuscleTendon> getMuscleTendonList() {
-        if (muscleTendonBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(muscleTendon_);
+      public java.util.List<perseus.AskWatchTouch.Tendon> getTendonList() {
+        if (tendonBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(tendon_);
         } else {
-          return muscleTendonBuilder_.getMessageList();
+          return tendonBuilder_.getMessageList();
         }
       }
       /**
@@ -14418,13 +14420,13 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public int getMuscleTendonCount() {
-        if (muscleTendonBuilder_ == null) {
-          return muscleTendon_.size();
+      public int getTendonCount() {
+        if (tendonBuilder_ == null) {
+          return tendon_.size();
         } else {
-          return muscleTendonBuilder_.getCount();
+          return tendonBuilder_.getCount();
         }
       }
       /**
@@ -14432,13 +14434,13 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public perseus.AskWatchTouch.MuscleTendon getMuscleTendon(int index) {
-        if (muscleTendonBuilder_ == null) {
-          return muscleTendon_.get(index);
+      public perseus.AskWatchTouch.Tendon getTendon(int index) {
+        if (tendonBuilder_ == null) {
+          return tendon_.get(index);
         } else {
-          return muscleTendonBuilder_.getMessage(index);
+          return tendonBuilder_.getMessage(index);
         }
       }
       /**
@@ -14446,19 +14448,19 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public Builder setMuscleTendon(
-          int index, perseus.AskWatchTouch.MuscleTendon value) {
-        if (muscleTendonBuilder_ == null) {
+      public Builder setTendon(
+          int index, perseus.AskWatchTouch.Tendon value) {
+        if (tendonBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureMuscleTendonIsMutable();
-          muscleTendon_.set(index, value);
+          ensureTendonIsMutable();
+          tendon_.set(index, value);
           onChanged();
         } else {
-          muscleTendonBuilder_.setMessage(index, value);
+          tendonBuilder_.setMessage(index, value);
         }
         return this;
       }
@@ -14467,16 +14469,16 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public Builder setMuscleTendon(
-          int index, perseus.AskWatchTouch.MuscleTendon.Builder builderForValue) {
-        if (muscleTendonBuilder_ == null) {
-          ensureMuscleTendonIsMutable();
-          muscleTendon_.set(index, builderForValue.build());
+      public Builder setTendon(
+          int index, perseus.AskWatchTouch.Tendon.Builder builderForValue) {
+        if (tendonBuilder_ == null) {
+          ensureTendonIsMutable();
+          tendon_.set(index, builderForValue.build());
           onChanged();
         } else {
-          muscleTendonBuilder_.setMessage(index, builderForValue.build());
+          tendonBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -14485,18 +14487,18 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public Builder addMuscleTendon(perseus.AskWatchTouch.MuscleTendon value) {
-        if (muscleTendonBuilder_ == null) {
+      public Builder addTendon(perseus.AskWatchTouch.Tendon value) {
+        if (tendonBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureMuscleTendonIsMutable();
-          muscleTendon_.add(value);
+          ensureTendonIsMutable();
+          tendon_.add(value);
           onChanged();
         } else {
-          muscleTendonBuilder_.addMessage(value);
+          tendonBuilder_.addMessage(value);
         }
         return this;
       }
@@ -14505,19 +14507,19 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public Builder addMuscleTendon(
-          int index, perseus.AskWatchTouch.MuscleTendon value) {
-        if (muscleTendonBuilder_ == null) {
+      public Builder addTendon(
+          int index, perseus.AskWatchTouch.Tendon value) {
+        if (tendonBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureMuscleTendonIsMutable();
-          muscleTendon_.add(index, value);
+          ensureTendonIsMutable();
+          tendon_.add(index, value);
           onChanged();
         } else {
-          muscleTendonBuilder_.addMessage(index, value);
+          tendonBuilder_.addMessage(index, value);
         }
         return this;
       }
@@ -14526,16 +14528,16 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public Builder addMuscleTendon(
-          perseus.AskWatchTouch.MuscleTendon.Builder builderForValue) {
-        if (muscleTendonBuilder_ == null) {
-          ensureMuscleTendonIsMutable();
-          muscleTendon_.add(builderForValue.build());
+      public Builder addTendon(
+          perseus.AskWatchTouch.Tendon.Builder builderForValue) {
+        if (tendonBuilder_ == null) {
+          ensureTendonIsMutable();
+          tendon_.add(builderForValue.build());
           onChanged();
         } else {
-          muscleTendonBuilder_.addMessage(builderForValue.build());
+          tendonBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
@@ -14544,16 +14546,16 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public Builder addMuscleTendon(
-          int index, perseus.AskWatchTouch.MuscleTendon.Builder builderForValue) {
-        if (muscleTendonBuilder_ == null) {
-          ensureMuscleTendonIsMutable();
-          muscleTendon_.add(index, builderForValue.build());
+      public Builder addTendon(
+          int index, perseus.AskWatchTouch.Tendon.Builder builderForValue) {
+        if (tendonBuilder_ == null) {
+          ensureTendonIsMutable();
+          tendon_.add(index, builderForValue.build());
           onChanged();
         } else {
-          muscleTendonBuilder_.addMessage(index, builderForValue.build());
+          tendonBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -14562,17 +14564,17 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public Builder addAllMuscleTendon(
-          java.lang.Iterable<? extends perseus.AskWatchTouch.MuscleTendon> values) {
-        if (muscleTendonBuilder_ == null) {
-          ensureMuscleTendonIsMutable();
+      public Builder addAllTendon(
+          java.lang.Iterable<? extends perseus.AskWatchTouch.Tendon> values) {
+        if (tendonBuilder_ == null) {
+          ensureTendonIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, muscleTendon_);
+              values, tendon_);
           onChanged();
         } else {
-          muscleTendonBuilder_.addAllMessages(values);
+          tendonBuilder_.addAllMessages(values);
         }
         return this;
       }
@@ -14581,15 +14583,15 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public Builder clearMuscleTendon() {
-        if (muscleTendonBuilder_ == null) {
-          muscleTendon_ = java.util.Collections.emptyList();
+      public Builder clearTendon() {
+        if (tendonBuilder_ == null) {
+          tendon_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
-          muscleTendonBuilder_.clear();
+          tendonBuilder_.clear();
         }
         return this;
       }
@@ -14598,15 +14600,15 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public Builder removeMuscleTendon(int index) {
-        if (muscleTendonBuilder_ == null) {
-          ensureMuscleTendonIsMutable();
-          muscleTendon_.remove(index);
+      public Builder removeTendon(int index) {
+        if (tendonBuilder_ == null) {
+          ensureTendonIsMutable();
+          tendon_.remove(index);
           onChanged();
         } else {
-          muscleTendonBuilder_.remove(index);
+          tendonBuilder_.remove(index);
         }
         return this;
       }
@@ -14615,24 +14617,24 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public perseus.AskWatchTouch.MuscleTendon.Builder getMuscleTendonBuilder(
+      public perseus.AskWatchTouch.Tendon.Builder getTendonBuilder(
           int index) {
-        return getMuscleTendonFieldBuilder().getBuilder(index);
+        return getTendonFieldBuilder().getBuilder(index);
       }
       /**
        * <pre>
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public perseus.AskWatchTouch.MuscleTendonOrBuilder getMuscleTendonOrBuilder(
+      public perseus.AskWatchTouch.TendonOrBuilder getTendonOrBuilder(
           int index) {
-        if (muscleTendonBuilder_ == null) {
-          return muscleTendon_.get(index);  } else {
-          return muscleTendonBuilder_.getMessageOrBuilder(index);
+        if (tendonBuilder_ == null) {
+          return tendon_.get(index);  } else {
+          return tendonBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
@@ -14640,14 +14642,14 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public java.util.List<? extends perseus.AskWatchTouch.MuscleTendonOrBuilder> 
-           getMuscleTendonOrBuilderList() {
-        if (muscleTendonBuilder_ != null) {
-          return muscleTendonBuilder_.getMessageOrBuilderList();
+      public java.util.List<? extends perseus.AskWatchTouch.TendonOrBuilder> 
+           getTendonOrBuilderList() {
+        if (tendonBuilder_ != null) {
+          return tendonBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(muscleTendon_);
+          return java.util.Collections.unmodifiableList(tendon_);
         }
       }
       /**
@@ -14655,48 +14657,48 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public perseus.AskWatchTouch.MuscleTendon.Builder addMuscleTendonBuilder() {
-        return getMuscleTendonFieldBuilder().addBuilder(
-            perseus.AskWatchTouch.MuscleTendon.getDefaultInstance());
+      public perseus.AskWatchTouch.Tendon.Builder addTendonBuilder() {
+        return getTendonFieldBuilder().addBuilder(
+            perseus.AskWatchTouch.Tendon.getDefaultInstance());
       }
       /**
        * <pre>
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public perseus.AskWatchTouch.MuscleTendon.Builder addMuscleTendonBuilder(
+      public perseus.AskWatchTouch.Tendon.Builder addTendonBuilder(
           int index) {
-        return getMuscleTendonFieldBuilder().addBuilder(
-            index, perseus.AskWatchTouch.MuscleTendon.getDefaultInstance());
+        return getTendonFieldBuilder().addBuilder(
+            index, perseus.AskWatchTouch.Tendon.getDefaultInstance());
       }
       /**
        * <pre>
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public java.util.List<perseus.AskWatchTouch.MuscleTendon.Builder> 
-           getMuscleTendonBuilderList() {
-        return getMuscleTendonFieldBuilder().getBuilderList();
+      public java.util.List<perseus.AskWatchTouch.Tendon.Builder> 
+           getTendonBuilderList() {
+        return getTendonFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          perseus.AskWatchTouch.MuscleTendon, perseus.AskWatchTouch.MuscleTendon.Builder, perseus.AskWatchTouch.MuscleTendonOrBuilder> 
-          getMuscleTendonFieldBuilder() {
-        if (muscleTendonBuilder_ == null) {
-          muscleTendonBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              perseus.AskWatchTouch.MuscleTendon, perseus.AskWatchTouch.MuscleTendon.Builder, perseus.AskWatchTouch.MuscleTendonOrBuilder>(
-                  muscleTendon_,
+          perseus.AskWatchTouch.Tendon, perseus.AskWatchTouch.Tendon.Builder, perseus.AskWatchTouch.TendonOrBuilder> 
+          getTendonFieldBuilder() {
+        if (tendonBuilder_ == null) {
+          tendonBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              perseus.AskWatchTouch.Tendon, perseus.AskWatchTouch.Tendon.Builder, perseus.AskWatchTouch.TendonOrBuilder>(
+                  tendon_,
                   ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
-          muscleTendon_ = null;
+          tendon_ = null;
         }
-        return muscleTendonBuilder_;
+        return tendonBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -14771,43 +14773,43 @@ public final class AskWatchTouch {
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
     java.util.List<perseus.AskWatchTouch.Bone> 
-        getBonesList();
+        getBoneList();
     /**
      * <pre>
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
-    perseus.AskWatchTouch.Bone getBones(int index);
+    perseus.AskWatchTouch.Bone getBone(int index);
     /**
      * <pre>
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
-    int getBonesCount();
+    int getBoneCount();
     /**
      * <pre>
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
     java.util.List<? extends perseus.AskWatchTouch.BoneOrBuilder> 
-        getBonesOrBuilderList();
+        getBoneOrBuilderList();
     /**
      * <pre>
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
-    perseus.AskWatchTouch.BoneOrBuilder getBonesOrBuilder(
+    perseus.AskWatchTouch.BoneOrBuilder getBoneOrBuilder(
         int index);
 
     /**
@@ -14859,43 +14861,43 @@ public final class AskWatchTouch {
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
-    java.util.List<perseus.AskWatchTouch.MuscleTendon> 
-        getMuscleTendonList();
+    java.util.List<perseus.AskWatchTouch.Tendon> 
+        getTendonList();
     /**
      * <pre>
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
-    perseus.AskWatchTouch.MuscleTendon getMuscleTendon(int index);
+    perseus.AskWatchTouch.Tendon getTendon(int index);
     /**
      * <pre>
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
-    int getMuscleTendonCount();
+    int getTendonCount();
     /**
      * <pre>
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
-    java.util.List<? extends perseus.AskWatchTouch.MuscleTendonOrBuilder> 
-        getMuscleTendonOrBuilderList();
+    java.util.List<? extends perseus.AskWatchTouch.TendonOrBuilder> 
+        getTendonOrBuilderList();
     /**
      * <pre>
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
-    perseus.AskWatchTouch.MuscleTendonOrBuilder getMuscleTendonOrBuilder(
+    perseus.AskWatchTouch.TendonOrBuilder getTendonOrBuilder(
         int index);
 
     /**
@@ -14907,6 +14909,26 @@ public final class AskWatchTouch {
      * @return The medicalRecordId.
      */
     int getMedicalRecordId();
+
+    /**
+     * <pre>
+     * 检查类型
+     * </pre>
+     *
+     * <code>string checkType = 5;</code>
+     * @return The checkType.
+     */
+    java.lang.String getCheckType();
+    /**
+     * <pre>
+     * 检查类型
+     * </pre>
+     *
+     * <code>string checkType = 5;</code>
+     * @return The bytes for checkType.
+     */
+    com.google.protobuf.ByteString
+        getCheckTypeBytes();
   }
   /**
    * Protobuf type {@code perseus.SaveTouchAnswerRequest}
@@ -14921,9 +14943,10 @@ public final class AskWatchTouch {
       super(builder);
     }
     private SaveTouchAnswerRequest() {
-      bones_ = java.util.Collections.emptyList();
+      bone_ = java.util.Collections.emptyList();
       muscle_ = java.util.Collections.emptyList();
-      muscleTendon_ = java.util.Collections.emptyList();
+      tendon_ = java.util.Collections.emptyList();
+      checkType_ = "";
     }
 
     @java.lang.Override
@@ -14946,65 +14969,65 @@ public final class AskWatchTouch {
               perseus.AskWatchTouch.SaveTouchAnswerRequest.class, perseus.AskWatchTouch.SaveTouchAnswerRequest.Builder.class);
     }
 
-    public static final int BONES_FIELD_NUMBER = 1;
+    public static final int BONE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<perseus.AskWatchTouch.Bone> bones_;
+    private java.util.List<perseus.AskWatchTouch.Bone> bone_;
     /**
      * <pre>
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<perseus.AskWatchTouch.Bone> getBonesList() {
-      return bones_;
+    public java.util.List<perseus.AskWatchTouch.Bone> getBoneList() {
+      return bone_;
     }
     /**
      * <pre>
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends perseus.AskWatchTouch.BoneOrBuilder> 
-        getBonesOrBuilderList() {
-      return bones_;
+        getBoneOrBuilderList() {
+      return bone_;
     }
     /**
      * <pre>
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
     @java.lang.Override
-    public int getBonesCount() {
-      return bones_.size();
+    public int getBoneCount() {
+      return bone_.size();
     }
     /**
      * <pre>
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
     @java.lang.Override
-    public perseus.AskWatchTouch.Bone getBones(int index) {
-      return bones_.get(index);
+    public perseus.AskWatchTouch.Bone getBone(int index) {
+      return bone_.get(index);
     }
     /**
      * <pre>
      * 骨标志位
      * </pre>
      *
-     * <code>repeated .perseus.Bone bones = 1;</code>
+     * <code>repeated .perseus.Bone bone = 1;</code>
      */
     @java.lang.Override
-    public perseus.AskWatchTouch.BoneOrBuilder getBonesOrBuilder(
+    public perseus.AskWatchTouch.BoneOrBuilder getBoneOrBuilder(
         int index) {
-      return bones_.get(index);
+      return bone_.get(index);
     }
 
     public static final int MUSCLE_FIELD_NUMBER = 2;
@@ -15068,65 +15091,65 @@ public final class AskWatchTouch {
       return muscle_.get(index);
     }
 
-    public static final int MUSCLETENDON_FIELD_NUMBER = 3;
+    public static final int TENDON_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private java.util.List<perseus.AskWatchTouch.MuscleTendon> muscleTendon_;
+    private java.util.List<perseus.AskWatchTouch.Tendon> tendon_;
     /**
      * <pre>
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
     @java.lang.Override
-    public java.util.List<perseus.AskWatchTouch.MuscleTendon> getMuscleTendonList() {
-      return muscleTendon_;
+    public java.util.List<perseus.AskWatchTouch.Tendon> getTendonList() {
+      return tendon_;
     }
     /**
      * <pre>
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends perseus.AskWatchTouch.MuscleTendonOrBuilder> 
-        getMuscleTendonOrBuilderList() {
-      return muscleTendon_;
+    public java.util.List<? extends perseus.AskWatchTouch.TendonOrBuilder> 
+        getTendonOrBuilderList() {
+      return tendon_;
     }
     /**
      * <pre>
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
     @java.lang.Override
-    public int getMuscleTendonCount() {
-      return muscleTendon_.size();
+    public int getTendonCount() {
+      return tendon_.size();
     }
     /**
      * <pre>
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
     @java.lang.Override
-    public perseus.AskWatchTouch.MuscleTendon getMuscleTendon(int index) {
-      return muscleTendon_.get(index);
+    public perseus.AskWatchTouch.Tendon getTendon(int index) {
+      return tendon_.get(index);
     }
     /**
      * <pre>
      * 肌腱
      * </pre>
      *
-     * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+     * <code>repeated .perseus.Tendon tendon = 3;</code>
      */
     @java.lang.Override
-    public perseus.AskWatchTouch.MuscleTendonOrBuilder getMuscleTendonOrBuilder(
+    public perseus.AskWatchTouch.TendonOrBuilder getTendonOrBuilder(
         int index) {
-      return muscleTendon_.get(index);
+      return tendon_.get(index);
     }
 
     public static final int MEDICALRECORDID_FIELD_NUMBER = 4;
@@ -15144,6 +15167,53 @@ public final class AskWatchTouch {
       return medicalRecordId_;
     }
 
+    public static final int CHECKTYPE_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkType_ = "";
+    /**
+     * <pre>
+     * 检查类型
+     * </pre>
+     *
+     * <code>string checkType = 5;</code>
+     * @return The checkType.
+     */
+    @java.lang.Override
+    public java.lang.String getCheckType() {
+      java.lang.Object ref = checkType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 检查类型
+     * </pre>
+     *
+     * <code>string checkType = 5;</code>
+     * @return The bytes for checkType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckTypeBytes() {
+      java.lang.Object ref = checkType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkType_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -15158,17 +15228,20 @@ public final class AskWatchTouch {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < bones_.size(); i++) {
-        output.writeMessage(1, bones_.get(i));
+      for (int i = 0; i < bone_.size(); i++) {
+        output.writeMessage(1, bone_.get(i));
       }
       for (int i = 0; i < muscle_.size(); i++) {
         output.writeMessage(2, muscle_.get(i));
       }
-      for (int i = 0; i < muscleTendon_.size(); i++) {
-        output.writeMessage(3, muscleTendon_.get(i));
+      for (int i = 0; i < tendon_.size(); i++) {
+        output.writeMessage(3, tendon_.get(i));
       }
       if (medicalRecordId_ != 0) {
         output.writeInt32(4, medicalRecordId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, checkType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -15179,21 +15252,24 @@ public final class AskWatchTouch {
       if (size != -1) return size;
 
       size = 0;
-      for (int i = 0; i < bones_.size(); i++) {
+      for (int i = 0; i < bone_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, bones_.get(i));
+          .computeMessageSize(1, bone_.get(i));
       }
       for (int i = 0; i < muscle_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2, muscle_.get(i));
       }
-      for (int i = 0; i < muscleTendon_.size(); i++) {
+      for (int i = 0; i < tendon_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, muscleTendon_.get(i));
+          .computeMessageSize(3, tendon_.get(i));
       }
       if (medicalRecordId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(4, medicalRecordId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, checkType_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -15210,14 +15286,16 @@ public final class AskWatchTouch {
       }
       perseus.AskWatchTouch.SaveTouchAnswerRequest other = (perseus.AskWatchTouch.SaveTouchAnswerRequest) obj;
 
-      if (!getBonesList()
-          .equals(other.getBonesList())) return false;
+      if (!getBoneList()
+          .equals(other.getBoneList())) return false;
       if (!getMuscleList()
           .equals(other.getMuscleList())) return false;
-      if (!getMuscleTendonList()
-          .equals(other.getMuscleTendonList())) return false;
+      if (!getTendonList()
+          .equals(other.getTendonList())) return false;
       if (getMedicalRecordId()
           != other.getMedicalRecordId()) return false;
+      if (!getCheckType()
+          .equals(other.getCheckType())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -15229,20 +15307,22 @@ public final class AskWatchTouch {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getBonesCount() > 0) {
-        hash = (37 * hash) + BONES_FIELD_NUMBER;
-        hash = (53 * hash) + getBonesList().hashCode();
+      if (getBoneCount() > 0) {
+        hash = (37 * hash) + BONE_FIELD_NUMBER;
+        hash = (53 * hash) + getBoneList().hashCode();
       }
       if (getMuscleCount() > 0) {
         hash = (37 * hash) + MUSCLE_FIELD_NUMBER;
         hash = (53 * hash) + getMuscleList().hashCode();
       }
-      if (getMuscleTendonCount() > 0) {
-        hash = (37 * hash) + MUSCLETENDON_FIELD_NUMBER;
-        hash = (53 * hash) + getMuscleTendonList().hashCode();
+      if (getTendonCount() > 0) {
+        hash = (37 * hash) + TENDON_FIELD_NUMBER;
+        hash = (53 * hash) + getTendonList().hashCode();
       }
       hash = (37 * hash) + MEDICALRECORDID_FIELD_NUMBER;
       hash = (53 * hash) + getMedicalRecordId();
+      hash = (37 * hash) + CHECKTYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckType().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -15374,11 +15454,11 @@ public final class AskWatchTouch {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (bonesBuilder_ == null) {
-          bones_ = java.util.Collections.emptyList();
+        if (boneBuilder_ == null) {
+          bone_ = java.util.Collections.emptyList();
         } else {
-          bones_ = null;
-          bonesBuilder_.clear();
+          bone_ = null;
+          boneBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
         if (muscleBuilder_ == null) {
@@ -15388,14 +15468,15 @@ public final class AskWatchTouch {
           muscleBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
-        if (muscleTendonBuilder_ == null) {
-          muscleTendon_ = java.util.Collections.emptyList();
+        if (tendonBuilder_ == null) {
+          tendon_ = java.util.Collections.emptyList();
         } else {
-          muscleTendon_ = null;
-          muscleTendonBuilder_.clear();
+          tendon_ = null;
+          tendonBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);
         medicalRecordId_ = 0;
+        checkType_ = "";
         return this;
       }
 
@@ -15429,14 +15510,14 @@ public final class AskWatchTouch {
       }
 
       private void buildPartialRepeatedFields(perseus.AskWatchTouch.SaveTouchAnswerRequest result) {
-        if (bonesBuilder_ == null) {
+        if (boneBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
-            bones_ = java.util.Collections.unmodifiableList(bones_);
+            bone_ = java.util.Collections.unmodifiableList(bone_);
             bitField0_ = (bitField0_ & ~0x00000001);
           }
-          result.bones_ = bones_;
+          result.bone_ = bone_;
         } else {
-          result.bones_ = bonesBuilder_.build();
+          result.bone_ = boneBuilder_.build();
         }
         if (muscleBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0)) {
@@ -15447,14 +15528,14 @@ public final class AskWatchTouch {
         } else {
           result.muscle_ = muscleBuilder_.build();
         }
-        if (muscleTendonBuilder_ == null) {
+        if (tendonBuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0)) {
-            muscleTendon_ = java.util.Collections.unmodifiableList(muscleTendon_);
+            tendon_ = java.util.Collections.unmodifiableList(tendon_);
             bitField0_ = (bitField0_ & ~0x00000004);
           }
-          result.muscleTendon_ = muscleTendon_;
+          result.tendon_ = tendon_;
         } else {
-          result.muscleTendon_ = muscleTendonBuilder_.build();
+          result.tendon_ = tendonBuilder_.build();
         }
       }
 
@@ -15462,6 +15543,9 @@ public final class AskWatchTouch {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.medicalRecordId_ = medicalRecordId_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.checkType_ = checkType_;
         }
       }
 
@@ -15509,29 +15593,29 @@ public final class AskWatchTouch {
 
       public Builder mergeFrom(perseus.AskWatchTouch.SaveTouchAnswerRequest other) {
         if (other == perseus.AskWatchTouch.SaveTouchAnswerRequest.getDefaultInstance()) return this;
-        if (bonesBuilder_ == null) {
-          if (!other.bones_.isEmpty()) {
-            if (bones_.isEmpty()) {
-              bones_ = other.bones_;
+        if (boneBuilder_ == null) {
+          if (!other.bone_.isEmpty()) {
+            if (bone_.isEmpty()) {
+              bone_ = other.bone_;
               bitField0_ = (bitField0_ & ~0x00000001);
             } else {
-              ensureBonesIsMutable();
-              bones_.addAll(other.bones_);
+              ensureBoneIsMutable();
+              bone_.addAll(other.bone_);
             }
             onChanged();
           }
         } else {
-          if (!other.bones_.isEmpty()) {
-            if (bonesBuilder_.isEmpty()) {
-              bonesBuilder_.dispose();
-              bonesBuilder_ = null;
-              bones_ = other.bones_;
+          if (!other.bone_.isEmpty()) {
+            if (boneBuilder_.isEmpty()) {
+              boneBuilder_.dispose();
+              boneBuilder_ = null;
+              bone_ = other.bone_;
               bitField0_ = (bitField0_ & ~0x00000001);
-              bonesBuilder_ = 
+              boneBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getBonesFieldBuilder() : null;
+                   getBoneFieldBuilder() : null;
             } else {
-              bonesBuilder_.addAllMessages(other.bones_);
+              boneBuilder_.addAllMessages(other.bone_);
             }
           }
         }
@@ -15561,34 +15645,39 @@ public final class AskWatchTouch {
             }
           }
         }
-        if (muscleTendonBuilder_ == null) {
-          if (!other.muscleTendon_.isEmpty()) {
-            if (muscleTendon_.isEmpty()) {
-              muscleTendon_ = other.muscleTendon_;
+        if (tendonBuilder_ == null) {
+          if (!other.tendon_.isEmpty()) {
+            if (tendon_.isEmpty()) {
+              tendon_ = other.tendon_;
               bitField0_ = (bitField0_ & ~0x00000004);
             } else {
-              ensureMuscleTendonIsMutable();
-              muscleTendon_.addAll(other.muscleTendon_);
+              ensureTendonIsMutable();
+              tendon_.addAll(other.tendon_);
             }
             onChanged();
           }
         } else {
-          if (!other.muscleTendon_.isEmpty()) {
-            if (muscleTendonBuilder_.isEmpty()) {
-              muscleTendonBuilder_.dispose();
-              muscleTendonBuilder_ = null;
-              muscleTendon_ = other.muscleTendon_;
+          if (!other.tendon_.isEmpty()) {
+            if (tendonBuilder_.isEmpty()) {
+              tendonBuilder_.dispose();
+              tendonBuilder_ = null;
+              tendon_ = other.tendon_;
               bitField0_ = (bitField0_ & ~0x00000004);
-              muscleTendonBuilder_ = 
+              tendonBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                   getMuscleTendonFieldBuilder() : null;
+                   getTendonFieldBuilder() : null;
             } else {
-              muscleTendonBuilder_.addAllMessages(other.muscleTendon_);
+              tendonBuilder_.addAllMessages(other.tendon_);
             }
           }
         }
         if (other.getMedicalRecordId() != 0) {
           setMedicalRecordId(other.getMedicalRecordId());
+        }
+        if (!other.getCheckType().isEmpty()) {
+          checkType_ = other.checkType_;
+          bitField0_ |= 0x00000010;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -15621,11 +15710,11 @@ public final class AskWatchTouch {
                     input.readMessage(
                         perseus.AskWatchTouch.Bone.parser(),
                         extensionRegistry);
-                if (bonesBuilder_ == null) {
-                  ensureBonesIsMutable();
-                  bones_.add(m);
+                if (boneBuilder_ == null) {
+                  ensureBoneIsMutable();
+                  bone_.add(m);
                 } else {
-                  bonesBuilder_.addMessage(m);
+                  boneBuilder_.addMessage(m);
                 }
                 break;
               } // case 10
@@ -15643,15 +15732,15 @@ public final class AskWatchTouch {
                 break;
               } // case 18
               case 26: {
-                perseus.AskWatchTouch.MuscleTendon m =
+                perseus.AskWatchTouch.Tendon m =
                     input.readMessage(
-                        perseus.AskWatchTouch.MuscleTendon.parser(),
+                        perseus.AskWatchTouch.Tendon.parser(),
                         extensionRegistry);
-                if (muscleTendonBuilder_ == null) {
-                  ensureMuscleTendonIsMutable();
-                  muscleTendon_.add(m);
+                if (tendonBuilder_ == null) {
+                  ensureTendonIsMutable();
+                  tendon_.add(m);
                 } else {
-                  muscleTendonBuilder_.addMessage(m);
+                  tendonBuilder_.addMessage(m);
                 }
                 break;
               } // case 26
@@ -15660,6 +15749,11 @@ public final class AskWatchTouch {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
+              case 42: {
+                checkType_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -15677,30 +15771,30 @@ public final class AskWatchTouch {
       }
       private int bitField0_;
 
-      private java.util.List<perseus.AskWatchTouch.Bone> bones_ =
+      private java.util.List<perseus.AskWatchTouch.Bone> bone_ =
         java.util.Collections.emptyList();
-      private void ensureBonesIsMutable() {
+      private void ensureBoneIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          bones_ = new java.util.ArrayList<perseus.AskWatchTouch.Bone>(bones_);
+          bone_ = new java.util.ArrayList<perseus.AskWatchTouch.Bone>(bone_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          perseus.AskWatchTouch.Bone, perseus.AskWatchTouch.Bone.Builder, perseus.AskWatchTouch.BoneOrBuilder> bonesBuilder_;
+          perseus.AskWatchTouch.Bone, perseus.AskWatchTouch.Bone.Builder, perseus.AskWatchTouch.BoneOrBuilder> boneBuilder_;
 
       /**
        * <pre>
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public java.util.List<perseus.AskWatchTouch.Bone> getBonesList() {
-        if (bonesBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(bones_);
+      public java.util.List<perseus.AskWatchTouch.Bone> getBoneList() {
+        if (boneBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(bone_);
         } else {
-          return bonesBuilder_.getMessageList();
+          return boneBuilder_.getMessageList();
         }
       }
       /**
@@ -15708,13 +15802,13 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public int getBonesCount() {
-        if (bonesBuilder_ == null) {
-          return bones_.size();
+      public int getBoneCount() {
+        if (boneBuilder_ == null) {
+          return bone_.size();
         } else {
-          return bonesBuilder_.getCount();
+          return boneBuilder_.getCount();
         }
       }
       /**
@@ -15722,13 +15816,13 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public perseus.AskWatchTouch.Bone getBones(int index) {
-        if (bonesBuilder_ == null) {
-          return bones_.get(index);
+      public perseus.AskWatchTouch.Bone getBone(int index) {
+        if (boneBuilder_ == null) {
+          return bone_.get(index);
         } else {
-          return bonesBuilder_.getMessage(index);
+          return boneBuilder_.getMessage(index);
         }
       }
       /**
@@ -15736,19 +15830,19 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public Builder setBones(
+      public Builder setBone(
           int index, perseus.AskWatchTouch.Bone value) {
-        if (bonesBuilder_ == null) {
+        if (boneBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureBonesIsMutable();
-          bones_.set(index, value);
+          ensureBoneIsMutable();
+          bone_.set(index, value);
           onChanged();
         } else {
-          bonesBuilder_.setMessage(index, value);
+          boneBuilder_.setMessage(index, value);
         }
         return this;
       }
@@ -15757,16 +15851,16 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public Builder setBones(
+      public Builder setBone(
           int index, perseus.AskWatchTouch.Bone.Builder builderForValue) {
-        if (bonesBuilder_ == null) {
-          ensureBonesIsMutable();
-          bones_.set(index, builderForValue.build());
+        if (boneBuilder_ == null) {
+          ensureBoneIsMutable();
+          bone_.set(index, builderForValue.build());
           onChanged();
         } else {
-          bonesBuilder_.setMessage(index, builderForValue.build());
+          boneBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -15775,18 +15869,18 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public Builder addBones(perseus.AskWatchTouch.Bone value) {
-        if (bonesBuilder_ == null) {
+      public Builder addBone(perseus.AskWatchTouch.Bone value) {
+        if (boneBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureBonesIsMutable();
-          bones_.add(value);
+          ensureBoneIsMutable();
+          bone_.add(value);
           onChanged();
         } else {
-          bonesBuilder_.addMessage(value);
+          boneBuilder_.addMessage(value);
         }
         return this;
       }
@@ -15795,19 +15889,19 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public Builder addBones(
+      public Builder addBone(
           int index, perseus.AskWatchTouch.Bone value) {
-        if (bonesBuilder_ == null) {
+        if (boneBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureBonesIsMutable();
-          bones_.add(index, value);
+          ensureBoneIsMutable();
+          bone_.add(index, value);
           onChanged();
         } else {
-          bonesBuilder_.addMessage(index, value);
+          boneBuilder_.addMessage(index, value);
         }
         return this;
       }
@@ -15816,16 +15910,16 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public Builder addBones(
+      public Builder addBone(
           perseus.AskWatchTouch.Bone.Builder builderForValue) {
-        if (bonesBuilder_ == null) {
-          ensureBonesIsMutable();
-          bones_.add(builderForValue.build());
+        if (boneBuilder_ == null) {
+          ensureBoneIsMutable();
+          bone_.add(builderForValue.build());
           onChanged();
         } else {
-          bonesBuilder_.addMessage(builderForValue.build());
+          boneBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
@@ -15834,16 +15928,16 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public Builder addBones(
+      public Builder addBone(
           int index, perseus.AskWatchTouch.Bone.Builder builderForValue) {
-        if (bonesBuilder_ == null) {
-          ensureBonesIsMutable();
-          bones_.add(index, builderForValue.build());
+        if (boneBuilder_ == null) {
+          ensureBoneIsMutable();
+          bone_.add(index, builderForValue.build());
           onChanged();
         } else {
-          bonesBuilder_.addMessage(index, builderForValue.build());
+          boneBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -15852,17 +15946,17 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public Builder addAllBones(
+      public Builder addAllBone(
           java.lang.Iterable<? extends perseus.AskWatchTouch.Bone> values) {
-        if (bonesBuilder_ == null) {
-          ensureBonesIsMutable();
+        if (boneBuilder_ == null) {
+          ensureBoneIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, bones_);
+              values, bone_);
           onChanged();
         } else {
-          bonesBuilder_.addAllMessages(values);
+          boneBuilder_.addAllMessages(values);
         }
         return this;
       }
@@ -15871,15 +15965,15 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public Builder clearBones() {
-        if (bonesBuilder_ == null) {
-          bones_ = java.util.Collections.emptyList();
+      public Builder clearBone() {
+        if (boneBuilder_ == null) {
+          bone_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
-          bonesBuilder_.clear();
+          boneBuilder_.clear();
         }
         return this;
       }
@@ -15888,15 +15982,15 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public Builder removeBones(int index) {
-        if (bonesBuilder_ == null) {
-          ensureBonesIsMutable();
-          bones_.remove(index);
+      public Builder removeBone(int index) {
+        if (boneBuilder_ == null) {
+          ensureBoneIsMutable();
+          bone_.remove(index);
           onChanged();
         } else {
-          bonesBuilder_.remove(index);
+          boneBuilder_.remove(index);
         }
         return this;
       }
@@ -15905,24 +15999,24 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public perseus.AskWatchTouch.Bone.Builder getBonesBuilder(
+      public perseus.AskWatchTouch.Bone.Builder getBoneBuilder(
           int index) {
-        return getBonesFieldBuilder().getBuilder(index);
+        return getBoneFieldBuilder().getBuilder(index);
       }
       /**
        * <pre>
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public perseus.AskWatchTouch.BoneOrBuilder getBonesOrBuilder(
+      public perseus.AskWatchTouch.BoneOrBuilder getBoneOrBuilder(
           int index) {
-        if (bonesBuilder_ == null) {
-          return bones_.get(index);  } else {
-          return bonesBuilder_.getMessageOrBuilder(index);
+        if (boneBuilder_ == null) {
+          return bone_.get(index);  } else {
+          return boneBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
@@ -15930,14 +16024,14 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
       public java.util.List<? extends perseus.AskWatchTouch.BoneOrBuilder> 
-           getBonesOrBuilderList() {
-        if (bonesBuilder_ != null) {
-          return bonesBuilder_.getMessageOrBuilderList();
+           getBoneOrBuilderList() {
+        if (boneBuilder_ != null) {
+          return boneBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(bones_);
+          return java.util.Collections.unmodifiableList(bone_);
         }
       }
       /**
@@ -15945,10 +16039,10 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public perseus.AskWatchTouch.Bone.Builder addBonesBuilder() {
-        return getBonesFieldBuilder().addBuilder(
+      public perseus.AskWatchTouch.Bone.Builder addBoneBuilder() {
+        return getBoneFieldBuilder().addBuilder(
             perseus.AskWatchTouch.Bone.getDefaultInstance());
       }
       /**
@@ -15956,11 +16050,11 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
-      public perseus.AskWatchTouch.Bone.Builder addBonesBuilder(
+      public perseus.AskWatchTouch.Bone.Builder addBoneBuilder(
           int index) {
-        return getBonesFieldBuilder().addBuilder(
+        return getBoneFieldBuilder().addBuilder(
             index, perseus.AskWatchTouch.Bone.getDefaultInstance());
       }
       /**
@@ -15968,25 +16062,25 @@ public final class AskWatchTouch {
        * 骨标志位
        * </pre>
        *
-       * <code>repeated .perseus.Bone bones = 1;</code>
+       * <code>repeated .perseus.Bone bone = 1;</code>
        */
       public java.util.List<perseus.AskWatchTouch.Bone.Builder> 
-           getBonesBuilderList() {
-        return getBonesFieldBuilder().getBuilderList();
+           getBoneBuilderList() {
+        return getBoneFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
           perseus.AskWatchTouch.Bone, perseus.AskWatchTouch.Bone.Builder, perseus.AskWatchTouch.BoneOrBuilder> 
-          getBonesFieldBuilder() {
-        if (bonesBuilder_ == null) {
-          bonesBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+          getBoneFieldBuilder() {
+        if (boneBuilder_ == null) {
+          boneBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               perseus.AskWatchTouch.Bone, perseus.AskWatchTouch.Bone.Builder, perseus.AskWatchTouch.BoneOrBuilder>(
-                  bones_,
+                  bone_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
-          bones_ = null;
+          bone_ = null;
         }
-        return bonesBuilder_;
+        return boneBuilder_;
       }
 
       private java.util.List<perseus.AskWatchTouch.Muscle> muscle_ =
@@ -16301,30 +16395,30 @@ public final class AskWatchTouch {
         return muscleBuilder_;
       }
 
-      private java.util.List<perseus.AskWatchTouch.MuscleTendon> muscleTendon_ =
+      private java.util.List<perseus.AskWatchTouch.Tendon> tendon_ =
         java.util.Collections.emptyList();
-      private void ensureMuscleTendonIsMutable() {
+      private void ensureTendonIsMutable() {
         if (!((bitField0_ & 0x00000004) != 0)) {
-          muscleTendon_ = new java.util.ArrayList<perseus.AskWatchTouch.MuscleTendon>(muscleTendon_);
+          tendon_ = new java.util.ArrayList<perseus.AskWatchTouch.Tendon>(tendon_);
           bitField0_ |= 0x00000004;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          perseus.AskWatchTouch.MuscleTendon, perseus.AskWatchTouch.MuscleTendon.Builder, perseus.AskWatchTouch.MuscleTendonOrBuilder> muscleTendonBuilder_;
+          perseus.AskWatchTouch.Tendon, perseus.AskWatchTouch.Tendon.Builder, perseus.AskWatchTouch.TendonOrBuilder> tendonBuilder_;
 
       /**
        * <pre>
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public java.util.List<perseus.AskWatchTouch.MuscleTendon> getMuscleTendonList() {
-        if (muscleTendonBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(muscleTendon_);
+      public java.util.List<perseus.AskWatchTouch.Tendon> getTendonList() {
+        if (tendonBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(tendon_);
         } else {
-          return muscleTendonBuilder_.getMessageList();
+          return tendonBuilder_.getMessageList();
         }
       }
       /**
@@ -16332,13 +16426,13 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public int getMuscleTendonCount() {
-        if (muscleTendonBuilder_ == null) {
-          return muscleTendon_.size();
+      public int getTendonCount() {
+        if (tendonBuilder_ == null) {
+          return tendon_.size();
         } else {
-          return muscleTendonBuilder_.getCount();
+          return tendonBuilder_.getCount();
         }
       }
       /**
@@ -16346,13 +16440,13 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public perseus.AskWatchTouch.MuscleTendon getMuscleTendon(int index) {
-        if (muscleTendonBuilder_ == null) {
-          return muscleTendon_.get(index);
+      public perseus.AskWatchTouch.Tendon getTendon(int index) {
+        if (tendonBuilder_ == null) {
+          return tendon_.get(index);
         } else {
-          return muscleTendonBuilder_.getMessage(index);
+          return tendonBuilder_.getMessage(index);
         }
       }
       /**
@@ -16360,19 +16454,19 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public Builder setMuscleTendon(
-          int index, perseus.AskWatchTouch.MuscleTendon value) {
-        if (muscleTendonBuilder_ == null) {
+      public Builder setTendon(
+          int index, perseus.AskWatchTouch.Tendon value) {
+        if (tendonBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureMuscleTendonIsMutable();
-          muscleTendon_.set(index, value);
+          ensureTendonIsMutable();
+          tendon_.set(index, value);
           onChanged();
         } else {
-          muscleTendonBuilder_.setMessage(index, value);
+          tendonBuilder_.setMessage(index, value);
         }
         return this;
       }
@@ -16381,16 +16475,16 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public Builder setMuscleTendon(
-          int index, perseus.AskWatchTouch.MuscleTendon.Builder builderForValue) {
-        if (muscleTendonBuilder_ == null) {
-          ensureMuscleTendonIsMutable();
-          muscleTendon_.set(index, builderForValue.build());
+      public Builder setTendon(
+          int index, perseus.AskWatchTouch.Tendon.Builder builderForValue) {
+        if (tendonBuilder_ == null) {
+          ensureTendonIsMutable();
+          tendon_.set(index, builderForValue.build());
           onChanged();
         } else {
-          muscleTendonBuilder_.setMessage(index, builderForValue.build());
+          tendonBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -16399,18 +16493,18 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public Builder addMuscleTendon(perseus.AskWatchTouch.MuscleTendon value) {
-        if (muscleTendonBuilder_ == null) {
+      public Builder addTendon(perseus.AskWatchTouch.Tendon value) {
+        if (tendonBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureMuscleTendonIsMutable();
-          muscleTendon_.add(value);
+          ensureTendonIsMutable();
+          tendon_.add(value);
           onChanged();
         } else {
-          muscleTendonBuilder_.addMessage(value);
+          tendonBuilder_.addMessage(value);
         }
         return this;
       }
@@ -16419,19 +16513,19 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public Builder addMuscleTendon(
-          int index, perseus.AskWatchTouch.MuscleTendon value) {
-        if (muscleTendonBuilder_ == null) {
+      public Builder addTendon(
+          int index, perseus.AskWatchTouch.Tendon value) {
+        if (tendonBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          ensureMuscleTendonIsMutable();
-          muscleTendon_.add(index, value);
+          ensureTendonIsMutable();
+          tendon_.add(index, value);
           onChanged();
         } else {
-          muscleTendonBuilder_.addMessage(index, value);
+          tendonBuilder_.addMessage(index, value);
         }
         return this;
       }
@@ -16440,16 +16534,16 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public Builder addMuscleTendon(
-          perseus.AskWatchTouch.MuscleTendon.Builder builderForValue) {
-        if (muscleTendonBuilder_ == null) {
-          ensureMuscleTendonIsMutable();
-          muscleTendon_.add(builderForValue.build());
+      public Builder addTendon(
+          perseus.AskWatchTouch.Tendon.Builder builderForValue) {
+        if (tendonBuilder_ == null) {
+          ensureTendonIsMutable();
+          tendon_.add(builderForValue.build());
           onChanged();
         } else {
-          muscleTendonBuilder_.addMessage(builderForValue.build());
+          tendonBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
@@ -16458,16 +16552,16 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public Builder addMuscleTendon(
-          int index, perseus.AskWatchTouch.MuscleTendon.Builder builderForValue) {
-        if (muscleTendonBuilder_ == null) {
-          ensureMuscleTendonIsMutable();
-          muscleTendon_.add(index, builderForValue.build());
+      public Builder addTendon(
+          int index, perseus.AskWatchTouch.Tendon.Builder builderForValue) {
+        if (tendonBuilder_ == null) {
+          ensureTendonIsMutable();
+          tendon_.add(index, builderForValue.build());
           onChanged();
         } else {
-          muscleTendonBuilder_.addMessage(index, builderForValue.build());
+          tendonBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
@@ -16476,17 +16570,17 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public Builder addAllMuscleTendon(
-          java.lang.Iterable<? extends perseus.AskWatchTouch.MuscleTendon> values) {
-        if (muscleTendonBuilder_ == null) {
-          ensureMuscleTendonIsMutable();
+      public Builder addAllTendon(
+          java.lang.Iterable<? extends perseus.AskWatchTouch.Tendon> values) {
+        if (tendonBuilder_ == null) {
+          ensureTendonIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, muscleTendon_);
+              values, tendon_);
           onChanged();
         } else {
-          muscleTendonBuilder_.addAllMessages(values);
+          tendonBuilder_.addAllMessages(values);
         }
         return this;
       }
@@ -16495,15 +16589,15 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public Builder clearMuscleTendon() {
-        if (muscleTendonBuilder_ == null) {
-          muscleTendon_ = java.util.Collections.emptyList();
+      public Builder clearTendon() {
+        if (tendonBuilder_ == null) {
+          tendon_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
-          muscleTendonBuilder_.clear();
+          tendonBuilder_.clear();
         }
         return this;
       }
@@ -16512,15 +16606,15 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public Builder removeMuscleTendon(int index) {
-        if (muscleTendonBuilder_ == null) {
-          ensureMuscleTendonIsMutable();
-          muscleTendon_.remove(index);
+      public Builder removeTendon(int index) {
+        if (tendonBuilder_ == null) {
+          ensureTendonIsMutable();
+          tendon_.remove(index);
           onChanged();
         } else {
-          muscleTendonBuilder_.remove(index);
+          tendonBuilder_.remove(index);
         }
         return this;
       }
@@ -16529,24 +16623,24 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public perseus.AskWatchTouch.MuscleTendon.Builder getMuscleTendonBuilder(
+      public perseus.AskWatchTouch.Tendon.Builder getTendonBuilder(
           int index) {
-        return getMuscleTendonFieldBuilder().getBuilder(index);
+        return getTendonFieldBuilder().getBuilder(index);
       }
       /**
        * <pre>
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public perseus.AskWatchTouch.MuscleTendonOrBuilder getMuscleTendonOrBuilder(
+      public perseus.AskWatchTouch.TendonOrBuilder getTendonOrBuilder(
           int index) {
-        if (muscleTendonBuilder_ == null) {
-          return muscleTendon_.get(index);  } else {
-          return muscleTendonBuilder_.getMessageOrBuilder(index);
+        if (tendonBuilder_ == null) {
+          return tendon_.get(index);  } else {
+          return tendonBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
@@ -16554,14 +16648,14 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public java.util.List<? extends perseus.AskWatchTouch.MuscleTendonOrBuilder> 
-           getMuscleTendonOrBuilderList() {
-        if (muscleTendonBuilder_ != null) {
-          return muscleTendonBuilder_.getMessageOrBuilderList();
+      public java.util.List<? extends perseus.AskWatchTouch.TendonOrBuilder> 
+           getTendonOrBuilderList() {
+        if (tendonBuilder_ != null) {
+          return tendonBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(muscleTendon_);
+          return java.util.Collections.unmodifiableList(tendon_);
         }
       }
       /**
@@ -16569,48 +16663,48 @@ public final class AskWatchTouch {
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public perseus.AskWatchTouch.MuscleTendon.Builder addMuscleTendonBuilder() {
-        return getMuscleTendonFieldBuilder().addBuilder(
-            perseus.AskWatchTouch.MuscleTendon.getDefaultInstance());
+      public perseus.AskWatchTouch.Tendon.Builder addTendonBuilder() {
+        return getTendonFieldBuilder().addBuilder(
+            perseus.AskWatchTouch.Tendon.getDefaultInstance());
       }
       /**
        * <pre>
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public perseus.AskWatchTouch.MuscleTendon.Builder addMuscleTendonBuilder(
+      public perseus.AskWatchTouch.Tendon.Builder addTendonBuilder(
           int index) {
-        return getMuscleTendonFieldBuilder().addBuilder(
-            index, perseus.AskWatchTouch.MuscleTendon.getDefaultInstance());
+        return getTendonFieldBuilder().addBuilder(
+            index, perseus.AskWatchTouch.Tendon.getDefaultInstance());
       }
       /**
        * <pre>
        * 肌腱
        * </pre>
        *
-       * <code>repeated .perseus.MuscleTendon muscleTendon = 3;</code>
+       * <code>repeated .perseus.Tendon tendon = 3;</code>
        */
-      public java.util.List<perseus.AskWatchTouch.MuscleTendon.Builder> 
-           getMuscleTendonBuilderList() {
-        return getMuscleTendonFieldBuilder().getBuilderList();
+      public java.util.List<perseus.AskWatchTouch.Tendon.Builder> 
+           getTendonBuilderList() {
+        return getTendonFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          perseus.AskWatchTouch.MuscleTendon, perseus.AskWatchTouch.MuscleTendon.Builder, perseus.AskWatchTouch.MuscleTendonOrBuilder> 
-          getMuscleTendonFieldBuilder() {
-        if (muscleTendonBuilder_ == null) {
-          muscleTendonBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              perseus.AskWatchTouch.MuscleTendon, perseus.AskWatchTouch.MuscleTendon.Builder, perseus.AskWatchTouch.MuscleTendonOrBuilder>(
-                  muscleTendon_,
+          perseus.AskWatchTouch.Tendon, perseus.AskWatchTouch.Tendon.Builder, perseus.AskWatchTouch.TendonOrBuilder> 
+          getTendonFieldBuilder() {
+        if (tendonBuilder_ == null) {
+          tendonBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              perseus.AskWatchTouch.Tendon, perseus.AskWatchTouch.Tendon.Builder, perseus.AskWatchTouch.TendonOrBuilder>(
+                  tendon_,
                   ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
-          muscleTendon_ = null;
+          tendon_ = null;
         }
-        return muscleTendonBuilder_;
+        return tendonBuilder_;
       }
 
       private int medicalRecordId_ ;
@@ -16653,6 +16747,98 @@ public final class AskWatchTouch {
       public Builder clearMedicalRecordId() {
         bitField0_ = (bitField0_ & ~0x00000008);
         medicalRecordId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object checkType_ = "";
+      /**
+       * <pre>
+       * 检查类型
+       * </pre>
+       *
+       * <code>string checkType = 5;</code>
+       * @return The checkType.
+       */
+      public java.lang.String getCheckType() {
+        java.lang.Object ref = checkType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查类型
+       * </pre>
+       *
+       * <code>string checkType = 5;</code>
+       * @return The bytes for checkType.
+       */
+      public com.google.protobuf.ByteString
+          getCheckTypeBytes() {
+        java.lang.Object ref = checkType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查类型
+       * </pre>
+       *
+       * <code>string checkType = 5;</code>
+       * @param value The checkType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkType_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查类型
+       * </pre>
+       *
+       * <code>string checkType = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckType() {
+        checkType_ = getDefaultInstance().getCheckType();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查类型
+       * </pre>
+       *
+       * <code>string checkType = 5;</code>
+       * @param value The bytes for checkType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkType_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -16729,40 +16915,40 @@ public final class AskWatchTouch {
      * 骨骼部位
      * </pre>
      *
-     * <code>string location = 1;</code>
-     * @return The location.
+     * <code>string id = 1;</code>
+     * @return The id.
      */
-    java.lang.String getLocation();
+    java.lang.String getId();
     /**
      * <pre>
      * 骨骼部位
      * </pre>
      *
-     * <code>string location = 1;</code>
-     * @return The bytes for location.
+     * <code>string id = 1;</code>
+     * @return The bytes for id.
      */
     com.google.protobuf.ByteString
-        getLocationBytes();
+        getIdBytes();
 
     /**
      * <pre>
      * 阴阳属性
      * </pre>
      *
-     * <code>string property = 2;</code>
-     * @return The property.
+     * <code>string yType = 2;</code>
+     * @return The yType.
      */
-    java.lang.String getProperty();
+    java.lang.String getYType();
     /**
      * <pre>
      * 阴阳属性
      * </pre>
      *
-     * <code>string property = 2;</code>
-     * @return The bytes for property.
+     * <code>string yType = 2;</code>
+     * @return The bytes for yType.
      */
     com.google.protobuf.ByteString
-        getPropertyBytes();
+        getYTypeBytes();
   }
   /**
    * Protobuf type {@code perseus.Bone}
@@ -16777,8 +16963,8 @@ public final class AskWatchTouch {
       super(builder);
     }
     private Bone() {
-      location_ = "";
-      property_ = "";
+      id_ = "";
+      yType_ = "";
     }
 
     @java.lang.Override
@@ -16801,27 +16987,27 @@ public final class AskWatchTouch {
               perseus.AskWatchTouch.Bone.class, perseus.AskWatchTouch.Bone.Builder.class);
     }
 
-    public static final int LOCATION_FIELD_NUMBER = 1;
+    public static final int ID_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object location_ = "";
+    private volatile java.lang.Object id_ = "";
     /**
      * <pre>
      * 骨骼部位
      * </pre>
      *
-     * <code>string location = 1;</code>
-     * @return The location.
+     * <code>string id = 1;</code>
+     * @return The id.
      */
     @java.lang.Override
-    public java.lang.String getLocation() {
-      java.lang.Object ref = location_;
+    public java.lang.String getId() {
+      java.lang.Object ref = id_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        location_ = s;
+        id_ = s;
         return s;
       }
     }
@@ -16830,45 +17016,45 @@ public final class AskWatchTouch {
      * 骨骼部位
      * </pre>
      *
-     * <code>string location = 1;</code>
-     * @return The bytes for location.
+     * <code>string id = 1;</code>
+     * @return The bytes for id.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getLocationBytes() {
-      java.lang.Object ref = location_;
+        getIdBytes() {
+      java.lang.Object ref = id_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        location_ = b;
+        id_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int PROPERTY_FIELD_NUMBER = 2;
+    public static final int YTYPE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object property_ = "";
+    private volatile java.lang.Object yType_ = "";
     /**
      * <pre>
      * 阴阳属性
      * </pre>
      *
-     * <code>string property = 2;</code>
-     * @return The property.
+     * <code>string yType = 2;</code>
+     * @return The yType.
      */
     @java.lang.Override
-    public java.lang.String getProperty() {
-      java.lang.Object ref = property_;
+    public java.lang.String getYType() {
+      java.lang.Object ref = yType_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        property_ = s;
+        yType_ = s;
         return s;
       }
     }
@@ -16877,18 +17063,18 @@ public final class AskWatchTouch {
      * 阴阳属性
      * </pre>
      *
-     * <code>string property = 2;</code>
-     * @return The bytes for property.
+     * <code>string yType = 2;</code>
+     * @return The bytes for yType.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getPropertyBytes() {
-      java.lang.Object ref = property_;
+        getYTypeBytes() {
+      java.lang.Object ref = yType_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        property_ = b;
+        yType_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -16909,11 +17095,11 @@ public final class AskWatchTouch {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(location_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, location_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(id_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, id_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(property_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, property_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(yType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, yType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -16924,11 +17110,11 @@ public final class AskWatchTouch {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(location_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, location_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(id_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, id_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(property_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, property_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(yType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, yType_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -16945,10 +17131,10 @@ public final class AskWatchTouch {
       }
       perseus.AskWatchTouch.Bone other = (perseus.AskWatchTouch.Bone) obj;
 
-      if (!getLocation()
-          .equals(other.getLocation())) return false;
-      if (!getProperty()
-          .equals(other.getProperty())) return false;
+      if (!getId()
+          .equals(other.getId())) return false;
+      if (!getYType()
+          .equals(other.getYType())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -16960,10 +17146,10 @@ public final class AskWatchTouch {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + LOCATION_FIELD_NUMBER;
-      hash = (53 * hash) + getLocation().hashCode();
-      hash = (37 * hash) + PROPERTY_FIELD_NUMBER;
-      hash = (53 * hash) + getProperty().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId().hashCode();
+      hash = (37 * hash) + YTYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getYType().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -17095,8 +17281,8 @@ public final class AskWatchTouch {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        location_ = "";
-        property_ = "";
+        id_ = "";
+        yType_ = "";
         return this;
       }
 
@@ -17131,10 +17317,10 @@ public final class AskWatchTouch {
       private void buildPartial0(perseus.AskWatchTouch.Bone result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.location_ = location_;
+          result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.property_ = property_;
+          result.yType_ = yType_;
         }
       }
 
@@ -17182,13 +17368,13 @@ public final class AskWatchTouch {
 
       public Builder mergeFrom(perseus.AskWatchTouch.Bone other) {
         if (other == perseus.AskWatchTouch.Bone.getDefaultInstance()) return this;
-        if (!other.getLocation().isEmpty()) {
-          location_ = other.location_;
+        if (!other.getId().isEmpty()) {
+          id_ = other.id_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getProperty().isEmpty()) {
-          property_ = other.property_;
+        if (!other.getYType().isEmpty()) {
+          yType_ = other.yType_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
@@ -17219,12 +17405,12 @@ public final class AskWatchTouch {
                 done = true;
                 break;
               case 10: {
-                location_ = input.readStringRequireUtf8();
+                id_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
-                property_ = input.readStringRequireUtf8();
+                yType_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
@@ -17245,22 +17431,22 @@ public final class AskWatchTouch {
       }
       private int bitField0_;
 
-      private java.lang.Object location_ = "";
+      private java.lang.Object id_ = "";
       /**
        * <pre>
        * 骨骼部位
        * </pre>
        *
-       * <code>string location = 1;</code>
-       * @return The location.
+       * <code>string id = 1;</code>
+       * @return The id.
        */
-      public java.lang.String getLocation() {
-        java.lang.Object ref = location_;
+      public java.lang.String getId() {
+        java.lang.Object ref = id_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          location_ = s;
+          id_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -17271,17 +17457,17 @@ public final class AskWatchTouch {
        * 骨骼部位
        * </pre>
        *
-       * <code>string location = 1;</code>
-       * @return The bytes for location.
+       * <code>string id = 1;</code>
+       * @return The bytes for id.
        */
       public com.google.protobuf.ByteString
-          getLocationBytes() {
-        java.lang.Object ref = location_;
+          getIdBytes() {
+        java.lang.Object ref = id_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          location_ = b;
+          id_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -17292,14 +17478,14 @@ public final class AskWatchTouch {
        * 骨骼部位
        * </pre>
        *
-       * <code>string location = 1;</code>
-       * @param value The location to set.
+       * <code>string id = 1;</code>
+       * @param value The id to set.
        * @return This builder for chaining.
        */
-      public Builder setLocation(
+      public Builder setId(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        location_ = value;
+        id_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -17309,11 +17495,11 @@ public final class AskWatchTouch {
        * 骨骼部位
        * </pre>
        *
-       * <code>string location = 1;</code>
+       * <code>string id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLocation() {
-        location_ = getDefaultInstance().getLocation();
+      public Builder clearId() {
+        id_ = getDefaultInstance().getId();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -17323,36 +17509,36 @@ public final class AskWatchTouch {
        * 骨骼部位
        * </pre>
        *
-       * <code>string location = 1;</code>
-       * @param value The bytes for location to set.
+       * <code>string id = 1;</code>
+       * @param value The bytes for id to set.
        * @return This builder for chaining.
        */
-      public Builder setLocationBytes(
+      public Builder setIdBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        location_ = value;
+        id_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
 
-      private java.lang.Object property_ = "";
+      private java.lang.Object yType_ = "";
       /**
        * <pre>
        * 阴阳属性
        * </pre>
        *
-       * <code>string property = 2;</code>
-       * @return The property.
+       * <code>string yType = 2;</code>
+       * @return The yType.
        */
-      public java.lang.String getProperty() {
-        java.lang.Object ref = property_;
+      public java.lang.String getYType() {
+        java.lang.Object ref = yType_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          property_ = s;
+          yType_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -17363,17 +17549,17 @@ public final class AskWatchTouch {
        * 阴阳属性
        * </pre>
        *
-       * <code>string property = 2;</code>
-       * @return The bytes for property.
+       * <code>string yType = 2;</code>
+       * @return The bytes for yType.
        */
       public com.google.protobuf.ByteString
-          getPropertyBytes() {
-        java.lang.Object ref = property_;
+          getYTypeBytes() {
+        java.lang.Object ref = yType_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          property_ = b;
+          yType_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -17384,14 +17570,14 @@ public final class AskWatchTouch {
        * 阴阳属性
        * </pre>
        *
-       * <code>string property = 2;</code>
-       * @param value The property to set.
+       * <code>string yType = 2;</code>
+       * @param value The yType to set.
        * @return This builder for chaining.
        */
-      public Builder setProperty(
+      public Builder setYType(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        property_ = value;
+        yType_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -17401,11 +17587,11 @@ public final class AskWatchTouch {
        * 阴阳属性
        * </pre>
        *
-       * <code>string property = 2;</code>
+       * <code>string yType = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearProperty() {
-        property_ = getDefaultInstance().getProperty();
+      public Builder clearYType() {
+        yType_ = getDefaultInstance().getYType();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -17415,15 +17601,15 @@ public final class AskWatchTouch {
        * 阴阳属性
        * </pre>
        *
-       * <code>string property = 2;</code>
-       * @param value The bytes for property to set.
+       * <code>string yType = 2;</code>
+       * @param value The bytes for yType to set.
        * @return This builder for chaining.
        */
-      public Builder setPropertyBytes(
+      public Builder setYTypeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        property_ = value;
+        yType_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -17501,40 +17687,40 @@ public final class AskWatchTouch {
      * 肌肉部位
      * </pre>
      *
-     * <code>string location = 1;</code>
-     * @return The location.
+     * <code>string id = 1;</code>
+     * @return The id.
      */
-    java.lang.String getLocation();
+    java.lang.String getId();
     /**
      * <pre>
      * 肌肉部位
      * </pre>
      *
-     * <code>string location = 1;</code>
-     * @return The bytes for location.
+     * <code>string id = 1;</code>
+     * @return The bytes for id.
      */
     com.google.protobuf.ByteString
-        getLocationBytes();
+        getIdBytes();
 
     /**
      * <pre>
      * 阴阳属性
      * </pre>
      *
-     * <code>string property = 2;</code>
-     * @return The property.
+     * <code>string yType = 2;</code>
+     * @return The yType.
      */
-    java.lang.String getProperty();
+    java.lang.String getYType();
     /**
      * <pre>
      * 阴阳属性
      * </pre>
      *
-     * <code>string property = 2;</code>
-     * @return The bytes for property.
+     * <code>string yType = 2;</code>
+     * @return The bytes for yType.
      */
     com.google.protobuf.ByteString
-        getPropertyBytes();
+        getYTypeBytes();
   }
   /**
    * Protobuf type {@code perseus.Muscle}
@@ -17549,8 +17735,8 @@ public final class AskWatchTouch {
       super(builder);
     }
     private Muscle() {
-      location_ = "";
-      property_ = "";
+      id_ = "";
+      yType_ = "";
     }
 
     @java.lang.Override
@@ -17573,27 +17759,27 @@ public final class AskWatchTouch {
               perseus.AskWatchTouch.Muscle.class, perseus.AskWatchTouch.Muscle.Builder.class);
     }
 
-    public static final int LOCATION_FIELD_NUMBER = 1;
+    public static final int ID_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object location_ = "";
+    private volatile java.lang.Object id_ = "";
     /**
      * <pre>
      * 肌肉部位
      * </pre>
      *
-     * <code>string location = 1;</code>
-     * @return The location.
+     * <code>string id = 1;</code>
+     * @return The id.
      */
     @java.lang.Override
-    public java.lang.String getLocation() {
-      java.lang.Object ref = location_;
+    public java.lang.String getId() {
+      java.lang.Object ref = id_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        location_ = s;
+        id_ = s;
         return s;
       }
     }
@@ -17602,45 +17788,45 @@ public final class AskWatchTouch {
      * 肌肉部位
      * </pre>
      *
-     * <code>string location = 1;</code>
-     * @return The bytes for location.
+     * <code>string id = 1;</code>
+     * @return The bytes for id.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getLocationBytes() {
-      java.lang.Object ref = location_;
+        getIdBytes() {
+      java.lang.Object ref = id_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        location_ = b;
+        id_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int PROPERTY_FIELD_NUMBER = 2;
+    public static final int YTYPE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object property_ = "";
+    private volatile java.lang.Object yType_ = "";
     /**
      * <pre>
      * 阴阳属性
      * </pre>
      *
-     * <code>string property = 2;</code>
-     * @return The property.
+     * <code>string yType = 2;</code>
+     * @return The yType.
      */
     @java.lang.Override
-    public java.lang.String getProperty() {
-      java.lang.Object ref = property_;
+    public java.lang.String getYType() {
+      java.lang.Object ref = yType_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        property_ = s;
+        yType_ = s;
         return s;
       }
     }
@@ -17649,18 +17835,18 @@ public final class AskWatchTouch {
      * 阴阳属性
      * </pre>
      *
-     * <code>string property = 2;</code>
-     * @return The bytes for property.
+     * <code>string yType = 2;</code>
+     * @return The bytes for yType.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getPropertyBytes() {
-      java.lang.Object ref = property_;
+        getYTypeBytes() {
+      java.lang.Object ref = yType_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        property_ = b;
+        yType_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -17681,11 +17867,11 @@ public final class AskWatchTouch {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(location_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, location_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(id_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, id_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(property_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, property_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(yType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, yType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -17696,11 +17882,11 @@ public final class AskWatchTouch {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(location_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, location_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(id_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, id_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(property_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, property_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(yType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, yType_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -17717,10 +17903,10 @@ public final class AskWatchTouch {
       }
       perseus.AskWatchTouch.Muscle other = (perseus.AskWatchTouch.Muscle) obj;
 
-      if (!getLocation()
-          .equals(other.getLocation())) return false;
-      if (!getProperty()
-          .equals(other.getProperty())) return false;
+      if (!getId()
+          .equals(other.getId())) return false;
+      if (!getYType()
+          .equals(other.getYType())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -17732,10 +17918,10 @@ public final class AskWatchTouch {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + LOCATION_FIELD_NUMBER;
-      hash = (53 * hash) + getLocation().hashCode();
-      hash = (37 * hash) + PROPERTY_FIELD_NUMBER;
-      hash = (53 * hash) + getProperty().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId().hashCode();
+      hash = (37 * hash) + YTYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getYType().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -17867,8 +18053,8 @@ public final class AskWatchTouch {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        location_ = "";
-        property_ = "";
+        id_ = "";
+        yType_ = "";
         return this;
       }
 
@@ -17903,10 +18089,10 @@ public final class AskWatchTouch {
       private void buildPartial0(perseus.AskWatchTouch.Muscle result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.location_ = location_;
+          result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.property_ = property_;
+          result.yType_ = yType_;
         }
       }
 
@@ -17954,13 +18140,13 @@ public final class AskWatchTouch {
 
       public Builder mergeFrom(perseus.AskWatchTouch.Muscle other) {
         if (other == perseus.AskWatchTouch.Muscle.getDefaultInstance()) return this;
-        if (!other.getLocation().isEmpty()) {
-          location_ = other.location_;
+        if (!other.getId().isEmpty()) {
+          id_ = other.id_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getProperty().isEmpty()) {
-          property_ = other.property_;
+        if (!other.getYType().isEmpty()) {
+          yType_ = other.yType_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
@@ -17991,12 +18177,12 @@ public final class AskWatchTouch {
                 done = true;
                 break;
               case 10: {
-                location_ = input.readStringRequireUtf8();
+                id_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
-                property_ = input.readStringRequireUtf8();
+                yType_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
@@ -18017,22 +18203,22 @@ public final class AskWatchTouch {
       }
       private int bitField0_;
 
-      private java.lang.Object location_ = "";
+      private java.lang.Object id_ = "";
       /**
        * <pre>
        * 肌肉部位
        * </pre>
        *
-       * <code>string location = 1;</code>
-       * @return The location.
+       * <code>string id = 1;</code>
+       * @return The id.
        */
-      public java.lang.String getLocation() {
-        java.lang.Object ref = location_;
+      public java.lang.String getId() {
+        java.lang.Object ref = id_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          location_ = s;
+          id_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -18043,17 +18229,17 @@ public final class AskWatchTouch {
        * 肌肉部位
        * </pre>
        *
-       * <code>string location = 1;</code>
-       * @return The bytes for location.
+       * <code>string id = 1;</code>
+       * @return The bytes for id.
        */
       public com.google.protobuf.ByteString
-          getLocationBytes() {
-        java.lang.Object ref = location_;
+          getIdBytes() {
+        java.lang.Object ref = id_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          location_ = b;
+          id_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -18064,14 +18250,14 @@ public final class AskWatchTouch {
        * 肌肉部位
        * </pre>
        *
-       * <code>string location = 1;</code>
-       * @param value The location to set.
+       * <code>string id = 1;</code>
+       * @param value The id to set.
        * @return This builder for chaining.
        */
-      public Builder setLocation(
+      public Builder setId(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        location_ = value;
+        id_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -18081,11 +18267,11 @@ public final class AskWatchTouch {
        * 肌肉部位
        * </pre>
        *
-       * <code>string location = 1;</code>
+       * <code>string id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLocation() {
-        location_ = getDefaultInstance().getLocation();
+      public Builder clearId() {
+        id_ = getDefaultInstance().getId();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -18095,36 +18281,36 @@ public final class AskWatchTouch {
        * 肌肉部位
        * </pre>
        *
-       * <code>string location = 1;</code>
-       * @param value The bytes for location to set.
+       * <code>string id = 1;</code>
+       * @param value The bytes for id to set.
        * @return This builder for chaining.
        */
-      public Builder setLocationBytes(
+      public Builder setIdBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        location_ = value;
+        id_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
 
-      private java.lang.Object property_ = "";
+      private java.lang.Object yType_ = "";
       /**
        * <pre>
        * 阴阳属性
        * </pre>
        *
-       * <code>string property = 2;</code>
-       * @return The property.
+       * <code>string yType = 2;</code>
+       * @return The yType.
        */
-      public java.lang.String getProperty() {
-        java.lang.Object ref = property_;
+      public java.lang.String getYType() {
+        java.lang.Object ref = yType_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          property_ = s;
+          yType_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -18135,17 +18321,17 @@ public final class AskWatchTouch {
        * 阴阳属性
        * </pre>
        *
-       * <code>string property = 2;</code>
-       * @return The bytes for property.
+       * <code>string yType = 2;</code>
+       * @return The bytes for yType.
        */
       public com.google.protobuf.ByteString
-          getPropertyBytes() {
-        java.lang.Object ref = property_;
+          getYTypeBytes() {
+        java.lang.Object ref = yType_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          property_ = b;
+          yType_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -18156,14 +18342,14 @@ public final class AskWatchTouch {
        * 阴阳属性
        * </pre>
        *
-       * <code>string property = 2;</code>
-       * @param value The property to set.
+       * <code>string yType = 2;</code>
+       * @param value The yType to set.
        * @return This builder for chaining.
        */
-      public Builder setProperty(
+      public Builder setYType(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        property_ = value;
+        yType_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -18173,11 +18359,11 @@ public final class AskWatchTouch {
        * 阴阳属性
        * </pre>
        *
-       * <code>string property = 2;</code>
+       * <code>string yType = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearProperty() {
-        property_ = getDefaultInstance().getProperty();
+      public Builder clearYType() {
+        yType_ = getDefaultInstance().getYType();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -18187,15 +18373,15 @@ public final class AskWatchTouch {
        * 阴阳属性
        * </pre>
        *
-       * <code>string property = 2;</code>
-       * @param value The bytes for property to set.
+       * <code>string yType = 2;</code>
+       * @param value The bytes for yType to set.
        * @return This builder for chaining.
        */
-      public Builder setPropertyBytes(
+      public Builder setYTypeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        property_ = value;
+        yType_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -18264,8 +18450,8 @@ public final class AskWatchTouch {
 
   }
 
-  public interface MuscleTendonOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:perseus.MuscleTendon)
+  public interface TendonOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.Tendon)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -18273,99 +18459,99 @@ public final class AskWatchTouch {
      * 肌腱部位
      * </pre>
      *
-     * <code>string location = 1;</code>
-     * @return The location.
+     * <code>string id = 1;</code>
+     * @return The id.
      */
-    java.lang.String getLocation();
+    java.lang.String getId();
     /**
      * <pre>
      * 肌腱部位
      * </pre>
      *
-     * <code>string location = 1;</code>
-     * @return The bytes for location.
+     * <code>string id = 1;</code>
+     * @return The bytes for id.
      */
     com.google.protobuf.ByteString
-        getLocationBytes();
+        getIdBytes();
 
     /**
      * <pre>
      * 阴阳属性
      * </pre>
      *
-     * <code>string property = 2;</code>
-     * @return The property.
+     * <code>string yType = 2;</code>
+     * @return The yType.
      */
-    java.lang.String getProperty();
+    java.lang.String getYType();
     /**
      * <pre>
      * 阴阳属性
      * </pre>
      *
-     * <code>string property = 2;</code>
-     * @return The bytes for property.
+     * <code>string yType = 2;</code>
+     * @return The bytes for yType.
      */
     com.google.protobuf.ByteString
-        getPropertyBytes();
+        getYTypeBytes();
   }
   /**
-   * Protobuf type {@code perseus.MuscleTendon}
+   * Protobuf type {@code perseus.Tendon}
    */
-  public static final class MuscleTendon extends
+  public static final class Tendon extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:perseus.MuscleTendon)
-      MuscleTendonOrBuilder {
+      // @@protoc_insertion_point(message_implements:perseus.Tendon)
+      TendonOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use MuscleTendon.newBuilder() to construct.
-    private MuscleTendon(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use Tendon.newBuilder() to construct.
+    private Tendon(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private MuscleTendon() {
-      location_ = "";
-      property_ = "";
+    private Tendon() {
+      id_ = "";
+      yType_ = "";
     }
 
     @java.lang.Override
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new MuscleTendon();
+      return new Tendon();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return perseus.AskWatchTouch.internal_static_perseus_MuscleTendon_descriptor;
+      return perseus.AskWatchTouch.internal_static_perseus_Tendon_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return perseus.AskWatchTouch.internal_static_perseus_MuscleTendon_fieldAccessorTable
+      return perseus.AskWatchTouch.internal_static_perseus_Tendon_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              perseus.AskWatchTouch.MuscleTendon.class, perseus.AskWatchTouch.MuscleTendon.Builder.class);
+              perseus.AskWatchTouch.Tendon.class, perseus.AskWatchTouch.Tendon.Builder.class);
     }
 
-    public static final int LOCATION_FIELD_NUMBER = 1;
+    public static final int ID_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object location_ = "";
+    private volatile java.lang.Object id_ = "";
     /**
      * <pre>
      * 肌腱部位
      * </pre>
      *
-     * <code>string location = 1;</code>
-     * @return The location.
+     * <code>string id = 1;</code>
+     * @return The id.
      */
     @java.lang.Override
-    public java.lang.String getLocation() {
-      java.lang.Object ref = location_;
+    public java.lang.String getId() {
+      java.lang.Object ref = id_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        location_ = s;
+        id_ = s;
         return s;
       }
     }
@@ -18374,45 +18560,45 @@ public final class AskWatchTouch {
      * 肌腱部位
      * </pre>
      *
-     * <code>string location = 1;</code>
-     * @return The bytes for location.
+     * <code>string id = 1;</code>
+     * @return The bytes for id.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getLocationBytes() {
-      java.lang.Object ref = location_;
+        getIdBytes() {
+      java.lang.Object ref = id_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        location_ = b;
+        id_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int PROPERTY_FIELD_NUMBER = 2;
+    public static final int YTYPE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object property_ = "";
+    private volatile java.lang.Object yType_ = "";
     /**
      * <pre>
      * 阴阳属性
      * </pre>
      *
-     * <code>string property = 2;</code>
-     * @return The property.
+     * <code>string yType = 2;</code>
+     * @return The yType.
      */
     @java.lang.Override
-    public java.lang.String getProperty() {
-      java.lang.Object ref = property_;
+    public java.lang.String getYType() {
+      java.lang.Object ref = yType_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        property_ = s;
+        yType_ = s;
         return s;
       }
     }
@@ -18421,18 +18607,18 @@ public final class AskWatchTouch {
      * 阴阳属性
      * </pre>
      *
-     * <code>string property = 2;</code>
-     * @return The bytes for property.
+     * <code>string yType = 2;</code>
+     * @return The bytes for yType.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getPropertyBytes() {
-      java.lang.Object ref = property_;
+        getYTypeBytes() {
+      java.lang.Object ref = yType_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        property_ = b;
+        yType_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -18453,11 +18639,11 @@ public final class AskWatchTouch {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(location_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, location_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(id_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, id_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(property_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, property_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(yType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, yType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -18468,11 +18654,11 @@ public final class AskWatchTouch {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(location_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, location_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(id_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, id_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(property_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, property_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(yType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, yType_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -18484,15 +18670,15 @@ public final class AskWatchTouch {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof perseus.AskWatchTouch.MuscleTendon)) {
+      if (!(obj instanceof perseus.AskWatchTouch.Tendon)) {
         return super.equals(obj);
       }
-      perseus.AskWatchTouch.MuscleTendon other = (perseus.AskWatchTouch.MuscleTendon) obj;
+      perseus.AskWatchTouch.Tendon other = (perseus.AskWatchTouch.Tendon) obj;
 
-      if (!getLocation()
-          .equals(other.getLocation())) return false;
-      if (!getProperty()
-          .equals(other.getProperty())) return false;
+      if (!getId()
+          .equals(other.getId())) return false;
+      if (!getYType()
+          .equals(other.getYType())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -18504,53 +18690,53 @@ public final class AskWatchTouch {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + LOCATION_FIELD_NUMBER;
-      hash = (53 * hash) + getLocation().hashCode();
-      hash = (37 * hash) + PROPERTY_FIELD_NUMBER;
-      hash = (53 * hash) + getProperty().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId().hashCode();
+      hash = (37 * hash) + YTYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getYType().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
     }
 
-    public static perseus.AskWatchTouch.MuscleTendon parseFrom(
+    public static perseus.AskWatchTouch.Tendon parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static perseus.AskWatchTouch.MuscleTendon parseFrom(
+    public static perseus.AskWatchTouch.Tendon parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static perseus.AskWatchTouch.MuscleTendon parseFrom(
+    public static perseus.AskWatchTouch.Tendon parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static perseus.AskWatchTouch.MuscleTendon parseFrom(
+    public static perseus.AskWatchTouch.Tendon parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static perseus.AskWatchTouch.MuscleTendon parseFrom(byte[] data)
+    public static perseus.AskWatchTouch.Tendon parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static perseus.AskWatchTouch.MuscleTendon parseFrom(
+    public static perseus.AskWatchTouch.Tendon parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static perseus.AskWatchTouch.MuscleTendon parseFrom(java.io.InputStream input)
+    public static perseus.AskWatchTouch.Tendon parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static perseus.AskWatchTouch.MuscleTendon parseFrom(
+    public static perseus.AskWatchTouch.Tendon parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -18558,26 +18744,26 @@ public final class AskWatchTouch {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static perseus.AskWatchTouch.MuscleTendon parseDelimitedFrom(java.io.InputStream input)
+    public static perseus.AskWatchTouch.Tendon parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static perseus.AskWatchTouch.MuscleTendon parseDelimitedFrom(
+    public static perseus.AskWatchTouch.Tendon parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static perseus.AskWatchTouch.MuscleTendon parseFrom(
+    public static perseus.AskWatchTouch.Tendon parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static perseus.AskWatchTouch.MuscleTendon parseFrom(
+    public static perseus.AskWatchTouch.Tendon parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -18590,7 +18776,7 @@ public final class AskWatchTouch {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(perseus.AskWatchTouch.MuscleTendon prototype) {
+    public static Builder newBuilder(perseus.AskWatchTouch.Tendon prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -18606,26 +18792,26 @@ public final class AskWatchTouch {
       return builder;
     }
     /**
-     * Protobuf type {@code perseus.MuscleTendon}
+     * Protobuf type {@code perseus.Tendon}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:perseus.MuscleTendon)
-        perseus.AskWatchTouch.MuscleTendonOrBuilder {
+        // @@protoc_insertion_point(builder_implements:perseus.Tendon)
+        perseus.AskWatchTouch.TendonOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return perseus.AskWatchTouch.internal_static_perseus_MuscleTendon_descriptor;
+        return perseus.AskWatchTouch.internal_static_perseus_Tendon_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return perseus.AskWatchTouch.internal_static_perseus_MuscleTendon_fieldAccessorTable
+        return perseus.AskWatchTouch.internal_static_perseus_Tendon_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                perseus.AskWatchTouch.MuscleTendon.class, perseus.AskWatchTouch.MuscleTendon.Builder.class);
+                perseus.AskWatchTouch.Tendon.class, perseus.AskWatchTouch.Tendon.Builder.class);
       }
 
-      // Construct using perseus.AskWatchTouch.MuscleTendon.newBuilder()
+      // Construct using perseus.AskWatchTouch.Tendon.newBuilder()
       private Builder() {
 
       }
@@ -18639,25 +18825,25 @@ public final class AskWatchTouch {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        location_ = "";
-        property_ = "";
+        id_ = "";
+        yType_ = "";
         return this;
       }
 
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return perseus.AskWatchTouch.internal_static_perseus_MuscleTendon_descriptor;
+        return perseus.AskWatchTouch.internal_static_perseus_Tendon_descriptor;
       }
 
       @java.lang.Override
-      public perseus.AskWatchTouch.MuscleTendon getDefaultInstanceForType() {
-        return perseus.AskWatchTouch.MuscleTendon.getDefaultInstance();
+      public perseus.AskWatchTouch.Tendon getDefaultInstanceForType() {
+        return perseus.AskWatchTouch.Tendon.getDefaultInstance();
       }
 
       @java.lang.Override
-      public perseus.AskWatchTouch.MuscleTendon build() {
-        perseus.AskWatchTouch.MuscleTendon result = buildPartial();
+      public perseus.AskWatchTouch.Tendon build() {
+        perseus.AskWatchTouch.Tendon result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -18665,20 +18851,20 @@ public final class AskWatchTouch {
       }
 
       @java.lang.Override
-      public perseus.AskWatchTouch.MuscleTendon buildPartial() {
-        perseus.AskWatchTouch.MuscleTendon result = new perseus.AskWatchTouch.MuscleTendon(this);
+      public perseus.AskWatchTouch.Tendon buildPartial() {
+        perseus.AskWatchTouch.Tendon result = new perseus.AskWatchTouch.Tendon(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(perseus.AskWatchTouch.MuscleTendon result) {
+      private void buildPartial0(perseus.AskWatchTouch.Tendon result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.location_ = location_;
+          result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.property_ = property_;
+          result.yType_ = yType_;
         }
       }
 
@@ -18716,23 +18902,23 @@ public final class AskWatchTouch {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof perseus.AskWatchTouch.MuscleTendon) {
-          return mergeFrom((perseus.AskWatchTouch.MuscleTendon)other);
+        if (other instanceof perseus.AskWatchTouch.Tendon) {
+          return mergeFrom((perseus.AskWatchTouch.Tendon)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(perseus.AskWatchTouch.MuscleTendon other) {
-        if (other == perseus.AskWatchTouch.MuscleTendon.getDefaultInstance()) return this;
-        if (!other.getLocation().isEmpty()) {
-          location_ = other.location_;
+      public Builder mergeFrom(perseus.AskWatchTouch.Tendon other) {
+        if (other == perseus.AskWatchTouch.Tendon.getDefaultInstance()) return this;
+        if (!other.getId().isEmpty()) {
+          id_ = other.id_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getProperty().isEmpty()) {
-          property_ = other.property_;
+        if (!other.getYType().isEmpty()) {
+          yType_ = other.yType_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
@@ -18763,12 +18949,12 @@ public final class AskWatchTouch {
                 done = true;
                 break;
               case 10: {
-                location_ = input.readStringRequireUtf8();
+                id_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
-                property_ = input.readStringRequireUtf8();
+                yType_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
@@ -18789,22 +18975,22 @@ public final class AskWatchTouch {
       }
       private int bitField0_;
 
-      private java.lang.Object location_ = "";
+      private java.lang.Object id_ = "";
       /**
        * <pre>
        * 肌腱部位
        * </pre>
        *
-       * <code>string location = 1;</code>
-       * @return The location.
+       * <code>string id = 1;</code>
+       * @return The id.
        */
-      public java.lang.String getLocation() {
-        java.lang.Object ref = location_;
+      public java.lang.String getId() {
+        java.lang.Object ref = id_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          location_ = s;
+          id_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -18815,17 +19001,17 @@ public final class AskWatchTouch {
        * 肌腱部位
        * </pre>
        *
-       * <code>string location = 1;</code>
-       * @return The bytes for location.
+       * <code>string id = 1;</code>
+       * @return The bytes for id.
        */
       public com.google.protobuf.ByteString
-          getLocationBytes() {
-        java.lang.Object ref = location_;
+          getIdBytes() {
+        java.lang.Object ref = id_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          location_ = b;
+          id_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -18836,14 +19022,14 @@ public final class AskWatchTouch {
        * 肌腱部位
        * </pre>
        *
-       * <code>string location = 1;</code>
-       * @param value The location to set.
+       * <code>string id = 1;</code>
+       * @param value The id to set.
        * @return This builder for chaining.
        */
-      public Builder setLocation(
+      public Builder setId(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        location_ = value;
+        id_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -18853,11 +19039,11 @@ public final class AskWatchTouch {
        * 肌腱部位
        * </pre>
        *
-       * <code>string location = 1;</code>
+       * <code>string id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLocation() {
-        location_ = getDefaultInstance().getLocation();
+      public Builder clearId() {
+        id_ = getDefaultInstance().getId();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -18867,36 +19053,36 @@ public final class AskWatchTouch {
        * 肌腱部位
        * </pre>
        *
-       * <code>string location = 1;</code>
-       * @param value The bytes for location to set.
+       * <code>string id = 1;</code>
+       * @param value The bytes for id to set.
        * @return This builder for chaining.
        */
-      public Builder setLocationBytes(
+      public Builder setIdBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        location_ = value;
+        id_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
 
-      private java.lang.Object property_ = "";
+      private java.lang.Object yType_ = "";
       /**
        * <pre>
        * 阴阳属性
        * </pre>
        *
-       * <code>string property = 2;</code>
-       * @return The property.
+       * <code>string yType = 2;</code>
+       * @return The yType.
        */
-      public java.lang.String getProperty() {
-        java.lang.Object ref = property_;
+      public java.lang.String getYType() {
+        java.lang.Object ref = yType_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          property_ = s;
+          yType_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -18907,17 +19093,17 @@ public final class AskWatchTouch {
        * 阴阳属性
        * </pre>
        *
-       * <code>string property = 2;</code>
-       * @return The bytes for property.
+       * <code>string yType = 2;</code>
+       * @return The bytes for yType.
        */
       public com.google.protobuf.ByteString
-          getPropertyBytes() {
-        java.lang.Object ref = property_;
+          getYTypeBytes() {
+        java.lang.Object ref = yType_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          property_ = b;
+          yType_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -18928,14 +19114,14 @@ public final class AskWatchTouch {
        * 阴阳属性
        * </pre>
        *
-       * <code>string property = 2;</code>
-       * @param value The property to set.
+       * <code>string yType = 2;</code>
+       * @param value The yType to set.
        * @return This builder for chaining.
        */
-      public Builder setProperty(
+      public Builder setYType(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        property_ = value;
+        yType_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -18945,11 +19131,11 @@ public final class AskWatchTouch {
        * 阴阳属性
        * </pre>
        *
-       * <code>string property = 2;</code>
+       * <code>string yType = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearProperty() {
-        property_ = getDefaultInstance().getProperty();
+      public Builder clearYType() {
+        yType_ = getDefaultInstance().getYType();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -18959,15 +19145,15 @@ public final class AskWatchTouch {
        * 阴阳属性
        * </pre>
        *
-       * <code>string property = 2;</code>
-       * @param value The bytes for property to set.
+       * <code>string yType = 2;</code>
+       * @param value The bytes for yType to set.
        * @return This builder for chaining.
        */
-      public Builder setPropertyBytes(
+      public Builder setYTypeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        property_ = value;
+        yType_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -18985,23 +19171,23 @@ public final class AskWatchTouch {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:perseus.MuscleTendon)
+      // @@protoc_insertion_point(builder_scope:perseus.Tendon)
     }
 
-    // @@protoc_insertion_point(class_scope:perseus.MuscleTendon)
-    private static final perseus.AskWatchTouch.MuscleTendon DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:perseus.Tendon)
+    private static final perseus.AskWatchTouch.Tendon DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new perseus.AskWatchTouch.MuscleTendon();
+      DEFAULT_INSTANCE = new perseus.AskWatchTouch.Tendon();
     }
 
-    public static perseus.AskWatchTouch.MuscleTendon getDefaultInstance() {
+    public static perseus.AskWatchTouch.Tendon getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<MuscleTendon>
-        PARSER = new com.google.protobuf.AbstractParser<MuscleTendon>() {
+    private static final com.google.protobuf.Parser<Tendon>
+        PARSER = new com.google.protobuf.AbstractParser<Tendon>() {
       @java.lang.Override
-      public MuscleTendon parsePartialFrom(
+      public Tendon parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -19020,17 +19206,17 @@ public final class AskWatchTouch {
       }
     };
 
-    public static com.google.protobuf.Parser<MuscleTendon> parser() {
+    public static com.google.protobuf.Parser<Tendon> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<MuscleTendon> getParserForType() {
+    public com.google.protobuf.Parser<Tendon> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public perseus.AskWatchTouch.MuscleTendon getDefaultInstanceForType() {
+    public perseus.AskWatchTouch.Tendon getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -19619,10 +19805,10 @@ public final class AskWatchTouch {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_perseus_Muscle_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_perseus_MuscleTendon_descriptor;
+    internal_static_perseus_Tendon_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_perseus_MuscleTendon_fieldAccessorTable;
+      internal_static_perseus_Tendon_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_perseus_SaveTouchAnswerResponse_descriptor;
   private static final 
@@ -19641,22 +19827,22 @@ public final class AskWatchTouch {
       "google/api/annotations.proto\032\036google/pro" +
       "tobuf/wrappers.proto\"4\n\031QueryInquiryAnsw" +
       "erRequest\022\027\n\017medicalRecordId\030\001 \001(\005\"\256\002\n\032Q" +
-      "ueryInquiryAnswerResponse\022\023\n\013bodySymptom" +
-      "\030\001 \003(\t\022\016\n\006degree\030\002 \003(\t\022\020\n\010duration\030\003 \003(\t" +
-      "\022\022\n\nlimitation\030\004 \003(\t\022\016\n\006nature\030\005 \003(\t\022\020\n\010" +
-      "painSite\030\006 \003(\t\022\023\n\013pulseTaking\030\007 \003(\t\022\017\n\007s" +
-      "ymptom\030\010 \003(\t\022\027\n\017tongueDiagnosis\030\t \003(\t\022\037\n" +
-      "\022existTraumaHistory\030\n \001(\005H\000\210\001\001\022\032\n\rtrauma" +
-      "History\030\013 \001(\tH\001\210\001\001B\025\n\023_existTraumaHistor" +
-      "yB\020\n\016_traumaHistory\"\305\002\n\030SaveInquiryAnswe" +
-      "rRequest\022\027\n\017medicalRecordId\030\001 \001(\005\022\020\n\010pai" +
-      "nSite\030\002 \003(\t\022\022\n\nlimitation\030\003 \003(\t\022\037\n\022exist" +
-      "TraumaHistory\030\004 \001(\005H\000\210\001\001\022\032\n\rtraumaHistor" +
-      "y\030\005 \001(\tH\001\210\001\001\022\020\n\010duration\030\006 \003(\t\022\016\n\006nature" +
-      "\030\007 \003(\t\022\016\n\006degree\030\010 \003(\t\022\017\n\007symptom\030\t \003(\t\022" +
-      "\023\n\013bodySymptom\030\n \003(\t\022\027\n\017tongueDiagnosis\030" +
-      "\013 \003(\t\022\023\n\013pulseTaking\030\014 \003(\tB\025\n\023_existTrau" +
-      "maHistoryB\020\n\016_traumaHistory\"+\n\031SaveInqui" +
+      "ueryInquiryAnswerResponse\022\026\n\016medicalHist" +
+      "ory\030\001 \003(\t\022\021\n\tpainLevel\030\002 \003(\t\022\024\n\014painDura" +
+      "tion\030\003 \003(\t\022\017\n\007limited\030\004 \003(\t\022\022\n\npainNatur" +
+      "e\030\005 \003(\t\022\023\n\013painfulArea\030\006 \003(\t\022\026\n\016pulseCon" +
+      "dition\030\007 \003(\t\022\030\n\020shoulderSymptoms\030\010 \003(\t\022\023" +
+      "\n\013tongueImage\030\t \003(\t\022\023\n\006trauma\030\n \001(\010H\000\210\001\001" +
+      "\022\033\n\016traumaDescribe\030\013 \001(\tH\001\210\001\001B\t\n\007_trauma" +
+      "B\021\n\017_traumaDescribe\"\305\002\n\030SaveInquiryAnswe" +
+      "rRequest\022\027\n\017medicalRecordId\030\001 \001(\005\022\021\n\tpai" +
+      "nLevel\030\002 \003(\t\022\024\n\014painDuration\030\003 \003(\t\022\017\n\007li" +
+      "mited\030\004 \003(\t\022\022\n\npainNature\030\005 \003(\t\022\023\n\013painf" +
+      "ulArea\030\006 \003(\t\022\026\n\016pulseCondition\030\007 \003(\t\022\030\n\020" +
+      "shoulderSymptoms\030\010 \003(\t\022\023\n\013tongueImage\030\t " +
+      "\003(\t\022\023\n\006trauma\030\n \001(\010H\000\210\001\001\022\033\n\016traumaDescri" +
+      "be\030\013 \001(\tH\001\210\001\001\022\026\n\016medicalHistory\030\014 \003(\tB\t\n" +
+      "\007_traumaB\021\n\017_traumaDescribe\"+\n\031SaveInqui" +
       "ryAnswerResponse\022\016\n\006result\030\001 \001(\010\"5\n\032Quer" +
       "yInfraredReportRequest\022\027\n\017medicalRecordI" +
       "d\030\001 \001(\005\"2\n\033QueryInfraredReportResponse\022\023" +
@@ -19670,18 +19856,17 @@ public final class AskWatchTouch {
       "\027\n\017medicalRecordId\030\001 \001(\005\"<\n\036QueryTouchAn" +
       "swerFromAiResponse\022\014\n\004name\030\001 \001(\t\022\014\n\004code" +
       "\030\002 \001(\t\":\n\037QueryTouchAnswerFormUserReques" +
-      "t\022\027\n\017medicalRecordId\030\001 \001(\005\"\216\001\n QueryTouc" +
-      "hAnswerFormUserResponse\022\034\n\005bones\030\001 \003(\0132\r" +
-      ".perseus.Bone\022\037\n\006muscle\030\002 \003(\0132\017.perseus." +
-      "Muscle\022+\n\014muscleTendon\030\003 \003(\0132\025.perseus.M" +
-      "uscleTendon\"\235\001\n\026SaveTouchAnswerRequest\022\034" +
-      "\n\005bones\030\001 \003(\0132\r.perseus.Bone\022\037\n\006muscle\030\002" +
-      " \003(\0132\017.perseus.Muscle\022+\n\014muscleTendon\030\003 " +
-      "\003(\0132\025.perseus.MuscleTendon\022\027\n\017medicalRec" +
-      "ordId\030\004 \001(\005\"*\n\004Bone\022\020\n\010location\030\001 \001(\t\022\020\n" +
-      "\010property\030\002 \001(\t\",\n\006Muscle\022\020\n\010location\030\001 " +
-      "\001(\t\022\020\n\010property\030\002 \001(\t\"2\n\014MuscleTendon\022\020\n" +
-      "\010location\030\001 \001(\t\022\020\n\010property\030\002 \001(\t\")\n\027Sav" +
+      "t\022\027\n\017medicalRecordId\030\001 \001(\005\"\201\001\n QueryTouc" +
+      "hAnswerFormUserResponse\022\033\n\004bone\030\001 \003(\0132\r." +
+      "perseus.Bone\022\037\n\006muscle\030\002 \003(\0132\017.perseus.M" +
+      "uscle\022\037\n\006tendon\030\003 \003(\0132\017.perseus.Tendon\"\243" +
+      "\001\n\026SaveTouchAnswerRequest\022\033\n\004bone\030\001 \003(\0132" +
+      "\r.perseus.Bone\022\037\n\006muscle\030\002 \003(\0132\017.perseus" +
+      ".Muscle\022\037\n\006tendon\030\003 \003(\0132\017.perseus.Tendon" +
+      "\022\027\n\017medicalRecordId\030\004 \001(\005\022\021\n\tcheckType\030\005" +
+      " \001(\t\"!\n\004Bone\022\n\n\002id\030\001 \001(\t\022\r\n\005yType\030\002 \001(\t\"" +
+      "#\n\006Muscle\022\n\n\002id\030\001 \001(\t\022\r\n\005yType\030\002 \001(\t\"#\n\006" +
+      "Tendon\022\n\n\002id\030\001 \001(\t\022\r\n\005yType\030\002 \001(\t\")\n\027Sav" +
       "eTouchAnswerResponse\022\016\n\006result\030\001 \001(\0102\375\007\n" +
       "\024AskWatchTouchService\022z\n\022QueryInquiryAns" +
       "wer\022\".perseus.QueryInquiryAnswerRequest\032" +
@@ -19729,13 +19914,13 @@ public final class AskWatchTouch {
     internal_static_perseus_QueryInquiryAnswerResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_QueryInquiryAnswerResponse_descriptor,
-        new java.lang.String[] { "BodySymptom", "Degree", "Duration", "Limitation", "Nature", "PainSite", "PulseTaking", "Symptom", "TongueDiagnosis", "ExistTraumaHistory", "TraumaHistory", "ExistTraumaHistory", "TraumaHistory", });
+        new java.lang.String[] { "MedicalHistory", "PainLevel", "PainDuration", "Limited", "PainNature", "PainfulArea", "PulseCondition", "ShoulderSymptoms", "TongueImage", "Trauma", "TraumaDescribe", "Trauma", "TraumaDescribe", });
     internal_static_perseus_SaveInquiryAnswerRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_perseus_SaveInquiryAnswerRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_SaveInquiryAnswerRequest_descriptor,
-        new java.lang.String[] { "MedicalRecordId", "PainSite", "Limitation", "ExistTraumaHistory", "TraumaHistory", "Duration", "Nature", "Degree", "Symptom", "BodySymptom", "TongueDiagnosis", "PulseTaking", "ExistTraumaHistory", "TraumaHistory", });
+        new java.lang.String[] { "MedicalRecordId", "PainLevel", "PainDuration", "Limited", "PainNature", "PainfulArea", "PulseCondition", "ShoulderSymptoms", "TongueImage", "Trauma", "TraumaDescribe", "MedicalHistory", "Trauma", "TraumaDescribe", });
     internal_static_perseus_SaveInquiryAnswerResponse_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_perseus_SaveInquiryAnswerResponse_fieldAccessorTable = new
@@ -19801,31 +19986,31 @@ public final class AskWatchTouch {
     internal_static_perseus_QueryTouchAnswerFormUserResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_QueryTouchAnswerFormUserResponse_descriptor,
-        new java.lang.String[] { "Bones", "Muscle", "MuscleTendon", });
+        new java.lang.String[] { "Bone", "Muscle", "Tendon", });
     internal_static_perseus_SaveTouchAnswerRequest_descriptor =
       getDescriptor().getMessageTypes().get(14);
     internal_static_perseus_SaveTouchAnswerRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_SaveTouchAnswerRequest_descriptor,
-        new java.lang.String[] { "Bones", "Muscle", "MuscleTendon", "MedicalRecordId", });
+        new java.lang.String[] { "Bone", "Muscle", "Tendon", "MedicalRecordId", "CheckType", });
     internal_static_perseus_Bone_descriptor =
       getDescriptor().getMessageTypes().get(15);
     internal_static_perseus_Bone_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_Bone_descriptor,
-        new java.lang.String[] { "Location", "Property", });
+        new java.lang.String[] { "Id", "YType", });
     internal_static_perseus_Muscle_descriptor =
       getDescriptor().getMessageTypes().get(16);
     internal_static_perseus_Muscle_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_Muscle_descriptor,
-        new java.lang.String[] { "Location", "Property", });
-    internal_static_perseus_MuscleTendon_descriptor =
+        new java.lang.String[] { "Id", "YType", });
+    internal_static_perseus_Tendon_descriptor =
       getDescriptor().getMessageTypes().get(17);
-    internal_static_perseus_MuscleTendon_fieldAccessorTable = new
+    internal_static_perseus_Tendon_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_perseus_MuscleTendon_descriptor,
-        new java.lang.String[] { "Location", "Property", });
+        internal_static_perseus_Tendon_descriptor,
+        new java.lang.String[] { "Id", "YType", });
     internal_static_perseus_SaveTouchAnswerResponse_descriptor =
       getDescriptor().getMessageTypes().get(18);
     internal_static_perseus_SaveTouchAnswerResponse_fieldAccessorTable = new

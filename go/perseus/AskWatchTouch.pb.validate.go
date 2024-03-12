@@ -161,12 +161,12 @@ func (m *QueryInquiryAnswerResponse) validate(all bool) error {
 
 	var errors []error
 
-	if m.ExistTraumaHistory != nil {
-		// no validation rules for ExistTraumaHistory
+	if m.Trauma != nil {
+		// no validation rules for Trauma
 	}
 
-	if m.TraumaHistory != nil {
-		// no validation rules for TraumaHistory
+	if m.TraumaDescribe != nil {
+		// no validation rules for TraumaDescribe
 	}
 
 	if len(errors) > 0 {
@@ -273,12 +273,12 @@ func (m *SaveInquiryAnswerRequest) validate(all bool) error {
 
 	// no validation rules for MedicalRecordId
 
-	if m.ExistTraumaHistory != nil {
-		// no validation rules for ExistTraumaHistory
+	if m.Trauma != nil {
+		// no validation rules for Trauma
 	}
 
-	if m.TraumaHistory != nil {
-		// no validation rules for TraumaHistory
+	if m.TraumaDescribe != nil {
+		// no validation rules for TraumaDescribe
 	}
 
 	if len(errors) > 0 {
@@ -1432,7 +1432,7 @@ func (m *QueryTouchAnswerFormUserResponse) validate(all bool) error {
 
 	var errors []error
 
-	for idx, item := range m.GetBones() {
+	for idx, item := range m.GetBone() {
 		_, _ = idx, item
 
 		if all {
@@ -1440,7 +1440,7 @@ func (m *QueryTouchAnswerFormUserResponse) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, QueryTouchAnswerFormUserResponseValidationError{
-						field:  fmt.Sprintf("Bones[%v]", idx),
+						field:  fmt.Sprintf("Bone[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1448,7 +1448,7 @@ func (m *QueryTouchAnswerFormUserResponse) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, QueryTouchAnswerFormUserResponseValidationError{
-						field:  fmt.Sprintf("Bones[%v]", idx),
+						field:  fmt.Sprintf("Bone[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1457,7 +1457,7 @@ func (m *QueryTouchAnswerFormUserResponse) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return QueryTouchAnswerFormUserResponseValidationError{
-					field:  fmt.Sprintf("Bones[%v]", idx),
+					field:  fmt.Sprintf("Bone[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -1500,7 +1500,7 @@ func (m *QueryTouchAnswerFormUserResponse) validate(all bool) error {
 
 	}
 
-	for idx, item := range m.GetMuscleTendon() {
+	for idx, item := range m.GetTendon() {
 		_, _ = idx, item
 
 		if all {
@@ -1508,7 +1508,7 @@ func (m *QueryTouchAnswerFormUserResponse) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, QueryTouchAnswerFormUserResponseValidationError{
-						field:  fmt.Sprintf("MuscleTendon[%v]", idx),
+						field:  fmt.Sprintf("Tendon[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1516,7 +1516,7 @@ func (m *QueryTouchAnswerFormUserResponse) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, QueryTouchAnswerFormUserResponseValidationError{
-						field:  fmt.Sprintf("MuscleTendon[%v]", idx),
+						field:  fmt.Sprintf("Tendon[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1525,7 +1525,7 @@ func (m *QueryTouchAnswerFormUserResponse) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return QueryTouchAnswerFormUserResponseValidationError{
-					field:  fmt.Sprintf("MuscleTendon[%v]", idx),
+					field:  fmt.Sprintf("Tendon[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -1638,7 +1638,7 @@ func (m *SaveTouchAnswerRequest) validate(all bool) error {
 
 	var errors []error
 
-	for idx, item := range m.GetBones() {
+	for idx, item := range m.GetBone() {
 		_, _ = idx, item
 
 		if all {
@@ -1646,7 +1646,7 @@ func (m *SaveTouchAnswerRequest) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, SaveTouchAnswerRequestValidationError{
-						field:  fmt.Sprintf("Bones[%v]", idx),
+						field:  fmt.Sprintf("Bone[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1654,7 +1654,7 @@ func (m *SaveTouchAnswerRequest) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, SaveTouchAnswerRequestValidationError{
-						field:  fmt.Sprintf("Bones[%v]", idx),
+						field:  fmt.Sprintf("Bone[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1663,7 +1663,7 @@ func (m *SaveTouchAnswerRequest) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return SaveTouchAnswerRequestValidationError{
-					field:  fmt.Sprintf("Bones[%v]", idx),
+					field:  fmt.Sprintf("Bone[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -1706,7 +1706,7 @@ func (m *SaveTouchAnswerRequest) validate(all bool) error {
 
 	}
 
-	for idx, item := range m.GetMuscleTendon() {
+	for idx, item := range m.GetTendon() {
 		_, _ = idx, item
 
 		if all {
@@ -1714,7 +1714,7 @@ func (m *SaveTouchAnswerRequest) validate(all bool) error {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
 					errors = append(errors, SaveTouchAnswerRequestValidationError{
-						field:  fmt.Sprintf("MuscleTendon[%v]", idx),
+						field:  fmt.Sprintf("Tendon[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1722,7 +1722,7 @@ func (m *SaveTouchAnswerRequest) validate(all bool) error {
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
 					errors = append(errors, SaveTouchAnswerRequestValidationError{
-						field:  fmt.Sprintf("MuscleTendon[%v]", idx),
+						field:  fmt.Sprintf("Tendon[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -1731,7 +1731,7 @@ func (m *SaveTouchAnswerRequest) validate(all bool) error {
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
 				return SaveTouchAnswerRequestValidationError{
-					field:  fmt.Sprintf("MuscleTendon[%v]", idx),
+					field:  fmt.Sprintf("Tendon[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -1741,6 +1741,8 @@ func (m *SaveTouchAnswerRequest) validate(all bool) error {
 	}
 
 	// no validation rules for MedicalRecordId
+
+	// no validation rules for CheckType
 
 	if len(errors) > 0 {
 		return SaveTouchAnswerRequestMultiError(errors)
@@ -1843,9 +1845,9 @@ func (m *Bone) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Location
+	// no validation rules for Id
 
-	// no validation rules for Property
+	// no validation rules for YType
 
 	if len(errors) > 0 {
 		return BoneMultiError(errors)
@@ -1945,9 +1947,9 @@ func (m *Muscle) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Location
+	// no validation rules for Id
 
-	// no validation rules for Property
+	// no validation rules for YType
 
 	if len(errors) > 0 {
 		return MuscleMultiError(errors)
@@ -2026,45 +2028,44 @@ var _ interface {
 	ErrorName() string
 } = MuscleValidationError{}
 
-// Validate checks the field values on MuscleTendon with the rules defined in
-// the proto definition for this message. If any rules are violated, the first
+// Validate checks the field values on Tendon with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
-func (m *MuscleTendon) Validate() error {
+func (m *Tendon) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on MuscleTendon with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in MuscleTendonMultiError, or
-// nil if none found.
-func (m *MuscleTendon) ValidateAll() error {
+// ValidateAll checks the field values on Tendon with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in TendonMultiError, or nil if none found.
+func (m *Tendon) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *MuscleTendon) validate(all bool) error {
+func (m *Tendon) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
 
 	var errors []error
 
-	// no validation rules for Location
+	// no validation rules for Id
 
-	// no validation rules for Property
+	// no validation rules for YType
 
 	if len(errors) > 0 {
-		return MuscleTendonMultiError(errors)
+		return TendonMultiError(errors)
 	}
 
 	return nil
 }
 
-// MuscleTendonMultiError is an error wrapping multiple validation errors
-// returned by MuscleTendon.ValidateAll() if the designated constraints aren't met.
-type MuscleTendonMultiError []error
+// TendonMultiError is an error wrapping multiple validation errors returned by
+// Tendon.ValidateAll() if the designated constraints aren't met.
+type TendonMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m MuscleTendonMultiError) Error() string {
+func (m TendonMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -2073,11 +2074,11 @@ func (m MuscleTendonMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m MuscleTendonMultiError) AllErrors() []error { return m }
+func (m TendonMultiError) AllErrors() []error { return m }
 
-// MuscleTendonValidationError is the validation error returned by
-// MuscleTendon.Validate if the designated constraints aren't met.
-type MuscleTendonValidationError struct {
+// TendonValidationError is the validation error returned by Tendon.Validate if
+// the designated constraints aren't met.
+type TendonValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -2085,22 +2086,22 @@ type MuscleTendonValidationError struct {
 }
 
 // Field function returns field value.
-func (e MuscleTendonValidationError) Field() string { return e.field }
+func (e TendonValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e MuscleTendonValidationError) Reason() string { return e.reason }
+func (e TendonValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e MuscleTendonValidationError) Cause() error { return e.cause }
+func (e TendonValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e MuscleTendonValidationError) Key() bool { return e.key }
+func (e TendonValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e MuscleTendonValidationError) ErrorName() string { return "MuscleTendonValidationError" }
+func (e TendonValidationError) ErrorName() string { return "TendonValidationError" }
 
 // Error satisfies the builtin error interface
-func (e MuscleTendonValidationError) Error() string {
+func (e TendonValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -2112,14 +2113,14 @@ func (e MuscleTendonValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sMuscleTendon.%s: %s%s",
+		"invalid %sTendon.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = MuscleTendonValidationError{}
+var _ error = TendonValidationError{}
 
 var _ interface {
 	Field() string
@@ -2127,7 +2128,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = MuscleTendonValidationError{}
+} = TendonValidationError{}
 
 // Validate checks the field values on SaveTouchAnswerResponse with the rules
 // defined in the proto definition for this message. If any rules are
