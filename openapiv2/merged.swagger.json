@@ -9065,6 +9065,22 @@
 		"/v1/system_dict": {
 			"get": {
 				"operationId": "SystemDictService_List",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					}
+				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
@@ -26276,6 +26292,11 @@
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
 				}
 			},
 			"type": "object"

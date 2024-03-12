@@ -15,27 +15,27 @@ public final class SystemDictServiceGrpc {
   public static final String SERVICE_NAME = "apollo.system_dict.SystemDictService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+  private static volatile io.grpc.MethodDescriptor<apollo.system_dict.SystemDictClass.SystemDictServiceRequest,
       apollo.system_dict.SystemDictClass.SystemDictResponse> getListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "List",
-      requestType = com.google.protobuf.Empty.class,
+      requestType = apollo.system_dict.SystemDictClass.SystemDictServiceRequest.class,
       responseType = apollo.system_dict.SystemDictClass.SystemDictResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+  public static io.grpc.MethodDescriptor<apollo.system_dict.SystemDictClass.SystemDictServiceRequest,
       apollo.system_dict.SystemDictClass.SystemDictResponse> getListMethod() {
-    io.grpc.MethodDescriptor<com.google.protobuf.Empty, apollo.system_dict.SystemDictClass.SystemDictResponse> getListMethod;
+    io.grpc.MethodDescriptor<apollo.system_dict.SystemDictClass.SystemDictServiceRequest, apollo.system_dict.SystemDictClass.SystemDictResponse> getListMethod;
     if ((getListMethod = SystemDictServiceGrpc.getListMethod) == null) {
       synchronized (SystemDictServiceGrpc.class) {
         if ((getListMethod = SystemDictServiceGrpc.getListMethod) == null) {
           SystemDictServiceGrpc.getListMethod = getListMethod =
-              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, apollo.system_dict.SystemDictClass.SystemDictResponse>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.system_dict.SystemDictClass.SystemDictServiceRequest, apollo.system_dict.SystemDictClass.SystemDictResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "List"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
+                  apollo.system_dict.SystemDictClass.SystemDictServiceRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.system_dict.SystemDictClass.SystemDictResponse.getDefaultInstance()))
               .setSchemaDescriptor(new SystemDictServiceMethodDescriptorSupplier("List"))
@@ -99,7 +99,7 @@ public final class SystemDictServiceGrpc {
      * 获取配置项字典列表
      * </pre>
      */
-    public void list(com.google.protobuf.Empty request,
+    public void list(apollo.system_dict.SystemDictClass.SystemDictServiceRequest request,
         io.grpc.stub.StreamObserver<apollo.system_dict.SystemDictClass.SystemDictResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListMethod(), responseObserver);
     }
@@ -110,7 +110,7 @@ public final class SystemDictServiceGrpc {
             getListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                com.google.protobuf.Empty,
+                apollo.system_dict.SystemDictClass.SystemDictServiceRequest,
                 apollo.system_dict.SystemDictClass.SystemDictResponse>(
                   this, METHODID_LIST)))
           .build();
@@ -136,7 +136,7 @@ public final class SystemDictServiceGrpc {
      * 获取配置项字典列表
      * </pre>
      */
-    public void list(com.google.protobuf.Empty request,
+    public void list(apollo.system_dict.SystemDictClass.SystemDictServiceRequest request,
         io.grpc.stub.StreamObserver<apollo.system_dict.SystemDictClass.SystemDictResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
@@ -162,7 +162,7 @@ public final class SystemDictServiceGrpc {
      * 获取配置项字典列表
      * </pre>
      */
-    public apollo.system_dict.SystemDictClass.SystemDictResponse list(com.google.protobuf.Empty request) {
+    public apollo.system_dict.SystemDictClass.SystemDictResponse list(apollo.system_dict.SystemDictClass.SystemDictServiceRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListMethod(), getCallOptions(), request);
     }
@@ -188,7 +188,7 @@ public final class SystemDictServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.system_dict.SystemDictClass.SystemDictResponse> list(
-        com.google.protobuf.Empty request) {
+        apollo.system_dict.SystemDictClass.SystemDictServiceRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request);
     }
@@ -214,7 +214,7 @@ public final class SystemDictServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_LIST:
-          serviceImpl.list((com.google.protobuf.Empty) request,
+          serviceImpl.list((apollo.system_dict.SystemDictClass.SystemDictServiceRequest) request,
               (io.grpc.stub.StreamObserver<apollo.system_dict.SystemDictClass.SystemDictResponse>) responseObserver);
           break;
         default:

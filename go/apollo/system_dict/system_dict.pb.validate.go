@@ -35,6 +35,112 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on SystemDictServiceRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *SystemDictServiceRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SystemDictServiceRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SystemDictServiceRequestMultiError, or nil if none found.
+func (m *SystemDictServiceRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SystemDictServiceRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Page
+
+	// no validation rules for PageSize
+
+	if len(errors) > 0 {
+		return SystemDictServiceRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// SystemDictServiceRequestMultiError is an error wrapping multiple validation
+// errors returned by SystemDictServiceRequest.ValidateAll() if the designated
+// constraints aren't met.
+type SystemDictServiceRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SystemDictServiceRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SystemDictServiceRequestMultiError) AllErrors() []error { return m }
+
+// SystemDictServiceRequestValidationError is the validation error returned by
+// SystemDictServiceRequest.Validate if the designated constraints aren't met.
+type SystemDictServiceRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SystemDictServiceRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SystemDictServiceRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SystemDictServiceRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SystemDictServiceRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SystemDictServiceRequestValidationError) ErrorName() string {
+	return "SystemDictServiceRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SystemDictServiceRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSystemDictServiceRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SystemDictServiceRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SystemDictServiceRequestValidationError{}
+
 // Validate checks the field values on SystemDictResponse with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -90,6 +196,8 @@ func (m *SystemDictResponse) validate(all bool) error {
 		}
 
 	}
+
+	// no validation rules for Total
 
 	if len(errors) > 0 {
 		return SystemDictResponseMultiError(errors)
