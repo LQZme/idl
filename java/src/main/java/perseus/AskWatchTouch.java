@@ -8779,8 +8779,1276 @@ public final class AskWatchTouch {
 
   }
 
-  public interface SaveObservationRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:perseus.SaveObservationRequest)
+  public interface QueryWatchAnswerRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.QueryWatchAnswerRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 就诊单号
+     * </pre>
+     *
+     * <code>int32 medicalRecordId = 1;</code>
+     * @return The medicalRecordId.
+     */
+    int getMedicalRecordId();
+  }
+  /**
+   * Protobuf type {@code perseus.QueryWatchAnswerRequest}
+   */
+  public static final class QueryWatchAnswerRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.QueryWatchAnswerRequest)
+      QueryWatchAnswerRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use QueryWatchAnswerRequest.newBuilder() to construct.
+    private QueryWatchAnswerRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private QueryWatchAnswerRequest() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new QueryWatchAnswerRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.AskWatchTouch.internal_static_perseus_QueryWatchAnswerRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.AskWatchTouch.internal_static_perseus_QueryWatchAnswerRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.AskWatchTouch.QueryWatchAnswerRequest.class, perseus.AskWatchTouch.QueryWatchAnswerRequest.Builder.class);
+    }
+
+    public static final int MEDICALRECORDID_FIELD_NUMBER = 1;
+    private int medicalRecordId_ = 0;
+    /**
+     * <pre>
+     * 就诊单号
+     * </pre>
+     *
+     * <code>int32 medicalRecordId = 1;</code>
+     * @return The medicalRecordId.
+     */
+    @java.lang.Override
+    public int getMedicalRecordId() {
+      return medicalRecordId_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (medicalRecordId_ != 0) {
+        output.writeInt32(1, medicalRecordId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (medicalRecordId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, medicalRecordId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.AskWatchTouch.QueryWatchAnswerRequest)) {
+        return super.equals(obj);
+      }
+      perseus.AskWatchTouch.QueryWatchAnswerRequest other = (perseus.AskWatchTouch.QueryWatchAnswerRequest) obj;
+
+      if (getMedicalRecordId()
+          != other.getMedicalRecordId()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MEDICALRECORDID_FIELD_NUMBER;
+      hash = (53 * hash) + getMedicalRecordId();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.AskWatchTouch.QueryWatchAnswerRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.AskWatchTouch.QueryWatchAnswerRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.AskWatchTouch.QueryWatchAnswerRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.AskWatchTouch.QueryWatchAnswerRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.AskWatchTouch.QueryWatchAnswerRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.AskWatchTouch.QueryWatchAnswerRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.AskWatchTouch.QueryWatchAnswerRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.AskWatchTouch.QueryWatchAnswerRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.AskWatchTouch.QueryWatchAnswerRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.AskWatchTouch.QueryWatchAnswerRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.AskWatchTouch.QueryWatchAnswerRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.AskWatchTouch.QueryWatchAnswerRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.AskWatchTouch.QueryWatchAnswerRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.QueryWatchAnswerRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.QueryWatchAnswerRequest)
+        perseus.AskWatchTouch.QueryWatchAnswerRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.AskWatchTouch.internal_static_perseus_QueryWatchAnswerRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.AskWatchTouch.internal_static_perseus_QueryWatchAnswerRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.AskWatchTouch.QueryWatchAnswerRequest.class, perseus.AskWatchTouch.QueryWatchAnswerRequest.Builder.class);
+      }
+
+      // Construct using perseus.AskWatchTouch.QueryWatchAnswerRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        medicalRecordId_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.AskWatchTouch.internal_static_perseus_QueryWatchAnswerRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.AskWatchTouch.QueryWatchAnswerRequest getDefaultInstanceForType() {
+        return perseus.AskWatchTouch.QueryWatchAnswerRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.AskWatchTouch.QueryWatchAnswerRequest build() {
+        perseus.AskWatchTouch.QueryWatchAnswerRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.AskWatchTouch.QueryWatchAnswerRequest buildPartial() {
+        perseus.AskWatchTouch.QueryWatchAnswerRequest result = new perseus.AskWatchTouch.QueryWatchAnswerRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(perseus.AskWatchTouch.QueryWatchAnswerRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.medicalRecordId_ = medicalRecordId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.AskWatchTouch.QueryWatchAnswerRequest) {
+          return mergeFrom((perseus.AskWatchTouch.QueryWatchAnswerRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.AskWatchTouch.QueryWatchAnswerRequest other) {
+        if (other == perseus.AskWatchTouch.QueryWatchAnswerRequest.getDefaultInstance()) return this;
+        if (other.getMedicalRecordId() != 0) {
+          setMedicalRecordId(other.getMedicalRecordId());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                medicalRecordId_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int medicalRecordId_ ;
+      /**
+       * <pre>
+       * 就诊单号
+       * </pre>
+       *
+       * <code>int32 medicalRecordId = 1;</code>
+       * @return The medicalRecordId.
+       */
+      @java.lang.Override
+      public int getMedicalRecordId() {
+        return medicalRecordId_;
+      }
+      /**
+       * <pre>
+       * 就诊单号
+       * </pre>
+       *
+       * <code>int32 medicalRecordId = 1;</code>
+       * @param value The medicalRecordId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalRecordId(int value) {
+
+        medicalRecordId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 就诊单号
+       * </pre>
+       *
+       * <code>int32 medicalRecordId = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMedicalRecordId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        medicalRecordId_ = 0;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.QueryWatchAnswerRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.QueryWatchAnswerRequest)
+    private static final perseus.AskWatchTouch.QueryWatchAnswerRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.AskWatchTouch.QueryWatchAnswerRequest();
+    }
+
+    public static perseus.AskWatchTouch.QueryWatchAnswerRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<QueryWatchAnswerRequest>
+        PARSER = new com.google.protobuf.AbstractParser<QueryWatchAnswerRequest>() {
+      @java.lang.Override
+      public QueryWatchAnswerRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<QueryWatchAnswerRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<QueryWatchAnswerRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.AskWatchTouch.QueryWatchAnswerRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface QueryWatchAnswerResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.QueryWatchAnswerResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+     * </pre>
+     *
+     * <code>string watchStatus = 1;</code>
+     * @return The watchStatus.
+     */
+    java.lang.String getWatchStatus();
+    /**
+     * <pre>
+     * a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+     * </pre>
+     *
+     * <code>string watchStatus = 1;</code>
+     * @return The bytes for watchStatus.
+     */
+    com.google.protobuf.ByteString
+        getWatchStatusBytes();
+
+    /**
+     * <pre>
+     * 勾选检查项目 0:未勾选 1:勾选全身检查
+     * </pre>
+     *
+     * <code>string checkProject = 2;</code>
+     * @return The checkProject.
+     */
+    java.lang.String getCheckProject();
+    /**
+     * <pre>
+     * 勾选检查项目 0:未勾选 1:勾选全身检查
+     * </pre>
+     *
+     * <code>string checkProject = 2;</code>
+     * @return The bytes for checkProject.
+     */
+    com.google.protobuf.ByteString
+        getCheckProjectBytes();
+  }
+  /**
+   * Protobuf type {@code perseus.QueryWatchAnswerResponse}
+   */
+  public static final class QueryWatchAnswerResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.QueryWatchAnswerResponse)
+      QueryWatchAnswerResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use QueryWatchAnswerResponse.newBuilder() to construct.
+    private QueryWatchAnswerResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private QueryWatchAnswerResponse() {
+      watchStatus_ = "";
+      checkProject_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new QueryWatchAnswerResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.AskWatchTouch.internal_static_perseus_QueryWatchAnswerResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.AskWatchTouch.internal_static_perseus_QueryWatchAnswerResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.AskWatchTouch.QueryWatchAnswerResponse.class, perseus.AskWatchTouch.QueryWatchAnswerResponse.Builder.class);
+    }
+
+    public static final int WATCHSTATUS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object watchStatus_ = "";
+    /**
+     * <pre>
+     * a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+     * </pre>
+     *
+     * <code>string watchStatus = 1;</code>
+     * @return The watchStatus.
+     */
+    @java.lang.Override
+    public java.lang.String getWatchStatus() {
+      java.lang.Object ref = watchStatus_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        watchStatus_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+     * </pre>
+     *
+     * <code>string watchStatus = 1;</code>
+     * @return The bytes for watchStatus.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getWatchStatusBytes() {
+      java.lang.Object ref = watchStatus_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        watchStatus_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CHECKPROJECT_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkProject_ = "";
+    /**
+     * <pre>
+     * 勾选检查项目 0:未勾选 1:勾选全身检查
+     * </pre>
+     *
+     * <code>string checkProject = 2;</code>
+     * @return The checkProject.
+     */
+    @java.lang.Override
+    public java.lang.String getCheckProject() {
+      java.lang.Object ref = checkProject_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkProject_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 勾选检查项目 0:未勾选 1:勾选全身检查
+     * </pre>
+     *
+     * <code>string checkProject = 2;</code>
+     * @return The bytes for checkProject.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckProjectBytes() {
+      java.lang.Object ref = checkProject_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkProject_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(watchStatus_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, watchStatus_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkProject_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, checkProject_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(watchStatus_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, watchStatus_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkProject_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, checkProject_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.AskWatchTouch.QueryWatchAnswerResponse)) {
+        return super.equals(obj);
+      }
+      perseus.AskWatchTouch.QueryWatchAnswerResponse other = (perseus.AskWatchTouch.QueryWatchAnswerResponse) obj;
+
+      if (!getWatchStatus()
+          .equals(other.getWatchStatus())) return false;
+      if (!getCheckProject()
+          .equals(other.getCheckProject())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + WATCHSTATUS_FIELD_NUMBER;
+      hash = (53 * hash) + getWatchStatus().hashCode();
+      hash = (37 * hash) + CHECKPROJECT_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckProject().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.AskWatchTouch.QueryWatchAnswerResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.AskWatchTouch.QueryWatchAnswerResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.AskWatchTouch.QueryWatchAnswerResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.AskWatchTouch.QueryWatchAnswerResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.AskWatchTouch.QueryWatchAnswerResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.AskWatchTouch.QueryWatchAnswerResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.AskWatchTouch.QueryWatchAnswerResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.AskWatchTouch.QueryWatchAnswerResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.AskWatchTouch.QueryWatchAnswerResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.AskWatchTouch.QueryWatchAnswerResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.AskWatchTouch.QueryWatchAnswerResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.AskWatchTouch.QueryWatchAnswerResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.AskWatchTouch.QueryWatchAnswerResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.QueryWatchAnswerResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.QueryWatchAnswerResponse)
+        perseus.AskWatchTouch.QueryWatchAnswerResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.AskWatchTouch.internal_static_perseus_QueryWatchAnswerResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.AskWatchTouch.internal_static_perseus_QueryWatchAnswerResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.AskWatchTouch.QueryWatchAnswerResponse.class, perseus.AskWatchTouch.QueryWatchAnswerResponse.Builder.class);
+      }
+
+      // Construct using perseus.AskWatchTouch.QueryWatchAnswerResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        watchStatus_ = "";
+        checkProject_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.AskWatchTouch.internal_static_perseus_QueryWatchAnswerResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.AskWatchTouch.QueryWatchAnswerResponse getDefaultInstanceForType() {
+        return perseus.AskWatchTouch.QueryWatchAnswerResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.AskWatchTouch.QueryWatchAnswerResponse build() {
+        perseus.AskWatchTouch.QueryWatchAnswerResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.AskWatchTouch.QueryWatchAnswerResponse buildPartial() {
+        perseus.AskWatchTouch.QueryWatchAnswerResponse result = new perseus.AskWatchTouch.QueryWatchAnswerResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(perseus.AskWatchTouch.QueryWatchAnswerResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.watchStatus_ = watchStatus_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.checkProject_ = checkProject_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.AskWatchTouch.QueryWatchAnswerResponse) {
+          return mergeFrom((perseus.AskWatchTouch.QueryWatchAnswerResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.AskWatchTouch.QueryWatchAnswerResponse other) {
+        if (other == perseus.AskWatchTouch.QueryWatchAnswerResponse.getDefaultInstance()) return this;
+        if (!other.getWatchStatus().isEmpty()) {
+          watchStatus_ = other.watchStatus_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getCheckProject().isEmpty()) {
+          checkProject_ = other.checkProject_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                watchStatus_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                checkProject_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object watchStatus_ = "";
+      /**
+       * <pre>
+       * a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+       * </pre>
+       *
+       * <code>string watchStatus = 1;</code>
+       * @return The watchStatus.
+       */
+      public java.lang.String getWatchStatus() {
+        java.lang.Object ref = watchStatus_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          watchStatus_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+       * </pre>
+       *
+       * <code>string watchStatus = 1;</code>
+       * @return The bytes for watchStatus.
+       */
+      public com.google.protobuf.ByteString
+          getWatchStatusBytes() {
+        java.lang.Object ref = watchStatus_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          watchStatus_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+       * </pre>
+       *
+       * <code>string watchStatus = 1;</code>
+       * @param value The watchStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWatchStatus(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        watchStatus_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+       * </pre>
+       *
+       * <code>string watchStatus = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWatchStatus() {
+        watchStatus_ = getDefaultInstance().getWatchStatus();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+       * </pre>
+       *
+       * <code>string watchStatus = 1;</code>
+       * @param value The bytes for watchStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWatchStatusBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        watchStatus_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object checkProject_ = "";
+      /**
+       * <pre>
+       * 勾选检查项目 0:未勾选 1:勾选全身检查
+       * </pre>
+       *
+       * <code>string checkProject = 2;</code>
+       * @return The checkProject.
+       */
+      public java.lang.String getCheckProject() {
+        java.lang.Object ref = checkProject_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkProject_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 勾选检查项目 0:未勾选 1:勾选全身检查
+       * </pre>
+       *
+       * <code>string checkProject = 2;</code>
+       * @return The bytes for checkProject.
+       */
+      public com.google.protobuf.ByteString
+          getCheckProjectBytes() {
+        java.lang.Object ref = checkProject_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkProject_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 勾选检查项目 0:未勾选 1:勾选全身检查
+       * </pre>
+       *
+       * <code>string checkProject = 2;</code>
+       * @param value The checkProject to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckProject(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkProject_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 勾选检查项目 0:未勾选 1:勾选全身检查
+       * </pre>
+       *
+       * <code>string checkProject = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckProject() {
+        checkProject_ = getDefaultInstance().getCheckProject();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 勾选检查项目 0:未勾选 1:勾选全身检查
+       * </pre>
+       *
+       * <code>string checkProject = 2;</code>
+       * @param value The bytes for checkProject to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckProjectBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkProject_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.QueryWatchAnswerResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.QueryWatchAnswerResponse)
+    private static final perseus.AskWatchTouch.QueryWatchAnswerResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.AskWatchTouch.QueryWatchAnswerResponse();
+    }
+
+    public static perseus.AskWatchTouch.QueryWatchAnswerResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<QueryWatchAnswerResponse>
+        PARSER = new com.google.protobuf.AbstractParser<QueryWatchAnswerResponse>() {
+      @java.lang.Override
+      public QueryWatchAnswerResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<QueryWatchAnswerResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<QueryWatchAnswerResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.AskWatchTouch.QueryWatchAnswerResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface SaveWatchRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.SaveWatchRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -8804,38 +10072,38 @@ public final class AskWatchTouch {
     int getCheckProject();
   }
   /**
-   * Protobuf type {@code perseus.SaveObservationRequest}
+   * Protobuf type {@code perseus.SaveWatchRequest}
    */
-  public static final class SaveObservationRequest extends
+  public static final class SaveWatchRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:perseus.SaveObservationRequest)
-      SaveObservationRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:perseus.SaveWatchRequest)
+      SaveWatchRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use SaveObservationRequest.newBuilder() to construct.
-    private SaveObservationRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use SaveWatchRequest.newBuilder() to construct.
+    private SaveWatchRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private SaveObservationRequest() {
+    private SaveWatchRequest() {
     }
 
     @java.lang.Override
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new SaveObservationRequest();
+      return new SaveWatchRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return perseus.AskWatchTouch.internal_static_perseus_SaveObservationRequest_descriptor;
+      return perseus.AskWatchTouch.internal_static_perseus_SaveWatchRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return perseus.AskWatchTouch.internal_static_perseus_SaveObservationRequest_fieldAccessorTable
+      return perseus.AskWatchTouch.internal_static_perseus_SaveWatchRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              perseus.AskWatchTouch.SaveObservationRequest.class, perseus.AskWatchTouch.SaveObservationRequest.Builder.class);
+              perseus.AskWatchTouch.SaveWatchRequest.class, perseus.AskWatchTouch.SaveWatchRequest.Builder.class);
     }
 
     public static final int MEDICALRECORDID_FIELD_NUMBER = 1;
@@ -8915,10 +10183,10 @@ public final class AskWatchTouch {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof perseus.AskWatchTouch.SaveObservationRequest)) {
+      if (!(obj instanceof perseus.AskWatchTouch.SaveWatchRequest)) {
         return super.equals(obj);
       }
-      perseus.AskWatchTouch.SaveObservationRequest other = (perseus.AskWatchTouch.SaveObservationRequest) obj;
+      perseus.AskWatchTouch.SaveWatchRequest other = (perseus.AskWatchTouch.SaveWatchRequest) obj;
 
       if (getMedicalRecordId()
           != other.getMedicalRecordId()) return false;
@@ -8944,44 +10212,44 @@ public final class AskWatchTouch {
       return hash;
     }
 
-    public static perseus.AskWatchTouch.SaveObservationRequest parseFrom(
+    public static perseus.AskWatchTouch.SaveWatchRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static perseus.AskWatchTouch.SaveObservationRequest parseFrom(
+    public static perseus.AskWatchTouch.SaveWatchRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static perseus.AskWatchTouch.SaveObservationRequest parseFrom(
+    public static perseus.AskWatchTouch.SaveWatchRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static perseus.AskWatchTouch.SaveObservationRequest parseFrom(
+    public static perseus.AskWatchTouch.SaveWatchRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static perseus.AskWatchTouch.SaveObservationRequest parseFrom(byte[] data)
+    public static perseus.AskWatchTouch.SaveWatchRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static perseus.AskWatchTouch.SaveObservationRequest parseFrom(
+    public static perseus.AskWatchTouch.SaveWatchRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static perseus.AskWatchTouch.SaveObservationRequest parseFrom(java.io.InputStream input)
+    public static perseus.AskWatchTouch.SaveWatchRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static perseus.AskWatchTouch.SaveObservationRequest parseFrom(
+    public static perseus.AskWatchTouch.SaveWatchRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -8989,26 +10257,26 @@ public final class AskWatchTouch {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static perseus.AskWatchTouch.SaveObservationRequest parseDelimitedFrom(java.io.InputStream input)
+    public static perseus.AskWatchTouch.SaveWatchRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static perseus.AskWatchTouch.SaveObservationRequest parseDelimitedFrom(
+    public static perseus.AskWatchTouch.SaveWatchRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static perseus.AskWatchTouch.SaveObservationRequest parseFrom(
+    public static perseus.AskWatchTouch.SaveWatchRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static perseus.AskWatchTouch.SaveObservationRequest parseFrom(
+    public static perseus.AskWatchTouch.SaveWatchRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -9021,7 +10289,7 @@ public final class AskWatchTouch {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(perseus.AskWatchTouch.SaveObservationRequest prototype) {
+    public static Builder newBuilder(perseus.AskWatchTouch.SaveWatchRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -9037,26 +10305,26 @@ public final class AskWatchTouch {
       return builder;
     }
     /**
-     * Protobuf type {@code perseus.SaveObservationRequest}
+     * Protobuf type {@code perseus.SaveWatchRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:perseus.SaveObservationRequest)
-        perseus.AskWatchTouch.SaveObservationRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:perseus.SaveWatchRequest)
+        perseus.AskWatchTouch.SaveWatchRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return perseus.AskWatchTouch.internal_static_perseus_SaveObservationRequest_descriptor;
+        return perseus.AskWatchTouch.internal_static_perseus_SaveWatchRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return perseus.AskWatchTouch.internal_static_perseus_SaveObservationRequest_fieldAccessorTable
+        return perseus.AskWatchTouch.internal_static_perseus_SaveWatchRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                perseus.AskWatchTouch.SaveObservationRequest.class, perseus.AskWatchTouch.SaveObservationRequest.Builder.class);
+                perseus.AskWatchTouch.SaveWatchRequest.class, perseus.AskWatchTouch.SaveWatchRequest.Builder.class);
       }
 
-      // Construct using perseus.AskWatchTouch.SaveObservationRequest.newBuilder()
+      // Construct using perseus.AskWatchTouch.SaveWatchRequest.newBuilder()
       private Builder() {
 
       }
@@ -9078,17 +10346,17 @@ public final class AskWatchTouch {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return perseus.AskWatchTouch.internal_static_perseus_SaveObservationRequest_descriptor;
+        return perseus.AskWatchTouch.internal_static_perseus_SaveWatchRequest_descriptor;
       }
 
       @java.lang.Override
-      public perseus.AskWatchTouch.SaveObservationRequest getDefaultInstanceForType() {
-        return perseus.AskWatchTouch.SaveObservationRequest.getDefaultInstance();
+      public perseus.AskWatchTouch.SaveWatchRequest getDefaultInstanceForType() {
+        return perseus.AskWatchTouch.SaveWatchRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public perseus.AskWatchTouch.SaveObservationRequest build() {
-        perseus.AskWatchTouch.SaveObservationRequest result = buildPartial();
+      public perseus.AskWatchTouch.SaveWatchRequest build() {
+        perseus.AskWatchTouch.SaveWatchRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -9096,14 +10364,14 @@ public final class AskWatchTouch {
       }
 
       @java.lang.Override
-      public perseus.AskWatchTouch.SaveObservationRequest buildPartial() {
-        perseus.AskWatchTouch.SaveObservationRequest result = new perseus.AskWatchTouch.SaveObservationRequest(this);
+      public perseus.AskWatchTouch.SaveWatchRequest buildPartial() {
+        perseus.AskWatchTouch.SaveWatchRequest result = new perseus.AskWatchTouch.SaveWatchRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(perseus.AskWatchTouch.SaveObservationRequest result) {
+      private void buildPartial0(perseus.AskWatchTouch.SaveWatchRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.medicalRecordId_ = medicalRecordId_;
@@ -9147,16 +10415,16 @@ public final class AskWatchTouch {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof perseus.AskWatchTouch.SaveObservationRequest) {
-          return mergeFrom((perseus.AskWatchTouch.SaveObservationRequest)other);
+        if (other instanceof perseus.AskWatchTouch.SaveWatchRequest) {
+          return mergeFrom((perseus.AskWatchTouch.SaveWatchRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(perseus.AskWatchTouch.SaveObservationRequest other) {
-        if (other == perseus.AskWatchTouch.SaveObservationRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(perseus.AskWatchTouch.SaveWatchRequest other) {
+        if (other == perseus.AskWatchTouch.SaveWatchRequest.getDefaultInstance()) return this;
         if (other.getMedicalRecordId() != 0) {
           setMedicalRecordId(other.getMedicalRecordId());
         }
@@ -9316,23 +10584,23 @@ public final class AskWatchTouch {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:perseus.SaveObservationRequest)
+      // @@protoc_insertion_point(builder_scope:perseus.SaveWatchRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:perseus.SaveObservationRequest)
-    private static final perseus.AskWatchTouch.SaveObservationRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:perseus.SaveWatchRequest)
+    private static final perseus.AskWatchTouch.SaveWatchRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new perseus.AskWatchTouch.SaveObservationRequest();
+      DEFAULT_INSTANCE = new perseus.AskWatchTouch.SaveWatchRequest();
     }
 
-    public static perseus.AskWatchTouch.SaveObservationRequest getDefaultInstance() {
+    public static perseus.AskWatchTouch.SaveWatchRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<SaveObservationRequest>
-        PARSER = new com.google.protobuf.AbstractParser<SaveObservationRequest>() {
+    private static final com.google.protobuf.Parser<SaveWatchRequest>
+        PARSER = new com.google.protobuf.AbstractParser<SaveWatchRequest>() {
       @java.lang.Override
-      public SaveObservationRequest parsePartialFrom(
+      public SaveWatchRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -9351,24 +10619,24 @@ public final class AskWatchTouch {
       }
     };
 
-    public static com.google.protobuf.Parser<SaveObservationRequest> parser() {
+    public static com.google.protobuf.Parser<SaveWatchRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<SaveObservationRequest> getParserForType() {
+    public com.google.protobuf.Parser<SaveWatchRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public perseus.AskWatchTouch.SaveObservationRequest getDefaultInstanceForType() {
+    public perseus.AskWatchTouch.SaveWatchRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
   }
 
-  public interface SaveObservationResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:perseus.SaveObservationResponse)
+  public interface SaveWatchResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.SaveWatchResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -9382,38 +10650,38 @@ public final class AskWatchTouch {
     boolean getResult();
   }
   /**
-   * Protobuf type {@code perseus.SaveObservationResponse}
+   * Protobuf type {@code perseus.SaveWatchResponse}
    */
-  public static final class SaveObservationResponse extends
+  public static final class SaveWatchResponse extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:perseus.SaveObservationResponse)
-      SaveObservationResponseOrBuilder {
+      // @@protoc_insertion_point(message_implements:perseus.SaveWatchResponse)
+      SaveWatchResponseOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use SaveObservationResponse.newBuilder() to construct.
-    private SaveObservationResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use SaveWatchResponse.newBuilder() to construct.
+    private SaveWatchResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private SaveObservationResponse() {
+    private SaveWatchResponse() {
     }
 
     @java.lang.Override
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new SaveObservationResponse();
+      return new SaveWatchResponse();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return perseus.AskWatchTouch.internal_static_perseus_SaveObservationResponse_descriptor;
+      return perseus.AskWatchTouch.internal_static_perseus_SaveWatchResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return perseus.AskWatchTouch.internal_static_perseus_SaveObservationResponse_fieldAccessorTable
+      return perseus.AskWatchTouch.internal_static_perseus_SaveWatchResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              perseus.AskWatchTouch.SaveObservationResponse.class, perseus.AskWatchTouch.SaveObservationResponse.Builder.class);
+              perseus.AskWatchTouch.SaveWatchResponse.class, perseus.AskWatchTouch.SaveWatchResponse.Builder.class);
     }
 
     public static final int RESULT_FIELD_NUMBER = 1;
@@ -9471,10 +10739,10 @@ public final class AskWatchTouch {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof perseus.AskWatchTouch.SaveObservationResponse)) {
+      if (!(obj instanceof perseus.AskWatchTouch.SaveWatchResponse)) {
         return super.equals(obj);
       }
-      perseus.AskWatchTouch.SaveObservationResponse other = (perseus.AskWatchTouch.SaveObservationResponse) obj;
+      perseus.AskWatchTouch.SaveWatchResponse other = (perseus.AskWatchTouch.SaveWatchResponse) obj;
 
       if (getResult()
           != other.getResult()) return false;
@@ -9497,44 +10765,44 @@ public final class AskWatchTouch {
       return hash;
     }
 
-    public static perseus.AskWatchTouch.SaveObservationResponse parseFrom(
+    public static perseus.AskWatchTouch.SaveWatchResponse parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static perseus.AskWatchTouch.SaveObservationResponse parseFrom(
+    public static perseus.AskWatchTouch.SaveWatchResponse parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static perseus.AskWatchTouch.SaveObservationResponse parseFrom(
+    public static perseus.AskWatchTouch.SaveWatchResponse parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static perseus.AskWatchTouch.SaveObservationResponse parseFrom(
+    public static perseus.AskWatchTouch.SaveWatchResponse parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static perseus.AskWatchTouch.SaveObservationResponse parseFrom(byte[] data)
+    public static perseus.AskWatchTouch.SaveWatchResponse parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static perseus.AskWatchTouch.SaveObservationResponse parseFrom(
+    public static perseus.AskWatchTouch.SaveWatchResponse parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static perseus.AskWatchTouch.SaveObservationResponse parseFrom(java.io.InputStream input)
+    public static perseus.AskWatchTouch.SaveWatchResponse parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static perseus.AskWatchTouch.SaveObservationResponse parseFrom(
+    public static perseus.AskWatchTouch.SaveWatchResponse parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -9542,26 +10810,26 @@ public final class AskWatchTouch {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static perseus.AskWatchTouch.SaveObservationResponse parseDelimitedFrom(java.io.InputStream input)
+    public static perseus.AskWatchTouch.SaveWatchResponse parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static perseus.AskWatchTouch.SaveObservationResponse parseDelimitedFrom(
+    public static perseus.AskWatchTouch.SaveWatchResponse parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static perseus.AskWatchTouch.SaveObservationResponse parseFrom(
+    public static perseus.AskWatchTouch.SaveWatchResponse parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static perseus.AskWatchTouch.SaveObservationResponse parseFrom(
+    public static perseus.AskWatchTouch.SaveWatchResponse parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -9574,7 +10842,7 @@ public final class AskWatchTouch {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(perseus.AskWatchTouch.SaveObservationResponse prototype) {
+    public static Builder newBuilder(perseus.AskWatchTouch.SaveWatchResponse prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -9590,26 +10858,26 @@ public final class AskWatchTouch {
       return builder;
     }
     /**
-     * Protobuf type {@code perseus.SaveObservationResponse}
+     * Protobuf type {@code perseus.SaveWatchResponse}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:perseus.SaveObservationResponse)
-        perseus.AskWatchTouch.SaveObservationResponseOrBuilder {
+        // @@protoc_insertion_point(builder_implements:perseus.SaveWatchResponse)
+        perseus.AskWatchTouch.SaveWatchResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return perseus.AskWatchTouch.internal_static_perseus_SaveObservationResponse_descriptor;
+        return perseus.AskWatchTouch.internal_static_perseus_SaveWatchResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return perseus.AskWatchTouch.internal_static_perseus_SaveObservationResponse_fieldAccessorTable
+        return perseus.AskWatchTouch.internal_static_perseus_SaveWatchResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                perseus.AskWatchTouch.SaveObservationResponse.class, perseus.AskWatchTouch.SaveObservationResponse.Builder.class);
+                perseus.AskWatchTouch.SaveWatchResponse.class, perseus.AskWatchTouch.SaveWatchResponse.Builder.class);
       }
 
-      // Construct using perseus.AskWatchTouch.SaveObservationResponse.newBuilder()
+      // Construct using perseus.AskWatchTouch.SaveWatchResponse.newBuilder()
       private Builder() {
 
       }
@@ -9630,17 +10898,17 @@ public final class AskWatchTouch {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return perseus.AskWatchTouch.internal_static_perseus_SaveObservationResponse_descriptor;
+        return perseus.AskWatchTouch.internal_static_perseus_SaveWatchResponse_descriptor;
       }
 
       @java.lang.Override
-      public perseus.AskWatchTouch.SaveObservationResponse getDefaultInstanceForType() {
-        return perseus.AskWatchTouch.SaveObservationResponse.getDefaultInstance();
+      public perseus.AskWatchTouch.SaveWatchResponse getDefaultInstanceForType() {
+        return perseus.AskWatchTouch.SaveWatchResponse.getDefaultInstance();
       }
 
       @java.lang.Override
-      public perseus.AskWatchTouch.SaveObservationResponse build() {
-        perseus.AskWatchTouch.SaveObservationResponse result = buildPartial();
+      public perseus.AskWatchTouch.SaveWatchResponse build() {
+        perseus.AskWatchTouch.SaveWatchResponse result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -9648,14 +10916,14 @@ public final class AskWatchTouch {
       }
 
       @java.lang.Override
-      public perseus.AskWatchTouch.SaveObservationResponse buildPartial() {
-        perseus.AskWatchTouch.SaveObservationResponse result = new perseus.AskWatchTouch.SaveObservationResponse(this);
+      public perseus.AskWatchTouch.SaveWatchResponse buildPartial() {
+        perseus.AskWatchTouch.SaveWatchResponse result = new perseus.AskWatchTouch.SaveWatchResponse(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(perseus.AskWatchTouch.SaveObservationResponse result) {
+      private void buildPartial0(perseus.AskWatchTouch.SaveWatchResponse result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.result_ = result_;
@@ -9696,16 +10964,16 @@ public final class AskWatchTouch {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof perseus.AskWatchTouch.SaveObservationResponse) {
-          return mergeFrom((perseus.AskWatchTouch.SaveObservationResponse)other);
+        if (other instanceof perseus.AskWatchTouch.SaveWatchResponse) {
+          return mergeFrom((perseus.AskWatchTouch.SaveWatchResponse)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(perseus.AskWatchTouch.SaveObservationResponse other) {
-        if (other == perseus.AskWatchTouch.SaveObservationResponse.getDefaultInstance()) return this;
+      public Builder mergeFrom(perseus.AskWatchTouch.SaveWatchResponse other) {
+        if (other == perseus.AskWatchTouch.SaveWatchResponse.getDefaultInstance()) return this;
         if (other.getResult() != false) {
           setResult(other.getResult());
         }
@@ -9813,23 +11081,23 @@ public final class AskWatchTouch {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:perseus.SaveObservationResponse)
+      // @@protoc_insertion_point(builder_scope:perseus.SaveWatchResponse)
     }
 
-    // @@protoc_insertion_point(class_scope:perseus.SaveObservationResponse)
-    private static final perseus.AskWatchTouch.SaveObservationResponse DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:perseus.SaveWatchResponse)
+    private static final perseus.AskWatchTouch.SaveWatchResponse DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new perseus.AskWatchTouch.SaveObservationResponse();
+      DEFAULT_INSTANCE = new perseus.AskWatchTouch.SaveWatchResponse();
     }
 
-    public static perseus.AskWatchTouch.SaveObservationResponse getDefaultInstance() {
+    public static perseus.AskWatchTouch.SaveWatchResponse getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<SaveObservationResponse>
-        PARSER = new com.google.protobuf.AbstractParser<SaveObservationResponse>() {
+    private static final com.google.protobuf.Parser<SaveWatchResponse>
+        PARSER = new com.google.protobuf.AbstractParser<SaveWatchResponse>() {
       @java.lang.Override
-      public SaveObservationResponse parsePartialFrom(
+      public SaveWatchResponse parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -9848,17 +11116,17 @@ public final class AskWatchTouch {
       }
     };
 
-    public static com.google.protobuf.Parser<SaveObservationResponse> parser() {
+    public static com.google.protobuf.Parser<SaveWatchResponse> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<SaveObservationResponse> getParserForType() {
+    public com.google.protobuf.Parser<SaveWatchResponse> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public perseus.AskWatchTouch.SaveObservationResponse getDefaultInstanceForType() {
+    public perseus.AskWatchTouch.SaveWatchResponse getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -18296,15 +19564,25 @@ public final class AskWatchTouch {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_perseus_QueryInfraredReportResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_perseus_SaveObservationRequest_descriptor;
+    internal_static_perseus_QueryWatchAnswerRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_perseus_SaveObservationRequest_fieldAccessorTable;
+      internal_static_perseus_QueryWatchAnswerRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_perseus_SaveObservationResponse_descriptor;
+    internal_static_perseus_QueryWatchAnswerResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_perseus_SaveObservationResponse_fieldAccessorTable;
+      internal_static_perseus_QueryWatchAnswerResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_SaveWatchRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_SaveWatchRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_SaveWatchResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_SaveWatchResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_perseus_QueryTouchAnswerFromAiRequest_descriptor;
   private static final 
@@ -18382,52 +19660,57 @@ public final class AskWatchTouch {
       "ryAnswerResponse\022\016\n\006result\030\001 \001(\010\"5\n\032Quer" +
       "yInfraredReportRequest\022\027\n\017medicalRecordI" +
       "d\030\001 \001(\005\"2\n\033QueryInfraredReportResponse\022\023" +
-      "\n\013watchStatus\030\001 \001(\t\"G\n\026SaveObservationRe" +
-      "quest\022\027\n\017medicalRecordId\030\001 \001(\005\022\024\n\014checkP" +
-      "roject\030\002 \001(\005\")\n\027SaveObservationResponse\022" +
-      "\016\n\006result\030\001 \001(\010\"8\n\035QueryTouchAnswerFromA" +
-      "iRequest\022\027\n\017medicalRecordId\030\001 \001(\005\"<\n\036Que" +
-      "ryTouchAnswerFromAiResponse\022\014\n\004name\030\001 \001(" +
-      "\t\022\014\n\004code\030\002 \001(\t\":\n\037QueryTouchAnswerFormU" +
-      "serRequest\022\027\n\017medicalRecordId\030\001 \001(\005\"\216\001\n " +
-      "QueryTouchAnswerFormUserResponse\022\034\n\005bone" +
-      "s\030\001 \003(\0132\r.perseus.Bone\022\037\n\006muscle\030\002 \003(\0132\017" +
-      ".perseus.Muscle\022+\n\014muscleTendon\030\003 \003(\0132\025." +
-      "perseus.MuscleTendon\"\235\001\n\026SaveTouchAnswer" +
-      "Request\022\034\n\005bones\030\001 \003(\0132\r.perseus.Bone\022\037\n" +
-      "\006muscle\030\002 \003(\0132\017.perseus.Muscle\022+\n\014muscle" +
-      "Tendon\030\003 \003(\0132\025.perseus.MuscleTendon\022\027\n\017m" +
-      "edicalRecordId\030\004 \001(\005\"*\n\004Bone\022\020\n\010location" +
-      "\030\001 \001(\t\022\020\n\010property\030\002 \001(\t\",\n\006Muscle\022\020\n\010lo" +
-      "cation\030\001 \001(\t\022\020\n\010property\030\002 \001(\t\"2\n\014Muscle" +
-      "Tendon\022\020\n\010location\030\001 \001(\t\022\020\n\010property\030\002 \001" +
-      "(\t\")\n\027SaveTouchAnswerResponse\022\016\n\006result\030" +
-      "\001 \001(\0102\241\007\n\024AskWatchTouchService\022z\n\022QueryI" +
-      "nquiryAnswer\022\".perseus.QueryInquiryAnswe" +
-      "rRequest\032#.perseus.QueryInquiryAnswerRes" +
-      "ponse\"\033\202\323\344\223\002\025\022\023/queryInquiryAnswer\022y\n\021Sa" +
-      "veInquiryAnswer\022!.perseus.SaveInquiryAns" +
-      "werRequest\032\".perseus.SaveInquiryAnswerRe" +
-      "sponse\"\035\202\323\344\223\002\027\"\022/saveInquiryAnswer:\001*\022~\n" +
-      "\023QueryInfraredReport\022#.perseus.QueryInfr" +
-      "aredReportRequest\032$.perseus.QueryInfrare" +
-      "dReportResponse\"\034\202\323\344\223\002\026\022\024/queryInfraredR" +
-      "eport\022}\n\025SaveObservationResult\022\037.perseus" +
-      ".SaveObservationRequest\032 .perseus.SaveOb" +
-      "servationResponse\"!\202\323\344\223\002\033\"\026/saveObservat" +
-      "ionResult:\001*\022\212\001\n\026QueryTouchAnswerFromAi\022" +
-      "&.perseus.QueryTouchAnswerFromAiRequest\032" +
-      "\'.perseus.QueryTouchAnswerFromAiResponse" +
-      "\"\037\202\323\344\223\002\031\022\027/queryTouchAnswerFromAi\022\222\001\n\030Qu" +
-      "eryTouchAnswerFormUser\022(.perseus.QueryTo" +
-      "uchAnswerFormUserRequest\032).perseus.Query" +
-      "TouchAnswerFormUserResponse\"!\202\323\344\223\002\033\022\031/qu" +
-      "eryTouchAnswerFromUser\022q\n\017SaveTouchAnswe" +
-      "r\022\037.perseus.SaveTouchAnswerRequest\032 .per" +
-      "seus.SaveTouchAnswerResponse\"\033\202\323\344\223\002\025\"\020/s" +
-      "aveTouchAnswer:\001*BC\n\007perseusB\rAskWatchTo" +
-      "uchZ)gitlab.yzygs.com/physician/idl/go/p" +
-      "erseusb\006proto3"
+      "\n\013watchStatus\030\001 \001(\t\"2\n\027QueryWatchAnswerR" +
+      "equest\022\027\n\017medicalRecordId\030\001 \001(\005\"E\n\030Query" +
+      "WatchAnswerResponse\022\023\n\013watchStatus\030\001 \001(\t" +
+      "\022\024\n\014checkProject\030\002 \001(\t\"A\n\020SaveWatchReque" +
+      "st\022\027\n\017medicalRecordId\030\001 \001(\005\022\024\n\014checkProj" +
+      "ect\030\002 \001(\005\"#\n\021SaveWatchResponse\022\016\n\006result" +
+      "\030\001 \001(\010\"8\n\035QueryTouchAnswerFromAiRequest\022" +
+      "\027\n\017medicalRecordId\030\001 \001(\005\"<\n\036QueryTouchAn" +
+      "swerFromAiResponse\022\014\n\004name\030\001 \001(\t\022\014\n\004code" +
+      "\030\002 \001(\t\":\n\037QueryTouchAnswerFormUserReques" +
+      "t\022\027\n\017medicalRecordId\030\001 \001(\005\"\216\001\n QueryTouc" +
+      "hAnswerFormUserResponse\022\034\n\005bones\030\001 \003(\0132\r" +
+      ".perseus.Bone\022\037\n\006muscle\030\002 \003(\0132\017.perseus." +
+      "Muscle\022+\n\014muscleTendon\030\003 \003(\0132\025.perseus.M" +
+      "uscleTendon\"\235\001\n\026SaveTouchAnswerRequest\022\034" +
+      "\n\005bones\030\001 \003(\0132\r.perseus.Bone\022\037\n\006muscle\030\002" +
+      " \003(\0132\017.perseus.Muscle\022+\n\014muscleTendon\030\003 " +
+      "\003(\0132\025.perseus.MuscleTendon\022\027\n\017medicalRec" +
+      "ordId\030\004 \001(\005\"*\n\004Bone\022\020\n\010location\030\001 \001(\t\022\020\n" +
+      "\010property\030\002 \001(\t\",\n\006Muscle\022\020\n\010location\030\001 " +
+      "\001(\t\022\020\n\010property\030\002 \001(\t\"2\n\014MuscleTendon\022\020\n" +
+      "\010location\030\001 \001(\t\022\020\n\010property\030\002 \001(\t\")\n\027Sav" +
+      "eTouchAnswerResponse\022\016\n\006result\030\001 \001(\0102\375\007\n" +
+      "\024AskWatchTouchService\022z\n\022QueryInquiryAns" +
+      "wer\022\".perseus.QueryInquiryAnswerRequest\032" +
+      "#.perseus.QueryInquiryAnswerResponse\"\033\202\323" +
+      "\344\223\002\025\022\023/queryInquiryAnswer\022y\n\021SaveInquiry" +
+      "Answer\022!.perseus.SaveInquiryAnswerReques" +
+      "t\032\".perseus.SaveInquiryAnswerResponse\"\035\202" +
+      "\323\344\223\002\027\"\022/saveInquiryAnswer:\001*\022~\n\023QueryInf" +
+      "raredReport\022#.perseus.QueryInfraredRepor" +
+      "tRequest\032$.perseus.QueryInfraredReportRe" +
+      "sponse\"\034\202\323\344\223\002\026\022\024/queryInfraredReport\022r\n\020" +
+      "QueryWatchAnswer\022 .perseus.QueryWatchAns" +
+      "werRequest\032!.perseus.QueryWatchAnswerRes" +
+      "ponse\"\031\202\323\344\223\002\023\022\021/queryWatchAnswer\022e\n\017Save" +
+      "WatchResult\022\031.perseus.SaveWatchRequest\032\032" +
+      ".perseus.SaveWatchResponse\"\033\202\323\344\223\002\025\"\020/sav" +
+      "eWatchResult:\001*\022\212\001\n\026QueryTouchAnswerFrom" +
+      "Ai\022&.perseus.QueryTouchAnswerFromAiReque" +
+      "st\032\'.perseus.QueryTouchAnswerFromAiRespo" +
+      "nse\"\037\202\323\344\223\002\031\022\027/queryTouchAnswerFromAi\022\222\001\n" +
+      "\030QueryTouchAnswerFormUser\022(.perseus.Quer" +
+      "yTouchAnswerFormUserRequest\032).perseus.Qu" +
+      "eryTouchAnswerFormUserResponse\"!\202\323\344\223\002\033\022\031" +
+      "/queryTouchAnswerFromUser\022q\n\017SaveTouchAn" +
+      "swer\022\037.perseus.SaveTouchAnswerRequest\032 ." +
+      "perseus.SaveTouchAnswerResponse\"\033\202\323\344\223\002\025\"" +
+      "\020/saveTouchAnswer:\001*BC\n\007perseusB\rAskWatc" +
+      "hTouchZ)gitlab.yzygs.com/physician/idl/g" +
+      "o/perseusb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -18471,68 +19754,80 @@ public final class AskWatchTouch {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_QueryInfraredReportResponse_descriptor,
         new java.lang.String[] { "WatchStatus", });
-    internal_static_perseus_SaveObservationRequest_descriptor =
+    internal_static_perseus_QueryWatchAnswerRequest_descriptor =
       getDescriptor().getMessageTypes().get(6);
-    internal_static_perseus_SaveObservationRequest_fieldAccessorTable = new
+    internal_static_perseus_QueryWatchAnswerRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_perseus_SaveObservationRequest_descriptor,
-        new java.lang.String[] { "MedicalRecordId", "CheckProject", });
-    internal_static_perseus_SaveObservationResponse_descriptor =
+        internal_static_perseus_QueryWatchAnswerRequest_descriptor,
+        new java.lang.String[] { "MedicalRecordId", });
+    internal_static_perseus_QueryWatchAnswerResponse_descriptor =
       getDescriptor().getMessageTypes().get(7);
-    internal_static_perseus_SaveObservationResponse_fieldAccessorTable = new
+    internal_static_perseus_QueryWatchAnswerResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_perseus_SaveObservationResponse_descriptor,
+        internal_static_perseus_QueryWatchAnswerResponse_descriptor,
+        new java.lang.String[] { "WatchStatus", "CheckProject", });
+    internal_static_perseus_SaveWatchRequest_descriptor =
+      getDescriptor().getMessageTypes().get(8);
+    internal_static_perseus_SaveWatchRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_SaveWatchRequest_descriptor,
+        new java.lang.String[] { "MedicalRecordId", "CheckProject", });
+    internal_static_perseus_SaveWatchResponse_descriptor =
+      getDescriptor().getMessageTypes().get(9);
+    internal_static_perseus_SaveWatchResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_SaveWatchResponse_descriptor,
         new java.lang.String[] { "Result", });
     internal_static_perseus_QueryTouchAnswerFromAiRequest_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_perseus_QueryTouchAnswerFromAiRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_QueryTouchAnswerFromAiRequest_descriptor,
         new java.lang.String[] { "MedicalRecordId", });
     internal_static_perseus_QueryTouchAnswerFromAiResponse_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_perseus_QueryTouchAnswerFromAiResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_QueryTouchAnswerFromAiResponse_descriptor,
         new java.lang.String[] { "Name", "Code", });
     internal_static_perseus_QueryTouchAnswerFormUserRequest_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_perseus_QueryTouchAnswerFormUserRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_QueryTouchAnswerFormUserRequest_descriptor,
         new java.lang.String[] { "MedicalRecordId", });
     internal_static_perseus_QueryTouchAnswerFormUserResponse_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_perseus_QueryTouchAnswerFormUserResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_QueryTouchAnswerFormUserResponse_descriptor,
         new java.lang.String[] { "Bones", "Muscle", "MuscleTendon", });
     internal_static_perseus_SaveTouchAnswerRequest_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_perseus_SaveTouchAnswerRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_SaveTouchAnswerRequest_descriptor,
         new java.lang.String[] { "Bones", "Muscle", "MuscleTendon", "MedicalRecordId", });
     internal_static_perseus_Bone_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_perseus_Bone_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_Bone_descriptor,
         new java.lang.String[] { "Location", "Property", });
     internal_static_perseus_Muscle_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_perseus_Muscle_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_Muscle_descriptor,
         new java.lang.String[] { "Location", "Property", });
     internal_static_perseus_MuscleTendon_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_perseus_MuscleTendon_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_MuscleTendon_descriptor,
         new java.lang.String[] { "Location", "Property", });
     internal_static_perseus_SaveTouchAnswerResponse_descriptor =
-      getDescriptor().getMessageTypes().get(16);
+      getDescriptor().getMessageTypes().get(18);
     internal_static_perseus_SaveTouchAnswerResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_SaveTouchAnswerResponse_descriptor,

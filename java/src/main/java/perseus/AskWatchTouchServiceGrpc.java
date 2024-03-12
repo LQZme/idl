@@ -111,35 +111,66 @@ public final class AskWatchTouchServiceGrpc {
     return getQueryInfraredReportMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<perseus.AskWatchTouch.SaveObservationRequest,
-      perseus.AskWatchTouch.SaveObservationResponse> getSaveObservationResultMethod;
+  private static volatile io.grpc.MethodDescriptor<perseus.AskWatchTouch.QueryWatchAnswerRequest,
+      perseus.AskWatchTouch.QueryWatchAnswerResponse> getQueryWatchAnswerMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "SaveObservationResult",
-      requestType = perseus.AskWatchTouch.SaveObservationRequest.class,
-      responseType = perseus.AskWatchTouch.SaveObservationResponse.class,
+      fullMethodName = SERVICE_NAME + '/' + "QueryWatchAnswer",
+      requestType = perseus.AskWatchTouch.QueryWatchAnswerRequest.class,
+      responseType = perseus.AskWatchTouch.QueryWatchAnswerResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<perseus.AskWatchTouch.SaveObservationRequest,
-      perseus.AskWatchTouch.SaveObservationResponse> getSaveObservationResultMethod() {
-    io.grpc.MethodDescriptor<perseus.AskWatchTouch.SaveObservationRequest, perseus.AskWatchTouch.SaveObservationResponse> getSaveObservationResultMethod;
-    if ((getSaveObservationResultMethod = AskWatchTouchServiceGrpc.getSaveObservationResultMethod) == null) {
+  public static io.grpc.MethodDescriptor<perseus.AskWatchTouch.QueryWatchAnswerRequest,
+      perseus.AskWatchTouch.QueryWatchAnswerResponse> getQueryWatchAnswerMethod() {
+    io.grpc.MethodDescriptor<perseus.AskWatchTouch.QueryWatchAnswerRequest, perseus.AskWatchTouch.QueryWatchAnswerResponse> getQueryWatchAnswerMethod;
+    if ((getQueryWatchAnswerMethod = AskWatchTouchServiceGrpc.getQueryWatchAnswerMethod) == null) {
       synchronized (AskWatchTouchServiceGrpc.class) {
-        if ((getSaveObservationResultMethod = AskWatchTouchServiceGrpc.getSaveObservationResultMethod) == null) {
-          AskWatchTouchServiceGrpc.getSaveObservationResultMethod = getSaveObservationResultMethod =
-              io.grpc.MethodDescriptor.<perseus.AskWatchTouch.SaveObservationRequest, perseus.AskWatchTouch.SaveObservationResponse>newBuilder()
+        if ((getQueryWatchAnswerMethod = AskWatchTouchServiceGrpc.getQueryWatchAnswerMethod) == null) {
+          AskWatchTouchServiceGrpc.getQueryWatchAnswerMethod = getQueryWatchAnswerMethod =
+              io.grpc.MethodDescriptor.<perseus.AskWatchTouch.QueryWatchAnswerRequest, perseus.AskWatchTouch.QueryWatchAnswerResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "SaveObservationResult"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryWatchAnswer"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  perseus.AskWatchTouch.SaveObservationRequest.getDefaultInstance()))
+                  perseus.AskWatchTouch.QueryWatchAnswerRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  perseus.AskWatchTouch.SaveObservationResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new AskWatchTouchServiceMethodDescriptorSupplier("SaveObservationResult"))
+                  perseus.AskWatchTouch.QueryWatchAnswerResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new AskWatchTouchServiceMethodDescriptorSupplier("QueryWatchAnswer"))
               .build();
         }
       }
     }
-    return getSaveObservationResultMethod;
+    return getQueryWatchAnswerMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<perseus.AskWatchTouch.SaveWatchRequest,
+      perseus.AskWatchTouch.SaveWatchResponse> getSaveWatchResultMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "SaveWatchResult",
+      requestType = perseus.AskWatchTouch.SaveWatchRequest.class,
+      responseType = perseus.AskWatchTouch.SaveWatchResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<perseus.AskWatchTouch.SaveWatchRequest,
+      perseus.AskWatchTouch.SaveWatchResponse> getSaveWatchResultMethod() {
+    io.grpc.MethodDescriptor<perseus.AskWatchTouch.SaveWatchRequest, perseus.AskWatchTouch.SaveWatchResponse> getSaveWatchResultMethod;
+    if ((getSaveWatchResultMethod = AskWatchTouchServiceGrpc.getSaveWatchResultMethod) == null) {
+      synchronized (AskWatchTouchServiceGrpc.class) {
+        if ((getSaveWatchResultMethod = AskWatchTouchServiceGrpc.getSaveWatchResultMethod) == null) {
+          AskWatchTouchServiceGrpc.getSaveWatchResultMethod = getSaveWatchResultMethod =
+              io.grpc.MethodDescriptor.<perseus.AskWatchTouch.SaveWatchRequest, perseus.AskWatchTouch.SaveWatchResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "SaveWatchResult"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  perseus.AskWatchTouch.SaveWatchRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  perseus.AskWatchTouch.SaveWatchResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new AskWatchTouchServiceMethodDescriptorSupplier("SaveWatchResult"))
+              .build();
+        }
+      }
+    }
+    return getSaveWatchResultMethod;
   }
 
   private static volatile io.grpc.MethodDescriptor<perseus.AskWatchTouch.QueryTouchAnswerFromAiRequest,
@@ -318,12 +349,22 @@ public final class AskWatchTouchServiceGrpc {
 
     /**
      * <pre>
+     * 获取望诊结果
+     * </pre>
+     */
+    public void queryWatchAnswer(perseus.AskWatchTouch.QueryWatchAnswerRequest request,
+        io.grpc.stub.StreamObserver<perseus.AskWatchTouch.QueryWatchAnswerResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryWatchAnswerMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 保存望诊结果
      * </pre>
      */
-    public void saveObservationResult(perseus.AskWatchTouch.SaveObservationRequest request,
-        io.grpc.stub.StreamObserver<perseus.AskWatchTouch.SaveObservationResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSaveObservationResultMethod(), responseObserver);
+    public void saveWatchResult(perseus.AskWatchTouch.SaveWatchRequest request,
+        io.grpc.stub.StreamObserver<perseus.AskWatchTouch.SaveWatchResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSaveWatchResultMethod(), responseObserver);
     }
 
     /**
@@ -380,12 +421,19 @@ public final class AskWatchTouchServiceGrpc {
                 perseus.AskWatchTouch.QueryInfraredReportResponse>(
                   this, METHODID_QUERY_INFRARED_REPORT)))
           .addMethod(
-            getSaveObservationResultMethod(),
+            getQueryWatchAnswerMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                perseus.AskWatchTouch.SaveObservationRequest,
-                perseus.AskWatchTouch.SaveObservationResponse>(
-                  this, METHODID_SAVE_OBSERVATION_RESULT)))
+                perseus.AskWatchTouch.QueryWatchAnswerRequest,
+                perseus.AskWatchTouch.QueryWatchAnswerResponse>(
+                  this, METHODID_QUERY_WATCH_ANSWER)))
+          .addMethod(
+            getSaveWatchResultMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                perseus.AskWatchTouch.SaveWatchRequest,
+                perseus.AskWatchTouch.SaveWatchResponse>(
+                  this, METHODID_SAVE_WATCH_RESULT)))
           .addMethod(
             getQueryTouchAnswerFromAiMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -463,13 +511,24 @@ public final class AskWatchTouchServiceGrpc {
 
     /**
      * <pre>
+     * 获取望诊结果
+     * </pre>
+     */
+    public void queryWatchAnswer(perseus.AskWatchTouch.QueryWatchAnswerRequest request,
+        io.grpc.stub.StreamObserver<perseus.AskWatchTouch.QueryWatchAnswerResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getQueryWatchAnswerMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      * 保存望诊结果
      * </pre>
      */
-    public void saveObservationResult(perseus.AskWatchTouch.SaveObservationRequest request,
-        io.grpc.stub.StreamObserver<perseus.AskWatchTouch.SaveObservationResponse> responseObserver) {
+    public void saveWatchResult(perseus.AskWatchTouch.SaveWatchRequest request,
+        io.grpc.stub.StreamObserver<perseus.AskWatchTouch.SaveWatchResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getSaveObservationResultMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getSaveWatchResultMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -555,12 +614,22 @@ public final class AskWatchTouchServiceGrpc {
 
     /**
      * <pre>
+     * 获取望诊结果
+     * </pre>
+     */
+    public perseus.AskWatchTouch.QueryWatchAnswerResponse queryWatchAnswer(perseus.AskWatchTouch.QueryWatchAnswerRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getQueryWatchAnswerMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * 保存望诊结果
      * </pre>
      */
-    public perseus.AskWatchTouch.SaveObservationResponse saveObservationResult(perseus.AskWatchTouch.SaveObservationRequest request) {
+    public perseus.AskWatchTouch.SaveWatchResponse saveWatchResult(perseus.AskWatchTouch.SaveWatchRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getSaveObservationResultMethod(), getCallOptions(), request);
+          getChannel(), getSaveWatchResultMethod(), getCallOptions(), request);
     }
 
     /**
@@ -646,13 +715,24 @@ public final class AskWatchTouchServiceGrpc {
 
     /**
      * <pre>
+     * 获取望诊结果
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<perseus.AskWatchTouch.QueryWatchAnswerResponse> queryWatchAnswer(
+        perseus.AskWatchTouch.QueryWatchAnswerRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getQueryWatchAnswerMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 保存望诊结果
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<perseus.AskWatchTouch.SaveObservationResponse> saveObservationResult(
-        perseus.AskWatchTouch.SaveObservationRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<perseus.AskWatchTouch.SaveWatchResponse> saveWatchResult(
+        perseus.AskWatchTouch.SaveWatchRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getSaveObservationResultMethod(), getCallOptions()), request);
+          getChannel().newCall(getSaveWatchResultMethod(), getCallOptions()), request);
     }
 
     /**
@@ -692,10 +772,11 @@ public final class AskWatchTouchServiceGrpc {
   private static final int METHODID_QUERY_INQUIRY_ANSWER = 0;
   private static final int METHODID_SAVE_INQUIRY_ANSWER = 1;
   private static final int METHODID_QUERY_INFRARED_REPORT = 2;
-  private static final int METHODID_SAVE_OBSERVATION_RESULT = 3;
-  private static final int METHODID_QUERY_TOUCH_ANSWER_FROM_AI = 4;
-  private static final int METHODID_QUERY_TOUCH_ANSWER_FORM_USER = 5;
-  private static final int METHODID_SAVE_TOUCH_ANSWER = 6;
+  private static final int METHODID_QUERY_WATCH_ANSWER = 3;
+  private static final int METHODID_SAVE_WATCH_RESULT = 4;
+  private static final int METHODID_QUERY_TOUCH_ANSWER_FROM_AI = 5;
+  private static final int METHODID_QUERY_TOUCH_ANSWER_FORM_USER = 6;
+  private static final int METHODID_SAVE_TOUCH_ANSWER = 7;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -726,9 +807,13 @@ public final class AskWatchTouchServiceGrpc {
           serviceImpl.queryInfraredReport((perseus.AskWatchTouch.QueryInfraredReportRequest) request,
               (io.grpc.stub.StreamObserver<perseus.AskWatchTouch.QueryInfraredReportResponse>) responseObserver);
           break;
-        case METHODID_SAVE_OBSERVATION_RESULT:
-          serviceImpl.saveObservationResult((perseus.AskWatchTouch.SaveObservationRequest) request,
-              (io.grpc.stub.StreamObserver<perseus.AskWatchTouch.SaveObservationResponse>) responseObserver);
+        case METHODID_QUERY_WATCH_ANSWER:
+          serviceImpl.queryWatchAnswer((perseus.AskWatchTouch.QueryWatchAnswerRequest) request,
+              (io.grpc.stub.StreamObserver<perseus.AskWatchTouch.QueryWatchAnswerResponse>) responseObserver);
+          break;
+        case METHODID_SAVE_WATCH_RESULT:
+          serviceImpl.saveWatchResult((perseus.AskWatchTouch.SaveWatchRequest) request,
+              (io.grpc.stub.StreamObserver<perseus.AskWatchTouch.SaveWatchResponse>) responseObserver);
           break;
         case METHODID_QUERY_TOUCH_ANSWER_FROM_AI:
           serviceImpl.queryTouchAnswerFromAi((perseus.AskWatchTouch.QueryTouchAnswerFromAiRequest) request,
@@ -806,7 +891,8 @@ public final class AskWatchTouchServiceGrpc {
               .addMethod(getQueryInquiryAnswerMethod())
               .addMethod(getSaveInquiryAnswerMethod())
               .addMethod(getQueryInfraredReportMethod())
-              .addMethod(getSaveObservationResultMethod())
+              .addMethod(getQueryWatchAnswerMethod())
+              .addMethod(getSaveWatchResultMethod())
               .addMethod(getQueryTouchAnswerFromAiMethod())
               .addMethod(getQueryTouchAnswerFormUserMethod())
               .addMethod(getSaveTouchAnswerMethod())

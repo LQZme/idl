@@ -674,22 +674,232 @@ var _ interface {
 	ErrorName() string
 } = QueryInfraredReportResponseValidationError{}
 
-// Validate checks the field values on SaveObservationRequest with the rules
+// Validate checks the field values on QueryWatchAnswerRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
-func (m *SaveObservationRequest) Validate() error {
+func (m *QueryWatchAnswerRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on SaveObservationRequest with the rules
-// defined in the proto definition for this message. If any rules are
+// ValidateAll checks the field values on QueryWatchAnswerRequest with the
+// rules defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// SaveObservationRequestMultiError, or nil if none found.
-func (m *SaveObservationRequest) ValidateAll() error {
+// QueryWatchAnswerRequestMultiError, or nil if none found.
+func (m *QueryWatchAnswerRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *SaveObservationRequest) validate(all bool) error {
+func (m *QueryWatchAnswerRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MedicalRecordId
+
+	if len(errors) > 0 {
+		return QueryWatchAnswerRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// QueryWatchAnswerRequestMultiError is an error wrapping multiple validation
+// errors returned by QueryWatchAnswerRequest.ValidateAll() if the designated
+// constraints aren't met.
+type QueryWatchAnswerRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m QueryWatchAnswerRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m QueryWatchAnswerRequestMultiError) AllErrors() []error { return m }
+
+// QueryWatchAnswerRequestValidationError is the validation error returned by
+// QueryWatchAnswerRequest.Validate if the designated constraints aren't met.
+type QueryWatchAnswerRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e QueryWatchAnswerRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e QueryWatchAnswerRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e QueryWatchAnswerRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e QueryWatchAnswerRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e QueryWatchAnswerRequestValidationError) ErrorName() string {
+	return "QueryWatchAnswerRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e QueryWatchAnswerRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sQueryWatchAnswerRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = QueryWatchAnswerRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = QueryWatchAnswerRequestValidationError{}
+
+// Validate checks the field values on QueryWatchAnswerResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *QueryWatchAnswerResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on QueryWatchAnswerResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// QueryWatchAnswerResponseMultiError, or nil if none found.
+func (m *QueryWatchAnswerResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *QueryWatchAnswerResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for WatchStatus
+
+	// no validation rules for CheckProject
+
+	if len(errors) > 0 {
+		return QueryWatchAnswerResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// QueryWatchAnswerResponseMultiError is an error wrapping multiple validation
+// errors returned by QueryWatchAnswerResponse.ValidateAll() if the designated
+// constraints aren't met.
+type QueryWatchAnswerResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m QueryWatchAnswerResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m QueryWatchAnswerResponseMultiError) AllErrors() []error { return m }
+
+// QueryWatchAnswerResponseValidationError is the validation error returned by
+// QueryWatchAnswerResponse.Validate if the designated constraints aren't met.
+type QueryWatchAnswerResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e QueryWatchAnswerResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e QueryWatchAnswerResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e QueryWatchAnswerResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e QueryWatchAnswerResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e QueryWatchAnswerResponseValidationError) ErrorName() string {
+	return "QueryWatchAnswerResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e QueryWatchAnswerResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sQueryWatchAnswerResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = QueryWatchAnswerResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = QueryWatchAnswerResponseValidationError{}
+
+// Validate checks the field values on SaveWatchRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *SaveWatchRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SaveWatchRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SaveWatchRequestMultiError, or nil if none found.
+func (m *SaveWatchRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SaveWatchRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -701,19 +911,19 @@ func (m *SaveObservationRequest) validate(all bool) error {
 	// no validation rules for CheckProject
 
 	if len(errors) > 0 {
-		return SaveObservationRequestMultiError(errors)
+		return SaveWatchRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// SaveObservationRequestMultiError is an error wrapping multiple validation
-// errors returned by SaveObservationRequest.ValidateAll() if the designated
-// constraints aren't met.
-type SaveObservationRequestMultiError []error
+// SaveWatchRequestMultiError is an error wrapping multiple validation errors
+// returned by SaveWatchRequest.ValidateAll() if the designated constraints
+// aren't met.
+type SaveWatchRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m SaveObservationRequestMultiError) Error() string {
+func (m SaveWatchRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -722,11 +932,11 @@ func (m SaveObservationRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m SaveObservationRequestMultiError) AllErrors() []error { return m }
+func (m SaveWatchRequestMultiError) AllErrors() []error { return m }
 
-// SaveObservationRequestValidationError is the validation error returned by
-// SaveObservationRequest.Validate if the designated constraints aren't met.
-type SaveObservationRequestValidationError struct {
+// SaveWatchRequestValidationError is the validation error returned by
+// SaveWatchRequest.Validate if the designated constraints aren't met.
+type SaveWatchRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -734,24 +944,22 @@ type SaveObservationRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e SaveObservationRequestValidationError) Field() string { return e.field }
+func (e SaveWatchRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e SaveObservationRequestValidationError) Reason() string { return e.reason }
+func (e SaveWatchRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e SaveObservationRequestValidationError) Cause() error { return e.cause }
+func (e SaveWatchRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e SaveObservationRequestValidationError) Key() bool { return e.key }
+func (e SaveWatchRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e SaveObservationRequestValidationError) ErrorName() string {
-	return "SaveObservationRequestValidationError"
-}
+func (e SaveWatchRequestValidationError) ErrorName() string { return "SaveWatchRequestValidationError" }
 
 // Error satisfies the builtin error interface
-func (e SaveObservationRequestValidationError) Error() string {
+func (e SaveWatchRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -763,14 +971,14 @@ func (e SaveObservationRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sSaveObservationRequest.%s: %s%s",
+		"invalid %sSaveWatchRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = SaveObservationRequestValidationError{}
+var _ error = SaveWatchRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -778,24 +986,24 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = SaveObservationRequestValidationError{}
+} = SaveWatchRequestValidationError{}
 
-// Validate checks the field values on SaveObservationResponse with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *SaveObservationResponse) Validate() error {
+// Validate checks the field values on SaveWatchResponse with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *SaveWatchResponse) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on SaveObservationResponse with the
-// rules defined in the proto definition for this message. If any rules are
+// ValidateAll checks the field values on SaveWatchResponse with the rules
+// defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// SaveObservationResponseMultiError, or nil if none found.
-func (m *SaveObservationResponse) ValidateAll() error {
+// SaveWatchResponseMultiError, or nil if none found.
+func (m *SaveWatchResponse) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *SaveObservationResponse) validate(all bool) error {
+func (m *SaveWatchResponse) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -805,19 +1013,19 @@ func (m *SaveObservationResponse) validate(all bool) error {
 	// no validation rules for Result
 
 	if len(errors) > 0 {
-		return SaveObservationResponseMultiError(errors)
+		return SaveWatchResponseMultiError(errors)
 	}
 
 	return nil
 }
 
-// SaveObservationResponseMultiError is an error wrapping multiple validation
-// errors returned by SaveObservationResponse.ValidateAll() if the designated
-// constraints aren't met.
-type SaveObservationResponseMultiError []error
+// SaveWatchResponseMultiError is an error wrapping multiple validation errors
+// returned by SaveWatchResponse.ValidateAll() if the designated constraints
+// aren't met.
+type SaveWatchResponseMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m SaveObservationResponseMultiError) Error() string {
+func (m SaveWatchResponseMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -826,11 +1034,11 @@ func (m SaveObservationResponseMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m SaveObservationResponseMultiError) AllErrors() []error { return m }
+func (m SaveWatchResponseMultiError) AllErrors() []error { return m }
 
-// SaveObservationResponseValidationError is the validation error returned by
-// SaveObservationResponse.Validate if the designated constraints aren't met.
-type SaveObservationResponseValidationError struct {
+// SaveWatchResponseValidationError is the validation error returned by
+// SaveWatchResponse.Validate if the designated constraints aren't met.
+type SaveWatchResponseValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -838,24 +1046,24 @@ type SaveObservationResponseValidationError struct {
 }
 
 // Field function returns field value.
-func (e SaveObservationResponseValidationError) Field() string { return e.field }
+func (e SaveWatchResponseValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e SaveObservationResponseValidationError) Reason() string { return e.reason }
+func (e SaveWatchResponseValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e SaveObservationResponseValidationError) Cause() error { return e.cause }
+func (e SaveWatchResponseValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e SaveObservationResponseValidationError) Key() bool { return e.key }
+func (e SaveWatchResponseValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e SaveObservationResponseValidationError) ErrorName() string {
-	return "SaveObservationResponseValidationError"
+func (e SaveWatchResponseValidationError) ErrorName() string {
+	return "SaveWatchResponseValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e SaveObservationResponseValidationError) Error() string {
+func (e SaveWatchResponseValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -867,14 +1075,14 @@ func (e SaveObservationResponseValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sSaveObservationResponse.%s: %s%s",
+		"invalid %sSaveWatchResponse.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = SaveObservationResponseValidationError{}
+var _ error = SaveWatchResponseValidationError{}
 
 var _ interface {
 	Field() string
@@ -882,7 +1090,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = SaveObservationResponseValidationError{}
+} = SaveWatchResponseValidationError{}
 
 // Validate checks the field values on QueryTouchAnswerFromAiRequest with the
 // rules defined in the proto definition for this message. If any rules are
