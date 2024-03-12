@@ -4,7 +4,7 @@ package perseus;
 
 option go_package = "gitlab.yzygs.com/physician/idl/go/perseus";
 option java_package = "perseus";
-option java_outer_classname = "AskWatchTouchService";
+option java_outer_classname = "AskWatchTouch";
 
 import "google/api/annotations.proto";
 import "google/protobuf/wrappers.proto";
@@ -23,7 +23,7 @@ service AskWatchTouchService {
   rpc SaveInquiryAnswer(SaveInquiryAnswerRequest) returns (SaveInquiryAnswerResponse) {
     option (google.api.http) = {
       post: "/saveInquiryAnswer"
-      bode: "*"
+      body: "*"
     };
   }
 
@@ -38,7 +38,7 @@ service AskWatchTouchService {
   rpc SaveObservationResult(SaveObservationRequest) returns (SaveObservationResponse) {
     option (google.api.http) = {
       post: "/saveObservationResult"
-      bode: "*"
+      body: "*"
     };
   }
 
@@ -60,7 +60,7 @@ service AskWatchTouchService {
   rpc SaveTouchAnswer(SaveTouchAnswerRequest) returns (SaveTouchAnswerResponse) {
     option (google.api.http) = {
       post: "/saveTouchAnswer"
-      bode: "*"
+      body: "*"
     };
   }
 }
