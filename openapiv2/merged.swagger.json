@@ -908,6 +908,39 @@
 				]
 			}
 		},
+		"/queryWatchAnswer": {
+			"get": {
+				"operationId": "AskWatchTouchService_QueryWatchAnswer",
+				"parameters": [
+					{
+						"description": "就诊单号",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusQueryWatchAnswerResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取望诊结果",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
 		"/saveInquiryAnswer": {
 			"post": {
 				"operationId": "AskWatchTouchService_SaveInquiryAnswer",
@@ -941,39 +974,6 @@
 				]
 			}
 		},
-		"/saveObservationResult": {
-			"post": {
-				"operationId": "AskWatchTouchService_SaveObservationResult",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/perseusSaveObservationRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/perseusSaveObservationResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "保存望诊结果",
-				"tags": [
-					"AskWatchTouchService"
-				]
-			}
-		},
 		"/saveTouchAnswer": {
 			"post": {
 				"operationId": "AskWatchTouchService_SaveTouchAnswer",
@@ -1002,6 +1002,39 @@
 					}
 				},
 				"summary": "保存触诊问卷结果",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/saveWatchResult": {
+			"post": {
+				"operationId": "AskWatchTouchService_SaveWatchResult",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/perseusSaveWatchRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusSaveWatchResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "保存望诊结果",
 				"tags": [
 					"AskWatchTouchService"
 				]
@@ -25356,6 +25389,19 @@
 			},
 			"type": "object"
 		},
+		"perseusQueryWatchAnswerResponse": {
+			"properties": {
+				"checkProject": {
+					"title": "勾选检查项目 0:未勾选 1:勾选全身检查",
+					"type": "string"
+				},
+				"watchStatus": {
+					"title": "a: 未开检查 b:已开检查未出报告 c:已开检查已出报告",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"perseusSaveInquiryAnswerRequest": {
 			"properties": {
 				"bodySymptom": {
@@ -25447,30 +25493,6 @@
 			},
 			"type": "object"
 		},
-		"perseusSaveObservationRequest": {
-			"properties": {
-				"checkProject": {
-					"format": "int32",
-					"title": "勾选检查项目 0:未勾选 1:勾选全身检查",
-					"type": "integer"
-				},
-				"medicalRecordId": {
-					"format": "int32",
-					"title": "就诊单号",
-					"type": "integer"
-				}
-			},
-			"type": "object"
-		},
-		"perseusSaveObservationResponse": {
-			"properties": {
-				"result": {
-					"title": "true 保存成功 false 保存失败",
-					"type": "boolean"
-				}
-			},
-			"type": "object"
-		},
 		"perseusSaveTouchAnswerRequest": {
 			"properties": {
 				"bones": {
@@ -25506,6 +25528,30 @@
 			"type": "object"
 		},
 		"perseusSaveTouchAnswerResponse": {
+			"properties": {
+				"result": {
+					"title": "true 保存成功 false 保存失败",
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveWatchRequest": {
+			"properties": {
+				"checkProject": {
+					"format": "int32",
+					"title": "勾选检查项目 0:未勾选 1:勾选全身检查",
+					"type": "integer"
+				},
+				"medicalRecordId": {
+					"format": "int32",
+					"title": "就诊单号",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveWatchResponse": {
 			"properties": {
 				"result": {
 					"title": "true 保存成功 false 保存失败",

@@ -28,8 +28,10 @@ type AskWatchTouchServiceClient interface {
 	SaveInquiryAnswer(ctx context.Context, in *SaveInquiryAnswerRequest, opts ...grpc.CallOption) (*SaveInquiryAnswerResponse, error)
 	// 获取红外报告检查情况
 	QueryInfraredReport(ctx context.Context, in *QueryInfraredReportRequest, opts ...grpc.CallOption) (*QueryInfraredReportResponse, error)
+	// 获取望诊结果
+	QueryWatchAnswer(ctx context.Context, in *QueryWatchAnswerRequest, opts ...grpc.CallOption) (*QueryWatchAnswerResponse, error)
 	// 保存望诊结果
-	SaveObservationResult(ctx context.Context, in *SaveObservationRequest, opts ...grpc.CallOption) (*SaveObservationResponse, error)
+	SaveWatchResult(ctx context.Context, in *SaveWatchRequest, opts ...grpc.CallOption) (*SaveWatchResponse, error)
 	// 获取算法推荐的触诊问卷结果
 	QueryTouchAnswerFromAi(ctx context.Context, in *QueryTouchAnswerFromAiRequest, opts ...grpc.CallOption) (*QueryTouchAnswerFromAiResponse, error)
 	// 获取触诊问卷结果
@@ -73,9 +75,18 @@ func (c *askWatchTouchServiceClient) QueryInfraredReport(ctx context.Context, in
 	return out, nil
 }
 
-func (c *askWatchTouchServiceClient) SaveObservationResult(ctx context.Context, in *SaveObservationRequest, opts ...grpc.CallOption) (*SaveObservationResponse, error) {
-	out := new(SaveObservationResponse)
-	err := c.cc.Invoke(ctx, "/perseus.AskWatchTouchService/SaveObservationResult", in, out, opts...)
+func (c *askWatchTouchServiceClient) QueryWatchAnswer(ctx context.Context, in *QueryWatchAnswerRequest, opts ...grpc.CallOption) (*QueryWatchAnswerResponse, error) {
+	out := new(QueryWatchAnswerResponse)
+	err := c.cc.Invoke(ctx, "/perseus.AskWatchTouchService/QueryWatchAnswer", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *askWatchTouchServiceClient) SaveWatchResult(ctx context.Context, in *SaveWatchRequest, opts ...grpc.CallOption) (*SaveWatchResponse, error) {
+	out := new(SaveWatchResponse)
+	err := c.cc.Invoke(ctx, "/perseus.AskWatchTouchService/SaveWatchResult", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -119,8 +130,10 @@ type AskWatchTouchServiceServer interface {
 	SaveInquiryAnswer(context.Context, *SaveInquiryAnswerRequest) (*SaveInquiryAnswerResponse, error)
 	// 获取红外报告检查情况
 	QueryInfraredReport(context.Context, *QueryInfraredReportRequest) (*QueryInfraredReportResponse, error)
+	// 获取望诊结果
+	QueryWatchAnswer(context.Context, *QueryWatchAnswerRequest) (*QueryWatchAnswerResponse, error)
 	// 保存望诊结果
-	SaveObservationResult(context.Context, *SaveObservationRequest) (*SaveObservationResponse, error)
+	SaveWatchResult(context.Context, *SaveWatchRequest) (*SaveWatchResponse, error)
 	// 获取算法推荐的触诊问卷结果
 	QueryTouchAnswerFromAi(context.Context, *QueryTouchAnswerFromAiRequest) (*QueryTouchAnswerFromAiResponse, error)
 	// 获取触诊问卷结果
@@ -143,8 +156,11 @@ func (UnimplementedAskWatchTouchServiceServer) SaveInquiryAnswer(context.Context
 func (UnimplementedAskWatchTouchServiceServer) QueryInfraredReport(context.Context, *QueryInfraredReportRequest) (*QueryInfraredReportResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryInfraredReport not implemented")
 }
-func (UnimplementedAskWatchTouchServiceServer) SaveObservationResult(context.Context, *SaveObservationRequest) (*SaveObservationResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method SaveObservationResult not implemented")
+func (UnimplementedAskWatchTouchServiceServer) QueryWatchAnswer(context.Context, *QueryWatchAnswerRequest) (*QueryWatchAnswerResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method QueryWatchAnswer not implemented")
+}
+func (UnimplementedAskWatchTouchServiceServer) SaveWatchResult(context.Context, *SaveWatchRequest) (*SaveWatchResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method SaveWatchResult not implemented")
 }
 func (UnimplementedAskWatchTouchServiceServer) QueryTouchAnswerFromAi(context.Context, *QueryTouchAnswerFromAiRequest) (*QueryTouchAnswerFromAiResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryTouchAnswerFromAi not implemented")
@@ -222,20 +238,38 @@ func _AskWatchTouchService_QueryInfraredReport_Handler(srv interface{}, ctx cont
 	return interceptor(ctx, in, info, handler)
 }
 
-func _AskWatchTouchService_SaveObservationResult_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(SaveObservationRequest)
+func _AskWatchTouchService_QueryWatchAnswer_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(QueryWatchAnswerRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(AskWatchTouchServiceServer).SaveObservationResult(ctx, in)
+		return srv.(AskWatchTouchServiceServer).QueryWatchAnswer(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/perseus.AskWatchTouchService/SaveObservationResult",
+		FullMethod: "/perseus.AskWatchTouchService/QueryWatchAnswer",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(AskWatchTouchServiceServer).SaveObservationResult(ctx, req.(*SaveObservationRequest))
+		return srv.(AskWatchTouchServiceServer).QueryWatchAnswer(ctx, req.(*QueryWatchAnswerRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _AskWatchTouchService_SaveWatchResult_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(SaveWatchRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(AskWatchTouchServiceServer).SaveWatchResult(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/perseus.AskWatchTouchService/SaveWatchResult",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(AskWatchTouchServiceServer).SaveWatchResult(ctx, req.(*SaveWatchRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -314,8 +348,12 @@ var AskWatchTouchService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _AskWatchTouchService_QueryInfraredReport_Handler,
 		},
 		{
-			MethodName: "SaveObservationResult",
-			Handler:    _AskWatchTouchService_SaveObservationResult_Handler,
+			MethodName: "QueryWatchAnswer",
+			Handler:    _AskWatchTouchService_QueryWatchAnswer_Handler,
+		},
+		{
+			MethodName: "SaveWatchResult",
+			Handler:    _AskWatchTouchService_SaveWatchResult_Handler,
 		},
 		{
 			MethodName: "QueryTouchAnswerFromAi",
