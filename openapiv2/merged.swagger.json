@@ -776,6 +776,237 @@
 				]
 			}
 		},
+		"/queryInfraredReport": {
+			"get": {
+				"operationId": "AskWatchTouchService_QueryInfraredReport",
+				"parameters": [
+					{
+						"description": "就诊单号",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusQueryInfraredReportResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取红外报告检查情况",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/queryInquiryAnswer": {
+			"get": {
+				"operationId": "AskWatchTouchService_QueryInquiryAnswer",
+				"parameters": [
+					{
+						"description": "就诊单号",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusQueryInquiryAnswerResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取问诊问卷答案内容",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/queryTouchAnswerFromAi": {
+			"get": {
+				"operationId": "AskWatchTouchService_QueryTouchAnswerFromAi",
+				"parameters": [
+					{
+						"description": "就诊单号",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusQueryTouchAnswerFromAiResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取算法推荐的触诊问卷结果",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/queryTouchAnswerFromUser": {
+			"get": {
+				"operationId": "AskWatchTouchService_QueryTouchAnswerFormUser",
+				"parameters": [
+					{
+						"description": "就诊单号",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusQueryTouchAnswerFormUserResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取触诊问卷结果",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/saveInquiryAnswer": {
+			"post": {
+				"operationId": "AskWatchTouchService_SaveInquiryAnswer",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/perseusSaveInquiryAnswerRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusSaveInquiryAnswerResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "保存问诊问卷结果",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/saveObservationResult": {
+			"post": {
+				"operationId": "AskWatchTouchService_SaveObservationResult",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/perseusSaveObservationRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusSaveObservationResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "保存望诊结果",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/saveTouchAnswer": {
+			"post": {
+				"operationId": "AskWatchTouchService_SaveTouchAnswer",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/perseusSaveTouchAnswerRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusSaveTouchAnswerResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "保存触诊问卷结果",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
 		"/v1/agency_push_switch": {
 			"get": {
 				"operationId": "AgencyPushSwitchService_List",
@@ -24814,6 +25045,19 @@
 			},
 			"type": "object"
 		},
+		"perseusBone": {
+			"properties": {
+				"location": {
+					"title": "骨骼部位",
+					"type": "string"
+				},
+				"property": {
+					"title": "阴阳属性",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"perseusMechanismMenuListResponse": {
 			"properties": {
 				"menuList": {
@@ -24954,6 +25198,313 @@
 				"updaterName": {
 					"title": "更新人",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMuscle": {
+			"properties": {
+				"location": {
+					"title": "肌肉部位",
+					"type": "string"
+				},
+				"property": {
+					"title": "阴阳属性",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMuscleTendon": {
+			"properties": {
+				"location": {
+					"title": "肌腱部位",
+					"type": "string"
+				},
+				"property": {
+					"title": "阴阳属性",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusQueryInfraredReportResponse": {
+			"properties": {
+				"watchStatus": {
+					"title": "a: 未开检查 b:已开检查未出报告 c:已开检查已出报告",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusQueryInquiryAnswerResponse": {
+			"properties": {
+				"bodySymptom": {
+					"items": {
+						"type": "string"
+					},
+					"title": "存在其余症状",
+					"type": "array"
+				},
+				"degree": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛程度",
+					"type": "array"
+				},
+				"duration": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛持续时长",
+					"type": "array"
+				},
+				"existTraumaHistory": {
+					"format": "int32",
+					"title": "是否有外伤史 1:有  2:没有",
+					"type": "integer"
+				},
+				"limitation": {
+					"items": {
+						"type": "string"
+					},
+					"title": "肩部活动是否有受限",
+					"type": "array"
+				},
+				"nature": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛性质",
+					"type": "array"
+				},
+				"painSite": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛部位",
+					"type": "array"
+				},
+				"pulseTaking": {
+					"items": {
+						"type": "string"
+					},
+					"title": "脉诊",
+					"type": "array"
+				},
+				"symptom": {
+					"items": {
+						"type": "string"
+					},
+					"title": "肩部存在症状",
+					"type": "array"
+				},
+				"tongueDiagnosis": {
+					"items": {
+						"type": "string"
+					},
+					"title": "舌诊",
+					"type": "array"
+				},
+				"traumaHistory": {
+					"title": "外伤史的详细内容",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusQueryTouchAnswerFormUserResponse": {
+			"properties": {
+				"bones": {
+					"items": {
+						"$ref": "#/definitions/perseusBone",
+						"type": "object"
+					},
+					"title": "骨标志位",
+					"type": "array"
+				},
+				"muscle": {
+					"items": {
+						"$ref": "#/definitions/perseusMuscle",
+						"type": "object"
+					},
+					"title": "肌肉",
+					"type": "array"
+				},
+				"muscleTendon": {
+					"items": {
+						"$ref": "#/definitions/perseusMuscleTendon",
+						"type": "object"
+					},
+					"title": "肌腱",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusQueryTouchAnswerFromAiResponse": {
+			"properties": {
+				"code": {
+					"title": "算法返回的推荐结果code,以 , 分隔",
+					"type": "string"
+				},
+				"name": {
+					"title": "算法返回的推荐结果名称,以 , 分隔",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveInquiryAnswerRequest": {
+			"properties": {
+				"bodySymptom": {
+					"items": {
+						"type": "string"
+					},
+					"title": "存在其余症状",
+					"type": "array"
+				},
+				"degree": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛程度",
+					"type": "array"
+				},
+				"duration": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛持续时长",
+					"type": "array"
+				},
+				"existTraumaHistory": {
+					"format": "int32",
+					"title": "是否有外伤史 1:有  2:没有",
+					"type": "integer"
+				},
+				"limitation": {
+					"items": {
+						"type": "string"
+					},
+					"title": "肩部活动是否有受限",
+					"type": "array"
+				},
+				"medicalRecordId": {
+					"format": "int32",
+					"title": "就诊单号",
+					"type": "integer"
+				},
+				"nature": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛性质",
+					"type": "array"
+				},
+				"painSite": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛部位",
+					"type": "array"
+				},
+				"pulseTaking": {
+					"items": {
+						"type": "string"
+					},
+					"title": "脉诊code",
+					"type": "array"
+				},
+				"symptom": {
+					"items": {
+						"type": "string"
+					},
+					"title": "肩部存在症状",
+					"type": "array"
+				},
+				"tongueDiagnosis": {
+					"items": {
+						"type": "string"
+					},
+					"title": "舌诊code",
+					"type": "array"
+				},
+				"traumaHistory": {
+					"title": "外伤史的详细内容",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveInquiryAnswerResponse": {
+			"properties": {
+				"result": {
+					"title": "true 保存成功 false 保存失败",
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveObservationRequest": {
+			"properties": {
+				"checkProject": {
+					"format": "int32",
+					"title": "勾选检查项目 0:未勾选 1:勾选全身检查",
+					"type": "integer"
+				},
+				"medicalRecordId": {
+					"format": "int32",
+					"title": "就诊单号",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveObservationResponse": {
+			"properties": {
+				"result": {
+					"title": "true 保存成功 false 保存失败",
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveTouchAnswerRequest": {
+			"properties": {
+				"bones": {
+					"items": {
+						"$ref": "#/definitions/perseusBone",
+						"type": "object"
+					},
+					"title": "骨标志位",
+					"type": "array"
+				},
+				"muscle": {
+					"items": {
+						"$ref": "#/definitions/perseusMuscle",
+						"type": "object"
+					},
+					"title": "肌肉",
+					"type": "array"
+				},
+				"muscleTendon": {
+					"items": {
+						"$ref": "#/definitions/perseusMuscleTendon",
+						"type": "object"
+					},
+					"title": "肌腱",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveTouchAnswerResponse": {
+			"properties": {
+				"result": {
+					"title": "true 保存成功 false 保存失败",
+					"type": "boolean"
 				}
 			},
 			"type": "object"
