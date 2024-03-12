@@ -1532,6 +1532,8 @@ func (m *SaveTouchAnswerRequest) validate(all bool) error {
 
 	}
 
+	// no validation rules for MedicalRecordId
+
 	if len(errors) > 0 {
 		return SaveTouchAnswerRequestMultiError(errors)
 	}
