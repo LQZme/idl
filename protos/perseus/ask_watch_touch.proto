@@ -4,7 +4,8 @@ package perseus;
 
 option go_package = "gitlab.yzygs.com/physician/idl/go/perseus";
 option java_package = "perseus";
-option java_outer_classname = "ShoulderPain";
+option java_outer_classname = "AskWatchTouchService";
+
 import "google/api/annotations.proto";
 import "google/protobuf/wrappers.proto";
 
