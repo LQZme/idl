@@ -940,6 +940,38 @@
 				]
 			}
 		},
+		"/openapi/v1/check/info": {
+			"get": {
+				"operationId": "Openapi_CheckInfo",
+				"parameters": [
+					{
+						"description": "检查id",
+						"in": "query",
+						"name": "checkId",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCheckRecordVo"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据检查号检查详情",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/check/mechanism": {
 			"get": {
 				"operationId": "Openapi_CheckTypeFromMechanism",
@@ -1513,6 +1545,7 @@
 						}
 					}
 				},
+				"summary": "获取患者列表",
 				"tags": [
 					"Openapi"
 				]
@@ -1543,7 +1576,7 @@
 						}
 					}
 				},
-				"summary": "患者\n创建患者主索引",
+				"summary": "创建患者主索引",
 				"tags": [
 					"Openapi"
 				]
@@ -1708,7 +1741,7 @@
 						}
 					}
 				},
-				"summary": "患者病历\n创建患者病历",
+				"summary": "创建患者病历",
 				"tags": [
 					"Openapi"
 				]
@@ -2132,6 +2165,7 @@
 						}
 					}
 				},
+				"summary": "获取患者详情",
 				"tags": [
 					"Openapi"
 				]
@@ -2296,6 +2330,7 @@
 						}
 					}
 				},
+				"summary": "修改患者信息",
 				"tags": [
 					"Openapi"
 				]

@@ -33,13 +33,14 @@ const _ = grpc.SupportPackageIsVersion7
 type OpenapiClient interface {
 	// 认证
 	Auth(ctx context.Context, in *AuthRequest, opts ...grpc.CallOption) (*AuthResponse, error)
-	// 患者
 	// 创建患者主索引
 	PatientCreate(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordUserInfoResponse, error)
+	// 修改患者信息
 	PatientUpdate(ctx context.Context, in *data.UpdateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.UpdateTMedicalRecordUserInfoResponse, error)
+	// 获取患者详情
 	PatientGet(ctx context.Context, in *data.GetTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.TMedicalRecordUserInfo, error)
+	// 获取患者列表
 	PatientList(ctx context.Context, in *data.QueryTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.ListMedicalRecordUserInfoResponse, error)
-	// 患者病历
 	// 创建患者病历
 	PatientMedicalRecordCreate(ctx context.Context, in *data.CreateTMedicalRecordOutpatientRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordOutpatientResponse, error)
 	// 更新患者病历
@@ -59,6 +60,8 @@ type OpenapiClient interface {
 	CreatePatientCheck(ctx context.Context, in *examination_medical_advice.CreateRequest, opts ...grpc.CallOption) (*examination_medical_advice.CreateResponse, error)
 	// 取消检查
 	CancelPatientCheck(ctx context.Context, in *examination_medical_advice.CheckID, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 根据检查号检查详情
+	CheckInfo(ctx context.Context, in *device.CheckIdRequest, opts ...grpc.CallOption) (*device.CheckRecordVo, error)
 	// 根据患者号和机构号获取患者做过的检查，支持检查类型、事件等条件筛选
 	CheckList(ctx context.Context, in *device.ClinicCheckQueryDtoRequest, opts ...grpc.CallOption) (*device.CheckInfoListVoPageResponse, error)
 	// 根据检查号获取检查生成的报告列表
@@ -216,6 +219,15 @@ func (c *openapiClient) CancelPatientCheck(ctx context.Context, in *examination_
 	return out, nil
 }
 
+func (c *openapiClient) CheckInfo(ctx context.Context, in *device.CheckIdRequest, opts ...grpc.CallOption) (*device.CheckRecordVo, error) {
+	out := new(device.CheckRecordVo)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/CheckInfo", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *openapiClient) CheckList(ctx context.Context, in *device.ClinicCheckQueryDtoRequest, opts ...grpc.CallOption) (*device.CheckInfoListVoPageResponse, error) {
 	out := new(device.CheckInfoListVoPageResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/CheckList", in, out, opts...)
@@ -312,13 +324,14 @@ func (c *openapiClient) ExternalTreatmentPlanCancel(ctx context.Context, in *ext
 type OpenapiServer interface {
 	// 认证
 	Auth(context.Context, *AuthRequest) (*AuthResponse, error)
-	// 患者
 	// 创建患者主索引
 	PatientCreate(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.CreateTMedicalRecordUserInfoResponse, error)
+	// 修改患者信息
 	PatientUpdate(context.Context, *data.UpdateTMedicalRecordUserInfoRequest) (*data.UpdateTMedicalRecordUserInfoResponse, error)
+	// 获取患者详情
 	PatientGet(context.Context, *data.GetTMedicalRecordUserInfoRequest) (*data.TMedicalRecordUserInfo, error)
+	// 获取患者列表
 	PatientList(context.Context, *data.QueryTMedicalRecordUserInfoRequest) (*data.ListMedicalRecordUserInfoResponse, error)
-	// 患者病历
 	// 创建患者病历
 	PatientMedicalRecordCreate(context.Context, *data.CreateTMedicalRecordOutpatientRequest) (*data.CreateTMedicalRecordOutpatientResponse, error)
 	// 更新患者病历
@@ -338,6 +351,8 @@ type OpenapiServer interface {
 	CreatePatientCheck(context.Context, *examination_medical_advice.CreateRequest) (*examination_medical_advice.CreateResponse, error)
 	// 取消检查
 	CancelPatientCheck(context.Context, *examination_medical_advice.CheckID) (*emptypb.Empty, error)
+	// 根据检查号检查详情
+	CheckInfo(context.Context, *device.CheckIdRequest) (*device.CheckRecordVo, error)
 	// 根据患者号和机构号获取患者做过的检查，支持检查类型、事件等条件筛选
 	CheckList(context.Context, *device.ClinicCheckQueryDtoRequest) (*device.CheckInfoListVoPageResponse, error)
 	// 根据检查号获取检查生成的报告列表
@@ -407,6 +422,9 @@ func (UnimplementedOpenapiServer) CreatePatientCheck(context.Context, *examinati
 }
 func (UnimplementedOpenapiServer) CancelPatientCheck(context.Context, *examination_medical_advice.CheckID) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CancelPatientCheck not implemented")
+}
+func (UnimplementedOpenapiServer) CheckInfo(context.Context, *device.CheckIdRequest) (*device.CheckRecordVo, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CheckInfo not implemented")
 }
 func (UnimplementedOpenapiServer) CheckList(context.Context, *device.ClinicCheckQueryDtoRequest) (*device.CheckInfoListVoPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CheckList not implemented")
@@ -703,6 +721,24 @@ func _Openapi_CancelPatientCheck_Handler(srv interface{}, ctx context.Context, d
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_CheckInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(device.CheckIdRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).CheckInfo(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/CheckInfo",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).CheckInfo(ctx, req.(*device.CheckIdRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _Openapi_CheckList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(device.ClinicCheckQueryDtoRequest)
 	if err := dec(in); err != nil {
@@ -945,6 +981,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "CancelPatientCheck",
 			Handler:    _Openapi_CancelPatientCheck_Handler,
+		},
+		{
+			MethodName: "CheckInfo",
+			Handler:    _Openapi_CheckInfo_Handler,
 		},
 		{
 			MethodName: "CheckList",

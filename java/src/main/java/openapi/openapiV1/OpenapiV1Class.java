@@ -1519,7 +1519,7 @@ public final class OpenapiV1Class {
       "_advice.proto\032\022device/check.proto\"%\n\013Aut" +
       "hRequest\022\n\n\002ak\030\001 \001(\t\022\n\n\002sk\030\002 \001(\t\"2\n\014Auth" +
       "Response\022\r\n\005token\030\001 \001(\t\022\023\n\013expiredTime\030\002" +
-      " \001(\0032\264\035\n\007Openapi\0229\n\004Auth\022\027.openapi.v1.Au" +
+      " \001(\0032\220\036\n\007Openapi\0229\n\004Auth\022\027.openapi.v1.Au" +
       "thRequest\032\030.openapi.v1.AuthResponse\022\226\001\n\r" +
       "PatientCreate\0221.data.medical.CreateTMedi" +
       "calRecordUserInfoRequest\0322.data.medical." +
@@ -1572,50 +1572,52 @@ public final class OpenapiV1Class {
       "eck:\001*\022z\n\022CancelPatientCheck\022*.apollo.ex" +
       "amination_medical_advice.CheckID\032\026.googl" +
       "e.protobuf.Empty\" \202\323\344\223\002\032\022\030/openapi/v1/ch" +
-      "eck/cancel\022u\n\tCheckList\022\".device.ClinicC" +
-      "heckQueryDtoRequest\032#.device.CheckInfoLi" +
-      "stVoPageResponse\"\037\202\323\344\223\002\031\022\027/openapi/v1/ch" +
-      "eck/query\022\203\001\n\007GetList\022\034.data.medical.Get" +
-      "ListRequest\032\035.data.medical.GetListRespon" +
-      "se\";\202\323\344\223\0025\0223/openapi/v1/infrared/medical" +
-      "/report/list/{check_id}\022\216\001\n\rInfraredImag" +
-      "e\022&.data.medical.GetTInfraredCheckReques" +
-      "t\032\'.data.medical.ListInfraredCheckRespon" +
-      "se\",\202\323\344\223\002&\022$/openapi/v1/infrared/check/{" +
-      "checkId}\022q\n\016GetTAlgoRecord\022#.data.medica" +
-      "l.GetTAlgoRecordRequest\032\031.data.medical.T" +
-      "AlgoRecord\"\037\202\323\344\223\002\031\022\027/openapi/v1/algo/rec" +
-      "ord\022\247\001\n\034ExternalTreatmentPlanTypeGet\022\026.g" +
-      "oogle.protobuf.Empty\032=.apollo.external_t" +
-      "reatment_plan.ExternalTreatmentPlanTypeR" +
-      "esp\"0\202\323\344\223\002*\022(/openapi/v1/external_treatm" +
-      "ent_plan/type\022\322\001\n\036ExternalTreatmentPlanM" +
-      "echanism\022;.apollo.external_treatment_med" +
-      "ical_advice.SearchPlanRequest\032<.apollo.e" +
-      "xternal_treatment_medical_advice.SearchP" +
-      "lanResponse\"5\202\323\344\223\002/\022-/openapi/v1/externa" +
-      "l_treatment_plan/mechanism\022\260\001\n\031ExternalT" +
-      "reatmentPlanList\022/.apollo.external_treat" +
-      "ment_plan.ListPlanRequest\0320.apollo.exter" +
-      "nal_treatment_plan.ListPlanResponse\"0\202\323\344" +
-      "\223\002*\022(/openapi/v1/external_treatment_plan" +
-      "/list\022\302\001\n\031ExternalTreatmentPlanInfo\022<.ap" +
-      "ollo.external_treatment_plan.ExternalTre" +
-      "atmentPlanInfoReq\0325.apollo.external_trea" +
-      "tment_plan.ExternalTreatmentPlan\"0\202\323\344\223\002*" +
-      "\022(/openapi/v1/external_treatment_plan/in" +
-      "fo\022\273\001\n\033ExternalTreatmentPlanCreate\0225.apo" +
-      "llo.external_treatment_plan.ExternalTrea" +
-      "tmentPlan\0325.apollo.external_treatment_pl" +
-      "an.ExternalTreatmentPlan\".\202\323\344\223\002(\"#/opena" +
-      "pi/v1/external_treatment_plan:\001*\022\260\001\n\033Ext" +
-      "ernalTreatmentPlanCancel\022>.apollo.extern" +
-      "al_treatment_plan.ExternalTreatmentPlanC" +
-      "ancelReq\032\026.google.protobuf.Empty\"9\202\323\344\223\0023" +
-      "\0321/openapi/v1/external_treatment_plan/ca" +
-      "ncel/{code}BI\n\topenapiV1B\016OpenapiV1Class" +
-      "Z,gitlab.yzygs.com/physician/idl/go/open" +
-      "api/v1b\006proto3"
+      "eck/cancel\022Z\n\tCheckInfo\022\026.device.CheckId" +
+      "Request\032\025.device.CheckRecordVo\"\036\202\323\344\223\002\030\022\026" +
+      "/openapi/v1/check/info\022u\n\tCheckList\022\".de" +
+      "vice.ClinicCheckQueryDtoRequest\032#.device" +
+      ".CheckInfoListVoPageResponse\"\037\202\323\344\223\002\031\022\027/o" +
+      "penapi/v1/check/query\022\203\001\n\007GetList\022\034.data" +
+      ".medical.GetListRequest\032\035.data.medical.G" +
+      "etListResponse\";\202\323\344\223\0025\0223/openapi/v1/infr" +
+      "ared/medical/report/list/{check_id}\022\216\001\n\r" +
+      "InfraredImage\022&.data.medical.GetTInfrare" +
+      "dCheckRequest\032\'.data.medical.ListInfrare" +
+      "dCheckResponse\",\202\323\344\223\002&\022$/openapi/v1/infr" +
+      "ared/check/{checkId}\022q\n\016GetTAlgoRecord\022#" +
+      ".data.medical.GetTAlgoRecordRequest\032\031.da" +
+      "ta.medical.TAlgoRecord\"\037\202\323\344\223\002\031\022\027/openapi" +
+      "/v1/algo/record\022\247\001\n\034ExternalTreatmentPla" +
+      "nTypeGet\022\026.google.protobuf.Empty\032=.apoll" +
+      "o.external_treatment_plan.ExternalTreatm" +
+      "entPlanTypeResp\"0\202\323\344\223\002*\022(/openapi/v1/ext" +
+      "ernal_treatment_plan/type\022\322\001\n\036ExternalTr" +
+      "eatmentPlanMechanism\022;.apollo.external_t" +
+      "reatment_medical_advice.SearchPlanReques" +
+      "t\032<.apollo.external_treatment_medical_ad" +
+      "vice.SearchPlanResponse\"5\202\323\344\223\002/\022-/openap" +
+      "i/v1/external_treatment_plan/mechanism\022\260" +
+      "\001\n\031ExternalTreatmentPlanList\022/.apollo.ex" +
+      "ternal_treatment_plan.ListPlanRequest\0320." +
+      "apollo.external_treatment_plan.ListPlanR" +
+      "esponse\"0\202\323\344\223\002*\022(/openapi/v1/external_tr" +
+      "eatment_plan/list\022\302\001\n\031ExternalTreatmentP" +
+      "lanInfo\022<.apollo.external_treatment_plan" +
+      ".ExternalTreatmentPlanInfoReq\0325.apollo.e" +
+      "xternal_treatment_plan.ExternalTreatment" +
+      "Plan\"0\202\323\344\223\002*\022(/openapi/v1/external_treat" +
+      "ment_plan/info\022\273\001\n\033ExternalTreatmentPlan" +
+      "Create\0225.apollo.external_treatment_plan." +
+      "ExternalTreatmentPlan\0325.apollo.external_" +
+      "treatment_plan.ExternalTreatmentPlan\".\202\323" +
+      "\344\223\002(\"#/openapi/v1/external_treatment_pla" +
+      "n:\001*\022\260\001\n\033ExternalTreatmentPlanCancel\022>.a" +
+      "pollo.external_treatment_plan.ExternalTr" +
+      "eatmentPlanCancelReq\032\026.google.protobuf.E" +
+      "mpty\"9\202\323\344\223\0023\0321/openapi/v1/external_treat" +
+      "ment_plan/cancel/{code}BI\n\topenapiV1B\016Op" +
+      "enapiV1ClassZ,gitlab.yzygs.com/physician" +
+      "/idl/go/openapi/v1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -118,6 +118,38 @@
         ]
       }
     },
+    "/openapi/v1/check/info": {
+      "get": {
+        "summary": "根据检查号检查详情",
+        "operationId": "Openapi_CheckInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceCheckRecordVo"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "checkId",
+            "description": "检查id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/check/mechanism": {
       "get": {
         "summary": "检查\n根据机构号获取支持的检查类型",
@@ -615,6 +647,7 @@
     },
     "/openapi/v1/patient": {
       "get": {
+        "summary": "获取患者列表",
         "operationId": "Openapi_PatientList",
         "responses": {
           "200": {
@@ -696,7 +729,7 @@
         ]
       },
       "post": {
-        "summary": "患者\n创建患者主索引",
+        "summary": "创建患者主索引",
         "operationId": "Openapi_PatientCreate",
         "responses": {
           "200": {
@@ -861,7 +894,7 @@
         ]
       },
       "post": {
-        "summary": "患者病历\n创建患者病历",
+        "summary": "创建患者病历",
         "operationId": "Openapi_PatientMedicalRecordCreate",
         "responses": {
           "200": {
@@ -1278,6 +1311,7 @@
     },
     "/openapi/v1/patient/{patientId}": {
       "get": {
+        "summary": "获取患者详情",
         "operationId": "Openapi_PatientGet",
         "responses": {
           "200": {
@@ -1315,6 +1349,7 @@
         ]
       },
       "put": {
+        "summary": "修改患者信息",
         "operationId": "Openapi_PatientUpdate",
         "responses": {
           "200": {

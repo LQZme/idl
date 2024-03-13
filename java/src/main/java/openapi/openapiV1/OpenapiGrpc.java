@@ -449,6 +449,37 @@ public final class OpenapiGrpc {
     return getCancelPatientCheckMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<device.Check.CheckIdRequest,
+      device.Check.CheckRecordVo> getCheckInfoMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CheckInfo",
+      requestType = device.Check.CheckIdRequest.class,
+      responseType = device.Check.CheckRecordVo.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.CheckIdRequest,
+      device.Check.CheckRecordVo> getCheckInfoMethod() {
+    io.grpc.MethodDescriptor<device.Check.CheckIdRequest, device.Check.CheckRecordVo> getCheckInfoMethod;
+    if ((getCheckInfoMethod = OpenapiGrpc.getCheckInfoMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getCheckInfoMethod = OpenapiGrpc.getCheckInfoMethod) == null) {
+          OpenapiGrpc.getCheckInfoMethod = getCheckInfoMethod =
+              io.grpc.MethodDescriptor.<device.Check.CheckIdRequest, device.Check.CheckRecordVo>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CheckInfo"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckIdRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckRecordVo.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("CheckInfo"))
+              .build();
+        }
+      }
+    }
+    return getCheckInfoMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<device.Check.ClinicCheckQueryDtoRequest,
       device.Check.CheckInfoListVoPageResponse> getCheckListMethod;
 
@@ -819,7 +850,6 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *患者
      *创建患者主索引
      * </pre>
      */
@@ -829,6 +859,9 @@ public final class OpenapiGrpc {
     }
 
     /**
+     * <pre>
+     *修改患者信息
+     * </pre>
      */
     public void patientUpdate(data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> responseObserver) {
@@ -836,6 +869,9 @@ public final class OpenapiGrpc {
     }
 
     /**
+     * <pre>
+     *获取患者详情
+     * </pre>
      */
     public void patientGet(data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> responseObserver) {
@@ -843,6 +879,9 @@ public final class OpenapiGrpc {
     }
 
     /**
+     * <pre>
+     *获取患者列表
+     * </pre>
      */
     public void patientList(data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse> responseObserver) {
@@ -851,7 +890,6 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *患者病历
      *创建患者病历
      * </pre>
      */
@@ -939,6 +977,16 @@ public final class OpenapiGrpc {
     public void cancelPatientCheck(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCancelPatientCheckMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据检查号检查详情
+     * </pre>
+     */
+    public void checkInfo(device.Check.CheckIdRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckRecordVo> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCheckInfoMethod(), responseObserver);
     }
 
     /**
@@ -1143,6 +1191,13 @@ public final class OpenapiGrpc {
                 com.google.protobuf.Empty>(
                   this, METHODID_CANCEL_PATIENT_CHECK)))
           .addMethod(
+            getCheckInfoMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.CheckIdRequest,
+                device.Check.CheckRecordVo>(
+                  this, METHODID_CHECK_INFO)))
+          .addMethod(
             getCheckListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
@@ -1243,7 +1298,6 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *患者
      *创建患者主索引
      * </pre>
      */
@@ -1254,6 +1308,9 @@ public final class OpenapiGrpc {
     }
 
     /**
+     * <pre>
+     *修改患者信息
+     * </pre>
      */
     public void patientUpdate(data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> responseObserver) {
@@ -1262,6 +1319,9 @@ public final class OpenapiGrpc {
     }
 
     /**
+     * <pre>
+     *获取患者详情
+     * </pre>
      */
     public void patientGet(data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> responseObserver) {
@@ -1270,6 +1330,9 @@ public final class OpenapiGrpc {
     }
 
     /**
+     * <pre>
+     *获取患者列表
+     * </pre>
      */
     public void patientList(data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request,
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse> responseObserver) {
@@ -1279,7 +1342,6 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *患者病历
      *创建患者病历
      * </pre>
      */
@@ -1376,6 +1438,17 @@ public final class OpenapiGrpc {
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCancelPatientCheckMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据检查号检查详情
+     * </pre>
+     */
+    public void checkInfo(device.Check.CheckIdRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckRecordVo> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCheckInfoMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -1516,7 +1589,6 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *患者
      *创建患者主索引
      * </pre>
      */
@@ -1526,6 +1598,9 @@ public final class OpenapiGrpc {
     }
 
     /**
+     * <pre>
+     *修改患者信息
+     * </pre>
      */
     public data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse patientUpdate(data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -1533,6 +1608,9 @@ public final class OpenapiGrpc {
     }
 
     /**
+     * <pre>
+     *获取患者详情
+     * </pre>
      */
     public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo patientGet(data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -1540,6 +1618,9 @@ public final class OpenapiGrpc {
     }
 
     /**
+     * <pre>
+     *获取患者列表
+     * </pre>
      */
     public data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse patientList(data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -1548,7 +1629,6 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *患者病历
      *创建患者病历
      * </pre>
      */
@@ -1636,6 +1716,16 @@ public final class OpenapiGrpc {
     public com.google.protobuf.Empty cancelPatientCheck(apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCancelPatientCheckMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *根据检查号检查详情
+     * </pre>
+     */
+    public device.Check.CheckRecordVo checkInfo(device.Check.CheckIdRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCheckInfoMethod(), getCallOptions(), request);
     }
 
     /**
@@ -1767,7 +1857,6 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *患者
      *创建患者主索引
      * </pre>
      */
@@ -1778,6 +1867,9 @@ public final class OpenapiGrpc {
     }
 
     /**
+     * <pre>
+     *修改患者信息
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoResponse> patientUpdate(
         data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest request) {
@@ -1786,6 +1878,9 @@ public final class OpenapiGrpc {
     }
 
     /**
+     * <pre>
+     *获取患者详情
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> patientGet(
         data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request) {
@@ -1794,6 +1889,9 @@ public final class OpenapiGrpc {
     }
 
     /**
+     * <pre>
+     *获取患者列表
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse> patientList(
         data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request) {
@@ -1803,7 +1901,6 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     *患者病历
      *创建患者病历
      * </pre>
      */
@@ -1900,6 +1997,17 @@ public final class OpenapiGrpc {
         apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCancelPatientCheckMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *根据检查号检查详情
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckRecordVo> checkInfo(
+        device.Check.CheckIdRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCheckInfoMethod(), getCallOptions()), request);
     }
 
     /**
@@ -2028,16 +2136,17 @@ public final class OpenapiGrpc {
   private static final int METHODID_CHECK_REPORT_FROM_MECHANISM = 11;
   private static final int METHODID_CREATE_PATIENT_CHECK = 12;
   private static final int METHODID_CANCEL_PATIENT_CHECK = 13;
-  private static final int METHODID_CHECK_LIST = 14;
-  private static final int METHODID_GET_LIST = 15;
-  private static final int METHODID_INFRARED_IMAGE = 16;
-  private static final int METHODID_GET_TALGO_RECORD = 17;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET = 18;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM = 19;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST = 20;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_INFO = 21;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CREATE = 22;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL = 23;
+  private static final int METHODID_CHECK_INFO = 14;
+  private static final int METHODID_CHECK_LIST = 15;
+  private static final int METHODID_GET_LIST = 16;
+  private static final int METHODID_INFRARED_IMAGE = 17;
+  private static final int METHODID_GET_TALGO_RECORD = 18;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET = 19;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM = 20;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST = 21;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_INFO = 22;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CREATE = 23;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL = 24;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -2111,6 +2220,10 @@ public final class OpenapiGrpc {
         case METHODID_CANCEL_PATIENT_CHECK:
           serviceImpl.cancelPatientCheck((apollo.examination_medical_advice.ExaminationMedicalAdviceOuterClass.CheckID) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_CHECK_INFO:
+          serviceImpl.checkInfo((device.Check.CheckIdRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.CheckRecordVo>) responseObserver);
           break;
         case METHODID_CHECK_LIST:
           serviceImpl.checkList((device.Check.ClinicCheckQueryDtoRequest) request,
@@ -2227,6 +2340,7 @@ public final class OpenapiGrpc {
               .addMethod(getCheckReportFromMechanismMethod())
               .addMethod(getCreatePatientCheckMethod())
               .addMethod(getCancelPatientCheckMethod())
+              .addMethod(getCheckInfoMethod())
               .addMethod(getCheckListMethod())
               .addMethod(getGetListMethod())
               .addMethod(getInfraredImageMethod())
