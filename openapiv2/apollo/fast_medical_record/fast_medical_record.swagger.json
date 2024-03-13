@@ -174,7 +174,6 @@
         },
         "patient_id": {
           "type": "string",
-          "format": "int64",
           "title": "患者id"
         },
         "items": {
@@ -189,6 +188,18 @@
           "type": "string",
           "format": "int64",
           "title": "病历id"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊号"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
         }
       }
     },
@@ -275,6 +286,18 @@
         "id": {
           "type": "string",
           "format": "int64"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊号"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
         }
       }
     },

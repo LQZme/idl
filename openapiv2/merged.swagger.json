@@ -12508,6 +12508,14 @@
 					"title": "检查项目",
 					"type": "array"
 				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
 				"medical_record_id": {
 					"format": "int64",
 					"title": "病历id",
@@ -12517,8 +12525,11 @@
 					"title": "姓名",
 					"type": "string"
 				},
+				"outpatient_id": {
+					"title": "门诊号",
+					"type": "string"
+				},
 				"patient_id": {
-					"format": "int64",
 					"title": "患者id",
 					"type": "string"
 				},
@@ -12594,6 +12605,14 @@
 					"title": "外治项目",
 					"type": "array"
 				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
 				"medical_record_id": {
 					"format": "int64",
 					"title": "病历id",
@@ -12601,6 +12620,10 @@
 				},
 				"name": {
 					"title": "姓名",
+					"type": "string"
+				},
+				"outpatient_id": {
+					"title": "门诊号",
 					"type": "string"
 				},
 				"patient_id": {
