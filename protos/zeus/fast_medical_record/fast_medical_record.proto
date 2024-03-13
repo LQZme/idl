@@ -82,7 +82,9 @@ message FastCreateExternalTreatmentMedicalRequest {
     repeated Materials materials = 2; // 物品
   }
   repeated Items items = 6; // 外治项目
-  int64 medical_record_id = 7; // 病历id
+  int64 medical_record_id = 7; // 病历ids
+  string medical_advice = 12; // 医嘱事项
+  int64 price = 13; // 总价(分)
   int64 id = 8;
   string outpatient_id = 9; //门诊号
   string mechanism_code = 10; // 机构code
