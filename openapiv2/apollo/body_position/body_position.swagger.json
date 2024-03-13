@@ -43,6 +43,14 @@
             "type": "string"
           },
           {
+            "name": "status",
+            "description": "状态 1启用 -1停用",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
             "name": "page",
             "in": "query",
             "required": false,

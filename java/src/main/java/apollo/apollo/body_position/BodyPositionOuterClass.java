@@ -4124,13 +4124,23 @@ public final class BodyPositionOuterClass {
         getPositionNameBytes();
 
     /**
-     * <code>int64 page = 2;</code>
+     * <pre>
+     *状态 1启用 -1停用
+     * </pre>
+     *
+     * <code>int64 status = 2;</code>
+     * @return The status.
+     */
+    long getStatus();
+
+    /**
+     * <code>int64 page = 3;</code>
      * @return The page.
      */
     long getPage();
 
     /**
-     * <code>int64 page_size = 3;</code>
+     * <code>int64 page_size = 4;</code>
      * @return The pageSize.
      */
     long getPageSize();
@@ -4218,10 +4228,25 @@ public final class BodyPositionOuterClass {
       }
     }
 
-    public static final int PAGE_FIELD_NUMBER = 2;
+    public static final int STATUS_FIELD_NUMBER = 2;
+    private long status_ = 0L;
+    /**
+     * <pre>
+     *状态 1启用 -1停用
+     * </pre>
+     *
+     * <code>int64 status = 2;</code>
+     * @return The status.
+     */
+    @java.lang.Override
+    public long getStatus() {
+      return status_;
+    }
+
+    public static final int PAGE_FIELD_NUMBER = 3;
     private long page_ = 0L;
     /**
-     * <code>int64 page = 2;</code>
+     * <code>int64 page = 3;</code>
      * @return The page.
      */
     @java.lang.Override
@@ -4229,10 +4254,10 @@ public final class BodyPositionOuterClass {
       return page_;
     }
 
-    public static final int PAGE_SIZE_FIELD_NUMBER = 3;
+    public static final int PAGE_SIZE_FIELD_NUMBER = 4;
     private long pageSize_ = 0L;
     /**
-     * <code>int64 page_size = 3;</code>
+     * <code>int64 page_size = 4;</code>
      * @return The pageSize.
      */
     @java.lang.Override
@@ -4257,11 +4282,14 @@ public final class BodyPositionOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, positionName_);
       }
+      if (status_ != 0L) {
+        output.writeInt64(2, status_);
+      }
       if (page_ != 0L) {
-        output.writeInt64(2, page_);
+        output.writeInt64(3, page_);
       }
       if (pageSize_ != 0L) {
-        output.writeInt64(3, pageSize_);
+        output.writeInt64(4, pageSize_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -4275,13 +4303,17 @@ public final class BodyPositionOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(positionName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, positionName_);
       }
+      if (status_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, status_);
+      }
       if (page_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, page_);
+          .computeInt64Size(3, page_);
       }
       if (pageSize_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, pageSize_);
+          .computeInt64Size(4, pageSize_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -4300,6 +4332,8 @@ public final class BodyPositionOuterClass {
 
       if (!getPositionName()
           .equals(other.getPositionName())) return false;
+      if (getStatus()
+          != other.getStatus()) return false;
       if (getPage()
           != other.getPage()) return false;
       if (getPageSize()
@@ -4317,6 +4351,9 @@ public final class BodyPositionOuterClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + POSITION_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getPositionName().hashCode();
+      hash = (37 * hash) + STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getStatus());
       hash = (37 * hash) + PAGE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getPage());
@@ -4455,6 +4492,7 @@ public final class BodyPositionOuterClass {
         super.clear();
         bitField0_ = 0;
         positionName_ = "";
+        status_ = 0L;
         page_ = 0L;
         pageSize_ = 0L;
         return this;
@@ -4494,9 +4532,12 @@ public final class BodyPositionOuterClass {
           result.positionName_ = positionName_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.page_ = page_;
+          result.status_ = status_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.page_ = page_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.pageSize_ = pageSize_;
         }
       }
@@ -4550,6 +4591,9 @@ public final class BodyPositionOuterClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
+        if (other.getStatus() != 0L) {
+          setStatus(other.getStatus());
+        }
         if (other.getPage() != 0L) {
           setPage(other.getPage());
         }
@@ -4588,15 +4632,20 @@ public final class BodyPositionOuterClass {
                 break;
               } // case 10
               case 16: {
-                page_ = input.readInt64();
+                status_ = input.readInt64();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
-                pageSize_ = input.readInt64();
+                page_ = input.readInt64();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 24
+              case 32: {
+                pageSize_ = input.readInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4706,9 +4755,53 @@ public final class BodyPositionOuterClass {
         return this;
       }
 
+      private long status_ ;
+      /**
+       * <pre>
+       *状态 1启用 -1停用
+       * </pre>
+       *
+       * <code>int64 status = 2;</code>
+       * @return The status.
+       */
+      @java.lang.Override
+      public long getStatus() {
+        return status_;
+      }
+      /**
+       * <pre>
+       *状态 1启用 -1停用
+       * </pre>
+       *
+       * <code>int64 status = 2;</code>
+       * @param value The status to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStatus(long value) {
+
+        status_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *状态 1启用 -1停用
+       * </pre>
+       *
+       * <code>int64 status = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStatus() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        status_ = 0L;
+        onChanged();
+        return this;
+      }
+
       private long page_ ;
       /**
-       * <code>int64 page = 2;</code>
+       * <code>int64 page = 3;</code>
        * @return The page.
        */
       @java.lang.Override
@@ -4716,23 +4809,23 @@ public final class BodyPositionOuterClass {
         return page_;
       }
       /**
-       * <code>int64 page = 2;</code>
+       * <code>int64 page = 3;</code>
        * @param value The page to set.
        * @return This builder for chaining.
        */
       public Builder setPage(long value) {
 
         page_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>int64 page = 2;</code>
+       * <code>int64 page = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearPage() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         page_ = 0L;
         onChanged();
         return this;
@@ -4740,7 +4833,7 @@ public final class BodyPositionOuterClass {
 
       private long pageSize_ ;
       /**
-       * <code>int64 page_size = 3;</code>
+       * <code>int64 page_size = 4;</code>
        * @return The pageSize.
        */
       @java.lang.Override
@@ -4748,23 +4841,23 @@ public final class BodyPositionOuterClass {
         return pageSize_;
       }
       /**
-       * <code>int64 page_size = 3;</code>
+       * <code>int64 page_size = 4;</code>
        * @param value The pageSize to set.
        * @return This builder for chaining.
        */
       public Builder setPageSize(long value) {
 
         pageSize_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>int64 page_size = 3;</code>
+       * <code>int64 page_size = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearPageSize() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         pageSize_ = 0L;
         onChanged();
         return this;
@@ -7169,27 +7262,27 @@ public final class BodyPositionOuterClass {
       "\006remark\030\005 \001(\t\022\016\n\006status\030\006 \001(\003\022\020\n\010operato" +
       "r\030\007 \001(\t\022\026\n\016operation_time\030\010 \001(\t\"B\n\031BodyP" +
       "ositionStatusRequest\022\025\n\rposition_code\030\001 " +
-      "\001(\t\022\016\n\006status\030\002 \001(\003\"E\n\013ListRequest\022\025\n\rpo" +
-      "sition_name\030\001 \001(\t\022\014\n\004page\030\002 \001(\003\022\021\n\tpage_" +
-      "size\030\003 \001(\003\"P\n\014ListResponse\022\r\n\005total\030\001 \001(" +
-      "\003\0221\n\005items\030\002 \003(\0132\".apollo.body_position." +
-      "BodyPosition\"\204\001\n\021BodyPositionCheck\022\n\n\002id" +
-      "\030\001 \001(\003\022\025\n\rposition_code\030\002 \001(\t\022\022\n\ncheck_c" +
-      "ode\030\003 \001(\t\022\016\n\006remark\030\004 \001(\t\022\020\n\010operator\030\005 " +
-      "\001(\t\022\026\n\016operation_time\030\006 \001(\t2\204\003\n\023BodyPosi" +
-      "tionService\022h\n\004List\022!.apollo.body_positi" +
-      "on.ListRequest\032\".apollo.body_position.Li" +
-      "stResponse\"\031\202\323\344\223\002\023\022\021/v1/body_position\022{\n" +
-      "\004Save\022).apollo.body_position.BodyPositio" +
-      "nRequest\032*.apollo.body_position.BodyPosi" +
-      "tionResponse\"\034\202\323\344\223\002\026\"\021/v1/body_position:" +
-      "\001*\022\205\001\n\014ChangeStatus\022/.apollo.body_positi" +
-      "on.BodyPositionStatusRequest\032\026.google.pr" +
-      "otobuf.Empty\",\202\323\344\223\002&\032!/v1/body_position/" +
-      "{position_code}:\001*Bf\n\024apollo.body_positi" +
-      "onB\026BodyPositionOuterClassZ6gitlab.yzygs" +
-      ".com/physician/idl/go/apollo/body_positi" +
-      "onb\006proto3"
+      "\001(\t\022\016\n\006status\030\002 \001(\003\"U\n\013ListRequest\022\025\n\rpo" +
+      "sition_name\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\022\014\n\004pag" +
+      "e\030\003 \001(\003\022\021\n\tpage_size\030\004 \001(\003\"P\n\014ListRespon" +
+      "se\022\r\n\005total\030\001 \001(\003\0221\n\005items\030\002 \003(\0132\".apoll" +
+      "o.body_position.BodyPosition\"\204\001\n\021BodyPos" +
+      "itionCheck\022\n\n\002id\030\001 \001(\003\022\025\n\rposition_code\030" +
+      "\002 \001(\t\022\022\n\ncheck_code\030\003 \001(\t\022\016\n\006remark\030\004 \001(" +
+      "\t\022\020\n\010operator\030\005 \001(\t\022\026\n\016operation_time\030\006 " +
+      "\001(\t2\204\003\n\023BodyPositionService\022h\n\004List\022!.ap" +
+      "ollo.body_position.ListRequest\032\".apollo." +
+      "body_position.ListResponse\"\031\202\323\344\223\002\023\022\021/v1/" +
+      "body_position\022{\n\004Save\022).apollo.body_posi" +
+      "tion.BodyPositionRequest\032*.apollo.body_p" +
+      "osition.BodyPositionResponse\"\034\202\323\344\223\002\026\"\021/v" +
+      "1/body_position:\001*\022\205\001\n\014ChangeStatus\022/.ap" +
+      "ollo.body_position.BodyPositionStatusReq" +
+      "uest\032\026.google.protobuf.Empty\",\202\323\344\223\002&\032!/v" +
+      "1/body_position/{position_code}:\001*Bf\n\024ap" +
+      "ollo.body_positionB\026BodyPositionOuterCla" +
+      "ssZ6gitlab.yzygs.com/physician/idl/go/ap" +
+      "ollo/body_positionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -7226,7 +7319,7 @@ public final class BodyPositionOuterClass {
     internal_static_apollo_body_position_ListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_body_position_ListRequest_descriptor,
-        new java.lang.String[] { "PositionName", "Page", "PageSize", });
+        new java.lang.String[] { "PositionName", "Status", "Page", "PageSize", });
     internal_static_apollo_body_position_ListResponse_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_body_position_ListResponse_fieldAccessorTable = new
