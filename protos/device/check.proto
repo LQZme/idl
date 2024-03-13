@@ -381,5 +381,9 @@ message CheckIdStatusResponse{
     bool flag = 1;
 }
 
-
+message CheckIdRequest{
+    // @gotags: binding:"required"
+    //检查id
+    string checkId = 1;
+}
 

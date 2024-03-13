@@ -24,7 +24,7 @@ import "device/check.proto";
 service Openapi{
   //认证
   rpc Auth(AuthRequest) returns (AuthResponse);
-  //患者
+
   //创建患者主索引
   rpc PatientCreate(data.medical.CreateTMedicalRecordUserInfoRequest)returns(data.medical.CreateTMedicalRecordUserInfoResponse){
     option (google.api.http) = {
@@ -32,23 +32,29 @@ service Openapi{
       body: "*"
     };
   };
+
+  //修改患者信息
   rpc PatientUpdate(data.medical.UpdateTMedicalRecordUserInfoRequest)returns(data.medical.UpdateTMedicalRecordUserInfoResponse){
     option (google.api.http) = {
       put: "/openapi/v1/patient/{patientId}"
       body: "*"
     };
   };
+
+  //获取患者详情
   rpc PatientGet(data.medical.GetTMedicalRecordUserInfoRequest)returns(data.medical.TMedicalRecordUserInfo){
     option (google.api.http) = {
       get: "/openapi/v1/patient/{patientId}"
     };
   };
+
+  //获取患者列表
   rpc PatientList(data.medical.QueryTMedicalRecordUserInfoRequest)returns(data.medical.ListMedicalRecordUserInfoResponse){
     option (google.api.http) = {
       get: "/openapi/v1/patient"
     };
   };
-  //患者病历
+
   //创建患者病历
   rpc PatientMedicalRecordCreate(data.medical.CreateTMedicalRecordOutpatientRequest)returns(data.medical.CreateTMedicalRecordOutpatientResponse){
     option (google.api.http) = {
@@ -112,7 +118,13 @@ service Openapi{
       get: "/openapi/v1/check/cancel"
     };
   };
-  //根据检查号检查详情 todo
+
+  //根据检查号检查详情
+  rpc CheckInfo(device.CheckIdRequest) returns(device.CheckRecordVo) {
+    option (google.api.http) = {
+      get: "/openapi/v1/check/info"
+    };
+  }
 
   //根据患者号和机构号获取患者做过的检查，支持检查类型、事件等条件筛选
   rpc CheckList(device.ClinicCheckQueryDtoRequest) returns (device.CheckInfoListVoPageResponse) {
