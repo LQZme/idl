@@ -10771,10 +10771,10 @@ public final class FastMedicalRecordOuterClass {
       ".fast_medical_record.FastCreateExternalT" +
       "reatmentMedicalRequest\032\026.google.protobuf" +
       ".Empty\".\202\323\344\223\002(\"#/v1/fast_external_treatm" +
-      "ent_medical:\001*Bw\n\032apollo.fast_medical_re" +
-      "cordB\033FastMedicalRecordOuterClassZ<gitla" +
-      "b.yzygs.com/physician/idl/go/apollo/fast" +
-      "_medical_recordb\006proto3"
+      "ent_medical:\001*Bu\n\032apollo.fast_medical_re" +
+      "cordB\033FastMedicalRecordOuterClassZ:gitla" +
+      "b.yzygs.com/physician/idl/go/zeus/fast_m" +
+      "edical_recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
