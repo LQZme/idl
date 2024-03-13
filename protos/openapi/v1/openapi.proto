@@ -23,7 +23,12 @@ import "device/check.proto";
 
 service Openapi{
   //认证
-  rpc Auth(AuthRequest) returns (AuthResponse);
+  rpc Auth(AuthRequest) returns (AuthResponse){
+    option (google.api.http) = {
+      post: "/openapi/v1/auth"
+      body: "*"
+    };
+  };
 
   //创建患者主索引
   rpc PatientCreate(data.medical.CreateTMedicalRecordUserInfoRequest)returns(data.medical.CreateTMedicalRecordUserInfoResponse){
