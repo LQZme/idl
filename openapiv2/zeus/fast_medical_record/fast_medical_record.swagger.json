@@ -1,7 +1,7 @@
 {
   "swagger": "2.0",
   "info": {
-    "title": "apollo/fast_medical_record/fast_medical_record.proto",
+    "title": "zeus/fast_medical_record/fast_medical_record.proto",
     "version": "version not set"
   },
   "tags": [

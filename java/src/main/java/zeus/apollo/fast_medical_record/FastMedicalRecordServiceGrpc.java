@@ -6,7 +6,7 @@ import static io.grpc.MethodDescriptor.generateFullMethodName;
  */
 @javax.annotation.Generated(
     value = "by gRPC proto compiler (version 1.50.1)",
-    comments = "Source: apollo/fast_medical_record/fast_medical_record.proto")
+    comments = "Source: zeus/fast_medical_record/fast_medical_record.proto")
 @io.grpc.stub.annotations.GrpcGenerated
 public final class FastMedicalRecordServiceGrpc {
 
