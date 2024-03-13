@@ -103,6 +103,12 @@ func (m *FastCreateCheckMedicalRequest) validate(all bool) error {
 
 	// no validation rules for MedicalRecordId
 
+	// no validation rules for OutpatientId
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismName
+
 	if len(errors) > 0 {
 		return FastCreateCheckMedicalRequestMultiError(errors)
 	}
@@ -255,6 +261,12 @@ func (m *FastCreateExternalTreatmentMedicalRequest) validate(all bool) error {
 	// no validation rules for MedicalRecordId
 
 	// no validation rules for Id
+
+	// no validation rules for OutpatientId
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismName
 
 	if len(errors) > 0 {
 		return FastCreateExternalTreatmentMedicalRequestMultiError(errors)
