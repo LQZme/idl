@@ -150,7 +150,7 @@ type FastCreateExternalTreatmentMedicalRequest struct {
 	Gender          int64                                              `protobuf:"varint,2,opt,name=gender,proto3" json:"gender,omitempty"`                                            // 性别, 1男 2女
 	Birthday        string                                             `protobuf:"bytes,3,opt,name=birthday,proto3" json:"birthday,omitempty"`                                         // 生日
 	Phone           string                                             `protobuf:"bytes,4,opt,name=phone,proto3" json:"phone,omitempty"`                                               // 手机号
-	PatientId       int64                                              `protobuf:"varint,5,opt,name=patient_id,json=patientId,proto3" json:"patient_id,omitempty"`                     // 患者id
+	PatientId       string                                             `protobuf:"bytes,5,opt,name=patient_id,json=patientId,proto3" json:"patient_id,omitempty"`                      // 患者id
 	Items           []*FastCreateExternalTreatmentMedicalRequest_Items `protobuf:"bytes,6,rep,name=items,proto3" json:"items,omitempty"`                                               // 外治项目
 	MedicalRecordId int64                                              `protobuf:"varint,7,opt,name=medical_record_id,json=medicalRecordId,proto3" json:"medical_record_id,omitempty"` // 病历id
 	Id              int64                                              `protobuf:"varint,8,opt,name=id,proto3" json:"id,omitempty"`
@@ -219,11 +219,11 @@ func (x *FastCreateExternalTreatmentMedicalRequest) GetPhone() string {
 	return ""
 }
 
-func (x *FastCreateExternalTreatmentMedicalRequest) GetPatientId() int64 {
+func (x *FastCreateExternalTreatmentMedicalRequest) GetPatientId() string {
 	if x != nil {
 		return x.PatientId
 	}
-	return 0
+	return ""
 }
 
 func (x *FastCreateExternalTreatmentMedicalRequest) GetItems() []*FastCreateExternalTreatmentMedicalRequest_Items {
@@ -682,7 +682,7 @@ var file_zeus_fast_medical_record_fast_medical_record_proto_rawDesc = []byte{
 	0x64, 0x61, 0x79, 0x18, 0x03, 0x20, 0x01, 0x28, 0x09, 0x52, 0x08, 0x62, 0x69, 0x72, 0x74, 0x68,
 	0x64, 0x61, 0x79, 0x12, 0x14, 0x0a, 0x05, 0x70, 0x68, 0x6f, 0x6e, 0x65, 0x18, 0x04, 0x20, 0x01,
 	0x28, 0x09, 0x52, 0x05, 0x70, 0x68, 0x6f, 0x6e, 0x65, 0x12, 0x1d, 0x0a, 0x0a, 0x70, 0x61, 0x74,
-	0x69, 0x65, 0x6e, 0x74, 0x5f, 0x69, 0x64, 0x18, 0x05, 0x20, 0x01, 0x28, 0x03, 0x52, 0x09, 0x70,
+	0x69, 0x65, 0x6e, 0x74, 0x5f, 0x69, 0x64, 0x18, 0x05, 0x20, 0x01, 0x28, 0x09, 0x52, 0x09, 0x70,
 	0x61, 0x74, 0x69, 0x65, 0x6e, 0x74, 0x49, 0x64, 0x12, 0x61, 0x0a, 0x05, 0x69, 0x74, 0x65, 0x6d,
 	0x73, 0x18, 0x06, 0x20, 0x03, 0x28, 0x0b, 0x32, 0x4b, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f,
 	0x2e, 0x66, 0x61, 0x73, 0x74, 0x5f, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x5f, 0x72, 0x65,
