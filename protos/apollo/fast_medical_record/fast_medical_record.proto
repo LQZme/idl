@@ -32,7 +32,7 @@ message FastCreateCheckMedicalRequest {
   int64  gender = 2; // 性别, 1男 2女
   string birthday = 3; // 生日
   string phone = 4; // 手机号
-  int64  patient_id = 5; // 患者id
+  string  patient_id = 5; // 患者id
   message Items {
     string department = 1; // 机构名称
     string department_code = 2; // 机构code
@@ -46,6 +46,9 @@ message FastCreateCheckMedicalRequest {
   }
   repeated Items items = 6;  // 检查项目
   int64 medical_record_id = 7; // 病历id
+  string outpatient_id = 8; //门诊号
+  string mechanism_code = 9; // 机构code
+  string mechanism_name = 10; //机构名称
 }
 
 message FastCreateExternalTreatmentMedicalRequest {
@@ -81,5 +84,8 @@ message FastCreateExternalTreatmentMedicalRequest {
   }
   repeated Items items = 6; // 外治项目
   int64 medical_record_id = 7; // 病历id
-  int64 id = 8; 
+  int64 id = 8;
+  string outpatient_id = 9; //门诊号
+  string mechanism_code = 10; // 机构code
+  string mechanism_name = 11; //机构名称
 }
