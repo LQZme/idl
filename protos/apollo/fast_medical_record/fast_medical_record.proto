@@ -9,20 +9,77 @@ import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 
 service FastMedicalRecordService {
-  // 新建病历
-  rpc FastCreateExternalTreatmentMedical(CreateMedicalRecordRequest) returns (apollo.medical_record.MedicalRecord) {
+  // 快速新开检查病历
+  rpc FastCreateCheckMedical(FastCreateCheckMedicalRequest) returns (google.protobuf.Empty) {
     option (google.api.http) = {
-      post: "/v1/medical_record"
+      post: "/v1/fast_check_medical"
       body: "*"
     };
   };
 
-  // 新建病历
-  rpc CreateMedicalRecord(CreateMedicalRecordRequest) returns (apollo.medical_record.MedicalRecord) {
+  // 快速新开外治病历
+  rpc FastCreateExternalTreatmentMedical(FastCreateExternalTreatmentMedicalRequest) returns (google.protobuf.Empty) {
     option (google.api.http) = {
-      post: "/v1/medical_record"
+      post: "/v1/fast_external_treatment_medical"
       body: "*"
     };
   };
 
+}
+
+message FastCreateCheckMedicalRequest {
+  string name = 1;  // 姓名
+  int64  gender = 2; // 性别, 1男 2女
+  string birthday = 3; // 生日
+  string phone = 4; // 手机号
+  int64  patient_id = 5; // 患者id
+  message Items {
+    string department = 1; // 机构名称
+    string department_code = 2; // 机构code
+    string disease_condition_summary = 3; // 病情摘要
+    string examination_code = 4; // 检查code
+    string examination_name = 5; // 检查名称
+    string part = 6; // 部位
+    string purpose = 7; // 检查目的
+    int64 total = 8; // 数量
+    string unit = 9; // 单位
+  }
+  repeated Items items = 6;  // 检查项目
+  int64 medical_record_id = 7; // 病历id
+}
+
+message FastCreateExternalTreatmentMedicalRequest {
+  string name = 1;  // 姓名
+  int64  gender = 2; // 性别, 1男 2女
+  string birthday = 3; // 生日
+  string phone = 4; // 手机号
+  int64  patient_id = 5; // 患者id
+
+
+  message External_treatment_project {
+    string name = 1;  // 项目名称
+    string type = 2; // 项目类型
+    string project_id = 3; // 项目id
+    string plan_info = 4; // 计划信息
+    string frequency = 5; // 频率
+    int64 days = 6; // 天数
+    int64 total = 7; // 总数
+  }
+
+  message Materials {
+    string code = 1; // 物品编码
+    string type = 2; // 物品类型
+    string unit = 3; // 单位
+    string name = 4; // 物品名称
+    int64 dosage = 5; // 用量
+    int64 total = 6; // 总数
+  }
+
+  message Items {
+    External_treatment_project external_treatment_project = 1; // 外治项目
+    repeated Materials materials = 2; // 物品
+  }
+  repeated Items items = 6; // 外治项目
+  int64 medical_record_id = 7; // 病历id
+  int64 id = 8; 
 }
