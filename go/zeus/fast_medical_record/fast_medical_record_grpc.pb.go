@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.2.0
 // - protoc             v4.23.4
-// source: apollo/fast_medical_record/fast_medical_record.proto
+// source: zeus/fast_medical_record/fast_medical_record.proto
 
 package fast_medical_record
 
@@ -143,5 +143,5 @@ var FastMedicalRecordService_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "apollo/fast_medical_record/fast_medical_record.proto",
+	Metadata: "zeus/fast_medical_record/fast_medical_record.proto",
 }
