@@ -280,7 +280,16 @@
         "medical_record_id": {
           "type": "string",
           "format": "int64",
-          "title": "病历id"
+          "title": "病历ids"
+        },
+        "medical_advice": {
+          "type": "string",
+          "title": "医嘱事项"
+        },
+        "price": {
+          "type": "string",
+          "format": "int64",
+          "title": "总价(分)"
         },
         "id": {
           "type": "string",
