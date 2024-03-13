@@ -12613,9 +12613,13 @@
 					"title": "机构名称",
 					"type": "string"
 				},
+				"medical_advice": {
+					"title": "医嘱事项",
+					"type": "string"
+				},
 				"medical_record_id": {
 					"format": "int64",
-					"title": "病历id",
+					"title": "病历ids",
 					"type": "string"
 				},
 				"name": {
@@ -12632,6 +12636,11 @@
 				},
 				"phone": {
 					"title": "手机号",
+					"type": "string"
+				},
+				"price": {
+					"format": "int64",
+					"title": "总价(分)",
 					"type": "string"
 				}
 			},
