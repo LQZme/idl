@@ -875,6 +875,39 @@
 				]
 			}
 		},
+		"/openapi/v1/auth": {
+			"post": {
+				"operationId": "Openapi_Auth",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/v1AuthRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/v1AuthResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "认证",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/check": {
 			"post": {
 				"operationId": "Openapi_CreatePatientCheck",
@@ -28798,6 +28831,20 @@
 				}
 			},
 			"title": "舌象脉象字典表",
+			"type": "object"
+		},
+		"v1AuthRequest": {
+			"properties": {
+				"ak": {
+					"title": "ID服务颁发的ak",
+					"type": "string"
+				},
+				"sk": {
+					"title": "ID服务颁发的sk",
+					"type": "string"
+				}
+			},
+			"title": "认证请求",
 			"type": "object"
 		},
 		"v1AuthResponse": {

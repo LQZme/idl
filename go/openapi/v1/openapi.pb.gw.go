@@ -1104,7 +1104,7 @@ func RegisterOpenapiHandlerServer(ctx context.Context, mux *runtime.ServeMux, se
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/openapi.v1.Openapi/Auth", runtime.WithHTTPPathPattern("/openapi.v1.Openapi/Auth"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/openapi.v1.Openapi/Auth", runtime.WithHTTPPathPattern("/openapi/v1/auth"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -1768,7 +1768,7 @@ func RegisterOpenapiHandlerClient(ctx context.Context, mux *runtime.ServeMux, cl
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/openapi.v1.Openapi/Auth", runtime.WithHTTPPathPattern("/openapi.v1.Openapi/Auth"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/openapi.v1.Openapi/Auth", runtime.WithHTTPPathPattern("/openapi/v1/auth"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -2316,7 +2316,7 @@ func RegisterOpenapiHandlerClient(ctx context.Context, mux *runtime.ServeMux, cl
 }
 
 var (
-	pattern_Openapi_Auth_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"openapi.v1.Openapi", "Auth"}, ""))
+	pattern_Openapi_Auth_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"openapi", "v1", "auth"}, ""))
 
 	pattern_Openapi_PatientCreate_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"openapi", "v1", "patient"}, ""))
 

@@ -53,6 +53,39 @@
         ]
       }
     },
+    "/openapi/v1/auth": {
+      "post": {
+        "summary": "认证",
+        "operationId": "Openapi_Auth",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/v1AuthResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/v1AuthRequest"
+            }
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/check": {
       "post": {
         "summary": "开立检查",
@@ -4362,6 +4395,20 @@
           }
         }
       }
+    },
+    "v1AuthRequest": {
+      "type": "object",
+      "properties": {
+        "ak": {
+          "type": "string",
+          "title": "ID服务颁发的ak"
+        },
+        "sk": {
+          "type": "string",
+          "title": "ID服务颁发的sk"
+        }
+      },
+      "title": "认证请求"
     },
     "v1AuthResponse": {
       "type": "object",
