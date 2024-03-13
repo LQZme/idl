@@ -3045,6 +3045,74 @@
 				]
 			}
 		},
+		"/v1/fast_check_medical": {
+			"post": {
+				"operationId": "FastMedicalRecordService_FastCreateCheckMedical",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/fast_medical_recordFastCreateCheckMedicalRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "快速新开检查病历",
+				"tags": [
+					"FastMedicalRecordService"
+				]
+			}
+		},
+		"/v1/fast_external_treatment_medical": {
+			"post": {
+				"operationId": "FastMedicalRecordService_FastCreateExternalTreatmentMedical",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/fast_medical_recordFastCreateExternalTreatmentMedicalRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "快速新开外治病历",
+				"tags": [
+					"FastMedicalRecordService"
+				]
+			}
+		},
 		"/v1/frequency": {
 			"get": {
 				"operationId": "FrequencyService_List",
@@ -9045,6 +9113,72 @@
 		}
 	},
 	"definitions": {
+		"FastCreateExternalTreatmentMedicalRequestExternal_treatment_project": {
+			"properties": {
+				"days": {
+					"format": "int64",
+					"title": "天数",
+					"type": "string"
+				},
+				"frequency": {
+					"title": "频率",
+					"type": "string"
+				},
+				"name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"plan_info": {
+					"title": "计划信息",
+					"type": "string"
+				},
+				"project_id": {
+					"title": "项目id",
+					"type": "string"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				},
+				"type": {
+					"title": "项目类型",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"FastCreateExternalTreatmentMedicalRequestMaterials": {
+			"properties": {
+				"code": {
+					"title": "物品编码",
+					"type": "string"
+				},
+				"dosage": {
+					"format": "int64",
+					"title": "用量",
+					"type": "string"
+				},
+				"name": {
+					"title": "物品名称",
+					"type": "string"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				},
+				"type": {
+					"title": "物品类型",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"SystemDictResponseNested": {
 			"properties": {
 				"dict_items": {
@@ -12351,6 +12485,149 @@
 			"properties": {
 				"url": {
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"fast_medical_recordFastCreateCheckMedicalRequest": {
+			"properties": {
+				"birthday": {
+					"title": "生日",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别, 1男 2女",
+					"type": "string"
+				},
+				"items": {
+					"items": {
+						"$ref": "#/definitions/fast_medical_recordFastCreateCheckMedicalRequestItems",
+						"type": "object"
+					},
+					"title": "检查项目",
+					"type": "array"
+				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"patient_id": {
+					"format": "int64",
+					"title": "患者id",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"fast_medical_recordFastCreateCheckMedicalRequestItems": {
+			"properties": {
+				"department": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"department_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"disease_condition_summary": {
+					"title": "病情摘要",
+					"type": "string"
+				},
+				"examination_code": {
+					"title": "检查code",
+					"type": "string"
+				},
+				"examination_name": {
+					"title": "检查名称",
+					"type": "string"
+				},
+				"part": {
+					"title": "部位",
+					"type": "string"
+				},
+				"purpose": {
+					"title": "检查目的",
+					"type": "string"
+				},
+				"total": {
+					"format": "int64",
+					"title": "数量",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"fast_medical_recordFastCreateExternalTreatmentMedicalRequest": {
+			"properties": {
+				"birthday": {
+					"title": "生日",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别, 1男 2女",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"items": {
+					"items": {
+						"$ref": "#/definitions/fast_medical_recordFastCreateExternalTreatmentMedicalRequestItems",
+						"type": "object"
+					},
+					"title": "外治项目",
+					"type": "array"
+				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"patient_id": {
+					"format": "int64",
+					"title": "患者id",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"fast_medical_recordFastCreateExternalTreatmentMedicalRequestItems": {
+			"properties": {
+				"external_treatment_project": {
+					"$ref": "#/definitions/FastCreateExternalTreatmentMedicalRequestExternal_treatment_project",
+					"title": "外治项目"
+				},
+				"materials": {
+					"items": {
+						"$ref": "#/definitions/FastCreateExternalTreatmentMedicalRequestMaterials",
+						"type": "object"
+					},
+					"title": "物品",
+					"type": "array"
 				}
 			},
 			"type": "object"
