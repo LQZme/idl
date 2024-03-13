@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+package apollo.fast_medical_record;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/fast_medical_record";
+option java_package = "apollo.fast_medical_record";
+option java_outer_classname = "FastMedicalRecordOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service FastMedicalRecordService {
+  // 新建病历
+  rpc FastCreateExternalTreatmentMedical(CreateMedicalRecordRequest) returns (apollo.medical_record.MedicalRecord) {
+    option (google.api.http) = {
+      post: "/v1/medical_record"
+      body: "*"
+    };
+  };
+
+  // 新建病历
+  rpc CreateMedicalRecord(CreateMedicalRecordRequest) returns (apollo.medical_record.MedicalRecord) {
+    option (google.api.http) = {
+      post: "/v1/medical_record"
+      body: "*"
+    };
+  };
+
+}
