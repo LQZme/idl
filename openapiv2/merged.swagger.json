@@ -25052,6 +25052,19 @@
 			},
 			"type": "object"
 		},
+		"perseusBursa": {
+			"properties": {
+				"id": {
+					"title": "滑囊部位",
+					"type": "string"
+				},
+				"yType": {
+					"title": "阴阳属性",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"perseusMechanismMenuListResponse": {
 			"properties": {
 				"menuList": {
@@ -25304,6 +25317,14 @@
 					"title": "骨标志位",
 					"type": "array"
 				},
+				"bursa": {
+					"items": {
+						"$ref": "#/definitions/perseusBursa",
+						"type": "object"
+					},
+					"title": "滑囊",
+					"type": "array"
+				},
 				"muscle": {
 					"items": {
 						"$ref": "#/definitions/perseusMuscle",
@@ -25327,10 +25348,6 @@
 			"properties": {
 				"code": {
 					"title": "算法返回的推荐结果code,以 , 分隔",
-					"type": "string"
-				},
-				"name": {
-					"title": "算法返回的推荐结果名称,以 , 分隔",
 					"type": "string"
 				}
 			},
@@ -25447,6 +25464,14 @@
 						"type": "object"
 					},
 					"title": "骨标志位",
+					"type": "array"
+				},
+				"bursa": {
+					"items": {
+						"$ref": "#/definitions/perseusBursa",
+						"type": "object"
+					},
+					"title": "滑囊",
 					"type": "array"
 				},
 				"checkType": {
