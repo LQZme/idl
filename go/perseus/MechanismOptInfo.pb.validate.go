@@ -1258,13 +1258,39 @@ func (m *MechanismMenuOptModifyBody) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Id
+	for idx, item := range m.GetModifyList() {
+		_, _ = idx, item
 
-	// no validation rules for ConfigValue
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, MechanismMenuOptModifyBodyValidationError{
+						field:  fmt.Sprintf("ModifyList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, MechanismMenuOptModifyBodyValidationError{
+						field:  fmt.Sprintf("ModifyList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return MechanismMenuOptModifyBodyValidationError{
+					field:  fmt.Sprintf("ModifyList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
 
-	// no validation rules for UserId
-
-	// no validation rules for UserName
+	}
 
 	if len(errors) > 0 {
 		return MechanismMenuOptModifyBodyMultiError(errors)
@@ -1345,6 +1371,116 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = MechanismMenuOptModifyBodyValidationError{}
+
+// Validate checks the field values on MechanismMenuOptModifyList with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *MechanismMenuOptModifyList) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MechanismMenuOptModifyList with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// MechanismMenuOptModifyListMultiError, or nil if none found.
+func (m *MechanismMenuOptModifyList) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MechanismMenuOptModifyList) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for ConfigValue
+
+	// no validation rules for UserId
+
+	// no validation rules for UserName
+
+	if len(errors) > 0 {
+		return MechanismMenuOptModifyListMultiError(errors)
+	}
+
+	return nil
+}
+
+// MechanismMenuOptModifyListMultiError is an error wrapping multiple
+// validation errors returned by MechanismMenuOptModifyList.ValidateAll() if
+// the designated constraints aren't met.
+type MechanismMenuOptModifyListMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MechanismMenuOptModifyListMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MechanismMenuOptModifyListMultiError) AllErrors() []error { return m }
+
+// MechanismMenuOptModifyListValidationError is the validation error returned
+// by MechanismMenuOptModifyList.Validate if the designated constraints aren't met.
+type MechanismMenuOptModifyListValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MechanismMenuOptModifyListValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MechanismMenuOptModifyListValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MechanismMenuOptModifyListValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MechanismMenuOptModifyListValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MechanismMenuOptModifyListValidationError) ErrorName() string {
+	return "MechanismMenuOptModifyListValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e MechanismMenuOptModifyListValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMechanismMenuOptModifyList.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MechanismMenuOptModifyListValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MechanismMenuOptModifyListValidationError{}
 
 // Validate checks the field values on MenuOptListQuery with the rules defined
 // in the proto definition for this message. If any rules are violated, the
