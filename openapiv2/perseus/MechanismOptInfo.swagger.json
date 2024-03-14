@@ -430,6 +430,19 @@
     "perseusmechanismMenuOptModifyBody": {
       "type": "object",
       "properties": {
+        "modifyList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusmechanismMenuOptModifyList"
+          },
+          "title": "批量保存集合"
+        }
+      }
+    },
+    "perseusmechanismMenuOptModifyList": {
+      "type": "object",
+      "properties": {
         "id": {
           "type": "integer",
           "format": "int32",

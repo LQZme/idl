@@ -25589,6 +25589,19 @@
 		},
 		"perseusmechanismMenuOptModifyBody": {
 			"properties": {
+				"modifyList": {
+					"items": {
+						"$ref": "#/definitions/perseusmechanismMenuOptModifyList",
+						"type": "object"
+					},
+					"title": "批量保存集合",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusmechanismMenuOptModifyList": {
+			"properties": {
 				"configValue": {
 					"title": "配置内容",
 					"type": "string"
