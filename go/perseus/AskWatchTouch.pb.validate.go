@@ -1890,123 +1890,22 @@ var _ interface {
 	ErrorName() string
 } = SaveTouchAnswerRequestValidationError{}
 
-// Validate checks the field values on Bone with the rules defined in the proto
-// definition for this message. If any rules are violated, the first error
-// encountered is returned, or nil if there are no violations.
-func (m *Bone) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on Bone with the rules defined in the
-// proto definition for this message. If any rules are violated, the result is
-// a list of violation errors wrapped in BoneMultiError, or nil if none found.
-func (m *Bone) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *Bone) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Id
-
-	// no validation rules for YType
-
-	if len(errors) > 0 {
-		return BoneMultiError(errors)
-	}
-
-	return nil
-}
-
-// BoneMultiError is an error wrapping multiple validation errors returned by
-// Bone.ValidateAll() if the designated constraints aren't met.
-type BoneMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m BoneMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m BoneMultiError) AllErrors() []error { return m }
-
-// BoneValidationError is the validation error returned by Bone.Validate if the
-// designated constraints aren't met.
-type BoneValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e BoneValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e BoneValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e BoneValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e BoneValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e BoneValidationError) ErrorName() string { return "BoneValidationError" }
-
-// Error satisfies the builtin error interface
-func (e BoneValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sBone.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = BoneValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = BoneValidationError{}
-
-// Validate checks the field values on Muscle with the rules defined in the
+// Validate checks the field values on ItemData with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
-func (m *Muscle) Validate() error {
+func (m *ItemData) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on Muscle with the rules defined in the
-// proto definition for this message. If any rules are violated, the result is
-// a list of violation errors wrapped in MuscleMultiError, or nil if none found.
-func (m *Muscle) ValidateAll() error {
+// ValidateAll checks the field values on ItemData with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in ItemDataMultiError, or nil
+// if none found.
+func (m *ItemData) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *Muscle) validate(all bool) error {
+func (m *ItemData) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -2018,18 +1917,18 @@ func (m *Muscle) validate(all bool) error {
 	// no validation rules for YType
 
 	if len(errors) > 0 {
-		return MuscleMultiError(errors)
+		return ItemDataMultiError(errors)
 	}
 
 	return nil
 }
 
-// MuscleMultiError is an error wrapping multiple validation errors returned by
-// Muscle.ValidateAll() if the designated constraints aren't met.
-type MuscleMultiError []error
+// ItemDataMultiError is an error wrapping multiple validation errors returned
+// by ItemData.ValidateAll() if the designated constraints aren't met.
+type ItemDataMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m MuscleMultiError) Error() string {
+func (m ItemDataMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -2038,11 +1937,11 @@ func (m MuscleMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m MuscleMultiError) AllErrors() []error { return m }
+func (m ItemDataMultiError) AllErrors() []error { return m }
 
-// MuscleValidationError is the validation error returned by Muscle.Validate if
-// the designated constraints aren't met.
-type MuscleValidationError struct {
+// ItemDataValidationError is the validation error returned by
+// ItemData.Validate if the designated constraints aren't met.
+type ItemDataValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -2050,22 +1949,22 @@ type MuscleValidationError struct {
 }
 
 // Field function returns field value.
-func (e MuscleValidationError) Field() string { return e.field }
+func (e ItemDataValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e MuscleValidationError) Reason() string { return e.reason }
+func (e ItemDataValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e MuscleValidationError) Cause() error { return e.cause }
+func (e ItemDataValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e MuscleValidationError) Key() bool { return e.key }
+func (e ItemDataValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e MuscleValidationError) ErrorName() string { return "MuscleValidationError" }
+func (e ItemDataValidationError) ErrorName() string { return "ItemDataValidationError" }
 
 // Error satisfies the builtin error interface
-func (e MuscleValidationError) Error() string {
+func (e ItemDataValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -2077,14 +1976,14 @@ func (e MuscleValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sMuscle.%s: %s%s",
+		"invalid %sItemData.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = MuscleValidationError{}
+var _ error = ItemDataValidationError{}
 
 var _ interface {
 	Field() string
@@ -2092,211 +1991,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = MuscleValidationError{}
-
-// Validate checks the field values on Tendon with the rules defined in the
-// proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *Tendon) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on Tendon with the rules defined in the
-// proto definition for this message. If any rules are violated, the result is
-// a list of violation errors wrapped in TendonMultiError, or nil if none found.
-func (m *Tendon) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *Tendon) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Id
-
-	// no validation rules for YType
-
-	if len(errors) > 0 {
-		return TendonMultiError(errors)
-	}
-
-	return nil
-}
-
-// TendonMultiError is an error wrapping multiple validation errors returned by
-// Tendon.ValidateAll() if the designated constraints aren't met.
-type TendonMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m TendonMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m TendonMultiError) AllErrors() []error { return m }
-
-// TendonValidationError is the validation error returned by Tendon.Validate if
-// the designated constraints aren't met.
-type TendonValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e TendonValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e TendonValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e TendonValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e TendonValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e TendonValidationError) ErrorName() string { return "TendonValidationError" }
-
-// Error satisfies the builtin error interface
-func (e TendonValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sTendon.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = TendonValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = TendonValidationError{}
-
-// Validate checks the field values on Bursa with the rules defined in the
-// proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *Bursa) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on Bursa with the rules defined in the
-// proto definition for this message. If any rules are violated, the result is
-// a list of violation errors wrapped in BursaMultiError, or nil if none found.
-func (m *Bursa) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *Bursa) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Id
-
-	// no validation rules for YType
-
-	if len(errors) > 0 {
-		return BursaMultiError(errors)
-	}
-
-	return nil
-}
-
-// BursaMultiError is an error wrapping multiple validation errors returned by
-// Bursa.ValidateAll() if the designated constraints aren't met.
-type BursaMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m BursaMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m BursaMultiError) AllErrors() []error { return m }
-
-// BursaValidationError is the validation error returned by Bursa.Validate if
-// the designated constraints aren't met.
-type BursaValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e BursaValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e BursaValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e BursaValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e BursaValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e BursaValidationError) ErrorName() string { return "BursaValidationError" }
-
-// Error satisfies the builtin error interface
-func (e BursaValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sBursa.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = BursaValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = BursaValidationError{}
+} = ItemDataValidationError{}
 
 // Validate checks the field values on SaveTouchAnswerResponse with the rules
 // defined in the proto definition for this message. If any rules are
