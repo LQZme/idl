@@ -295,6 +295,19 @@
         }
       }
     },
+    "perseusBursa": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "title": "滑囊部位"
+        },
+        "yType": {
+          "type": "string",
+          "title": "阴阳属性"
+        }
+      }
+    },
     "perseusMuscle": {
       "type": "object",
       "properties": {
@@ -419,16 +432,20 @@
             "$ref": "#/definitions/perseusTendon"
           },
           "title": "肌腱"
+        },
+        "bursa": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusBursa"
+          },
+          "title": "滑囊"
         }
       }
     },
     "perseusQueryTouchAnswerFromAiResponse": {
       "type": "object",
       "properties": {
-        "name": {
-          "type": "string",
-          "title": "算法返回的推荐结果名称,以 , 分隔"
-        },
         "code": {
           "type": "string",
           "title": "算法返回的推荐结果code,以 , 分隔"
@@ -564,6 +581,14 @@
             "$ref": "#/definitions/perseusTendon"
           },
           "title": "肌腱"
+        },
+        "bursa": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusBursa"
+          },
+          "title": "滑囊"
         },
         "medicalRecordId": {
           "type": "integer",

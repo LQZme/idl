@@ -11636,30 +11636,10 @@ public final class AskWatchTouch {
 
     /**
      * <pre>
-     * 算法返回的推荐结果名称,以 , 分隔
-     * </pre>
-     *
-     * <code>string name = 1;</code>
-     * @return The name.
-     */
-    java.lang.String getName();
-    /**
-     * <pre>
-     * 算法返回的推荐结果名称,以 , 分隔
-     * </pre>
-     *
-     * <code>string name = 1;</code>
-     * @return The bytes for name.
-     */
-    com.google.protobuf.ByteString
-        getNameBytes();
-
-    /**
-     * <pre>
      * 算法返回的推荐结果code,以 , 分隔
      * </pre>
      *
-     * <code>string code = 2;</code>
+     * <code>string code = 1;</code>
      * @return The code.
      */
     java.lang.String getCode();
@@ -11668,7 +11648,7 @@ public final class AskWatchTouch {
      * 算法返回的推荐结果code,以 , 分隔
      * </pre>
      *
-     * <code>string code = 2;</code>
+     * <code>string code = 1;</code>
      * @return The bytes for code.
      */
     com.google.protobuf.ByteString
@@ -11687,7 +11667,6 @@ public final class AskWatchTouch {
       super(builder);
     }
     private QueryTouchAnswerFromAiResponse() {
-      name_ = "";
       code_ = "";
     }
 
@@ -11711,54 +11690,7 @@ public final class AskWatchTouch {
               perseus.AskWatchTouch.QueryTouchAnswerFromAiResponse.class, perseus.AskWatchTouch.QueryTouchAnswerFromAiResponse.Builder.class);
     }
 
-    public static final int NAME_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object name_ = "";
-    /**
-     * <pre>
-     * 算法返回的推荐结果名称,以 , 分隔
-     * </pre>
-     *
-     * <code>string name = 1;</code>
-     * @return The name.
-     */
-    @java.lang.Override
-    public java.lang.String getName() {
-      java.lang.Object ref = name_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        name_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 算法返回的推荐结果名称,以 , 分隔
-     * </pre>
-     *
-     * <code>string name = 1;</code>
-     * @return The bytes for name.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getNameBytes() {
-      java.lang.Object ref = name_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        name_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int CODE_FIELD_NUMBER = 2;
+    public static final int CODE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object code_ = "";
     /**
@@ -11766,7 +11698,7 @@ public final class AskWatchTouch {
      * 算法返回的推荐结果code,以 , 分隔
      * </pre>
      *
-     * <code>string code = 2;</code>
+     * <code>string code = 1;</code>
      * @return The code.
      */
     @java.lang.Override
@@ -11787,7 +11719,7 @@ public final class AskWatchTouch {
      * 算法返回的推荐结果code,以 , 分隔
      * </pre>
      *
-     * <code>string code = 2;</code>
+     * <code>string code = 1;</code>
      * @return The bytes for code.
      */
     @java.lang.Override
@@ -11819,11 +11751,8 @@ public final class AskWatchTouch {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, code_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -11834,11 +11763,8 @@ public final class AskWatchTouch {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, code_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -11855,8 +11781,6 @@ public final class AskWatchTouch {
       }
       perseus.AskWatchTouch.QueryTouchAnswerFromAiResponse other = (perseus.AskWatchTouch.QueryTouchAnswerFromAiResponse) obj;
 
-      if (!getName()
-          .equals(other.getName())) return false;
       if (!getCode()
           .equals(other.getCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -11870,8 +11794,6 @@ public final class AskWatchTouch {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + CODE_FIELD_NUMBER;
       hash = (53 * hash) + getCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -12005,7 +11927,6 @@ public final class AskWatchTouch {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        name_ = "";
         code_ = "";
         return this;
       }
@@ -12041,9 +11962,6 @@ public final class AskWatchTouch {
       private void buildPartial0(perseus.AskWatchTouch.QueryTouchAnswerFromAiResponse result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.name_ = name_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.code_ = code_;
         }
       }
@@ -12092,14 +12010,9 @@ public final class AskWatchTouch {
 
       public Builder mergeFrom(perseus.AskWatchTouch.QueryTouchAnswerFromAiResponse other) {
         if (other == perseus.AskWatchTouch.QueryTouchAnswerFromAiResponse.getDefaultInstance()) return this;
-        if (!other.getName().isEmpty()) {
-          name_ = other.name_;
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
         if (!other.getCode().isEmpty()) {
           code_ = other.code_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -12129,15 +12042,10 @@ public final class AskWatchTouch {
                 done = true;
                 break;
               case 10: {
-                name_ = input.readStringRequireUtf8();
+                code_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 18: {
-                code_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -12155,105 +12063,13 @@ public final class AskWatchTouch {
       }
       private int bitField0_;
 
-      private java.lang.Object name_ = "";
-      /**
-       * <pre>
-       * 算法返回的推荐结果名称,以 , 分隔
-       * </pre>
-       *
-       * <code>string name = 1;</code>
-       * @return The name.
-       */
-      public java.lang.String getName() {
-        java.lang.Object ref = name_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          name_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 算法返回的推荐结果名称,以 , 分隔
-       * </pre>
-       *
-       * <code>string name = 1;</code>
-       * @return The bytes for name.
-       */
-      public com.google.protobuf.ByteString
-          getNameBytes() {
-        java.lang.Object ref = name_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          name_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 算法返回的推荐结果名称,以 , 分隔
-       * </pre>
-       *
-       * <code>string name = 1;</code>
-       * @param value The name to set.
-       * @return This builder for chaining.
-       */
-      public Builder setName(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        name_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 算法返回的推荐结果名称,以 , 分隔
-       * </pre>
-       *
-       * <code>string name = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearName() {
-        name_ = getDefaultInstance().getName();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 算法返回的推荐结果名称,以 , 分隔
-       * </pre>
-       *
-       * <code>string name = 1;</code>
-       * @param value The bytes for name to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNameBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        name_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
       private java.lang.Object code_ = "";
       /**
        * <pre>
        * 算法返回的推荐结果code,以 , 分隔
        * </pre>
        *
-       * <code>string code = 2;</code>
+       * <code>string code = 1;</code>
        * @return The code.
        */
       public java.lang.String getCode() {
@@ -12273,7 +12089,7 @@ public final class AskWatchTouch {
        * 算法返回的推荐结果code,以 , 分隔
        * </pre>
        *
-       * <code>string code = 2;</code>
+       * <code>string code = 1;</code>
        * @return The bytes for code.
        */
       public com.google.protobuf.ByteString
@@ -12294,7 +12110,7 @@ public final class AskWatchTouch {
        * 算法返回的推荐结果code,以 , 分隔
        * </pre>
        *
-       * <code>string code = 2;</code>
+       * <code>string code = 1;</code>
        * @param value The code to set.
        * @return This builder for chaining.
        */
@@ -12302,7 +12118,7 @@ public final class AskWatchTouch {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         code_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -12311,12 +12127,12 @@ public final class AskWatchTouch {
        * 算法返回的推荐结果code,以 , 分隔
        * </pre>
        *
-       * <code>string code = 2;</code>
+       * <code>string code = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearCode() {
         code_ = getDefaultInstance().getCode();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
@@ -12325,7 +12141,7 @@ public final class AskWatchTouch {
        * 算法返回的推荐结果code,以 , 分隔
        * </pre>
        *
-       * <code>string code = 2;</code>
+       * <code>string code = 1;</code>
        * @param value The bytes for code to set.
        * @return This builder for chaining.
        */
@@ -12334,7 +12150,7 @@ public final class AskWatchTouch {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         code_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -13033,6 +12849,50 @@ public final class AskWatchTouch {
      */
     perseus.AskWatchTouch.TendonOrBuilder getTendonOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    java.util.List<perseus.AskWatchTouch.Bursa> 
+        getBursaList();
+    /**
+     * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    perseus.AskWatchTouch.Bursa getBursa(int index);
+    /**
+     * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    int getBursaCount();
+    /**
+     * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    java.util.List<? extends perseus.AskWatchTouch.BursaOrBuilder> 
+        getBursaOrBuilderList();
+    /**
+     * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    perseus.AskWatchTouch.BursaOrBuilder getBursaOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code perseus.QueryTouchAnswerFormUserResponse}
@@ -13050,6 +12910,7 @@ public final class AskWatchTouch {
       bone_ = java.util.Collections.emptyList();
       muscle_ = java.util.Collections.emptyList();
       tendon_ = java.util.Collections.emptyList();
+      bursa_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -13255,6 +13116,67 @@ public final class AskWatchTouch {
       return tendon_.get(index);
     }
 
+    public static final int BURSA_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private java.util.List<perseus.AskWatchTouch.Bursa> bursa_;
+    /**
+     * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<perseus.AskWatchTouch.Bursa> getBursaList() {
+      return bursa_;
+    }
+    /**
+     * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends perseus.AskWatchTouch.BursaOrBuilder> 
+        getBursaOrBuilderList() {
+      return bursa_;
+    }
+    /**
+     * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    @java.lang.Override
+    public int getBursaCount() {
+      return bursa_.size();
+    }
+    /**
+     * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    @java.lang.Override
+    public perseus.AskWatchTouch.Bursa getBursa(int index) {
+      return bursa_.get(index);
+    }
+    /**
+     * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    @java.lang.Override
+    public perseus.AskWatchTouch.BursaOrBuilder getBursaOrBuilder(
+        int index) {
+      return bursa_.get(index);
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -13278,6 +13200,9 @@ public final class AskWatchTouch {
       for (int i = 0; i < tendon_.size(); i++) {
         output.writeMessage(3, tendon_.get(i));
       }
+      for (int i = 0; i < bursa_.size(); i++) {
+        output.writeMessage(4, bursa_.get(i));
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -13298,6 +13223,10 @@ public final class AskWatchTouch {
       for (int i = 0; i < tendon_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, tendon_.get(i));
+      }
+      for (int i = 0; i < bursa_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, bursa_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -13320,6 +13249,8 @@ public final class AskWatchTouch {
           .equals(other.getMuscleList())) return false;
       if (!getTendonList()
           .equals(other.getTendonList())) return false;
+      if (!getBursaList()
+          .equals(other.getBursaList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -13342,6 +13273,10 @@ public final class AskWatchTouch {
       if (getTendonCount() > 0) {
         hash = (37 * hash) + TENDON_FIELD_NUMBER;
         hash = (53 * hash) + getTendonList().hashCode();
+      }
+      if (getBursaCount() > 0) {
+        hash = (37 * hash) + BURSA_FIELD_NUMBER;
+        hash = (53 * hash) + getBursaList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -13495,6 +13430,13 @@ public final class AskWatchTouch {
           tendonBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);
+        if (bursaBuilder_ == null) {
+          bursa_ = java.util.Collections.emptyList();
+        } else {
+          bursa_ = null;
+          bursaBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000008);
         return this;
       }
 
@@ -13554,6 +13496,15 @@ public final class AskWatchTouch {
           result.tendon_ = tendon_;
         } else {
           result.tendon_ = tendonBuilder_.build();
+        }
+        if (bursaBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0)) {
+            bursa_ = java.util.Collections.unmodifiableList(bursa_);
+            bitField0_ = (bitField0_ & ~0x00000008);
+          }
+          result.bursa_ = bursa_;
+        } else {
+          result.bursa_ = bursaBuilder_.build();
         }
       }
 
@@ -13683,6 +13634,32 @@ public final class AskWatchTouch {
             }
           }
         }
+        if (bursaBuilder_ == null) {
+          if (!other.bursa_.isEmpty()) {
+            if (bursa_.isEmpty()) {
+              bursa_ = other.bursa_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+            } else {
+              ensureBursaIsMutable();
+              bursa_.addAll(other.bursa_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.bursa_.isEmpty()) {
+            if (bursaBuilder_.isEmpty()) {
+              bursaBuilder_.dispose();
+              bursaBuilder_ = null;
+              bursa_ = other.bursa_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+              bursaBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getBursaFieldBuilder() : null;
+            } else {
+              bursaBuilder_.addAllMessages(other.bursa_);
+            }
+          }
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -13748,6 +13725,19 @@ public final class AskWatchTouch {
                 }
                 break;
               } // case 26
+              case 34: {
+                perseus.AskWatchTouch.Bursa m =
+                    input.readMessage(
+                        perseus.AskWatchTouch.Bursa.parser(),
+                        extensionRegistry);
+                if (bursaBuilder_ == null) {
+                  ensureBursaIsMutable();
+                  bursa_.add(m);
+                } else {
+                  bursaBuilder_.addMessage(m);
+                }
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -14700,6 +14690,318 @@ public final class AskWatchTouch {
         }
         return tendonBuilder_;
       }
+
+      private java.util.List<perseus.AskWatchTouch.Bursa> bursa_ =
+        java.util.Collections.emptyList();
+      private void ensureBursaIsMutable() {
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          bursa_ = new java.util.ArrayList<perseus.AskWatchTouch.Bursa>(bursa_);
+          bitField0_ |= 0x00000008;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.AskWatchTouch.Bursa, perseus.AskWatchTouch.Bursa.Builder, perseus.AskWatchTouch.BursaOrBuilder> bursaBuilder_;
+
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public java.util.List<perseus.AskWatchTouch.Bursa> getBursaList() {
+        if (bursaBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(bursa_);
+        } else {
+          return bursaBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public int getBursaCount() {
+        if (bursaBuilder_ == null) {
+          return bursa_.size();
+        } else {
+          return bursaBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public perseus.AskWatchTouch.Bursa getBursa(int index) {
+        if (bursaBuilder_ == null) {
+          return bursa_.get(index);
+        } else {
+          return bursaBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public Builder setBursa(
+          int index, perseus.AskWatchTouch.Bursa value) {
+        if (bursaBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureBursaIsMutable();
+          bursa_.set(index, value);
+          onChanged();
+        } else {
+          bursaBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public Builder setBursa(
+          int index, perseus.AskWatchTouch.Bursa.Builder builderForValue) {
+        if (bursaBuilder_ == null) {
+          ensureBursaIsMutable();
+          bursa_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          bursaBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public Builder addBursa(perseus.AskWatchTouch.Bursa value) {
+        if (bursaBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureBursaIsMutable();
+          bursa_.add(value);
+          onChanged();
+        } else {
+          bursaBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public Builder addBursa(
+          int index, perseus.AskWatchTouch.Bursa value) {
+        if (bursaBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureBursaIsMutable();
+          bursa_.add(index, value);
+          onChanged();
+        } else {
+          bursaBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public Builder addBursa(
+          perseus.AskWatchTouch.Bursa.Builder builderForValue) {
+        if (bursaBuilder_ == null) {
+          ensureBursaIsMutable();
+          bursa_.add(builderForValue.build());
+          onChanged();
+        } else {
+          bursaBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public Builder addBursa(
+          int index, perseus.AskWatchTouch.Bursa.Builder builderForValue) {
+        if (bursaBuilder_ == null) {
+          ensureBursaIsMutable();
+          bursa_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          bursaBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public Builder addAllBursa(
+          java.lang.Iterable<? extends perseus.AskWatchTouch.Bursa> values) {
+        if (bursaBuilder_ == null) {
+          ensureBursaIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, bursa_);
+          onChanged();
+        } else {
+          bursaBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public Builder clearBursa() {
+        if (bursaBuilder_ == null) {
+          bursa_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          bursaBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public Builder removeBursa(int index) {
+        if (bursaBuilder_ == null) {
+          ensureBursaIsMutable();
+          bursa_.remove(index);
+          onChanged();
+        } else {
+          bursaBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public perseus.AskWatchTouch.Bursa.Builder getBursaBuilder(
+          int index) {
+        return getBursaFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public perseus.AskWatchTouch.BursaOrBuilder getBursaOrBuilder(
+          int index) {
+        if (bursaBuilder_ == null) {
+          return bursa_.get(index);  } else {
+          return bursaBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public java.util.List<? extends perseus.AskWatchTouch.BursaOrBuilder> 
+           getBursaOrBuilderList() {
+        if (bursaBuilder_ != null) {
+          return bursaBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(bursa_);
+        }
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public perseus.AskWatchTouch.Bursa.Builder addBursaBuilder() {
+        return getBursaFieldBuilder().addBuilder(
+            perseus.AskWatchTouch.Bursa.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public perseus.AskWatchTouch.Bursa.Builder addBursaBuilder(
+          int index) {
+        return getBursaFieldBuilder().addBuilder(
+            index, perseus.AskWatchTouch.Bursa.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public java.util.List<perseus.AskWatchTouch.Bursa.Builder> 
+           getBursaBuilderList() {
+        return getBursaFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.AskWatchTouch.Bursa, perseus.AskWatchTouch.Bursa.Builder, perseus.AskWatchTouch.BursaOrBuilder> 
+          getBursaFieldBuilder() {
+        if (bursaBuilder_ == null) {
+          bursaBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              perseus.AskWatchTouch.Bursa, perseus.AskWatchTouch.Bursa.Builder, perseus.AskWatchTouch.BursaOrBuilder>(
+                  bursa_,
+                  ((bitField0_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          bursa_ = null;
+        }
+        return bursaBuilder_;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -14902,10 +15204,54 @@ public final class AskWatchTouch {
 
     /**
      * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    java.util.List<perseus.AskWatchTouch.Bursa> 
+        getBursaList();
+    /**
+     * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    perseus.AskWatchTouch.Bursa getBursa(int index);
+    /**
+     * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    int getBursaCount();
+    /**
+     * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    java.util.List<? extends perseus.AskWatchTouch.BursaOrBuilder> 
+        getBursaOrBuilderList();
+    /**
+     * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    perseus.AskWatchTouch.BursaOrBuilder getBursaOrBuilder(
+        int index);
+
+    /**
+     * <pre>
      * 就诊单号
      * </pre>
      *
-     * <code>int32 medicalRecordId = 4;</code>
+     * <code>int32 medicalRecordId = 5;</code>
      * @return The medicalRecordId.
      */
     int getMedicalRecordId();
@@ -14915,7 +15261,7 @@ public final class AskWatchTouch {
      * 检查类型
      * </pre>
      *
-     * <code>string checkType = 5;</code>
+     * <code>string checkType = 6;</code>
      * @return The checkType.
      */
     java.lang.String getCheckType();
@@ -14924,7 +15270,7 @@ public final class AskWatchTouch {
      * 检查类型
      * </pre>
      *
-     * <code>string checkType = 5;</code>
+     * <code>string checkType = 6;</code>
      * @return The bytes for checkType.
      */
     com.google.protobuf.ByteString
@@ -14946,6 +15292,7 @@ public final class AskWatchTouch {
       bone_ = java.util.Collections.emptyList();
       muscle_ = java.util.Collections.emptyList();
       tendon_ = java.util.Collections.emptyList();
+      bursa_ = java.util.Collections.emptyList();
       checkType_ = "";
     }
 
@@ -15152,14 +15499,75 @@ public final class AskWatchTouch {
       return tendon_.get(index);
     }
 
-    public static final int MEDICALRECORDID_FIELD_NUMBER = 4;
+    public static final int BURSA_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private java.util.List<perseus.AskWatchTouch.Bursa> bursa_;
+    /**
+     * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<perseus.AskWatchTouch.Bursa> getBursaList() {
+      return bursa_;
+    }
+    /**
+     * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends perseus.AskWatchTouch.BursaOrBuilder> 
+        getBursaOrBuilderList() {
+      return bursa_;
+    }
+    /**
+     * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    @java.lang.Override
+    public int getBursaCount() {
+      return bursa_.size();
+    }
+    /**
+     * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    @java.lang.Override
+    public perseus.AskWatchTouch.Bursa getBursa(int index) {
+      return bursa_.get(index);
+    }
+    /**
+     * <pre>
+     * 滑囊
+     * </pre>
+     *
+     * <code>repeated .perseus.Bursa bursa = 4;</code>
+     */
+    @java.lang.Override
+    public perseus.AskWatchTouch.BursaOrBuilder getBursaOrBuilder(
+        int index) {
+      return bursa_.get(index);
+    }
+
+    public static final int MEDICALRECORDID_FIELD_NUMBER = 5;
     private int medicalRecordId_ = 0;
     /**
      * <pre>
      * 就诊单号
      * </pre>
      *
-     * <code>int32 medicalRecordId = 4;</code>
+     * <code>int32 medicalRecordId = 5;</code>
      * @return The medicalRecordId.
      */
     @java.lang.Override
@@ -15167,7 +15575,7 @@ public final class AskWatchTouch {
       return medicalRecordId_;
     }
 
-    public static final int CHECKTYPE_FIELD_NUMBER = 5;
+    public static final int CHECKTYPE_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private volatile java.lang.Object checkType_ = "";
     /**
@@ -15175,7 +15583,7 @@ public final class AskWatchTouch {
      * 检查类型
      * </pre>
      *
-     * <code>string checkType = 5;</code>
+     * <code>string checkType = 6;</code>
      * @return The checkType.
      */
     @java.lang.Override
@@ -15196,7 +15604,7 @@ public final class AskWatchTouch {
      * 检查类型
      * </pre>
      *
-     * <code>string checkType = 5;</code>
+     * <code>string checkType = 6;</code>
      * @return The bytes for checkType.
      */
     @java.lang.Override
@@ -15237,11 +15645,14 @@ public final class AskWatchTouch {
       for (int i = 0; i < tendon_.size(); i++) {
         output.writeMessage(3, tendon_.get(i));
       }
+      for (int i = 0; i < bursa_.size(); i++) {
+        output.writeMessage(4, bursa_.get(i));
+      }
       if (medicalRecordId_ != 0) {
-        output.writeInt32(4, medicalRecordId_);
+        output.writeInt32(5, medicalRecordId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkType_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, checkType_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, checkType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -15264,12 +15675,16 @@ public final class AskWatchTouch {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, tendon_.get(i));
       }
+      for (int i = 0; i < bursa_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, bursa_.get(i));
+      }
       if (medicalRecordId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(4, medicalRecordId_);
+          .computeInt32Size(5, medicalRecordId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkType_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, checkType_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, checkType_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -15292,6 +15707,8 @@ public final class AskWatchTouch {
           .equals(other.getMuscleList())) return false;
       if (!getTendonList()
           .equals(other.getTendonList())) return false;
+      if (!getBursaList()
+          .equals(other.getBursaList())) return false;
       if (getMedicalRecordId()
           != other.getMedicalRecordId()) return false;
       if (!getCheckType()
@@ -15318,6 +15735,10 @@ public final class AskWatchTouch {
       if (getTendonCount() > 0) {
         hash = (37 * hash) + TENDON_FIELD_NUMBER;
         hash = (53 * hash) + getTendonList().hashCode();
+      }
+      if (getBursaCount() > 0) {
+        hash = (37 * hash) + BURSA_FIELD_NUMBER;
+        hash = (53 * hash) + getBursaList().hashCode();
       }
       hash = (37 * hash) + MEDICALRECORDID_FIELD_NUMBER;
       hash = (53 * hash) + getMedicalRecordId();
@@ -15475,6 +15896,13 @@ public final class AskWatchTouch {
           tendonBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);
+        if (bursaBuilder_ == null) {
+          bursa_ = java.util.Collections.emptyList();
+        } else {
+          bursa_ = null;
+          bursaBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000008);
         medicalRecordId_ = 0;
         checkType_ = "";
         return this;
@@ -15537,14 +15965,23 @@ public final class AskWatchTouch {
         } else {
           result.tendon_ = tendonBuilder_.build();
         }
+        if (bursaBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0)) {
+            bursa_ = java.util.Collections.unmodifiableList(bursa_);
+            bitField0_ = (bitField0_ & ~0x00000008);
+          }
+          result.bursa_ = bursa_;
+        } else {
+          result.bursa_ = bursaBuilder_.build();
+        }
       }
 
       private void buildPartial0(perseus.AskWatchTouch.SaveTouchAnswerRequest result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.medicalRecordId_ = medicalRecordId_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.checkType_ = checkType_;
         }
       }
@@ -15671,12 +16108,38 @@ public final class AskWatchTouch {
             }
           }
         }
+        if (bursaBuilder_ == null) {
+          if (!other.bursa_.isEmpty()) {
+            if (bursa_.isEmpty()) {
+              bursa_ = other.bursa_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+            } else {
+              ensureBursaIsMutable();
+              bursa_.addAll(other.bursa_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.bursa_.isEmpty()) {
+            if (bursaBuilder_.isEmpty()) {
+              bursaBuilder_.dispose();
+              bursaBuilder_ = null;
+              bursa_ = other.bursa_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+              bursaBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getBursaFieldBuilder() : null;
+            } else {
+              bursaBuilder_.addAllMessages(other.bursa_);
+            }
+          }
+        }
         if (other.getMedicalRecordId() != 0) {
           setMedicalRecordId(other.getMedicalRecordId());
         }
         if (!other.getCheckType().isEmpty()) {
           checkType_ = other.checkType_;
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -15744,16 +16207,29 @@ public final class AskWatchTouch {
                 }
                 break;
               } // case 26
-              case 32: {
-                medicalRecordId_ = input.readInt32();
-                bitField0_ |= 0x00000008;
+              case 34: {
+                perseus.AskWatchTouch.Bursa m =
+                    input.readMessage(
+                        perseus.AskWatchTouch.Bursa.parser(),
+                        extensionRegistry);
+                if (bursaBuilder_ == null) {
+                  ensureBursaIsMutable();
+                  bursa_.add(m);
+                } else {
+                  bursaBuilder_.addMessage(m);
+                }
                 break;
-              } // case 32
-              case 42: {
-                checkType_ = input.readStringRequireUtf8();
+              } // case 34
+              case 40: {
+                medicalRecordId_ = input.readInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 42
+              } // case 40
+              case 50: {
+                checkType_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -16707,13 +17183,325 @@ public final class AskWatchTouch {
         return tendonBuilder_;
       }
 
+      private java.util.List<perseus.AskWatchTouch.Bursa> bursa_ =
+        java.util.Collections.emptyList();
+      private void ensureBursaIsMutable() {
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          bursa_ = new java.util.ArrayList<perseus.AskWatchTouch.Bursa>(bursa_);
+          bitField0_ |= 0x00000008;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.AskWatchTouch.Bursa, perseus.AskWatchTouch.Bursa.Builder, perseus.AskWatchTouch.BursaOrBuilder> bursaBuilder_;
+
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public java.util.List<perseus.AskWatchTouch.Bursa> getBursaList() {
+        if (bursaBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(bursa_);
+        } else {
+          return bursaBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public int getBursaCount() {
+        if (bursaBuilder_ == null) {
+          return bursa_.size();
+        } else {
+          return bursaBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public perseus.AskWatchTouch.Bursa getBursa(int index) {
+        if (bursaBuilder_ == null) {
+          return bursa_.get(index);
+        } else {
+          return bursaBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public Builder setBursa(
+          int index, perseus.AskWatchTouch.Bursa value) {
+        if (bursaBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureBursaIsMutable();
+          bursa_.set(index, value);
+          onChanged();
+        } else {
+          bursaBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public Builder setBursa(
+          int index, perseus.AskWatchTouch.Bursa.Builder builderForValue) {
+        if (bursaBuilder_ == null) {
+          ensureBursaIsMutable();
+          bursa_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          bursaBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public Builder addBursa(perseus.AskWatchTouch.Bursa value) {
+        if (bursaBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureBursaIsMutable();
+          bursa_.add(value);
+          onChanged();
+        } else {
+          bursaBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public Builder addBursa(
+          int index, perseus.AskWatchTouch.Bursa value) {
+        if (bursaBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureBursaIsMutable();
+          bursa_.add(index, value);
+          onChanged();
+        } else {
+          bursaBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public Builder addBursa(
+          perseus.AskWatchTouch.Bursa.Builder builderForValue) {
+        if (bursaBuilder_ == null) {
+          ensureBursaIsMutable();
+          bursa_.add(builderForValue.build());
+          onChanged();
+        } else {
+          bursaBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public Builder addBursa(
+          int index, perseus.AskWatchTouch.Bursa.Builder builderForValue) {
+        if (bursaBuilder_ == null) {
+          ensureBursaIsMutable();
+          bursa_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          bursaBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public Builder addAllBursa(
+          java.lang.Iterable<? extends perseus.AskWatchTouch.Bursa> values) {
+        if (bursaBuilder_ == null) {
+          ensureBursaIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, bursa_);
+          onChanged();
+        } else {
+          bursaBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public Builder clearBursa() {
+        if (bursaBuilder_ == null) {
+          bursa_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          bursaBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public Builder removeBursa(int index) {
+        if (bursaBuilder_ == null) {
+          ensureBursaIsMutable();
+          bursa_.remove(index);
+          onChanged();
+        } else {
+          bursaBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public perseus.AskWatchTouch.Bursa.Builder getBursaBuilder(
+          int index) {
+        return getBursaFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public perseus.AskWatchTouch.BursaOrBuilder getBursaOrBuilder(
+          int index) {
+        if (bursaBuilder_ == null) {
+          return bursa_.get(index);  } else {
+          return bursaBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public java.util.List<? extends perseus.AskWatchTouch.BursaOrBuilder> 
+           getBursaOrBuilderList() {
+        if (bursaBuilder_ != null) {
+          return bursaBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(bursa_);
+        }
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public perseus.AskWatchTouch.Bursa.Builder addBursaBuilder() {
+        return getBursaFieldBuilder().addBuilder(
+            perseus.AskWatchTouch.Bursa.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public perseus.AskWatchTouch.Bursa.Builder addBursaBuilder(
+          int index) {
+        return getBursaFieldBuilder().addBuilder(
+            index, perseus.AskWatchTouch.Bursa.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 滑囊
+       * </pre>
+       *
+       * <code>repeated .perseus.Bursa bursa = 4;</code>
+       */
+      public java.util.List<perseus.AskWatchTouch.Bursa.Builder> 
+           getBursaBuilderList() {
+        return getBursaFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.AskWatchTouch.Bursa, perseus.AskWatchTouch.Bursa.Builder, perseus.AskWatchTouch.BursaOrBuilder> 
+          getBursaFieldBuilder() {
+        if (bursaBuilder_ == null) {
+          bursaBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              perseus.AskWatchTouch.Bursa, perseus.AskWatchTouch.Bursa.Builder, perseus.AskWatchTouch.BursaOrBuilder>(
+                  bursa_,
+                  ((bitField0_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          bursa_ = null;
+        }
+        return bursaBuilder_;
+      }
+
       private int medicalRecordId_ ;
       /**
        * <pre>
        * 就诊单号
        * </pre>
        *
-       * <code>int32 medicalRecordId = 4;</code>
+       * <code>int32 medicalRecordId = 5;</code>
        * @return The medicalRecordId.
        */
       @java.lang.Override
@@ -16725,14 +17513,14 @@ public final class AskWatchTouch {
        * 就诊单号
        * </pre>
        *
-       * <code>int32 medicalRecordId = 4;</code>
+       * <code>int32 medicalRecordId = 5;</code>
        * @param value The medicalRecordId to set.
        * @return This builder for chaining.
        */
       public Builder setMedicalRecordId(int value) {
 
         medicalRecordId_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -16741,11 +17529,11 @@ public final class AskWatchTouch {
        * 就诊单号
        * </pre>
        *
-       * <code>int32 medicalRecordId = 4;</code>
+       * <code>int32 medicalRecordId = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearMedicalRecordId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         medicalRecordId_ = 0;
         onChanged();
         return this;
@@ -16757,7 +17545,7 @@ public final class AskWatchTouch {
        * 检查类型
        * </pre>
        *
-       * <code>string checkType = 5;</code>
+       * <code>string checkType = 6;</code>
        * @return The checkType.
        */
       public java.lang.String getCheckType() {
@@ -16777,7 +17565,7 @@ public final class AskWatchTouch {
        * 检查类型
        * </pre>
        *
-       * <code>string checkType = 5;</code>
+       * <code>string checkType = 6;</code>
        * @return The bytes for checkType.
        */
       public com.google.protobuf.ByteString
@@ -16798,7 +17586,7 @@ public final class AskWatchTouch {
        * 检查类型
        * </pre>
        *
-       * <code>string checkType = 5;</code>
+       * <code>string checkType = 6;</code>
        * @param value The checkType to set.
        * @return This builder for chaining.
        */
@@ -16806,7 +17594,7 @@ public final class AskWatchTouch {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         checkType_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -16815,12 +17603,12 @@ public final class AskWatchTouch {
        * 检查类型
        * </pre>
        *
-       * <code>string checkType = 5;</code>
+       * <code>string checkType = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckType() {
         checkType_ = getDefaultInstance().getCheckType();
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -16829,7 +17617,7 @@ public final class AskWatchTouch {
        * 检查类型
        * </pre>
        *
-       * <code>string checkType = 5;</code>
+       * <code>string checkType = 6;</code>
        * @param value The bytes for checkType to set.
        * @return This builder for chaining.
        */
@@ -16838,7 +17626,7 @@ public final class AskWatchTouch {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         checkType_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -19222,6 +20010,778 @@ public final class AskWatchTouch {
 
   }
 
+  public interface BursaOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.Bursa)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 滑囊部位
+     * </pre>
+     *
+     * <code>string id = 1;</code>
+     * @return The id.
+     */
+    java.lang.String getId();
+    /**
+     * <pre>
+     * 滑囊部位
+     * </pre>
+     *
+     * <code>string id = 1;</code>
+     * @return The bytes for id.
+     */
+    com.google.protobuf.ByteString
+        getIdBytes();
+
+    /**
+     * <pre>
+     * 阴阳属性
+     * </pre>
+     *
+     * <code>string yType = 2;</code>
+     * @return The yType.
+     */
+    java.lang.String getYType();
+    /**
+     * <pre>
+     * 阴阳属性
+     * </pre>
+     *
+     * <code>string yType = 2;</code>
+     * @return The bytes for yType.
+     */
+    com.google.protobuf.ByteString
+        getYTypeBytes();
+  }
+  /**
+   * Protobuf type {@code perseus.Bursa}
+   */
+  public static final class Bursa extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.Bursa)
+      BursaOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use Bursa.newBuilder() to construct.
+    private Bursa(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private Bursa() {
+      id_ = "";
+      yType_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new Bursa();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.AskWatchTouch.internal_static_perseus_Bursa_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.AskWatchTouch.internal_static_perseus_Bursa_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.AskWatchTouch.Bursa.class, perseus.AskWatchTouch.Bursa.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object id_ = "";
+    /**
+     * <pre>
+     * 滑囊部位
+     * </pre>
+     *
+     * <code>string id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public java.lang.String getId() {
+      java.lang.Object ref = id_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        id_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 滑囊部位
+     * </pre>
+     *
+     * <code>string id = 1;</code>
+     * @return The bytes for id.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getIdBytes() {
+      java.lang.Object ref = id_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        id_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int YTYPE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object yType_ = "";
+    /**
+     * <pre>
+     * 阴阳属性
+     * </pre>
+     *
+     * <code>string yType = 2;</code>
+     * @return The yType.
+     */
+    @java.lang.Override
+    public java.lang.String getYType() {
+      java.lang.Object ref = yType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        yType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 阴阳属性
+     * </pre>
+     *
+     * <code>string yType = 2;</code>
+     * @return The bytes for yType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getYTypeBytes() {
+      java.lang.Object ref = yType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        yType_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(id_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(yType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, yType_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(id_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(yType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, yType_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.AskWatchTouch.Bursa)) {
+        return super.equals(obj);
+      }
+      perseus.AskWatchTouch.Bursa other = (perseus.AskWatchTouch.Bursa) obj;
+
+      if (!getId()
+          .equals(other.getId())) return false;
+      if (!getYType()
+          .equals(other.getYType())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId().hashCode();
+      hash = (37 * hash) + YTYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getYType().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.AskWatchTouch.Bursa parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.AskWatchTouch.Bursa parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.AskWatchTouch.Bursa parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.AskWatchTouch.Bursa parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.AskWatchTouch.Bursa parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.AskWatchTouch.Bursa parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.AskWatchTouch.Bursa parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.AskWatchTouch.Bursa parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.AskWatchTouch.Bursa parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.AskWatchTouch.Bursa parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.AskWatchTouch.Bursa parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.AskWatchTouch.Bursa parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.AskWatchTouch.Bursa prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.Bursa}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.Bursa)
+        perseus.AskWatchTouch.BursaOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.AskWatchTouch.internal_static_perseus_Bursa_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.AskWatchTouch.internal_static_perseus_Bursa_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.AskWatchTouch.Bursa.class, perseus.AskWatchTouch.Bursa.Builder.class);
+      }
+
+      // Construct using perseus.AskWatchTouch.Bursa.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = "";
+        yType_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.AskWatchTouch.internal_static_perseus_Bursa_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.AskWatchTouch.Bursa getDefaultInstanceForType() {
+        return perseus.AskWatchTouch.Bursa.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.AskWatchTouch.Bursa build() {
+        perseus.AskWatchTouch.Bursa result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.AskWatchTouch.Bursa buildPartial() {
+        perseus.AskWatchTouch.Bursa result = new perseus.AskWatchTouch.Bursa(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(perseus.AskWatchTouch.Bursa result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.yType_ = yType_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.AskWatchTouch.Bursa) {
+          return mergeFrom((perseus.AskWatchTouch.Bursa)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.AskWatchTouch.Bursa other) {
+        if (other == perseus.AskWatchTouch.Bursa.getDefaultInstance()) return this;
+        if (!other.getId().isEmpty()) {
+          id_ = other.id_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getYType().isEmpty()) {
+          yType_ = other.yType_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                id_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                yType_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object id_ = "";
+      /**
+       * <pre>
+       * 滑囊部位
+       * </pre>
+       *
+       * <code>string id = 1;</code>
+       * @return The id.
+       */
+      public java.lang.String getId() {
+        java.lang.Object ref = id_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          id_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 滑囊部位
+       * </pre>
+       *
+       * <code>string id = 1;</code>
+       * @return The bytes for id.
+       */
+      public com.google.protobuf.ByteString
+          getIdBytes() {
+        java.lang.Object ref = id_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          id_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 滑囊部位
+       * </pre>
+       *
+       * <code>string id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊部位
+       * </pre>
+       *
+       * <code>string id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        id_ = getDefaultInstance().getId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 滑囊部位
+       * </pre>
+       *
+       * <code>string id = 1;</code>
+       * @param value The bytes for id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object yType_ = "";
+      /**
+       * <pre>
+       * 阴阳属性
+       * </pre>
+       *
+       * <code>string yType = 2;</code>
+       * @return The yType.
+       */
+      public java.lang.String getYType() {
+        java.lang.Object ref = yType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          yType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 阴阳属性
+       * </pre>
+       *
+       * <code>string yType = 2;</code>
+       * @return The bytes for yType.
+       */
+      public com.google.protobuf.ByteString
+          getYTypeBytes() {
+        java.lang.Object ref = yType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          yType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 阴阳属性
+       * </pre>
+       *
+       * <code>string yType = 2;</code>
+       * @param value The yType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setYType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        yType_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 阴阳属性
+       * </pre>
+       *
+       * <code>string yType = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearYType() {
+        yType_ = getDefaultInstance().getYType();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 阴阳属性
+       * </pre>
+       *
+       * <code>string yType = 2;</code>
+       * @param value The bytes for yType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setYTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        yType_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.Bursa)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.Bursa)
+    private static final perseus.AskWatchTouch.Bursa DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.AskWatchTouch.Bursa();
+    }
+
+    public static perseus.AskWatchTouch.Bursa getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<Bursa>
+        PARSER = new com.google.protobuf.AbstractParser<Bursa>() {
+      @java.lang.Override
+      public Bursa parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<Bursa> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<Bursa> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.AskWatchTouch.Bursa getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface SaveTouchAnswerResponseOrBuilder extends
       // @@protoc_insertion_point(interface_extends:perseus.SaveTouchAnswerResponse)
       com.google.protobuf.MessageOrBuilder {
@@ -19810,6 +21370,11 @@ public final class AskWatchTouch {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_perseus_Tendon_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_Bursa_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_Bursa_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_perseus_SaveTouchAnswerResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -19853,49 +21418,51 @@ public final class AskWatchTouch {
       "st\022\027\n\017medicalRecordId\030\001 \001(\005\022\024\n\014checkProj" +
       "ect\030\002 \001(\005\"#\n\021SaveWatchResponse\022\016\n\006result" +
       "\030\001 \001(\010\"8\n\035QueryTouchAnswerFromAiRequest\022" +
-      "\027\n\017medicalRecordId\030\001 \001(\005\"<\n\036QueryTouchAn" +
-      "swerFromAiResponse\022\014\n\004name\030\001 \001(\t\022\014\n\004code" +
-      "\030\002 \001(\t\":\n\037QueryTouchAnswerFormUserReques" +
-      "t\022\027\n\017medicalRecordId\030\001 \001(\005\"\201\001\n QueryTouc" +
-      "hAnswerFormUserResponse\022\033\n\004bone\030\001 \003(\0132\r." +
-      "perseus.Bone\022\037\n\006muscle\030\002 \003(\0132\017.perseus.M" +
-      "uscle\022\037\n\006tendon\030\003 \003(\0132\017.perseus.Tendon\"\243" +
-      "\001\n\026SaveTouchAnswerRequest\022\033\n\004bone\030\001 \003(\0132" +
-      "\r.perseus.Bone\022\037\n\006muscle\030\002 \003(\0132\017.perseus" +
-      ".Muscle\022\037\n\006tendon\030\003 \003(\0132\017.perseus.Tendon" +
-      "\022\027\n\017medicalRecordId\030\004 \001(\005\022\021\n\tcheckType\030\005" +
-      " \001(\t\"!\n\004Bone\022\n\n\002id\030\001 \001(\t\022\r\n\005yType\030\002 \001(\t\"" +
-      "#\n\006Muscle\022\n\n\002id\030\001 \001(\t\022\r\n\005yType\030\002 \001(\t\"#\n\006" +
-      "Tendon\022\n\n\002id\030\001 \001(\t\022\r\n\005yType\030\002 \001(\t\")\n\027Sav" +
-      "eTouchAnswerResponse\022\016\n\006result\030\001 \001(\0102\375\007\n" +
-      "\024AskWatchTouchService\022z\n\022QueryInquiryAns" +
-      "wer\022\".perseus.QueryInquiryAnswerRequest\032" +
-      "#.perseus.QueryInquiryAnswerResponse\"\033\202\323" +
-      "\344\223\002\025\022\023/queryInquiryAnswer\022y\n\021SaveInquiry" +
-      "Answer\022!.perseus.SaveInquiryAnswerReques" +
-      "t\032\".perseus.SaveInquiryAnswerResponse\"\035\202" +
-      "\323\344\223\002\027\"\022/saveInquiryAnswer:\001*\022~\n\023QueryInf" +
-      "raredReport\022#.perseus.QueryInfraredRepor" +
-      "tRequest\032$.perseus.QueryInfraredReportRe" +
-      "sponse\"\034\202\323\344\223\002\026\022\024/queryInfraredReport\022r\n\020" +
-      "QueryWatchAnswer\022 .perseus.QueryWatchAns" +
-      "werRequest\032!.perseus.QueryWatchAnswerRes" +
-      "ponse\"\031\202\323\344\223\002\023\022\021/queryWatchAnswer\022e\n\017Save" +
-      "WatchResult\022\031.perseus.SaveWatchRequest\032\032" +
-      ".perseus.SaveWatchResponse\"\033\202\323\344\223\002\025\"\020/sav" +
-      "eWatchResult:\001*\022\212\001\n\026QueryTouchAnswerFrom" +
-      "Ai\022&.perseus.QueryTouchAnswerFromAiReque" +
-      "st\032\'.perseus.QueryTouchAnswerFromAiRespo" +
-      "nse\"\037\202\323\344\223\002\031\022\027/queryTouchAnswerFromAi\022\222\001\n" +
-      "\030QueryTouchAnswerFormUser\022(.perseus.Quer" +
-      "yTouchAnswerFormUserRequest\032).perseus.Qu" +
-      "eryTouchAnswerFormUserResponse\"!\202\323\344\223\002\033\022\031" +
-      "/queryTouchAnswerFromUser\022q\n\017SaveTouchAn" +
-      "swer\022\037.perseus.SaveTouchAnswerRequest\032 ." +
-      "perseus.SaveTouchAnswerResponse\"\033\202\323\344\223\002\025\"" +
-      "\020/saveTouchAnswer:\001*BC\n\007perseusB\rAskWatc" +
-      "hTouchZ)gitlab.yzygs.com/physician/idl/g" +
-      "o/perseusb\006proto3"
+      "\027\n\017medicalRecordId\030\001 \001(\005\".\n\036QueryTouchAn" +
+      "swerFromAiResponse\022\014\n\004code\030\001 \001(\t\":\n\037Quer" +
+      "yTouchAnswerFormUserRequest\022\027\n\017medicalRe" +
+      "cordId\030\001 \001(\005\"\240\001\n QueryTouchAnswerFormUse" +
+      "rResponse\022\033\n\004bone\030\001 \003(\0132\r.perseus.Bone\022\037" +
+      "\n\006muscle\030\002 \003(\0132\017.perseus.Muscle\022\037\n\006tendo" +
+      "n\030\003 \003(\0132\017.perseus.Tendon\022\035\n\005bursa\030\004 \003(\0132" +
+      "\016.perseus.Bursa\"\302\001\n\026SaveTouchAnswerReque" +
+      "st\022\033\n\004bone\030\001 \003(\0132\r.perseus.Bone\022\037\n\006muscl" +
+      "e\030\002 \003(\0132\017.perseus.Muscle\022\037\n\006tendon\030\003 \003(\013" +
+      "2\017.perseus.Tendon\022\035\n\005bursa\030\004 \003(\0132\016.perse" +
+      "us.Bursa\022\027\n\017medicalRecordId\030\005 \001(\005\022\021\n\tche" +
+      "ckType\030\006 \001(\t\"!\n\004Bone\022\n\n\002id\030\001 \001(\t\022\r\n\005yTyp" +
+      "e\030\002 \001(\t\"#\n\006Muscle\022\n\n\002id\030\001 \001(\t\022\r\n\005yType\030\002" +
+      " \001(\t\"#\n\006Tendon\022\n\n\002id\030\001 \001(\t\022\r\n\005yType\030\002 \001(" +
+      "\t\"\"\n\005Bursa\022\n\n\002id\030\001 \001(\t\022\r\n\005yType\030\002 \001(\t\")\n" +
+      "\027SaveTouchAnswerResponse\022\016\n\006result\030\001 \001(\010" +
+      "2\375\007\n\024AskWatchTouchService\022z\n\022QueryInquir" +
+      "yAnswer\022\".perseus.QueryInquiryAnswerRequ" +
+      "est\032#.perseus.QueryInquiryAnswerResponse" +
+      "\"\033\202\323\344\223\002\025\022\023/queryInquiryAnswer\022y\n\021SaveInq" +
+      "uiryAnswer\022!.perseus.SaveInquiryAnswerRe" +
+      "quest\032\".perseus.SaveInquiryAnswerRespons" +
+      "e\"\035\202\323\344\223\002\027\"\022/saveInquiryAnswer:\001*\022~\n\023Quer" +
+      "yInfraredReport\022#.perseus.QueryInfraredR" +
+      "eportRequest\032$.perseus.QueryInfraredRepo" +
+      "rtResponse\"\034\202\323\344\223\002\026\022\024/queryInfraredReport" +
+      "\022r\n\020QueryWatchAnswer\022 .perseus.QueryWatc" +
+      "hAnswerRequest\032!.perseus.QueryWatchAnswe" +
+      "rResponse\"\031\202\323\344\223\002\023\022\021/queryWatchAnswer\022e\n\017" +
+      "SaveWatchResult\022\031.perseus.SaveWatchReque" +
+      "st\032\032.perseus.SaveWatchResponse\"\033\202\323\344\223\002\025\"\020" +
+      "/saveWatchResult:\001*\022\212\001\n\026QueryTouchAnswer" +
+      "FromAi\022&.perseus.QueryTouchAnswerFromAiR" +
+      "equest\032\'.perseus.QueryTouchAnswerFromAiR" +
+      "esponse\"\037\202\323\344\223\002\031\022\027/queryTouchAnswerFromAi" +
+      "\022\222\001\n\030QueryTouchAnswerFormUser\022(.perseus." +
+      "QueryTouchAnswerFormUserRequest\032).perseu" +
+      "s.QueryTouchAnswerFormUserResponse\"!\202\323\344\223" +
+      "\002\033\022\031/queryTouchAnswerFromUser\022q\n\017SaveTou" +
+      "chAnswer\022\037.perseus.SaveTouchAnswerReques" +
+      "t\032 .perseus.SaveTouchAnswerResponse\"\033\202\323\344" +
+      "\223\002\025\"\020/saveTouchAnswer:\001*BC\n\007perseusB\rAsk" +
+      "WatchTouchZ)gitlab.yzygs.com/physician/i" +
+      "dl/go/perseusb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -19974,7 +21541,7 @@ public final class AskWatchTouch {
     internal_static_perseus_QueryTouchAnswerFromAiResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_QueryTouchAnswerFromAiResponse_descriptor,
-        new java.lang.String[] { "Name", "Code", });
+        new java.lang.String[] { "Code", });
     internal_static_perseus_QueryTouchAnswerFormUserRequest_descriptor =
       getDescriptor().getMessageTypes().get(12);
     internal_static_perseus_QueryTouchAnswerFormUserRequest_fieldAccessorTable = new
@@ -19986,13 +21553,13 @@ public final class AskWatchTouch {
     internal_static_perseus_QueryTouchAnswerFormUserResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_QueryTouchAnswerFormUserResponse_descriptor,
-        new java.lang.String[] { "Bone", "Muscle", "Tendon", });
+        new java.lang.String[] { "Bone", "Muscle", "Tendon", "Bursa", });
     internal_static_perseus_SaveTouchAnswerRequest_descriptor =
       getDescriptor().getMessageTypes().get(14);
     internal_static_perseus_SaveTouchAnswerRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_SaveTouchAnswerRequest_descriptor,
-        new java.lang.String[] { "Bone", "Muscle", "Tendon", "MedicalRecordId", "CheckType", });
+        new java.lang.String[] { "Bone", "Muscle", "Tendon", "Bursa", "MedicalRecordId", "CheckType", });
     internal_static_perseus_Bone_descriptor =
       getDescriptor().getMessageTypes().get(15);
     internal_static_perseus_Bone_fieldAccessorTable = new
@@ -20011,8 +21578,14 @@ public final class AskWatchTouch {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_Tendon_descriptor,
         new java.lang.String[] { "Id", "YType", });
-    internal_static_perseus_SaveTouchAnswerResponse_descriptor =
+    internal_static_perseus_Bursa_descriptor =
       getDescriptor().getMessageTypes().get(18);
+    internal_static_perseus_Bursa_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_Bursa_descriptor,
+        new java.lang.String[] { "Id", "YType", });
+    internal_static_perseus_SaveTouchAnswerResponse_descriptor =
+      getDescriptor().getMessageTypes().get(19);
     internal_static_perseus_SaveTouchAnswerResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_SaveTouchAnswerResponse_descriptor,
