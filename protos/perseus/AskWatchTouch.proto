@@ -173,10 +173,8 @@ message QueryTouchAnswerFromAiRequest {
 }
 
 message QueryTouchAnswerFromAiResponse {
-  // 算法返回的推荐结果名称,以 , 分隔
-  string name = 1;
   // 算法返回的推荐结果code,以 , 分隔
-  string code = 2;
+  string code = 1;
 }
 
 message QueryTouchAnswerFormUserRequest {
@@ -191,6 +189,8 @@ message QueryTouchAnswerFormUserResponse {
   repeated Muscle muscle = 2;
   // 肌腱
   repeated Tendon tendon = 3;
+  // 滑囊
+  repeated Bursa bursa = 4;
 }
 
 message SaveTouchAnswerRequest {
@@ -200,10 +200,12 @@ message SaveTouchAnswerRequest {
   repeated Muscle muscle = 2;
   // 肌腱
   repeated Tendon tendon = 3;
+  // 滑囊
+  repeated Bursa bursa = 4;
   // 就诊单号
-  int32 medicalRecordId = 4;
+  int32 medicalRecordId = 5;
   // 检查类型
-  string checkType = 5;
+  string checkType = 6;
 }
 message Bone {
   // 骨骼部位
@@ -221,6 +223,13 @@ message Muscle {
 
 message Tendon {
   // 肌腱部位
+  string id = 1;
+  // 阴阳属性
+  string yType = 2;
+}
+
+message Bursa {
+  // 滑囊部位
   string id = 1;
   // 阴阳属性
   string yType = 2;
