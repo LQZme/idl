@@ -184,52 +184,31 @@ message QueryTouchAnswerFormUserRequest {
 
 message QueryTouchAnswerFormUserResponse {
   // 骨标志位
-  repeated Bone bone = 1;
+  repeated ItemData bone = 1;
   // 肌肉
-  repeated Muscle muscle = 2;
+  repeated ItemData muscle = 2;
   // 肌腱
-  repeated Tendon tendon = 3;
+  repeated ItemData tendon = 3;
   // 滑囊
-  repeated Bursa bursa = 4;
+  repeated ItemData bursa = 4;
 }
 
 message SaveTouchAnswerRequest {
   // 骨标志位
-  repeated Bone bone = 1;
+  repeated ItemData bone = 1;
   // 肌肉
-  repeated Muscle muscle = 2;
+  repeated ItemData muscle = 2;
   // 肌腱
-  repeated Tendon tendon = 3;
+  repeated ItemData tendon = 3;
   // 滑囊
-  repeated Bursa bursa = 4;
+  repeated ItemData bursa = 4;
   // 就诊单号
   int32 medicalRecordId = 5;
   // 检查类型
   string checkType = 6;
 }
-message Bone {
-  // 骨骼部位
-  string id = 1;
-  // 阴阳属性
-  string yType = 2;
-}
-
-message Muscle {
-  // 肌肉部位
-  string id = 1;
-  // 阴阳属性
-  string yType = 2;
-}
-
-message Tendon {
-  // 肌腱部位
-  string id = 1;
-  // 阴阳属性
-  string yType = 2;
-}
-
-message Bursa {
-  // 滑囊部位
+message ItemData {
+  // 部位
   string id = 1;
   // 阴阳属性
   string yType = 2;
