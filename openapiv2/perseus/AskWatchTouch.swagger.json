@@ -282,38 +282,12 @@
     }
   },
   "definitions": {
-    "perseusBone": {
+    "perseusItemData": {
       "type": "object",
       "properties": {
         "id": {
           "type": "string",
-          "title": "骨骼部位"
-        },
-        "yType": {
-          "type": "string",
-          "title": "阴阳属性"
-        }
-      }
-    },
-    "perseusBursa": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "title": "滑囊部位"
-        },
-        "yType": {
-          "type": "string",
-          "title": "阴阳属性"
-        }
-      }
-    },
-    "perseusMuscle": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "title": "肌肉部位"
+          "title": "部位"
         },
         "yType": {
           "type": "string",
@@ -413,7 +387,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/perseusBone"
+            "$ref": "#/definitions/perseusItemData"
           },
           "title": "骨标志位"
         },
@@ -421,7 +395,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/perseusMuscle"
+            "$ref": "#/definitions/perseusItemData"
           },
           "title": "肌肉"
         },
@@ -429,7 +403,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/perseusTendon"
+            "$ref": "#/definitions/perseusItemData"
           },
           "title": "肌腱"
         },
@@ -437,7 +411,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/perseusBursa"
+            "$ref": "#/definitions/perseusItemData"
           },
           "title": "滑囊"
         }
@@ -562,7 +536,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/perseusBone"
+            "$ref": "#/definitions/perseusItemData"
           },
           "title": "骨标志位"
         },
@@ -570,7 +544,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/perseusMuscle"
+            "$ref": "#/definitions/perseusItemData"
           },
           "title": "肌肉"
         },
@@ -578,7 +552,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/perseusTendon"
+            "$ref": "#/definitions/perseusItemData"
           },
           "title": "肌腱"
         },
@@ -586,7 +560,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/perseusBursa"
+            "$ref": "#/definitions/perseusItemData"
           },
           "title": "滑囊"
         },
@@ -631,19 +605,6 @@
         "result": {
           "type": "boolean",
           "title": "true 保存成功 false 保存失败"
-        }
-      }
-    },
-    "perseusTendon": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "title": "肌腱部位"
-        },
-        "yType": {
-          "type": "string",
-          "title": "阴阳属性"
         }
       }
     },
