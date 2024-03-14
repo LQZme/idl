@@ -167,6 +167,11 @@ message MechanismMenuOptInfoPageResponseResult{
 
 message mechanismMenuOptModifyBody{
 
+  repeated mechanismMenuOptModifyList modifyList = 1; //批量保存集合
+}
+
+message mechanismMenuOptModifyList{
+
   int32 id = 1; //操作模块数据id
 
   string configValue = 2; //配置内容
@@ -175,6 +180,7 @@ message mechanismMenuOptModifyBody{
 
   string userName = 4; //操作人名称
 }
+
 
 message menuOptListQuery{
 
