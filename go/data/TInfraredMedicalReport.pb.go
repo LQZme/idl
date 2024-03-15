@@ -1118,6 +1118,7 @@ type InfraredMedicalReport struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
+	Id                    int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
 	ReportId              string `protobuf:"bytes,2,opt,name=report_id,json=reportId,proto3" json:"report_id,omitempty"`                                        //报告id
 	CheckId               string `protobuf:"bytes,3,opt,name=check_id,json=checkId,proto3" json:"check_id,omitempty"`                                           //检查id
 	ReportTime            string `protobuf:"bytes,4,opt,name=report_time,json=reportTime,proto3" json:"report_time,omitempty"`                                  //首次报告时间
@@ -1191,6 +1192,13 @@ func (*InfraredMedicalReport) Descriptor() ([]byte, []int) {
 	return file_data_TInfraredMedicalReport_proto_rawDescGZIP(), []int{16}
 }
 
+func (x *InfraredMedicalReport) GetId() int64 {
+	if x != nil {
+		return x.Id
+	}
+	return 0
+}
+
 func (x *InfraredMedicalReport) GetReportId() string {
 	if x != nil {
 		return x.ReportId
@@ -1257,6 +1265,76 @@ func (x *InfraredMedicalReport) GetPatientName() string {
 func (x *InfraredMedicalReport) GetPatientAge() int64 {
 	if x != nil {
 		return x.PatientAge
+	}
+	return 0
+}
+
+func (x *InfraredMedicalReport) GetPatientSex() int64 {
+	if x != nil {
+		return x.PatientSex
+	}
+	return 0
+}
+
+func (x *InfraredMedicalReport) GetCheckList() []*western_algorithm.CheckListItem {
+	if x != nil {
+		return x.CheckList
+	}
+	return nil
+}
+
+func (x *InfraredMedicalReport) GetPositiveList() []*western_algorithm.PositiveListItem {
+	if x != nil {
+		return x.PositiveList
+	}
+	return nil
+}
+
+func (x *InfraredMedicalReport) GetAlgPositiveList() []*western_algorithm.PositiveListItem {
+	if x != nil {
+		return x.AlgPositiveList
+	}
+	return nil
+}
+
+func (x *InfraredMedicalReport) GetHbTemps() []*infrared_v2_algorithm.HbTemps {
+	if x != nil {
+		return x.HbTemps
+	}
+	return nil
+}
+
+func (x *InfraredMedicalReport) GetRenDuTemperature() []*infrared_v2_algorithm.HbTemps {
+	if x != nil {
+		return x.RenDuTemperature
+	}
+	return nil
+}
+
+func (x *InfraredMedicalReport) GetSymptonList() []*Syndrome {
+	if x != nil {
+		return x.SymptonList
+	}
+	return nil
+}
+
+func (x *InfraredMedicalReport) GetAlgSymptonList() []*infrared_v2_algorithm.Syndrome {
+	if x != nil {
+		return x.AlgSymptonList
+	}
+	return nil
+}
+
+func (x *InfraredMedicalReport) GetConstitution() []*infrared_v2_algorithm.Constitution {
+	if x != nil {
+		return x.Constitution
+	}
+	return nil
+}
+
+func (x *InfraredMedicalReport) GetAlgConstitution() []*infrared_v2_algorithm.Constitution {
+	if x != nil {
+		return x.AlgConstitution
 	}
 	return nil
 }
@@ -1592,9 +1670,10 @@ var file_data_TInfraredMedicalReport_proto_rawDesc = []byte{
 	0x6f, 0x18, 0x03, 0x20, 0x03, 0x28, 0x0b, 0x32, 0x23, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d,
 	0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x49, 0x6e, 0x66, 0x72, 0x61, 0x72, 0x65, 0x64, 0x43,
 	0x68, 0x65, 0x63, 0x6b, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x52, 0x09, 0x63, 0x68,
-	0x65, 0x63, 0x6b, 0x49, 0x6e, 0x66, 0x6f, 0x22, 0x8a, 0x0b, 0x0a, 0x15, 0x49, 0x6e, 0x66, 0x72,
+	0x65, 0x63, 0x6b, 0x49, 0x6e, 0x66, 0x6f, 0x22, 0x9a, 0x0b, 0x0a, 0x15, 0x49, 0x6e, 0x66, 0x72,
 	0x61, 0x72, 0x65, 0x64, 0x4d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x52, 0x65, 0x70, 0x6f, 0x72,
-	0x74, 0x12, 0x1b, 0x0a, 0x09, 0x72, 0x65, 0x70, 0x6f, 0x72, 0x74, 0x5f, 0x69, 0x64, 0x18, 0x02,
+	0x74, 0x12, 0x0e, 0x0a, 0x02, 0x69, 0x64, 0x18, 0x01, 0x20, 0x01, 0x28, 0x03, 0x52, 0x02, 0x69,
+	0x64, 0x12, 0x1b, 0x0a, 0x09, 0x72, 0x65, 0x70, 0x6f, 0x72, 0x74, 0x5f, 0x69, 0x64, 0x18, 0x02,
 	0x20, 0x01, 0x28, 0x09, 0x52, 0x08, 0x72, 0x65, 0x70, 0x6f, 0x72, 0x74, 0x49, 0x64, 0x12, 0x19,
 	0x0a, 0x08, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x5f, 0x69, 0x64, 0x18, 0x03, 0x20, 0x01, 0x28, 0x09,
 	0x52, 0x07, 0x63, 0x68, 0x65, 0x63, 0x6b, 0x49, 0x64, 0x12, 0x1f, 0x0a, 0x0b, 0x72, 0x65, 0x70,
