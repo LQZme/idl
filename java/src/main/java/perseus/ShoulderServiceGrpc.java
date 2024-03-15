@@ -46,6 +46,37 @@ public final class ShoulderServiceGrpc {
     return getPainLabelListMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.painLabelListQuery,
+      perseus.ShoulderServiceClass.ShoulderInspectVOResponse> getInspectRecordsMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "InspectRecords",
+      requestType = perseus.ShoulderServiceClass.painLabelListQuery.class,
+      responseType = perseus.ShoulderServiceClass.ShoulderInspectVOResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.painLabelListQuery,
+      perseus.ShoulderServiceClass.ShoulderInspectVOResponse> getInspectRecordsMethod() {
+    io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.painLabelListQuery, perseus.ShoulderServiceClass.ShoulderInspectVOResponse> getInspectRecordsMethod;
+    if ((getInspectRecordsMethod = ShoulderServiceGrpc.getInspectRecordsMethod) == null) {
+      synchronized (ShoulderServiceGrpc.class) {
+        if ((getInspectRecordsMethod = ShoulderServiceGrpc.getInspectRecordsMethod) == null) {
+          ShoulderServiceGrpc.getInspectRecordsMethod = getInspectRecordsMethod =
+              io.grpc.MethodDescriptor.<perseus.ShoulderServiceClass.painLabelListQuery, perseus.ShoulderServiceClass.ShoulderInspectVOResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "InspectRecords"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  perseus.ShoulderServiceClass.painLabelListQuery.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  perseus.ShoulderServiceClass.ShoulderInspectVOResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ShoulderServiceMethodDescriptorSupplier("InspectRecords"))
+              .build();
+        }
+      }
+    }
+    return getInspectRecordsMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -104,6 +135,16 @@ public final class ShoulderServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPainLabelListMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     *根据单号查询检列表数据
+     * </pre>
+     */
+    public void inspectRecords(perseus.ShoulderServiceClass.painLabelListQuery request,
+        io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.ShoulderInspectVOResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getInspectRecordsMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -113,6 +154,13 @@ public final class ShoulderServiceGrpc {
                 perseus.ShoulderServiceClass.painLabelListQuery,
                 perseus.ShoulderServiceClass.painLabelListQueryResponse>(
                   this, METHODID_PAIN_LABEL_LIST)))
+          .addMethod(
+            getInspectRecordsMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                perseus.ShoulderServiceClass.painLabelListQuery,
+                perseus.ShoulderServiceClass.ShoulderInspectVOResponse>(
+                  this, METHODID_INSPECT_RECORDS)))
           .build();
     }
   }
@@ -141,6 +189,17 @@ public final class ShoulderServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getPainLabelListMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     *根据单号查询检列表数据
+     * </pre>
+     */
+    public void inspectRecords(perseus.ShoulderServiceClass.painLabelListQuery request,
+        io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.ShoulderInspectVOResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getInspectRecordsMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -165,6 +224,16 @@ public final class ShoulderServiceGrpc {
     public perseus.ShoulderServiceClass.painLabelListQueryResponse painLabelList(perseus.ShoulderServiceClass.painLabelListQuery request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getPainLabelListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *根据单号查询检列表数据
+     * </pre>
+     */
+    public perseus.ShoulderServiceClass.ShoulderInspectVOResponse inspectRecords(perseus.ShoulderServiceClass.painLabelListQuery request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getInspectRecordsMethod(), getCallOptions(), request);
     }
   }
 
@@ -192,9 +261,21 @@ public final class ShoulderServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getPainLabelListMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     *根据单号查询检列表数据
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<perseus.ShoulderServiceClass.ShoulderInspectVOResponse> inspectRecords(
+        perseus.ShoulderServiceClass.painLabelListQuery request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getInspectRecordsMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_PAIN_LABEL_LIST = 0;
+  private static final int METHODID_INSPECT_RECORDS = 1;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -216,6 +297,10 @@ public final class ShoulderServiceGrpc {
         case METHODID_PAIN_LABEL_LIST:
           serviceImpl.painLabelList((perseus.ShoulderServiceClass.painLabelListQuery) request,
               (io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.painLabelListQueryResponse>) responseObserver);
+          break;
+        case METHODID_INSPECT_RECORDS:
+          serviceImpl.inspectRecords((perseus.ShoulderServiceClass.painLabelListQuery) request,
+              (io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.ShoulderInspectVOResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -279,6 +364,7 @@ public final class ShoulderServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new ShoulderServiceFileDescriptorSupplier())
               .addMethod(getPainLabelListMethod())
+              .addMethod(getInspectRecordsMethod())
               .build();
         }
       }

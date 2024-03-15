@@ -24,6 +24,8 @@ const _ = grpc.SupportPackageIsVersion7
 type ShoulderServiceClient interface {
 	// 疼痛6标签使用情况
 	PainLabelList(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*PainLabelListQueryResponse, error)
+	// 根据单号查询检列表数据
+	InspectRecords(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*ShoulderInspectVOResponse, error)
 }
 
 type shoulderServiceClient struct {
@@ -43,12 +45,23 @@ func (c *shoulderServiceClient) PainLabelList(ctx context.Context, in *PainLabel
 	return out, nil
 }
 
+func (c *shoulderServiceClient) InspectRecords(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*ShoulderInspectVOResponse, error) {
+	out := new(ShoulderInspectVOResponse)
+	err := c.cc.Invoke(ctx, "/perseus.ShoulderService/InspectRecords", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ShoulderServiceServer is the server API for ShoulderService service.
 // All implementations must embed UnimplementedShoulderServiceServer
 // for forward compatibility
 type ShoulderServiceServer interface {
 	// 疼痛6标签使用情况
 	PainLabelList(context.Context, *PainLabelListQuery) (*PainLabelListQueryResponse, error)
+	// 根据单号查询检列表数据
+	InspectRecords(context.Context, *PainLabelListQuery) (*ShoulderInspectVOResponse, error)
 	mustEmbedUnimplementedShoulderServiceServer()
 }
 
@@ -58,6 +71,9 @@ type UnimplementedShoulderServiceServer struct {
 
 func (UnimplementedShoulderServiceServer) PainLabelList(context.Context, *PainLabelListQuery) (*PainLabelListQueryResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method PainLabelList not implemented")
+}
+func (UnimplementedShoulderServiceServer) InspectRecords(context.Context, *PainLabelListQuery) (*ShoulderInspectVOResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method InspectRecords not implemented")
 }
 func (UnimplementedShoulderServiceServer) mustEmbedUnimplementedShoulderServiceServer() {}
 
@@ -90,6 +106,24 @@ func _ShoulderService_PainLabelList_Handler(srv interface{}, ctx context.Context
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ShoulderService_InspectRecords_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(PainLabelListQuery)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ShoulderServiceServer).InspectRecords(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/perseus.ShoulderService/InspectRecords",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ShoulderServiceServer).InspectRecords(ctx, req.(*PainLabelListQuery))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ShoulderService_ServiceDesc is the grpc.ServiceDesc for ShoulderService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -100,6 +134,10 @@ var ShoulderService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "painLabelList",
 			Handler:    _ShoulderService_PainLabelList_Handler,
+		},
+		{
+			MethodName: "InspectRecords",
+			Handler:    _ShoulderService_InspectRecords_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
