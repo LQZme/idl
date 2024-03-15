@@ -16,6 +16,39 @@
     "application/json"
   ],
   "paths": {
+    "/inquiry/inspect/records": {
+      "get": {
+        "summary": "根据单号查询检列表数据",
+        "operationId": "ShoulderService_InspectRecords",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/perseusShoulderInspectVOResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "medicalRecordId",
+            "description": "问诊单id",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "ShoulderService"
+        ]
+      }
+    },
     "/v1/pain/label/list": {
       "get": {
         "summary": "疼痛6标签使用情况",
@@ -51,6 +84,51 @@
     }
   },
   "definitions": {
+    "perseusShoulderInspectVOResponse": {
+      "type": "object",
+      "properties": {
+        "medicalRecordId": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "signList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusSign"
+          }
+        },
+        "westList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusWest"
+          }
+        }
+      }
+    },
+    "perseusSign": {
+      "type": "object",
+      "properties": {
+        "item": {
+          "type": "string"
+        },
+        "yType": {
+          "type": "string"
+        }
+      }
+    },
+    "perseusWest": {
+      "type": "object",
+      "properties": {
+        "item": {
+          "type": "string"
+        },
+        "result": {
+          "type": "string"
+        }
+      }
+    },
     "perseuspainLabelListQueryResponse": {
       "type": "object",
       "properties": {

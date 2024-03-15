@@ -250,3 +250,379 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = PainLabelListQueryResponseValidationError{}
+
+// Validate checks the field values on ShoulderInspectVOResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ShoulderInspectVOResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ShoulderInspectVOResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ShoulderInspectVOResponseMultiError, or nil if none found.
+func (m *ShoulderInspectVOResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ShoulderInspectVOResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MedicalRecordId
+
+	for idx, item := range m.GetSignList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ShoulderInspectVOResponseValidationError{
+						field:  fmt.Sprintf("SignList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ShoulderInspectVOResponseValidationError{
+						field:  fmt.Sprintf("SignList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ShoulderInspectVOResponseValidationError{
+					field:  fmt.Sprintf("SignList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetWestList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ShoulderInspectVOResponseValidationError{
+						field:  fmt.Sprintf("WestList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ShoulderInspectVOResponseValidationError{
+						field:  fmt.Sprintf("WestList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ShoulderInspectVOResponseValidationError{
+					field:  fmt.Sprintf("WestList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return ShoulderInspectVOResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// ShoulderInspectVOResponseMultiError is an error wrapping multiple validation
+// errors returned by ShoulderInspectVOResponse.ValidateAll() if the
+// designated constraints aren't met.
+type ShoulderInspectVOResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ShoulderInspectVOResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ShoulderInspectVOResponseMultiError) AllErrors() []error { return m }
+
+// ShoulderInspectVOResponseValidationError is the validation error returned by
+// ShoulderInspectVOResponse.Validate if the designated constraints aren't met.
+type ShoulderInspectVOResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ShoulderInspectVOResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ShoulderInspectVOResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ShoulderInspectVOResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ShoulderInspectVOResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ShoulderInspectVOResponseValidationError) ErrorName() string {
+	return "ShoulderInspectVOResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ShoulderInspectVOResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sShoulderInspectVOResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ShoulderInspectVOResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ShoulderInspectVOResponseValidationError{}
+
+// Validate checks the field values on Sign with the rules defined in the proto
+// definition for this message. If any rules are violated, the first error
+// encountered is returned, or nil if there are no violations.
+func (m *Sign) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on Sign with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in SignMultiError, or nil if none found.
+func (m *Sign) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *Sign) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Item
+
+	// no validation rules for YType
+
+	if len(errors) > 0 {
+		return SignMultiError(errors)
+	}
+
+	return nil
+}
+
+// SignMultiError is an error wrapping multiple validation errors returned by
+// Sign.ValidateAll() if the designated constraints aren't met.
+type SignMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SignMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SignMultiError) AllErrors() []error { return m }
+
+// SignValidationError is the validation error returned by Sign.Validate if the
+// designated constraints aren't met.
+type SignValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SignValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SignValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SignValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SignValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SignValidationError) ErrorName() string { return "SignValidationError" }
+
+// Error satisfies the builtin error interface
+func (e SignValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSign.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SignValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SignValidationError{}
+
+// Validate checks the field values on West with the rules defined in the proto
+// definition for this message. If any rules are violated, the first error
+// encountered is returned, or nil if there are no violations.
+func (m *West) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on West with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in WestMultiError, or nil if none found.
+func (m *West) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *West) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Item
+
+	// no validation rules for Result
+
+	if len(errors) > 0 {
+		return WestMultiError(errors)
+	}
+
+	return nil
+}
+
+// WestMultiError is an error wrapping multiple validation errors returned by
+// West.ValidateAll() if the designated constraints aren't met.
+type WestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m WestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m WestMultiError) AllErrors() []error { return m }
+
+// WestValidationError is the validation error returned by West.Validate if the
+// designated constraints aren't met.
+type WestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e WestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e WestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e WestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e WestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e WestValidationError) ErrorName() string { return "WestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e WestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sWest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = WestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = WestValidationError{}

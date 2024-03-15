@@ -838,6 +838,39 @@
 				]
 			}
 		},
+		"/inquiry/inspect/records": {
+			"get": {
+				"operationId": "ShoulderService_InspectRecords",
+				"parameters": [
+					{
+						"description": "问诊单id",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusShoulderInspectVOResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据单号查询检列表数据",
+				"tags": [
+					"ShoulderService"
+				]
+			}
+		},
 		"/queryInfraredReport": {
 			"get": {
 				"operationId": "AskWatchTouchService_QueryInfraredReport",
@@ -25610,6 +25643,51 @@
 				"result": {
 					"title": "true 保存成功 false 保存失败",
 					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"perseusShoulderInspectVOResponse": {
+			"properties": {
+				"medicalRecordId": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"signList": {
+					"items": {
+						"$ref": "#/definitions/perseusSign",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"westList": {
+					"items": {
+						"$ref": "#/definitions/perseusWest",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSign": {
+			"properties": {
+				"item": {
+					"type": "string"
+				},
+				"yType": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusWest": {
+			"properties": {
+				"item": {
+					"type": "string"
+				},
+				"result": {
+					"type": "string"
 				}
 			},
 			"type": "object"
