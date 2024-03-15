@@ -551,7 +551,7 @@
 						"type": "integer"
 					},
 					{
-						"description": "检查项目 2舌面检查  5 全身检查 6 头面检查",
+						"description": "检查项目 2舌面检查  5 全身检查 6 头面检查  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)",
 						"format": "int32",
 						"in": "query",
 						"name": "project",
@@ -574,6 +574,68 @@
 					}
 				},
 				"summary": "根据条件查询最近一次检查的接口",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
+		"/infrared-check/clinicCheck/getLastCheckAllStatus": {
+			"get": {
+				"operationId": "CheckService_GetLastCheckAllStatus",
+				"parameters": [
+					{
+						"description": "患者id",
+						"in": "query",
+						"name": "patientId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "clinicCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "就诊单号",
+						"in": "query",
+						"name": "visitNo",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "检查类别 1.红外检查 2.舌面检查",
+						"format": "int32",
+						"in": "query",
+						"name": "checkType",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "检查项目 2舌面检查  5 全身检查 6 头面检查  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)",
+						"format": "int32",
+						"in": "query",
+						"name": "project",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCheckRecordVo"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据条件查询所有状态下最近一次检查的接口",
 				"tags": [
 					"CheckService"
 				]
@@ -773,6 +835,303 @@
 				"summary": "根据检查id修改检查状态",
 				"tags": [
 					"CheckService"
+				]
+			}
+		},
+		"/inquiry/inspect/records": {
+			"get": {
+				"operationId": "ShoulderService_InspectRecords",
+				"parameters": [
+					{
+						"description": "问诊单id",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusShoulderInspectVOResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据单号查询检列表数据",
+				"tags": [
+					"ShoulderService"
+				]
+			}
+		},
+		"/queryInfraredReport": {
+			"get": {
+				"operationId": "AskWatchTouchService_QueryInfraredReport",
+				"parameters": [
+					{
+						"description": "就诊单号",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusQueryInfraredReportResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取红外报告检查情况",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/queryInquiryAnswer": {
+			"get": {
+				"operationId": "AskWatchTouchService_QueryInquiryAnswer",
+				"parameters": [
+					{
+						"description": "就诊单号",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusQueryInquiryAnswerResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取问诊问卷答案内容",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/queryTouchAnswerFromAi": {
+			"get": {
+				"operationId": "AskWatchTouchService_QueryTouchAnswerFromAi",
+				"parameters": [
+					{
+						"description": "就诊单号",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusQueryTouchAnswerFromAiResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取算法推荐的触诊问卷结果",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/queryTouchAnswerFromUser": {
+			"get": {
+				"operationId": "AskWatchTouchService_QueryTouchAnswerFormUser",
+				"parameters": [
+					{
+						"description": "就诊单号",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusQueryTouchAnswerFormUserResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取触诊问卷结果",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/queryWatchAnswer": {
+			"get": {
+				"operationId": "AskWatchTouchService_QueryWatchAnswer",
+				"parameters": [
+					{
+						"description": "就诊单号",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusQueryWatchAnswerResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取望诊结果",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/saveInquiryAnswer": {
+			"post": {
+				"operationId": "AskWatchTouchService_SaveInquiryAnswer",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/perseusSaveInquiryAnswerRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusSaveInquiryAnswerResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "保存问诊问卷结果",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/saveTouchAnswer": {
+			"post": {
+				"operationId": "AskWatchTouchService_SaveTouchAnswer",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/perseusSaveTouchAnswerRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusSaveTouchAnswerResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "保存触诊问卷结果",
+				"tags": [
+					"AskWatchTouchService"
+				]
+			}
+		},
+		"/saveWatchResult": {
+			"post": {
+				"operationId": "AskWatchTouchService_SaveWatchResult",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/perseusSaveWatchRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusSaveWatchResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "保存望诊结果",
+				"tags": [
+					"AskWatchTouchService"
 				]
 			}
 		},
@@ -4595,6 +4954,232 @@
 				]
 			}
 		},
+		"/v1/mechanism/menu/list": {
+			"get": {
+				"operationId": "MechanismOptInfoService_mechanismMenuList",
+				"parameters": [
+					{
+						"description": "机构id",
+						"format": "int32",
+						"in": "query",
+						"name": "mechanismId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusMechanismMenuListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "二级菜单下拉列表",
+				"tags": [
+					"MechanismOptInfoService"
+				]
+			}
+		},
+		"/v1/mechanism/menu/opt/modify": {
+			"post": {
+				"operationId": "MechanismOptInfoService_mechanismMenuOptModify",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/perseusmechanismMenuOptModifyBody"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "模块配置-编辑",
+				"tags": [
+					"MechanismOptInfoService"
+				]
+			}
+		},
+		"/v1/mechanism/menu/opt/page": {
+			"get": {
+				"operationId": "MechanismOptInfoService_mechanismMenuOptPage",
+				"parameters": [
+					{
+						"description": "机构编码",
+						"format": "int32",
+						"in": "query",
+						"name": "mechanismId",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "二级菜单编码(非必填)",
+						"format": "int32",
+						"in": "query",
+						"name": "mechanismMenuId",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "模块操作项检索内容",
+						"in": "query",
+						"name": "param",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "页码",
+						"format": "int32",
+						"in": "query",
+						"name": "pageNo",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "页量",
+						"format": "int32",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusMechanismMenuOptInfoPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "模块配置-编辑详情-分页",
+				"tags": [
+					"MechanismOptInfoService"
+				]
+			}
+		},
+		"/v1/mechanism/opt/init": {
+			"get": {
+				"operationId": "MechanismOptInfoService_init",
+				"parameters": [
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "mechanismCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "操作人",
+						"in": "query",
+						"name": "userId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "操作人名称",
+						"in": "query",
+						"name": "userName",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "机构模块初始化",
+				"tags": [
+					"MechanismOptInfoService"
+				]
+			}
+		},
+		"/v1/mechanism/opt/page": {
+			"get": {
+				"operationId": "MechanismOptInfoService_mechanismOptPage",
+				"parameters": [
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "mechanismCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "页码",
+						"format": "int32",
+						"in": "query",
+						"name": "pageNo",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "页量",
+						"format": "int32",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusMechanismOptInfoPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "机构模块分页",
+				"tags": [
+					"MechanismOptInfoService"
+				]
+			}
+		},
 		"/v1/mechanism_authorize_change/{mechanism_code}": {
 			"put": {
 				"operationId": "MechanismConfigService_MechanismAuthorizeChangeStatus",
@@ -7071,6 +7656,45 @@
 				]
 			}
 		},
+		"/v1/menu/opt/list": {
+			"get": {
+				"operationId": "MechanismOptInfoService_menuOptList",
+				"parameters": [
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "mechanismCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构二级菜单编码",
+						"in": "query",
+						"name": "mechanismMenuCode",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusmenuOptListQueryResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "菜单下模块展示控制",
+				"tags": [
+					"MechanismOptInfoService"
+				]
+			}
+		},
 		"/v1/occupation": {
 			"get": {
 				"operationId": "OccupationService_List",
@@ -7503,6 +8127,39 @@
 				"summary": "获取详情",
 				"tags": [
 					"OverExternalTreatmentExecutionPlanService"
+				]
+			}
+		},
+		"/v1/pain/label/list": {
+			"get": {
+				"operationId": "ShoulderService_painLabelList",
+				"parameters": [
+					{
+						"description": "问诊单id",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseuspainLabelListQueryResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "疼痛6标签使用情况",
+				"tags": [
+					"ShoulderService"
 				]
 			}
 		},
@@ -10061,7 +10718,7 @@
 				},
 				"project": {
 					"format": "int64",
-					"title": "设备实际识别的服务code",
+					"title": "设备实际识别的服务code  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)",
 					"type": "string"
 				},
 				"projectName": {
@@ -10181,7 +10838,7 @@
 				},
 				"project": {
 					"format": "int64",
-					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)",
+					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)",
 					"type": "string"
 				},
 				"username": {
@@ -10265,11 +10922,11 @@
 				},
 				"project": {
 					"format": "int64",
-					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)",
+					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)",
 					"type": "string"
 				},
 				"projectName": {
-					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)",
+					"title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)",
 					"type": "string"
 				},
 				"username": {
@@ -24820,6 +25477,607 @@
 				"sex": {
 					"title": "患者性别",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusItemData": {
+			"properties": {
+				"id": {
+					"title": "部位",
+					"type": "string"
+				},
+				"yType": {
+					"title": "阴阳属性",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMechanismMenuListResponse": {
+			"properties": {
+				"menuList": {
+					"items": {
+						"$ref": "#/definitions/perseusMechanismMenuListResponseResult",
+						"type": "object"
+					},
+					"title": "菜单集合",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMechanismMenuListResponseResult": {
+			"properties": {
+				"id": {
+					"format": "int32",
+					"title": "菜单id",
+					"type": "integer"
+				},
+				"name": {
+					"title": "菜单名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMechanismMenuOptInfoPageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/perseusMechanismMenuOptInfoPageResponseResult",
+						"type": "object"
+					},
+					"title": "分页数据",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数量",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMechanismMenuOptInfoPageResponseResult": {
+			"properties": {
+				"authCode": {
+					"title": "授权码",
+					"type": "string"
+				},
+				"code": {
+					"title": "操作模块编码",
+					"type": "string"
+				},
+				"configType": {
+					"title": "配置类型",
+					"type": "string"
+				},
+				"configValue": {
+					"title": "配置内容(0:显示 1：不显示)",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"title": "操作模块数据id",
+					"type": "integer"
+				},
+				"mechanismMenuCode": {
+					"title": "二级菜单编码",
+					"type": "string"
+				},
+				"mechanismMenuName": {
+					"title": "二级菜单名称",
+					"type": "string"
+				},
+				"name": {
+					"title": "操作模块名称",
+					"type": "string"
+				},
+				"parentCode": {
+					"title": "父级节点编码",
+					"type": "string"
+				},
+				"parentId": {
+					"format": "int32",
+					"title": "父级节点编码",
+					"type": "integer"
+				},
+				"parentName": {
+					"title": "父级节点米名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMechanismOptInfoPageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/perseusMechanismOptInfoPageResponseResult",
+						"type": "object"
+					},
+					"title": "分页数据",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数量",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"perseusMechanismOptInfoPageResponseResult": {
+			"properties": {
+				"mechanismCode": {
+					"title": "机构编码",
+					"type": "string"
+				},
+				"mechanismId": {
+					"format": "int32",
+					"title": "机构id",
+					"type": "integer"
+				},
+				"mechanismMenuOptName": {
+					"title": "机构模块操作项名称",
+					"type": "string"
+				},
+				"mechanismName": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"updateTime": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"updaterName": {
+					"title": "更新人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusQueryInfraredReportResponse": {
+			"properties": {
+				"watchStatus": {
+					"title": "a: 未开检查 b:已开检查未出报告 c:已开检查已出报告",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusQueryInquiryAnswerResponse": {
+			"properties": {
+				"limited": {
+					"items": {
+						"type": "string"
+					},
+					"title": "肩部活动是否有受限",
+					"type": "array"
+				},
+				"medicalHistory": {
+					"items": {
+						"type": "string"
+					},
+					"title": "存在其余症状",
+					"type": "array"
+				},
+				"painDuration": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛持续时长",
+					"type": "array"
+				},
+				"painLevel": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛程度",
+					"type": "array"
+				},
+				"painNature": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛性质",
+					"type": "array"
+				},
+				"painfulArea": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛部位",
+					"type": "array"
+				},
+				"pulseCondition": {
+					"items": {
+						"type": "string"
+					},
+					"title": "脉诊",
+					"type": "array"
+				},
+				"shoulderSymptoms": {
+					"items": {
+						"type": "string"
+					},
+					"title": "肩部存在症状",
+					"type": "array"
+				},
+				"tongueImage": {
+					"items": {
+						"type": "string"
+					},
+					"title": "舌诊",
+					"type": "array"
+				},
+				"trauma": {
+					"title": "是否有外伤史 1:有  2:没有",
+					"type": "boolean"
+				},
+				"traumaDescribe": {
+					"title": "外伤史的详细内容",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusQueryTouchAnswerFormUserResponse": {
+			"properties": {
+				"bone": {
+					"items": {
+						"$ref": "#/definitions/perseusItemData",
+						"type": "object"
+					},
+					"title": "骨标志位",
+					"type": "array"
+				},
+				"bursa": {
+					"items": {
+						"$ref": "#/definitions/perseusItemData",
+						"type": "object"
+					},
+					"title": "滑囊",
+					"type": "array"
+				},
+				"muscle": {
+					"items": {
+						"$ref": "#/definitions/perseusItemData",
+						"type": "object"
+					},
+					"title": "肌肉",
+					"type": "array"
+				},
+				"tendon": {
+					"items": {
+						"$ref": "#/definitions/perseusItemData",
+						"type": "object"
+					},
+					"title": "肌腱",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusQueryTouchAnswerFromAiResponse": {
+			"properties": {
+				"code": {
+					"title": "算法返回的推荐结果code,以 , 分隔",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusQueryWatchAnswerResponse": {
+			"properties": {
+				"checkProject": {
+					"title": "勾选检查项目 0:未勾选 1:勾选全身检查",
+					"type": "string"
+				},
+				"watchStatus": {
+					"title": "a: 未开检查 b:已开检查未出报告 c:已开检查已出报告",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveInquiryAnswerRequest": {
+			"properties": {
+				"limited": {
+					"items": {
+						"type": "string"
+					},
+					"title": "肩部活动是否有受限",
+					"type": "array"
+				},
+				"medicalHistory": {
+					"items": {
+						"type": "string"
+					},
+					"title": "存在其余症状",
+					"type": "array"
+				},
+				"medicalRecordId": {
+					"format": "int32",
+					"title": "就诊单号",
+					"type": "integer"
+				},
+				"painDuration": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛持续时长",
+					"type": "array"
+				},
+				"painLevel": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛程度",
+					"type": "array"
+				},
+				"painNature": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛性质",
+					"type": "array"
+				},
+				"painfulArea": {
+					"items": {
+						"type": "string"
+					},
+					"title": "疼痛部位",
+					"type": "array"
+				},
+				"pulseCondition": {
+					"items": {
+						"type": "string"
+					},
+					"title": "脉诊",
+					"type": "array"
+				},
+				"shoulderSymptoms": {
+					"items": {
+						"type": "string"
+					},
+					"title": "肩部存在症状",
+					"type": "array"
+				},
+				"tongueImage": {
+					"items": {
+						"type": "string"
+					},
+					"title": "舌诊",
+					"type": "array"
+				},
+				"trauma": {
+					"title": "是否有外伤史 1:有  2:没有",
+					"type": "boolean"
+				},
+				"traumaDescribe": {
+					"title": "外伤史的详细内容",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveInquiryAnswerResponse": {
+			"properties": {
+				"result": {
+					"title": "true 保存成功 false 保存失败",
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveTouchAnswerRequest": {
+			"properties": {
+				"bone": {
+					"items": {
+						"$ref": "#/definitions/perseusItemData",
+						"type": "object"
+					},
+					"title": "骨标志位",
+					"type": "array"
+				},
+				"bursa": {
+					"items": {
+						"$ref": "#/definitions/perseusItemData",
+						"type": "object"
+					},
+					"title": "滑囊",
+					"type": "array"
+				},
+				"checkType": {
+					"title": "检查类型",
+					"type": "string"
+				},
+				"medicalRecordId": {
+					"format": "int32",
+					"title": "就诊单号",
+					"type": "integer"
+				},
+				"muscle": {
+					"items": {
+						"$ref": "#/definitions/perseusItemData",
+						"type": "object"
+					},
+					"title": "肌肉",
+					"type": "array"
+				},
+				"tendon": {
+					"items": {
+						"$ref": "#/definitions/perseusItemData",
+						"type": "object"
+					},
+					"title": "肌腱",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveTouchAnswerResponse": {
+			"properties": {
+				"result": {
+					"title": "true 保存成功 false 保存失败",
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveWatchRequest": {
+			"properties": {
+				"checkProject": {
+					"format": "int32",
+					"title": "勾选检查项目 0:未勾选 1:勾选全身检查",
+					"type": "integer"
+				},
+				"medicalRecordId": {
+					"format": "int32",
+					"title": "就诊单号",
+					"type": "integer"
+				},
+				"watchStatus": {
+					"title": "红外检查结果 a: 未开检查 b:已开检查未出报告 c:已开检查已出报告",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSaveWatchResponse": {
+			"properties": {
+				"result": {
+					"title": "true 保存成功 false 保存失败",
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"perseusShoulderInspectVOResponse": {
+			"properties": {
+				"medicalRecordId": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"signList": {
+					"items": {
+						"$ref": "#/definitions/perseusSign",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"westList": {
+					"items": {
+						"$ref": "#/definitions/perseusWest",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusSign": {
+			"properties": {
+				"item": {
+					"type": "string"
+				},
+				"yType": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusWest": {
+			"properties": {
+				"item": {
+					"type": "string"
+				},
+				"result": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusmechanismMenuOptModifyBody": {
+			"properties": {
+				"modifyList": {
+					"items": {
+						"$ref": "#/definitions/perseusmechanismMenuOptModifyList",
+						"type": "object"
+					},
+					"title": "批量保存集合",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusmechanismMenuOptModifyList": {
+			"properties": {
+				"configValue": {
+					"title": "配置内容",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"title": "操作模块数据id",
+					"type": "integer"
+				},
+				"userId": {
+					"title": "操作人",
+					"type": "string"
+				},
+				"userName": {
+					"title": "操作人名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusmenuOptListQueryResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/perseusmenuOptListQueryResponseResult",
+						"type": "object"
+					},
+					"title": "分页数据",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusmenuOptListQueryResponseResult": {
+			"properties": {
+				"buttonCode": {
+					"title": "操作项编码",
+					"type": "string"
+				},
+				"buttonName": {
+					"title": "操作项名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseuspainLabelListQueryResponse": {
+			"properties": {
+				"ask": {
+					"type": "boolean"
+				},
+				"diagnosis": {
+					"type": "boolean"
+				},
+				"inspect": {
+					"type": "boolean"
+				},
+				"observe": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"touch": {
+					"type": "boolean"
 				}
 			},
 			"type": "object"

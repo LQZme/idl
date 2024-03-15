@@ -1,0 +1,65 @@
+syntax = "proto3";
+package perseus;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/perseus";
+option java_package = "perseus";
+option java_outer_classname = "ShoulderServiceClass";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/wrappers.proto";
+
+service ShoulderService{
+
+  // 疼痛6标签使用情况
+  rpc painLabelList(painLabelListQuery) returns(painLabelListQueryResponse) {
+    option (google.api.http) = {
+      get: "/v1/pain/label/list"
+    };
+  };
+
+  //根据单号查询检列表数据
+  rpc InspectRecords(painLabelListQuery) returns (ShoulderInspectVOResponse){
+    option (google.api.http) = {
+      get: "/inquiry/inspect/records"
+    };
+  };
+
+  //检根据问诊单号删除所有记录
+
+}
+
+message painLabelListQuery{
+
+  int32 medicalRecordId = 1; //问诊单id
+
+}
+
+message painLabelListQueryResponse{
+
+  bool ask = 1;
+
+  int32 observe = 2;
+
+  bool touch = 3;
+
+  bool inspect = 4;
+
+  bool diagnosis = 5;
+
+}
+
+message ShoulderInspectVOResponse{
+  int32 medicalRecordId = 1;
+  repeated Sign signList = 2;
+  repeated West westList = 3;
+}
+
+message Sign {
+  string item = 1;
+  string yType = 2;
+}
+
+message West {
+  string item = 1;
+  string result = 2;
+}
