@@ -25,7 +25,7 @@ service MechanismConfigService {
     };
   };
   // 获取全局配置列表
-  rpc GlobalConfigList(google.protobuf.Empty) returns(GlobalMechanismConfigResponse) {
+  rpc GlobalConfigList(GlobalConfigListRequest) returns(GlobalMechanismConfigResponse) {
     option (google.api.http) = {
       get: "/v1/global_config_list"
     };
@@ -50,6 +50,13 @@ service MechanismConfigService {
     };
   }
 
+  //机构配置管理报告
+  rpc RelevanceReport(RelevanceReportRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/relevance_report"
+      body: "*"
+    };
+  }
 
   //前端使用机构配置
   rpc MechanismConfigList(MechanismConfigListRequest) returns(MechanismConfigListResponse) {
@@ -70,24 +77,21 @@ message SystemConfig {
   string dict_type = 6; // 字典类型  'check' 检查
   string config_value = 7; // 配置项序列化
   int64  scope = 8; //范围，1全局 2机构
+  string  report_ids = 9; //关联报告
 }
 
 // 机构授权表
 message MechanismAuthorize {
   int64 id = 1;
   string mechanism_code = 2; // 机构code
-  int64 status = 3; // 状态 1开启 -1停用
-  string operator = 4; //操作人
-  string operation_time = 5; //操作时间
+  string mechanism_name = 3; // 机构名称
+  int64 status = 4; // 状态 1开启 -1停用
+  string operator = 5; //操作人
+  string operation_time = 6; //操作时间
 }
 
 message GlobalMechanismConfigResponse {
-  message Nested {
-    string dict_type    = 1; //字典类型  'check' 检查
-    string dict_name    = 2; //字典名称
-    repeated ConfigItems config_items = 3; //配置列表
-  }
-  repeated Nested items = 1;
+  repeated ConfigItems items = 1;
 }
 
 message GetMechanismConfigRequest {
@@ -96,13 +100,7 @@ message GetMechanismConfigRequest {
 
 
 message GetMechanismConfigResponse {
-  message Nested {
-    string dict_type    = 1; //字典类型  'check' 检查
-    string dict_name    = 2; //字典名称
-    string mechanism_code = 3; //机构code
-    repeated ConfigItems config_items = 4; //配置列表
-  }
-  repeated Nested items = 1;
+  repeated ConfigItems items = 1;
 }
 
 message AuthorizeGlobalConfigRequest {
@@ -119,16 +117,20 @@ message ConfigItems {
   string  config_type  = 2; //配置类型 'switch','select','text'
   string  config_name = 3; //配置名称
   string  config_value = 4; // 配置值
+  string dict_type    = 9; //字典类型  'check' 检查
+  string dict_name    = 10; //字典名称
+  repeated string  report_ids = 5; //关联报告 = 4;
+  repeated string  report_names = 6; //关联报告名称 = 4;
+  int64 id  = 7; //id
 }
 
 message AuthorizeMechanismRequest {
   message Nested {
-    string dict_type    = 1; //字典类型  'check' 检查
-    string dict_name    = 2; //字典名称
     repeated ConfigItems config_items = 4; //配置列表
   }
   repeated Nested items = 1;
-  string mechanism_code = 3; //机构code
+  string mechanism_code = 2; //机构code
+  string mechanism_name = 3; //机构名称
 }
 
 message MechanismAuthorizeListRequest {
@@ -140,8 +142,18 @@ message MechanismAuthorizeChangeStatusRequest {
   int64   status = 2; // 状态 1启用 -1停用
 }
 
+message MechanismAuthorizeItems {
+  int64   id = 1;
+  string  mechanism_code = 2; // 机构code
+  string  mechanism_name = 3; // 机构名称
+  int64   status = 4; // 状态 1开启 -1停用
+  string  config_item = 5; // 配置项列表
+  string  operator = 6; //操作人
+  string  operation_time = 7; //操作时间
+}
+
 message MechanismAuthorizeListResponse {
-  repeated MechanismAuthorize items = 1;
+  repeated MechanismAuthorizeItems items = 1;
 }
 
 message MechanismAuthorizeCheckDictStatusRequest {
@@ -161,4 +173,14 @@ message MechanismConfigListResponse {
   }
   repeated Nested items = 1;
   string mechanism_code = 2; //机构code
+}
+
+message RelevanceReportRequest {
+  int64 id = 1; // 配置id
+  repeated string report_ids = 2; //关联报告
+}
+
+message GlobalConfigListRequest {
+  string check_name = 3;  //项目名称
+  string operator = 4; //操作人
 }

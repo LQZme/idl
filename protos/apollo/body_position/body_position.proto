@@ -1,0 +1,83 @@
+syntax = "proto3";
+
+package apollo.body_position;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/body_position";
+option java_package = "apollo.body_position";
+option java_outer_classname = "BodyPositionOuterClass";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+
+service BodyPositionService {
+  // 体位列表
+  rpc List(ListRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/body_position"
+    };
+  };
+  // 创建
+  rpc Save(BodyPositionRequest) returns(BodyPositionResponse) {
+    option (google.api.http) = {
+      post: "/v1/body_position"
+      body: "*"
+    };
+  };
+  // 启用、停用
+  rpc ChangeStatus(BodyPositionStatusRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      put: "/v1/body_position/{position_code}"
+      body: "*"
+    };
+  };
+}
+
+message BodyPositionRequest {
+  int64 id = 4; //id 创建传0
+  string  position_code = 1;       //体位标识
+  string  position_name = 2;       // 体位名称
+  string  remark = 3;           //备注
+  string  img = 5;      //图片地址
+}
+
+message BodyPositionResponse {
+  int64   id = 1;
+}
+
+
+message BodyPosition {
+  int64   id = 1;       //id
+  string  position_code = 2;  //体位code
+  string  position_name = 3;  //体位名称
+  string  img = 4;      //图片地址
+  string  remark = 5;   //描述
+  int64   status = 6;   //状态 1启用 -1停用
+  string  operator = 7; //创建人
+  string  operation_time = 8; //创建时间
+}
+
+message BodyPositionStatusRequest {
+  string  position_code = 1; // 体位code
+  int64   status = 2; // 状态 1启用 -1停用
+}
+
+message ListRequest {
+  string  position_name = 1;  //体位名称
+  int64   status = 2;  //状态 1启用 -1停用
+  int64   page = 3;
+  int64   page_size = 4;
+}
+
+message ListResponse {
+  int64 total = 1; // 总数
+  repeated BodyPosition items = 2;
+}
+
+//体位关联检查表
+message BodyPositionCheck {
+  int64   id = 1;
+  string  position_code = 2;  //体位code
+  string  check_code = 3;  //检查code
+  string  remark = 4;   //描述
+  string  operator = 5; //创建人
+  string  operation_time = 6; //创建时间
+}
