@@ -77,6 +77,99 @@ public final class ShoulderServiceGrpc {
     return getInspectRecordsMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.painLabelListQuery,
+      perseus.ShoulderServiceClass.ShoulderFlagResponse> getDeleteInspectMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "DeleteInspect",
+      requestType = perseus.ShoulderServiceClass.painLabelListQuery.class,
+      responseType = perseus.ShoulderServiceClass.ShoulderFlagResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.painLabelListQuery,
+      perseus.ShoulderServiceClass.ShoulderFlagResponse> getDeleteInspectMethod() {
+    io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.painLabelListQuery, perseus.ShoulderServiceClass.ShoulderFlagResponse> getDeleteInspectMethod;
+    if ((getDeleteInspectMethod = ShoulderServiceGrpc.getDeleteInspectMethod) == null) {
+      synchronized (ShoulderServiceGrpc.class) {
+        if ((getDeleteInspectMethod = ShoulderServiceGrpc.getDeleteInspectMethod) == null) {
+          ShoulderServiceGrpc.getDeleteInspectMethod = getDeleteInspectMethod =
+              io.grpc.MethodDescriptor.<perseus.ShoulderServiceClass.painLabelListQuery, perseus.ShoulderServiceClass.ShoulderFlagResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "DeleteInspect"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  perseus.ShoulderServiceClass.painLabelListQuery.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  perseus.ShoulderServiceClass.ShoulderFlagResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ShoulderServiceMethodDescriptorSupplier("DeleteInspect"))
+              .build();
+        }
+      }
+    }
+    return getDeleteInspectMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.ShoulderInspectAddReqDTORequest,
+      perseus.ShoulderServiceClass.ShoulderFlagResponse> getSaveInspectListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "SaveInspectList",
+      requestType = perseus.ShoulderServiceClass.ShoulderInspectAddReqDTORequest.class,
+      responseType = perseus.ShoulderServiceClass.ShoulderFlagResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.ShoulderInspectAddReqDTORequest,
+      perseus.ShoulderServiceClass.ShoulderFlagResponse> getSaveInspectListMethod() {
+    io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.ShoulderInspectAddReqDTORequest, perseus.ShoulderServiceClass.ShoulderFlagResponse> getSaveInspectListMethod;
+    if ((getSaveInspectListMethod = ShoulderServiceGrpc.getSaveInspectListMethod) == null) {
+      synchronized (ShoulderServiceGrpc.class) {
+        if ((getSaveInspectListMethod = ShoulderServiceGrpc.getSaveInspectListMethod) == null) {
+          ShoulderServiceGrpc.getSaveInspectListMethod = getSaveInspectListMethod =
+              io.grpc.MethodDescriptor.<perseus.ShoulderServiceClass.ShoulderInspectAddReqDTORequest, perseus.ShoulderServiceClass.ShoulderFlagResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "SaveInspectList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  perseus.ShoulderServiceClass.ShoulderInspectAddReqDTORequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  perseus.ShoulderServiceClass.ShoulderFlagResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ShoulderServiceMethodDescriptorSupplier("SaveInspectList"))
+              .build();
+        }
+      }
+    }
+    return getSaveInspectListMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.painLabelListQuery,
+      perseus.ShoulderServiceClass.ShoulderInspectVOResponse> getSuggestInspectMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "SuggestInspect",
+      requestType = perseus.ShoulderServiceClass.painLabelListQuery.class,
+      responseType = perseus.ShoulderServiceClass.ShoulderInspectVOResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.painLabelListQuery,
+      perseus.ShoulderServiceClass.ShoulderInspectVOResponse> getSuggestInspectMethod() {
+    io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.painLabelListQuery, perseus.ShoulderServiceClass.ShoulderInspectVOResponse> getSuggestInspectMethod;
+    if ((getSuggestInspectMethod = ShoulderServiceGrpc.getSuggestInspectMethod) == null) {
+      synchronized (ShoulderServiceGrpc.class) {
+        if ((getSuggestInspectMethod = ShoulderServiceGrpc.getSuggestInspectMethod) == null) {
+          ShoulderServiceGrpc.getSuggestInspectMethod = getSuggestInspectMethod =
+              io.grpc.MethodDescriptor.<perseus.ShoulderServiceClass.painLabelListQuery, perseus.ShoulderServiceClass.ShoulderInspectVOResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "SuggestInspect"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  perseus.ShoulderServiceClass.painLabelListQuery.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  perseus.ShoulderServiceClass.ShoulderInspectVOResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ShoulderServiceMethodDescriptorSupplier("SuggestInspect"))
+              .build();
+        }
+      }
+    }
+    return getSuggestInspectMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -145,6 +238,36 @@ public final class ShoulderServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getInspectRecordsMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     *检根据问诊单号删除所有记录
+     * </pre>
+     */
+    public void deleteInspect(perseus.ShoulderServiceClass.painLabelListQuery request,
+        io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.ShoulderFlagResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeleteInspectMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *批量新增肩膀区域检标签记录
+     * </pre>
+     */
+    public void saveInspectList(perseus.ShoulderServiceClass.ShoulderInspectAddReqDTORequest request,
+        io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.ShoulderFlagResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSaveInspectListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据单号查询检的算法推荐
+     * </pre>
+     */
+    public void suggestInspect(perseus.ShoulderServiceClass.painLabelListQuery request,
+        io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.ShoulderInspectVOResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSuggestInspectMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -161,6 +284,27 @@ public final class ShoulderServiceGrpc {
                 perseus.ShoulderServiceClass.painLabelListQuery,
                 perseus.ShoulderServiceClass.ShoulderInspectVOResponse>(
                   this, METHODID_INSPECT_RECORDS)))
+          .addMethod(
+            getDeleteInspectMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                perseus.ShoulderServiceClass.painLabelListQuery,
+                perseus.ShoulderServiceClass.ShoulderFlagResponse>(
+                  this, METHODID_DELETE_INSPECT)))
+          .addMethod(
+            getSaveInspectListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                perseus.ShoulderServiceClass.ShoulderInspectAddReqDTORequest,
+                perseus.ShoulderServiceClass.ShoulderFlagResponse>(
+                  this, METHODID_SAVE_INSPECT_LIST)))
+          .addMethod(
+            getSuggestInspectMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                perseus.ShoulderServiceClass.painLabelListQuery,
+                perseus.ShoulderServiceClass.ShoulderInspectVOResponse>(
+                  this, METHODID_SUGGEST_INSPECT)))
           .build();
     }
   }
@@ -200,6 +344,39 @@ public final class ShoulderServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getInspectRecordsMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     *检根据问诊单号删除所有记录
+     * </pre>
+     */
+    public void deleteInspect(perseus.ShoulderServiceClass.painLabelListQuery request,
+        io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.ShoulderFlagResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getDeleteInspectMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *批量新增肩膀区域检标签记录
+     * </pre>
+     */
+    public void saveInspectList(perseus.ShoulderServiceClass.ShoulderInspectAddReqDTORequest request,
+        io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.ShoulderFlagResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getSaveInspectListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据单号查询检的算法推荐
+     * </pre>
+     */
+    public void suggestInspect(perseus.ShoulderServiceClass.painLabelListQuery request,
+        io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.ShoulderInspectVOResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getSuggestInspectMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -234,6 +411,36 @@ public final class ShoulderServiceGrpc {
     public perseus.ShoulderServiceClass.ShoulderInspectVOResponse inspectRecords(perseus.ShoulderServiceClass.painLabelListQuery request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getInspectRecordsMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *检根据问诊单号删除所有记录
+     * </pre>
+     */
+    public perseus.ShoulderServiceClass.ShoulderFlagResponse deleteInspect(perseus.ShoulderServiceClass.painLabelListQuery request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getDeleteInspectMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *批量新增肩膀区域检标签记录
+     * </pre>
+     */
+    public perseus.ShoulderServiceClass.ShoulderFlagResponse saveInspectList(perseus.ShoulderServiceClass.ShoulderInspectAddReqDTORequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getSaveInspectListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *根据单号查询检的算法推荐
+     * </pre>
+     */
+    public perseus.ShoulderServiceClass.ShoulderInspectVOResponse suggestInspect(perseus.ShoulderServiceClass.painLabelListQuery request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getSuggestInspectMethod(), getCallOptions(), request);
     }
   }
 
@@ -272,10 +479,46 @@ public final class ShoulderServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getInspectRecordsMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     *检根据问诊单号删除所有记录
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<perseus.ShoulderServiceClass.ShoulderFlagResponse> deleteInspect(
+        perseus.ShoulderServiceClass.painLabelListQuery request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getDeleteInspectMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *批量新增肩膀区域检标签记录
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<perseus.ShoulderServiceClass.ShoulderFlagResponse> saveInspectList(
+        perseus.ShoulderServiceClass.ShoulderInspectAddReqDTORequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getSaveInspectListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *根据单号查询检的算法推荐
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<perseus.ShoulderServiceClass.ShoulderInspectVOResponse> suggestInspect(
+        perseus.ShoulderServiceClass.painLabelListQuery request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getSuggestInspectMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_PAIN_LABEL_LIST = 0;
   private static final int METHODID_INSPECT_RECORDS = 1;
+  private static final int METHODID_DELETE_INSPECT = 2;
+  private static final int METHODID_SAVE_INSPECT_LIST = 3;
+  private static final int METHODID_SUGGEST_INSPECT = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -300,6 +543,18 @@ public final class ShoulderServiceGrpc {
           break;
         case METHODID_INSPECT_RECORDS:
           serviceImpl.inspectRecords((perseus.ShoulderServiceClass.painLabelListQuery) request,
+              (io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.ShoulderInspectVOResponse>) responseObserver);
+          break;
+        case METHODID_DELETE_INSPECT:
+          serviceImpl.deleteInspect((perseus.ShoulderServiceClass.painLabelListQuery) request,
+              (io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.ShoulderFlagResponse>) responseObserver);
+          break;
+        case METHODID_SAVE_INSPECT_LIST:
+          serviceImpl.saveInspectList((perseus.ShoulderServiceClass.ShoulderInspectAddReqDTORequest) request,
+              (io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.ShoulderFlagResponse>) responseObserver);
+          break;
+        case METHODID_SUGGEST_INSPECT:
+          serviceImpl.suggestInspect((perseus.ShoulderServiceClass.painLabelListQuery) request,
               (io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.ShoulderInspectVOResponse>) responseObserver);
           break;
         default:
@@ -365,6 +620,9 @@ public final class ShoulderServiceGrpc {
               .setSchemaDescriptor(new ShoulderServiceFileDescriptorSupplier())
               .addMethod(getPainLabelListMethod())
               .addMethod(getInspectRecordsMethod())
+              .addMethod(getDeleteInspectMethod())
+              .addMethod(getSaveInspectListMethod())
+              .addMethod(getSuggestInspectMethod())
               .build();
         }
       }

@@ -16,6 +16,72 @@
     "application/json"
   ],
   "paths": {
+    "/inquiry/algo/suggest": {
+      "get": {
+        "summary": "根据单号查询检的算法推荐",
+        "operationId": "ShoulderService_SuggestInspect",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/perseusShoulderInspectVOResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "medicalRecordId",
+            "description": "问诊单id",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "ShoulderService"
+        ]
+      }
+    },
+    "/inquiry/inspect/delete": {
+      "get": {
+        "summary": "检根据问诊单号删除所有记录",
+        "operationId": "ShoulderService_DeleteInspect",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/perseusShoulderFlagResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "medicalRecordId",
+            "description": "问诊单id",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "ShoulderService"
+        ]
+      }
+    },
     "/inquiry/inspect/records": {
       "get": {
         "summary": "根据单号查询检列表数据",
@@ -42,6 +108,39 @@
             "required": false,
             "type": "integer",
             "format": "int32"
+          }
+        ],
+        "tags": [
+          "ShoulderService"
+        ]
+      }
+    },
+    "/inquiry/inspect/saveList": {
+      "post": {
+        "summary": "批量新增肩膀区域检标签记录",
+        "operationId": "ShoulderService_SaveInspectList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/perseusShoulderFlagResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/perseusShoulderInspectAddReqDTORequest"
+            }
           }
         ],
         "tags": [
@@ -84,6 +183,42 @@
     }
   },
   "definitions": {
+    "perseusShoulderFlagResponse": {
+      "type": "object",
+      "properties": {
+        "flag": {
+          "type": "boolean",
+          "title": "创建成功与否"
+        }
+      }
+    },
+    "perseusShoulderInspectAddReqDTORequest": {
+      "type": "object",
+      "properties": {
+        "medicalRecordId": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "signList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusSign"
+          }
+        },
+        "westList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusWest"
+          }
+        },
+        "source": {
+          "type": "integer",
+          "format": "int32"
+        }
+      }
+    },
     "perseusShoulderInspectVOResponse": {
       "type": "object",
       "properties": {
