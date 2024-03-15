@@ -16,6 +16,16 @@ service ShoulderService{
       get: "/v1/pain/label/list"
     };
   };
+
+  //根据单号查询检列表数据
+  rpc InspectRecords(painLabelListQuery) returns (ShoulderInspectVOResponse){
+    option (google.api.http) = {
+      get: "/inquiry/inspect/records"
+    };
+  };
+
+  //检根据问诊单号删除所有记录
+
 }
 
 message painLabelListQuery{
@@ -36,4 +46,20 @@ message painLabelListQueryResponse{
 
   bool diagnosis = 5;
 
+}
+
+message ShoulderInspectVOResponse{
+  int32 medicalRecordId = 1;
+  repeated Sign signList = 2;
+  repeated West westList = 3;
+}
+
+message Sign {
+  string item = 1;
+  string yType = 2;
+}
+
+message West {
+  string item = 1;
+  string result = 2;
 }
