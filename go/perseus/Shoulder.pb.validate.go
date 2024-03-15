@@ -423,6 +423,181 @@ var _ interface {
 	ErrorName() string
 } = ShoulderInspectVOResponseValidationError{}
 
+// Validate checks the field values on ShoulderInspectAddReqDTORequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ShoulderInspectAddReqDTORequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ShoulderInspectAddReqDTORequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// ShoulderInspectAddReqDTORequestMultiError, or nil if none found.
+func (m *ShoulderInspectAddReqDTORequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ShoulderInspectAddReqDTORequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MedicalRecordId
+
+	for idx, item := range m.GetSignList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ShoulderInspectAddReqDTORequestValidationError{
+						field:  fmt.Sprintf("SignList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ShoulderInspectAddReqDTORequestValidationError{
+						field:  fmt.Sprintf("SignList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ShoulderInspectAddReqDTORequestValidationError{
+					field:  fmt.Sprintf("SignList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	for idx, item := range m.GetWestList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ShoulderInspectAddReqDTORequestValidationError{
+						field:  fmt.Sprintf("WestList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ShoulderInspectAddReqDTORequestValidationError{
+						field:  fmt.Sprintf("WestList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ShoulderInspectAddReqDTORequestValidationError{
+					field:  fmt.Sprintf("WestList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	// no validation rules for Source
+
+	if len(errors) > 0 {
+		return ShoulderInspectAddReqDTORequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// ShoulderInspectAddReqDTORequestMultiError is an error wrapping multiple
+// validation errors returned by ShoulderInspectAddReqDTORequest.ValidateAll()
+// if the designated constraints aren't met.
+type ShoulderInspectAddReqDTORequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ShoulderInspectAddReqDTORequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ShoulderInspectAddReqDTORequestMultiError) AllErrors() []error { return m }
+
+// ShoulderInspectAddReqDTORequestValidationError is the validation error
+// returned by ShoulderInspectAddReqDTORequest.Validate if the designated
+// constraints aren't met.
+type ShoulderInspectAddReqDTORequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ShoulderInspectAddReqDTORequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ShoulderInspectAddReqDTORequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ShoulderInspectAddReqDTORequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ShoulderInspectAddReqDTORequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ShoulderInspectAddReqDTORequestValidationError) ErrorName() string {
+	return "ShoulderInspectAddReqDTORequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ShoulderInspectAddReqDTORequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sShoulderInspectAddReqDTORequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ShoulderInspectAddReqDTORequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ShoulderInspectAddReqDTORequestValidationError{}
+
 // Validate checks the field values on Sign with the rules defined in the proto
 // definition for this message. If any rules are violated, the first error
 // encountered is returned, or nil if there are no violations.
@@ -626,3 +801,107 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = WestValidationError{}
+
+// Validate checks the field values on ShoulderFlagResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ShoulderFlagResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ShoulderFlagResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ShoulderFlagResponseMultiError, or nil if none found.
+func (m *ShoulderFlagResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ShoulderFlagResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Flag
+
+	if len(errors) > 0 {
+		return ShoulderFlagResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// ShoulderFlagResponseMultiError is an error wrapping multiple validation
+// errors returned by ShoulderFlagResponse.ValidateAll() if the designated
+// constraints aren't met.
+type ShoulderFlagResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ShoulderFlagResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ShoulderFlagResponseMultiError) AllErrors() []error { return m }
+
+// ShoulderFlagResponseValidationError is the validation error returned by
+// ShoulderFlagResponse.Validate if the designated constraints aren't met.
+type ShoulderFlagResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ShoulderFlagResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ShoulderFlagResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ShoulderFlagResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ShoulderFlagResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ShoulderFlagResponseValidationError) ErrorName() string {
+	return "ShoulderFlagResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ShoulderFlagResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sShoulderFlagResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ShoulderFlagResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ShoulderFlagResponseValidationError{}
