@@ -160,7 +160,7 @@ message SaveWatchRequest {
   int32 medicalRecordId = 1;
   // 勾选检查项目 0:未勾选 1:勾选全身检查
   optional int32 checkProject = 2;
-  // 红外检查结果
+  // 红外检查结果 a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
   string watchStatus = 3;
 }
 
