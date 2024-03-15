@@ -159,7 +159,9 @@ message SaveWatchRequest {
   // 就诊单号
   int32 medicalRecordId = 1;
   // 勾选检查项目 0:未勾选 1:勾选全身检查
-  int32 checkProject = 2;
+  optional int32 checkProject = 2;
+  // 红外检查结果
+  string watchResult = 3;
 }
 
 message SaveWatchResponse {
