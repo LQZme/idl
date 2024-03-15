@@ -10068,10 +10068,39 @@ public final class AskWatchTouch {
      * 勾选检查项目 0:未勾选 1:勾选全身检查
      * </pre>
      *
-     * <code>int32 checkProject = 2;</code>
+     * <code>optional int32 checkProject = 2;</code>
+     * @return Whether the checkProject field is set.
+     */
+    boolean hasCheckProject();
+    /**
+     * <pre>
+     * 勾选检查项目 0:未勾选 1:勾选全身检查
+     * </pre>
+     *
+     * <code>optional int32 checkProject = 2;</code>
      * @return The checkProject.
      */
     int getCheckProject();
+
+    /**
+     * <pre>
+     * 红外检查结果 a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+     * </pre>
+     *
+     * <code>string watchStatus = 3;</code>
+     * @return The watchStatus.
+     */
+    java.lang.String getWatchStatus();
+    /**
+     * <pre>
+     * 红外检查结果 a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+     * </pre>
+     *
+     * <code>string watchStatus = 3;</code>
+     * @return The bytes for watchStatus.
+     */
+    com.google.protobuf.ByteString
+        getWatchStatusBytes();
   }
   /**
    * Protobuf type {@code perseus.SaveWatchRequest}
@@ -10086,6 +10115,7 @@ public final class AskWatchTouch {
       super(builder);
     }
     private SaveWatchRequest() {
+      watchStatus_ = "";
     }
 
     @java.lang.Override
@@ -10108,6 +10138,7 @@ public final class AskWatchTouch {
               perseus.AskWatchTouch.SaveWatchRequest.class, perseus.AskWatchTouch.SaveWatchRequest.Builder.class);
     }
 
+    private int bitField0_;
     public static final int MEDICALRECORDID_FIELD_NUMBER = 1;
     private int medicalRecordId_ = 0;
     /**
@@ -10130,12 +10161,71 @@ public final class AskWatchTouch {
      * 勾选检查项目 0:未勾选 1:勾选全身检查
      * </pre>
      *
-     * <code>int32 checkProject = 2;</code>
+     * <code>optional int32 checkProject = 2;</code>
+     * @return Whether the checkProject field is set.
+     */
+    @java.lang.Override
+    public boolean hasCheckProject() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * 勾选检查项目 0:未勾选 1:勾选全身检查
+     * </pre>
+     *
+     * <code>optional int32 checkProject = 2;</code>
      * @return The checkProject.
      */
     @java.lang.Override
     public int getCheckProject() {
       return checkProject_;
+    }
+
+    public static final int WATCHSTATUS_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object watchStatus_ = "";
+    /**
+     * <pre>
+     * 红外检查结果 a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+     * </pre>
+     *
+     * <code>string watchStatus = 3;</code>
+     * @return The watchStatus.
+     */
+    @java.lang.Override
+    public java.lang.String getWatchStatus() {
+      java.lang.Object ref = watchStatus_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        watchStatus_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 红外检查结果 a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+     * </pre>
+     *
+     * <code>string watchStatus = 3;</code>
+     * @return The bytes for watchStatus.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getWatchStatusBytes() {
+      java.lang.Object ref = watchStatus_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        watchStatus_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -10155,8 +10245,11 @@ public final class AskWatchTouch {
       if (medicalRecordId_ != 0) {
         output.writeInt32(1, medicalRecordId_);
       }
-      if (checkProject_ != 0) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeInt32(2, checkProject_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(watchStatus_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, watchStatus_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -10171,9 +10264,12 @@ public final class AskWatchTouch {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(1, medicalRecordId_);
       }
-      if (checkProject_ != 0) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(2, checkProject_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(watchStatus_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, watchStatus_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -10192,8 +10288,13 @@ public final class AskWatchTouch {
 
       if (getMedicalRecordId()
           != other.getMedicalRecordId()) return false;
-      if (getCheckProject()
-          != other.getCheckProject()) return false;
+      if (hasCheckProject() != other.hasCheckProject()) return false;
+      if (hasCheckProject()) {
+        if (getCheckProject()
+            != other.getCheckProject()) return false;
+      }
+      if (!getWatchStatus()
+          .equals(other.getWatchStatus())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -10207,8 +10308,12 @@ public final class AskWatchTouch {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + MEDICALRECORDID_FIELD_NUMBER;
       hash = (53 * hash) + getMedicalRecordId();
-      hash = (37 * hash) + CHECKPROJECT_FIELD_NUMBER;
-      hash = (53 * hash) + getCheckProject();
+      if (hasCheckProject()) {
+        hash = (37 * hash) + CHECKPROJECT_FIELD_NUMBER;
+        hash = (53 * hash) + getCheckProject();
+      }
+      hash = (37 * hash) + WATCHSTATUS_FIELD_NUMBER;
+      hash = (53 * hash) + getWatchStatus().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -10342,6 +10447,7 @@ public final class AskWatchTouch {
         bitField0_ = 0;
         medicalRecordId_ = 0;
         checkProject_ = 0;
+        watchStatus_ = "";
         return this;
       }
 
@@ -10378,9 +10484,15 @@ public final class AskWatchTouch {
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.medicalRecordId_ = medicalRecordId_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.checkProject_ = checkProject_;
+          to_bitField0_ |= 0x00000001;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.watchStatus_ = watchStatus_;
+        }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -10430,8 +10542,13 @@ public final class AskWatchTouch {
         if (other.getMedicalRecordId() != 0) {
           setMedicalRecordId(other.getMedicalRecordId());
         }
-        if (other.getCheckProject() != 0) {
+        if (other.hasCheckProject()) {
           setCheckProject(other.getCheckProject());
+        }
+        if (!other.getWatchStatus().isEmpty()) {
+          watchStatus_ = other.watchStatus_;
+          bitField0_ |= 0x00000004;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -10469,6 +10586,11 @@ public final class AskWatchTouch {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
+              case 26: {
+                watchStatus_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -10536,7 +10658,19 @@ public final class AskWatchTouch {
        * 勾选检查项目 0:未勾选 1:勾选全身检查
        * </pre>
        *
-       * <code>int32 checkProject = 2;</code>
+       * <code>optional int32 checkProject = 2;</code>
+       * @return Whether the checkProject field is set.
+       */
+      @java.lang.Override
+      public boolean hasCheckProject() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       * 勾选检查项目 0:未勾选 1:勾选全身检查
+       * </pre>
+       *
+       * <code>optional int32 checkProject = 2;</code>
        * @return The checkProject.
        */
       @java.lang.Override
@@ -10548,7 +10682,7 @@ public final class AskWatchTouch {
        * 勾选检查项目 0:未勾选 1:勾选全身检查
        * </pre>
        *
-       * <code>int32 checkProject = 2;</code>
+       * <code>optional int32 checkProject = 2;</code>
        * @param value The checkProject to set.
        * @return This builder for chaining.
        */
@@ -10564,12 +10698,104 @@ public final class AskWatchTouch {
        * 勾选检查项目 0:未勾选 1:勾选全身检查
        * </pre>
        *
-       * <code>int32 checkProject = 2;</code>
+       * <code>optional int32 checkProject = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckProject() {
         bitField0_ = (bitField0_ & ~0x00000002);
         checkProject_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object watchStatus_ = "";
+      /**
+       * <pre>
+       * 红外检查结果 a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+       * </pre>
+       *
+       * <code>string watchStatus = 3;</code>
+       * @return The watchStatus.
+       */
+      public java.lang.String getWatchStatus() {
+        java.lang.Object ref = watchStatus_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          watchStatus_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 红外检查结果 a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+       * </pre>
+       *
+       * <code>string watchStatus = 3;</code>
+       * @return The bytes for watchStatus.
+       */
+      public com.google.protobuf.ByteString
+          getWatchStatusBytes() {
+        java.lang.Object ref = watchStatus_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          watchStatus_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 红外检查结果 a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+       * </pre>
+       *
+       * <code>string watchStatus = 3;</code>
+       * @param value The watchStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWatchStatus(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        watchStatus_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 红外检查结果 a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+       * </pre>
+       *
+       * <code>string watchStatus = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWatchStatus() {
+        watchStatus_ = getDefaultInstance().getWatchStatus();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 红外检查结果 a: 未开检查 b:已开检查未出报告 c:已开检查已出报告
+       * </pre>
+       *
+       * <code>string watchStatus = 3;</code>
+       * @param value The bytes for watchStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWatchStatusBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        watchStatus_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -19083,53 +19309,54 @@ public final class AskWatchTouch {
       "\n\013watchStatus\030\001 \001(\t\"2\n\027QueryWatchAnswerR" +
       "equest\022\027\n\017medicalRecordId\030\001 \001(\005\"E\n\030Query" +
       "WatchAnswerResponse\022\023\n\013watchStatus\030\001 \001(\t" +
-      "\022\024\n\014checkProject\030\002 \001(\t\"A\n\020SaveWatchReque" +
-      "st\022\027\n\017medicalRecordId\030\001 \001(\005\022\024\n\014checkProj" +
-      "ect\030\002 \001(\005\"#\n\021SaveWatchResponse\022\016\n\006result" +
-      "\030\001 \001(\010\"8\n\035QueryTouchAnswerFromAiRequest\022" +
-      "\027\n\017medicalRecordId\030\001 \001(\005\".\n\036QueryTouchAn" +
-      "swerFromAiResponse\022\014\n\004code\030\001 \001(\t\":\n\037Quer" +
-      "yTouchAnswerFormUserRequest\022\027\n\017medicalRe" +
-      "cordId\030\001 \001(\005\"\253\001\n QueryTouchAnswerFormUse" +
-      "rResponse\022\037\n\004bone\030\001 \003(\0132\021.perseus.ItemDa" +
-      "ta\022!\n\006muscle\030\002 \003(\0132\021.perseus.ItemData\022!\n" +
-      "\006tendon\030\003 \003(\0132\021.perseus.ItemData\022 \n\005burs" +
-      "a\030\004 \003(\0132\021.perseus.ItemData\"\315\001\n\026SaveTouch" +
-      "AnswerRequest\022\037\n\004bone\030\001 \003(\0132\021.perseus.It" +
-      "emData\022!\n\006muscle\030\002 \003(\0132\021.perseus.ItemDat" +
-      "a\022!\n\006tendon\030\003 \003(\0132\021.perseus.ItemData\022 \n\005" +
-      "bursa\030\004 \003(\0132\021.perseus.ItemData\022\027\n\017medica" +
-      "lRecordId\030\005 \001(\005\022\021\n\tcheckType\030\006 \001(\t\"%\n\010It" +
-      "emData\022\n\n\002id\030\001 \001(\t\022\r\n\005yType\030\002 \001(\t\")\n\027Sav" +
-      "eTouchAnswerResponse\022\016\n\006result\030\001 \001(\0102\375\007\n" +
-      "\024AskWatchTouchService\022z\n\022QueryInquiryAns" +
-      "wer\022\".perseus.QueryInquiryAnswerRequest\032" +
-      "#.perseus.QueryInquiryAnswerResponse\"\033\202\323" +
-      "\344\223\002\025\022\023/queryInquiryAnswer\022y\n\021SaveInquiry" +
-      "Answer\022!.perseus.SaveInquiryAnswerReques" +
-      "t\032\".perseus.SaveInquiryAnswerResponse\"\035\202" +
-      "\323\344\223\002\027\"\022/saveInquiryAnswer:\001*\022~\n\023QueryInf" +
-      "raredReport\022#.perseus.QueryInfraredRepor" +
-      "tRequest\032$.perseus.QueryInfraredReportRe" +
-      "sponse\"\034\202\323\344\223\002\026\022\024/queryInfraredReport\022r\n\020" +
-      "QueryWatchAnswer\022 .perseus.QueryWatchAns" +
-      "werRequest\032!.perseus.QueryWatchAnswerRes" +
-      "ponse\"\031\202\323\344\223\002\023\022\021/queryWatchAnswer\022e\n\017Save" +
-      "WatchResult\022\031.perseus.SaveWatchRequest\032\032" +
-      ".perseus.SaveWatchResponse\"\033\202\323\344\223\002\025\"\020/sav" +
-      "eWatchResult:\001*\022\212\001\n\026QueryTouchAnswerFrom" +
-      "Ai\022&.perseus.QueryTouchAnswerFromAiReque" +
-      "st\032\'.perseus.QueryTouchAnswerFromAiRespo" +
-      "nse\"\037\202\323\344\223\002\031\022\027/queryTouchAnswerFromAi\022\222\001\n" +
-      "\030QueryTouchAnswerFormUser\022(.perseus.Quer" +
-      "yTouchAnswerFormUserRequest\032).perseus.Qu" +
-      "eryTouchAnswerFormUserResponse\"!\202\323\344\223\002\033\022\031" +
-      "/queryTouchAnswerFromUser\022q\n\017SaveTouchAn" +
-      "swer\022\037.perseus.SaveTouchAnswerRequest\032 ." +
-      "perseus.SaveTouchAnswerResponse\"\033\202\323\344\223\002\025\"" +
-      "\020/saveTouchAnswer:\001*BC\n\007perseusB\rAskWatc" +
-      "hTouchZ)gitlab.yzygs.com/physician/idl/g" +
-      "o/perseusb\006proto3"
+      "\022\024\n\014checkProject\030\002 \001(\t\"l\n\020SaveWatchReque" +
+      "st\022\027\n\017medicalRecordId\030\001 \001(\005\022\031\n\014checkProj" +
+      "ect\030\002 \001(\005H\000\210\001\001\022\023\n\013watchStatus\030\003 \001(\tB\017\n\r_" +
+      "checkProject\"#\n\021SaveWatchResponse\022\016\n\006res" +
+      "ult\030\001 \001(\010\"8\n\035QueryTouchAnswerFromAiReque" +
+      "st\022\027\n\017medicalRecordId\030\001 \001(\005\".\n\036QueryTouc" +
+      "hAnswerFromAiResponse\022\014\n\004code\030\001 \001(\t\":\n\037Q" +
+      "ueryTouchAnswerFormUserRequest\022\027\n\017medica" +
+      "lRecordId\030\001 \001(\005\"\253\001\n QueryTouchAnswerForm" +
+      "UserResponse\022\037\n\004bone\030\001 \003(\0132\021.perseus.Ite" +
+      "mData\022!\n\006muscle\030\002 \003(\0132\021.perseus.ItemData" +
+      "\022!\n\006tendon\030\003 \003(\0132\021.perseus.ItemData\022 \n\005b" +
+      "ursa\030\004 \003(\0132\021.perseus.ItemData\"\315\001\n\026SaveTo" +
+      "uchAnswerRequest\022\037\n\004bone\030\001 \003(\0132\021.perseus" +
+      ".ItemData\022!\n\006muscle\030\002 \003(\0132\021.perseus.Item" +
+      "Data\022!\n\006tendon\030\003 \003(\0132\021.perseus.ItemData\022" +
+      " \n\005bursa\030\004 \003(\0132\021.perseus.ItemData\022\027\n\017med" +
+      "icalRecordId\030\005 \001(\005\022\021\n\tcheckType\030\006 \001(\t\"%\n" +
+      "\010ItemData\022\n\n\002id\030\001 \001(\t\022\r\n\005yType\030\002 \001(\t\")\n\027" +
+      "SaveTouchAnswerResponse\022\016\n\006result\030\001 \001(\0102" +
+      "\375\007\n\024AskWatchTouchService\022z\n\022QueryInquiry" +
+      "Answer\022\".perseus.QueryInquiryAnswerReque" +
+      "st\032#.perseus.QueryInquiryAnswerResponse\"" +
+      "\033\202\323\344\223\002\025\022\023/queryInquiryAnswer\022y\n\021SaveInqu" +
+      "iryAnswer\022!.perseus.SaveInquiryAnswerReq" +
+      "uest\032\".perseus.SaveInquiryAnswerResponse" +
+      "\"\035\202\323\344\223\002\027\"\022/saveInquiryAnswer:\001*\022~\n\023Query" +
+      "InfraredReport\022#.perseus.QueryInfraredRe" +
+      "portRequest\032$.perseus.QueryInfraredRepor" +
+      "tResponse\"\034\202\323\344\223\002\026\022\024/queryInfraredReport\022" +
+      "r\n\020QueryWatchAnswer\022 .perseus.QueryWatch" +
+      "AnswerRequest\032!.perseus.QueryWatchAnswer" +
+      "Response\"\031\202\323\344\223\002\023\022\021/queryWatchAnswer\022e\n\017S" +
+      "aveWatchResult\022\031.perseus.SaveWatchReques" +
+      "t\032\032.perseus.SaveWatchResponse\"\033\202\323\344\223\002\025\"\020/" +
+      "saveWatchResult:\001*\022\212\001\n\026QueryTouchAnswerF" +
+      "romAi\022&.perseus.QueryTouchAnswerFromAiRe" +
+      "quest\032\'.perseus.QueryTouchAnswerFromAiRe" +
+      "sponse\"\037\202\323\344\223\002\031\022\027/queryTouchAnswerFromAi\022" +
+      "\222\001\n\030QueryTouchAnswerFormUser\022(.perseus.Q" +
+      "ueryTouchAnswerFormUserRequest\032).perseus" +
+      ".QueryTouchAnswerFormUserResponse\"!\202\323\344\223\002" +
+      "\033\022\031/queryTouchAnswerFromUser\022q\n\017SaveTouc" +
+      "hAnswer\022\037.perseus.SaveTouchAnswerRequest" +
+      "\032 .perseus.SaveTouchAnswerResponse\"\033\202\323\344\223" +
+      "\002\025\"\020/saveTouchAnswer:\001*BC\n\007perseusB\rAskW" +
+      "atchTouchZ)gitlab.yzygs.com/physician/id" +
+      "l/go/perseusb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -19190,7 +19417,7 @@ public final class AskWatchTouch {
     internal_static_perseus_SaveWatchRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_SaveWatchRequest_descriptor,
-        new java.lang.String[] { "MedicalRecordId", "CheckProject", });
+        new java.lang.String[] { "MedicalRecordId", "CheckProject", "WatchStatus", "CheckProject", });
     internal_static_perseus_SaveWatchResponse_descriptor =
       getDescriptor().getMessageTypes().get(9);
     internal_static_perseus_SaveWatchResponse_fieldAccessorTable = new

@@ -908,7 +908,11 @@ func (m *SaveWatchRequest) validate(all bool) error {
 
 	// no validation rules for MedicalRecordId
 
-	// no validation rules for CheckProject
+	// no validation rules for WatchStatus
+
+	if m.CheckProject != nil {
+		// no validation rules for CheckProject
+	}
 
 	if len(errors) > 0 {
 		return SaveWatchRequestMultiError(errors)

@@ -25558,6 +25558,10 @@
 					"format": "int32",
 					"title": "就诊单号",
 					"type": "integer"
+				},
+				"watchStatus": {
+					"title": "红外检查结果 a: 未开检查 b:已开检查未出报告 c:已开检查已出报告",
+					"type": "string"
 				}
 			},
 			"type": "object"
