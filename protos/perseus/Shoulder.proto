@@ -25,6 +25,27 @@ service ShoulderService{
   };
 
   //检根据问诊单号删除所有记录
+  rpc DeleteInspect(painLabelListQuery) returns (ShoulderFlagResponse){
+    option (google.api.http) = {
+      get: "/inquiry/inspect/delete"
+    };
+  };
+
+  //批量新增肩膀区域检标签记录
+  rpc SaveInspectList(ShoulderInspectAddReqDTORequest) returns (ShoulderFlagResponse){
+    option (google.api.http) = {
+      post: "/inquiry/inspect/saveList"
+      body: "*"
+    };
+  };
+
+
+  //根据单号查询检的算法推荐
+  rpc SuggestInspect(painLabelListQuery) returns (ShoulderInspectVOResponse){
+    option (google.api.http) = {
+      get: "/inquiry/algo/suggest"
+    };
+  };
 
 }
 
@@ -54,6 +75,13 @@ message ShoulderInspectVOResponse{
   repeated West westList = 3;
 }
 
+message ShoulderInspectAddReqDTORequest{
+  int32 medicalRecordId = 1;
+  repeated Sign signList = 2;
+  repeated West westList = 3;
+  int32 source = 4;
+}
+
 message Sign {
   string item = 1;
   string yType = 2;
@@ -62,4 +90,9 @@ message Sign {
 message West {
   string item = 1;
   string result = 2;
+}
+
+message ShoulderFlagResponse {
+  // 创建成功与否
+  bool flag = 1;
 }
