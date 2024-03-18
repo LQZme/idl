@@ -8481,20 +8481,6 @@
 						"name": "filter",
 						"required": false,
 						"type": "string"
-					},
-					{
-						"description": "搜索条件，开始日期",
-						"in": "query",
-						"name": "start_time",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "搜索条件，结束日期",
-						"in": "query",
-						"name": "end_time",
-						"required": false,
-						"type": "string"
 					}
 				],
 				"responses": {
@@ -8651,6 +8637,20 @@
 						"format": "int64",
 						"in": "query",
 						"name": "page_size",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "开始时间",
+						"in": "query",
+						"name": "start_time",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "结束时间",
+						"in": "query",
+						"name": "end_time",
 						"required": false,
 						"type": "string"
 					}
