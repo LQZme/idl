@@ -3286,6 +3286,46 @@ public final class PatientOuterClass {
      */
     com.google.protobuf.ByteString
         getFilterBytes();
+
+    /**
+     * <pre>
+     * 搜索条件，开始日期
+     * </pre>
+     *
+     * <code>string start_time = 2;</code>
+     * @return The startTime.
+     */
+    java.lang.String getStartTime();
+    /**
+     * <pre>
+     * 搜索条件，开始日期
+     * </pre>
+     *
+     * <code>string start_time = 2;</code>
+     * @return The bytes for startTime.
+     */
+    com.google.protobuf.ByteString
+        getStartTimeBytes();
+
+    /**
+     * <pre>
+     * 搜索条件，结束日期
+     * </pre>
+     *
+     * <code>string end_time = 3;</code>
+     * @return The endTime.
+     */
+    java.lang.String getEndTime();
+    /**
+     * <pre>
+     * 搜索条件，结束日期
+     * </pre>
+     *
+     * <code>string end_time = 3;</code>
+     * @return The bytes for endTime.
+     */
+    com.google.protobuf.ByteString
+        getEndTimeBytes();
   }
   /**
    * Protobuf type {@code apollo.patient.ListRequest}
@@ -3301,6 +3341,8 @@ public final class PatientOuterClass {
     }
     private ListRequest() {
       filter_ = "";
+      startTime_ = "";
+      endTime_ = "";
     }
 
     @java.lang.Override
@@ -3370,6 +3412,100 @@ public final class PatientOuterClass {
       }
     }
 
+    public static final int START_TIME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object startTime_ = "";
+    /**
+     * <pre>
+     * 搜索条件，开始日期
+     * </pre>
+     *
+     * <code>string start_time = 2;</code>
+     * @return The startTime.
+     */
+    @java.lang.Override
+    public java.lang.String getStartTime() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        startTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 搜索条件，开始日期
+     * </pre>
+     *
+     * <code>string start_time = 2;</code>
+     * @return The bytes for startTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getStartTimeBytes() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        startTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int END_TIME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object endTime_ = "";
+    /**
+     * <pre>
+     * 搜索条件，结束日期
+     * </pre>
+     *
+     * <code>string end_time = 3;</code>
+     * @return The endTime.
+     */
+    @java.lang.Override
+    public java.lang.String getEndTime() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        endTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 搜索条件，结束日期
+     * </pre>
+     *
+     * <code>string end_time = 3;</code>
+     * @return The bytes for endTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEndTimeBytes() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        endTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3387,6 +3523,12 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(filter_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, filter_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, startTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, endTime_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3398,6 +3540,12 @@ public final class PatientOuterClass {
       size = 0;
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(filter_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, filter_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, startTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, endTime_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3416,6 +3564,10 @@ public final class PatientOuterClass {
 
       if (!getFilter()
           .equals(other.getFilter())) return false;
+      if (!getStartTime()
+          .equals(other.getStartTime())) return false;
+      if (!getEndTime()
+          .equals(other.getEndTime())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3429,6 +3581,10 @@ public final class PatientOuterClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + FILTER_FIELD_NUMBER;
       hash = (53 * hash) + getFilter().hashCode();
+      hash = (37 * hash) + START_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStartTime().hashCode();
+      hash = (37 * hash) + END_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getEndTime().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3561,6 +3717,8 @@ public final class PatientOuterClass {
         super.clear();
         bitField0_ = 0;
         filter_ = "";
+        startTime_ = "";
+        endTime_ = "";
         return this;
       }
 
@@ -3596,6 +3754,12 @@ public final class PatientOuterClass {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.filter_ = filter_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.startTime_ = startTime_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.endTime_ = endTime_;
         }
       }
 
@@ -3648,6 +3812,16 @@ public final class PatientOuterClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
+        if (!other.getStartTime().isEmpty()) {
+          startTime_ = other.startTime_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getEndTime().isEmpty()) {
+          endTime_ = other.endTime_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3679,6 +3853,16 @@ public final class PatientOuterClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
+              case 18: {
+                startTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                endTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3784,6 +3968,190 @@ public final class PatientOuterClass {
         checkByteStringIsUtf8(value);
         filter_ = value;
         bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object startTime_ = "";
+      /**
+       * <pre>
+       * 搜索条件，开始日期
+       * </pre>
+       *
+       * <code>string start_time = 2;</code>
+       * @return The startTime.
+       */
+      public java.lang.String getStartTime() {
+        java.lang.Object ref = startTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          startTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 搜索条件，开始日期
+       * </pre>
+       *
+       * <code>string start_time = 2;</code>
+       * @return The bytes for startTime.
+       */
+      public com.google.protobuf.ByteString
+          getStartTimeBytes() {
+        java.lang.Object ref = startTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          startTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 搜索条件，开始日期
+       * </pre>
+       *
+       * <code>string start_time = 2;</code>
+       * @param value The startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        startTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 搜索条件，开始日期
+       * </pre>
+       *
+       * <code>string start_time = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartTime() {
+        startTime_ = getDefaultInstance().getStartTime();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 搜索条件，开始日期
+       * </pre>
+       *
+       * <code>string start_time = 2;</code>
+       * @param value The bytes for startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        startTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object endTime_ = "";
+      /**
+       * <pre>
+       * 搜索条件，结束日期
+       * </pre>
+       *
+       * <code>string end_time = 3;</code>
+       * @return The endTime.
+       */
+      public java.lang.String getEndTime() {
+        java.lang.Object ref = endTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          endTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 搜索条件，结束日期
+       * </pre>
+       *
+       * <code>string end_time = 3;</code>
+       * @return The bytes for endTime.
+       */
+      public com.google.protobuf.ByteString
+          getEndTimeBytes() {
+        java.lang.Object ref = endTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          endTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 搜索条件，结束日期
+       * </pre>
+       *
+       * <code>string end_time = 3;</code>
+       * @param value The endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        endTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 搜索条件，结束日期
+       * </pre>
+       *
+       * <code>string end_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEndTime() {
+        endTime_ = getDefaultInstance().getEndTime();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 搜索条件，结束日期
+       * </pre>
+       *
+       * <code>string end_time = 3;</code>
+       * @param value The bytes for endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        endTime_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -8602,28 +8970,28 @@ public final class PatientOuterClass {
       "\022\017\n\007city_id\030\017 \001(\003\022\021\n\tcounty_id\030\020 \001(\003\022\017\n\007" +
       "address\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\023\n\013creat" +
       "e_time\030\n \001(\t\022\025\n\routpatient_id\030\026 \001(\t\022\024\n\014i" +
-      "npatient_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\"\035\n" +
-      "\013ListRequest\022\016\n\006filter\030\001 \001(\t\"A\n\014ListResp" +
-      "onse\0221\n\010patients\030\001 \003(\0132\037.apollo.patient." +
-      "PatientResponse\" \n\nGetRequest\022\022\n\npatient" +
-      "_id\030\001 \001(\t\"\322\002\n\017PatientResponse\022\014\n\004name\030\002 " +
-      "\001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\017\n\007id" +
-      "_card\030\005 \001(\t\022\022\n\noccupation\030\006 \001(\t\022\020\n\010provi" +
-      "nce\030\013 \001(\t\022\014\n\004city\030\014 \001(\t\022\016\n\006county\030\r \001(\t\022" +
-      "\023\n\013province_id\030\016 \001(\003\022\017\n\007city_id\030\017 \001(\003\022\021\n" +
-      "\tcounty_id\030\020 \001(\003\022\017\n\007address\030\010 \001(\t\022\020\n\010bir" +
-      "thday\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\022\025\n\routp" +
-      "atient_id\030\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(\t\022\022\n" +
-      "\npatient_id\030\030 \001(\t\022\013\n\003age\030\007 \001(\0032\352\001\n\016Patie" +
-      "ntService\022B\n\014CreateUpdate\022\027.apollo.patie" +
-      "nt.Patient\032\027.apollo.patient.Patient\"\000\022V\n" +
-      "\004List\022\033.apollo.patient.ListRequest\032\034.apo" +
-      "llo.patient.ListResponse\"\023\202\323\344\223\002\r\022\013/v1/pa" +
-      "tient\022<\n\003Get\022\032.apollo.patient.GetRequest" +
-      "\032\027.apollo.patient.Patient\"\000BU\n\016apollo.pa" +
-      "tientB\021PatientOuterClassZ0gitlab.yzygs.c" +
-      "om/physician/idl/go/apollo/patientb\006prot" +
-      "o3"
+      "npatient_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\"C\n" +
+      "\013ListRequest\022\016\n\006filter\030\001 \001(\t\022\022\n\nstart_ti" +
+      "me\030\002 \001(\t\022\020\n\010end_time\030\003 \001(\t\"A\n\014ListRespon" +
+      "se\0221\n\010patients\030\001 \003(\0132\037.apollo.patient.Pa" +
+      "tientResponse\" \n\nGetRequest\022\022\n\npatient_i" +
+      "d\030\001 \001(\t\"\322\002\n\017PatientResponse\022\014\n\004name\030\002 \001(" +
+      "\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\017\n\007id_c" +
+      "ard\030\005 \001(\t\022\022\n\noccupation\030\006 \001(\t\022\020\n\010provinc" +
+      "e\030\013 \001(\t\022\014\n\004city\030\014 \001(\t\022\016\n\006county\030\r \001(\t\022\023\n" +
+      "\013province_id\030\016 \001(\003\022\017\n\007city_id\030\017 \001(\003\022\021\n\tc" +
+      "ounty_id\030\020 \001(\003\022\017\n\007address\030\010 \001(\t\022\020\n\010birth" +
+      "day\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\022\025\n\routpat" +
+      "ient_id\030\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(\t\022\022\n\np" +
+      "atient_id\030\030 \001(\t\022\013\n\003age\030\007 \001(\0032\352\001\n\016Patient" +
+      "Service\022B\n\014CreateUpdate\022\027.apollo.patient" +
+      ".Patient\032\027.apollo.patient.Patient\"\000\022V\n\004L" +
+      "ist\022\033.apollo.patient.ListRequest\032\034.apoll" +
+      "o.patient.ListResponse\"\023\202\323\344\223\002\r\022\013/v1/pati" +
+      "ent\022<\n\003Get\022\032.apollo.patient.GetRequest\032\027" +
+      ".apollo.patient.Patient\"\000BU\n\016apollo.pati" +
+      "entB\021PatientOuterClassZ0gitlab.yzygs.com" +
+      "/physician/idl/go/apollo/patientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -8642,7 +9010,7 @@ public final class PatientOuterClass {
     internal_static_apollo_patient_ListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_ListRequest_descriptor,
-        new java.lang.String[] { "Filter", });
+        new java.lang.String[] { "Filter", "StartTime", "EndTime", });
     internal_static_apollo_patient_ListResponse_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_patient_ListResponse_fieldAccessorTable = new
