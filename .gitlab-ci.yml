@@ -64,4 +64,4 @@ push_maven:
   when: manual
   interruptible: true
   only:
-    - tags
+    - branches
