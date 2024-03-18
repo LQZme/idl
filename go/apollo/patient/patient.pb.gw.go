@@ -106,7 +106,7 @@ var (
 )
 
 func request_PatientService_FastPatientList_0(ctx context.Context, marshaler runtime.Marshaler, client PatientServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq FastMedicalRecordPatientListRequest
+	var protoReq FastPatientLisRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -122,7 +122,7 @@ func request_PatientService_FastPatientList_0(ctx context.Context, marshaler run
 }
 
 func local_request_PatientService_FastPatientList_0(ctx context.Context, marshaler runtime.Marshaler, server PatientServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq FastMedicalRecordPatientListRequest
+	var protoReq FastPatientLisRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {

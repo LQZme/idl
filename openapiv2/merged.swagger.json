@@ -8527,6 +8527,13 @@
 						"name": "name",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
