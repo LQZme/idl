@@ -29,6 +29,8 @@ type ExternalTreatmentPlanServiceClient interface {
 	List(ctx context.Context, in *ListPlanRequest, opts ...grpc.CallOption) (*ListPlanResponse, error)
 	// 启用、停用
 	ChangeStatus(ctx context.Context, in *ChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 批量启用、停用
+	BatchChangeStatus(ctx context.Context, in *BatchChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 创建
 	Create(ctx context.Context, in *ExternalTreatmentPlan, opts ...grpc.CallOption) (*ExternalTreatmentPlan, error)
 	// 更新
@@ -70,6 +72,15 @@ func (c *externalTreatmentPlanServiceClient) ChangeStatus(ctx context.Context, i
 	return out, nil
 }
 
+func (c *externalTreatmentPlanServiceClient) BatchChangeStatus(ctx context.Context, in *BatchChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/BatchChangeStatus", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *externalTreatmentPlanServiceClient) Create(ctx context.Context, in *ExternalTreatmentPlan, opts ...grpc.CallOption) (*ExternalTreatmentPlan, error) {
 	out := new(ExternalTreatmentPlan)
 	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanService/Create", in, out, opts...)
@@ -98,6 +109,8 @@ type ExternalTreatmentPlanServiceServer interface {
 	List(context.Context, *ListPlanRequest) (*ListPlanResponse, error)
 	// 启用、停用
 	ChangeStatus(context.Context, *ChangePlanStatusRequest) (*emptypb.Empty, error)
+	// 批量启用、停用
+	BatchChangeStatus(context.Context, *BatchChangePlanStatusRequest) (*emptypb.Empty, error)
 	// 创建
 	Create(context.Context, *ExternalTreatmentPlan) (*ExternalTreatmentPlan, error)
 	// 更新
@@ -117,6 +130,9 @@ func (UnimplementedExternalTreatmentPlanServiceServer) List(context.Context, *Li
 }
 func (UnimplementedExternalTreatmentPlanServiceServer) ChangeStatus(context.Context, *ChangePlanStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
+}
+func (UnimplementedExternalTreatmentPlanServiceServer) BatchChangeStatus(context.Context, *BatchChangePlanStatusRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method BatchChangeStatus not implemented")
 }
 func (UnimplementedExternalTreatmentPlanServiceServer) Create(context.Context, *ExternalTreatmentPlan) (*ExternalTreatmentPlan, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
@@ -192,6 +208,24 @@ func _ExternalTreatmentPlanService_ChangeStatus_Handler(srv interface{}, ctx con
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExternalTreatmentPlanService_BatchChangeStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(BatchChangePlanStatusRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatmentPlanServiceServer).BatchChangeStatus(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanService/BatchChangeStatus",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatmentPlanServiceServer).BatchChangeStatus(ctx, req.(*BatchChangePlanStatusRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _ExternalTreatmentPlanService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(ExternalTreatmentPlan)
 	if err := dec(in); err != nil {
@@ -248,6 +282,10 @@ var ExternalTreatmentPlanService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _ExternalTreatmentPlanService_ChangeStatus_Handler,
 		},
 		{
+			MethodName: "BatchChangeStatus",
+			Handler:    _ExternalTreatmentPlanService_BatchChangeStatus_Handler,
+		},
+		{
 			MethodName: "Create",
 			Handler:    _ExternalTreatmentPlanService_Create_Handler,
 		},
@@ -270,6 +308,8 @@ type ExternalTreatmentPlanAllocationServiceClient interface {
 	List(ctx context.Context, in *ListPlanAllocationRequest, opts ...grpc.CallOption) (*ListPlanAllocationResponse, error)
 	// 启用、停用
 	ChangeStatus(ctx context.Context, in *ChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 批量启用、停用
+	BatchChangeStatus(ctx context.Context, in *BatchChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新授权配置
 	UpdatePlanAllocation(ctx context.Context, in *UpdatePlanAllocationRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
@@ -309,6 +349,15 @@ func (c *externalTreatmentPlanAllocationServiceClient) ChangeStatus(ctx context.
 	return out, nil
 }
 
+func (c *externalTreatmentPlanAllocationServiceClient) BatchChangeStatus(ctx context.Context, in *BatchChangeStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService/BatchChangeStatus", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *externalTreatmentPlanAllocationServiceClient) UpdatePlanAllocation(ctx context.Context, in *UpdatePlanAllocationRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService/UpdatePlanAllocation", in, out, opts...)
@@ -328,6 +377,8 @@ type ExternalTreatmentPlanAllocationServiceServer interface {
 	List(context.Context, *ListPlanAllocationRequest) (*ListPlanAllocationResponse, error)
 	// 启用、停用
 	ChangeStatus(context.Context, *ChangeStatusRequest) (*emptypb.Empty, error)
+	// 批量启用、停用
+	BatchChangeStatus(context.Context, *BatchChangeStatusRequest) (*emptypb.Empty, error)
 	// 更新授权配置
 	UpdatePlanAllocation(context.Context, *UpdatePlanAllocationRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedExternalTreatmentPlanAllocationServiceServer()
@@ -345,6 +396,9 @@ func (UnimplementedExternalTreatmentPlanAllocationServiceServer) List(context.Co
 }
 func (UnimplementedExternalTreatmentPlanAllocationServiceServer) ChangeStatus(context.Context, *ChangeStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
+}
+func (UnimplementedExternalTreatmentPlanAllocationServiceServer) BatchChangeStatus(context.Context, *BatchChangeStatusRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method BatchChangeStatus not implemented")
 }
 func (UnimplementedExternalTreatmentPlanAllocationServiceServer) UpdatePlanAllocation(context.Context, *UpdatePlanAllocationRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdatePlanAllocation not implemented")
@@ -417,6 +471,24 @@ func _ExternalTreatmentPlanAllocationService_ChangeStatus_Handler(srv interface{
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExternalTreatmentPlanAllocationService_BatchChangeStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(BatchChangeStatusRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalTreatmentPlanAllocationServiceServer).BatchChangeStatus(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.external_treatment_plan.ExternalTreatmentPlanAllocationService/BatchChangeStatus",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalTreatmentPlanAllocationServiceServer).BatchChangeStatus(ctx, req.(*BatchChangeStatusRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _ExternalTreatmentPlanAllocationService_UpdatePlanAllocation_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(UpdatePlanAllocationRequest)
 	if err := dec(in); err != nil {
@@ -453,6 +525,10 @@ var ExternalTreatmentPlanAllocationService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ChangeStatus",
 			Handler:    _ExternalTreatmentPlanAllocationService_ChangeStatus_Handler,
+		},
+		{
+			MethodName: "BatchChangeStatus",
+			Handler:    _ExternalTreatmentPlanAllocationService_BatchChangeStatus_Handler,
 		},
 		{
 			MethodName: "UpdatePlanAllocation",

@@ -139,6 +139,37 @@ public final class MedicinalMaterialServiceGrpc {
     return getDeleteMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest,
+      apollo.medicinal_material.MedicinalMaterialOuterClass.ListResponse> getSearchMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "Search",
+      requestType = apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest.class,
+      responseType = apollo.medicinal_material.MedicinalMaterialOuterClass.ListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest,
+      apollo.medicinal_material.MedicinalMaterialOuterClass.ListResponse> getSearchMethod() {
+    io.grpc.MethodDescriptor<apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest, apollo.medicinal_material.MedicinalMaterialOuterClass.ListResponse> getSearchMethod;
+    if ((getSearchMethod = MedicinalMaterialServiceGrpc.getSearchMethod) == null) {
+      synchronized (MedicinalMaterialServiceGrpc.class) {
+        if ((getSearchMethod = MedicinalMaterialServiceGrpc.getSearchMethod) == null) {
+          MedicinalMaterialServiceGrpc.getSearchMethod = getSearchMethod =
+              io.grpc.MethodDescriptor.<apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest, apollo.medicinal_material.MedicinalMaterialOuterClass.ListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Search"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.medicinal_material.MedicinalMaterialOuterClass.ListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicinalMaterialServiceMethodDescriptorSupplier("Search"))
+              .build();
+        }
+      }
+    }
+    return getSearchMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -227,6 +258,16 @@ public final class MedicinalMaterialServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeleteMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 搜索列表
+     * </pre>
+     */
+    public void search(apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest request,
+        io.grpc.stub.StreamObserver<apollo.medicinal_material.MedicinalMaterialOuterClass.ListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSearchMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -257,6 +298,13 @@ public final class MedicinalMaterialServiceGrpc {
                 apollo.medicinal_material.MedicinalMaterialOuterClass.DeleteRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_DELETE)))
+          .addMethod(
+            getSearchMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest,
+                apollo.medicinal_material.MedicinalMaterialOuterClass.ListResponse>(
+                  this, METHODID_SEARCH)))
           .build();
     }
   }
@@ -318,6 +366,17 @@ public final class MedicinalMaterialServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getDeleteMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 搜索列表
+     * </pre>
+     */
+    public void search(apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest request,
+        io.grpc.stub.StreamObserver<apollo.medicinal_material.MedicinalMaterialOuterClass.ListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getSearchMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -372,6 +431,16 @@ public final class MedicinalMaterialServiceGrpc {
     public com.google.protobuf.Empty delete(apollo.medicinal_material.MedicinalMaterialOuterClass.DeleteRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getDeleteMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 搜索列表
+     * </pre>
+     */
+    public apollo.medicinal_material.MedicinalMaterialOuterClass.ListResponse search(apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getSearchMethod(), getCallOptions(), request);
     }
   }
 
@@ -432,12 +501,24 @@ public final class MedicinalMaterialServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getDeleteMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 搜索列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.medicinal_material.MedicinalMaterialOuterClass.ListResponse> search(
+        apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getSearchMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_LIST = 0;
   private static final int METHODID_CREATE = 1;
   private static final int METHODID_UPDATE = 2;
   private static final int METHODID_DELETE = 3;
+  private static final int METHODID_SEARCH = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -471,6 +552,10 @@ public final class MedicinalMaterialServiceGrpc {
         case METHODID_DELETE:
           serviceImpl.delete((apollo.medicinal_material.MedicinalMaterialOuterClass.DeleteRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_SEARCH:
+          serviceImpl.search((apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.medicinal_material.MedicinalMaterialOuterClass.ListResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -537,6 +622,7 @@ public final class MedicinalMaterialServiceGrpc {
               .addMethod(getCreateMethod())
               .addMethod(getUpdateMethod())
               .addMethod(getDeleteMethod())
+              .addMethod(getSearchMethod())
               .build();
         }
       }
