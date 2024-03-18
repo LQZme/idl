@@ -28,6 +28,15 @@ service ExternalTreatmentPlanService {
       body: "*"
     };
   };
+
+  // 批量启用、停用
+  rpc BatchChangeStatus(BatchChangePlanStatusRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      put: "/v1/external_treatment_plan/batch"
+      body: "*"
+    };
+  };
+
   // 创建
   rpc Create(ExternalTreatmentPlan) returns(ExternalTreatmentPlan) {
     option (google.api.http) = {
@@ -54,6 +63,14 @@ service ExternalTreatmentPlanAllocationService {
   rpc ChangeStatus(ChangeStatusRequest) returns(google.protobuf.Empty){
     option (google.api.http) = {
       put: "/v1/external_treatment_plan_allocation/{id}"
+      body: "*"
+    };
+  };
+
+  // 批量启用、停用
+  rpc BatchChangeStatus(BatchChangeStatusRequest) returns(google.protobuf.Empty){
+    option (google.api.http) = {
+      put: "/v1/external_treatment_plan_allocation/batch"
       body: "*"
     };
   };
@@ -85,6 +102,8 @@ message ExternalTreatmentPlanAllocation {
   string mechanism_code = 9; // 机构code
   string mechanism_name = 10; // 机构名称
   int64 attribute = 11; // 项目属性， 1官方 2机构自定义
+  string pinyin_mf = 14; //拼音声目
+  string pinyin = 15; //拼音全拼
 }
 
 message UpdatePlanAllocationRequest {
@@ -102,9 +121,18 @@ message ChangeStatusRequest {
   int64 status = 2; // 状态 1启用 -1停用
 }
 
+message BatchChangeStatusRequest {
+  repeated int64 id = 1;
+}
+
+
 message ChangePlanStatusRequest {
   string code = 1; // 方案编码
   int64 status = 2; // 状态 1启用 -1停用
+}
+
+message BatchChangePlanStatusRequest {
+  repeated string code = 1; // 方案编码
 }
 
 message ListPlanAllocationRequest {
