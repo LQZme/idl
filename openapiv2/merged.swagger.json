@@ -10139,6 +10139,10 @@
 	"definitions": {
 		"FastCreateExternalTreatmentMedicalRequestExternal_treatment_project": {
 			"properties": {
+				"chinese_medicine_diagnosis": {
+					"title": "中医诊断",
+					"type": "string"
+				},
 				"days": {
 					"format": "int64",
 					"title": "天数",
@@ -10167,6 +10171,10 @@
 				},
 				"type": {
 					"title": "项目类型",
+					"type": "string"
+				},
+				"western_medicine_main_diagnosis": {
+					"title": "西医主要诊断",
 					"type": "string"
 				}
 			},
@@ -13610,6 +13618,10 @@
 		},
 		"fast_medical_recordFastCreateCheckMedicalRequestItems": {
 			"properties": {
+				"chinese_medicine_diagnosis": {
+					"title": "中医诊断",
+					"type": "string"
+				},
 				"department": {
 					"title": "机构名称",
 					"type": "string"
@@ -13645,6 +13657,10 @@
 				},
 				"unit": {
 					"title": "单位",
+					"type": "string"
+				},
+				"western_medicine_main_diagnosis": {
+					"title": "西医主要诊断",
 					"type": "string"
 				}
 			},
