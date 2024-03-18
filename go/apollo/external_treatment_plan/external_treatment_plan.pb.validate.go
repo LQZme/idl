@@ -83,6 +83,10 @@ func (m *ExternalTreatmentPlanAllocation) validate(all bool) error {
 
 	// no validation rules for Attribute
 
+	// no validation rules for PinyinMf
+
+	// no validation rules for Pinyin
+
 	if len(errors) > 0 {
 		return ExternalTreatmentPlanAllocationMultiError(errors)
 	}
@@ -516,6 +520,108 @@ var _ interface {
 	ErrorName() string
 } = ChangeStatusRequestValidationError{}
 
+// Validate checks the field values on BatchChangeStatusRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *BatchChangeStatusRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on BatchChangeStatusRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// BatchChangeStatusRequestMultiError, or nil if none found.
+func (m *BatchChangeStatusRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *BatchChangeStatusRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if len(errors) > 0 {
+		return BatchChangeStatusRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// BatchChangeStatusRequestMultiError is an error wrapping multiple validation
+// errors returned by BatchChangeStatusRequest.ValidateAll() if the designated
+// constraints aren't met.
+type BatchChangeStatusRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m BatchChangeStatusRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m BatchChangeStatusRequestMultiError) AllErrors() []error { return m }
+
+// BatchChangeStatusRequestValidationError is the validation error returned by
+// BatchChangeStatusRequest.Validate if the designated constraints aren't met.
+type BatchChangeStatusRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e BatchChangeStatusRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e BatchChangeStatusRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e BatchChangeStatusRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e BatchChangeStatusRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e BatchChangeStatusRequestValidationError) ErrorName() string {
+	return "BatchChangeStatusRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e BatchChangeStatusRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sBatchChangeStatusRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = BatchChangeStatusRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = BatchChangeStatusRequestValidationError{}
+
 // Validate checks the field values on ChangePlanStatusRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -621,6 +727,109 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ChangePlanStatusRequestValidationError{}
+
+// Validate checks the field values on BatchChangePlanStatusRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *BatchChangePlanStatusRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on BatchChangePlanStatusRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// BatchChangePlanStatusRequestMultiError, or nil if none found.
+func (m *BatchChangePlanStatusRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *BatchChangePlanStatusRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if len(errors) > 0 {
+		return BatchChangePlanStatusRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// BatchChangePlanStatusRequestMultiError is an error wrapping multiple
+// validation errors returned by BatchChangePlanStatusRequest.ValidateAll() if
+// the designated constraints aren't met.
+type BatchChangePlanStatusRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m BatchChangePlanStatusRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m BatchChangePlanStatusRequestMultiError) AllErrors() []error { return m }
+
+// BatchChangePlanStatusRequestValidationError is the validation error returned
+// by BatchChangePlanStatusRequest.Validate if the designated constraints
+// aren't met.
+type BatchChangePlanStatusRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e BatchChangePlanStatusRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e BatchChangePlanStatusRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e BatchChangePlanStatusRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e BatchChangePlanStatusRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e BatchChangePlanStatusRequestValidationError) ErrorName() string {
+	return "BatchChangePlanStatusRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e BatchChangePlanStatusRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sBatchChangePlanStatusRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = BatchChangePlanStatusRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = BatchChangePlanStatusRequestValidationError{}
 
 // Validate checks the field values on ListPlanAllocationRequest with the rules
 // defined in the proto definition for this message. If any rules are
