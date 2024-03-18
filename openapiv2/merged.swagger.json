@@ -8294,7 +8294,7 @@
 				]
 			}
 		},
-		"/v1/patient/fast_medical_record_list": {
+		"/v1/patient/fast_patient": {
 			"get": {
 				"operationId": "PatientService_FastMedicalRecordPatientList",
 				"parameters": [
@@ -8324,7 +8324,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/patientPatientListResponse"
+							"$ref": "#/definitions/patientListResponse"
 						}
 					},
 					"default": {
@@ -8474,20 +8474,6 @@
 						"format": "int64",
 						"in": "query",
 						"name": "page_size",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "开始时间",
-						"in": "query",
-						"name": "start_time",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "结束时间",
-						"in": "query",
-						"name": "end_time",
 						"required": false,
 						"type": "string"
 					}
