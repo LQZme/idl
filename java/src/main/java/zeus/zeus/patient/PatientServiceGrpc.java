@@ -108,37 +108,6 @@ public final class PatientServiceGrpc {
     return getOutpatientMedicalRecordInfoMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.FastMedicalRecordPatientListRequest,
-      zeus.patient.PatientOuterClass.PatientListResponse> getFastMedicalRecordPatientListMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "FastMedicalRecordPatientList",
-      requestType = zeus.patient.PatientOuterClass.FastMedicalRecordPatientListRequest.class,
-      responseType = zeus.patient.PatientOuterClass.PatientListResponse.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.FastMedicalRecordPatientListRequest,
-      zeus.patient.PatientOuterClass.PatientListResponse> getFastMedicalRecordPatientListMethod() {
-    io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.FastMedicalRecordPatientListRequest, zeus.patient.PatientOuterClass.PatientListResponse> getFastMedicalRecordPatientListMethod;
-    if ((getFastMedicalRecordPatientListMethod = PatientServiceGrpc.getFastMedicalRecordPatientListMethod) == null) {
-      synchronized (PatientServiceGrpc.class) {
-        if ((getFastMedicalRecordPatientListMethod = PatientServiceGrpc.getFastMedicalRecordPatientListMethod) == null) {
-          PatientServiceGrpc.getFastMedicalRecordPatientListMethod = getFastMedicalRecordPatientListMethod =
-              io.grpc.MethodDescriptor.<zeus.patient.PatientOuterClass.FastMedicalRecordPatientListRequest, zeus.patient.PatientOuterClass.PatientListResponse>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "FastMedicalRecordPatientList"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.patient.PatientOuterClass.FastMedicalRecordPatientListRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.patient.PatientOuterClass.PatientListResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new PatientServiceMethodDescriptorSupplier("FastMedicalRecordPatientList"))
-              .build();
-        }
-      }
-    }
-    return getFastMedicalRecordPatientListMethod;
-  }
-
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -217,16 +186,6 @@ public final class PatientServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getOutpatientMedicalRecordInfoMethod(), responseObserver);
     }
 
-    /**
-     * <pre>
-     * 快速就诊患者列表
-     * </pre>
-     */
-    public void fastMedicalRecordPatientList(zeus.patient.PatientOuterClass.FastMedicalRecordPatientListRequest request,
-        io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.PatientListResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getFastMedicalRecordPatientListMethod(), responseObserver);
-    }
-
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -250,13 +209,6 @@ public final class PatientServiceGrpc {
                 zeus.patient.PatientOuterClass.OutpatientMedicalRecordInfoRequest,
                 zeus.patient.PatientOuterClass.OutpatientMedicalRecord>(
                   this, METHODID_OUTPATIENT_MEDICAL_RECORD_INFO)))
-          .addMethod(
-            getFastMedicalRecordPatientListMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                zeus.patient.PatientOuterClass.FastMedicalRecordPatientListRequest,
-                zeus.patient.PatientOuterClass.PatientListResponse>(
-                  this, METHODID_FAST_MEDICAL_RECORD_PATIENT_LIST)))
           .build();
     }
   }
@@ -307,17 +259,6 @@ public final class PatientServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getOutpatientMedicalRecordInfoMethod(), getCallOptions()), request, responseObserver);
     }
-
-    /**
-     * <pre>
-     * 快速就诊患者列表
-     * </pre>
-     */
-    public void fastMedicalRecordPatientList(zeus.patient.PatientOuterClass.FastMedicalRecordPatientListRequest request,
-        io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.PatientListResponse> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getFastMedicalRecordPatientListMethod(), getCallOptions()), request, responseObserver);
-    }
   }
 
   /**
@@ -362,16 +303,6 @@ public final class PatientServiceGrpc {
     public zeus.patient.PatientOuterClass.OutpatientMedicalRecord outpatientMedicalRecordInfo(zeus.patient.PatientOuterClass.OutpatientMedicalRecordInfoRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getOutpatientMedicalRecordInfoMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
-     * 快速就诊患者列表
-     * </pre>
-     */
-    public zeus.patient.PatientOuterClass.PatientListResponse fastMedicalRecordPatientList(zeus.patient.PatientOuterClass.FastMedicalRecordPatientListRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getFastMedicalRecordPatientListMethod(), getCallOptions(), request);
     }
   }
 
@@ -421,23 +352,11 @@ public final class PatientServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getOutpatientMedicalRecordInfoMethod(), getCallOptions()), request);
     }
-
-    /**
-     * <pre>
-     * 快速就诊患者列表
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<zeus.patient.PatientOuterClass.PatientListResponse> fastMedicalRecordPatientList(
-        zeus.patient.PatientOuterClass.FastMedicalRecordPatientListRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getFastMedicalRecordPatientListMethod(), getCallOptions()), request);
-    }
   }
 
   private static final int METHODID_PATIENT_LIST = 0;
   private static final int METHODID_OUTPATIENT_MEDICAL_RECORD_LIST = 1;
   private static final int METHODID_OUTPATIENT_MEDICAL_RECORD_INFO = 2;
-  private static final int METHODID_FAST_MEDICAL_RECORD_PATIENT_LIST = 3;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -467,10 +386,6 @@ public final class PatientServiceGrpc {
         case METHODID_OUTPATIENT_MEDICAL_RECORD_INFO:
           serviceImpl.outpatientMedicalRecordInfo((zeus.patient.PatientOuterClass.OutpatientMedicalRecordInfoRequest) request,
               (io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.OutpatientMedicalRecord>) responseObserver);
-          break;
-        case METHODID_FAST_MEDICAL_RECORD_PATIENT_LIST:
-          serviceImpl.fastMedicalRecordPatientList((zeus.patient.PatientOuterClass.FastMedicalRecordPatientListRequest) request,
-              (io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.PatientListResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -536,7 +451,6 @@ public final class PatientServiceGrpc {
               .addMethod(getPatientListMethod())
               .addMethod(getOutpatientMedicalRecordListMethod())
               .addMethod(getOutpatientMedicalRecordInfoMethod())
-              .addMethod(getFastMedicalRecordPatientListMethod())
               .build();
         }
       }

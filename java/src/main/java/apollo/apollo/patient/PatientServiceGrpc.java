@@ -77,6 +77,37 @@ public final class PatientServiceGrpc {
     return getListMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest,
+      apollo.patient.PatientOuterClass.ListResponse> getFastMedicalRecordPatientListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "FastMedicalRecordPatientList",
+      requestType = apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest.class,
+      responseType = apollo.patient.PatientOuterClass.ListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest,
+      apollo.patient.PatientOuterClass.ListResponse> getFastMedicalRecordPatientListMethod() {
+    io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest, apollo.patient.PatientOuterClass.ListResponse> getFastMedicalRecordPatientListMethod;
+    if ((getFastMedicalRecordPatientListMethod = PatientServiceGrpc.getFastMedicalRecordPatientListMethod) == null) {
+      synchronized (PatientServiceGrpc.class) {
+        if ((getFastMedicalRecordPatientListMethod = PatientServiceGrpc.getFastMedicalRecordPatientListMethod) == null) {
+          PatientServiceGrpc.getFastMedicalRecordPatientListMethod = getFastMedicalRecordPatientListMethod =
+              io.grpc.MethodDescriptor.<apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest, apollo.patient.PatientOuterClass.ListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "FastMedicalRecordPatientList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.patient.PatientOuterClass.ListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new PatientServiceMethodDescriptorSupplier("FastMedicalRecordPatientList"))
+              .build();
+        }
+      }
+    }
+    return getFastMedicalRecordPatientListMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.GetRequest,
       apollo.patient.PatientOuterClass.Patient> getGetMethod;
 
@@ -178,6 +209,16 @@ public final class PatientServiceGrpc {
 
     /**
      * <pre>
+     * 快速就诊患者列表
+     * </pre>
+     */
+    public void fastMedicalRecordPatientList(apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest request,
+        io.grpc.stub.StreamObserver<apollo.patient.PatientOuterClass.ListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getFastMedicalRecordPatientListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 获取患者详情
      * </pre>
      */
@@ -202,6 +243,13 @@ public final class PatientServiceGrpc {
                 apollo.patient.PatientOuterClass.ListRequest,
                 apollo.patient.PatientOuterClass.ListResponse>(
                   this, METHODID_LIST)))
+          .addMethod(
+            getFastMedicalRecordPatientListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest,
+                apollo.patient.PatientOuterClass.ListResponse>(
+                  this, METHODID_FAST_MEDICAL_RECORD_PATIENT_LIST)))
           .addMethod(
             getGetMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -251,6 +299,17 @@ public final class PatientServiceGrpc {
 
     /**
      * <pre>
+     * 快速就诊患者列表
+     * </pre>
+     */
+    public void fastMedicalRecordPatientList(apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest request,
+        io.grpc.stub.StreamObserver<apollo.patient.PatientOuterClass.ListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getFastMedicalRecordPatientListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      * 获取患者详情
      * </pre>
      */
@@ -293,6 +352,16 @@ public final class PatientServiceGrpc {
     public apollo.patient.PatientOuterClass.ListResponse list(apollo.patient.PatientOuterClass.ListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 快速就诊患者列表
+     * </pre>
+     */
+    public apollo.patient.PatientOuterClass.ListResponse fastMedicalRecordPatientList(apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getFastMedicalRecordPatientListMethod(), getCallOptions(), request);
     }
 
     /**
@@ -344,6 +413,17 @@ public final class PatientServiceGrpc {
 
     /**
      * <pre>
+     * 快速就诊患者列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.patient.PatientOuterClass.ListResponse> fastMedicalRecordPatientList(
+        apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getFastMedicalRecordPatientListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 获取患者详情
      * </pre>
      */
@@ -356,7 +436,8 @@ public final class PatientServiceGrpc {
 
   private static final int METHODID_CREATE_UPDATE = 0;
   private static final int METHODID_LIST = 1;
-  private static final int METHODID_GET = 2;
+  private static final int METHODID_FAST_MEDICAL_RECORD_PATIENT_LIST = 2;
+  private static final int METHODID_GET = 3;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -381,6 +462,10 @@ public final class PatientServiceGrpc {
           break;
         case METHODID_LIST:
           serviceImpl.list((apollo.patient.PatientOuterClass.ListRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.patient.PatientOuterClass.ListResponse>) responseObserver);
+          break;
+        case METHODID_FAST_MEDICAL_RECORD_PATIENT_LIST:
+          serviceImpl.fastMedicalRecordPatientList((apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest) request,
               (io.grpc.stub.StreamObserver<apollo.patient.PatientOuterClass.ListResponse>) responseObserver);
           break;
         case METHODID_GET:
@@ -450,6 +535,7 @@ public final class PatientServiceGrpc {
               .setSchemaDescriptor(new PatientServiceFileDescriptorSupplier())
               .addMethod(getCreateUpdateMethod())
               .addMethod(getListMethod())
+              .addMethod(getFastMedicalRecordPatientListMethod())
               .addMethod(getGetMethod())
               .build();
         }
