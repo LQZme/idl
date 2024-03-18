@@ -8503,6 +8503,52 @@
 				]
 			}
 		},
+		"/v1/patient/fast_medical_record_list": {
+			"get": {
+				"operationId": "PatientService_FastMedicalRecordPatientList",
+				"parameters": [
+					{
+						"description": "开始时间",
+						"in": "query",
+						"name": "start_time",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "结束时间",
+						"in": "query",
+						"name": "end_time",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "患者名字",
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/patientPatientListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "快速就诊患者列表",
+				"tags": [
+					"PatientService"
+				]
+			}
+		},
 		"/v1/patient/image/info": {
 			"post": {
 				"operationId": "PatientImageService_CreateTPatientImage",
