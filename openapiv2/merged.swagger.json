@@ -25430,10 +25430,6 @@
 					"title": "门诊ID",
 					"type": "string"
 				},
-				"outpatient_no": {
-					"title": "门诊号",
-					"type": "string"
-				},
 				"patient_id": {
 					"title": "患者ID",
 					"type": "string"
@@ -25531,6 +25527,10 @@
 				},
 				"outpatient_id": {
 					"title": "门诊ID",
+					"type": "string"
+				},
+				"outpatient_no": {
+					"title": "门诊号",
 					"type": "string"
 				},
 				"patient_id": {

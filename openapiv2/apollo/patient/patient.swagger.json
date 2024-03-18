@@ -194,10 +194,6 @@
         "patient_id": {
           "type": "string",
           "title": "患者ID"
-        },
-        "outpatient_no": {
-          "type": "string",
-          "title": "门诊号"
         }
       },
       "title": "患者表"
@@ -281,6 +277,10 @@
           "type": "string",
           "format": "int64",
           "title": "年龄"
+        },
+        "outpatient_no": {
+          "type": "string",
+          "title": "门诊号"
         }
       }
     },
