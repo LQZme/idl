@@ -82,8 +82,8 @@
             "type": "string"
           },
           {
-            "name": "name",
-            "description": "患者名字",
+            "name": "filter",
+            "description": "搜索条件，姓名/手机号",
             "in": "query",
             "required": false,
             "type": "string"

@@ -195,7 +195,7 @@ func (m *FastPatientLisRequest) validate(all bool) error {
 
 	// no validation rules for EndTime
 
-	// no validation rules for Name
+	// no validation rules for Filter
 
 	// no validation rules for MechanismCode
 
