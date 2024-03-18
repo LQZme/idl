@@ -8,7 +8,7 @@ import "google/api/annotations.proto";
 import "google/protobuf/empty.proto";
 import "google/protobuf/wrappers.proto";
 
-service MechanismOptInfoService{
+service MenuOptInfoService{
 
   // 菜单下模块展示控制
   rpc menuOptList(menuOptListQuery) returns(menuOptListQueryResponse) {
