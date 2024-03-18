@@ -89,6 +89,46 @@ public final class PatientOuterClass {
      * @return The pageSize.
      */
     long getPageSize();
+
+    /**
+     * <pre>
+     *开始时间
+     * </pre>
+     *
+     * <code>string start_time = 6;</code>
+     * @return The startTime.
+     */
+    java.lang.String getStartTime();
+    /**
+     * <pre>
+     *开始时间
+     * </pre>
+     *
+     * <code>string start_time = 6;</code>
+     * @return The bytes for startTime.
+     */
+    com.google.protobuf.ByteString
+        getStartTimeBytes();
+
+    /**
+     * <pre>
+     *结束时间
+     * </pre>
+     *
+     * <code>string end_time = 7;</code>
+     * @return The endTime.
+     */
+    java.lang.String getEndTime();
+    /**
+     * <pre>
+     *结束时间
+     * </pre>
+     *
+     * <code>string end_time = 7;</code>
+     * @return The bytes for endTime.
+     */
+    com.google.protobuf.ByteString
+        getEndTimeBytes();
   }
   /**
    * Protobuf type {@code zeus.patient.PatientListRequest}
@@ -106,6 +146,8 @@ public final class PatientOuterClass {
       patientId_ = "";
       idCard_ = "";
       name_ = "";
+      startTime_ = "";
+      endTime_ = "";
     }
 
     @java.lang.Override
@@ -291,6 +333,100 @@ public final class PatientOuterClass {
       return pageSize_;
     }
 
+    public static final int START_TIME_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object startTime_ = "";
+    /**
+     * <pre>
+     *开始时间
+     * </pre>
+     *
+     * <code>string start_time = 6;</code>
+     * @return The startTime.
+     */
+    @java.lang.Override
+    public java.lang.String getStartTime() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        startTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *开始时间
+     * </pre>
+     *
+     * <code>string start_time = 6;</code>
+     * @return The bytes for startTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getStartTimeBytes() {
+      java.lang.Object ref = startTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        startTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int END_TIME_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object endTime_ = "";
+    /**
+     * <pre>
+     *结束时间
+     * </pre>
+     *
+     * <code>string end_time = 7;</code>
+     * @return The endTime.
+     */
+    @java.lang.Override
+    public java.lang.String getEndTime() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        endTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *结束时间
+     * </pre>
+     *
+     * <code>string end_time = 7;</code>
+     * @return The bytes for endTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEndTimeBytes() {
+      java.lang.Object ref = endTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        endTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -320,6 +456,12 @@ public final class PatientOuterClass {
       if (pageSize_ != 0L) {
         output.writeInt64(5, pageSize_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, startTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, endTime_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -346,6 +488,12 @@ public final class PatientOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(5, pageSize_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, startTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, endTime_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -371,6 +519,10 @@ public final class PatientOuterClass {
           != other.getPage()) return false;
       if (getPageSize()
           != other.getPageSize()) return false;
+      if (!getStartTime()
+          .equals(other.getStartTime())) return false;
+      if (!getEndTime()
+          .equals(other.getEndTime())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -394,6 +546,10 @@ public final class PatientOuterClass {
       hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getPageSize());
+      hash = (37 * hash) + START_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStartTime().hashCode();
+      hash = (37 * hash) + END_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getEndTime().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -530,6 +686,8 @@ public final class PatientOuterClass {
         name_ = "";
         page_ = 0L;
         pageSize_ = 0L;
+        startTime_ = "";
+        endTime_ = "";
         return this;
       }
 
@@ -577,6 +735,12 @@ public final class PatientOuterClass {
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.pageSize_ = pageSize_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.startTime_ = startTime_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.endTime_ = endTime_;
         }
       }
 
@@ -645,6 +809,16 @@ public final class PatientOuterClass {
         if (other.getPageSize() != 0L) {
           setPageSize(other.getPageSize());
         }
+        if (!other.getStartTime().isEmpty()) {
+          startTime_ = other.startTime_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getEndTime().isEmpty()) {
+          endTime_ = other.endTime_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -696,6 +870,16 @@ public final class PatientOuterClass {
                 bitField0_ |= 0x00000010;
                 break;
               } // case 40
+              case 50: {
+                startTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 58: {
+                endTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1049,6 +1233,190 @@ public final class PatientOuterClass {
       public Builder clearPageSize() {
         bitField0_ = (bitField0_ & ~0x00000010);
         pageSize_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object startTime_ = "";
+      /**
+       * <pre>
+       *开始时间
+       * </pre>
+       *
+       * <code>string start_time = 6;</code>
+       * @return The startTime.
+       */
+      public java.lang.String getStartTime() {
+        java.lang.Object ref = startTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          startTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *开始时间
+       * </pre>
+       *
+       * <code>string start_time = 6;</code>
+       * @return The bytes for startTime.
+       */
+      public com.google.protobuf.ByteString
+          getStartTimeBytes() {
+        java.lang.Object ref = startTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          startTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *开始时间
+       * </pre>
+       *
+       * <code>string start_time = 6;</code>
+       * @param value The startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        startTime_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *开始时间
+       * </pre>
+       *
+       * <code>string start_time = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartTime() {
+        startTime_ = getDefaultInstance().getStartTime();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *开始时间
+       * </pre>
+       *
+       * <code>string start_time = 6;</code>
+       * @param value The bytes for startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        startTime_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object endTime_ = "";
+      /**
+       * <pre>
+       *结束时间
+       * </pre>
+       *
+       * <code>string end_time = 7;</code>
+       * @return The endTime.
+       */
+      public java.lang.String getEndTime() {
+        java.lang.Object ref = endTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          endTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *结束时间
+       * </pre>
+       *
+       * <code>string end_time = 7;</code>
+       * @return The bytes for endTime.
+       */
+      public com.google.protobuf.ByteString
+          getEndTimeBytes() {
+        java.lang.Object ref = endTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          endTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *结束时间
+       * </pre>
+       *
+       * <code>string end_time = 7;</code>
+       * @param value The endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        endTime_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *结束时间
+       * </pre>
+       *
+       * <code>string end_time = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEndTime() {
+        endTime_ = getDefaultInstance().getEndTime();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *结束时间
+       * </pre>
+       *
+       * <code>string end_time = 7;</code>
+       * @param value The bytes for endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        endTime_ = value;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -18711,80 +19079,81 @@ public final class PatientOuterClass {
       "nt\0326data/TMedicalRecordOutpatientChinese" +
       "Prescription.proto\032 data/TMedicalRecordI" +
       "nspect.proto\032\034google/api/annotations.pro" +
-      "to\"h\n\022PatientListRequest\022\022\n\npatient_id\030\001" +
-      " \001(\t\022\017\n\007id_card\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004p" +
-      "age\030\004 \001(\003\022\021\n\tpage_size\030\005 \001(\003\"J\n\023PatientL" +
-      "istResponse\022$\n\005items\030\001 \003(\0132\025.zeus.patien" +
-      "t.patient\022\r\n\005total\030\002 \001(\003\"\275\001\n\007patient\022\022\n\n" +
-      "patient_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\013\n\003sex\030\003 " +
-      "\001(\t\022\013\n\003age\030\004 \001(\003\022\020\n\010birthday\030\005 \001(\t\022\023\n\013he" +
-      "alth_card\030\006 \001(\t\022\017\n\007id_card\030\007 \001(\t\022\r\n\005phon" +
-      "e\030\010 \001(\t\022\022\n\nemployment\030\t \001(\t\022\033\n\023Permanent" +
-      "_residence\030\n \001(\t\"Y\n\"OutpatientMedicalRec" +
-      "ordListRequest\022\022\n\npatient_id\030\001 \001(\t\022\014\n\004pa" +
-      "ge\030\002 \001(\003\022\021\n\tpage_size\030\003 \001(\003\"j\n#Outpatien" +
-      "tMedicalRecordListResponse\0224\n\005items\030\001 \003(" +
-      "\0132%.zeus.patient.OutpatientMedicalRecord" +
-      "\022\r\n\005total\030\002 \001(\003\"S\n\"OutpatientMedicalReco" +
-      "rdInfoRequest\022\022\n\npatient_id\030\001 \001(\t\022\031\n\021med" +
-      "ical_record_id\030\002 \001(\003\"\233\006\n\027OutpatientMedic" +
-      "alRecord\022\031\n\021medical_record_id\030\001 \001(\t\022\022\n\np" +
-      "atient_id\030\002 \001(\t\022\025\n\routpatient_id\030\003 \001(\t\022\014" +
-      "\n\004name\030\004 \001(\t\022\013\n\003age\030\005 \001(\t\022\013\n\003sex\030\006 \001(\t\022\020" +
-      "\n\010birthday\030\007 \001(\t\022!\n\031visiting_institution" +
-      "_name\030\010 \001(\t\022!\n\031visiting_institution_code" +
-      "\030\t \001(\t\022 \n\030visiting_department_name\030\n \001(\t" +
-      "\022 \n\030visiting_department_code\030\013 \001(\t\022\034\n\024vi" +
-      "siting_doctor_name\030\014 \001(\t\022\034\n\024visiting_doc" +
-      "tor_code\030\r \001(\t\022\025\n\rvisiting_time\030\016 \001(\t\022\027\n" +
-      "\017chief_complaint\030\017 \001(\t\022\037\n\027present_illnes" +
-      "s_history\030\020 \001(\t\022\024\n\014past_history\030\021 \001(\t\022\034\n" +
-      "\024physical_examination\030\022 \001(\t\022\035\n\025auxiliary" +
-      "_examination\030\023 \001(\t\022\026\n\016four_diagnosis\030\024 \001" +
-      "(\t\022\031\n\021chinese_diagnosis\030\025 \001(\t\022\025\n\rsyndrom" +
-      "e_type\030\026 \001(\t\022\021\n\ttreatment\030\027 \001(\t\022\031\n\021weste" +
-      "rn_diagnosis\030\030 \001(\t\022\024\n\014outpatientNo\030\031 \001(\t" +
-      "\022\020\n\010is_first\030\034 \001(\t\022@\n\025chinese_prescripti" +
-      "ons\030\032 \003(\0132!.zeus.patient.ChinesePrescrip" +
-      "tion\0224\n\010inspects\030\033 \003(\0132\".zeus.patient.Me" +
-      "dicalRecordInspect\"\237\006\n\023ChinesePrescripti" +
-      "on\022\024\n\014outpatientNo\030\001 \001(\t\022!\n\031medical_orga" +
-      "nization_code\030\002 \001(\t\022\031\n\021outpatient_number" +
-      "\030\003 \001(\t\022\033\n\023prescription_number\030\004 \001(\t\022\031\n\021p" +
-      "rescription_type\030\005 \001(\t\022 \n\030prescription_c" +
-      "reate_date\030\006 \001(\t\022\031\n\021prescription_days\030\007 " +
-      "\001(\005\022$\n\034prescription_department_name\030\010 \001(" +
-      "\t\022\"\n\032prescription_department_id\030\t \001(\t\022\024\n" +
-      "\014patient_name\030\n \001(\t\022\022\n\npatient_id\030\013 \001(\t\022" +
-      "\013\n\003sex\030\014 \001(\t\022\020\n\010age_year\030\r \001(\t\022\027\n\017tmcDis" +
-      "ease_code\030\020 \001(\t\022\030\n\020tmcSymptoms_code\030\021 \001(" +
-      "\t\022\033\n\023tmc_decoction_count\030\033 \001(\t\022\034\n\024tmc_de" +
-      "coction_method\030\034 \001(\t\022\026\n\016tmc_use_method\030\035" +
-      " \001(\t\022\016\n\006method\030\036 \001(\t\022!\n\031prescription_dru" +
-      "gs_doctor\030\037 \001(\t\022#\n\033prescription_examine_" +
-      "doctor\030  \001(\t\022#\n\033prescription_formula_doc" +
-      "tor\030! \001(\t\022!\n\031prescription_check_doctor\030\"" +
-      " \001(\t\022!\n\031prescription_grant_doctor\030# \001(\t\022" +
-      "\031\n\021prescription_note\030$ \001(\t\022H\n\005items\030% \003(" +
-      "\01329.data.medical.TMedicalRecordOutpatien" +
-      "tChinesePrescription\"a\n\024MedicalRecordIns" +
-      "pect\0229\n\014inspect_info\030\001 \001(\0132#.data.medica" +
-      "l.TMedicalRecordInspect\022\016\n\006status\030\002 \001(\0032" +
-      "\370\003\n\016PatientService\022l\n\013PatientList\022 .zeus" +
-      ".patient.PatientListRequest\032!.zeus.patie" +
-      "nt.PatientListResponse\"\030\202\323\344\223\002\022\022\020/v1/pati" +
-      "ent/list\022\266\001\n\033OutpatientMedicalRecordList" +
-      "\0220.zeus.patient.OutpatientMedicalRecordL" +
-      "istRequest\0321.zeus.patient.OutpatientMedi" +
-      "calRecordListResponse\"2\202\323\344\223\002,\022*/v1/outpa" +
-      "tient/medical_record/{patient_id}\022\276\001\n\033Ou" +
-      "tpatientMedicalRecordInfo\0220.zeus.patient" +
-      ".OutpatientMedicalRecordInfoRequest\032%.ze" +
-      "us.patient.OutpatientMedicalRecord\"F\202\323\344\223" +
-      "\002@\022>/v1/outpatient/medical_record/{patie" +
-      "nt_id}/{medical_record_id}BQ\n\014zeus.patie" +
-      "ntB\021PatientOuterClassZ.gitlab.yzygs.com/" +
-      "physician/idl/go/zeus/patientb\006proto3"
+      "to\"\216\001\n\022PatientListRequest\022\022\n\npatient_id\030" +
+      "\001 \001(\t\022\017\n\007id_card\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004" +
+      "page\030\004 \001(\003\022\021\n\tpage_size\030\005 \001(\003\022\022\n\nstart_t" +
+      "ime\030\006 \001(\t\022\020\n\010end_time\030\007 \001(\t\"J\n\023PatientLi" +
+      "stResponse\022$\n\005items\030\001 \003(\0132\025.zeus.patient" +
+      ".patient\022\r\n\005total\030\002 \001(\003\"\275\001\n\007patient\022\022\n\np" +
+      "atient_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\013\n\003sex\030\003 \001" +
+      "(\t\022\013\n\003age\030\004 \001(\003\022\020\n\010birthday\030\005 \001(\t\022\023\n\013hea" +
+      "lth_card\030\006 \001(\t\022\017\n\007id_card\030\007 \001(\t\022\r\n\005phone" +
+      "\030\010 \001(\t\022\022\n\nemployment\030\t \001(\t\022\033\n\023Permanent_" +
+      "residence\030\n \001(\t\"Y\n\"OutpatientMedicalReco" +
+      "rdListRequest\022\022\n\npatient_id\030\001 \001(\t\022\014\n\004pag" +
+      "e\030\002 \001(\003\022\021\n\tpage_size\030\003 \001(\003\"j\n#Outpatient" +
+      "MedicalRecordListResponse\0224\n\005items\030\001 \003(\013" +
+      "2%.zeus.patient.OutpatientMedicalRecord\022" +
+      "\r\n\005total\030\002 \001(\003\"S\n\"OutpatientMedicalRecor" +
+      "dInfoRequest\022\022\n\npatient_id\030\001 \001(\t\022\031\n\021medi" +
+      "cal_record_id\030\002 \001(\003\"\233\006\n\027OutpatientMedica" +
+      "lRecord\022\031\n\021medical_record_id\030\001 \001(\t\022\022\n\npa" +
+      "tient_id\030\002 \001(\t\022\025\n\routpatient_id\030\003 \001(\t\022\014\n" +
+      "\004name\030\004 \001(\t\022\013\n\003age\030\005 \001(\t\022\013\n\003sex\030\006 \001(\t\022\020\n" +
+      "\010birthday\030\007 \001(\t\022!\n\031visiting_institution_" +
+      "name\030\010 \001(\t\022!\n\031visiting_institution_code\030" +
+      "\t \001(\t\022 \n\030visiting_department_name\030\n \001(\t\022" +
+      " \n\030visiting_department_code\030\013 \001(\t\022\034\n\024vis" +
+      "iting_doctor_name\030\014 \001(\t\022\034\n\024visiting_doct" +
+      "or_code\030\r \001(\t\022\025\n\rvisiting_time\030\016 \001(\t\022\027\n\017" +
+      "chief_complaint\030\017 \001(\t\022\037\n\027present_illness" +
+      "_history\030\020 \001(\t\022\024\n\014past_history\030\021 \001(\t\022\034\n\024" +
+      "physical_examination\030\022 \001(\t\022\035\n\025auxiliary_" +
+      "examination\030\023 \001(\t\022\026\n\016four_diagnosis\030\024 \001(" +
+      "\t\022\031\n\021chinese_diagnosis\030\025 \001(\t\022\025\n\rsyndrome" +
+      "_type\030\026 \001(\t\022\021\n\ttreatment\030\027 \001(\t\022\031\n\021wester" +
+      "n_diagnosis\030\030 \001(\t\022\024\n\014outpatientNo\030\031 \001(\t\022" +
+      "\020\n\010is_first\030\034 \001(\t\022@\n\025chinese_prescriptio" +
+      "ns\030\032 \003(\0132!.zeus.patient.ChinesePrescript" +
+      "ion\0224\n\010inspects\030\033 \003(\0132\".zeus.patient.Med" +
+      "icalRecordInspect\"\237\006\n\023ChinesePrescriptio" +
+      "n\022\024\n\014outpatientNo\030\001 \001(\t\022!\n\031medical_organ" +
+      "ization_code\030\002 \001(\t\022\031\n\021outpatient_number\030" +
+      "\003 \001(\t\022\033\n\023prescription_number\030\004 \001(\t\022\031\n\021pr" +
+      "escription_type\030\005 \001(\t\022 \n\030prescription_cr" +
+      "eate_date\030\006 \001(\t\022\031\n\021prescription_days\030\007 \001" +
+      "(\005\022$\n\034prescription_department_name\030\010 \001(\t" +
+      "\022\"\n\032prescription_department_id\030\t \001(\t\022\024\n\014" +
+      "patient_name\030\n \001(\t\022\022\n\npatient_id\030\013 \001(\t\022\013" +
+      "\n\003sex\030\014 \001(\t\022\020\n\010age_year\030\r \001(\t\022\027\n\017tmcDise" +
+      "ase_code\030\020 \001(\t\022\030\n\020tmcSymptoms_code\030\021 \001(\t" +
+      "\022\033\n\023tmc_decoction_count\030\033 \001(\t\022\034\n\024tmc_dec" +
+      "oction_method\030\034 \001(\t\022\026\n\016tmc_use_method\030\035 " +
+      "\001(\t\022\016\n\006method\030\036 \001(\t\022!\n\031prescription_drug" +
+      "s_doctor\030\037 \001(\t\022#\n\033prescription_examine_d" +
+      "octor\030  \001(\t\022#\n\033prescription_formula_doct" +
+      "or\030! \001(\t\022!\n\031prescription_check_doctor\030\" " +
+      "\001(\t\022!\n\031prescription_grant_doctor\030# \001(\t\022\031" +
+      "\n\021prescription_note\030$ \001(\t\022H\n\005items\030% \003(\013" +
+      "29.data.medical.TMedicalRecordOutpatient" +
+      "ChinesePrescription\"a\n\024MedicalRecordInsp" +
+      "ect\0229\n\014inspect_info\030\001 \001(\0132#.data.medical" +
+      ".TMedicalRecordInspect\022\016\n\006status\030\002 \001(\0032\370" +
+      "\003\n\016PatientService\022l\n\013PatientList\022 .zeus." +
+      "patient.PatientListRequest\032!.zeus.patien" +
+      "t.PatientListResponse\"\030\202\323\344\223\002\022\022\020/v1/patie" +
+      "nt/list\022\266\001\n\033OutpatientMedicalRecordList\022" +
+      "0.zeus.patient.OutpatientMedicalRecordLi" +
+      "stRequest\0321.zeus.patient.OutpatientMedic" +
+      "alRecordListResponse\"2\202\323\344\223\002,\022*/v1/outpat" +
+      "ient/medical_record/{patient_id}\022\276\001\n\033Out" +
+      "patientMedicalRecordInfo\0220.zeus.patient." +
+      "OutpatientMedicalRecordInfoRequest\032%.zeu" +
+      "s.patient.OutpatientMedicalRecord\"F\202\323\344\223\002" +
+      "@\022>/v1/outpatient/medical_record/{patien" +
+      "t_id}/{medical_record_id}BQ\n\014zeus.patien" +
+      "tB\021PatientOuterClassZ.gitlab.yzygs.com/p" +
+      "hysician/idl/go/zeus/patientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -18798,7 +19167,7 @@ public final class PatientOuterClass {
     internal_static_zeus_patient_PatientListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_PatientListRequest_descriptor,
-        new java.lang.String[] { "PatientId", "IdCard", "Name", "Page", "PageSize", });
+        new java.lang.String[] { "PatientId", "IdCard", "Name", "Page", "PageSize", "StartTime", "EndTime", });
     internal_static_zeus_patient_PatientListResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_zeus_patient_PatientListResponse_fieldAccessorTable = new

@@ -67,6 +67,10 @@ func (m *PatientListRequest) validate(all bool) error {
 
 	// no validation rules for PageSize
 
+	// no validation rules for StartTime
+
+	// no validation rules for EndTime
+
 	if len(errors) > 0 {
 		return PatientListRequestMultiError(errors)
 	}
