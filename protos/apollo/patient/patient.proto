@@ -46,6 +46,8 @@ message Patient {
 
 message ListRequest {
   string filter = 1; // 搜索条件，姓名/手机号
+  string start_time = 2; // 搜索条件，开始日期
+  string end_time = 3; // 搜索条件，结束日期
 }
 
 message ListResponse {
