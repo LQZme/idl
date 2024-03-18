@@ -49,6 +49,7 @@ message Patient {
   string outpatient_id  = 22; //门诊ID
   string inpatient_id = 23; //住院ID
   string patient_id = 24; //患者ID
+  string outpatient_no = 25; //门诊号
 }
 
 message FastPatientLisRequest {
