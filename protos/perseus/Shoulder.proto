@@ -24,13 +24,6 @@ service ShoulderService{
     };
   };
 
-  //检根据问诊单号删除所有记录
-  rpc DeleteInspect(painLabelListQuery) returns (ShoulderFlagResponse){
-    option (google.api.http) = {
-      get: "/inquiry/inspect/delete"
-    };
-  };
-
   //批量新增肩膀区域检标签记录
   rpc SaveInspectList(ShoulderInspectAddReqDTORequest) returns (ShoulderFlagResponse){
     option (google.api.http) = {
@@ -51,13 +44,6 @@ service ShoulderService{
   rpc DiagnosisRecords(painLabelListQuery) returns (ShoulderDiagnosisVOResponse){
     option (google.api.http) = {
       get: "/inquiry/diagnosis/records"
-    };
-  };
-
-  //诊根据记录id删除所有记录
-  rpc DeleteDiagnosis(painLabelListQuery) returns (ShoulderFlagResponse){
-    option (google.api.http) = {
-      get: "/inquiry/diagnosis/delete"
     };
   };
 
