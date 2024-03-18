@@ -118,6 +118,14 @@
           "type": "string",
           "format": "int64",
           "title": "总数"
+        },
+        "western_medicine_main_diagnosis": {
+          "type": "string",
+          "title": "西医主要诊断"
+        },
+        "chinese_medicine_diagnosis": {
+          "type": "string",
+          "title": "中医诊断"
         }
       }
     },
@@ -234,6 +242,14 @@
         "unit": {
           "type": "string",
           "title": "单位"
+        },
+        "western_medicine_main_diagnosis": {
+          "type": "string",
+          "title": "西医主要诊断"
+        },
+        "chinese_medicine_diagnosis": {
+          "type": "string",
+          "title": "中医诊断"
         }
       }
     },

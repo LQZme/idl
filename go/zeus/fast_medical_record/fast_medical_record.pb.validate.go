@@ -391,6 +391,10 @@ func (m *FastCreateCheckMedicalRequest_Items) validate(all bool) error {
 
 	// no validation rules for Unit
 
+	// no validation rules for WesternMedicineMainDiagnosis
+
+	// no validation rules for ChineseMedicineDiagnosis
+
 	if len(errors) > 0 {
 		return FastCreateCheckMedicalRequest_ItemsMultiError(errors)
 	}
@@ -511,6 +515,10 @@ func (m *FastCreateExternalTreatmentMedicalRequest_ExternalTreatmentProject) val
 	// no validation rules for Days
 
 	// no validation rules for Total
+
+	// no validation rules for WesternMedicineMainDiagnosis
+
+	// no validation rules for ChineseMedicineDiagnosis
 
 	if len(errors) > 0 {
 		return FastCreateExternalTreatmentMedicalRequest_ExternalTreatmentProjectMultiError(errors)
