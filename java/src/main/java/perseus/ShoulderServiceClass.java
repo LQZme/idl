@@ -2563,12 +2563,6 @@ public final class ShoulderServiceClass {
      */
     perseus.ShoulderServiceClass.WestOrBuilder getWestListOrBuilder(
         int index);
-
-    /**
-     * <code>int32 source = 4;</code>
-     * @return The source.
-     */
-    int getSource();
   }
   /**
    * Protobuf type {@code perseus.ShoulderInspectAddReqDTORequest}
@@ -2700,17 +2694,6 @@ public final class ShoulderServiceClass {
       return westList_.get(index);
     }
 
-    public static final int SOURCE_FIELD_NUMBER = 4;
-    private int source_ = 0;
-    /**
-     * <code>int32 source = 4;</code>
-     * @return The source.
-     */
-    @java.lang.Override
-    public int getSource() {
-      return source_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2734,9 +2717,6 @@ public final class ShoulderServiceClass {
       for (int i = 0; i < westList_.size(); i++) {
         output.writeMessage(3, westList_.get(i));
       }
-      if (source_ != 0) {
-        output.writeInt32(4, source_);
-      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2757,10 +2737,6 @@ public final class ShoulderServiceClass {
       for (int i = 0; i < westList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, westList_.get(i));
-      }
-      if (source_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(4, source_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2783,8 +2759,6 @@ public final class ShoulderServiceClass {
           .equals(other.getSignListList())) return false;
       if (!getWestListList()
           .equals(other.getWestListList())) return false;
-      if (getSource()
-          != other.getSource()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2806,8 +2780,6 @@ public final class ShoulderServiceClass {
         hash = (37 * hash) + WESTLIST_FIELD_NUMBER;
         hash = (53 * hash) + getWestListList().hashCode();
       }
-      hash = (37 * hash) + SOURCE_FIELD_NUMBER;
-      hash = (53 * hash) + getSource();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2954,7 +2926,6 @@ public final class ShoulderServiceClass {
           westListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);
-        source_ = 0;
         return this;
       }
 
@@ -3012,9 +2983,6 @@ public final class ShoulderServiceClass {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.medicalRecordId_ = medicalRecordId_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.source_ = source_;
         }
       }
 
@@ -3117,9 +3085,6 @@ public final class ShoulderServiceClass {
             }
           }
         }
-        if (other.getSource() != 0) {
-          setSource(other.getSource());
-        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3177,11 +3142,6 @@ public final class ShoulderServiceClass {
                 }
                 break;
               } // case 26
-              case 32: {
-                source_ = input.readInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3710,38 +3670,6 @@ public final class ShoulderServiceClass {
         }
         return westListBuilder_;
       }
-
-      private int source_ ;
-      /**
-       * <code>int32 source = 4;</code>
-       * @return The source.
-       */
-      @java.lang.Override
-      public int getSource() {
-        return source_;
-      }
-      /**
-       * <code>int32 source = 4;</code>
-       * @param value The source to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSource(int value) {
-
-        source_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 source = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSource() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        source_ = 0;
-        onChanged();
-        return this;
-      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -3801,6 +3729,9163 @@ public final class ShoulderServiceClass {
 
     @java.lang.Override
     public perseus.ShoulderServiceClass.ShoulderInspectAddReqDTORequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ShoulderDiagnosisVOResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.ShoulderDiagnosisVOResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int32 medicalRecordId = 1;</code>
+     * @return The medicalRecordId.
+     */
+    int getMedicalRecordId();
+
+    /**
+     * <code>string checkType = 2;</code>
+     * @return The checkType.
+     */
+    java.lang.String getCheckType();
+    /**
+     * <code>string checkType = 2;</code>
+     * @return The bytes for checkType.
+     */
+    com.google.protobuf.ByteString
+        getCheckTypeBytes();
+
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    java.util.List<perseus.ShoulderServiceClass.CHNItem> 
+        getCHNListList();
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    perseus.ShoulderServiceClass.CHNItem getCHNList(int index);
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    int getCHNListCount();
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    java.util.List<? extends perseus.ShoulderServiceClass.CHNItemOrBuilder> 
+        getCHNListOrBuilderList();
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    perseus.ShoulderServiceClass.CHNItemOrBuilder getCHNListOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    java.util.List<perseus.ShoulderServiceClass.WestItem> 
+        getWestListList();
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    perseus.ShoulderServiceClass.WestItem getWestList(int index);
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    int getWestListCount();
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    java.util.List<? extends perseus.ShoulderServiceClass.WestItemOrBuilder> 
+        getWestListOrBuilderList();
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    perseus.ShoulderServiceClass.WestItemOrBuilder getWestListOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code perseus.ShoulderDiagnosisVOResponse}
+   */
+  public static final class ShoulderDiagnosisVOResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.ShoulderDiagnosisVOResponse)
+      ShoulderDiagnosisVOResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ShoulderDiagnosisVOResponse.newBuilder() to construct.
+    private ShoulderDiagnosisVOResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ShoulderDiagnosisVOResponse() {
+      checkType_ = "";
+      cHNList_ = java.util.Collections.emptyList();
+      westList_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ShoulderDiagnosisVOResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderDiagnosisVOResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderDiagnosisVOResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse.class, perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse.Builder.class);
+    }
+
+    public static final int MEDICALRECORDID_FIELD_NUMBER = 1;
+    private int medicalRecordId_ = 0;
+    /**
+     * <code>int32 medicalRecordId = 1;</code>
+     * @return The medicalRecordId.
+     */
+    @java.lang.Override
+    public int getMedicalRecordId() {
+      return medicalRecordId_;
+    }
+
+    public static final int CHECKTYPE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkType_ = "";
+    /**
+     * <code>string checkType = 2;</code>
+     * @return The checkType.
+     */
+    @java.lang.Override
+    public java.lang.String getCheckType() {
+      java.lang.Object ref = checkType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string checkType = 2;</code>
+     * @return The bytes for checkType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckTypeBytes() {
+      java.lang.Object ref = checkType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkType_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CHNLIST_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private java.util.List<perseus.ShoulderServiceClass.CHNItem> cHNList_;
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<perseus.ShoulderServiceClass.CHNItem> getCHNListList() {
+      return cHNList_;
+    }
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends perseus.ShoulderServiceClass.CHNItemOrBuilder> 
+        getCHNListOrBuilderList() {
+      return cHNList_;
+    }
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    @java.lang.Override
+    public int getCHNListCount() {
+      return cHNList_.size();
+    }
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.CHNItem getCHNList(int index) {
+      return cHNList_.get(index);
+    }
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.CHNItemOrBuilder getCHNListOrBuilder(
+        int index) {
+      return cHNList_.get(index);
+    }
+
+    public static final int WESTLIST_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private java.util.List<perseus.ShoulderServiceClass.WestItem> westList_;
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<perseus.ShoulderServiceClass.WestItem> getWestListList() {
+      return westList_;
+    }
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends perseus.ShoulderServiceClass.WestItemOrBuilder> 
+        getWestListOrBuilderList() {
+      return westList_;
+    }
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    @java.lang.Override
+    public int getWestListCount() {
+      return westList_.size();
+    }
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.WestItem getWestList(int index) {
+      return westList_.get(index);
+    }
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.WestItemOrBuilder getWestListOrBuilder(
+        int index) {
+      return westList_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (medicalRecordId_ != 0) {
+        output.writeInt32(1, medicalRecordId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, checkType_);
+      }
+      for (int i = 0; i < cHNList_.size(); i++) {
+        output.writeMessage(3, cHNList_.get(i));
+      }
+      for (int i = 0; i < westList_.size(); i++) {
+        output.writeMessage(4, westList_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (medicalRecordId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, medicalRecordId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, checkType_);
+      }
+      for (int i = 0; i < cHNList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, cHNList_.get(i));
+      }
+      for (int i = 0; i < westList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, westList_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse)) {
+        return super.equals(obj);
+      }
+      perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse other = (perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse) obj;
+
+      if (getMedicalRecordId()
+          != other.getMedicalRecordId()) return false;
+      if (!getCheckType()
+          .equals(other.getCheckType())) return false;
+      if (!getCHNListList()
+          .equals(other.getCHNListList())) return false;
+      if (!getWestListList()
+          .equals(other.getWestListList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MEDICALRECORDID_FIELD_NUMBER;
+      hash = (53 * hash) + getMedicalRecordId();
+      hash = (37 * hash) + CHECKTYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckType().hashCode();
+      if (getCHNListCount() > 0) {
+        hash = (37 * hash) + CHNLIST_FIELD_NUMBER;
+        hash = (53 * hash) + getCHNListList().hashCode();
+      }
+      if (getWestListCount() > 0) {
+        hash = (37 * hash) + WESTLIST_FIELD_NUMBER;
+        hash = (53 * hash) + getWestListList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.ShoulderDiagnosisVOResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.ShoulderDiagnosisVOResponse)
+        perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderDiagnosisVOResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderDiagnosisVOResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse.class, perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse.Builder.class);
+      }
+
+      // Construct using perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        medicalRecordId_ = 0;
+        checkType_ = "";
+        if (cHNListBuilder_ == null) {
+          cHNList_ = java.util.Collections.emptyList();
+        } else {
+          cHNList_ = null;
+          cHNListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000004);
+        if (westListBuilder_ == null) {
+          westList_ = java.util.Collections.emptyList();
+        } else {
+          westList_ = null;
+          westListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000008);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderDiagnosisVOResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse getDefaultInstanceForType() {
+        return perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse build() {
+        perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse buildPartial() {
+        perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse result = new perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse result) {
+        if (cHNListBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0)) {
+            cHNList_ = java.util.Collections.unmodifiableList(cHNList_);
+            bitField0_ = (bitField0_ & ~0x00000004);
+          }
+          result.cHNList_ = cHNList_;
+        } else {
+          result.cHNList_ = cHNListBuilder_.build();
+        }
+        if (westListBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0)) {
+            westList_ = java.util.Collections.unmodifiableList(westList_);
+            bitField0_ = (bitField0_ & ~0x00000008);
+          }
+          result.westList_ = westList_;
+        } else {
+          result.westList_ = westListBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.medicalRecordId_ = medicalRecordId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.checkType_ = checkType_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse) {
+          return mergeFrom((perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse other) {
+        if (other == perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse.getDefaultInstance()) return this;
+        if (other.getMedicalRecordId() != 0) {
+          setMedicalRecordId(other.getMedicalRecordId());
+        }
+        if (!other.getCheckType().isEmpty()) {
+          checkType_ = other.checkType_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (cHNListBuilder_ == null) {
+          if (!other.cHNList_.isEmpty()) {
+            if (cHNList_.isEmpty()) {
+              cHNList_ = other.cHNList_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+            } else {
+              ensureCHNListIsMutable();
+              cHNList_.addAll(other.cHNList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.cHNList_.isEmpty()) {
+            if (cHNListBuilder_.isEmpty()) {
+              cHNListBuilder_.dispose();
+              cHNListBuilder_ = null;
+              cHNList_ = other.cHNList_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+              cHNListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getCHNListFieldBuilder() : null;
+            } else {
+              cHNListBuilder_.addAllMessages(other.cHNList_);
+            }
+          }
+        }
+        if (westListBuilder_ == null) {
+          if (!other.westList_.isEmpty()) {
+            if (westList_.isEmpty()) {
+              westList_ = other.westList_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+            } else {
+              ensureWestListIsMutable();
+              westList_.addAll(other.westList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.westList_.isEmpty()) {
+            if (westListBuilder_.isEmpty()) {
+              westListBuilder_.dispose();
+              westListBuilder_ = null;
+              westList_ = other.westList_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+              westListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getWestListFieldBuilder() : null;
+            } else {
+              westListBuilder_.addAllMessages(other.westList_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                medicalRecordId_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                checkType_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                perseus.ShoulderServiceClass.CHNItem m =
+                    input.readMessage(
+                        perseus.ShoulderServiceClass.CHNItem.parser(),
+                        extensionRegistry);
+                if (cHNListBuilder_ == null) {
+                  ensureCHNListIsMutable();
+                  cHNList_.add(m);
+                } else {
+                  cHNListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 26
+              case 34: {
+                perseus.ShoulderServiceClass.WestItem m =
+                    input.readMessage(
+                        perseus.ShoulderServiceClass.WestItem.parser(),
+                        extensionRegistry);
+                if (westListBuilder_ == null) {
+                  ensureWestListIsMutable();
+                  westList_.add(m);
+                } else {
+                  westListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 34
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int medicalRecordId_ ;
+      /**
+       * <code>int32 medicalRecordId = 1;</code>
+       * @return The medicalRecordId.
+       */
+      @java.lang.Override
+      public int getMedicalRecordId() {
+        return medicalRecordId_;
+      }
+      /**
+       * <code>int32 medicalRecordId = 1;</code>
+       * @param value The medicalRecordId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalRecordId(int value) {
+
+        medicalRecordId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 medicalRecordId = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMedicalRecordId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        medicalRecordId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object checkType_ = "";
+      /**
+       * <code>string checkType = 2;</code>
+       * @return The checkType.
+       */
+      public java.lang.String getCheckType() {
+        java.lang.Object ref = checkType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string checkType = 2;</code>
+       * @return The bytes for checkType.
+       */
+      public com.google.protobuf.ByteString
+          getCheckTypeBytes() {
+        java.lang.Object ref = checkType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string checkType = 2;</code>
+       * @param value The checkType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkType_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string checkType = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckType() {
+        checkType_ = getDefaultInstance().getCheckType();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string checkType = 2;</code>
+       * @param value The bytes for checkType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkType_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<perseus.ShoulderServiceClass.CHNItem> cHNList_ =
+        java.util.Collections.emptyList();
+      private void ensureCHNListIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          cHNList_ = new java.util.ArrayList<perseus.ShoulderServiceClass.CHNItem>(cHNList_);
+          bitField0_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.ShoulderServiceClass.CHNItem, perseus.ShoulderServiceClass.CHNItem.Builder, perseus.ShoulderServiceClass.CHNItemOrBuilder> cHNListBuilder_;
+
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public java.util.List<perseus.ShoulderServiceClass.CHNItem> getCHNListList() {
+        if (cHNListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(cHNList_);
+        } else {
+          return cHNListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public int getCHNListCount() {
+        if (cHNListBuilder_ == null) {
+          return cHNList_.size();
+        } else {
+          return cHNListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public perseus.ShoulderServiceClass.CHNItem getCHNList(int index) {
+        if (cHNListBuilder_ == null) {
+          return cHNList_.get(index);
+        } else {
+          return cHNListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public Builder setCHNList(
+          int index, perseus.ShoulderServiceClass.CHNItem value) {
+        if (cHNListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCHNListIsMutable();
+          cHNList_.set(index, value);
+          onChanged();
+        } else {
+          cHNListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public Builder setCHNList(
+          int index, perseus.ShoulderServiceClass.CHNItem.Builder builderForValue) {
+        if (cHNListBuilder_ == null) {
+          ensureCHNListIsMutable();
+          cHNList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          cHNListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public Builder addCHNList(perseus.ShoulderServiceClass.CHNItem value) {
+        if (cHNListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCHNListIsMutable();
+          cHNList_.add(value);
+          onChanged();
+        } else {
+          cHNListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public Builder addCHNList(
+          int index, perseus.ShoulderServiceClass.CHNItem value) {
+        if (cHNListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCHNListIsMutable();
+          cHNList_.add(index, value);
+          onChanged();
+        } else {
+          cHNListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public Builder addCHNList(
+          perseus.ShoulderServiceClass.CHNItem.Builder builderForValue) {
+        if (cHNListBuilder_ == null) {
+          ensureCHNListIsMutable();
+          cHNList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          cHNListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public Builder addCHNList(
+          int index, perseus.ShoulderServiceClass.CHNItem.Builder builderForValue) {
+        if (cHNListBuilder_ == null) {
+          ensureCHNListIsMutable();
+          cHNList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          cHNListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public Builder addAllCHNList(
+          java.lang.Iterable<? extends perseus.ShoulderServiceClass.CHNItem> values) {
+        if (cHNListBuilder_ == null) {
+          ensureCHNListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, cHNList_);
+          onChanged();
+        } else {
+          cHNListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public Builder clearCHNList() {
+        if (cHNListBuilder_ == null) {
+          cHNList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          cHNListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public Builder removeCHNList(int index) {
+        if (cHNListBuilder_ == null) {
+          ensureCHNListIsMutable();
+          cHNList_.remove(index);
+          onChanged();
+        } else {
+          cHNListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public perseus.ShoulderServiceClass.CHNItem.Builder getCHNListBuilder(
+          int index) {
+        return getCHNListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public perseus.ShoulderServiceClass.CHNItemOrBuilder getCHNListOrBuilder(
+          int index) {
+        if (cHNListBuilder_ == null) {
+          return cHNList_.get(index);  } else {
+          return cHNListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public java.util.List<? extends perseus.ShoulderServiceClass.CHNItemOrBuilder> 
+           getCHNListOrBuilderList() {
+        if (cHNListBuilder_ != null) {
+          return cHNListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(cHNList_);
+        }
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public perseus.ShoulderServiceClass.CHNItem.Builder addCHNListBuilder() {
+        return getCHNListFieldBuilder().addBuilder(
+            perseus.ShoulderServiceClass.CHNItem.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public perseus.ShoulderServiceClass.CHNItem.Builder addCHNListBuilder(
+          int index) {
+        return getCHNListFieldBuilder().addBuilder(
+            index, perseus.ShoulderServiceClass.CHNItem.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public java.util.List<perseus.ShoulderServiceClass.CHNItem.Builder> 
+           getCHNListBuilderList() {
+        return getCHNListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.ShoulderServiceClass.CHNItem, perseus.ShoulderServiceClass.CHNItem.Builder, perseus.ShoulderServiceClass.CHNItemOrBuilder> 
+          getCHNListFieldBuilder() {
+        if (cHNListBuilder_ == null) {
+          cHNListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              perseus.ShoulderServiceClass.CHNItem, perseus.ShoulderServiceClass.CHNItem.Builder, perseus.ShoulderServiceClass.CHNItemOrBuilder>(
+                  cHNList_,
+                  ((bitField0_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          cHNList_ = null;
+        }
+        return cHNListBuilder_;
+      }
+
+      private java.util.List<perseus.ShoulderServiceClass.WestItem> westList_ =
+        java.util.Collections.emptyList();
+      private void ensureWestListIsMutable() {
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          westList_ = new java.util.ArrayList<perseus.ShoulderServiceClass.WestItem>(westList_);
+          bitField0_ |= 0x00000008;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.ShoulderServiceClass.WestItem, perseus.ShoulderServiceClass.WestItem.Builder, perseus.ShoulderServiceClass.WestItemOrBuilder> westListBuilder_;
+
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public java.util.List<perseus.ShoulderServiceClass.WestItem> getWestListList() {
+        if (westListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(westList_);
+        } else {
+          return westListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public int getWestListCount() {
+        if (westListBuilder_ == null) {
+          return westList_.size();
+        } else {
+          return westListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public perseus.ShoulderServiceClass.WestItem getWestList(int index) {
+        if (westListBuilder_ == null) {
+          return westList_.get(index);
+        } else {
+          return westListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public Builder setWestList(
+          int index, perseus.ShoulderServiceClass.WestItem value) {
+        if (westListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureWestListIsMutable();
+          westList_.set(index, value);
+          onChanged();
+        } else {
+          westListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public Builder setWestList(
+          int index, perseus.ShoulderServiceClass.WestItem.Builder builderForValue) {
+        if (westListBuilder_ == null) {
+          ensureWestListIsMutable();
+          westList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          westListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public Builder addWestList(perseus.ShoulderServiceClass.WestItem value) {
+        if (westListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureWestListIsMutable();
+          westList_.add(value);
+          onChanged();
+        } else {
+          westListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public Builder addWestList(
+          int index, perseus.ShoulderServiceClass.WestItem value) {
+        if (westListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureWestListIsMutable();
+          westList_.add(index, value);
+          onChanged();
+        } else {
+          westListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public Builder addWestList(
+          perseus.ShoulderServiceClass.WestItem.Builder builderForValue) {
+        if (westListBuilder_ == null) {
+          ensureWestListIsMutable();
+          westList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          westListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public Builder addWestList(
+          int index, perseus.ShoulderServiceClass.WestItem.Builder builderForValue) {
+        if (westListBuilder_ == null) {
+          ensureWestListIsMutable();
+          westList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          westListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public Builder addAllWestList(
+          java.lang.Iterable<? extends perseus.ShoulderServiceClass.WestItem> values) {
+        if (westListBuilder_ == null) {
+          ensureWestListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, westList_);
+          onChanged();
+        } else {
+          westListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public Builder clearWestList() {
+        if (westListBuilder_ == null) {
+          westList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          westListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public Builder removeWestList(int index) {
+        if (westListBuilder_ == null) {
+          ensureWestListIsMutable();
+          westList_.remove(index);
+          onChanged();
+        } else {
+          westListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public perseus.ShoulderServiceClass.WestItem.Builder getWestListBuilder(
+          int index) {
+        return getWestListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public perseus.ShoulderServiceClass.WestItemOrBuilder getWestListOrBuilder(
+          int index) {
+        if (westListBuilder_ == null) {
+          return westList_.get(index);  } else {
+          return westListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public java.util.List<? extends perseus.ShoulderServiceClass.WestItemOrBuilder> 
+           getWestListOrBuilderList() {
+        if (westListBuilder_ != null) {
+          return westListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(westList_);
+        }
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public perseus.ShoulderServiceClass.WestItem.Builder addWestListBuilder() {
+        return getWestListFieldBuilder().addBuilder(
+            perseus.ShoulderServiceClass.WestItem.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public perseus.ShoulderServiceClass.WestItem.Builder addWestListBuilder(
+          int index) {
+        return getWestListFieldBuilder().addBuilder(
+            index, perseus.ShoulderServiceClass.WestItem.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public java.util.List<perseus.ShoulderServiceClass.WestItem.Builder> 
+           getWestListBuilderList() {
+        return getWestListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.ShoulderServiceClass.WestItem, perseus.ShoulderServiceClass.WestItem.Builder, perseus.ShoulderServiceClass.WestItemOrBuilder> 
+          getWestListFieldBuilder() {
+        if (westListBuilder_ == null) {
+          westListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              perseus.ShoulderServiceClass.WestItem, perseus.ShoulderServiceClass.WestItem.Builder, perseus.ShoulderServiceClass.WestItemOrBuilder>(
+                  westList_,
+                  ((bitField0_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          westList_ = null;
+        }
+        return westListBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.ShoulderDiagnosisVOResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.ShoulderDiagnosisVOResponse)
+    private static final perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse();
+    }
+
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ShoulderDiagnosisVOResponse>
+        PARSER = new com.google.protobuf.AbstractParser<ShoulderDiagnosisVOResponse>() {
+      @java.lang.Override
+      public ShoulderDiagnosisVOResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ShoulderDiagnosisVOResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ShoulderDiagnosisVOResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.ShoulderDiagnosisVOResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ShoulderDiagnosisAddReqDTOOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.ShoulderDiagnosisAddReqDTO)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int32 medicalRecordId = 1;</code>
+     * @return The medicalRecordId.
+     */
+    int getMedicalRecordId();
+
+    /**
+     * <code>string checkType = 2;</code>
+     * @return The checkType.
+     */
+    java.lang.String getCheckType();
+    /**
+     * <code>string checkType = 2;</code>
+     * @return The bytes for checkType.
+     */
+    com.google.protobuf.ByteString
+        getCheckTypeBytes();
+
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    java.util.List<perseus.ShoulderServiceClass.CHNItem> 
+        getCHNListList();
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    perseus.ShoulderServiceClass.CHNItem getCHNList(int index);
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    int getCHNListCount();
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    java.util.List<? extends perseus.ShoulderServiceClass.CHNItemOrBuilder> 
+        getCHNListOrBuilderList();
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    perseus.ShoulderServiceClass.CHNItemOrBuilder getCHNListOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    java.util.List<perseus.ShoulderServiceClass.WestItem> 
+        getWestListList();
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    perseus.ShoulderServiceClass.WestItem getWestList(int index);
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    int getWestListCount();
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    java.util.List<? extends perseus.ShoulderServiceClass.WestItemOrBuilder> 
+        getWestListOrBuilderList();
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    perseus.ShoulderServiceClass.WestItemOrBuilder getWestListOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code perseus.ShoulderDiagnosisAddReqDTO}
+   */
+  public static final class ShoulderDiagnosisAddReqDTO extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.ShoulderDiagnosisAddReqDTO)
+      ShoulderDiagnosisAddReqDTOOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ShoulderDiagnosisAddReqDTO.newBuilder() to construct.
+    private ShoulderDiagnosisAddReqDTO(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ShoulderDiagnosisAddReqDTO() {
+      checkType_ = "";
+      cHNList_ = java.util.Collections.emptyList();
+      westList_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ShoulderDiagnosisAddReqDTO();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderDiagnosisAddReqDTO_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderDiagnosisAddReqDTO_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO.class, perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO.Builder.class);
+    }
+
+    public static final int MEDICALRECORDID_FIELD_NUMBER = 1;
+    private int medicalRecordId_ = 0;
+    /**
+     * <code>int32 medicalRecordId = 1;</code>
+     * @return The medicalRecordId.
+     */
+    @java.lang.Override
+    public int getMedicalRecordId() {
+      return medicalRecordId_;
+    }
+
+    public static final int CHECKTYPE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object checkType_ = "";
+    /**
+     * <code>string checkType = 2;</code>
+     * @return The checkType.
+     */
+    @java.lang.Override
+    public java.lang.String getCheckType() {
+      java.lang.Object ref = checkType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        checkType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string checkType = 2;</code>
+     * @return The bytes for checkType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCheckTypeBytes() {
+      java.lang.Object ref = checkType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        checkType_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CHNLIST_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private java.util.List<perseus.ShoulderServiceClass.CHNItem> cHNList_;
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<perseus.ShoulderServiceClass.CHNItem> getCHNListList() {
+      return cHNList_;
+    }
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends perseus.ShoulderServiceClass.CHNItemOrBuilder> 
+        getCHNListOrBuilderList() {
+      return cHNList_;
+    }
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    @java.lang.Override
+    public int getCHNListCount() {
+      return cHNList_.size();
+    }
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.CHNItem getCHNList(int index) {
+      return cHNList_.get(index);
+    }
+    /**
+     * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+     */
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.CHNItemOrBuilder getCHNListOrBuilder(
+        int index) {
+      return cHNList_.get(index);
+    }
+
+    public static final int WESTLIST_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private java.util.List<perseus.ShoulderServiceClass.WestItem> westList_;
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<perseus.ShoulderServiceClass.WestItem> getWestListList() {
+      return westList_;
+    }
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends perseus.ShoulderServiceClass.WestItemOrBuilder> 
+        getWestListOrBuilderList() {
+      return westList_;
+    }
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    @java.lang.Override
+    public int getWestListCount() {
+      return westList_.size();
+    }
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.WestItem getWestList(int index) {
+      return westList_.get(index);
+    }
+    /**
+     * <code>repeated .perseus.WestItem westList = 4;</code>
+     */
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.WestItemOrBuilder getWestListOrBuilder(
+        int index) {
+      return westList_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (medicalRecordId_ != 0) {
+        output.writeInt32(1, medicalRecordId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, checkType_);
+      }
+      for (int i = 0; i < cHNList_.size(); i++) {
+        output.writeMessage(3, cHNList_.get(i));
+      }
+      for (int i = 0; i < westList_.size(); i++) {
+        output.writeMessage(4, westList_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (medicalRecordId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, medicalRecordId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, checkType_);
+      }
+      for (int i = 0; i < cHNList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, cHNList_.get(i));
+      }
+      for (int i = 0; i < westList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, westList_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO)) {
+        return super.equals(obj);
+      }
+      perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO other = (perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO) obj;
+
+      if (getMedicalRecordId()
+          != other.getMedicalRecordId()) return false;
+      if (!getCheckType()
+          .equals(other.getCheckType())) return false;
+      if (!getCHNListList()
+          .equals(other.getCHNListList())) return false;
+      if (!getWestListList()
+          .equals(other.getWestListList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MEDICALRECORDID_FIELD_NUMBER;
+      hash = (53 * hash) + getMedicalRecordId();
+      hash = (37 * hash) + CHECKTYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getCheckType().hashCode();
+      if (getCHNListCount() > 0) {
+        hash = (37 * hash) + CHNLIST_FIELD_NUMBER;
+        hash = (53 * hash) + getCHNListList().hashCode();
+      }
+      if (getWestListCount() > 0) {
+        hash = (37 * hash) + WESTLIST_FIELD_NUMBER;
+        hash = (53 * hash) + getWestListList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.ShoulderDiagnosisAddReqDTO}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.ShoulderDiagnosisAddReqDTO)
+        perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTOOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderDiagnosisAddReqDTO_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderDiagnosisAddReqDTO_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO.class, perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO.Builder.class);
+      }
+
+      // Construct using perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        medicalRecordId_ = 0;
+        checkType_ = "";
+        if (cHNListBuilder_ == null) {
+          cHNList_ = java.util.Collections.emptyList();
+        } else {
+          cHNList_ = null;
+          cHNListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000004);
+        if (westListBuilder_ == null) {
+          westList_ = java.util.Collections.emptyList();
+        } else {
+          westList_ = null;
+          westListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000008);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderDiagnosisAddReqDTO_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO getDefaultInstanceForType() {
+        return perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO build() {
+        perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO buildPartial() {
+        perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO result = new perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO result) {
+        if (cHNListBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0)) {
+            cHNList_ = java.util.Collections.unmodifiableList(cHNList_);
+            bitField0_ = (bitField0_ & ~0x00000004);
+          }
+          result.cHNList_ = cHNList_;
+        } else {
+          result.cHNList_ = cHNListBuilder_.build();
+        }
+        if (westListBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0)) {
+            westList_ = java.util.Collections.unmodifiableList(westList_);
+            bitField0_ = (bitField0_ & ~0x00000008);
+          }
+          result.westList_ = westList_;
+        } else {
+          result.westList_ = westListBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.medicalRecordId_ = medicalRecordId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.checkType_ = checkType_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO) {
+          return mergeFrom((perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO other) {
+        if (other == perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO.getDefaultInstance()) return this;
+        if (other.getMedicalRecordId() != 0) {
+          setMedicalRecordId(other.getMedicalRecordId());
+        }
+        if (!other.getCheckType().isEmpty()) {
+          checkType_ = other.checkType_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (cHNListBuilder_ == null) {
+          if (!other.cHNList_.isEmpty()) {
+            if (cHNList_.isEmpty()) {
+              cHNList_ = other.cHNList_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+            } else {
+              ensureCHNListIsMutable();
+              cHNList_.addAll(other.cHNList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.cHNList_.isEmpty()) {
+            if (cHNListBuilder_.isEmpty()) {
+              cHNListBuilder_.dispose();
+              cHNListBuilder_ = null;
+              cHNList_ = other.cHNList_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+              cHNListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getCHNListFieldBuilder() : null;
+            } else {
+              cHNListBuilder_.addAllMessages(other.cHNList_);
+            }
+          }
+        }
+        if (westListBuilder_ == null) {
+          if (!other.westList_.isEmpty()) {
+            if (westList_.isEmpty()) {
+              westList_ = other.westList_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+            } else {
+              ensureWestListIsMutable();
+              westList_.addAll(other.westList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.westList_.isEmpty()) {
+            if (westListBuilder_.isEmpty()) {
+              westListBuilder_.dispose();
+              westListBuilder_ = null;
+              westList_ = other.westList_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+              westListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getWestListFieldBuilder() : null;
+            } else {
+              westListBuilder_.addAllMessages(other.westList_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                medicalRecordId_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                checkType_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                perseus.ShoulderServiceClass.CHNItem m =
+                    input.readMessage(
+                        perseus.ShoulderServiceClass.CHNItem.parser(),
+                        extensionRegistry);
+                if (cHNListBuilder_ == null) {
+                  ensureCHNListIsMutable();
+                  cHNList_.add(m);
+                } else {
+                  cHNListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 26
+              case 34: {
+                perseus.ShoulderServiceClass.WestItem m =
+                    input.readMessage(
+                        perseus.ShoulderServiceClass.WestItem.parser(),
+                        extensionRegistry);
+                if (westListBuilder_ == null) {
+                  ensureWestListIsMutable();
+                  westList_.add(m);
+                } else {
+                  westListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 34
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int medicalRecordId_ ;
+      /**
+       * <code>int32 medicalRecordId = 1;</code>
+       * @return The medicalRecordId.
+       */
+      @java.lang.Override
+      public int getMedicalRecordId() {
+        return medicalRecordId_;
+      }
+      /**
+       * <code>int32 medicalRecordId = 1;</code>
+       * @param value The medicalRecordId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalRecordId(int value) {
+
+        medicalRecordId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 medicalRecordId = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMedicalRecordId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        medicalRecordId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object checkType_ = "";
+      /**
+       * <code>string checkType = 2;</code>
+       * @return The checkType.
+       */
+      public java.lang.String getCheckType() {
+        java.lang.Object ref = checkType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          checkType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string checkType = 2;</code>
+       * @return The bytes for checkType.
+       */
+      public com.google.protobuf.ByteString
+          getCheckTypeBytes() {
+        java.lang.Object ref = checkType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          checkType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string checkType = 2;</code>
+       * @param value The checkType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkType_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string checkType = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckType() {
+        checkType_ = getDefaultInstance().getCheckType();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string checkType = 2;</code>
+       * @param value The bytes for checkType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        checkType_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<perseus.ShoulderServiceClass.CHNItem> cHNList_ =
+        java.util.Collections.emptyList();
+      private void ensureCHNListIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          cHNList_ = new java.util.ArrayList<perseus.ShoulderServiceClass.CHNItem>(cHNList_);
+          bitField0_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.ShoulderServiceClass.CHNItem, perseus.ShoulderServiceClass.CHNItem.Builder, perseus.ShoulderServiceClass.CHNItemOrBuilder> cHNListBuilder_;
+
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public java.util.List<perseus.ShoulderServiceClass.CHNItem> getCHNListList() {
+        if (cHNListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(cHNList_);
+        } else {
+          return cHNListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public int getCHNListCount() {
+        if (cHNListBuilder_ == null) {
+          return cHNList_.size();
+        } else {
+          return cHNListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public perseus.ShoulderServiceClass.CHNItem getCHNList(int index) {
+        if (cHNListBuilder_ == null) {
+          return cHNList_.get(index);
+        } else {
+          return cHNListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public Builder setCHNList(
+          int index, perseus.ShoulderServiceClass.CHNItem value) {
+        if (cHNListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCHNListIsMutable();
+          cHNList_.set(index, value);
+          onChanged();
+        } else {
+          cHNListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public Builder setCHNList(
+          int index, perseus.ShoulderServiceClass.CHNItem.Builder builderForValue) {
+        if (cHNListBuilder_ == null) {
+          ensureCHNListIsMutable();
+          cHNList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          cHNListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public Builder addCHNList(perseus.ShoulderServiceClass.CHNItem value) {
+        if (cHNListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCHNListIsMutable();
+          cHNList_.add(value);
+          onChanged();
+        } else {
+          cHNListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public Builder addCHNList(
+          int index, perseus.ShoulderServiceClass.CHNItem value) {
+        if (cHNListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureCHNListIsMutable();
+          cHNList_.add(index, value);
+          onChanged();
+        } else {
+          cHNListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public Builder addCHNList(
+          perseus.ShoulderServiceClass.CHNItem.Builder builderForValue) {
+        if (cHNListBuilder_ == null) {
+          ensureCHNListIsMutable();
+          cHNList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          cHNListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public Builder addCHNList(
+          int index, perseus.ShoulderServiceClass.CHNItem.Builder builderForValue) {
+        if (cHNListBuilder_ == null) {
+          ensureCHNListIsMutable();
+          cHNList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          cHNListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public Builder addAllCHNList(
+          java.lang.Iterable<? extends perseus.ShoulderServiceClass.CHNItem> values) {
+        if (cHNListBuilder_ == null) {
+          ensureCHNListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, cHNList_);
+          onChanged();
+        } else {
+          cHNListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public Builder clearCHNList() {
+        if (cHNListBuilder_ == null) {
+          cHNList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          cHNListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public Builder removeCHNList(int index) {
+        if (cHNListBuilder_ == null) {
+          ensureCHNListIsMutable();
+          cHNList_.remove(index);
+          onChanged();
+        } else {
+          cHNListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public perseus.ShoulderServiceClass.CHNItem.Builder getCHNListBuilder(
+          int index) {
+        return getCHNListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public perseus.ShoulderServiceClass.CHNItemOrBuilder getCHNListOrBuilder(
+          int index) {
+        if (cHNListBuilder_ == null) {
+          return cHNList_.get(index);  } else {
+          return cHNListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public java.util.List<? extends perseus.ShoulderServiceClass.CHNItemOrBuilder> 
+           getCHNListOrBuilderList() {
+        if (cHNListBuilder_ != null) {
+          return cHNListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(cHNList_);
+        }
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public perseus.ShoulderServiceClass.CHNItem.Builder addCHNListBuilder() {
+        return getCHNListFieldBuilder().addBuilder(
+            perseus.ShoulderServiceClass.CHNItem.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public perseus.ShoulderServiceClass.CHNItem.Builder addCHNListBuilder(
+          int index) {
+        return getCHNListFieldBuilder().addBuilder(
+            index, perseus.ShoulderServiceClass.CHNItem.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .perseus.CHNItem CHNList = 3;</code>
+       */
+      public java.util.List<perseus.ShoulderServiceClass.CHNItem.Builder> 
+           getCHNListBuilderList() {
+        return getCHNListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.ShoulderServiceClass.CHNItem, perseus.ShoulderServiceClass.CHNItem.Builder, perseus.ShoulderServiceClass.CHNItemOrBuilder> 
+          getCHNListFieldBuilder() {
+        if (cHNListBuilder_ == null) {
+          cHNListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              perseus.ShoulderServiceClass.CHNItem, perseus.ShoulderServiceClass.CHNItem.Builder, perseus.ShoulderServiceClass.CHNItemOrBuilder>(
+                  cHNList_,
+                  ((bitField0_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          cHNList_ = null;
+        }
+        return cHNListBuilder_;
+      }
+
+      private java.util.List<perseus.ShoulderServiceClass.WestItem> westList_ =
+        java.util.Collections.emptyList();
+      private void ensureWestListIsMutable() {
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          westList_ = new java.util.ArrayList<perseus.ShoulderServiceClass.WestItem>(westList_);
+          bitField0_ |= 0x00000008;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.ShoulderServiceClass.WestItem, perseus.ShoulderServiceClass.WestItem.Builder, perseus.ShoulderServiceClass.WestItemOrBuilder> westListBuilder_;
+
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public java.util.List<perseus.ShoulderServiceClass.WestItem> getWestListList() {
+        if (westListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(westList_);
+        } else {
+          return westListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public int getWestListCount() {
+        if (westListBuilder_ == null) {
+          return westList_.size();
+        } else {
+          return westListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public perseus.ShoulderServiceClass.WestItem getWestList(int index) {
+        if (westListBuilder_ == null) {
+          return westList_.get(index);
+        } else {
+          return westListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public Builder setWestList(
+          int index, perseus.ShoulderServiceClass.WestItem value) {
+        if (westListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureWestListIsMutable();
+          westList_.set(index, value);
+          onChanged();
+        } else {
+          westListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public Builder setWestList(
+          int index, perseus.ShoulderServiceClass.WestItem.Builder builderForValue) {
+        if (westListBuilder_ == null) {
+          ensureWestListIsMutable();
+          westList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          westListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public Builder addWestList(perseus.ShoulderServiceClass.WestItem value) {
+        if (westListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureWestListIsMutable();
+          westList_.add(value);
+          onChanged();
+        } else {
+          westListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public Builder addWestList(
+          int index, perseus.ShoulderServiceClass.WestItem value) {
+        if (westListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureWestListIsMutable();
+          westList_.add(index, value);
+          onChanged();
+        } else {
+          westListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public Builder addWestList(
+          perseus.ShoulderServiceClass.WestItem.Builder builderForValue) {
+        if (westListBuilder_ == null) {
+          ensureWestListIsMutable();
+          westList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          westListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public Builder addWestList(
+          int index, perseus.ShoulderServiceClass.WestItem.Builder builderForValue) {
+        if (westListBuilder_ == null) {
+          ensureWestListIsMutable();
+          westList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          westListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public Builder addAllWestList(
+          java.lang.Iterable<? extends perseus.ShoulderServiceClass.WestItem> values) {
+        if (westListBuilder_ == null) {
+          ensureWestListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, westList_);
+          onChanged();
+        } else {
+          westListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public Builder clearWestList() {
+        if (westListBuilder_ == null) {
+          westList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          westListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public Builder removeWestList(int index) {
+        if (westListBuilder_ == null) {
+          ensureWestListIsMutable();
+          westList_.remove(index);
+          onChanged();
+        } else {
+          westListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public perseus.ShoulderServiceClass.WestItem.Builder getWestListBuilder(
+          int index) {
+        return getWestListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public perseus.ShoulderServiceClass.WestItemOrBuilder getWestListOrBuilder(
+          int index) {
+        if (westListBuilder_ == null) {
+          return westList_.get(index);  } else {
+          return westListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public java.util.List<? extends perseus.ShoulderServiceClass.WestItemOrBuilder> 
+           getWestListOrBuilderList() {
+        if (westListBuilder_ != null) {
+          return westListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(westList_);
+        }
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public perseus.ShoulderServiceClass.WestItem.Builder addWestListBuilder() {
+        return getWestListFieldBuilder().addBuilder(
+            perseus.ShoulderServiceClass.WestItem.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public perseus.ShoulderServiceClass.WestItem.Builder addWestListBuilder(
+          int index) {
+        return getWestListFieldBuilder().addBuilder(
+            index, perseus.ShoulderServiceClass.WestItem.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .perseus.WestItem westList = 4;</code>
+       */
+      public java.util.List<perseus.ShoulderServiceClass.WestItem.Builder> 
+           getWestListBuilderList() {
+        return getWestListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.ShoulderServiceClass.WestItem, perseus.ShoulderServiceClass.WestItem.Builder, perseus.ShoulderServiceClass.WestItemOrBuilder> 
+          getWestListFieldBuilder() {
+        if (westListBuilder_ == null) {
+          westListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              perseus.ShoulderServiceClass.WestItem, perseus.ShoulderServiceClass.WestItem.Builder, perseus.ShoulderServiceClass.WestItemOrBuilder>(
+                  westList_,
+                  ((bitField0_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          westList_ = null;
+        }
+        return westListBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.ShoulderDiagnosisAddReqDTO)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.ShoulderDiagnosisAddReqDTO)
+    private static final perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO();
+    }
+
+    public static perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ShoulderDiagnosisAddReqDTO>
+        PARSER = new com.google.protobuf.AbstractParser<ShoulderDiagnosisAddReqDTO>() {
+      @java.lang.Override
+      public ShoulderDiagnosisAddReqDTO parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ShoulderDiagnosisAddReqDTO> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ShoulderDiagnosisAddReqDTO> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.ShoulderDiagnosisAddReqDTO getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ShoulderFlagResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.ShoulderFlagResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 创建成功与否
+     * </pre>
+     *
+     * <code>bool flag = 1;</code>
+     * @return The flag.
+     */
+    boolean getFlag();
+  }
+  /**
+   * Protobuf type {@code perseus.ShoulderFlagResponse}
+   */
+  public static final class ShoulderFlagResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.ShoulderFlagResponse)
+      ShoulderFlagResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ShoulderFlagResponse.newBuilder() to construct.
+    private ShoulderFlagResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ShoulderFlagResponse() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ShoulderFlagResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderFlagResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderFlagResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.ShoulderServiceClass.ShoulderFlagResponse.class, perseus.ShoulderServiceClass.ShoulderFlagResponse.Builder.class);
+    }
+
+    public static final int FLAG_FIELD_NUMBER = 1;
+    private boolean flag_ = false;
+    /**
+     * <pre>
+     * 创建成功与否
+     * </pre>
+     *
+     * <code>bool flag = 1;</code>
+     * @return The flag.
+     */
+    @java.lang.Override
+    public boolean getFlag() {
+      return flag_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (flag_ != false) {
+        output.writeBool(1, flag_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (flag_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(1, flag_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.ShoulderServiceClass.ShoulderFlagResponse)) {
+        return super.equals(obj);
+      }
+      perseus.ShoulderServiceClass.ShoulderFlagResponse other = (perseus.ShoulderServiceClass.ShoulderFlagResponse) obj;
+
+      if (getFlag()
+          != other.getFlag()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + FLAG_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getFlag());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.ShoulderServiceClass.ShoulderFlagResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.ShoulderFlagResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.ShoulderFlagResponse)
+        perseus.ShoulderServiceClass.ShoulderFlagResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderFlagResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderFlagResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.ShoulderServiceClass.ShoulderFlagResponse.class, perseus.ShoulderServiceClass.ShoulderFlagResponse.Builder.class);
+      }
+
+      // Construct using perseus.ShoulderServiceClass.ShoulderFlagResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        flag_ = false;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderFlagResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.ShoulderFlagResponse getDefaultInstanceForType() {
+        return perseus.ShoulderServiceClass.ShoulderFlagResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.ShoulderFlagResponse build() {
+        perseus.ShoulderServiceClass.ShoulderFlagResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.ShoulderFlagResponse buildPartial() {
+        perseus.ShoulderServiceClass.ShoulderFlagResponse result = new perseus.ShoulderServiceClass.ShoulderFlagResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(perseus.ShoulderServiceClass.ShoulderFlagResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.flag_ = flag_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.ShoulderServiceClass.ShoulderFlagResponse) {
+          return mergeFrom((perseus.ShoulderServiceClass.ShoulderFlagResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.ShoulderServiceClass.ShoulderFlagResponse other) {
+        if (other == perseus.ShoulderServiceClass.ShoulderFlagResponse.getDefaultInstance()) return this;
+        if (other.getFlag() != false) {
+          setFlag(other.getFlag());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                flag_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private boolean flag_ ;
+      /**
+       * <pre>
+       * 创建成功与否
+       * </pre>
+       *
+       * <code>bool flag = 1;</code>
+       * @return The flag.
+       */
+      @java.lang.Override
+      public boolean getFlag() {
+        return flag_;
+      }
+      /**
+       * <pre>
+       * 创建成功与否
+       * </pre>
+       *
+       * <code>bool flag = 1;</code>
+       * @param value The flag to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFlag(boolean value) {
+
+        flag_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建成功与否
+       * </pre>
+       *
+       * <code>bool flag = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFlag() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        flag_ = false;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.ShoulderFlagResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.ShoulderFlagResponse)
+    private static final perseus.ShoulderServiceClass.ShoulderFlagResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.ShoulderServiceClass.ShoulderFlagResponse();
+    }
+
+    public static perseus.ShoulderServiceClass.ShoulderFlagResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ShoulderFlagResponse>
+        PARSER = new com.google.protobuf.AbstractParser<ShoulderFlagResponse>() {
+      @java.lang.Override
+      public ShoulderFlagResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ShoulderFlagResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ShoulderFlagResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.ShoulderFlagResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ShoulderTreatVOResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.ShoulderTreatVOResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+     */
+    java.util.List<perseus.ShoulderServiceClass.DiseaseInfo> 
+        getDiseaseInfoList();
+    /**
+     * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+     */
+    perseus.ShoulderServiceClass.DiseaseInfo getDiseaseInfo(int index);
+    /**
+     * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+     */
+    int getDiseaseInfoCount();
+    /**
+     * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+     */
+    java.util.List<? extends perseus.ShoulderServiceClass.DiseaseInfoOrBuilder> 
+        getDiseaseInfoOrBuilderList();
+    /**
+     * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+     */
+    perseus.ShoulderServiceClass.DiseaseInfoOrBuilder getDiseaseInfoOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+     */
+    java.util.List<perseus.ShoulderServiceClass.ExternalTreatment> 
+        getExternalTreatmentList();
+    /**
+     * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+     */
+    perseus.ShoulderServiceClass.ExternalTreatment getExternalTreatment(int index);
+    /**
+     * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+     */
+    int getExternalTreatmentCount();
+    /**
+     * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+     */
+    java.util.List<? extends perseus.ShoulderServiceClass.ExternalTreatmentOrBuilder> 
+        getExternalTreatmentOrBuilderList();
+    /**
+     * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+     */
+    perseus.ShoulderServiceClass.ExternalTreatmentOrBuilder getExternalTreatmentOrBuilder(
+        int index);
+  }
+  /**
+   * <pre>
+   *疗的返回体结构
+   * </pre>
+   *
+   * Protobuf type {@code perseus.ShoulderTreatVOResponse}
+   */
+  public static final class ShoulderTreatVOResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.ShoulderTreatVOResponse)
+      ShoulderTreatVOResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ShoulderTreatVOResponse.newBuilder() to construct.
+    private ShoulderTreatVOResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ShoulderTreatVOResponse() {
+      diseaseInfo_ = java.util.Collections.emptyList();
+      externalTreatment_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ShoulderTreatVOResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderTreatVOResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderTreatVOResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.ShoulderServiceClass.ShoulderTreatVOResponse.class, perseus.ShoulderServiceClass.ShoulderTreatVOResponse.Builder.class);
+    }
+
+    public static final int DISEASE_INFO_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<perseus.ShoulderServiceClass.DiseaseInfo> diseaseInfo_;
+    /**
+     * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<perseus.ShoulderServiceClass.DiseaseInfo> getDiseaseInfoList() {
+      return diseaseInfo_;
+    }
+    /**
+     * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends perseus.ShoulderServiceClass.DiseaseInfoOrBuilder> 
+        getDiseaseInfoOrBuilderList() {
+      return diseaseInfo_;
+    }
+    /**
+     * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+     */
+    @java.lang.Override
+    public int getDiseaseInfoCount() {
+      return diseaseInfo_.size();
+    }
+    /**
+     * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+     */
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.DiseaseInfo getDiseaseInfo(int index) {
+      return diseaseInfo_.get(index);
+    }
+    /**
+     * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+     */
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.DiseaseInfoOrBuilder getDiseaseInfoOrBuilder(
+        int index) {
+      return diseaseInfo_.get(index);
+    }
+
+    public static final int EXTERNAL_TREATMENT_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<perseus.ShoulderServiceClass.ExternalTreatment> externalTreatment_;
+    /**
+     * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<perseus.ShoulderServiceClass.ExternalTreatment> getExternalTreatmentList() {
+      return externalTreatment_;
+    }
+    /**
+     * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends perseus.ShoulderServiceClass.ExternalTreatmentOrBuilder> 
+        getExternalTreatmentOrBuilderList() {
+      return externalTreatment_;
+    }
+    /**
+     * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+     */
+    @java.lang.Override
+    public int getExternalTreatmentCount() {
+      return externalTreatment_.size();
+    }
+    /**
+     * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+     */
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.ExternalTreatment getExternalTreatment(int index) {
+      return externalTreatment_.get(index);
+    }
+    /**
+     * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+     */
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.ExternalTreatmentOrBuilder getExternalTreatmentOrBuilder(
+        int index) {
+      return externalTreatment_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < diseaseInfo_.size(); i++) {
+        output.writeMessage(1, diseaseInfo_.get(i));
+      }
+      for (int i = 0; i < externalTreatment_.size(); i++) {
+        output.writeMessage(2, externalTreatment_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < diseaseInfo_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, diseaseInfo_.get(i));
+      }
+      for (int i = 0; i < externalTreatment_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, externalTreatment_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.ShoulderServiceClass.ShoulderTreatVOResponse)) {
+        return super.equals(obj);
+      }
+      perseus.ShoulderServiceClass.ShoulderTreatVOResponse other = (perseus.ShoulderServiceClass.ShoulderTreatVOResponse) obj;
+
+      if (!getDiseaseInfoList()
+          .equals(other.getDiseaseInfoList())) return false;
+      if (!getExternalTreatmentList()
+          .equals(other.getExternalTreatmentList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getDiseaseInfoCount() > 0) {
+        hash = (37 * hash) + DISEASE_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getDiseaseInfoList().hashCode();
+      }
+      if (getExternalTreatmentCount() > 0) {
+        hash = (37 * hash) + EXTERNAL_TREATMENT_FIELD_NUMBER;
+        hash = (53 * hash) + getExternalTreatmentList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.ShoulderServiceClass.ShoulderTreatVOResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderTreatVOResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderTreatVOResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderTreatVOResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderTreatVOResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderTreatVOResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderTreatVOResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderTreatVOResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.ShoulderServiceClass.ShoulderTreatVOResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.ShoulderServiceClass.ShoulderTreatVOResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderTreatVOResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.ShoulderTreatVOResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.ShoulderServiceClass.ShoulderTreatVOResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     *疗的返回体结构
+     * </pre>
+     *
+     * Protobuf type {@code perseus.ShoulderTreatVOResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.ShoulderTreatVOResponse)
+        perseus.ShoulderServiceClass.ShoulderTreatVOResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderTreatVOResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderTreatVOResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.ShoulderServiceClass.ShoulderTreatVOResponse.class, perseus.ShoulderServiceClass.ShoulderTreatVOResponse.Builder.class);
+      }
+
+      // Construct using perseus.ShoulderServiceClass.ShoulderTreatVOResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (diseaseInfoBuilder_ == null) {
+          diseaseInfo_ = java.util.Collections.emptyList();
+        } else {
+          diseaseInfo_ = null;
+          diseaseInfoBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        if (externalTreatmentBuilder_ == null) {
+          externalTreatment_ = java.util.Collections.emptyList();
+        } else {
+          externalTreatment_ = null;
+          externalTreatmentBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderTreatVOResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.ShoulderTreatVOResponse getDefaultInstanceForType() {
+        return perseus.ShoulderServiceClass.ShoulderTreatVOResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.ShoulderTreatVOResponse build() {
+        perseus.ShoulderServiceClass.ShoulderTreatVOResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.ShoulderTreatVOResponse buildPartial() {
+        perseus.ShoulderServiceClass.ShoulderTreatVOResponse result = new perseus.ShoulderServiceClass.ShoulderTreatVOResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(perseus.ShoulderServiceClass.ShoulderTreatVOResponse result) {
+        if (diseaseInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            diseaseInfo_ = java.util.Collections.unmodifiableList(diseaseInfo_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.diseaseInfo_ = diseaseInfo_;
+        } else {
+          result.diseaseInfo_ = diseaseInfoBuilder_.build();
+        }
+        if (externalTreatmentBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            externalTreatment_ = java.util.Collections.unmodifiableList(externalTreatment_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.externalTreatment_ = externalTreatment_;
+        } else {
+          result.externalTreatment_ = externalTreatmentBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(perseus.ShoulderServiceClass.ShoulderTreatVOResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.ShoulderServiceClass.ShoulderTreatVOResponse) {
+          return mergeFrom((perseus.ShoulderServiceClass.ShoulderTreatVOResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.ShoulderServiceClass.ShoulderTreatVOResponse other) {
+        if (other == perseus.ShoulderServiceClass.ShoulderTreatVOResponse.getDefaultInstance()) return this;
+        if (diseaseInfoBuilder_ == null) {
+          if (!other.diseaseInfo_.isEmpty()) {
+            if (diseaseInfo_.isEmpty()) {
+              diseaseInfo_ = other.diseaseInfo_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureDiseaseInfoIsMutable();
+              diseaseInfo_.addAll(other.diseaseInfo_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.diseaseInfo_.isEmpty()) {
+            if (diseaseInfoBuilder_.isEmpty()) {
+              diseaseInfoBuilder_.dispose();
+              diseaseInfoBuilder_ = null;
+              diseaseInfo_ = other.diseaseInfo_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              diseaseInfoBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getDiseaseInfoFieldBuilder() : null;
+            } else {
+              diseaseInfoBuilder_.addAllMessages(other.diseaseInfo_);
+            }
+          }
+        }
+        if (externalTreatmentBuilder_ == null) {
+          if (!other.externalTreatment_.isEmpty()) {
+            if (externalTreatment_.isEmpty()) {
+              externalTreatment_ = other.externalTreatment_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensureExternalTreatmentIsMutable();
+              externalTreatment_.addAll(other.externalTreatment_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.externalTreatment_.isEmpty()) {
+            if (externalTreatmentBuilder_.isEmpty()) {
+              externalTreatmentBuilder_.dispose();
+              externalTreatmentBuilder_ = null;
+              externalTreatment_ = other.externalTreatment_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              externalTreatmentBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getExternalTreatmentFieldBuilder() : null;
+            } else {
+              externalTreatmentBuilder_.addAllMessages(other.externalTreatment_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                perseus.ShoulderServiceClass.DiseaseInfo m =
+                    input.readMessage(
+                        perseus.ShoulderServiceClass.DiseaseInfo.parser(),
+                        extensionRegistry);
+                if (diseaseInfoBuilder_ == null) {
+                  ensureDiseaseInfoIsMutable();
+                  diseaseInfo_.add(m);
+                } else {
+                  diseaseInfoBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              case 18: {
+                perseus.ShoulderServiceClass.ExternalTreatment m =
+                    input.readMessage(
+                        perseus.ShoulderServiceClass.ExternalTreatment.parser(),
+                        extensionRegistry);
+                if (externalTreatmentBuilder_ == null) {
+                  ensureExternalTreatmentIsMutable();
+                  externalTreatment_.add(m);
+                } else {
+                  externalTreatmentBuilder_.addMessage(m);
+                }
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<perseus.ShoulderServiceClass.DiseaseInfo> diseaseInfo_ =
+        java.util.Collections.emptyList();
+      private void ensureDiseaseInfoIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          diseaseInfo_ = new java.util.ArrayList<perseus.ShoulderServiceClass.DiseaseInfo>(diseaseInfo_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.ShoulderServiceClass.DiseaseInfo, perseus.ShoulderServiceClass.DiseaseInfo.Builder, perseus.ShoulderServiceClass.DiseaseInfoOrBuilder> diseaseInfoBuilder_;
+
+      /**
+       * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+       */
+      public java.util.List<perseus.ShoulderServiceClass.DiseaseInfo> getDiseaseInfoList() {
+        if (diseaseInfoBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(diseaseInfo_);
+        } else {
+          return diseaseInfoBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+       */
+      public int getDiseaseInfoCount() {
+        if (diseaseInfoBuilder_ == null) {
+          return diseaseInfo_.size();
+        } else {
+          return diseaseInfoBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+       */
+      public perseus.ShoulderServiceClass.DiseaseInfo getDiseaseInfo(int index) {
+        if (diseaseInfoBuilder_ == null) {
+          return diseaseInfo_.get(index);
+        } else {
+          return diseaseInfoBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+       */
+      public Builder setDiseaseInfo(
+          int index, perseus.ShoulderServiceClass.DiseaseInfo value) {
+        if (diseaseInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDiseaseInfoIsMutable();
+          diseaseInfo_.set(index, value);
+          onChanged();
+        } else {
+          diseaseInfoBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+       */
+      public Builder setDiseaseInfo(
+          int index, perseus.ShoulderServiceClass.DiseaseInfo.Builder builderForValue) {
+        if (diseaseInfoBuilder_ == null) {
+          ensureDiseaseInfoIsMutable();
+          diseaseInfo_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          diseaseInfoBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+       */
+      public Builder addDiseaseInfo(perseus.ShoulderServiceClass.DiseaseInfo value) {
+        if (diseaseInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDiseaseInfoIsMutable();
+          diseaseInfo_.add(value);
+          onChanged();
+        } else {
+          diseaseInfoBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+       */
+      public Builder addDiseaseInfo(
+          int index, perseus.ShoulderServiceClass.DiseaseInfo value) {
+        if (diseaseInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDiseaseInfoIsMutable();
+          diseaseInfo_.add(index, value);
+          onChanged();
+        } else {
+          diseaseInfoBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+       */
+      public Builder addDiseaseInfo(
+          perseus.ShoulderServiceClass.DiseaseInfo.Builder builderForValue) {
+        if (diseaseInfoBuilder_ == null) {
+          ensureDiseaseInfoIsMutable();
+          diseaseInfo_.add(builderForValue.build());
+          onChanged();
+        } else {
+          diseaseInfoBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+       */
+      public Builder addDiseaseInfo(
+          int index, perseus.ShoulderServiceClass.DiseaseInfo.Builder builderForValue) {
+        if (diseaseInfoBuilder_ == null) {
+          ensureDiseaseInfoIsMutable();
+          diseaseInfo_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          diseaseInfoBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+       */
+      public Builder addAllDiseaseInfo(
+          java.lang.Iterable<? extends perseus.ShoulderServiceClass.DiseaseInfo> values) {
+        if (diseaseInfoBuilder_ == null) {
+          ensureDiseaseInfoIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, diseaseInfo_);
+          onChanged();
+        } else {
+          diseaseInfoBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+       */
+      public Builder clearDiseaseInfo() {
+        if (diseaseInfoBuilder_ == null) {
+          diseaseInfo_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          diseaseInfoBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+       */
+      public Builder removeDiseaseInfo(int index) {
+        if (diseaseInfoBuilder_ == null) {
+          ensureDiseaseInfoIsMutable();
+          diseaseInfo_.remove(index);
+          onChanged();
+        } else {
+          diseaseInfoBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+       */
+      public perseus.ShoulderServiceClass.DiseaseInfo.Builder getDiseaseInfoBuilder(
+          int index) {
+        return getDiseaseInfoFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+       */
+      public perseus.ShoulderServiceClass.DiseaseInfoOrBuilder getDiseaseInfoOrBuilder(
+          int index) {
+        if (diseaseInfoBuilder_ == null) {
+          return diseaseInfo_.get(index);  } else {
+          return diseaseInfoBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+       */
+      public java.util.List<? extends perseus.ShoulderServiceClass.DiseaseInfoOrBuilder> 
+           getDiseaseInfoOrBuilderList() {
+        if (diseaseInfoBuilder_ != null) {
+          return diseaseInfoBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(diseaseInfo_);
+        }
+      }
+      /**
+       * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+       */
+      public perseus.ShoulderServiceClass.DiseaseInfo.Builder addDiseaseInfoBuilder() {
+        return getDiseaseInfoFieldBuilder().addBuilder(
+            perseus.ShoulderServiceClass.DiseaseInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+       */
+      public perseus.ShoulderServiceClass.DiseaseInfo.Builder addDiseaseInfoBuilder(
+          int index) {
+        return getDiseaseInfoFieldBuilder().addBuilder(
+            index, perseus.ShoulderServiceClass.DiseaseInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .perseus.DiseaseInfo disease_info = 1;</code>
+       */
+      public java.util.List<perseus.ShoulderServiceClass.DiseaseInfo.Builder> 
+           getDiseaseInfoBuilderList() {
+        return getDiseaseInfoFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.ShoulderServiceClass.DiseaseInfo, perseus.ShoulderServiceClass.DiseaseInfo.Builder, perseus.ShoulderServiceClass.DiseaseInfoOrBuilder> 
+          getDiseaseInfoFieldBuilder() {
+        if (diseaseInfoBuilder_ == null) {
+          diseaseInfoBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              perseus.ShoulderServiceClass.DiseaseInfo, perseus.ShoulderServiceClass.DiseaseInfo.Builder, perseus.ShoulderServiceClass.DiseaseInfoOrBuilder>(
+                  diseaseInfo_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          diseaseInfo_ = null;
+        }
+        return diseaseInfoBuilder_;
+      }
+
+      private java.util.List<perseus.ShoulderServiceClass.ExternalTreatment> externalTreatment_ =
+        java.util.Collections.emptyList();
+      private void ensureExternalTreatmentIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          externalTreatment_ = new java.util.ArrayList<perseus.ShoulderServiceClass.ExternalTreatment>(externalTreatment_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.ShoulderServiceClass.ExternalTreatment, perseus.ShoulderServiceClass.ExternalTreatment.Builder, perseus.ShoulderServiceClass.ExternalTreatmentOrBuilder> externalTreatmentBuilder_;
+
+      /**
+       * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+       */
+      public java.util.List<perseus.ShoulderServiceClass.ExternalTreatment> getExternalTreatmentList() {
+        if (externalTreatmentBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(externalTreatment_);
+        } else {
+          return externalTreatmentBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+       */
+      public int getExternalTreatmentCount() {
+        if (externalTreatmentBuilder_ == null) {
+          return externalTreatment_.size();
+        } else {
+          return externalTreatmentBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+       */
+      public perseus.ShoulderServiceClass.ExternalTreatment getExternalTreatment(int index) {
+        if (externalTreatmentBuilder_ == null) {
+          return externalTreatment_.get(index);
+        } else {
+          return externalTreatmentBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+       */
+      public Builder setExternalTreatment(
+          int index, perseus.ShoulderServiceClass.ExternalTreatment value) {
+        if (externalTreatmentBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureExternalTreatmentIsMutable();
+          externalTreatment_.set(index, value);
+          onChanged();
+        } else {
+          externalTreatmentBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+       */
+      public Builder setExternalTreatment(
+          int index, perseus.ShoulderServiceClass.ExternalTreatment.Builder builderForValue) {
+        if (externalTreatmentBuilder_ == null) {
+          ensureExternalTreatmentIsMutable();
+          externalTreatment_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          externalTreatmentBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+       */
+      public Builder addExternalTreatment(perseus.ShoulderServiceClass.ExternalTreatment value) {
+        if (externalTreatmentBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureExternalTreatmentIsMutable();
+          externalTreatment_.add(value);
+          onChanged();
+        } else {
+          externalTreatmentBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+       */
+      public Builder addExternalTreatment(
+          int index, perseus.ShoulderServiceClass.ExternalTreatment value) {
+        if (externalTreatmentBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureExternalTreatmentIsMutable();
+          externalTreatment_.add(index, value);
+          onChanged();
+        } else {
+          externalTreatmentBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+       */
+      public Builder addExternalTreatment(
+          perseus.ShoulderServiceClass.ExternalTreatment.Builder builderForValue) {
+        if (externalTreatmentBuilder_ == null) {
+          ensureExternalTreatmentIsMutable();
+          externalTreatment_.add(builderForValue.build());
+          onChanged();
+        } else {
+          externalTreatmentBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+       */
+      public Builder addExternalTreatment(
+          int index, perseus.ShoulderServiceClass.ExternalTreatment.Builder builderForValue) {
+        if (externalTreatmentBuilder_ == null) {
+          ensureExternalTreatmentIsMutable();
+          externalTreatment_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          externalTreatmentBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+       */
+      public Builder addAllExternalTreatment(
+          java.lang.Iterable<? extends perseus.ShoulderServiceClass.ExternalTreatment> values) {
+        if (externalTreatmentBuilder_ == null) {
+          ensureExternalTreatmentIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, externalTreatment_);
+          onChanged();
+        } else {
+          externalTreatmentBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+       */
+      public Builder clearExternalTreatment() {
+        if (externalTreatmentBuilder_ == null) {
+          externalTreatment_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          externalTreatmentBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+       */
+      public Builder removeExternalTreatment(int index) {
+        if (externalTreatmentBuilder_ == null) {
+          ensureExternalTreatmentIsMutable();
+          externalTreatment_.remove(index);
+          onChanged();
+        } else {
+          externalTreatmentBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+       */
+      public perseus.ShoulderServiceClass.ExternalTreatment.Builder getExternalTreatmentBuilder(
+          int index) {
+        return getExternalTreatmentFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+       */
+      public perseus.ShoulderServiceClass.ExternalTreatmentOrBuilder getExternalTreatmentOrBuilder(
+          int index) {
+        if (externalTreatmentBuilder_ == null) {
+          return externalTreatment_.get(index);  } else {
+          return externalTreatmentBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+       */
+      public java.util.List<? extends perseus.ShoulderServiceClass.ExternalTreatmentOrBuilder> 
+           getExternalTreatmentOrBuilderList() {
+        if (externalTreatmentBuilder_ != null) {
+          return externalTreatmentBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(externalTreatment_);
+        }
+      }
+      /**
+       * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+       */
+      public perseus.ShoulderServiceClass.ExternalTreatment.Builder addExternalTreatmentBuilder() {
+        return getExternalTreatmentFieldBuilder().addBuilder(
+            perseus.ShoulderServiceClass.ExternalTreatment.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+       */
+      public perseus.ShoulderServiceClass.ExternalTreatment.Builder addExternalTreatmentBuilder(
+          int index) {
+        return getExternalTreatmentFieldBuilder().addBuilder(
+            index, perseus.ShoulderServiceClass.ExternalTreatment.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .perseus.ExternalTreatment external_treatment = 2;</code>
+       */
+      public java.util.List<perseus.ShoulderServiceClass.ExternalTreatment.Builder> 
+           getExternalTreatmentBuilderList() {
+        return getExternalTreatmentFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.ShoulderServiceClass.ExternalTreatment, perseus.ShoulderServiceClass.ExternalTreatment.Builder, perseus.ShoulderServiceClass.ExternalTreatmentOrBuilder> 
+          getExternalTreatmentFieldBuilder() {
+        if (externalTreatmentBuilder_ == null) {
+          externalTreatmentBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              perseus.ShoulderServiceClass.ExternalTreatment, perseus.ShoulderServiceClass.ExternalTreatment.Builder, perseus.ShoulderServiceClass.ExternalTreatmentOrBuilder>(
+                  externalTreatment_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          externalTreatment_ = null;
+        }
+        return externalTreatmentBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.ShoulderTreatVOResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.ShoulderTreatVOResponse)
+    private static final perseus.ShoulderServiceClass.ShoulderTreatVOResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.ShoulderServiceClass.ShoulderTreatVOResponse();
+    }
+
+    public static perseus.ShoulderServiceClass.ShoulderTreatVOResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ShoulderTreatVOResponse>
+        PARSER = new com.google.protobuf.AbstractParser<ShoulderTreatVOResponse>() {
+      @java.lang.Override
+      public ShoulderTreatVOResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ShoulderTreatVOResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ShoulderTreatVOResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.ShoulderTreatVOResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface DiseaseInfoOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.DiseaseInfo)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string symptom_code = 1;</code>
+     * @return The symptomCode.
+     */
+    java.lang.String getSymptomCode();
+    /**
+     * <code>string symptom_code = 1;</code>
+     * @return The bytes for symptomCode.
+     */
+    com.google.protobuf.ByteString
+        getSymptomCodeBytes();
+
+    /**
+     * <code>string symptom_name = 2;</code>
+     * @return The symptomName.
+     */
+    java.lang.String getSymptomName();
+    /**
+     * <code>string symptom_name = 2;</code>
+     * @return The bytes for symptomName.
+     */
+    com.google.protobuf.ByteString
+        getSymptomNameBytes();
+
+    /**
+     * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+     */
+    java.util.List<perseus.ShoulderServiceClass.TreatmentPlan> 
+        getTreatmentPlanList();
+    /**
+     * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+     */
+    perseus.ShoulderServiceClass.TreatmentPlan getTreatmentPlan(int index);
+    /**
+     * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+     */
+    int getTreatmentPlanCount();
+    /**
+     * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+     */
+    java.util.List<? extends perseus.ShoulderServiceClass.TreatmentPlanOrBuilder> 
+        getTreatmentPlanOrBuilderList();
+    /**
+     * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+     */
+    perseus.ShoulderServiceClass.TreatmentPlanOrBuilder getTreatmentPlanOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code perseus.DiseaseInfo}
+   */
+  public static final class DiseaseInfo extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.DiseaseInfo)
+      DiseaseInfoOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use DiseaseInfo.newBuilder() to construct.
+    private DiseaseInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private DiseaseInfo() {
+      symptomCode_ = "";
+      symptomName_ = "";
+      treatmentPlan_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new DiseaseInfo();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_DiseaseInfo_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_DiseaseInfo_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.ShoulderServiceClass.DiseaseInfo.class, perseus.ShoulderServiceClass.DiseaseInfo.Builder.class);
+    }
+
+    public static final int SYMPTOM_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object symptomCode_ = "";
+    /**
+     * <code>string symptom_code = 1;</code>
+     * @return The symptomCode.
+     */
+    @java.lang.Override
+    public java.lang.String getSymptomCode() {
+      java.lang.Object ref = symptomCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        symptomCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string symptom_code = 1;</code>
+     * @return The bytes for symptomCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSymptomCodeBytes() {
+      java.lang.Object ref = symptomCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        symptomCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SYMPTOM_NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object symptomName_ = "";
+    /**
+     * <code>string symptom_name = 2;</code>
+     * @return The symptomName.
+     */
+    @java.lang.Override
+    public java.lang.String getSymptomName() {
+      java.lang.Object ref = symptomName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        symptomName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string symptom_name = 2;</code>
+     * @return The bytes for symptomName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSymptomNameBytes() {
+      java.lang.Object ref = symptomName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        symptomName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TREATMENT_PLAN_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private java.util.List<perseus.ShoulderServiceClass.TreatmentPlan> treatmentPlan_;
+    /**
+     * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<perseus.ShoulderServiceClass.TreatmentPlan> getTreatmentPlanList() {
+      return treatmentPlan_;
+    }
+    /**
+     * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends perseus.ShoulderServiceClass.TreatmentPlanOrBuilder> 
+        getTreatmentPlanOrBuilderList() {
+      return treatmentPlan_;
+    }
+    /**
+     * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+     */
+    @java.lang.Override
+    public int getTreatmentPlanCount() {
+      return treatmentPlan_.size();
+    }
+    /**
+     * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+     */
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.TreatmentPlan getTreatmentPlan(int index) {
+      return treatmentPlan_.get(index);
+    }
+    /**
+     * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+     */
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.TreatmentPlanOrBuilder getTreatmentPlanOrBuilder(
+        int index) {
+      return treatmentPlan_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(symptomCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, symptomCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(symptomName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, symptomName_);
+      }
+      for (int i = 0; i < treatmentPlan_.size(); i++) {
+        output.writeMessage(3, treatmentPlan_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(symptomCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, symptomCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(symptomName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, symptomName_);
+      }
+      for (int i = 0; i < treatmentPlan_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, treatmentPlan_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.ShoulderServiceClass.DiseaseInfo)) {
+        return super.equals(obj);
+      }
+      perseus.ShoulderServiceClass.DiseaseInfo other = (perseus.ShoulderServiceClass.DiseaseInfo) obj;
+
+      if (!getSymptomCode()
+          .equals(other.getSymptomCode())) return false;
+      if (!getSymptomName()
+          .equals(other.getSymptomName())) return false;
+      if (!getTreatmentPlanList()
+          .equals(other.getTreatmentPlanList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + SYMPTOM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getSymptomCode().hashCode();
+      hash = (37 * hash) + SYMPTOM_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getSymptomName().hashCode();
+      if (getTreatmentPlanCount() > 0) {
+        hash = (37 * hash) + TREATMENT_PLAN_FIELD_NUMBER;
+        hash = (53 * hash) + getTreatmentPlanList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.ShoulderServiceClass.DiseaseInfo parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.DiseaseInfo parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.DiseaseInfo parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.DiseaseInfo parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.DiseaseInfo parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.DiseaseInfo parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.DiseaseInfo parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.DiseaseInfo parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.ShoulderServiceClass.DiseaseInfo parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.ShoulderServiceClass.DiseaseInfo parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.DiseaseInfo parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.DiseaseInfo parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.ShoulderServiceClass.DiseaseInfo prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.DiseaseInfo}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.DiseaseInfo)
+        perseus.ShoulderServiceClass.DiseaseInfoOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_DiseaseInfo_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_DiseaseInfo_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.ShoulderServiceClass.DiseaseInfo.class, perseus.ShoulderServiceClass.DiseaseInfo.Builder.class);
+      }
+
+      // Construct using perseus.ShoulderServiceClass.DiseaseInfo.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        symptomCode_ = "";
+        symptomName_ = "";
+        if (treatmentPlanBuilder_ == null) {
+          treatmentPlan_ = java.util.Collections.emptyList();
+        } else {
+          treatmentPlan_ = null;
+          treatmentPlanBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000004);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_DiseaseInfo_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.DiseaseInfo getDefaultInstanceForType() {
+        return perseus.ShoulderServiceClass.DiseaseInfo.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.DiseaseInfo build() {
+        perseus.ShoulderServiceClass.DiseaseInfo result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.DiseaseInfo buildPartial() {
+        perseus.ShoulderServiceClass.DiseaseInfo result = new perseus.ShoulderServiceClass.DiseaseInfo(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(perseus.ShoulderServiceClass.DiseaseInfo result) {
+        if (treatmentPlanBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0)) {
+            treatmentPlan_ = java.util.Collections.unmodifiableList(treatmentPlan_);
+            bitField0_ = (bitField0_ & ~0x00000004);
+          }
+          result.treatmentPlan_ = treatmentPlan_;
+        } else {
+          result.treatmentPlan_ = treatmentPlanBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(perseus.ShoulderServiceClass.DiseaseInfo result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.symptomCode_ = symptomCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.symptomName_ = symptomName_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.ShoulderServiceClass.DiseaseInfo) {
+          return mergeFrom((perseus.ShoulderServiceClass.DiseaseInfo)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.ShoulderServiceClass.DiseaseInfo other) {
+        if (other == perseus.ShoulderServiceClass.DiseaseInfo.getDefaultInstance()) return this;
+        if (!other.getSymptomCode().isEmpty()) {
+          symptomCode_ = other.symptomCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getSymptomName().isEmpty()) {
+          symptomName_ = other.symptomName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (treatmentPlanBuilder_ == null) {
+          if (!other.treatmentPlan_.isEmpty()) {
+            if (treatmentPlan_.isEmpty()) {
+              treatmentPlan_ = other.treatmentPlan_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+            } else {
+              ensureTreatmentPlanIsMutable();
+              treatmentPlan_.addAll(other.treatmentPlan_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.treatmentPlan_.isEmpty()) {
+            if (treatmentPlanBuilder_.isEmpty()) {
+              treatmentPlanBuilder_.dispose();
+              treatmentPlanBuilder_ = null;
+              treatmentPlan_ = other.treatmentPlan_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+              treatmentPlanBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getTreatmentPlanFieldBuilder() : null;
+            } else {
+              treatmentPlanBuilder_.addAllMessages(other.treatmentPlan_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                symptomCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                symptomName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                perseus.ShoulderServiceClass.TreatmentPlan m =
+                    input.readMessage(
+                        perseus.ShoulderServiceClass.TreatmentPlan.parser(),
+                        extensionRegistry);
+                if (treatmentPlanBuilder_ == null) {
+                  ensureTreatmentPlanIsMutable();
+                  treatmentPlan_.add(m);
+                } else {
+                  treatmentPlanBuilder_.addMessage(m);
+                }
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object symptomCode_ = "";
+      /**
+       * <code>string symptom_code = 1;</code>
+       * @return The symptomCode.
+       */
+      public java.lang.String getSymptomCode() {
+        java.lang.Object ref = symptomCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          symptomCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string symptom_code = 1;</code>
+       * @return The bytes for symptomCode.
+       */
+      public com.google.protobuf.ByteString
+          getSymptomCodeBytes() {
+        java.lang.Object ref = symptomCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          symptomCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string symptom_code = 1;</code>
+       * @param value The symptomCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSymptomCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        symptomCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string symptom_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSymptomCode() {
+        symptomCode_ = getDefaultInstance().getSymptomCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string symptom_code = 1;</code>
+       * @param value The bytes for symptomCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSymptomCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        symptomCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object symptomName_ = "";
+      /**
+       * <code>string symptom_name = 2;</code>
+       * @return The symptomName.
+       */
+      public java.lang.String getSymptomName() {
+        java.lang.Object ref = symptomName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          symptomName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string symptom_name = 2;</code>
+       * @return The bytes for symptomName.
+       */
+      public com.google.protobuf.ByteString
+          getSymptomNameBytes() {
+        java.lang.Object ref = symptomName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          symptomName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string symptom_name = 2;</code>
+       * @param value The symptomName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSymptomName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        symptomName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string symptom_name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSymptomName() {
+        symptomName_ = getDefaultInstance().getSymptomName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string symptom_name = 2;</code>
+       * @param value The bytes for symptomName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSymptomNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        symptomName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<perseus.ShoulderServiceClass.TreatmentPlan> treatmentPlan_ =
+        java.util.Collections.emptyList();
+      private void ensureTreatmentPlanIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          treatmentPlan_ = new java.util.ArrayList<perseus.ShoulderServiceClass.TreatmentPlan>(treatmentPlan_);
+          bitField0_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.ShoulderServiceClass.TreatmentPlan, perseus.ShoulderServiceClass.TreatmentPlan.Builder, perseus.ShoulderServiceClass.TreatmentPlanOrBuilder> treatmentPlanBuilder_;
+
+      /**
+       * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+       */
+      public java.util.List<perseus.ShoulderServiceClass.TreatmentPlan> getTreatmentPlanList() {
+        if (treatmentPlanBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(treatmentPlan_);
+        } else {
+          return treatmentPlanBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+       */
+      public int getTreatmentPlanCount() {
+        if (treatmentPlanBuilder_ == null) {
+          return treatmentPlan_.size();
+        } else {
+          return treatmentPlanBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+       */
+      public perseus.ShoulderServiceClass.TreatmentPlan getTreatmentPlan(int index) {
+        if (treatmentPlanBuilder_ == null) {
+          return treatmentPlan_.get(index);
+        } else {
+          return treatmentPlanBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+       */
+      public Builder setTreatmentPlan(
+          int index, perseus.ShoulderServiceClass.TreatmentPlan value) {
+        if (treatmentPlanBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureTreatmentPlanIsMutable();
+          treatmentPlan_.set(index, value);
+          onChanged();
+        } else {
+          treatmentPlanBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+       */
+      public Builder setTreatmentPlan(
+          int index, perseus.ShoulderServiceClass.TreatmentPlan.Builder builderForValue) {
+        if (treatmentPlanBuilder_ == null) {
+          ensureTreatmentPlanIsMutable();
+          treatmentPlan_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          treatmentPlanBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+       */
+      public Builder addTreatmentPlan(perseus.ShoulderServiceClass.TreatmentPlan value) {
+        if (treatmentPlanBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureTreatmentPlanIsMutable();
+          treatmentPlan_.add(value);
+          onChanged();
+        } else {
+          treatmentPlanBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+       */
+      public Builder addTreatmentPlan(
+          int index, perseus.ShoulderServiceClass.TreatmentPlan value) {
+        if (treatmentPlanBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureTreatmentPlanIsMutable();
+          treatmentPlan_.add(index, value);
+          onChanged();
+        } else {
+          treatmentPlanBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+       */
+      public Builder addTreatmentPlan(
+          perseus.ShoulderServiceClass.TreatmentPlan.Builder builderForValue) {
+        if (treatmentPlanBuilder_ == null) {
+          ensureTreatmentPlanIsMutable();
+          treatmentPlan_.add(builderForValue.build());
+          onChanged();
+        } else {
+          treatmentPlanBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+       */
+      public Builder addTreatmentPlan(
+          int index, perseus.ShoulderServiceClass.TreatmentPlan.Builder builderForValue) {
+        if (treatmentPlanBuilder_ == null) {
+          ensureTreatmentPlanIsMutable();
+          treatmentPlan_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          treatmentPlanBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+       */
+      public Builder addAllTreatmentPlan(
+          java.lang.Iterable<? extends perseus.ShoulderServiceClass.TreatmentPlan> values) {
+        if (treatmentPlanBuilder_ == null) {
+          ensureTreatmentPlanIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, treatmentPlan_);
+          onChanged();
+        } else {
+          treatmentPlanBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+       */
+      public Builder clearTreatmentPlan() {
+        if (treatmentPlanBuilder_ == null) {
+          treatmentPlan_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          treatmentPlanBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+       */
+      public Builder removeTreatmentPlan(int index) {
+        if (treatmentPlanBuilder_ == null) {
+          ensureTreatmentPlanIsMutable();
+          treatmentPlan_.remove(index);
+          onChanged();
+        } else {
+          treatmentPlanBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+       */
+      public perseus.ShoulderServiceClass.TreatmentPlan.Builder getTreatmentPlanBuilder(
+          int index) {
+        return getTreatmentPlanFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+       */
+      public perseus.ShoulderServiceClass.TreatmentPlanOrBuilder getTreatmentPlanOrBuilder(
+          int index) {
+        if (treatmentPlanBuilder_ == null) {
+          return treatmentPlan_.get(index);  } else {
+          return treatmentPlanBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+       */
+      public java.util.List<? extends perseus.ShoulderServiceClass.TreatmentPlanOrBuilder> 
+           getTreatmentPlanOrBuilderList() {
+        if (treatmentPlanBuilder_ != null) {
+          return treatmentPlanBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(treatmentPlan_);
+        }
+      }
+      /**
+       * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+       */
+      public perseus.ShoulderServiceClass.TreatmentPlan.Builder addTreatmentPlanBuilder() {
+        return getTreatmentPlanFieldBuilder().addBuilder(
+            perseus.ShoulderServiceClass.TreatmentPlan.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+       */
+      public perseus.ShoulderServiceClass.TreatmentPlan.Builder addTreatmentPlanBuilder(
+          int index) {
+        return getTreatmentPlanFieldBuilder().addBuilder(
+            index, perseus.ShoulderServiceClass.TreatmentPlan.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .perseus.TreatmentPlan treatment_plan = 3;</code>
+       */
+      public java.util.List<perseus.ShoulderServiceClass.TreatmentPlan.Builder> 
+           getTreatmentPlanBuilderList() {
+        return getTreatmentPlanFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.ShoulderServiceClass.TreatmentPlan, perseus.ShoulderServiceClass.TreatmentPlan.Builder, perseus.ShoulderServiceClass.TreatmentPlanOrBuilder> 
+          getTreatmentPlanFieldBuilder() {
+        if (treatmentPlanBuilder_ == null) {
+          treatmentPlanBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              perseus.ShoulderServiceClass.TreatmentPlan, perseus.ShoulderServiceClass.TreatmentPlan.Builder, perseus.ShoulderServiceClass.TreatmentPlanOrBuilder>(
+                  treatmentPlan_,
+                  ((bitField0_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          treatmentPlan_ = null;
+        }
+        return treatmentPlanBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.DiseaseInfo)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.DiseaseInfo)
+    private static final perseus.ShoulderServiceClass.DiseaseInfo DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.ShoulderServiceClass.DiseaseInfo();
+    }
+
+    public static perseus.ShoulderServiceClass.DiseaseInfo getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<DiseaseInfo>
+        PARSER = new com.google.protobuf.AbstractParser<DiseaseInfo>() {
+      @java.lang.Override
+      public DiseaseInfo parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<DiseaseInfo> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<DiseaseInfo> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.DiseaseInfo getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GranularPrescriptionInfoOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.GranularPrescriptionInfo)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string name = 1;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <code>string name = 1;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+
+    /**
+     * <code>repeated .perseus.PrescriptionData data = 2;</code>
+     */
+    java.util.List<perseus.ShoulderServiceClass.PrescriptionData> 
+        getDataList();
+    /**
+     * <code>repeated .perseus.PrescriptionData data = 2;</code>
+     */
+    perseus.ShoulderServiceClass.PrescriptionData getData(int index);
+    /**
+     * <code>repeated .perseus.PrescriptionData data = 2;</code>
+     */
+    int getDataCount();
+    /**
+     * <code>repeated .perseus.PrescriptionData data = 2;</code>
+     */
+    java.util.List<? extends perseus.ShoulderServiceClass.PrescriptionDataOrBuilder> 
+        getDataOrBuilderList();
+    /**
+     * <code>repeated .perseus.PrescriptionData data = 2;</code>
+     */
+    perseus.ShoulderServiceClass.PrescriptionDataOrBuilder getDataOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code perseus.GranularPrescriptionInfo}
+   */
+  public static final class GranularPrescriptionInfo extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.GranularPrescriptionInfo)
+      GranularPrescriptionInfoOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GranularPrescriptionInfo.newBuilder() to construct.
+    private GranularPrescriptionInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GranularPrescriptionInfo() {
+      name_ = "";
+      data_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GranularPrescriptionInfo();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_GranularPrescriptionInfo_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_GranularPrescriptionInfo_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.ShoulderServiceClass.GranularPrescriptionInfo.class, perseus.ShoulderServiceClass.GranularPrescriptionInfo.Builder.class);
+    }
+
+    public static final int NAME_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <code>string name = 1;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string name = 1;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DATA_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<perseus.ShoulderServiceClass.PrescriptionData> data_;
+    /**
+     * <code>repeated .perseus.PrescriptionData data = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<perseus.ShoulderServiceClass.PrescriptionData> getDataList() {
+      return data_;
+    }
+    /**
+     * <code>repeated .perseus.PrescriptionData data = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends perseus.ShoulderServiceClass.PrescriptionDataOrBuilder> 
+        getDataOrBuilderList() {
+      return data_;
+    }
+    /**
+     * <code>repeated .perseus.PrescriptionData data = 2;</code>
+     */
+    @java.lang.Override
+    public int getDataCount() {
+      return data_.size();
+    }
+    /**
+     * <code>repeated .perseus.PrescriptionData data = 2;</code>
+     */
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.PrescriptionData getData(int index) {
+      return data_.get(index);
+    }
+    /**
+     * <code>repeated .perseus.PrescriptionData data = 2;</code>
+     */
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.PrescriptionDataOrBuilder getDataOrBuilder(
+        int index) {
+      return data_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
+      }
+      for (int i = 0; i < data_.size(); i++) {
+        output.writeMessage(2, data_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
+      }
+      for (int i = 0; i < data_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, data_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.ShoulderServiceClass.GranularPrescriptionInfo)) {
+        return super.equals(obj);
+      }
+      perseus.ShoulderServiceClass.GranularPrescriptionInfo other = (perseus.ShoulderServiceClass.GranularPrescriptionInfo) obj;
+
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (!getDataList()
+          .equals(other.getDataList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      if (getDataCount() > 0) {
+        hash = (37 * hash) + DATA_FIELD_NUMBER;
+        hash = (53 * hash) + getDataList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.ShoulderServiceClass.GranularPrescriptionInfo parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.GranularPrescriptionInfo parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.GranularPrescriptionInfo parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.GranularPrescriptionInfo parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.GranularPrescriptionInfo parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.GranularPrescriptionInfo parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.GranularPrescriptionInfo parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.GranularPrescriptionInfo parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.ShoulderServiceClass.GranularPrescriptionInfo parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.ShoulderServiceClass.GranularPrescriptionInfo parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.GranularPrescriptionInfo parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.GranularPrescriptionInfo parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.ShoulderServiceClass.GranularPrescriptionInfo prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.GranularPrescriptionInfo}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.GranularPrescriptionInfo)
+        perseus.ShoulderServiceClass.GranularPrescriptionInfoOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_GranularPrescriptionInfo_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_GranularPrescriptionInfo_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.ShoulderServiceClass.GranularPrescriptionInfo.class, perseus.ShoulderServiceClass.GranularPrescriptionInfo.Builder.class);
+      }
+
+      // Construct using perseus.ShoulderServiceClass.GranularPrescriptionInfo.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        name_ = "";
+        if (dataBuilder_ == null) {
+          data_ = java.util.Collections.emptyList();
+        } else {
+          data_ = null;
+          dataBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_GranularPrescriptionInfo_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.GranularPrescriptionInfo getDefaultInstanceForType() {
+        return perseus.ShoulderServiceClass.GranularPrescriptionInfo.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.GranularPrescriptionInfo build() {
+        perseus.ShoulderServiceClass.GranularPrescriptionInfo result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.GranularPrescriptionInfo buildPartial() {
+        perseus.ShoulderServiceClass.GranularPrescriptionInfo result = new perseus.ShoulderServiceClass.GranularPrescriptionInfo(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(perseus.ShoulderServiceClass.GranularPrescriptionInfo result) {
+        if (dataBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            data_ = java.util.Collections.unmodifiableList(data_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.data_ = data_;
+        } else {
+          result.data_ = dataBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(perseus.ShoulderServiceClass.GranularPrescriptionInfo result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.name_ = name_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.ShoulderServiceClass.GranularPrescriptionInfo) {
+          return mergeFrom((perseus.ShoulderServiceClass.GranularPrescriptionInfo)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.ShoulderServiceClass.GranularPrescriptionInfo other) {
+        if (other == perseus.ShoulderServiceClass.GranularPrescriptionInfo.getDefaultInstance()) return this;
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (dataBuilder_ == null) {
+          if (!other.data_.isEmpty()) {
+            if (data_.isEmpty()) {
+              data_ = other.data_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensureDataIsMutable();
+              data_.addAll(other.data_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.data_.isEmpty()) {
+            if (dataBuilder_.isEmpty()) {
+              dataBuilder_.dispose();
+              dataBuilder_ = null;
+              data_ = other.data_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              dataBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getDataFieldBuilder() : null;
+            } else {
+              dataBuilder_.addAllMessages(other.data_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                perseus.ShoulderServiceClass.PrescriptionData m =
+                    input.readMessage(
+                        perseus.ShoulderServiceClass.PrescriptionData.parser(),
+                        extensionRegistry);
+                if (dataBuilder_ == null) {
+                  ensureDataIsMutable();
+                  data_.add(m);
+                } else {
+                  dataBuilder_.addMessage(m);
+                }
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object name_ = "";
+      /**
+       * <code>string name = 1;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string name = 1;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string name = 1;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 1;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<perseus.ShoulderServiceClass.PrescriptionData> data_ =
+        java.util.Collections.emptyList();
+      private void ensureDataIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          data_ = new java.util.ArrayList<perseus.ShoulderServiceClass.PrescriptionData>(data_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.ShoulderServiceClass.PrescriptionData, perseus.ShoulderServiceClass.PrescriptionData.Builder, perseus.ShoulderServiceClass.PrescriptionDataOrBuilder> dataBuilder_;
+
+      /**
+       * <code>repeated .perseus.PrescriptionData data = 2;</code>
+       */
+      public java.util.List<perseus.ShoulderServiceClass.PrescriptionData> getDataList() {
+        if (dataBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(data_);
+        } else {
+          return dataBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .perseus.PrescriptionData data = 2;</code>
+       */
+      public int getDataCount() {
+        if (dataBuilder_ == null) {
+          return data_.size();
+        } else {
+          return dataBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .perseus.PrescriptionData data = 2;</code>
+       */
+      public perseus.ShoulderServiceClass.PrescriptionData getData(int index) {
+        if (dataBuilder_ == null) {
+          return data_.get(index);
+        } else {
+          return dataBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .perseus.PrescriptionData data = 2;</code>
+       */
+      public Builder setData(
+          int index, perseus.ShoulderServiceClass.PrescriptionData value) {
+        if (dataBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDataIsMutable();
+          data_.set(index, value);
+          onChanged();
+        } else {
+          dataBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.PrescriptionData data = 2;</code>
+       */
+      public Builder setData(
+          int index, perseus.ShoulderServiceClass.PrescriptionData.Builder builderForValue) {
+        if (dataBuilder_ == null) {
+          ensureDataIsMutable();
+          data_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          dataBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.PrescriptionData data = 2;</code>
+       */
+      public Builder addData(perseus.ShoulderServiceClass.PrescriptionData value) {
+        if (dataBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDataIsMutable();
+          data_.add(value);
+          onChanged();
+        } else {
+          dataBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.PrescriptionData data = 2;</code>
+       */
+      public Builder addData(
+          int index, perseus.ShoulderServiceClass.PrescriptionData value) {
+        if (dataBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDataIsMutable();
+          data_.add(index, value);
+          onChanged();
+        } else {
+          dataBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.PrescriptionData data = 2;</code>
+       */
+      public Builder addData(
+          perseus.ShoulderServiceClass.PrescriptionData.Builder builderForValue) {
+        if (dataBuilder_ == null) {
+          ensureDataIsMutable();
+          data_.add(builderForValue.build());
+          onChanged();
+        } else {
+          dataBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.PrescriptionData data = 2;</code>
+       */
+      public Builder addData(
+          int index, perseus.ShoulderServiceClass.PrescriptionData.Builder builderForValue) {
+        if (dataBuilder_ == null) {
+          ensureDataIsMutable();
+          data_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          dataBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.PrescriptionData data = 2;</code>
+       */
+      public Builder addAllData(
+          java.lang.Iterable<? extends perseus.ShoulderServiceClass.PrescriptionData> values) {
+        if (dataBuilder_ == null) {
+          ensureDataIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, data_);
+          onChanged();
+        } else {
+          dataBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.PrescriptionData data = 2;</code>
+       */
+      public Builder clearData() {
+        if (dataBuilder_ == null) {
+          data_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          dataBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.PrescriptionData data = 2;</code>
+       */
+      public Builder removeData(int index) {
+        if (dataBuilder_ == null) {
+          ensureDataIsMutable();
+          data_.remove(index);
+          onChanged();
+        } else {
+          dataBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .perseus.PrescriptionData data = 2;</code>
+       */
+      public perseus.ShoulderServiceClass.PrescriptionData.Builder getDataBuilder(
+          int index) {
+        return getDataFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .perseus.PrescriptionData data = 2;</code>
+       */
+      public perseus.ShoulderServiceClass.PrescriptionDataOrBuilder getDataOrBuilder(
+          int index) {
+        if (dataBuilder_ == null) {
+          return data_.get(index);  } else {
+          return dataBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .perseus.PrescriptionData data = 2;</code>
+       */
+      public java.util.List<? extends perseus.ShoulderServiceClass.PrescriptionDataOrBuilder> 
+           getDataOrBuilderList() {
+        if (dataBuilder_ != null) {
+          return dataBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(data_);
+        }
+      }
+      /**
+       * <code>repeated .perseus.PrescriptionData data = 2;</code>
+       */
+      public perseus.ShoulderServiceClass.PrescriptionData.Builder addDataBuilder() {
+        return getDataFieldBuilder().addBuilder(
+            perseus.ShoulderServiceClass.PrescriptionData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .perseus.PrescriptionData data = 2;</code>
+       */
+      public perseus.ShoulderServiceClass.PrescriptionData.Builder addDataBuilder(
+          int index) {
+        return getDataFieldBuilder().addBuilder(
+            index, perseus.ShoulderServiceClass.PrescriptionData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .perseus.PrescriptionData data = 2;</code>
+       */
+      public java.util.List<perseus.ShoulderServiceClass.PrescriptionData.Builder> 
+           getDataBuilderList() {
+        return getDataFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          perseus.ShoulderServiceClass.PrescriptionData, perseus.ShoulderServiceClass.PrescriptionData.Builder, perseus.ShoulderServiceClass.PrescriptionDataOrBuilder> 
+          getDataFieldBuilder() {
+        if (dataBuilder_ == null) {
+          dataBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              perseus.ShoulderServiceClass.PrescriptionData, perseus.ShoulderServiceClass.PrescriptionData.Builder, perseus.ShoulderServiceClass.PrescriptionDataOrBuilder>(
+                  data_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          data_ = null;
+        }
+        return dataBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.GranularPrescriptionInfo)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.GranularPrescriptionInfo)
+    private static final perseus.ShoulderServiceClass.GranularPrescriptionInfo DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.ShoulderServiceClass.GranularPrescriptionInfo();
+    }
+
+    public static perseus.ShoulderServiceClass.GranularPrescriptionInfo getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GranularPrescriptionInfo>
+        PARSER = new com.google.protobuf.AbstractParser<GranularPrescriptionInfo>() {
+      @java.lang.Override
+      public GranularPrescriptionInfo parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GranularPrescriptionInfo> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GranularPrescriptionInfo> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.GranularPrescriptionInfo getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface PrescriptionDataOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.PrescriptionData)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
+
+    /**
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+
+    /**
+     * <code>string unit = 3;</code>
+     * @return The unit.
+     */
+    java.lang.String getUnit();
+    /**
+     * <code>string unit = 3;</code>
+     * @return The bytes for unit.
+     */
+    com.google.protobuf.ByteString
+        getUnitBytes();
+
+    /**
+     * <code>int32 quantity = 4;</code>
+     * @return The quantity.
+     */
+    int getQuantity();
+  }
+  /**
+   * Protobuf type {@code perseus.PrescriptionData}
+   */
+  public static final class PrescriptionData extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.PrescriptionData)
+      PrescriptionDataOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use PrescriptionData.newBuilder() to construct.
+    private PrescriptionData(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private PrescriptionData() {
+      code_ = "";
+      name_ = "";
+      unit_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new PrescriptionData();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_PrescriptionData_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_PrescriptionData_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.ShoulderServiceClass.PrescriptionData.class, perseus.ShoulderServiceClass.PrescriptionData.Builder.class);
+    }
+
+    public static final int CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int UNIT_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object unit_ = "";
+    /**
+     * <code>string unit = 3;</code>
+     * @return The unit.
+     */
+    @java.lang.Override
+    public java.lang.String getUnit() {
+      java.lang.Object ref = unit_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        unit_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string unit = 3;</code>
+     * @return The bytes for unit.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUnitBytes() {
+      java.lang.Object ref = unit_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        unit_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int QUANTITY_FIELD_NUMBER = 4;
+    private int quantity_ = 0;
+    /**
+     * <code>int32 quantity = 4;</code>
+     * @return The quantity.
+     */
+    @java.lang.Override
+    public int getQuantity() {
+      return quantity_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, unit_);
+      }
+      if (quantity_ != 0) {
+        output.writeInt32(4, quantity_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, unit_);
+      }
+      if (quantity_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(4, quantity_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.ShoulderServiceClass.PrescriptionData)) {
+        return super.equals(obj);
+      }
+      perseus.ShoulderServiceClass.PrescriptionData other = (perseus.ShoulderServiceClass.PrescriptionData) obj;
+
+      if (!getCode()
+          .equals(other.getCode())) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (!getUnit()
+          .equals(other.getUnit())) return false;
+      if (getQuantity()
+          != other.getQuantity()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + UNIT_FIELD_NUMBER;
+      hash = (53 * hash) + getUnit().hashCode();
+      hash = (37 * hash) + QUANTITY_FIELD_NUMBER;
+      hash = (53 * hash) + getQuantity();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.ShoulderServiceClass.PrescriptionData parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.PrescriptionData parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.PrescriptionData parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.PrescriptionData parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.PrescriptionData parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.PrescriptionData parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.PrescriptionData parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.PrescriptionData parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.ShoulderServiceClass.PrescriptionData parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.ShoulderServiceClass.PrescriptionData parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.PrescriptionData parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.PrescriptionData parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.ShoulderServiceClass.PrescriptionData prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.PrescriptionData}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.PrescriptionData)
+        perseus.ShoulderServiceClass.PrescriptionDataOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_PrescriptionData_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_PrescriptionData_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.ShoulderServiceClass.PrescriptionData.class, perseus.ShoulderServiceClass.PrescriptionData.Builder.class);
+      }
+
+      // Construct using perseus.ShoulderServiceClass.PrescriptionData.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        code_ = "";
+        name_ = "";
+        unit_ = "";
+        quantity_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_PrescriptionData_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.PrescriptionData getDefaultInstanceForType() {
+        return perseus.ShoulderServiceClass.PrescriptionData.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.PrescriptionData build() {
+        perseus.ShoulderServiceClass.PrescriptionData result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.PrescriptionData buildPartial() {
+        perseus.ShoulderServiceClass.PrescriptionData result = new perseus.ShoulderServiceClass.PrescriptionData(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(perseus.ShoulderServiceClass.PrescriptionData result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.unit_ = unit_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.quantity_ = quantity_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.ShoulderServiceClass.PrescriptionData) {
+          return mergeFrom((perseus.ShoulderServiceClass.PrescriptionData)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.ShoulderServiceClass.PrescriptionData other) {
+        if (other == perseus.ShoulderServiceClass.PrescriptionData.getDefaultInstance()) return this;
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getUnit().isEmpty()) {
+          unit_ = other.unit_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (other.getQuantity() != 0) {
+          setQuantity(other.getQuantity());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                unit_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 32: {
+                quantity_ = input.readInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object code_ = "";
+      /**
+       * <code>string code = 1;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object name_ = "";
+      /**
+       * <code>string name = 2;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object unit_ = "";
+      /**
+       * <code>string unit = 3;</code>
+       * @return The unit.
+       */
+      public java.lang.String getUnit() {
+        java.lang.Object ref = unit_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          unit_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string unit = 3;</code>
+       * @return The bytes for unit.
+       */
+      public com.google.protobuf.ByteString
+          getUnitBytes() {
+        java.lang.Object ref = unit_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          unit_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string unit = 3;</code>
+       * @param value The unit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUnit(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        unit_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string unit = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUnit() {
+        unit_ = getDefaultInstance().getUnit();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string unit = 3;</code>
+       * @param value The bytes for unit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUnitBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        unit_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private int quantity_ ;
+      /**
+       * <code>int32 quantity = 4;</code>
+       * @return The quantity.
+       */
+      @java.lang.Override
+      public int getQuantity() {
+        return quantity_;
+      }
+      /**
+       * <code>int32 quantity = 4;</code>
+       * @param value The quantity to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuantity(int value) {
+
+        quantity_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 quantity = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQuantity() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        quantity_ = 0;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.PrescriptionData)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.PrescriptionData)
+    private static final perseus.ShoulderServiceClass.PrescriptionData DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.ShoulderServiceClass.PrescriptionData();
+    }
+
+    public static perseus.ShoulderServiceClass.PrescriptionData getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<PrescriptionData>
+        PARSER = new com.google.protobuf.AbstractParser<PrescriptionData>() {
+      @java.lang.Override
+      public PrescriptionData parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<PrescriptionData> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<PrescriptionData> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.PrescriptionData getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface TreatmentPlanOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.TreatmentPlan)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>.perseus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
+     * @return Whether the granularPrescriptionInfo field is set.
+     */
+    boolean hasGranularPrescriptionInfo();
+    /**
+     * <code>.perseus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
+     * @return The granularPrescriptionInfo.
+     */
+    perseus.ShoulderServiceClass.GranularPrescriptionInfo getGranularPrescriptionInfo();
+    /**
+     * <code>.perseus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
+     */
+    perseus.ShoulderServiceClass.GranularPrescriptionInfoOrBuilder getGranularPrescriptionInfoOrBuilder();
+  }
+  /**
+   * Protobuf type {@code perseus.TreatmentPlan}
+   */
+  public static final class TreatmentPlan extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.TreatmentPlan)
+      TreatmentPlanOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use TreatmentPlan.newBuilder() to construct.
+    private TreatmentPlan(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private TreatmentPlan() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new TreatmentPlan();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_TreatmentPlan_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_TreatmentPlan_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.ShoulderServiceClass.TreatmentPlan.class, perseus.ShoulderServiceClass.TreatmentPlan.Builder.class);
+    }
+
+    public static final int GRANULAR_PRESCRIPTION_INFO_FIELD_NUMBER = 1;
+    private perseus.ShoulderServiceClass.GranularPrescriptionInfo granularPrescriptionInfo_;
+    /**
+     * <code>.perseus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
+     * @return Whether the granularPrescriptionInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasGranularPrescriptionInfo() {
+      return granularPrescriptionInfo_ != null;
+    }
+    /**
+     * <code>.perseus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
+     * @return The granularPrescriptionInfo.
+     */
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.GranularPrescriptionInfo getGranularPrescriptionInfo() {
+      return granularPrescriptionInfo_ == null ? perseus.ShoulderServiceClass.GranularPrescriptionInfo.getDefaultInstance() : granularPrescriptionInfo_;
+    }
+    /**
+     * <code>.perseus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
+     */
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.GranularPrescriptionInfoOrBuilder getGranularPrescriptionInfoOrBuilder() {
+      return granularPrescriptionInfo_ == null ? perseus.ShoulderServiceClass.GranularPrescriptionInfo.getDefaultInstance() : granularPrescriptionInfo_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (granularPrescriptionInfo_ != null) {
+        output.writeMessage(1, getGranularPrescriptionInfo());
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (granularPrescriptionInfo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getGranularPrescriptionInfo());
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.ShoulderServiceClass.TreatmentPlan)) {
+        return super.equals(obj);
+      }
+      perseus.ShoulderServiceClass.TreatmentPlan other = (perseus.ShoulderServiceClass.TreatmentPlan) obj;
+
+      if (hasGranularPrescriptionInfo() != other.hasGranularPrescriptionInfo()) return false;
+      if (hasGranularPrescriptionInfo()) {
+        if (!getGranularPrescriptionInfo()
+            .equals(other.getGranularPrescriptionInfo())) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasGranularPrescriptionInfo()) {
+        hash = (37 * hash) + GRANULAR_PRESCRIPTION_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getGranularPrescriptionInfo().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.ShoulderServiceClass.TreatmentPlan parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.TreatmentPlan parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.TreatmentPlan parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.TreatmentPlan parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.TreatmentPlan parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.TreatmentPlan parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.TreatmentPlan parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.TreatmentPlan parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.ShoulderServiceClass.TreatmentPlan parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.ShoulderServiceClass.TreatmentPlan parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.TreatmentPlan parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.TreatmentPlan parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.ShoulderServiceClass.TreatmentPlan prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.TreatmentPlan}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.TreatmentPlan)
+        perseus.ShoulderServiceClass.TreatmentPlanOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_TreatmentPlan_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_TreatmentPlan_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.ShoulderServiceClass.TreatmentPlan.class, perseus.ShoulderServiceClass.TreatmentPlan.Builder.class);
+      }
+
+      // Construct using perseus.ShoulderServiceClass.TreatmentPlan.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        granularPrescriptionInfo_ = null;
+        if (granularPrescriptionInfoBuilder_ != null) {
+          granularPrescriptionInfoBuilder_.dispose();
+          granularPrescriptionInfoBuilder_ = null;
+        }
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_TreatmentPlan_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.TreatmentPlan getDefaultInstanceForType() {
+        return perseus.ShoulderServiceClass.TreatmentPlan.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.TreatmentPlan build() {
+        perseus.ShoulderServiceClass.TreatmentPlan result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.TreatmentPlan buildPartial() {
+        perseus.ShoulderServiceClass.TreatmentPlan result = new perseus.ShoulderServiceClass.TreatmentPlan(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(perseus.ShoulderServiceClass.TreatmentPlan result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.granularPrescriptionInfo_ = granularPrescriptionInfoBuilder_ == null
+              ? granularPrescriptionInfo_
+              : granularPrescriptionInfoBuilder_.build();
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.ShoulderServiceClass.TreatmentPlan) {
+          return mergeFrom((perseus.ShoulderServiceClass.TreatmentPlan)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.ShoulderServiceClass.TreatmentPlan other) {
+        if (other == perseus.ShoulderServiceClass.TreatmentPlan.getDefaultInstance()) return this;
+        if (other.hasGranularPrescriptionInfo()) {
+          mergeGranularPrescriptionInfo(other.getGranularPrescriptionInfo());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                input.readMessage(
+                    getGranularPrescriptionInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private perseus.ShoulderServiceClass.GranularPrescriptionInfo granularPrescriptionInfo_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          perseus.ShoulderServiceClass.GranularPrescriptionInfo, perseus.ShoulderServiceClass.GranularPrescriptionInfo.Builder, perseus.ShoulderServiceClass.GranularPrescriptionInfoOrBuilder> granularPrescriptionInfoBuilder_;
+      /**
+       * <code>.perseus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
+       * @return Whether the granularPrescriptionInfo field is set.
+       */
+      public boolean hasGranularPrescriptionInfo() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>.perseus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
+       * @return The granularPrescriptionInfo.
+       */
+      public perseus.ShoulderServiceClass.GranularPrescriptionInfo getGranularPrescriptionInfo() {
+        if (granularPrescriptionInfoBuilder_ == null) {
+          return granularPrescriptionInfo_ == null ? perseus.ShoulderServiceClass.GranularPrescriptionInfo.getDefaultInstance() : granularPrescriptionInfo_;
+        } else {
+          return granularPrescriptionInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.perseus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
+       */
+      public Builder setGranularPrescriptionInfo(perseus.ShoulderServiceClass.GranularPrescriptionInfo value) {
+        if (granularPrescriptionInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          granularPrescriptionInfo_ = value;
+        } else {
+          granularPrescriptionInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.perseus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
+       */
+      public Builder setGranularPrescriptionInfo(
+          perseus.ShoulderServiceClass.GranularPrescriptionInfo.Builder builderForValue) {
+        if (granularPrescriptionInfoBuilder_ == null) {
+          granularPrescriptionInfo_ = builderForValue.build();
+        } else {
+          granularPrescriptionInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.perseus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
+       */
+      public Builder mergeGranularPrescriptionInfo(perseus.ShoulderServiceClass.GranularPrescriptionInfo value) {
+        if (granularPrescriptionInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            granularPrescriptionInfo_ != null &&
+            granularPrescriptionInfo_ != perseus.ShoulderServiceClass.GranularPrescriptionInfo.getDefaultInstance()) {
+            getGranularPrescriptionInfoBuilder().mergeFrom(value);
+          } else {
+            granularPrescriptionInfo_ = value;
+          }
+        } else {
+          granularPrescriptionInfoBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.perseus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
+       */
+      public Builder clearGranularPrescriptionInfo() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        granularPrescriptionInfo_ = null;
+        if (granularPrescriptionInfoBuilder_ != null) {
+          granularPrescriptionInfoBuilder_.dispose();
+          granularPrescriptionInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.perseus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
+       */
+      public perseus.ShoulderServiceClass.GranularPrescriptionInfo.Builder getGranularPrescriptionInfoBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return getGranularPrescriptionInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.perseus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
+       */
+      public perseus.ShoulderServiceClass.GranularPrescriptionInfoOrBuilder getGranularPrescriptionInfoOrBuilder() {
+        if (granularPrescriptionInfoBuilder_ != null) {
+          return granularPrescriptionInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return granularPrescriptionInfo_ == null ?
+              perseus.ShoulderServiceClass.GranularPrescriptionInfo.getDefaultInstance() : granularPrescriptionInfo_;
+        }
+      }
+      /**
+       * <code>.perseus.GranularPrescriptionInfo granular_prescription_info = 1;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          perseus.ShoulderServiceClass.GranularPrescriptionInfo, perseus.ShoulderServiceClass.GranularPrescriptionInfo.Builder, perseus.ShoulderServiceClass.GranularPrescriptionInfoOrBuilder> 
+          getGranularPrescriptionInfoFieldBuilder() {
+        if (granularPrescriptionInfoBuilder_ == null) {
+          granularPrescriptionInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              perseus.ShoulderServiceClass.GranularPrescriptionInfo, perseus.ShoulderServiceClass.GranularPrescriptionInfo.Builder, perseus.ShoulderServiceClass.GranularPrescriptionInfoOrBuilder>(
+                  getGranularPrescriptionInfo(),
+                  getParentForChildren(),
+                  isClean());
+          granularPrescriptionInfo_ = null;
+        }
+        return granularPrescriptionInfoBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.TreatmentPlan)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.TreatmentPlan)
+    private static final perseus.ShoulderServiceClass.TreatmentPlan DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.ShoulderServiceClass.TreatmentPlan();
+    }
+
+    public static perseus.ShoulderServiceClass.TreatmentPlan getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<TreatmentPlan>
+        PARSER = new com.google.protobuf.AbstractParser<TreatmentPlan>() {
+      @java.lang.Override
+      public TreatmentPlan parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<TreatmentPlan> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<TreatmentPlan> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.TreatmentPlan getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ExternalTreatmentOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.ExternalTreatment)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
+
+    /**
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+
+    /**
+     * <code>string desc = 3;</code>
+     * @return The desc.
+     */
+    java.lang.String getDesc();
+    /**
+     * <code>string desc = 3;</code>
+     * @return The bytes for desc.
+     */
+    com.google.protobuf.ByteString
+        getDescBytes();
+
+    /**
+     * <code>string main_acupoint = 4;</code>
+     * @return The mainAcupoint.
+     */
+    java.lang.String getMainAcupoint();
+    /**
+     * <code>string main_acupoint = 4;</code>
+     * @return The bytes for mainAcupoint.
+     */
+    com.google.protobuf.ByteString
+        getMainAcupointBytes();
+
+    /**
+     * <code>int32 type = 5;</code>
+     * @return The type.
+     */
+    int getType();
+
+    /**
+     * <code>string remark = 6;</code>
+     * @return The remark.
+     */
+    java.lang.String getRemark();
+    /**
+     * <code>string remark = 6;</code>
+     * @return The bytes for remark.
+     */
+    com.google.protobuf.ByteString
+        getRemarkBytes();
+  }
+  /**
+   * Protobuf type {@code perseus.ExternalTreatment}
+   */
+  public static final class ExternalTreatment extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.ExternalTreatment)
+      ExternalTreatmentOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ExternalTreatment.newBuilder() to construct.
+    private ExternalTreatment(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ExternalTreatment() {
+      code_ = "";
+      name_ = "";
+      desc_ = "";
+      mainAcupoint_ = "";
+      remark_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ExternalTreatment();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_ExternalTreatment_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_ExternalTreatment_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.ShoulderServiceClass.ExternalTreatment.class, perseus.ShoulderServiceClass.ExternalTreatment.Builder.class);
+    }
+
+    public static final int CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DESC_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object desc_ = "";
+    /**
+     * <code>string desc = 3;</code>
+     * @return The desc.
+     */
+    @java.lang.Override
+    public java.lang.String getDesc() {
+      java.lang.Object ref = desc_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        desc_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string desc = 3;</code>
+     * @return The bytes for desc.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDescBytes() {
+      java.lang.Object ref = desc_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        desc_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MAIN_ACUPOINT_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mainAcupoint_ = "";
+    /**
+     * <code>string main_acupoint = 4;</code>
+     * @return The mainAcupoint.
+     */
+    @java.lang.Override
+    public java.lang.String getMainAcupoint() {
+      java.lang.Object ref = mainAcupoint_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mainAcupoint_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string main_acupoint = 4;</code>
+     * @return The bytes for mainAcupoint.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMainAcupointBytes() {
+      java.lang.Object ref = mainAcupoint_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mainAcupoint_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TYPE_FIELD_NUMBER = 5;
+    private int type_ = 0;
+    /**
+     * <code>int32 type = 5;</code>
+     * @return The type.
+     */
+    @java.lang.Override
+    public int getType() {
+      return type_;
+    }
+
+    public static final int REMARK_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object remark_ = "";
+    /**
+     * <code>string remark = 6;</code>
+     * @return The remark.
+     */
+    @java.lang.Override
+    public java.lang.String getRemark() {
+      java.lang.Object ref = remark_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        remark_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string remark = 6;</code>
+     * @return The bytes for remark.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRemarkBytes() {
+      java.lang.Object ref = remark_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        remark_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(desc_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, desc_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mainAcupoint_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, mainAcupoint_);
+      }
+      if (type_ != 0) {
+        output.writeInt32(5, type_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, remark_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(desc_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, desc_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mainAcupoint_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, mainAcupoint_);
+      }
+      if (type_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(5, type_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, remark_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.ShoulderServiceClass.ExternalTreatment)) {
+        return super.equals(obj);
+      }
+      perseus.ShoulderServiceClass.ExternalTreatment other = (perseus.ShoulderServiceClass.ExternalTreatment) obj;
+
+      if (!getCode()
+          .equals(other.getCode())) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (!getDesc()
+          .equals(other.getDesc())) return false;
+      if (!getMainAcupoint()
+          .equals(other.getMainAcupoint())) return false;
+      if (getType()
+          != other.getType()) return false;
+      if (!getRemark()
+          .equals(other.getRemark())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + DESC_FIELD_NUMBER;
+      hash = (53 * hash) + getDesc().hashCode();
+      hash = (37 * hash) + MAIN_ACUPOINT_FIELD_NUMBER;
+      hash = (53 * hash) + getMainAcupoint().hashCode();
+      hash = (37 * hash) + TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getType();
+      hash = (37 * hash) + REMARK_FIELD_NUMBER;
+      hash = (53 * hash) + getRemark().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.ShoulderServiceClass.ExternalTreatment parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.ExternalTreatment parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ExternalTreatment parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.ExternalTreatment parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ExternalTreatment parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.ExternalTreatment parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ExternalTreatment parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.ExternalTreatment parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.ShoulderServiceClass.ExternalTreatment parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.ShoulderServiceClass.ExternalTreatment parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.ExternalTreatment parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.ExternalTreatment parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.ShoulderServiceClass.ExternalTreatment prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.ExternalTreatment}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.ExternalTreatment)
+        perseus.ShoulderServiceClass.ExternalTreatmentOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_ExternalTreatment_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_ExternalTreatment_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.ShoulderServiceClass.ExternalTreatment.class, perseus.ShoulderServiceClass.ExternalTreatment.Builder.class);
+      }
+
+      // Construct using perseus.ShoulderServiceClass.ExternalTreatment.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        code_ = "";
+        name_ = "";
+        desc_ = "";
+        mainAcupoint_ = "";
+        type_ = 0;
+        remark_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_ExternalTreatment_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.ExternalTreatment getDefaultInstanceForType() {
+        return perseus.ShoulderServiceClass.ExternalTreatment.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.ExternalTreatment build() {
+        perseus.ShoulderServiceClass.ExternalTreatment result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.ExternalTreatment buildPartial() {
+        perseus.ShoulderServiceClass.ExternalTreatment result = new perseus.ShoulderServiceClass.ExternalTreatment(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(perseus.ShoulderServiceClass.ExternalTreatment result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.desc_ = desc_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.mainAcupoint_ = mainAcupoint_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.type_ = type_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.remark_ = remark_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.ShoulderServiceClass.ExternalTreatment) {
+          return mergeFrom((perseus.ShoulderServiceClass.ExternalTreatment)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.ShoulderServiceClass.ExternalTreatment other) {
+        if (other == perseus.ShoulderServiceClass.ExternalTreatment.getDefaultInstance()) return this;
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getDesc().isEmpty()) {
+          desc_ = other.desc_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getMainAcupoint().isEmpty()) {
+          mainAcupoint_ = other.mainAcupoint_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (other.getType() != 0) {
+          setType(other.getType());
+        }
+        if (!other.getRemark().isEmpty()) {
+          remark_ = other.remark_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                desc_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                mainAcupoint_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 40: {
+                type_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 50: {
+                remark_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object code_ = "";
+      /**
+       * <code>string code = 1;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object name_ = "";
+      /**
+       * <code>string name = 2;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object desc_ = "";
+      /**
+       * <code>string desc = 3;</code>
+       * @return The desc.
+       */
+      public java.lang.String getDesc() {
+        java.lang.Object ref = desc_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          desc_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string desc = 3;</code>
+       * @return The bytes for desc.
+       */
+      public com.google.protobuf.ByteString
+          getDescBytes() {
+        java.lang.Object ref = desc_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          desc_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string desc = 3;</code>
+       * @param value The desc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDesc(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        desc_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string desc = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDesc() {
+        desc_ = getDefaultInstance().getDesc();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string desc = 3;</code>
+       * @param value The bytes for desc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDescBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        desc_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mainAcupoint_ = "";
+      /**
+       * <code>string main_acupoint = 4;</code>
+       * @return The mainAcupoint.
+       */
+      public java.lang.String getMainAcupoint() {
+        java.lang.Object ref = mainAcupoint_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mainAcupoint_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string main_acupoint = 4;</code>
+       * @return The bytes for mainAcupoint.
+       */
+      public com.google.protobuf.ByteString
+          getMainAcupointBytes() {
+        java.lang.Object ref = mainAcupoint_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mainAcupoint_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string main_acupoint = 4;</code>
+       * @param value The mainAcupoint to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMainAcupoint(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mainAcupoint_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string main_acupoint = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMainAcupoint() {
+        mainAcupoint_ = getDefaultInstance().getMainAcupoint();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string main_acupoint = 4;</code>
+       * @param value The bytes for mainAcupoint to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMainAcupointBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mainAcupoint_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private int type_ ;
+      /**
+       * <code>int32 type = 5;</code>
+       * @return The type.
+       */
+      @java.lang.Override
+      public int getType() {
+        return type_;
+      }
+      /**
+       * <code>int32 type = 5;</code>
+       * @param value The type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setType(int value) {
+
+        type_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 type = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearType() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        type_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object remark_ = "";
+      /**
+       * <code>string remark = 6;</code>
+       * @return The remark.
+       */
+      public java.lang.String getRemark() {
+        java.lang.Object ref = remark_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          remark_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string remark = 6;</code>
+       * @return The bytes for remark.
+       */
+      public com.google.protobuf.ByteString
+          getRemarkBytes() {
+        java.lang.Object ref = remark_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          remark_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string remark = 6;</code>
+       * @param value The remark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemark(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        remark_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string remark = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRemark() {
+        remark_ = getDefaultInstance().getRemark();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string remark = 6;</code>
+       * @param value The bytes for remark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemarkBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        remark_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.ExternalTreatment)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.ExternalTreatment)
+    private static final perseus.ShoulderServiceClass.ExternalTreatment DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.ShoulderServiceClass.ExternalTreatment();
+    }
+
+    public static perseus.ShoulderServiceClass.ExternalTreatment getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ExternalTreatment>
+        PARSER = new com.google.protobuf.AbstractParser<ExternalTreatment>() {
+      @java.lang.Override
+      public ExternalTreatment parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ExternalTreatment> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ExternalTreatment> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.ExternalTreatment getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -5206,68 +14291,112 @@ public final class ShoulderServiceClass {
 
   }
 
-  public interface ShoulderFlagResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:perseus.ShoulderFlagResponse)
+  public interface CHNItemOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.CHNItem)
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <pre>
-     * 创建成功与否
-     * </pre>
-     *
-     * <code>bool flag = 1;</code>
-     * @return The flag.
+     * <code>string item = 1;</code>
+     * @return The item.
      */
-    boolean getFlag();
+    java.lang.String getItem();
+    /**
+     * <code>string item = 1;</code>
+     * @return The bytes for item.
+     */
+    com.google.protobuf.ByteString
+        getItemBytes();
+
+    /**
+     * <code>int32 syndrome = 2;</code>
+     * @return The syndrome.
+     */
+    int getSyndrome();
   }
   /**
-   * Protobuf type {@code perseus.ShoulderFlagResponse}
+   * Protobuf type {@code perseus.CHNItem}
    */
-  public static final class ShoulderFlagResponse extends
+  public static final class CHNItem extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:perseus.ShoulderFlagResponse)
-      ShoulderFlagResponseOrBuilder {
+      // @@protoc_insertion_point(message_implements:perseus.CHNItem)
+      CHNItemOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use ShoulderFlagResponse.newBuilder() to construct.
-    private ShoulderFlagResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use CHNItem.newBuilder() to construct.
+    private CHNItem(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private ShoulderFlagResponse() {
+    private CHNItem() {
+      item_ = "";
     }
 
     @java.lang.Override
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new ShoulderFlagResponse();
+      return new CHNItem();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderFlagResponse_descriptor;
+      return perseus.ShoulderServiceClass.internal_static_perseus_CHNItem_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderFlagResponse_fieldAccessorTable
+      return perseus.ShoulderServiceClass.internal_static_perseus_CHNItem_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              perseus.ShoulderServiceClass.ShoulderFlagResponse.class, perseus.ShoulderServiceClass.ShoulderFlagResponse.Builder.class);
+              perseus.ShoulderServiceClass.CHNItem.class, perseus.ShoulderServiceClass.CHNItem.Builder.class);
     }
 
-    public static final int FLAG_FIELD_NUMBER = 1;
-    private boolean flag_ = false;
+    public static final int ITEM_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object item_ = "";
     /**
-     * <pre>
-     * 创建成功与否
-     * </pre>
-     *
-     * <code>bool flag = 1;</code>
-     * @return The flag.
+     * <code>string item = 1;</code>
+     * @return The item.
      */
     @java.lang.Override
-    public boolean getFlag() {
-      return flag_;
+    public java.lang.String getItem() {
+      java.lang.Object ref = item_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        item_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string item = 1;</code>
+     * @return The bytes for item.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getItemBytes() {
+      java.lang.Object ref = item_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        item_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SYNDROME_FIELD_NUMBER = 2;
+    private int syndrome_ = 0;
+    /**
+     * <code>int32 syndrome = 2;</code>
+     * @return The syndrome.
+     */
+    @java.lang.Override
+    public int getSyndrome() {
+      return syndrome_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -5284,8 +14413,11 @@ public final class ShoulderServiceClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (flag_ != false) {
-        output.writeBool(1, flag_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(item_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, item_);
+      }
+      if (syndrome_ != 0) {
+        output.writeInt32(2, syndrome_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -5296,9 +14428,12 @@ public final class ShoulderServiceClass {
       if (size != -1) return size;
 
       size = 0;
-      if (flag_ != false) {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(item_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, item_);
+      }
+      if (syndrome_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, flag_);
+          .computeInt32Size(2, syndrome_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5310,13 +14445,15 @@ public final class ShoulderServiceClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof perseus.ShoulderServiceClass.ShoulderFlagResponse)) {
+      if (!(obj instanceof perseus.ShoulderServiceClass.CHNItem)) {
         return super.equals(obj);
       }
-      perseus.ShoulderServiceClass.ShoulderFlagResponse other = (perseus.ShoulderServiceClass.ShoulderFlagResponse) obj;
+      perseus.ShoulderServiceClass.CHNItem other = (perseus.ShoulderServiceClass.CHNItem) obj;
 
-      if (getFlag()
-          != other.getFlag()) return false;
+      if (!getItem()
+          .equals(other.getItem())) return false;
+      if (getSyndrome()
+          != other.getSyndrome()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5328,52 +14465,53 @@ public final class ShoulderServiceClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + FLAG_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getFlag());
+      hash = (37 * hash) + ITEM_FIELD_NUMBER;
+      hash = (53 * hash) + getItem().hashCode();
+      hash = (37 * hash) + SYNDROME_FIELD_NUMBER;
+      hash = (53 * hash) + getSyndrome();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
     }
 
-    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(
+    public static perseus.ShoulderServiceClass.CHNItem parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(
+    public static perseus.ShoulderServiceClass.CHNItem parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(
+    public static perseus.ShoulderServiceClass.CHNItem parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(
+    public static perseus.ShoulderServiceClass.CHNItem parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(byte[] data)
+    public static perseus.ShoulderServiceClass.CHNItem parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(
+    public static perseus.ShoulderServiceClass.CHNItem parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(java.io.InputStream input)
+    public static perseus.ShoulderServiceClass.CHNItem parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(
+    public static perseus.ShoulderServiceClass.CHNItem parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -5381,26 +14519,26 @@ public final class ShoulderServiceClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseDelimitedFrom(java.io.InputStream input)
+    public static perseus.ShoulderServiceClass.CHNItem parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseDelimitedFrom(
+    public static perseus.ShoulderServiceClass.CHNItem parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(
+    public static perseus.ShoulderServiceClass.CHNItem parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static perseus.ShoulderServiceClass.ShoulderFlagResponse parseFrom(
+    public static perseus.ShoulderServiceClass.CHNItem parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -5413,7 +14551,7 @@ public final class ShoulderServiceClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(perseus.ShoulderServiceClass.ShoulderFlagResponse prototype) {
+    public static Builder newBuilder(perseus.ShoulderServiceClass.CHNItem prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -5429,26 +14567,26 @@ public final class ShoulderServiceClass {
       return builder;
     }
     /**
-     * Protobuf type {@code perseus.ShoulderFlagResponse}
+     * Protobuf type {@code perseus.CHNItem}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:perseus.ShoulderFlagResponse)
-        perseus.ShoulderServiceClass.ShoulderFlagResponseOrBuilder {
+        // @@protoc_insertion_point(builder_implements:perseus.CHNItem)
+        perseus.ShoulderServiceClass.CHNItemOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderFlagResponse_descriptor;
+        return perseus.ShoulderServiceClass.internal_static_perseus_CHNItem_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderFlagResponse_fieldAccessorTable
+        return perseus.ShoulderServiceClass.internal_static_perseus_CHNItem_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                perseus.ShoulderServiceClass.ShoulderFlagResponse.class, perseus.ShoulderServiceClass.ShoulderFlagResponse.Builder.class);
+                perseus.ShoulderServiceClass.CHNItem.class, perseus.ShoulderServiceClass.CHNItem.Builder.class);
       }
 
-      // Construct using perseus.ShoulderServiceClass.ShoulderFlagResponse.newBuilder()
+      // Construct using perseus.ShoulderServiceClass.CHNItem.newBuilder()
       private Builder() {
 
       }
@@ -5462,24 +14600,25 @@ public final class ShoulderServiceClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        flag_ = false;
+        item_ = "";
+        syndrome_ = 0;
         return this;
       }
 
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return perseus.ShoulderServiceClass.internal_static_perseus_ShoulderFlagResponse_descriptor;
+        return perseus.ShoulderServiceClass.internal_static_perseus_CHNItem_descriptor;
       }
 
       @java.lang.Override
-      public perseus.ShoulderServiceClass.ShoulderFlagResponse getDefaultInstanceForType() {
-        return perseus.ShoulderServiceClass.ShoulderFlagResponse.getDefaultInstance();
+      public perseus.ShoulderServiceClass.CHNItem getDefaultInstanceForType() {
+        return perseus.ShoulderServiceClass.CHNItem.getDefaultInstance();
       }
 
       @java.lang.Override
-      public perseus.ShoulderServiceClass.ShoulderFlagResponse build() {
-        perseus.ShoulderServiceClass.ShoulderFlagResponse result = buildPartial();
+      public perseus.ShoulderServiceClass.CHNItem build() {
+        perseus.ShoulderServiceClass.CHNItem result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -5487,17 +14626,20 @@ public final class ShoulderServiceClass {
       }
 
       @java.lang.Override
-      public perseus.ShoulderServiceClass.ShoulderFlagResponse buildPartial() {
-        perseus.ShoulderServiceClass.ShoulderFlagResponse result = new perseus.ShoulderServiceClass.ShoulderFlagResponse(this);
+      public perseus.ShoulderServiceClass.CHNItem buildPartial() {
+        perseus.ShoulderServiceClass.CHNItem result = new perseus.ShoulderServiceClass.CHNItem(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(perseus.ShoulderServiceClass.ShoulderFlagResponse result) {
+      private void buildPartial0(perseus.ShoulderServiceClass.CHNItem result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.flag_ = flag_;
+          result.item_ = item_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.syndrome_ = syndrome_;
         }
       }
 
@@ -5535,18 +14677,23 @@ public final class ShoulderServiceClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof perseus.ShoulderServiceClass.ShoulderFlagResponse) {
-          return mergeFrom((perseus.ShoulderServiceClass.ShoulderFlagResponse)other);
+        if (other instanceof perseus.ShoulderServiceClass.CHNItem) {
+          return mergeFrom((perseus.ShoulderServiceClass.CHNItem)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(perseus.ShoulderServiceClass.ShoulderFlagResponse other) {
-        if (other == perseus.ShoulderServiceClass.ShoulderFlagResponse.getDefaultInstance()) return this;
-        if (other.getFlag() != false) {
-          setFlag(other.getFlag());
+      public Builder mergeFrom(perseus.ShoulderServiceClass.CHNItem other) {
+        if (other == perseus.ShoulderServiceClass.CHNItem.getDefaultInstance()) return this;
+        if (!other.getItem().isEmpty()) {
+          item_ = other.item_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (other.getSyndrome() != 0) {
+          setSyndrome(other.getSyndrome());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -5574,11 +14721,16 @@ public final class ShoulderServiceClass {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                flag_ = input.readBool();
+              case 10: {
+                item_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 10
+              case 16: {
+                syndrome_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5596,46 +14748,106 @@ public final class ShoulderServiceClass {
       }
       private int bitField0_;
 
-      private boolean flag_ ;
+      private java.lang.Object item_ = "";
       /**
-       * <pre>
-       * 创建成功与否
-       * </pre>
-       *
-       * <code>bool flag = 1;</code>
-       * @return The flag.
+       * <code>string item = 1;</code>
+       * @return The item.
        */
-      @java.lang.Override
-      public boolean getFlag() {
-        return flag_;
+      public java.lang.String getItem() {
+        java.lang.Object ref = item_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          item_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <pre>
-       * 创建成功与否
-       * </pre>
-       *
-       * <code>bool flag = 1;</code>
-       * @param value The flag to set.
+       * <code>string item = 1;</code>
+       * @return The bytes for item.
+       */
+      public com.google.protobuf.ByteString
+          getItemBytes() {
+        java.lang.Object ref = item_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          item_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string item = 1;</code>
+       * @param value The item to set.
        * @return This builder for chaining.
        */
-      public Builder setFlag(boolean value) {
-
-        flag_ = value;
+      public Builder setItem(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        item_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <pre>
-       * 创建成功与否
-       * </pre>
-       *
-       * <code>bool flag = 1;</code>
+       * <code>string item = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFlag() {
+      public Builder clearItem() {
+        item_ = getDefaultInstance().getItem();
         bitField0_ = (bitField0_ & ~0x00000001);
-        flag_ = false;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string item = 1;</code>
+       * @param value The bytes for item to set.
+       * @return This builder for chaining.
+       */
+      public Builder setItemBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        item_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private int syndrome_ ;
+      /**
+       * <code>int32 syndrome = 2;</code>
+       * @return The syndrome.
+       */
+      @java.lang.Override
+      public int getSyndrome() {
+        return syndrome_;
+      }
+      /**
+       * <code>int32 syndrome = 2;</code>
+       * @param value The syndrome to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSyndrome(int value) {
+
+        syndrome_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 syndrome = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSyndrome() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        syndrome_ = 0;
         onChanged();
         return this;
       }
@@ -5652,23 +14864,23 @@ public final class ShoulderServiceClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:perseus.ShoulderFlagResponse)
+      // @@protoc_insertion_point(builder_scope:perseus.CHNItem)
     }
 
-    // @@protoc_insertion_point(class_scope:perseus.ShoulderFlagResponse)
-    private static final perseus.ShoulderServiceClass.ShoulderFlagResponse DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:perseus.CHNItem)
+    private static final perseus.ShoulderServiceClass.CHNItem DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new perseus.ShoulderServiceClass.ShoulderFlagResponse();
+      DEFAULT_INSTANCE = new perseus.ShoulderServiceClass.CHNItem();
     }
 
-    public static perseus.ShoulderServiceClass.ShoulderFlagResponse getDefaultInstance() {
+    public static perseus.ShoulderServiceClass.CHNItem getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<ShoulderFlagResponse>
-        PARSER = new com.google.protobuf.AbstractParser<ShoulderFlagResponse>() {
+    private static final com.google.protobuf.Parser<CHNItem>
+        PARSER = new com.google.protobuf.AbstractParser<CHNItem>() {
       @java.lang.Override
-      public ShoulderFlagResponse parsePartialFrom(
+      public CHNItem parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -5687,17 +14899,641 @@ public final class ShoulderServiceClass {
       }
     };
 
-    public static com.google.protobuf.Parser<ShoulderFlagResponse> parser() {
+    public static com.google.protobuf.Parser<CHNItem> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<ShoulderFlagResponse> getParserForType() {
+    public com.google.protobuf.Parser<CHNItem> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public perseus.ShoulderServiceClass.ShoulderFlagResponse getDefaultInstanceForType() {
+    public perseus.ShoulderServiceClass.CHNItem getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface WestItemOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:perseus.WestItem)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string item = 1;</code>
+     * @return The item.
+     */
+    java.lang.String getItem();
+    /**
+     * <code>string item = 1;</code>
+     * @return The bytes for item.
+     */
+    com.google.protobuf.ByteString
+        getItemBytes();
+
+    /**
+     * <code>int32 cycle = 2;</code>
+     * @return The cycle.
+     */
+    int getCycle();
+  }
+  /**
+   * Protobuf type {@code perseus.WestItem}
+   */
+  public static final class WestItem extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:perseus.WestItem)
+      WestItemOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use WestItem.newBuilder() to construct.
+    private WestItem(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private WestItem() {
+      item_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new WestItem();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_WestItem_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return perseus.ShoulderServiceClass.internal_static_perseus_WestItem_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              perseus.ShoulderServiceClass.WestItem.class, perseus.ShoulderServiceClass.WestItem.Builder.class);
+    }
+
+    public static final int ITEM_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object item_ = "";
+    /**
+     * <code>string item = 1;</code>
+     * @return The item.
+     */
+    @java.lang.Override
+    public java.lang.String getItem() {
+      java.lang.Object ref = item_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        item_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string item = 1;</code>
+     * @return The bytes for item.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getItemBytes() {
+      java.lang.Object ref = item_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        item_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CYCLE_FIELD_NUMBER = 2;
+    private int cycle_ = 0;
+    /**
+     * <code>int32 cycle = 2;</code>
+     * @return The cycle.
+     */
+    @java.lang.Override
+    public int getCycle() {
+      return cycle_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(item_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, item_);
+      }
+      if (cycle_ != 0) {
+        output.writeInt32(2, cycle_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(item_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, item_);
+      }
+      if (cycle_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, cycle_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof perseus.ShoulderServiceClass.WestItem)) {
+        return super.equals(obj);
+      }
+      perseus.ShoulderServiceClass.WestItem other = (perseus.ShoulderServiceClass.WestItem) obj;
+
+      if (!getItem()
+          .equals(other.getItem())) return false;
+      if (getCycle()
+          != other.getCycle()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ITEM_FIELD_NUMBER;
+      hash = (53 * hash) + getItem().hashCode();
+      hash = (37 * hash) + CYCLE_FIELD_NUMBER;
+      hash = (53 * hash) + getCycle();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static perseus.ShoulderServiceClass.WestItem parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.WestItem parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.WestItem parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.WestItem parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.WestItem parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static perseus.ShoulderServiceClass.WestItem parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.WestItem parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.WestItem parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static perseus.ShoulderServiceClass.WestItem parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static perseus.ShoulderServiceClass.WestItem parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static perseus.ShoulderServiceClass.WestItem parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static perseus.ShoulderServiceClass.WestItem parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(perseus.ShoulderServiceClass.WestItem prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code perseus.WestItem}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:perseus.WestItem)
+        perseus.ShoulderServiceClass.WestItemOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_WestItem_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_WestItem_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                perseus.ShoulderServiceClass.WestItem.class, perseus.ShoulderServiceClass.WestItem.Builder.class);
+      }
+
+      // Construct using perseus.ShoulderServiceClass.WestItem.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        item_ = "";
+        cycle_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return perseus.ShoulderServiceClass.internal_static_perseus_WestItem_descriptor;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.WestItem getDefaultInstanceForType() {
+        return perseus.ShoulderServiceClass.WestItem.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.WestItem build() {
+        perseus.ShoulderServiceClass.WestItem result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public perseus.ShoulderServiceClass.WestItem buildPartial() {
+        perseus.ShoulderServiceClass.WestItem result = new perseus.ShoulderServiceClass.WestItem(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(perseus.ShoulderServiceClass.WestItem result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.item_ = item_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.cycle_ = cycle_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof perseus.ShoulderServiceClass.WestItem) {
+          return mergeFrom((perseus.ShoulderServiceClass.WestItem)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(perseus.ShoulderServiceClass.WestItem other) {
+        if (other == perseus.ShoulderServiceClass.WestItem.getDefaultInstance()) return this;
+        if (!other.getItem().isEmpty()) {
+          item_ = other.item_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (other.getCycle() != 0) {
+          setCycle(other.getCycle());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                item_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 16: {
+                cycle_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object item_ = "";
+      /**
+       * <code>string item = 1;</code>
+       * @return The item.
+       */
+      public java.lang.String getItem() {
+        java.lang.Object ref = item_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          item_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string item = 1;</code>
+       * @return The bytes for item.
+       */
+      public com.google.protobuf.ByteString
+          getItemBytes() {
+        java.lang.Object ref = item_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          item_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string item = 1;</code>
+       * @param value The item to set.
+       * @return This builder for chaining.
+       */
+      public Builder setItem(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        item_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string item = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearItem() {
+        item_ = getDefaultInstance().getItem();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string item = 1;</code>
+       * @param value The bytes for item to set.
+       * @return This builder for chaining.
+       */
+      public Builder setItemBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        item_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private int cycle_ ;
+      /**
+       * <code>int32 cycle = 2;</code>
+       * @return The cycle.
+       */
+      @java.lang.Override
+      public int getCycle() {
+        return cycle_;
+      }
+      /**
+       * <code>int32 cycle = 2;</code>
+       * @param value The cycle to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCycle(int value) {
+
+        cycle_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 cycle = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCycle() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        cycle_ = 0;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:perseus.WestItem)
+    }
+
+    // @@protoc_insertion_point(class_scope:perseus.WestItem)
+    private static final perseus.ShoulderServiceClass.WestItem DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new perseus.ShoulderServiceClass.WestItem();
+    }
+
+    public static perseus.ShoulderServiceClass.WestItem getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<WestItem>
+        PARSER = new com.google.protobuf.AbstractParser<WestItem>() {
+      @java.lang.Override
+      public WestItem parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<WestItem> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<WestItem> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public perseus.ShoulderServiceClass.WestItem getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -5724,6 +15560,51 @@ public final class ShoulderServiceClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_perseus_ShoulderInspectAddReqDTORequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_ShoulderDiagnosisVOResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_ShoulderDiagnosisVOResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_ShoulderDiagnosisAddReqDTO_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_ShoulderDiagnosisAddReqDTO_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_ShoulderFlagResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_ShoulderFlagResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_ShoulderTreatVOResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_ShoulderTreatVOResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_DiseaseInfo_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_DiseaseInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_GranularPrescriptionInfo_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_GranularPrescriptionInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_PrescriptionData_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_PrescriptionData_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_TreatmentPlan_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_TreatmentPlan_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_ExternalTreatment_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_ExternalTreatment_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_perseus_Sign_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -5734,10 +15615,15 @@ public final class ShoulderServiceClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_perseus_West_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_perseus_ShoulderFlagResponse_descriptor;
+    internal_static_perseus_CHNItem_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_perseus_ShoulderFlagResponse_fieldAccessorTable;
+      internal_static_perseus_CHNItem_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_perseus_WestItem_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_perseus_WestItem_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -5757,30 +15643,64 @@ public final class ShoulderServiceClass {
       "(\010\"v\n\031ShoulderInspectVOResponse\022\027\n\017medic" +
       "alRecordId\030\001 \001(\005\022\037\n\010signList\030\002 \003(\0132\r.per" +
       "seus.Sign\022\037\n\010westList\030\003 \003(\0132\r.perseus.We" +
-      "st\"\214\001\n\037ShoulderInspectAddReqDTORequest\022\027" +
-      "\n\017medicalRecordId\030\001 \001(\005\022\037\n\010signList\030\002 \003(" +
-      "\0132\r.perseus.Sign\022\037\n\010westList\030\003 \003(\0132\r.per" +
-      "seus.West\022\016\n\006source\030\004 \001(\005\"#\n\004Sign\022\014\n\004ite" +
-      "m\030\001 \001(\t\022\r\n\005yType\030\002 \001(\t\"$\n\004West\022\014\n\004item\030\001" +
-      " \001(\t\022\016\n\006result\030\002 \001(\t\"$\n\024ShoulderFlagResp" +
-      "onse\022\014\n\004flag\030\001 \001(\0102\331\004\n\017ShoulderService\022n" +
-      "\n\rpainLabelList\022\033.perseus.painLabelListQ" +
-      "uery\032#.perseus.painLabelListQueryRespons" +
-      "e\"\033\202\323\344\223\002\025\022\023/v1/pain/label/list\022s\n\016Inspec" +
-      "tRecords\022\033.perseus.painLabelListQuery\032\"." +
-      "perseus.ShoulderInspectVOResponse\" \202\323\344\223\002" +
-      "\032\022\030/inquiry/inspect/records\022l\n\rDeleteIns" +
-      "pect\022\033.perseus.painLabelListQuery\032\035.pers" +
-      "eus.ShoulderFlagResponse\"\037\202\323\344\223\002\031\022\027/inqui" +
-      "ry/inspect/delete\022\200\001\n\017SaveInspectList\022(." +
-      "perseus.ShoulderInspectAddReqDTORequest\032" +
-      "\035.perseus.ShoulderFlagResponse\"$\202\323\344\223\002\036\"\031" +
-      "/inquiry/inspect/saveList:\001*\022p\n\016SuggestI" +
-      "nspect\022\033.perseus.painLabelListQuery\032\".pe" +
-      "rseus.ShoulderInspectVOResponse\"\035\202\323\344\223\002\027\022" +
-      "\025/inquiry/algo/suggestBJ\n\007perseusB\024Shoul" +
-      "derServiceClassZ)gitlab.yzygs.com/physic" +
-      "ian/idl/go/perseusb\006proto3"
+      "st\"|\n\037ShoulderInspectAddReqDTORequest\022\027\n" +
+      "\017medicalRecordId\030\001 \001(\005\022\037\n\010signList\030\002 \003(\013" +
+      "2\r.perseus.Sign\022\037\n\010westList\030\003 \003(\0132\r.pers" +
+      "eus.West\"\221\001\n\033ShoulderDiagnosisVOResponse" +
+      "\022\027\n\017medicalRecordId\030\001 \001(\005\022\021\n\tcheckType\030\002" +
+      " \001(\t\022!\n\007CHNList\030\003 \003(\0132\020.perseus.CHNItem\022" +
+      "#\n\010westList\030\004 \003(\0132\021.perseus.WestItem\"\220\001\n" +
+      "\032ShoulderDiagnosisAddReqDTO\022\027\n\017medicalRe" +
+      "cordId\030\001 \001(\005\022\021\n\tcheckType\030\002 \001(\t\022!\n\007CHNLi" +
+      "st\030\003 \003(\0132\020.perseus.CHNItem\022#\n\010westList\030\004" +
+      " \003(\0132\021.perseus.WestItem\"$\n\024ShoulderFlagR" +
+      "esponse\022\014\n\004flag\030\001 \001(\010\"}\n\027ShoulderTreatVO" +
+      "Response\022*\n\014disease_info\030\001 \003(\0132\024.perseus" +
+      ".DiseaseInfo\0226\n\022external_treatment\030\002 \003(\013" +
+      "2\032.perseus.ExternalTreatment\"i\n\013DiseaseI" +
+      "nfo\022\024\n\014symptom_code\030\001 \001(\t\022\024\n\014symptom_nam" +
+      "e\030\002 \001(\t\022.\n\016treatment_plan\030\003 \003(\0132\026.perseu" +
+      "s.TreatmentPlan\"Q\n\030GranularPrescriptionI" +
+      "nfo\022\014\n\004name\030\001 \001(\t\022\'\n\004data\030\002 \003(\0132\031.perseu" +
+      "s.PrescriptionData\"N\n\020PrescriptionData\022\014" +
+      "\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t" +
+      "\022\020\n\010quantity\030\004 \001(\005\"V\n\rTreatmentPlan\022E\n\032g" +
+      "ranular_prescription_info\030\001 \001(\0132!.perseu" +
+      "s.GranularPrescriptionInfo\"r\n\021ExternalTr" +
+      "eatment\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004d" +
+      "esc\030\003 \001(\t\022\025\n\rmain_acupoint\030\004 \001(\t\022\014\n\004type" +
+      "\030\005 \001(\005\022\016\n\006remark\030\006 \001(\t\"#\n\004Sign\022\014\n\004item\030\001" +
+      " \001(\t\022\r\n\005yType\030\002 \001(\t\"$\n\004West\022\014\n\004item\030\001 \001(" +
+      "\t\022\016\n\006result\030\002 \001(\t\")\n\007CHNItem\022\014\n\004item\030\001 \001" +
+      "(\t\022\020\n\010syndrome\030\002 \001(\005\"\'\n\010WestItem\022\014\n\004item" +
+      "\030\001 \001(\t\022\r\n\005cycle\030\002 \001(\0052\336\007\n\017ShoulderServic" +
+      "e\022n\n\rpainLabelList\022\033.perseus.painLabelLi" +
+      "stQuery\032#.perseus.painLabelListQueryResp" +
+      "onse\"\033\202\323\344\223\002\025\022\023/v1/pain/label/list\022s\n\016Ins" +
+      "pectRecords\022\033.perseus.painLabelListQuery" +
+      "\032\".perseus.ShoulderInspectVOResponse\" \202\323" +
+      "\344\223\002\032\022\030/inquiry/inspect/records\022\200\001\n\017SaveI" +
+      "nspectList\022(.perseus.ShoulderInspectAddR" +
+      "eqDTORequest\032\035.perseus.ShoulderFlagRespo" +
+      "nse\"$\202\323\344\223\002\036\"\031/inquiry/inspect/saveList:\001" +
+      "*\022x\n\016SuggestInspect\022\033.perseus.painLabelL" +
+      "istQuery\032\".perseus.ShoulderInspectVOResp" +
+      "onse\"%\202\323\344\223\002\037\022\035/inquiry/inspect/algo/sugg" +
+      "est\022y\n\020DiagnosisRecords\022\033.perseus.painLa" +
+      "belListQuery\032$.perseus.ShoulderDiagnosis" +
+      "VOResponse\"\"\202\323\344\223\002\034\022\032/inquiry/diagnosis/r" +
+      "ecords\022\177\n\021SaveDiagnosisList\022#.perseus.Sh" +
+      "oulderDiagnosisAddReqDTO\032\035.perseus.Shoul" +
+      "derFlagResponse\"&\202\323\344\223\002 \"\033/inquiry/diagno" +
+      "sis/saveList:\001*\022~\n\020SuggestDiagnosis\022\033.pe" +
+      "rseus.painLabelListQuery\032$.perseus.Shoul" +
+      "derDiagnosisVOResponse\"\'\202\323\344\223\002!\022\037/inquiry" +
+      "/diagnosis/algo/suggest\022m\n\014TreatRecords\022" +
+      "\033.perseus.painLabelListQuery\032 .perseus.S" +
+      "houlderTreatVOResponse\"\036\202\323\344\223\002\030\022\026/inquiry" +
+      "/treat/recordsBJ\n\007perseusB\024ShoulderServi" +
+      "ceClassZ)gitlab.yzygs.com/physician/idl/" +
+      "go/perseusb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -5812,25 +15732,85 @@ public final class ShoulderServiceClass {
     internal_static_perseus_ShoulderInspectAddReqDTORequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_ShoulderInspectAddReqDTORequest_descriptor,
-        new java.lang.String[] { "MedicalRecordId", "SignList", "WestList", "Source", });
-    internal_static_perseus_Sign_descriptor =
+        new java.lang.String[] { "MedicalRecordId", "SignList", "WestList", });
+    internal_static_perseus_ShoulderDiagnosisVOResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
-    internal_static_perseus_Sign_fieldAccessorTable = new
+    internal_static_perseus_ShoulderDiagnosisVOResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_perseus_Sign_descriptor,
-        new java.lang.String[] { "Item", "YType", });
-    internal_static_perseus_West_descriptor =
+        internal_static_perseus_ShoulderDiagnosisVOResponse_descriptor,
+        new java.lang.String[] { "MedicalRecordId", "CheckType", "CHNList", "WestList", });
+    internal_static_perseus_ShoulderDiagnosisAddReqDTO_descriptor =
       getDescriptor().getMessageTypes().get(5);
-    internal_static_perseus_West_fieldAccessorTable = new
+    internal_static_perseus_ShoulderDiagnosisAddReqDTO_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_perseus_West_descriptor,
-        new java.lang.String[] { "Item", "Result", });
+        internal_static_perseus_ShoulderDiagnosisAddReqDTO_descriptor,
+        new java.lang.String[] { "MedicalRecordId", "CheckType", "CHNList", "WestList", });
     internal_static_perseus_ShoulderFlagResponse_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_perseus_ShoulderFlagResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_ShoulderFlagResponse_descriptor,
         new java.lang.String[] { "Flag", });
+    internal_static_perseus_ShoulderTreatVOResponse_descriptor =
+      getDescriptor().getMessageTypes().get(7);
+    internal_static_perseus_ShoulderTreatVOResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_ShoulderTreatVOResponse_descriptor,
+        new java.lang.String[] { "DiseaseInfo", "ExternalTreatment", });
+    internal_static_perseus_DiseaseInfo_descriptor =
+      getDescriptor().getMessageTypes().get(8);
+    internal_static_perseus_DiseaseInfo_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_DiseaseInfo_descriptor,
+        new java.lang.String[] { "SymptomCode", "SymptomName", "TreatmentPlan", });
+    internal_static_perseus_GranularPrescriptionInfo_descriptor =
+      getDescriptor().getMessageTypes().get(9);
+    internal_static_perseus_GranularPrescriptionInfo_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_GranularPrescriptionInfo_descriptor,
+        new java.lang.String[] { "Name", "Data", });
+    internal_static_perseus_PrescriptionData_descriptor =
+      getDescriptor().getMessageTypes().get(10);
+    internal_static_perseus_PrescriptionData_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_PrescriptionData_descriptor,
+        new java.lang.String[] { "Code", "Name", "Unit", "Quantity", });
+    internal_static_perseus_TreatmentPlan_descriptor =
+      getDescriptor().getMessageTypes().get(11);
+    internal_static_perseus_TreatmentPlan_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_TreatmentPlan_descriptor,
+        new java.lang.String[] { "GranularPrescriptionInfo", });
+    internal_static_perseus_ExternalTreatment_descriptor =
+      getDescriptor().getMessageTypes().get(12);
+    internal_static_perseus_ExternalTreatment_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_ExternalTreatment_descriptor,
+        new java.lang.String[] { "Code", "Name", "Desc", "MainAcupoint", "Type", "Remark", });
+    internal_static_perseus_Sign_descriptor =
+      getDescriptor().getMessageTypes().get(13);
+    internal_static_perseus_Sign_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_Sign_descriptor,
+        new java.lang.String[] { "Item", "YType", });
+    internal_static_perseus_West_descriptor =
+      getDescriptor().getMessageTypes().get(14);
+    internal_static_perseus_West_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_West_descriptor,
+        new java.lang.String[] { "Item", "Result", });
+    internal_static_perseus_CHNItem_descriptor =
+      getDescriptor().getMessageTypes().get(15);
+    internal_static_perseus_CHNItem_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_CHNItem_descriptor,
+        new java.lang.String[] { "Item", "Syndrome", });
+    internal_static_perseus_WestItem_descriptor =
+      getDescriptor().getMessageTypes().get(16);
+    internal_static_perseus_WestItem_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_perseus_WestItem_descriptor,
+        new java.lang.String[] { "Item", "Cycle", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

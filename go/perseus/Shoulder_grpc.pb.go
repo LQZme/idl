@@ -26,12 +26,18 @@ type ShoulderServiceClient interface {
 	PainLabelList(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*PainLabelListQueryResponse, error)
 	// 根据单号查询检列表数据
 	InspectRecords(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*ShoulderInspectVOResponse, error)
-	// 检根据问诊单号删除所有记录
-	DeleteInspect(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*ShoulderFlagResponse, error)
 	// 批量新增肩膀区域检标签记录
 	SaveInspectList(ctx context.Context, in *ShoulderInspectAddReqDTORequest, opts ...grpc.CallOption) (*ShoulderFlagResponse, error)
 	// 根据单号查询检的算法推荐
 	SuggestInspect(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*ShoulderInspectVOResponse, error)
+	// 根据单号查询检的算法推荐
+	DiagnosisRecords(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*ShoulderDiagnosisVOResponse, error)
+	// 批量新增肩膀区域诊标签记录
+	SaveDiagnosisList(ctx context.Context, in *ShoulderDiagnosisAddReqDTO, opts ...grpc.CallOption) (*ShoulderFlagResponse, error)
+	// 根据单号查询诊的算法推荐
+	SuggestDiagnosis(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*ShoulderDiagnosisVOResponse, error)
+	// 根据问诊单号获取疗的相关信息
+	TreatRecords(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*ShoulderTreatVOResponse, error)
 }
 
 type shoulderServiceClient struct {
@@ -60,15 +66,6 @@ func (c *shoulderServiceClient) InspectRecords(ctx context.Context, in *PainLabe
 	return out, nil
 }
 
-func (c *shoulderServiceClient) DeleteInspect(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*ShoulderFlagResponse, error) {
-	out := new(ShoulderFlagResponse)
-	err := c.cc.Invoke(ctx, "/perseus.ShoulderService/DeleteInspect", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
 func (c *shoulderServiceClient) SaveInspectList(ctx context.Context, in *ShoulderInspectAddReqDTORequest, opts ...grpc.CallOption) (*ShoulderFlagResponse, error) {
 	out := new(ShoulderFlagResponse)
 	err := c.cc.Invoke(ctx, "/perseus.ShoulderService/SaveInspectList", in, out, opts...)
@@ -87,6 +84,42 @@ func (c *shoulderServiceClient) SuggestInspect(ctx context.Context, in *PainLabe
 	return out, nil
 }
 
+func (c *shoulderServiceClient) DiagnosisRecords(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*ShoulderDiagnosisVOResponse, error) {
+	out := new(ShoulderDiagnosisVOResponse)
+	err := c.cc.Invoke(ctx, "/perseus.ShoulderService/DiagnosisRecords", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *shoulderServiceClient) SaveDiagnosisList(ctx context.Context, in *ShoulderDiagnosisAddReqDTO, opts ...grpc.CallOption) (*ShoulderFlagResponse, error) {
+	out := new(ShoulderFlagResponse)
+	err := c.cc.Invoke(ctx, "/perseus.ShoulderService/SaveDiagnosisList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *shoulderServiceClient) SuggestDiagnosis(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*ShoulderDiagnosisVOResponse, error) {
+	out := new(ShoulderDiagnosisVOResponse)
+	err := c.cc.Invoke(ctx, "/perseus.ShoulderService/SuggestDiagnosis", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *shoulderServiceClient) TreatRecords(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*ShoulderTreatVOResponse, error) {
+	out := new(ShoulderTreatVOResponse)
+	err := c.cc.Invoke(ctx, "/perseus.ShoulderService/TreatRecords", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ShoulderServiceServer is the server API for ShoulderService service.
 // All implementations must embed UnimplementedShoulderServiceServer
 // for forward compatibility
@@ -95,12 +128,18 @@ type ShoulderServiceServer interface {
 	PainLabelList(context.Context, *PainLabelListQuery) (*PainLabelListQueryResponse, error)
 	// 根据单号查询检列表数据
 	InspectRecords(context.Context, *PainLabelListQuery) (*ShoulderInspectVOResponse, error)
-	// 检根据问诊单号删除所有记录
-	DeleteInspect(context.Context, *PainLabelListQuery) (*ShoulderFlagResponse, error)
 	// 批量新增肩膀区域检标签记录
 	SaveInspectList(context.Context, *ShoulderInspectAddReqDTORequest) (*ShoulderFlagResponse, error)
 	// 根据单号查询检的算法推荐
 	SuggestInspect(context.Context, *PainLabelListQuery) (*ShoulderInspectVOResponse, error)
+	// 根据单号查询检的算法推荐
+	DiagnosisRecords(context.Context, *PainLabelListQuery) (*ShoulderDiagnosisVOResponse, error)
+	// 批量新增肩膀区域诊标签记录
+	SaveDiagnosisList(context.Context, *ShoulderDiagnosisAddReqDTO) (*ShoulderFlagResponse, error)
+	// 根据单号查询诊的算法推荐
+	SuggestDiagnosis(context.Context, *PainLabelListQuery) (*ShoulderDiagnosisVOResponse, error)
+	// 根据问诊单号获取疗的相关信息
+	TreatRecords(context.Context, *PainLabelListQuery) (*ShoulderTreatVOResponse, error)
 	mustEmbedUnimplementedShoulderServiceServer()
 }
 
@@ -114,14 +153,23 @@ func (UnimplementedShoulderServiceServer) PainLabelList(context.Context, *PainLa
 func (UnimplementedShoulderServiceServer) InspectRecords(context.Context, *PainLabelListQuery) (*ShoulderInspectVOResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method InspectRecords not implemented")
 }
-func (UnimplementedShoulderServiceServer) DeleteInspect(context.Context, *PainLabelListQuery) (*ShoulderFlagResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method DeleteInspect not implemented")
-}
 func (UnimplementedShoulderServiceServer) SaveInspectList(context.Context, *ShoulderInspectAddReqDTORequest) (*ShoulderFlagResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SaveInspectList not implemented")
 }
 func (UnimplementedShoulderServiceServer) SuggestInspect(context.Context, *PainLabelListQuery) (*ShoulderInspectVOResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SuggestInspect not implemented")
+}
+func (UnimplementedShoulderServiceServer) DiagnosisRecords(context.Context, *PainLabelListQuery) (*ShoulderDiagnosisVOResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method DiagnosisRecords not implemented")
+}
+func (UnimplementedShoulderServiceServer) SaveDiagnosisList(context.Context, *ShoulderDiagnosisAddReqDTO) (*ShoulderFlagResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method SaveDiagnosisList not implemented")
+}
+func (UnimplementedShoulderServiceServer) SuggestDiagnosis(context.Context, *PainLabelListQuery) (*ShoulderDiagnosisVOResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method SuggestDiagnosis not implemented")
+}
+func (UnimplementedShoulderServiceServer) TreatRecords(context.Context, *PainLabelListQuery) (*ShoulderTreatVOResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method TreatRecords not implemented")
 }
 func (UnimplementedShoulderServiceServer) mustEmbedUnimplementedShoulderServiceServer() {}
 
@@ -172,24 +220,6 @@ func _ShoulderService_InspectRecords_Handler(srv interface{}, ctx context.Contex
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ShoulderService_DeleteInspect_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(PainLabelListQuery)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(ShoulderServiceServer).DeleteInspect(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/perseus.ShoulderService/DeleteInspect",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ShoulderServiceServer).DeleteInspect(ctx, req.(*PainLabelListQuery))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
 func _ShoulderService_SaveInspectList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(ShoulderInspectAddReqDTORequest)
 	if err := dec(in); err != nil {
@@ -226,6 +256,78 @@ func _ShoulderService_SuggestInspect_Handler(srv interface{}, ctx context.Contex
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ShoulderService_DiagnosisRecords_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(PainLabelListQuery)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ShoulderServiceServer).DiagnosisRecords(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/perseus.ShoulderService/DiagnosisRecords",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ShoulderServiceServer).DiagnosisRecords(ctx, req.(*PainLabelListQuery))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ShoulderService_SaveDiagnosisList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ShoulderDiagnosisAddReqDTO)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ShoulderServiceServer).SaveDiagnosisList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/perseus.ShoulderService/SaveDiagnosisList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ShoulderServiceServer).SaveDiagnosisList(ctx, req.(*ShoulderDiagnosisAddReqDTO))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ShoulderService_SuggestDiagnosis_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(PainLabelListQuery)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ShoulderServiceServer).SuggestDiagnosis(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/perseus.ShoulderService/SuggestDiagnosis",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ShoulderServiceServer).SuggestDiagnosis(ctx, req.(*PainLabelListQuery))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ShoulderService_TreatRecords_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(PainLabelListQuery)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ShoulderServiceServer).TreatRecords(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/perseus.ShoulderService/TreatRecords",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ShoulderServiceServer).TreatRecords(ctx, req.(*PainLabelListQuery))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ShoulderService_ServiceDesc is the grpc.ServiceDesc for ShoulderService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -242,16 +344,28 @@ var ShoulderService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _ShoulderService_InspectRecords_Handler,
 		},
 		{
-			MethodName: "DeleteInspect",
-			Handler:    _ShoulderService_DeleteInspect_Handler,
-		},
-		{
 			MethodName: "SaveInspectList",
 			Handler:    _ShoulderService_SaveInspectList_Handler,
 		},
 		{
 			MethodName: "SuggestInspect",
 			Handler:    _ShoulderService_SuggestInspect_Handler,
+		},
+		{
+			MethodName: "DiagnosisRecords",
+			Handler:    _ShoulderService_DiagnosisRecords_Handler,
+		},
+		{
+			MethodName: "SaveDiagnosisList",
+			Handler:    _ShoulderService_SaveDiagnosisList_Handler,
+		},
+		{
+			MethodName: "SuggestDiagnosis",
+			Handler:    _ShoulderService_SuggestDiagnosis_Handler,
+		},
+		{
+			MethodName: "TreatRecords",
+			Handler:    _ShoulderService_TreatRecords_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
