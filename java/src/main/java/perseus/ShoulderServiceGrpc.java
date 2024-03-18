@@ -15,37 +15,6 @@ public final class ShoulderServiceGrpc {
   public static final String SERVICE_NAME = "perseus.ShoulderService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.menuOptListQuery,
-      perseus.ShoulderServiceClass.menuOptListQueryResponse> getMenuOptListMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "menuOptList",
-      requestType = perseus.ShoulderServiceClass.menuOptListQuery.class,
-      responseType = perseus.ShoulderServiceClass.menuOptListQueryResponse.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.menuOptListQuery,
-      perseus.ShoulderServiceClass.menuOptListQueryResponse> getMenuOptListMethod() {
-    io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.menuOptListQuery, perseus.ShoulderServiceClass.menuOptListQueryResponse> getMenuOptListMethod;
-    if ((getMenuOptListMethod = ShoulderServiceGrpc.getMenuOptListMethod) == null) {
-      synchronized (ShoulderServiceGrpc.class) {
-        if ((getMenuOptListMethod = ShoulderServiceGrpc.getMenuOptListMethod) == null) {
-          ShoulderServiceGrpc.getMenuOptListMethod = getMenuOptListMethod =
-              io.grpc.MethodDescriptor.<perseus.ShoulderServiceClass.menuOptListQuery, perseus.ShoulderServiceClass.menuOptListQueryResponse>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "menuOptList"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  perseus.ShoulderServiceClass.menuOptListQuery.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  perseus.ShoulderServiceClass.menuOptListQueryResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new ShoulderServiceMethodDescriptorSupplier("menuOptList"))
-              .build();
-        }
-      }
-    }
-    return getMenuOptListMethod;
-  }
-
   private static volatile io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.painLabelListQuery,
       perseus.ShoulderServiceClass.painLabelListQueryResponse> getPainLabelListMethod;
 
@@ -344,16 +313,6 @@ public final class ShoulderServiceGrpc {
 
     /**
      * <pre>
-     * 菜单下模块展示控制
-     * </pre>
-     */
-    public void menuOptList(perseus.ShoulderServiceClass.menuOptListQuery request,
-        io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.menuOptListQueryResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getMenuOptListMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
      * 疼痛6标签使用情况
      * </pre>
      */
@@ -435,13 +394,6 @@ public final class ShoulderServiceGrpc {
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
-            getMenuOptListMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                perseus.ShoulderServiceClass.menuOptListQuery,
-                perseus.ShoulderServiceClass.menuOptListQueryResponse>(
-                  this, METHODID_MENU_OPT_LIST)))
-          .addMethod(
             getPainLabelListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
@@ -513,17 +465,6 @@ public final class ShoulderServiceGrpc {
     protected ShoulderServiceStub build(
         io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
       return new ShoulderServiceStub(channel, callOptions);
-    }
-
-    /**
-     * <pre>
-     * 菜单下模块展示控制
-     * </pre>
-     */
-    public void menuOptList(perseus.ShoulderServiceClass.menuOptListQuery request,
-        io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.menuOptListQueryResponse> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getMenuOptListMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -631,16 +572,6 @@ public final class ShoulderServiceGrpc {
 
     /**
      * <pre>
-     * 菜单下模块展示控制
-     * </pre>
-     */
-    public perseus.ShoulderServiceClass.menuOptListQueryResponse menuOptList(perseus.ShoulderServiceClass.menuOptListQuery request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getMenuOptListMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
      * 疼痛6标签使用情况
      * </pre>
      */
@@ -736,17 +667,6 @@ public final class ShoulderServiceGrpc {
 
     /**
      * <pre>
-     * 菜单下模块展示控制
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<perseus.ShoulderServiceClass.menuOptListQueryResponse> menuOptList(
-        perseus.ShoulderServiceClass.menuOptListQuery request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getMenuOptListMethod(), getCallOptions()), request);
-    }
-
-    /**
-     * <pre>
      * 疼痛6标签使用情况
      * </pre>
      */
@@ -834,15 +754,14 @@ public final class ShoulderServiceGrpc {
     }
   }
 
-  private static final int METHODID_MENU_OPT_LIST = 0;
-  private static final int METHODID_PAIN_LABEL_LIST = 1;
-  private static final int METHODID_INSPECT_RECORDS = 2;
-  private static final int METHODID_SAVE_INSPECT_LIST = 3;
-  private static final int METHODID_SUGGEST_INSPECT = 4;
-  private static final int METHODID_DIAGNOSIS_RECORDS = 5;
-  private static final int METHODID_SAVE_DIAGNOSIS_LIST = 6;
-  private static final int METHODID_SUGGEST_DIAGNOSIS = 7;
-  private static final int METHODID_TREAT_RECORDS = 8;
+  private static final int METHODID_PAIN_LABEL_LIST = 0;
+  private static final int METHODID_INSPECT_RECORDS = 1;
+  private static final int METHODID_SAVE_INSPECT_LIST = 2;
+  private static final int METHODID_SUGGEST_INSPECT = 3;
+  private static final int METHODID_DIAGNOSIS_RECORDS = 4;
+  private static final int METHODID_SAVE_DIAGNOSIS_LIST = 5;
+  private static final int METHODID_SUGGEST_DIAGNOSIS = 6;
+  private static final int METHODID_TREAT_RECORDS = 7;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -861,10 +780,6 @@ public final class ShoulderServiceGrpc {
     @java.lang.SuppressWarnings("unchecked")
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
-        case METHODID_MENU_OPT_LIST:
-          serviceImpl.menuOptList((perseus.ShoulderServiceClass.menuOptListQuery) request,
-              (io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.menuOptListQueryResponse>) responseObserver);
-          break;
         case METHODID_PAIN_LABEL_LIST:
           serviceImpl.painLabelList((perseus.ShoulderServiceClass.painLabelListQuery) request,
               (io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.painLabelListQueryResponse>) responseObserver);
@@ -958,7 +873,6 @@ public final class ShoulderServiceGrpc {
         if (result == null) {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new ShoulderServiceFileDescriptorSupplier())
-              .addMethod(getMenuOptListMethod())
               .addMethod(getPainLabelListMethod())
               .addMethod(getInspectRecordsMethod())
               .addMethod(getSaveInspectListMethod())
