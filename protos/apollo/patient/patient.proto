@@ -54,7 +54,7 @@ message Patient {
 message FastPatientLisRequest {
   string start_time = 1; //开始时间
   string end_time = 2; //结束时间
-  string name = 3;//患者名字
+  string filter = 3; // 搜索条件，姓名/手机号
   string mechanism_code = 4;//机构code
 }
 
