@@ -19,7 +19,7 @@ service PatientService {
     };
   };
   // 快速就诊患者列表
-  rpc FastMedicalRecordPatientList(FastMedicalRecordPatientListRequest) returns(ListResponse) {
+  rpc FastPatientList(FastMedicalRecordPatientListRequest) returns(ListResponse) {
     option (google.api.http) = {
       get: "/v1/patient/fast_patient"
     };
