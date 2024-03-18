@@ -19,7 +19,7 @@ service PatientService {
     };
   };
   // 快速就诊患者列表
-  rpc FastPatientList(FastMedicalRecordPatientListRequest) returns(ListResponse) {
+  rpc FastPatientList(FastPatientLisRequest) returns(ListResponse) {
     option (google.api.http) = {
       get: "/v1/patient/fast_patient"
     };
@@ -51,10 +51,11 @@ message Patient {
   string patient_id = 24; //患者ID
 }
 
-message FastMedicalRecordPatientListRequest {
+message FastPatientLisRequest {
   string start_time = 1; //开始时间
   string end_time = 2; //结束时间
   string name = 3;//患者名字
+  string mechanism_code = 4;//机构code
 }
 
 message ListRequest {
