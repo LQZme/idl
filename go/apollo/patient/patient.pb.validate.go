@@ -92,6 +92,8 @@ func (m *Patient) validate(all bool) error {
 
 	// no validation rules for PatientId
 
+	// no validation rules for OutpatientNo
+
 	if len(errors) > 0 {
 		return PatientMultiError(errors)
 	}
