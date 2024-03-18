@@ -838,7 +838,106 @@
 				]
 			}
 		},
-		"/inquiry/algo/suggest": {
+		"/inquiry/diagnosis/algo/suggest": {
+			"get": {
+				"operationId": "ShoulderService_SuggestDiagnosis",
+				"parameters": [
+					{
+						"description": "问诊单id",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusShoulderDiagnosisVOResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据单号查询诊的算法推荐",
+				"tags": [
+					"ShoulderService"
+				]
+			}
+		},
+		"/inquiry/diagnosis/records": {
+			"get": {
+				"operationId": "ShoulderService_DiagnosisRecords",
+				"parameters": [
+					{
+						"description": "问诊单id",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusShoulderDiagnosisVOResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据单号查询检的算法推荐",
+				"tags": [
+					"ShoulderService"
+				]
+			}
+		},
+		"/inquiry/diagnosis/saveList": {
+			"post": {
+				"operationId": "ShoulderService_SaveDiagnosisList",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/perseusShoulderDiagnosisAddReqDTO"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusShoulderFlagResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量新增肩膀区域诊标签记录",
+				"tags": [
+					"ShoulderService"
+				]
+			}
+		},
+		"/inquiry/inspect/algo/suggest": {
 			"get": {
 				"operationId": "ShoulderService_SuggestInspect",
 				"parameters": [
@@ -866,39 +965,6 @@
 					}
 				},
 				"summary": "根据单号查询检的算法推荐",
-				"tags": [
-					"ShoulderService"
-				]
-			}
-		},
-		"/inquiry/inspect/delete": {
-			"get": {
-				"operationId": "ShoulderService_DeleteInspect",
-				"parameters": [
-					{
-						"description": "问诊单id",
-						"format": "int32",
-						"in": "query",
-						"name": "medicalRecordId",
-						"required": false,
-						"type": "integer"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/perseusShoulderFlagResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "检根据问诊单号删除所有记录",
 				"tags": [
 					"ShoulderService"
 				]
@@ -965,6 +1031,39 @@
 					}
 				},
 				"summary": "批量新增肩膀区域检标签记录",
+				"tags": [
+					"ShoulderService"
+				]
+			}
+		},
+		"/inquiry/treat/records": {
+			"get": {
+				"operationId": "ShoulderService_TreatRecords",
+				"parameters": [
+					{
+						"description": "问诊单id",
+						"format": "int32",
+						"in": "query",
+						"name": "medicalRecordId",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/perseusShoulderTreatVOResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据问诊单号获取疗的相关信息",
 				"tags": [
 					"ShoulderService"
 				]
@@ -2651,53 +2750,9 @@
 				]
 			}
 		},
-<<<<<<< HEAD
 		"/v1/external_treatment_execution_plan": {
 			"get": {
 				"operationId": "ExternalTreatmentExecutionPlanService_List",
-=======
-		"/v1/external_treatment_medical_advice/search": {
-			"get": {
-				"operationId": "ExternalTreatmentMedicalAdviceService_SearchPlan",
-				"parameters": [
-					{
-						"in": "query",
-						"name": "search_body",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "机构code",
-						"in": "query",
-						"name": "mechanism_code",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/external_treatment_medical_adviceSearchPlanResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "搜索外治方案",
-				"tags": [
-					"ExternalTreatmentMedicalAdviceService"
-				]
-			}
-		},
-		"/v1/external_treatment_medical_advice/{id}": {
-			"delete": {
-				"operationId": "ExternalTreatmentMedicalAdviceService_Delete",
->>>>>>> 6d654bca71c109af238c55dea4688320cd912a47
 				"parameters": [
 					{
 						"format": "int64",
@@ -2926,45 +2981,7 @@
 				]
 			}
 		},
-<<<<<<< HEAD
 		"/v1/external_treatment_execution_plan/record/{id}": {
-=======
-		"/v1/external_treatment_plan/batch": {
-			"put": {
-				"operationId": "ExternalTreatmentPlanService_BatchChangeStatus",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/external_treatment_planBatchChangePlanStatusRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "批量启用、停用",
-				"tags": [
-					"ExternalTreatmentPlanService"
-				]
-			}
-		},
-		"/v1/external_treatment_plan/{code}": {
->>>>>>> 6d654bca71c109af238c55dea4688320cd912a47
 			"put": {
 				"operationId": "ExternalTreatmentExecutionPlanService_Exec",
 				"parameters": [
@@ -3132,6 +3149,44 @@
 				]
 			}
 		},
+		"/v1/external_treatment_medical_advice/search": {
+			"get": {
+				"operationId": "ExternalTreatmentMedicalAdviceService_SearchPlan",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_medical_adviceSearchPlanResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "搜索外治方案",
+				"tags": [
+					"ExternalTreatmentMedicalAdviceService"
+				]
+			}
+		},
 		"/v1/external_treatment_medical_advice/{id}": {
 			"delete": {
 				"operationId": "ExternalTreatmentMedicalAdviceService_Delete",
@@ -3278,51 +3333,9 @@
 				"tags": [
 					"ExternalTreatmentPlanService"
 				]
-<<<<<<< HEAD
 			},
 			"put": {
 				"operationId": "ExternalTreatmentPlanService_Update",
-=======
-			}
-		},
-		"/v1/external_treatment_plan_allocation/batch": {
-			"put": {
-				"operationId": "ExternalTreatmentPlanAllocationService_BatchChangeStatus",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/external_treatment_planBatchChangeStatusRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "批量启用、停用",
-				"tags": [
-					"ExternalTreatmentPlanAllocationService"
-				]
-			}
-		},
-		"/v1/external_treatment_plan_allocation/upload": {
-			"post": {
-				"operationId": "ExternalTreatmentAllocationService_UploadImage",
->>>>>>> 6d654bca71c109af238c55dea4688320cd912a47
 				"parameters": [
 					{
 						"in": "body",
@@ -3348,6 +3361,40 @@
 					}
 				},
 				"summary": "更新",
+				"tags": [
+					"ExternalTreatmentPlanService"
+				]
+			}
+		},
+		"/v1/external_treatment_plan/batch": {
+			"put": {
+				"operationId": "ExternalTreatmentPlanService_BatchChangeStatus",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planBatchChangePlanStatusRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量启用、停用",
 				"tags": [
 					"ExternalTreatmentPlanService"
 				]
@@ -3543,6 +3590,40 @@
 				"summary": "创建外治方案配置",
 				"tags": [
 					"ExternalTreatmentAllocationService"
+				]
+			}
+		},
+		"/v1/external_treatment_plan_allocation/batch": {
+			"put": {
+				"operationId": "ExternalTreatmentPlanAllocationService_BatchChangeStatus",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planBatchChangeStatusRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量启用、停用",
+				"tags": [
+					"ExternalTreatmentPlanAllocationService"
 				]
 			}
 		},
@@ -4106,45 +4187,7 @@
 				"tags": [
 					"GlobalExternalTreatmentPlanService"
 				]
-<<<<<<< HEAD
 			},
-=======
-			}
-		},
-		"/v1/image_check/retry": {
-			"post": {
-				"operationId": "ImageCheckService_Retry",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/image_checkRetryRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/image_checkRetryResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"tags": [
-					"ImageCheckService"
-				]
-			}
-		},
-		"/v1/infrared/check": {
->>>>>>> 6d654bca71c109af238c55dea4688320cd912a47
 			"post": {
 				"operationId": "GlobalExternalTreatmentPlanService_Create",
 				"parameters": [
@@ -4592,6 +4635,38 @@
 				"summary": "获取全局配置列表",
 				"tags": [
 					"MechanismConfigService"
+				]
+			}
+		},
+		"/v1/image_check/retry": {
+			"post": {
+				"operationId": "ImageCheckService_Retry",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/image_checkRetryRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/image_checkRetryResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"ImageCheckService"
 				]
 			}
 		},
@@ -7950,7 +8025,7 @@
 		},
 		"/v1/menu/opt/list": {
 			"get": {
-				"operationId": "MechanismOptInfoService_menuOptList",
+				"operationId": "ShoulderService_menuOptList",
 				"parameters": [
 					{
 						"description": "机构编码",
@@ -7983,7 +8058,7 @@
 				},
 				"summary": "菜单下模块展示控制",
 				"tags": [
-					"MechanismOptInfoService"
+					"ShoulderService"
 				]
 			}
 		},
@@ -25073,6 +25148,14 @@
 					"title": "名称",
 					"type": "string"
 				},
+				"pinyin": {
+					"title": "拼音全拼",
+					"type": "string"
+				},
+				"pinyin_mf": {
+					"title": "拼音声目",
+					"type": "string"
+				},
 				"shorthand_code": {
 					"title": "速记码",
 					"type": "string"
@@ -25714,21 +25797,8 @@
 					"title": "姓名",
 					"type": "string"
 				},
-<<<<<<< HEAD
 				"occupation": {
 					"title": "职业",
-=======
-				"pinyin": {
-					"title": "拼音全拼",
-					"type": "string"
-				},
-				"pinyin_mf": {
-					"title": "拼音声目",
-					"type": "string"
-				},
-				"shorthand_code": {
-					"title": "速记码",
->>>>>>> 6d654bca71c109af238c55dea4688320cd912a47
 					"type": "string"
 				},
 				"outpatient_id": {
@@ -25904,6 +25974,75 @@
 			},
 			"type": "object"
 		},
+		"perseusCHNItem": {
+			"properties": {
+				"item": {
+					"type": "string"
+				},
+				"syndrome": {
+					"format": "int32",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"perseusDiseaseInfo": {
+			"properties": {
+				"symptom_code": {
+					"type": "string"
+				},
+				"symptom_name": {
+					"type": "string"
+				},
+				"treatment_plan": {
+					"items": {
+						"$ref": "#/definitions/perseusTreatmentPlan",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusExternalTreatment": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"desc": {
+					"type": "string"
+				},
+				"main_acupoint": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"remark": {
+					"type": "string"
+				},
+				"type": {
+					"format": "int32",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"perseusGranularPrescriptionInfo": {
+			"properties": {
+				"data": {
+					"items": {
+						"$ref": "#/definitions/perseusPrescriptionData",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"perseusItemData": {
 			"properties": {
 				"id": {
@@ -26056,6 +26195,24 @@
 				},
 				"updaterName": {
 					"title": "更新人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusPrescriptionData": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				},
+				"quantity": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"unit": {
 					"type": "string"
 				}
 			},
@@ -26378,6 +26535,58 @@
 			},
 			"type": "object"
 		},
+		"perseusShoulderDiagnosisAddReqDTO": {
+			"properties": {
+				"CHNList": {
+					"items": {
+						"$ref": "#/definitions/perseusCHNItem",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"checkType": {
+					"type": "string"
+				},
+				"medicalRecordId": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"westList": {
+					"items": {
+						"$ref": "#/definitions/perseusWestItem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"perseusShoulderDiagnosisVOResponse": {
+			"properties": {
+				"CHNList": {
+					"items": {
+						"$ref": "#/definitions/perseusCHNItem",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"checkType": {
+					"type": "string"
+				},
+				"medicalRecordId": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"westList": {
+					"items": {
+						"$ref": "#/definitions/perseusWestItem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"perseusShoulderFlagResponse": {
 			"properties": {
 				"flag": {
@@ -26399,10 +26608,6 @@
 						"type": "object"
 					},
 					"type": "array"
-				},
-				"source": {
-					"format": "int32",
-					"type": "integer"
 				},
 				"westList": {
 					"items": {
@@ -26437,6 +26642,26 @@
 			},
 			"type": "object"
 		},
+		"perseusShoulderTreatVOResponse": {
+			"properties": {
+				"disease_info": {
+					"items": {
+						"$ref": "#/definitions/perseusDiseaseInfo",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"external_treatment": {
+					"items": {
+						"$ref": "#/definitions/perseusExternalTreatment",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"title": "疗的返回体结构",
+			"type": "object"
+		},
 		"perseusSign": {
 			"properties": {
 				"item": {
@@ -26448,12 +26673,32 @@
 			},
 			"type": "object"
 		},
+		"perseusTreatmentPlan": {
+			"properties": {
+				"granular_prescription_info": {
+					"$ref": "#/definitions/perseusGranularPrescriptionInfo"
+				}
+			},
+			"type": "object"
+		},
 		"perseusWest": {
 			"properties": {
 				"item": {
 					"type": "string"
 				},
 				"result": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"perseusWestItem": {
+			"properties": {
+				"cycle": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"item": {
 					"type": "string"
 				}
 			},

@@ -10,6 +10,13 @@ import "google/protobuf/wrappers.proto";
 
 service ShoulderService{
 
+  // 菜单下模块展示控制
+  rpc menuOptList(menuOptListQuery) returns(menuOptListQueryResponse) {
+    option (google.api.http) = {
+      get: "/v1/menu/opt/list"
+    };
+  };
+
   // 疼痛6标签使用情况
   rpc painLabelList(painLabelListQuery) returns(painLabelListQueryResponse) {
     option (google.api.http) = {
@@ -36,7 +43,7 @@ service ShoulderService{
   //根据单号查询检的算法推荐
   rpc SuggestInspect(painLabelListQuery) returns (ShoulderInspectVOResponse){
     option (google.api.http) = {
-      get: "/inquiry/algo/suggest"
+      get: "/inquiry/inspect/algo/suggest"
     };
   };
 
@@ -58,7 +65,7 @@ service ShoulderService{
   //根据单号查询诊的算法推荐
   rpc SuggestDiagnosis(painLabelListQuery) returns (ShoulderDiagnosisVOResponse){
     option (google.api.http) = {
-      get: "/inquiry/algo/suggest"
+      get: "/inquiry/diagnosis/algo/suggest"
     };
   };
 
@@ -103,16 +110,6 @@ message ShoulderInspectAddReqDTORequest{
   repeated West westList = 3;
 }
 
-message Sign {
-  string item = 1;
-  string yType = 2;
-}
-
-message West {
-  string item = 1;
-  string result = 2;
-}
-
 message ShoulderDiagnosisVOResponse {
   int32 medicalRecordId = 1;
   string checkType = 2;
@@ -127,17 +124,6 @@ message ShoulderDiagnosisAddReqDTO {
   repeated WestItem westList = 4;
 }
 
-
-message CHNItem {
-  string item = 1;
-  int32 syndrome = 2;
-}
-
-message WestItem {
-  string item = 1;
-  int32 cycle = 2;
-}
-
 message ShoulderFlagResponse {
   // 创建成功与否
   bool flag = 1;
@@ -145,6 +131,12 @@ message ShoulderFlagResponse {
 
 
 //疗的返回体结构
+message ShoulderTreatVOResponse {
+  repeated DiseaseInfo disease_info = 1;
+  repeated ExternalTreatment external_treatment = 2;
+}
+
+
 message DiseaseInfo {
   string symptom_code = 1;
   string symptom_name = 2;
@@ -176,7 +168,44 @@ message ExternalTreatment {
   string remark = 6;
 }
 
-message ShoulderTreatVOResponse {
-  repeated DiseaseInfo disease_info = 1;
-  repeated ExternalTreatment external_treatment = 2;
+
+message Sign {
+  string item = 1;
+  string yType = 2;
+}
+
+message West {
+  string item = 1;
+  string result = 2;
+}
+
+
+message CHNItem {
+  string item = 1;
+  int32 syndrome = 2;
+}
+
+message WestItem {
+  string item = 1;
+  int32 cycle = 2;
+}
+
+message menuOptListQuery{
+
+  string mechanismCode = 3; //机构编码
+
+  string mechanismMenuCode = 4; //机构二级菜单编码
+
+}
+
+message menuOptListQueryResponse{
+
+  repeated menuOptListQueryResponseResult items = 1 ; // 分页数据
+}
+
+message menuOptListQueryResponseResult{
+
+  string buttonCode = 1; //操作项编码
+
+  string buttonName = 2; //操作项名称
 }

@@ -46,12 +46,7 @@ service MechanismOptInfoService{
     };
   };
 
-  // 菜单下模块展示控制
-  rpc menuOptList(menuOptListQuery) returns(menuOptListQueryResponse) {
-    option (google.api.http) = {
-      get: "/v1/menu/opt/list"
-    };
-  };
+
 }
 
 message MechanismOptInfoInit{
@@ -179,25 +174,4 @@ message mechanismMenuOptModifyList{
   string userId = 3; //操作人
 
   string userName = 4; //操作人名称
-}
-
-
-message menuOptListQuery{
-
-  string mechanismCode = 3; //机构编码
-
-  string mechanismMenuCode = 4; //机构二级菜单编码
-
-}
-
-message menuOptListQueryResponse{
-
-  repeated menuOptListQueryResponseResult items = 1 ; // 分页数据
-}
-
-message menuOptListQueryResponseResult{
-
-  string buttonCode = 1; //操作项编码
-
-  string buttonName = 2; //操作项名称
 }
