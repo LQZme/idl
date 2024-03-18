@@ -22,6 +22,8 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ShoulderServiceClient interface {
+	// 菜单下模块展示控制
+	MenuOptList(ctx context.Context, in *MenuOptListQuery, opts ...grpc.CallOption) (*MenuOptListQueryResponse, error)
 	// 疼痛6标签使用情况
 	PainLabelList(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*PainLabelListQueryResponse, error)
 	// 根据单号查询检列表数据
@@ -46,6 +48,15 @@ type shoulderServiceClient struct {
 
 func NewShoulderServiceClient(cc grpc.ClientConnInterface) ShoulderServiceClient {
 	return &shoulderServiceClient{cc}
+}
+
+func (c *shoulderServiceClient) MenuOptList(ctx context.Context, in *MenuOptListQuery, opts ...grpc.CallOption) (*MenuOptListQueryResponse, error) {
+	out := new(MenuOptListQueryResponse)
+	err := c.cc.Invoke(ctx, "/perseus.ShoulderService/menuOptList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
 }
 
 func (c *shoulderServiceClient) PainLabelList(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*PainLabelListQueryResponse, error) {
@@ -124,6 +135,8 @@ func (c *shoulderServiceClient) TreatRecords(ctx context.Context, in *PainLabelL
 // All implementations must embed UnimplementedShoulderServiceServer
 // for forward compatibility
 type ShoulderServiceServer interface {
+	// 菜单下模块展示控制
+	MenuOptList(context.Context, *MenuOptListQuery) (*MenuOptListQueryResponse, error)
 	// 疼痛6标签使用情况
 	PainLabelList(context.Context, *PainLabelListQuery) (*PainLabelListQueryResponse, error)
 	// 根据单号查询检列表数据
@@ -147,6 +160,9 @@ type ShoulderServiceServer interface {
 type UnimplementedShoulderServiceServer struct {
 }
 
+func (UnimplementedShoulderServiceServer) MenuOptList(context.Context, *MenuOptListQuery) (*MenuOptListQueryResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method MenuOptList not implemented")
+}
 func (UnimplementedShoulderServiceServer) PainLabelList(context.Context, *PainLabelListQuery) (*PainLabelListQueryResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method PainLabelList not implemented")
 }
@@ -182,6 +198,24 @@ type UnsafeShoulderServiceServer interface {
 
 func RegisterShoulderServiceServer(s grpc.ServiceRegistrar, srv ShoulderServiceServer) {
 	s.RegisterService(&ShoulderService_ServiceDesc, srv)
+}
+
+func _ShoulderService_MenuOptList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(MenuOptListQuery)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ShoulderServiceServer).MenuOptList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/perseus.ShoulderService/menuOptList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ShoulderServiceServer).MenuOptList(ctx, req.(*MenuOptListQuery))
+	}
+	return interceptor(ctx, in, info, handler)
 }
 
 func _ShoulderService_PainLabelList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
@@ -335,6 +369,10 @@ var ShoulderService_ServiceDesc = grpc.ServiceDesc{
 	ServiceName: "perseus.ShoulderService",
 	HandlerType: (*ShoulderServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
+		{
+			MethodName: "menuOptList",
+			Handler:    _ShoulderService_MenuOptList_Handler,
+		},
 		{
 			MethodName: "painLabelList",
 			Handler:    _ShoulderService_PainLabelList_Handler,

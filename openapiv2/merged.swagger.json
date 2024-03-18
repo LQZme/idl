@@ -7926,7 +7926,7 @@
 		},
 		"/v1/menu/opt/list": {
 			"get": {
-				"operationId": "MechanismOptInfoService_menuOptList",
+				"operationId": "ShoulderService_menuOptList",
 				"parameters": [
 					{
 						"description": "机构编码",
@@ -7959,7 +7959,7 @@
 				},
 				"summary": "菜单下模块展示控制",
 				"tags": [
-					"MechanismOptInfoService"
+					"ShoulderService"
 				]
 			}
 		},

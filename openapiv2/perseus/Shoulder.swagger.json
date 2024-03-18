@@ -247,6 +247,45 @@
         ]
       }
     },
+    "/v1/menu/opt/list": {
+      "get": {
+        "summary": "菜单下模块展示控制",
+        "operationId": "ShoulderService_menuOptList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/perseusmenuOptListQueryResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanismCode",
+            "description": "机构编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mechanismMenuCode",
+            "description": "机构二级菜单编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "ShoulderService"
+        ]
+      }
+    },
     "/v1/pain/label/list": {
       "get": {
         "summary": "疼痛6标签使用情况",
@@ -535,6 +574,32 @@
         "cycle": {
           "type": "integer",
           "format": "int32"
+        }
+      }
+    },
+    "perseusmenuOptListQueryResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/perseusmenuOptListQueryResponseResult"
+          },
+          "title": "分页数据"
+        }
+      }
+    },
+    "perseusmenuOptListQueryResponseResult": {
+      "type": "object",
+      "properties": {
+        "buttonCode": {
+          "type": "string",
+          "title": "操作项编码"
+        },
+        "buttonName": {
+          "type": "string",
+          "title": "操作项名称"
         }
       }
     },

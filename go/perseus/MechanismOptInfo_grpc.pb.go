@@ -33,8 +33,6 @@ type MechanismOptInfoServiceClient interface {
 	MechanismMenuOptPage(ctx context.Context, in *MechanismMenuOptInfoPageQuery, opts ...grpc.CallOption) (*MechanismMenuOptInfoPageResponse, error)
 	// 模块配置-编辑
 	MechanismMenuOptModify(ctx context.Context, in *MechanismMenuOptModifyBody, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 菜单下模块展示控制
-	MenuOptList(ctx context.Context, in *MenuOptListQuery, opts ...grpc.CallOption) (*MenuOptListQueryResponse, error)
 }
 
 type mechanismOptInfoServiceClient struct {
@@ -90,15 +88,6 @@ func (c *mechanismOptInfoServiceClient) MechanismMenuOptModify(ctx context.Conte
 	return out, nil
 }
 
-func (c *mechanismOptInfoServiceClient) MenuOptList(ctx context.Context, in *MenuOptListQuery, opts ...grpc.CallOption) (*MenuOptListQueryResponse, error) {
-	out := new(MenuOptListQueryResponse)
-	err := c.cc.Invoke(ctx, "/perseus.MechanismOptInfoService/menuOptList", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
 // MechanismOptInfoServiceServer is the server API for MechanismOptInfoService service.
 // All implementations must embed UnimplementedMechanismOptInfoServiceServer
 // for forward compatibility
@@ -113,8 +102,6 @@ type MechanismOptInfoServiceServer interface {
 	MechanismMenuOptPage(context.Context, *MechanismMenuOptInfoPageQuery) (*MechanismMenuOptInfoPageResponse, error)
 	// 模块配置-编辑
 	MechanismMenuOptModify(context.Context, *MechanismMenuOptModifyBody) (*emptypb.Empty, error)
-	// 菜单下模块展示控制
-	MenuOptList(context.Context, *MenuOptListQuery) (*MenuOptListQueryResponse, error)
 	mustEmbedUnimplementedMechanismOptInfoServiceServer()
 }
 
@@ -136,9 +123,6 @@ func (UnimplementedMechanismOptInfoServiceServer) MechanismMenuOptPage(context.C
 }
 func (UnimplementedMechanismOptInfoServiceServer) MechanismMenuOptModify(context.Context, *MechanismMenuOptModifyBody) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MechanismMenuOptModify not implemented")
-}
-func (UnimplementedMechanismOptInfoServiceServer) MenuOptList(context.Context, *MenuOptListQuery) (*MenuOptListQueryResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method MenuOptList not implemented")
 }
 func (UnimplementedMechanismOptInfoServiceServer) mustEmbedUnimplementedMechanismOptInfoServiceServer() {
 }
@@ -244,24 +228,6 @@ func _MechanismOptInfoService_MechanismMenuOptModify_Handler(srv interface{}, ct
 	return interceptor(ctx, in, info, handler)
 }
 
-func _MechanismOptInfoService_MenuOptList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(MenuOptListQuery)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(MechanismOptInfoServiceServer).MenuOptList(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/perseus.MechanismOptInfoService/menuOptList",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MechanismOptInfoServiceServer).MenuOptList(ctx, req.(*MenuOptListQuery))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
 // MechanismOptInfoService_ServiceDesc is the grpc.ServiceDesc for MechanismOptInfoService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -288,10 +254,6 @@ var MechanismOptInfoService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "mechanismMenuOptModify",
 			Handler:    _MechanismOptInfoService_MechanismMenuOptModify_Handler,
-		},
-		{
-			MethodName: "menuOptList",
-			Handler:    _MechanismOptInfoService_MenuOptList_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
