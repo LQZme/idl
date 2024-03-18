@@ -26,8 +26,6 @@ type PatientServiceClient interface {
 	CreateUpdate(ctx context.Context, in *Patient, opts ...grpc.CallOption) (*Patient, error)
 	// 患者列表
 	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
-	// 快速就诊患者列表
-	FastPatientList(ctx context.Context, in *FastPatientLisRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 获取患者详情
 	Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*Patient, error)
 }
@@ -58,15 +56,6 @@ func (c *patientServiceClient) List(ctx context.Context, in *ListRequest, opts .
 	return out, nil
 }
 
-func (c *patientServiceClient) FastPatientList(ctx context.Context, in *FastPatientLisRequest, opts ...grpc.CallOption) (*ListResponse, error) {
-	out := new(ListResponse)
-	err := c.cc.Invoke(ctx, "/apollo.patient.PatientService/FastPatientList", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
 func (c *patientServiceClient) Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*Patient, error) {
 	out := new(Patient)
 	err := c.cc.Invoke(ctx, "/apollo.patient.PatientService/Get", in, out, opts...)
@@ -84,8 +73,6 @@ type PatientServiceServer interface {
 	CreateUpdate(context.Context, *Patient) (*Patient, error)
 	// 患者列表
 	List(context.Context, *ListRequest) (*ListResponse, error)
-	// 快速就诊患者列表
-	FastPatientList(context.Context, *FastPatientLisRequest) (*ListResponse, error)
 	// 获取患者详情
 	Get(context.Context, *GetRequest) (*Patient, error)
 	mustEmbedUnimplementedPatientServiceServer()
@@ -100,9 +87,6 @@ func (UnimplementedPatientServiceServer) CreateUpdate(context.Context, *Patient)
 }
 func (UnimplementedPatientServiceServer) List(context.Context, *ListRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
-}
-func (UnimplementedPatientServiceServer) FastPatientList(context.Context, *FastPatientLisRequest) (*ListResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method FastPatientList not implemented")
 }
 func (UnimplementedPatientServiceServer) Get(context.Context, *GetRequest) (*Patient, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
@@ -156,24 +140,6 @@ func _PatientService_List_Handler(srv interface{}, ctx context.Context, dec func
 	return interceptor(ctx, in, info, handler)
 }
 
-func _PatientService_FastPatientList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(FastPatientLisRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(PatientServiceServer).FastPatientList(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.patient.PatientService/FastPatientList",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PatientServiceServer).FastPatientList(ctx, req.(*FastPatientLisRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
 func _PatientService_Get_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(GetRequest)
 	if err := dec(in); err != nil {
@@ -206,10 +172,6 @@ var PatientService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "List",
 			Handler:    _PatientService_List_Handler,
-		},
-		{
-			MethodName: "FastPatientList",
-			Handler:    _PatientService_FastPatientList_Handler,
 		},
 		{
 			MethodName: "Get",

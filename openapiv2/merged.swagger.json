@@ -8503,59 +8503,6 @@
 				]
 			}
 		},
-		"/v1/patient/fast_patient": {
-			"get": {
-				"operationId": "PatientService_FastPatientList",
-				"parameters": [
-					{
-						"description": "开始时间",
-						"in": "query",
-						"name": "start_time",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "结束时间",
-						"in": "query",
-						"name": "end_time",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "搜索条件，姓名/手机号",
-						"in": "query",
-						"name": "filter",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "机构code",
-						"in": "query",
-						"name": "mechanism_code",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/patientListResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "快速就诊患者列表",
-				"tags": [
-					"PatientService"
-				]
-			}
-		},
 		"/v1/patient/image/info": {
 			"post": {
 				"operationId": "PatientImageService_CreateTPatientImage",
@@ -12103,6 +12050,10 @@
 		},
 		"examination_medical_adviceExaminationMedicalAdvice": {
 			"properties": {
+				"chinese_medicine_diagnosis": {
+					"title": "中医诊断",
+					"type": "string"
+				},
 				"create_time": {
 					"title": "创建时间",
 					"type": "string"
@@ -12164,6 +12115,10 @@
 				},
 				"update_time": {
 					"title": "更新时间",
+					"type": "string"
+				},
+				"western_medicine_main_diagnosis": {
+					"title": "西医主要诊断",
 					"type": "string"
 				}
 			},

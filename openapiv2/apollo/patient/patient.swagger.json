@@ -47,59 +47,6 @@
           "PatientService"
         ]
       }
-    },
-    "/v1/patient/fast_patient": {
-      "get": {
-        "summary": "快速就诊患者列表",
-        "operationId": "PatientService_FastPatientList",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/patientListResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "start_time",
-            "description": "开始时间",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "end_time",
-            "description": "结束时间",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "filter",
-            "description": "搜索条件，姓名/手机号",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "mechanism_code",
-            "description": "机构code",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          }
-        ],
-        "tags": [
-          "PatientService"
-        ]
-      }
     }
   },
   "definitions": {

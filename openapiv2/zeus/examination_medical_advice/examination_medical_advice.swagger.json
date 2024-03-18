@@ -153,6 +153,14 @@
         "examination_no": {
           "type": "string",
           "title": "检查单号"
+        },
+        "western_medicine_main_diagnosis": {
+          "type": "string",
+          "title": "西医主要诊断"
+        },
+        "chinese_medicine_diagnosis": {
+          "type": "string",
+          "title": "中医诊断"
         }
       },
       "title": "检查项目医嘱表"
