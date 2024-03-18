@@ -233,6 +233,46 @@ public final class MedicinalMaterialOuterClass {
      */
     com.google.protobuf.ByteString
         getUpdateTimeBytes();
+
+    /**
+     * <pre>
+     *拼音声目
+     * </pre>
+     *
+     * <code>string pinyin_mf = 13;</code>
+     * @return The pinyinMf.
+     */
+    java.lang.String getPinyinMf();
+    /**
+     * <pre>
+     *拼音声目
+     * </pre>
+     *
+     * <code>string pinyin_mf = 13;</code>
+     * @return The bytes for pinyinMf.
+     */
+    com.google.protobuf.ByteString
+        getPinyinMfBytes();
+
+    /**
+     * <pre>
+     *拼音全拼
+     * </pre>
+     *
+     * <code>string pinyin = 14;</code>
+     * @return The pinyin.
+     */
+    java.lang.String getPinyin();
+    /**
+     * <pre>
+     *拼音全拼
+     * </pre>
+     *
+     * <code>string pinyin = 14;</code>
+     * @return The bytes for pinyin.
+     */
+    com.google.protobuf.ByteString
+        getPinyinBytes();
   }
   /**
    * <pre>
@@ -261,6 +301,8 @@ public final class MedicinalMaterialOuterClass {
       unit_ = "";
       createTime_ = "";
       updateTime_ = "";
+      pinyinMf_ = "";
+      pinyin_ = "";
     }
 
     @java.lang.Override
@@ -779,6 +821,100 @@ public final class MedicinalMaterialOuterClass {
       }
     }
 
+    public static final int PINYIN_MF_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object pinyinMf_ = "";
+    /**
+     * <pre>
+     *拼音声目
+     * </pre>
+     *
+     * <code>string pinyin_mf = 13;</code>
+     * @return The pinyinMf.
+     */
+    @java.lang.Override
+    public java.lang.String getPinyinMf() {
+      java.lang.Object ref = pinyinMf_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        pinyinMf_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *拼音声目
+     * </pre>
+     *
+     * <code>string pinyin_mf = 13;</code>
+     * @return The bytes for pinyinMf.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPinyinMfBytes() {
+      java.lang.Object ref = pinyinMf_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        pinyinMf_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PINYIN_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object pinyin_ = "";
+    /**
+     * <pre>
+     *拼音全拼
+     * </pre>
+     *
+     * <code>string pinyin = 14;</code>
+     * @return The pinyin.
+     */
+    @java.lang.Override
+    public java.lang.String getPinyin() {
+      java.lang.Object ref = pinyin_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        pinyin_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *拼音全拼
+     * </pre>
+     *
+     * <code>string pinyin = 14;</code>
+     * @return The bytes for pinyin.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPinyinBytes() {
+      java.lang.Object ref = pinyin_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        pinyin_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -829,6 +965,12 @@ public final class MedicinalMaterialOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 12, updateTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pinyinMf_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, pinyinMf_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pinyin_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, pinyin_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -876,6 +1018,12 @@ public final class MedicinalMaterialOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, updateTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pinyinMf_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, pinyinMf_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pinyin_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, pinyin_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -915,6 +1063,10 @@ public final class MedicinalMaterialOuterClass {
           .equals(other.getCreateTime())) return false;
       if (!getUpdateTime()
           .equals(other.getUpdateTime())) return false;
+      if (!getPinyinMf()
+          .equals(other.getPinyinMf())) return false;
+      if (!getPinyin()
+          .equals(other.getPinyin())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -952,6 +1104,10 @@ public final class MedicinalMaterialOuterClass {
       hash = (53 * hash) + getCreateTime().hashCode();
       hash = (37 * hash) + UPDATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getUpdateTime().hashCode();
+      hash = (37 * hash) + PINYIN_MF_FIELD_NUMBER;
+      hash = (53 * hash) + getPinyinMf().hashCode();
+      hash = (37 * hash) + PINYIN_FIELD_NUMBER;
+      hash = (53 * hash) + getPinyin().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1099,6 +1255,8 @@ public final class MedicinalMaterialOuterClass {
         unit_ = "";
         createTime_ = "";
         updateTime_ = "";
+        pinyinMf_ = "";
+        pinyin_ = "";
         return this;
       }
 
@@ -1167,6 +1325,12 @@ public final class MedicinalMaterialOuterClass {
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
           result.updateTime_ = updateTime_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.pinyinMf_ = pinyinMf_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.pinyin_ = pinyin_;
         }
       }
 
@@ -1270,6 +1434,16 @@ public final class MedicinalMaterialOuterClass {
           bitField0_ |= 0x00000800;
           onChanged();
         }
+        if (!other.getPinyinMf().isEmpty()) {
+          pinyinMf_ = other.pinyinMf_;
+          bitField0_ |= 0x00001000;
+          onChanged();
+        }
+        if (!other.getPinyin().isEmpty()) {
+          pinyin_ = other.pinyin_;
+          bitField0_ |= 0x00002000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1356,6 +1530,16 @@ public final class MedicinalMaterialOuterClass {
                 bitField0_ |= 0x00000800;
                 break;
               } // case 98
+              case 106: {
+                pinyinMf_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 106
+              case 114: {
+                pinyin_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2365,6 +2549,190 @@ public final class MedicinalMaterialOuterClass {
         checkByteStringIsUtf8(value);
         updateTime_ = value;
         bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object pinyinMf_ = "";
+      /**
+       * <pre>
+       *拼音声目
+       * </pre>
+       *
+       * <code>string pinyin_mf = 13;</code>
+       * @return The pinyinMf.
+       */
+      public java.lang.String getPinyinMf() {
+        java.lang.Object ref = pinyinMf_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          pinyinMf_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *拼音声目
+       * </pre>
+       *
+       * <code>string pinyin_mf = 13;</code>
+       * @return The bytes for pinyinMf.
+       */
+      public com.google.protobuf.ByteString
+          getPinyinMfBytes() {
+        java.lang.Object ref = pinyinMf_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          pinyinMf_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *拼音声目
+       * </pre>
+       *
+       * <code>string pinyin_mf = 13;</code>
+       * @param value The pinyinMf to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPinyinMf(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        pinyinMf_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *拼音声目
+       * </pre>
+       *
+       * <code>string pinyin_mf = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPinyinMf() {
+        pinyinMf_ = getDefaultInstance().getPinyinMf();
+        bitField0_ = (bitField0_ & ~0x00001000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *拼音声目
+       * </pre>
+       *
+       * <code>string pinyin_mf = 13;</code>
+       * @param value The bytes for pinyinMf to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPinyinMfBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        pinyinMf_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object pinyin_ = "";
+      /**
+       * <pre>
+       *拼音全拼
+       * </pre>
+       *
+       * <code>string pinyin = 14;</code>
+       * @return The pinyin.
+       */
+      public java.lang.String getPinyin() {
+        java.lang.Object ref = pinyin_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          pinyin_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *拼音全拼
+       * </pre>
+       *
+       * <code>string pinyin = 14;</code>
+       * @return The bytes for pinyin.
+       */
+      public com.google.protobuf.ByteString
+          getPinyinBytes() {
+        java.lang.Object ref = pinyin_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          pinyin_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *拼音全拼
+       * </pre>
+       *
+       * <code>string pinyin = 14;</code>
+       * @param value The pinyin to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPinyin(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        pinyin_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *拼音全拼
+       * </pre>
+       *
+       * <code>string pinyin = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPinyin() {
+        pinyin_ = getDefaultInstance().getPinyin();
+        bitField0_ = (bitField0_ & ~0x00002000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *拼音全拼
+       * </pre>
+       *
+       * <code>string pinyin = 14;</code>
+       * @param value The bytes for pinyin to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPinyinBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        pinyin_ = value;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -3691,6 +4059,558 @@ public final class MedicinalMaterialOuterClass {
 
   }
 
+  public interface SearchRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.medicinal_material.SearchRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string search_body = 1;</code>
+     * @return The searchBody.
+     */
+    java.lang.String getSearchBody();
+    /**
+     * <code>string search_body = 1;</code>
+     * @return The bytes for searchBody.
+     */
+    com.google.protobuf.ByteString
+        getSearchBodyBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.medicinal_material.SearchRequest}
+   */
+  public static final class SearchRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.medicinal_material.SearchRequest)
+      SearchRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use SearchRequest.newBuilder() to construct.
+    private SearchRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private SearchRequest() {
+      searchBody_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new SearchRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.medicinal_material.MedicinalMaterialOuterClass.internal_static_apollo_medicinal_material_SearchRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.medicinal_material.MedicinalMaterialOuterClass.internal_static_apollo_medicinal_material_SearchRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest.class, apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest.Builder.class);
+    }
+
+    public static final int SEARCH_BODY_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object searchBody_ = "";
+    /**
+     * <code>string search_body = 1;</code>
+     * @return The searchBody.
+     */
+    @java.lang.Override
+    public java.lang.String getSearchBody() {
+      java.lang.Object ref = searchBody_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        searchBody_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string search_body = 1;</code>
+     * @return The bytes for searchBody.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSearchBodyBytes() {
+      java.lang.Object ref = searchBody_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        searchBody_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(searchBody_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, searchBody_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(searchBody_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, searchBody_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest)) {
+        return super.equals(obj);
+      }
+      apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest other = (apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest) obj;
+
+      if (!getSearchBody()
+          .equals(other.getSearchBody())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + SEARCH_BODY_FIELD_NUMBER;
+      hash = (53 * hash) + getSearchBody().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.medicinal_material.SearchRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.medicinal_material.SearchRequest)
+        apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.medicinal_material.MedicinalMaterialOuterClass.internal_static_apollo_medicinal_material_SearchRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.medicinal_material.MedicinalMaterialOuterClass.internal_static_apollo_medicinal_material_SearchRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest.class, apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest.Builder.class);
+      }
+
+      // Construct using apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        searchBody_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.medicinal_material.MedicinalMaterialOuterClass.internal_static_apollo_medicinal_material_SearchRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest getDefaultInstanceForType() {
+        return apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest build() {
+        apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest buildPartial() {
+        apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest result = new apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.searchBody_ = searchBody_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest) {
+          return mergeFrom((apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest other) {
+        if (other == apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest.getDefaultInstance()) return this;
+        if (!other.getSearchBody().isEmpty()) {
+          searchBody_ = other.searchBody_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                searchBody_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object searchBody_ = "";
+      /**
+       * <code>string search_body = 1;</code>
+       * @return The searchBody.
+       */
+      public java.lang.String getSearchBody() {
+        java.lang.Object ref = searchBody_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          searchBody_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string search_body = 1;</code>
+       * @return The bytes for searchBody.
+       */
+      public com.google.protobuf.ByteString
+          getSearchBodyBytes() {
+        java.lang.Object ref = searchBody_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          searchBody_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string search_body = 1;</code>
+       * @param value The searchBody to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSearchBody(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        searchBody_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string search_body = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSearchBody() {
+        searchBody_ = getDefaultInstance().getSearchBody();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string search_body = 1;</code>
+       * @param value The bytes for searchBody to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSearchBodyBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        searchBody_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.medicinal_material.SearchRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.medicinal_material.SearchRequest)
+    private static final apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest();
+    }
+
+    public static apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<SearchRequest>
+        PARSER = new com.google.protobuf.AbstractParser<SearchRequest>() {
+      @java.lang.Override
+      public SearchRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<SearchRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<SearchRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.medicinal_material.MedicinalMaterialOuterClass.SearchRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_medicinal_material_MedicinalMaterial_descriptor;
   private static final 
@@ -3706,6 +4626,11 @@ public final class MedicinalMaterialOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_medicinal_material_DeleteRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_medicinal_material_SearchRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_medicinal_material_SearchRequest_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -3718,32 +4643,37 @@ public final class MedicinalMaterialOuterClass {
       "\n2apollo/medicinal_material/medicinal_ma" +
       "terial.proto\022\031apollo.medicinal_material\032" +
       "\033google/protobuf/empty.proto\032\034google/api" +
-      "/annotations.proto\"\364\001\n\021MedicinalMaterial" +
+      "/annotations.proto\"\227\002\n\021MedicinalMaterial" +
       "\022\n\n\002id\030\001 \001(\003\022\035\n\025medicinal_material_id\030\t " +
       "\001(\t\022\014\n\004code\030\002 \001(\t\022\026\n\016shorthand_code\030\003 \001(" +
       "\t\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001(\003\022\r\n\005alias\030\006" +
       " \001(\t\022\025\n\rspecification\030\007 \001(\t\022\024\n\014manufactu" +
       "rer\030\010 \001(\t\022\014\n\004unit\030\n \001(\t\022\023\n\013create_time\030\013" +
-      " \001(\t\022\023\n\013update_time\030\014 \001(\t\"K\n\014ListRespons" +
-      "e\022;\n\005items\030\001 \003(\0132,.apollo.medicinal_mate" +
-      "rial.MedicinalMaterial\"\033\n\rDeleteRequest\022" +
-      "\n\n\002id\030\001 \001(\0032\210\004\n\030MedicinalMaterialService" +
-      "\022g\n\004List\022\026.google.protobuf.Empty\032\'.apoll" +
-      "o.medicinal_material.ListResponse\"\036\202\323\344\223\002" +
-      "\030\022\026/v1/medicinal_material\022\207\001\n\006Create\022,.a" +
-      "pollo.medicinal_material.MedicinalMateri" +
-      "al\032,.apollo.medicinal_material.Medicinal" +
-      "Material\"!\202\323\344\223\002\033\"\026/v1/medicinal_material" +
-      ":\001*\022\207\001\n\006Update\022,.apollo.medicinal_materi" +
-      "al.MedicinalMaterial\032,.apollo.medicinal_" +
-      "material.MedicinalMaterial\"!\202\323\344\223\002\033\032\026/v1/" +
-      "medicinal_material:\001*\022o\n\006Delete\022(.apollo" +
-      ".medicinal_material.DeleteRequest\032\026.goog" +
-      "le.protobuf.Empty\"#\202\323\344\223\002\035*\033/v1/medicinal" +
-      "_material/{id}Bu\n\031apollo.medicinal_mater" +
-      "ialB\033MedicinalMaterialOuterClassZ;gitlab" +
-      ".yzygs.com/physician/idl/go/apollo/medic" +
-      "inal_materialb\006proto3"
+      " \001(\t\022\023\n\013update_time\030\014 \001(\t\022\021\n\tpinyin_mf\030\r" +
+      " \001(\t\022\016\n\006pinyin\030\016 \001(\t\"K\n\014ListResponse\022;\n\005" +
+      "items\030\001 \003(\0132,.apollo.medicinal_material." +
+      "MedicinalMaterial\"\033\n\rDeleteRequest\022\n\n\002id" +
+      "\030\001 \001(\003\"$\n\rSearchRequest\022\023\n\013search_body\030\001" +
+      " \001(\t2\215\005\n\030MedicinalMaterialService\022g\n\004Lis" +
+      "t\022\026.google.protobuf.Empty\032\'.apollo.medic" +
+      "inal_material.ListResponse\"\036\202\323\344\223\002\030\022\026/v1/" +
+      "medicinal_material\022\207\001\n\006Create\022,.apollo.m" +
+      "edicinal_material.MedicinalMaterial\032,.ap" +
+      "ollo.medicinal_material.MedicinalMateria" +
+      "l\"!\202\323\344\223\002\033\"\026/v1/medicinal_material:\001*\022\207\001\n" +
+      "\006Update\022,.apollo.medicinal_material.Medi" +
+      "cinalMaterial\032,.apollo.medicinal_materia" +
+      "l.MedicinalMaterial\"!\202\323\344\223\002\033\032\026/v1/medicin" +
+      "al_material:\001*\022o\n\006Delete\022(.apollo.medici" +
+      "nal_material.DeleteRequest\032\026.google.prot" +
+      "obuf.Empty\"#\202\323\344\223\002\035*\033/v1/medicinal_materi" +
+      "al/{id}\022\202\001\n\006Search\022(.apollo.medicinal_ma" +
+      "terial.SearchRequest\032\'.apollo.medicinal_" +
+      "material.ListResponse\"%\202\323\344\223\002\037\022\035/v1/medic" +
+      "inal_material/searchBu\n\031apollo.medicinal" +
+      "_materialB\033MedicinalMaterialOuterClassZ;" +
+      "gitlab.yzygs.com/physician/idl/go/apollo" +
+      "/medicinal_materialb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3756,7 +4686,7 @@ public final class MedicinalMaterialOuterClass {
     internal_static_apollo_medicinal_material_MedicinalMaterial_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_medicinal_material_MedicinalMaterial_descriptor,
-        new java.lang.String[] { "Id", "MedicinalMaterialId", "Code", "ShorthandCode", "Name", "Type", "Alias", "Specification", "Manufacturer", "Unit", "CreateTime", "UpdateTime", });
+        new java.lang.String[] { "Id", "MedicinalMaterialId", "Code", "ShorthandCode", "Name", "Type", "Alias", "Specification", "Manufacturer", "Unit", "CreateTime", "UpdateTime", "PinyinMf", "Pinyin", });
     internal_static_apollo_medicinal_material_ListResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_medicinal_material_ListResponse_fieldAccessorTable = new
@@ -3769,6 +4699,12 @@ public final class MedicinalMaterialOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_medicinal_material_DeleteRequest_descriptor,
         new java.lang.String[] { "Id", });
+    internal_static_apollo_medicinal_material_SearchRequest_descriptor =
+      getDescriptor().getMessageTypes().get(3);
+    internal_static_apollo_medicinal_material_SearchRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_medicinal_material_SearchRequest_descriptor,
+        new java.lang.String[] { "SearchBody", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

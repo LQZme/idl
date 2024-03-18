@@ -35,6 +35,13 @@ service MedicinalMaterialService {
       delete: "/v1/medicinal_material/{id}"
     };
   };
+
+  // 搜索列表
+  rpc Search(SearchRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/medicinal_material/search"
+    };
+  };
 }
 
 // 药材字典表
@@ -51,6 +58,8 @@ message MedicinalMaterial {
   string unit = 10; // 单位
   string create_time = 11; // 创建时间
   string update_time = 12; // 更新时间
+  string pinyin_mf = 13; //拼音声目
+  string pinyin = 14; //拼音全拼
 }
 
 message ListResponse {
@@ -59,4 +68,8 @@ message ListResponse {
 
 message DeleteRequest {
   int64 id = 1;
+}
+
+message SearchRequest {
+  string search_body = 1;
 }
