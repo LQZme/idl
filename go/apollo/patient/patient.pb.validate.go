@@ -169,23 +169,22 @@ var _ interface {
 	ErrorName() string
 } = PatientValidationError{}
 
-// Validate checks the field values on FastMedicalRecordPatientListRequest with
-// the rules defined in the proto definition for this message. If any rules
-// are violated, the first error encountered is returned, or nil if there are
-// no violations.
-func (m *FastMedicalRecordPatientListRequest) Validate() error {
+// Validate checks the field values on FastPatientLisRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *FastPatientLisRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on FastMedicalRecordPatientListRequest
-// with the rules defined in the proto definition for this message. If any
-// rules are violated, the result is a list of violation errors wrapped in
-// FastMedicalRecordPatientListRequestMultiError, or nil if none found.
-func (m *FastMedicalRecordPatientListRequest) ValidateAll() error {
+// ValidateAll checks the field values on FastPatientLisRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// FastPatientLisRequestMultiError, or nil if none found.
+func (m *FastPatientLisRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *FastMedicalRecordPatientListRequest) validate(all bool) error {
+func (m *FastPatientLisRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -198,21 +197,22 @@ func (m *FastMedicalRecordPatientListRequest) validate(all bool) error {
 
 	// no validation rules for Name
 
+	// no validation rules for MechanismCode
+
 	if len(errors) > 0 {
-		return FastMedicalRecordPatientListRequestMultiError(errors)
+		return FastPatientLisRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// FastMedicalRecordPatientListRequestMultiError is an error wrapping multiple
-// validation errors returned by
-// FastMedicalRecordPatientListRequest.ValidateAll() if the designated
+// FastPatientLisRequestMultiError is an error wrapping multiple validation
+// errors returned by FastPatientLisRequest.ValidateAll() if the designated
 // constraints aren't met.
-type FastMedicalRecordPatientListRequestMultiError []error
+type FastPatientLisRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m FastMedicalRecordPatientListRequestMultiError) Error() string {
+func (m FastPatientLisRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -221,12 +221,11 @@ func (m FastMedicalRecordPatientListRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m FastMedicalRecordPatientListRequestMultiError) AllErrors() []error { return m }
+func (m FastPatientLisRequestMultiError) AllErrors() []error { return m }
 
-// FastMedicalRecordPatientListRequestValidationError is the validation error
-// returned by FastMedicalRecordPatientListRequest.Validate if the designated
-// constraints aren't met.
-type FastMedicalRecordPatientListRequestValidationError struct {
+// FastPatientLisRequestValidationError is the validation error returned by
+// FastPatientLisRequest.Validate if the designated constraints aren't met.
+type FastPatientLisRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -234,24 +233,24 @@ type FastMedicalRecordPatientListRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e FastMedicalRecordPatientListRequestValidationError) Field() string { return e.field }
+func (e FastPatientLisRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e FastMedicalRecordPatientListRequestValidationError) Reason() string { return e.reason }
+func (e FastPatientLisRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e FastMedicalRecordPatientListRequestValidationError) Cause() error { return e.cause }
+func (e FastPatientLisRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e FastMedicalRecordPatientListRequestValidationError) Key() bool { return e.key }
+func (e FastPatientLisRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e FastMedicalRecordPatientListRequestValidationError) ErrorName() string {
-	return "FastMedicalRecordPatientListRequestValidationError"
+func (e FastPatientLisRequestValidationError) ErrorName() string {
+	return "FastPatientLisRequestValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e FastMedicalRecordPatientListRequestValidationError) Error() string {
+func (e FastPatientLisRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -263,14 +262,14 @@ func (e FastMedicalRecordPatientListRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sFastMedicalRecordPatientListRequest.%s: %s%s",
+		"invalid %sFastPatientLisRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = FastMedicalRecordPatientListRequestValidationError{}
+var _ error = FastPatientLisRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -278,7 +277,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = FastMedicalRecordPatientListRequestValidationError{}
+} = FastPatientLisRequestValidationError{}
 
 // Validate checks the field values on ListRequest with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
