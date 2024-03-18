@@ -36,7 +36,7 @@ service ShoulderService{
   //根据单号查询检的算法推荐
   rpc SuggestInspect(painLabelListQuery) returns (ShoulderInspectVOResponse){
     option (google.api.http) = {
-      get: "/inquiry/algo/suggest"
+      get: "/inquiry/inspect/algo/suggest"
     };
   };
 
@@ -58,7 +58,7 @@ service ShoulderService{
   //根据单号查询诊的算法推荐
   rpc SuggestDiagnosis(painLabelListQuery) returns (ShoulderDiagnosisVOResponse){
     option (google.api.http) = {
-      get: "/inquiry/algo/suggest"
+      get: "/inquiry/diagnosis/algo/suggest"
     };
   };
 
@@ -160,7 +160,6 @@ message ExternalTreatment {
   int32 type = 5;
   string remark = 6;
 }
-
 
 
 message Sign {
