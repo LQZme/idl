@@ -10,6 +10,13 @@ import "google/protobuf/wrappers.proto";
 
 service ShoulderService{
 
+  // 菜单下模块展示控制
+  rpc menuOptList(menuOptListQuery) returns(menuOptListQueryResponse) {
+    option (google.api.http) = {
+      get: "/v1/menu/opt/list"
+    };
+  };
+
   // 疼痛6标签使用情况
   rpc painLabelList(painLabelListQuery) returns(painLabelListQueryResponse) {
     option (google.api.http) = {
@@ -181,4 +188,24 @@ message CHNItem {
 message WestItem {
   string item = 1;
   int32 cycle = 2;
+}
+
+message menuOptListQuery{
+
+  string mechanismCode = 3; //机构编码
+
+  string mechanismMenuCode = 4; //机构二级菜单编码
+
+}
+
+message menuOptListQueryResponse{
+
+  repeated menuOptListQueryResponseResult items = 1 ; // 分页数据
+}
+
+message menuOptListQueryResponseResult{
+
+  string buttonCode = 1; //操作项编码
+
+  string buttonName = 2; //操作项名称
 }
