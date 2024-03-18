@@ -3263,8 +3263,8 @@ public final class PatientOuterClass {
 
   }
 
-  public interface FastMedicalRecordPatientListRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.patient.FastMedicalRecordPatientListRequest)
+  public interface FastPatientLisRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.patient.FastPatientLisRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -3326,43 +3326,64 @@ public final class PatientOuterClass {
      */
     com.google.protobuf.ByteString
         getNameBytes();
+
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 4;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 4;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
   }
   /**
-   * Protobuf type {@code apollo.patient.FastMedicalRecordPatientListRequest}
+   * Protobuf type {@code apollo.patient.FastPatientLisRequest}
    */
-  public static final class FastMedicalRecordPatientListRequest extends
+  public static final class FastPatientLisRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.patient.FastMedicalRecordPatientListRequest)
-      FastMedicalRecordPatientListRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.patient.FastPatientLisRequest)
+      FastPatientLisRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use FastMedicalRecordPatientListRequest.newBuilder() to construct.
-    private FastMedicalRecordPatientListRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use FastPatientLisRequest.newBuilder() to construct.
+    private FastPatientLisRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private FastMedicalRecordPatientListRequest() {
+    private FastPatientLisRequest() {
       startTime_ = "";
       endTime_ = "";
       name_ = "";
+      mechanismCode_ = "";
     }
 
     @java.lang.Override
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new FastMedicalRecordPatientListRequest();
+      return new FastPatientLisRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.patient.PatientOuterClass.internal_static_apollo_patient_FastMedicalRecordPatientListRequest_descriptor;
+      return apollo.patient.PatientOuterClass.internal_static_apollo_patient_FastPatientLisRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.patient.PatientOuterClass.internal_static_apollo_patient_FastMedicalRecordPatientListRequest_fieldAccessorTable
+      return apollo.patient.PatientOuterClass.internal_static_apollo_patient_FastPatientLisRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest.class, apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest.Builder.class);
+              apollo.patient.PatientOuterClass.FastPatientLisRequest.class, apollo.patient.PatientOuterClass.FastPatientLisRequest.Builder.class);
     }
 
     public static final int START_TIME_FIELD_NUMBER = 1;
@@ -3506,6 +3527,53 @@ public final class PatientOuterClass {
       }
     }
 
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 4;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 4;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3529,6 +3597,9 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, mechanismCode_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3547,6 +3618,9 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, mechanismCode_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -3557,10 +3631,10 @@ public final class PatientOuterClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest)) {
+      if (!(obj instanceof apollo.patient.PatientOuterClass.FastPatientLisRequest)) {
         return super.equals(obj);
       }
-      apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest other = (apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest) obj;
+      apollo.patient.PatientOuterClass.FastPatientLisRequest other = (apollo.patient.PatientOuterClass.FastPatientLisRequest) obj;
 
       if (!getStartTime()
           .equals(other.getStartTime())) return false;
@@ -3568,6 +3642,8 @@ public final class PatientOuterClass {
           .equals(other.getEndTime())) return false;
       if (!getName()
           .equals(other.getName())) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3585,49 +3661,51 @@ public final class PatientOuterClass {
       hash = (53 * hash) + getEndTime().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
     }
 
-    public static apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest parseFrom(
+    public static apollo.patient.PatientOuterClass.FastPatientLisRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest parseFrom(
+    public static apollo.patient.PatientOuterClass.FastPatientLisRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest parseFrom(
+    public static apollo.patient.PatientOuterClass.FastPatientLisRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest parseFrom(
+    public static apollo.patient.PatientOuterClass.FastPatientLisRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest parseFrom(byte[] data)
+    public static apollo.patient.PatientOuterClass.FastPatientLisRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest parseFrom(
+    public static apollo.patient.PatientOuterClass.FastPatientLisRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest parseFrom(java.io.InputStream input)
+    public static apollo.patient.PatientOuterClass.FastPatientLisRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest parseFrom(
+    public static apollo.patient.PatientOuterClass.FastPatientLisRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -3635,26 +3713,26 @@ public final class PatientOuterClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.patient.PatientOuterClass.FastPatientLisRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest parseDelimitedFrom(
+    public static apollo.patient.PatientOuterClass.FastPatientLisRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest parseFrom(
+    public static apollo.patient.PatientOuterClass.FastPatientLisRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest parseFrom(
+    public static apollo.patient.PatientOuterClass.FastPatientLisRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -3667,7 +3745,7 @@ public final class PatientOuterClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest prototype) {
+    public static Builder newBuilder(apollo.patient.PatientOuterClass.FastPatientLisRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -3683,26 +3761,26 @@ public final class PatientOuterClass {
       return builder;
     }
     /**
-     * Protobuf type {@code apollo.patient.FastMedicalRecordPatientListRequest}
+     * Protobuf type {@code apollo.patient.FastPatientLisRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.patient.FastMedicalRecordPatientListRequest)
-        apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.patient.FastPatientLisRequest)
+        apollo.patient.PatientOuterClass.FastPatientLisRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_FastMedicalRecordPatientListRequest_descriptor;
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_FastPatientLisRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_FastMedicalRecordPatientListRequest_fieldAccessorTable
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_FastPatientLisRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest.class, apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest.Builder.class);
+                apollo.patient.PatientOuterClass.FastPatientLisRequest.class, apollo.patient.PatientOuterClass.FastPatientLisRequest.Builder.class);
       }
 
-      // Construct using apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest.newBuilder()
+      // Construct using apollo.patient.PatientOuterClass.FastPatientLisRequest.newBuilder()
       private Builder() {
 
       }
@@ -3719,23 +3797,24 @@ public final class PatientOuterClass {
         startTime_ = "";
         endTime_ = "";
         name_ = "";
+        mechanismCode_ = "";
         return this;
       }
 
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_FastMedicalRecordPatientListRequest_descriptor;
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_FastPatientLisRequest_descriptor;
       }
 
       @java.lang.Override
-      public apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest getDefaultInstanceForType() {
-        return apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest.getDefaultInstance();
+      public apollo.patient.PatientOuterClass.FastPatientLisRequest getDefaultInstanceForType() {
+        return apollo.patient.PatientOuterClass.FastPatientLisRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest build() {
-        apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest result = buildPartial();
+      public apollo.patient.PatientOuterClass.FastPatientLisRequest build() {
+        apollo.patient.PatientOuterClass.FastPatientLisRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -3743,14 +3822,14 @@ public final class PatientOuterClass {
       }
 
       @java.lang.Override
-      public apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest buildPartial() {
-        apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest result = new apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest(this);
+      public apollo.patient.PatientOuterClass.FastPatientLisRequest buildPartial() {
+        apollo.patient.PatientOuterClass.FastPatientLisRequest result = new apollo.patient.PatientOuterClass.FastPatientLisRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest result) {
+      private void buildPartial0(apollo.patient.PatientOuterClass.FastPatientLisRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.startTime_ = startTime_;
@@ -3760,6 +3839,9 @@ public final class PatientOuterClass {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
         }
       }
 
@@ -3797,16 +3879,16 @@ public final class PatientOuterClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest) {
-          return mergeFrom((apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest)other);
+        if (other instanceof apollo.patient.PatientOuterClass.FastPatientLisRequest) {
+          return mergeFrom((apollo.patient.PatientOuterClass.FastPatientLisRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest other) {
-        if (other == apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(apollo.patient.PatientOuterClass.FastPatientLisRequest other) {
+        if (other == apollo.patient.PatientOuterClass.FastPatientLisRequest.getDefaultInstance()) return this;
         if (!other.getStartTime().isEmpty()) {
           startTime_ = other.startTime_;
           bitField0_ |= 0x00000001;
@@ -3820,6 +3902,11 @@ public final class PatientOuterClass {
         if (!other.getName().isEmpty()) {
           name_ = other.name_;
           bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -3863,6 +3950,11 @@ public final class PatientOuterClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4155,6 +4247,98 @@ public final class PatientOuterClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 4;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 4;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 4;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 4;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -4168,23 +4352,23 @@ public final class PatientOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.patient.FastMedicalRecordPatientListRequest)
+      // @@protoc_insertion_point(builder_scope:apollo.patient.FastPatientLisRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.patient.FastMedicalRecordPatientListRequest)
-    private static final apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.patient.FastPatientLisRequest)
+    private static final apollo.patient.PatientOuterClass.FastPatientLisRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest();
+      DEFAULT_INSTANCE = new apollo.patient.PatientOuterClass.FastPatientLisRequest();
     }
 
-    public static apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest getDefaultInstance() {
+    public static apollo.patient.PatientOuterClass.FastPatientLisRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<FastMedicalRecordPatientListRequest>
-        PARSER = new com.google.protobuf.AbstractParser<FastMedicalRecordPatientListRequest>() {
+    private static final com.google.protobuf.Parser<FastPatientLisRequest>
+        PARSER = new com.google.protobuf.AbstractParser<FastPatientLisRequest>() {
       @java.lang.Override
-      public FastMedicalRecordPatientListRequest parsePartialFrom(
+      public FastPatientLisRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -4203,17 +4387,17 @@ public final class PatientOuterClass {
       }
     };
 
-    public static com.google.protobuf.Parser<FastMedicalRecordPatientListRequest> parser() {
+    public static com.google.protobuf.Parser<FastPatientLisRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<FastMedicalRecordPatientListRequest> getParserForType() {
+    public com.google.protobuf.Parser<FastPatientLisRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.patient.PatientOuterClass.FastMedicalRecordPatientListRequest getDefaultInstanceForType() {
+    public apollo.patient.PatientOuterClass.FastPatientLisRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -9520,10 +9704,10 @@ public final class PatientOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_patient_Patient_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_patient_FastMedicalRecordPatientListRequest_descriptor;
+    internal_static_apollo_patient_FastPatientLisRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_patient_FastMedicalRecordPatientListRequest_fieldAccessorTable;
+      internal_static_apollo_patient_FastPatientLisRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_patient_ListRequest_descriptor;
   private static final 
@@ -9563,33 +9747,33 @@ public final class PatientOuterClass {
       "\022\017\n\007city_id\030\017 \001(\003\022\021\n\tcounty_id\030\020 \001(\003\022\017\n\007" +
       "address\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\023\n\013creat" +
       "e_time\030\n \001(\t\022\025\n\routpatient_id\030\026 \001(\t\022\024\n\014i" +
-      "npatient_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\"Y\n" +
-      "#FastMedicalRecordPatientListRequest\022\022\n\n" +
-      "start_time\030\001 \001(\t\022\020\n\010end_time\030\002 \001(\t\022\014\n\004na" +
-      "me\030\003 \001(\t\"\035\n\013ListRequest\022\016\n\006filter\030\001 \001(\t\"" +
-      "A\n\014ListResponse\0221\n\010patients\030\001 \003(\0132\037.apol" +
-      "lo.patient.PatientResponse\" \n\nGetRequest" +
-      "\022\022\n\npatient_id\030\001 \001(\t\"\322\002\n\017PatientResponse" +
-      "\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gender\030" +
-      "\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022\022\n\noccupation\030\006 \001" +
-      "(\t\022\020\n\010province\030\013 \001(\t\022\014\n\004city\030\014 \001(\t\022\016\n\006co" +
-      "unty\030\r \001(\t\022\023\n\013province_id\030\016 \001(\003\022\017\n\007city_" +
-      "id\030\017 \001(\003\022\021\n\tcounty_id\030\020 \001(\003\022\017\n\007address\030\010" +
-      " \001(\t\022\020\n\010birthday\030\t \001(\t\022\023\n\013create_time\030\n " +
-      "\001(\t\022\025\n\routpatient_id\030\026 \001(\t\022\024\n\014inpatient_" +
-      "id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\022\013\n\003age\030\007 \001(" +
-      "\0032\363\002\n\016PatientService\022B\n\014CreateUpdate\022\027.a" +
-      "pollo.patient.Patient\032\027.apollo.patient.P" +
-      "atient\"\000\022V\n\004List\022\033.apollo.patient.ListRe" +
-      "quest\032\034.apollo.patient.ListResponse\"\023\202\323\344" +
-      "\223\002\r\022\013/v1/patient\022\206\001\n\017FastPatientList\0223.a" +
-      "pollo.patient.FastMedicalRecordPatientLi" +
-      "stRequest\032\034.apollo.patient.ListResponse\"" +
-      " \202\323\344\223\002\032\022\030/v1/patient/fast_patient\022<\n\003Get" +
-      "\022\032.apollo.patient.GetRequest\032\027.apollo.pa" +
-      "tient.Patient\"\000BU\n\016apollo.patientB\021Patie" +
-      "ntOuterClassZ0gitlab.yzygs.com/physician" +
-      "/idl/go/apollo/patientb\006proto3"
+      "npatient_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\"c\n" +
+      "\025FastPatientLisRequest\022\022\n\nstart_time\030\001 \001" +
+      "(\t\022\020\n\010end_time\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\026\n\016me" +
+      "chanism_code\030\004 \001(\t\"\035\n\013ListRequest\022\016\n\006fil" +
+      "ter\030\001 \001(\t\"A\n\014ListResponse\0221\n\010patients\030\001 " +
+      "\003(\0132\037.apollo.patient.PatientResponse\" \n\n" +
+      "GetRequest\022\022\n\npatient_id\030\001 \001(\t\"\322\002\n\017Patie" +
+      "ntResponse\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022" +
+      "\016\n\006gender\030\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022\022\n\noccu" +
+      "pation\030\006 \001(\t\022\020\n\010province\030\013 \001(\t\022\014\n\004city\030\014" +
+      " \001(\t\022\016\n\006county\030\r \001(\t\022\023\n\013province_id\030\016 \001(" +
+      "\003\022\017\n\007city_id\030\017 \001(\003\022\021\n\tcounty_id\030\020 \001(\003\022\017\n" +
+      "\007address\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\023\n\013crea" +
+      "te_time\030\n \001(\t\022\025\n\routpatient_id\030\026 \001(\t\022\024\n\014" +
+      "inpatient_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\022\013" +
+      "\n\003age\030\007 \001(\0032\344\002\n\016PatientService\022B\n\014Create" +
+      "Update\022\027.apollo.patient.Patient\032\027.apollo" +
+      ".patient.Patient\"\000\022V\n\004List\022\033.apollo.pati" +
+      "ent.ListRequest\032\034.apollo.patient.ListRes" +
+      "ponse\"\023\202\323\344\223\002\r\022\013/v1/patient\022x\n\017FastPatien" +
+      "tList\022%.apollo.patient.FastPatientLisReq" +
+      "uest\032\034.apollo.patient.ListResponse\" \202\323\344\223" +
+      "\002\032\022\030/v1/patient/fast_patient\022<\n\003Get\022\032.ap" +
+      "ollo.patient.GetRequest\032\027.apollo.patient" +
+      ".Patient\"\000BU\n\016apollo.patientB\021PatientOut" +
+      "erClassZ0gitlab.yzygs.com/physician/idl/" +
+      "go/apollo/patientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -9603,12 +9787,12 @@ public final class PatientOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_Patient_descriptor,
         new java.lang.String[] { "Id", "Name", "Phone", "Gender", "IdCard", "Occupation", "Province", "City", "County", "ProvinceId", "CityId", "CountyId", "Address", "Birthday", "CreateTime", "OutpatientId", "InpatientId", "PatientId", });
-    internal_static_apollo_patient_FastMedicalRecordPatientListRequest_descriptor =
+    internal_static_apollo_patient_FastPatientLisRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
-    internal_static_apollo_patient_FastMedicalRecordPatientListRequest_fieldAccessorTable = new
+    internal_static_apollo_patient_FastPatientLisRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_patient_FastMedicalRecordPatientListRequest_descriptor,
-        new java.lang.String[] { "StartTime", "EndTime", "Name", });
+        internal_static_apollo_patient_FastPatientLisRequest_descriptor,
+        new java.lang.String[] { "StartTime", "EndTime", "Name", "MechanismCode", });
     internal_static_apollo_patient_ListRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_patient_ListRequest_fieldAccessorTable = new
