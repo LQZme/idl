@@ -2485,12 +2485,12 @@ public final class MenuOptInfoServiceClass {
       "s\030\001 \003(\0132\'.perseus.menuOptListQueryRespon" +
       "seResult\"H\n\036menuOptListQueryResponseResu" +
       "lt\022\022\n\nbuttonCode\030\001 \001(\t\022\022\n\nbuttonName\030\002 \001" +
-      "(\t2\201\001\n\027MechanismOptInfoService\022f\n\013menuOp" +
-      "tList\022\031.perseus.menuOptListQuery\032!.perse" +
-      "us.menuOptListQueryResponse\"\031\202\323\344\223\002\023\022\021/v1" +
-      "/menu/opt/listBM\n\007perseusB\027MenuOptInfoSe" +
-      "rviceClassZ)gitlab.yzygs.com/physician/i" +
-      "dl/go/perseusb\006proto3"
+      "(\t2|\n\022MenuOptInfoService\022f\n\013menuOptList\022" +
+      "\031.perseus.menuOptListQuery\032!.perseus.men" +
+      "uOptListQueryResponse\"\031\202\323\344\223\002\023\022\021/v1/menu/" +
+      "opt/listBM\n\007perseusB\027MenuOptInfoServiceC" +
+      "lassZ)gitlab.yzygs.com/physician/idl/go/" +
+      "perseusb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

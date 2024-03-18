@@ -6,7 +6,7 @@
   },
   "tags": [
     {
-      "name": "MechanismOptInfoService"
+      "name": "MenuOptInfoService"
     }
   ],
   "consumes": [
@@ -19,7 +19,7 @@
     "/v1/menu/opt/list": {
       "get": {
         "summary": "菜单下模块展示控制",
-        "operationId": "MechanismOptInfoService_menuOptList",
+        "operationId": "MenuOptInfoService_menuOptList",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -51,7 +51,7 @@
           }
         ],
         "tags": [
-          "MechanismOptInfoService"
+          "MenuOptInfoService"
         ]
       }
     }
