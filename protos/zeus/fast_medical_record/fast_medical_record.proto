@@ -47,8 +47,6 @@ message FastCreateCheckMedicalRequest {
   repeated Items items = 6;  // 检查项目
   int64 medical_record_id = 7; // 病历id
   string outpatient_id = 8; //门诊号
-  string mechanism_code = 9; // 机构code
-  string mechanism_name = 10; //机构名称
 }
 
 message FastCreateExternalTreatmentMedicalRequest {
