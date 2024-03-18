@@ -884,10 +884,6 @@
         "patient_id": {
           "type": "string",
           "title": "患者ID"
-        },
-        "outpatient_no": {
-          "type": "string",
-          "title": "门诊号"
         }
       },
       "title": "患者表"
