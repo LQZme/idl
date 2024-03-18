@@ -103,16 +103,6 @@ message ShoulderInspectAddReqDTORequest{
   repeated West westList = 3;
 }
 
-message Sign {
-  string item = 1;
-  string yType = 2;
-}
-
-message West {
-  string item = 1;
-  string result = 2;
-}
-
 message ShoulderDiagnosisVOResponse {
   int32 medicalRecordId = 1;
   string checkType = 2;
@@ -127,17 +117,6 @@ message ShoulderDiagnosisAddReqDTO {
   repeated WestItem westList = 4;
 }
 
-
-message CHNItem {
-  string item = 1;
-  int32 syndrome = 2;
-}
-
-message WestItem {
-  string item = 1;
-  int32 cycle = 2;
-}
-
 message ShoulderFlagResponse {
   // 创建成功与否
   bool flag = 1;
@@ -145,6 +124,12 @@ message ShoulderFlagResponse {
 
 
 //疗的返回体结构
+message ShoulderTreatVOResponse {
+  repeated DiseaseInfo disease_info = 1;
+  repeated ExternalTreatment external_treatment = 2;
+}
+
+
 message DiseaseInfo {
   string symptom_code = 1;
   string symptom_name = 2;
@@ -176,7 +161,25 @@ message ExternalTreatment {
   string remark = 6;
 }
 
-message ShoulderTreatVOResponse {
-  repeated DiseaseInfo disease_info = 1;
-  repeated ExternalTreatment external_treatment = 2;
+
+
+message Sign {
+  string item = 1;
+  string yType = 2;
+}
+
+message West {
+  string item = 1;
+  string result = 2;
+}
+
+
+message CHNItem {
+  string item = 1;
+  int32 syndrome = 2;
+}
+
+message WestItem {
+  string item = 1;
+  int32 cycle = 2;
 }
