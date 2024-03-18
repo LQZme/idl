@@ -43,6 +43,8 @@ message FastCreateCheckMedicalRequest {
     string purpose = 7; // 检查目的
     int64 total = 8; // 数量
     string unit = 9; // 单位
+    string western_medicine_main_diagnosis = 10; // 西医主要诊断
+    string chinese_medicine_diagnosis = 11; // 中医诊断
   }
   repeated Items items = 6;  // 检查项目
   int64 medical_record_id = 7; // 病历id
@@ -64,6 +66,8 @@ message FastCreateExternalTreatmentMedicalRequest {
     string frequency = 5; // 频率
     int64 days = 6; // 天数
     int64 total = 7; // 总数
+    string western_medicine_main_diagnosis = 10; // 西医主要诊断
+    string chinese_medicine_diagnosis = 11; // 中医诊断
   }
 
   message Materials {
