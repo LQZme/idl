@@ -1,0 +1,39 @@
+syntax = "proto3";
+package perseus;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/perseus";
+option java_package = "perseus";
+option java_outer_classname = "MenuOptInfoServiceClass";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/wrappers.proto";
+
+service MechanismOptInfoService{
+
+  // 菜单下模块展示控制
+  rpc menuOptList(menuOptListQuery) returns(menuOptListQueryResponse) {
+    option (google.api.http) = {
+      get: "/v1/menu/opt/list"
+    };
+  };
+}
+
+message menuOptListQuery{
+
+  string mechanismCode = 3; //机构编码
+
+  string mechanismMenuCode = 4; //机构二级菜单编码
+
+}
+
+message menuOptListQueryResponse{
+
+  repeated menuOptListQueryResponseResult items = 1 ; // 分页数据
+}
+
+message menuOptListQueryResponseResult{
+
+  string buttonCode = 1; //操作项编码
+
+  string buttonName = 2; //操作项名称
+}
