@@ -24,13 +24,6 @@ service ShoulderService{
     };
   };
 
-  //检根据问诊单号删除所有记录
-  rpc DeleteInspect(painLabelListQuery) returns (ShoulderFlagResponse){
-    option (google.api.http) = {
-      get: "/inquiry/inspect/delete"
-    };
-  };
-
   //批量新增肩膀区域检标签记录
   rpc SaveInspectList(ShoulderInspectAddReqDTORequest) returns (ShoulderFlagResponse){
     option (google.api.http) = {
@@ -44,6 +37,35 @@ service ShoulderService{
   rpc SuggestInspect(painLabelListQuery) returns (ShoulderInspectVOResponse){
     option (google.api.http) = {
       get: "/inquiry/algo/suggest"
+    };
+  };
+
+  //根据单号查询检的算法推荐
+  rpc DiagnosisRecords(painLabelListQuery) returns (ShoulderDiagnosisVOResponse){
+    option (google.api.http) = {
+      get: "/inquiry/diagnosis/records"
+    };
+  };
+
+  //批量新增肩膀区域诊标签记录
+  rpc SaveDiagnosisList(ShoulderDiagnosisAddReqDTO) returns (ShoulderFlagResponse){
+    option (google.api.http) = {
+      post: "/inquiry/diagnosis/saveList"
+      body: "*"
+    };
+  };
+
+  //根据单号查询诊的算法推荐
+  rpc SuggestDiagnosis(painLabelListQuery) returns (ShoulderDiagnosisVOResponse){
+    option (google.api.http) = {
+      get: "/inquiry/algo/suggest"
+    };
+  };
+
+  //根据问诊单号获取疗的相关信息
+  rpc TreatRecords(painLabelListQuery) returns (ShoulderTreatVOResponse){
+    option (google.api.http) = {
+      get: "/inquiry/treat/records"
     };
   };
 
@@ -79,7 +101,6 @@ message ShoulderInspectAddReqDTORequest{
   int32 medicalRecordId = 1;
   repeated Sign signList = 2;
   repeated West westList = 3;
-  int32 source = 4;
 }
 
 message Sign {
@@ -92,7 +113,70 @@ message West {
   string result = 2;
 }
 
+message ShoulderDiagnosisVOResponse {
+  int32 medicalRecordId = 1;
+  string checkType = 2;
+  repeated CHNItem CHNList = 3;
+  repeated WestItem westList = 4;
+}
+
+message ShoulderDiagnosisAddReqDTO {
+  int32 medicalRecordId = 1;
+  string checkType = 2;
+  repeated CHNItem CHNList = 3;
+  repeated WestItem westList = 4;
+}
+
+
+message CHNItem {
+  string item = 1;
+  int32 syndrome = 2;
+}
+
+message WestItem {
+  string item = 1;
+  int32 cycle = 2;
+}
+
 message ShoulderFlagResponse {
   // 创建成功与否
   bool flag = 1;
+}
+
+
+//疗的返回体结构
+message DiseaseInfo {
+  string symptom_code = 1;
+  string symptom_name = 2;
+  repeated TreatmentPlan treatment_plan = 3;
+}
+
+message GranularPrescriptionInfo {
+  string name = 1;
+  repeated PrescriptionData data = 2;
+}
+
+message PrescriptionData {
+  string code = 1;
+  string name = 2;
+  string unit = 3;
+  int32 quantity = 4;
+}
+
+message TreatmentPlan {
+  GranularPrescriptionInfo granular_prescription_info = 1;
+}
+
+message ExternalTreatment {
+  string code = 1;
+  string name = 2;
+  string desc = 3;
+  string main_acupoint = 4;
+  int32 type = 5;
+  string remark = 6;
+}
+
+message ShoulderTreatVOResponse {
+  repeated DiseaseInfo disease_info = 1;
+  repeated ExternalTreatment external_treatment = 2;
 }

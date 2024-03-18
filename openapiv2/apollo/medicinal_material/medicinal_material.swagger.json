@@ -101,6 +101,37 @@
         ]
       }
     },
+    "/v1/medicinal_material/search": {
+      "get": {
+        "summary": "搜索列表",
+        "operationId": "MedicinalMaterialService_Search",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicinal_materialListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "search_body",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MedicinalMaterialService"
+        ]
+      }
+    },
     "/v1/medicinal_material/{id}": {
       "delete": {
         "summary": "删除",
@@ -199,6 +230,14 @@
         "update_time": {
           "type": "string",
           "title": "更新时间"
+        },
+        "pinyin_mf": {
+          "type": "string",
+          "title": "拼音声目"
+        },
+        "pinyin": {
+          "type": "string",
+          "title": "拼音全拼"
         }
       },
       "title": "药材字典表"

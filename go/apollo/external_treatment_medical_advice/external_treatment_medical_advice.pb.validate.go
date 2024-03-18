@@ -35,6 +35,248 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on SearchPlanRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *SearchPlanRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SearchPlanRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SearchPlanRequestMultiError, or nil if none found.
+func (m *SearchPlanRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SearchPlanRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for SearchBody
+
+	// no validation rules for MechanismCode
+
+	if len(errors) > 0 {
+		return SearchPlanRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// SearchPlanRequestMultiError is an error wrapping multiple validation errors
+// returned by SearchPlanRequest.ValidateAll() if the designated constraints
+// aren't met.
+type SearchPlanRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SearchPlanRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SearchPlanRequestMultiError) AllErrors() []error { return m }
+
+// SearchPlanRequestValidationError is the validation error returned by
+// SearchPlanRequest.Validate if the designated constraints aren't met.
+type SearchPlanRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SearchPlanRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SearchPlanRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SearchPlanRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SearchPlanRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SearchPlanRequestValidationError) ErrorName() string {
+	return "SearchPlanRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SearchPlanRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSearchPlanRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SearchPlanRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SearchPlanRequestValidationError{}
+
+// Validate checks the field values on SearchPlanResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *SearchPlanResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SearchPlanResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SearchPlanResponseMultiError, or nil if none found.
+func (m *SearchPlanResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SearchPlanResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, SearchPlanResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, SearchPlanResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return SearchPlanResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return SearchPlanResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// SearchPlanResponseMultiError is an error wrapping multiple validation errors
+// returned by SearchPlanResponse.ValidateAll() if the designated constraints
+// aren't met.
+type SearchPlanResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SearchPlanResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SearchPlanResponseMultiError) AllErrors() []error { return m }
+
+// SearchPlanResponseValidationError is the validation error returned by
+// SearchPlanResponse.Validate if the designated constraints aren't met.
+type SearchPlanResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SearchPlanResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SearchPlanResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SearchPlanResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SearchPlanResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SearchPlanResponseValidationError) ErrorName() string {
+	return "SearchPlanResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SearchPlanResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSearchPlanResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SearchPlanResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SearchPlanResponseValidationError{}
+
 // Validate checks the field values on GetPlansRequest with the rules defined
 // in the proto definition for this message. If any rules are violated, the
 // first error encountered is returned, or nil if there are no violations.
