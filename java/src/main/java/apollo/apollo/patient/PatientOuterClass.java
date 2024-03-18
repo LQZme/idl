@@ -3309,23 +3309,23 @@ public final class PatientOuterClass {
 
     /**
      * <pre>
-     *患者名字
+     * 搜索条件，姓名/手机号
      * </pre>
      *
-     * <code>string name = 3;</code>
-     * @return The name.
+     * <code>string filter = 3;</code>
+     * @return The filter.
      */
-    java.lang.String getName();
+    java.lang.String getFilter();
     /**
      * <pre>
-     *患者名字
+     * 搜索条件，姓名/手机号
      * </pre>
      *
-     * <code>string name = 3;</code>
-     * @return The bytes for name.
+     * <code>string filter = 3;</code>
+     * @return The bytes for filter.
      */
     com.google.protobuf.ByteString
-        getNameBytes();
+        getFilterBytes();
 
     /**
      * <pre>
@@ -3362,7 +3362,7 @@ public final class PatientOuterClass {
     private FastPatientLisRequest() {
       startTime_ = "";
       endTime_ = "";
-      name_ = "";
+      filter_ = "";
       mechanismCode_ = "";
     }
 
@@ -3480,47 +3480,47 @@ public final class PatientOuterClass {
       }
     }
 
-    public static final int NAME_FIELD_NUMBER = 3;
+    public static final int FILTER_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object name_ = "";
+    private volatile java.lang.Object filter_ = "";
     /**
      * <pre>
-     *患者名字
+     * 搜索条件，姓名/手机号
      * </pre>
      *
-     * <code>string name = 3;</code>
-     * @return The name.
+     * <code>string filter = 3;</code>
+     * @return The filter.
      */
     @java.lang.Override
-    public java.lang.String getName() {
-      java.lang.Object ref = name_;
+    public java.lang.String getFilter() {
+      java.lang.Object ref = filter_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        name_ = s;
+        filter_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     *患者名字
+     * 搜索条件，姓名/手机号
      * </pre>
      *
-     * <code>string name = 3;</code>
-     * @return The bytes for name.
+     * <code>string filter = 3;</code>
+     * @return The bytes for filter.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getNameBytes() {
-      java.lang.Object ref = name_;
+        getFilterBytes() {
+      java.lang.Object ref = filter_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        name_ = b;
+        filter_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -3594,8 +3594,8 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, endTime_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(filter_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, filter_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, mechanismCode_);
@@ -3615,8 +3615,8 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, endTime_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(filter_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, filter_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, mechanismCode_);
@@ -3640,8 +3640,8 @@ public final class PatientOuterClass {
           .equals(other.getStartTime())) return false;
       if (!getEndTime()
           .equals(other.getEndTime())) return false;
-      if (!getName()
-          .equals(other.getName())) return false;
+      if (!getFilter()
+          .equals(other.getFilter())) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -3659,8 +3659,8 @@ public final class PatientOuterClass {
       hash = (53 * hash) + getStartTime().hashCode();
       hash = (37 * hash) + END_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getEndTime().hashCode();
-      hash = (37 * hash) + NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + FILTER_FIELD_NUMBER;
+      hash = (53 * hash) + getFilter().hashCode();
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -3796,7 +3796,7 @@ public final class PatientOuterClass {
         bitField0_ = 0;
         startTime_ = "";
         endTime_ = "";
-        name_ = "";
+        filter_ = "";
         mechanismCode_ = "";
         return this;
       }
@@ -3838,7 +3838,7 @@ public final class PatientOuterClass {
           result.endTime_ = endTime_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.name_ = name_;
+          result.filter_ = filter_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.mechanismCode_ = mechanismCode_;
@@ -3899,8 +3899,8 @@ public final class PatientOuterClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getName().isEmpty()) {
-          name_ = other.name_;
+        if (!other.getFilter().isEmpty()) {
+          filter_ = other.filter_;
           bitField0_ |= 0x00000004;
           onChanged();
         }
@@ -3946,7 +3946,7 @@ public final class PatientOuterClass {
                 break;
               } // case 18
               case 26: {
-                name_ = input.readStringRequireUtf8();
+                filter_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
@@ -4156,22 +4156,22 @@ public final class PatientOuterClass {
         return this;
       }
 
-      private java.lang.Object name_ = "";
+      private java.lang.Object filter_ = "";
       /**
        * <pre>
-       *患者名字
+       * 搜索条件，姓名/手机号
        * </pre>
        *
-       * <code>string name = 3;</code>
-       * @return The name.
+       * <code>string filter = 3;</code>
+       * @return The filter.
        */
-      public java.lang.String getName() {
-        java.lang.Object ref = name_;
+      public java.lang.String getFilter() {
+        java.lang.Object ref = filter_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          name_ = s;
+          filter_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -4179,20 +4179,20 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       *患者名字
+       * 搜索条件，姓名/手机号
        * </pre>
        *
-       * <code>string name = 3;</code>
-       * @return The bytes for name.
+       * <code>string filter = 3;</code>
+       * @return The bytes for filter.
        */
       public com.google.protobuf.ByteString
-          getNameBytes() {
-        java.lang.Object ref = name_;
+          getFilterBytes() {
+        java.lang.Object ref = filter_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          name_ = b;
+          filter_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -4200,49 +4200,49 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       *患者名字
+       * 搜索条件，姓名/手机号
        * </pre>
        *
-       * <code>string name = 3;</code>
-       * @param value The name to set.
+       * <code>string filter = 3;</code>
+       * @param value The filter to set.
        * @return This builder for chaining.
        */
-      public Builder setName(
+      public Builder setFilter(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        name_ = value;
+        filter_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *患者名字
+       * 搜索条件，姓名/手机号
        * </pre>
        *
-       * <code>string name = 3;</code>
+       * <code>string filter = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearName() {
-        name_ = getDefaultInstance().getName();
+      public Builder clearFilter() {
+        filter_ = getDefaultInstance().getFilter();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *患者名字
+       * 搜索条件，姓名/手机号
        * </pre>
        *
-       * <code>string name = 3;</code>
-       * @param value The bytes for name to set.
+       * <code>string filter = 3;</code>
+       * @param value The bytes for filter to set.
        * @return This builder for chaining.
        */
-      public Builder setNameBytes(
+      public Builder setFilterBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        name_ = value;
+        filter_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -9931,34 +9931,34 @@ public final class PatientOuterClass {
       "\022\017\n\007city_id\030\017 \001(\003\022\021\n\tcounty_id\030\020 \001(\003\022\017\n\007" +
       "address\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\023\n\013creat" +
       "e_time\030\n \001(\t\022\025\n\routpatient_id\030\026 \001(\t\022\024\n\014i" +
-      "npatient_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\"c\n" +
+      "npatient_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\"e\n" +
       "\025FastPatientLisRequest\022\022\n\nstart_time\030\001 \001" +
-      "(\t\022\020\n\010end_time\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\026\n\016me" +
-      "chanism_code\030\004 \001(\t\"\035\n\013ListRequest\022\016\n\006fil" +
-      "ter\030\001 \001(\t\"A\n\014ListResponse\0221\n\010patients\030\001 " +
-      "\003(\0132\037.apollo.patient.PatientResponse\" \n\n" +
-      "GetRequest\022\022\n\npatient_id\030\001 \001(\t\"\351\002\n\017Patie" +
-      "ntResponse\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022" +
-      "\016\n\006gender\030\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022\022\n\noccu" +
-      "pation\030\006 \001(\t\022\020\n\010province\030\013 \001(\t\022\014\n\004city\030\014" +
-      " \001(\t\022\016\n\006county\030\r \001(\t\022\023\n\013province_id\030\016 \001(" +
-      "\003\022\017\n\007city_id\030\017 \001(\003\022\021\n\tcounty_id\030\020 \001(\003\022\017\n" +
-      "\007address\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\023\n\013crea" +
-      "te_time\030\n \001(\t\022\025\n\routpatient_id\030\026 \001(\t\022\024\n\014" +
-      "inpatient_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\022\013" +
-      "\n\003age\030\007 \001(\003\022\025\n\routpatient_no\030\031 \001(\t2\344\002\n\016P" +
-      "atientService\022B\n\014CreateUpdate\022\027.apollo.p" +
-      "atient.Patient\032\027.apollo.patient.Patient\"" +
-      "\000\022V\n\004List\022\033.apollo.patient.ListRequest\032\034" +
-      ".apollo.patient.ListResponse\"\023\202\323\344\223\002\r\022\013/v" +
-      "1/patient\022x\n\017FastPatientList\022%.apollo.pa" +
-      "tient.FastPatientLisRequest\032\034.apollo.pat" +
-      "ient.ListResponse\" \202\323\344\223\002\032\022\030/v1/patient/f" +
-      "ast_patient\022<\n\003Get\022\032.apollo.patient.GetR" +
-      "equest\032\027.apollo.patient.Patient\"\000BU\n\016apo" +
-      "llo.patientB\021PatientOuterClassZ0gitlab.y" +
-      "zygs.com/physician/idl/go/apollo/patient" +
-      "b\006proto3"
+      "(\t\022\020\n\010end_time\030\002 \001(\t\022\016\n\006filter\030\003 \001(\t\022\026\n\016" +
+      "mechanism_code\030\004 \001(\t\"\035\n\013ListRequest\022\016\n\006f" +
+      "ilter\030\001 \001(\t\"A\n\014ListResponse\0221\n\010patients\030" +
+      "\001 \003(\0132\037.apollo.patient.PatientResponse\" " +
+      "\n\nGetRequest\022\022\n\npatient_id\030\001 \001(\t\"\351\002\n\017Pat" +
+      "ientResponse\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(" +
+      "\t\022\016\n\006gender\030\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022\022\n\noc" +
+      "cupation\030\006 \001(\t\022\020\n\010province\030\013 \001(\t\022\014\n\004city" +
+      "\030\014 \001(\t\022\016\n\006county\030\r \001(\t\022\023\n\013province_id\030\016 " +
+      "\001(\003\022\017\n\007city_id\030\017 \001(\003\022\021\n\tcounty_id\030\020 \001(\003\022" +
+      "\017\n\007address\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\023\n\013cr" +
+      "eate_time\030\n \001(\t\022\025\n\routpatient_id\030\026 \001(\t\022\024" +
+      "\n\014inpatient_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t" +
+      "\022\013\n\003age\030\007 \001(\003\022\025\n\routpatient_no\030\031 \001(\t2\344\002\n" +
+      "\016PatientService\022B\n\014CreateUpdate\022\027.apollo" +
+      ".patient.Patient\032\027.apollo.patient.Patien" +
+      "t\"\000\022V\n\004List\022\033.apollo.patient.ListRequest" +
+      "\032\034.apollo.patient.ListResponse\"\023\202\323\344\223\002\r\022\013" +
+      "/v1/patient\022x\n\017FastPatientList\022%.apollo." +
+      "patient.FastPatientLisRequest\032\034.apollo.p" +
+      "atient.ListResponse\" \202\323\344\223\002\032\022\030/v1/patient" +
+      "/fast_patient\022<\n\003Get\022\032.apollo.patient.Ge" +
+      "tRequest\032\027.apollo.patient.Patient\"\000BU\n\016a" +
+      "pollo.patientB\021PatientOuterClassZ0gitlab" +
+      ".yzygs.com/physician/idl/go/apollo/patie" +
+      "ntb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -9977,7 +9977,7 @@ public final class PatientOuterClass {
     internal_static_apollo_patient_FastPatientLisRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_FastPatientLisRequest_descriptor,
-        new java.lang.String[] { "StartTime", "EndTime", "Name", "MechanismCode", });
+        new java.lang.String[] { "StartTime", "EndTime", "Filter", "MechanismCode", });
     internal_static_apollo_patient_ListRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_patient_ListRequest_fieldAccessorTable = new

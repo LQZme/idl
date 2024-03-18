@@ -8522,9 +8522,9 @@
 						"type": "string"
 					},
 					{
-						"description": "患者名字",
+						"description": "搜索条件，姓名/手机号",
 						"in": "query",
-						"name": "name",
+						"name": "filter",
 						"required": false,
 						"type": "string"
 					},
