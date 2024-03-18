@@ -30,6 +30,13 @@ service PatientService {
       get: "/v1/outpatient/medical_record/{patient_id}/{medical_record_id}"
     };
   };
+  // 快速就诊患者列表
+  rpc FastMedicalRecordPatientList(FastMedicalRecordPatientListRequest) returns(PatientListResponse) {
+    option (google.api.http) = {
+      get: "/v1/patient/fast_medical_record_list"
+    };
+  };
+
 }
 
 message PatientListRequest {
@@ -40,6 +47,12 @@ message PatientListRequest {
   int64 page_size = 5;
   string start_time = 6; //开始时间
   string end_time = 7; //结束时间
+}
+
+message FastMedicalRecordPatientListRequest {
+  string start_time = 1; //开始时间
+  string end_time = 2; //结束时间
+  string name = 3;//患者名字
 }
 
 message PatientListResponse {
