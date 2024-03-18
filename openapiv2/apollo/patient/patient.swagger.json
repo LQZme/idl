@@ -51,7 +51,7 @@
     "/v1/patient/fast_patient": {
       "get": {
         "summary": "快速就诊患者列表",
-        "operationId": "PatientService_FastMedicalRecordPatientList",
+        "operationId": "PatientService_FastPatientList",
         "responses": {
           "200": {
             "description": "A successful response.",

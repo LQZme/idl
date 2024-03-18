@@ -9578,19 +9578,18 @@ public final class PatientOuterClass {
       " \001(\t\022\020\n\010birthday\030\t \001(\t\022\023\n\013create_time\030\n " +
       "\001(\t\022\025\n\routpatient_id\030\026 \001(\t\022\024\n\014inpatient_" +
       "id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\022\013\n\003age\030\007 \001(" +
-      "\0032\200\003\n\016PatientService\022B\n\014CreateUpdate\022\027.a" +
+      "\0032\363\002\n\016PatientService\022B\n\014CreateUpdate\022\027.a" +
       "pollo.patient.Patient\032\027.apollo.patient.P" +
       "atient\"\000\022V\n\004List\022\033.apollo.patient.ListRe" +
       "quest\032\034.apollo.patient.ListResponse\"\023\202\323\344" +
-      "\223\002\r\022\013/v1/patient\022\223\001\n\034FastMedicalRecordPa" +
-      "tientList\0223.apollo.patient.FastMedicalRe" +
-      "cordPatientListRequest\032\034.apollo.patient." +
-      "ListResponse\" \202\323\344\223\002\032\022\030/v1/patient/fast_p" +
-      "atient\022<\n\003Get\022\032.apollo.patient.GetReques" +
-      "t\032\027.apollo.patient.Patient\"\000BU\n\016apollo.p" +
-      "atientB\021PatientOuterClassZ0gitlab.yzygs." +
-      "com/physician/idl/go/apollo/patientb\006pro" +
-      "to3"
+      "\223\002\r\022\013/v1/patient\022\206\001\n\017FastPatientList\0223.a" +
+      "pollo.patient.FastMedicalRecordPatientLi" +
+      "stRequest\032\034.apollo.patient.ListResponse\"" +
+      " \202\323\344\223\002\032\022\030/v1/patient/fast_patient\022<\n\003Get" +
+      "\022\032.apollo.patient.GetRequest\032\027.apollo.pa" +
+      "tient.Patient\"\000BU\n\016apollo.patientB\021Patie" +
+      "ntOuterClassZ0gitlab.yzygs.com/physician" +
+      "/idl/go/apollo/patientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
