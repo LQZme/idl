@@ -2651,9 +2651,53 @@
 				]
 			}
 		},
+<<<<<<< HEAD
 		"/v1/external_treatment_execution_plan": {
 			"get": {
 				"operationId": "ExternalTreatmentExecutionPlanService_List",
+=======
+		"/v1/external_treatment_medical_advice/search": {
+			"get": {
+				"operationId": "ExternalTreatmentMedicalAdviceService_SearchPlan",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/external_treatment_medical_adviceSearchPlanResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "搜索外治方案",
+				"tags": [
+					"ExternalTreatmentMedicalAdviceService"
+				]
+			}
+		},
+		"/v1/external_treatment_medical_advice/{id}": {
+			"delete": {
+				"operationId": "ExternalTreatmentMedicalAdviceService_Delete",
+>>>>>>> 6d654bca71c109af238c55dea4688320cd912a47
 				"parameters": [
 					{
 						"format": "int64",
@@ -2882,7 +2926,45 @@
 				]
 			}
 		},
+<<<<<<< HEAD
 		"/v1/external_treatment_execution_plan/record/{id}": {
+=======
+		"/v1/external_treatment_plan/batch": {
+			"put": {
+				"operationId": "ExternalTreatmentPlanService_BatchChangeStatus",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planBatchChangePlanStatusRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量启用、停用",
+				"tags": [
+					"ExternalTreatmentPlanService"
+				]
+			}
+		},
+		"/v1/external_treatment_plan/{code}": {
+>>>>>>> 6d654bca71c109af238c55dea4688320cd912a47
 			"put": {
 				"operationId": "ExternalTreatmentExecutionPlanService_Exec",
 				"parameters": [
@@ -3050,44 +3132,6 @@
 				]
 			}
 		},
-		"/v1/external_treatment_medical_advice/search": {
-			"get": {
-				"operationId": "ExternalTreatmentMedicalAdviceService_SearchPlan",
-				"parameters": [
-					{
-						"in": "query",
-						"name": "search_body",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "机构code",
-						"in": "query",
-						"name": "mechanism_code",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/external_treatment_medical_adviceSearchPlanResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "搜索外治方案",
-				"tags": [
-					"ExternalTreatmentMedicalAdviceService"
-				]
-			}
-		},
 		"/v1/external_treatment_medical_advice/{id}": {
 			"delete": {
 				"operationId": "ExternalTreatmentMedicalAdviceService_Delete",
@@ -3234,9 +3278,51 @@
 				"tags": [
 					"ExternalTreatmentPlanService"
 				]
+<<<<<<< HEAD
 			},
 			"put": {
 				"operationId": "ExternalTreatmentPlanService_Update",
+=======
+			}
+		},
+		"/v1/external_treatment_plan_allocation/batch": {
+			"put": {
+				"operationId": "ExternalTreatmentPlanAllocationService_BatchChangeStatus",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/external_treatment_planBatchChangeStatusRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量启用、停用",
+				"tags": [
+					"ExternalTreatmentPlanAllocationService"
+				]
+			}
+		},
+		"/v1/external_treatment_plan_allocation/upload": {
+			"post": {
+				"operationId": "ExternalTreatmentAllocationService_UploadImage",
+>>>>>>> 6d654bca71c109af238c55dea4688320cd912a47
 				"parameters": [
 					{
 						"in": "body",
@@ -3262,40 +3348,6 @@
 					}
 				},
 				"summary": "更新",
-				"tags": [
-					"ExternalTreatmentPlanService"
-				]
-			}
-		},
-		"/v1/external_treatment_plan/batch": {
-			"put": {
-				"operationId": "ExternalTreatmentPlanService_BatchChangeStatus",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/external_treatment_planBatchChangePlanStatusRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "批量启用、停用",
 				"tags": [
 					"ExternalTreatmentPlanService"
 				]
@@ -3491,40 +3543,6 @@
 				"summary": "创建外治方案配置",
 				"tags": [
 					"ExternalTreatmentAllocationService"
-				]
-			}
-		},
-		"/v1/external_treatment_plan_allocation/batch": {
-			"put": {
-				"operationId": "ExternalTreatmentPlanAllocationService_BatchChangeStatus",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/external_treatment_planBatchChangeStatusRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "批量启用、停用",
-				"tags": [
-					"ExternalTreatmentPlanAllocationService"
 				]
 			}
 		},
@@ -4088,7 +4106,45 @@
 				"tags": [
 					"GlobalExternalTreatmentPlanService"
 				]
+<<<<<<< HEAD
 			},
+=======
+			}
+		},
+		"/v1/image_check/retry": {
+			"post": {
+				"operationId": "ImageCheckService_Retry",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/image_checkRetryRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/image_checkRetryResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"ImageCheckService"
+				]
+			}
+		},
+		"/v1/infrared/check": {
+>>>>>>> 6d654bca71c109af238c55dea4688320cd912a47
 			"post": {
 				"operationId": "GlobalExternalTreatmentPlanService_Create",
 				"parameters": [
@@ -4536,38 +4592,6 @@
 				"summary": "获取全局配置列表",
 				"tags": [
 					"MechanismConfigService"
-				]
-			}
-		},
-		"/v1/image_check/retry": {
-			"post": {
-				"operationId": "ImageCheckService_Retry",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/image_checkRetryRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/image_checkRetryResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"tags": [
-					"ImageCheckService"
 				]
 			}
 		},
@@ -24996,14 +25020,6 @@
 					"title": "名称",
 					"type": "string"
 				},
-				"pinyin": {
-					"title": "拼音全拼",
-					"type": "string"
-				},
-				"pinyin_mf": {
-					"title": "拼音声目",
-					"type": "string"
-				},
 				"shorthand_code": {
 					"title": "速记码",
 					"type": "string"
@@ -25645,8 +25661,21 @@
 					"title": "姓名",
 					"type": "string"
 				},
+<<<<<<< HEAD
 				"occupation": {
 					"title": "职业",
+=======
+				"pinyin": {
+					"title": "拼音全拼",
+					"type": "string"
+				},
+				"pinyin_mf": {
+					"title": "拼音声目",
+					"type": "string"
+				},
+				"shorthand_code": {
+					"title": "速记码",
+>>>>>>> 6d654bca71c109af238c55dea4688320cd912a47
 					"type": "string"
 				},
 				"outpatient_id": {
