@@ -27,7 +27,7 @@ type PatientServiceClient interface {
 	// 患者列表
 	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 快速就诊患者列表
-	FastMedicalRecordPatientList(ctx context.Context, in *FastMedicalRecordPatientListRequest, opts ...grpc.CallOption) (*ListResponse, error)
+	FastPatientList(ctx context.Context, in *FastMedicalRecordPatientListRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 获取患者详情
 	Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*Patient, error)
 }
@@ -58,9 +58,9 @@ func (c *patientServiceClient) List(ctx context.Context, in *ListRequest, opts .
 	return out, nil
 }
 
-func (c *patientServiceClient) FastMedicalRecordPatientList(ctx context.Context, in *FastMedicalRecordPatientListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
+func (c *patientServiceClient) FastPatientList(ctx context.Context, in *FastMedicalRecordPatientListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
 	out := new(ListResponse)
-	err := c.cc.Invoke(ctx, "/apollo.patient.PatientService/FastMedicalRecordPatientList", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/apollo.patient.PatientService/FastPatientList", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -85,7 +85,7 @@ type PatientServiceServer interface {
 	// 患者列表
 	List(context.Context, *ListRequest) (*ListResponse, error)
 	// 快速就诊患者列表
-	FastMedicalRecordPatientList(context.Context, *FastMedicalRecordPatientListRequest) (*ListResponse, error)
+	FastPatientList(context.Context, *FastMedicalRecordPatientListRequest) (*ListResponse, error)
 	// 获取患者详情
 	Get(context.Context, *GetRequest) (*Patient, error)
 	mustEmbedUnimplementedPatientServiceServer()
@@ -101,8 +101,8 @@ func (UnimplementedPatientServiceServer) CreateUpdate(context.Context, *Patient)
 func (UnimplementedPatientServiceServer) List(context.Context, *ListRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
-func (UnimplementedPatientServiceServer) FastMedicalRecordPatientList(context.Context, *FastMedicalRecordPatientListRequest) (*ListResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method FastMedicalRecordPatientList not implemented")
+func (UnimplementedPatientServiceServer) FastPatientList(context.Context, *FastMedicalRecordPatientListRequest) (*ListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method FastPatientList not implemented")
 }
 func (UnimplementedPatientServiceServer) Get(context.Context, *GetRequest) (*Patient, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
@@ -156,20 +156,20 @@ func _PatientService_List_Handler(srv interface{}, ctx context.Context, dec func
 	return interceptor(ctx, in, info, handler)
 }
 
-func _PatientService_FastMedicalRecordPatientList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _PatientService_FastPatientList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(FastMedicalRecordPatientListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(PatientServiceServer).FastMedicalRecordPatientList(ctx, in)
+		return srv.(PatientServiceServer).FastPatientList(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.patient.PatientService/FastMedicalRecordPatientList",
+		FullMethod: "/apollo.patient.PatientService/FastPatientList",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PatientServiceServer).FastMedicalRecordPatientList(ctx, req.(*FastMedicalRecordPatientListRequest))
+		return srv.(PatientServiceServer).FastPatientList(ctx, req.(*FastMedicalRecordPatientListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -208,8 +208,8 @@ var PatientService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _PatientService_List_Handler,
 		},
 		{
-			MethodName: "FastMedicalRecordPatientList",
-			Handler:    _PatientService_FastMedicalRecordPatientList_Handler,
+			MethodName: "FastPatientList",
+			Handler:    _PatientService_FastPatientList_Handler,
 		},
 		{
 			MethodName: "Get",
