@@ -45,6 +45,8 @@ message ExaminationMedicalAdvice {
   string update_time = 14; // 更新时间
   string creator = 16; // 创建人
   string examination_no = 17; // 检查单号
+  string western_medicine_main_diagnosis = 18; // 西医主要诊断
+  string chinese_medicine_diagnosis = 19; // 中医诊断
 }
 
 message GetResponse {
