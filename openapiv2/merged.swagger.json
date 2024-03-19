@@ -14041,6 +14041,14 @@
 					"title": "id",
 					"type": "string"
 				},
+				"operation_time": {
+					"title": "操作时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
+					"type": "string"
+				},
 				"report_ids": {
 					"items": {
 						"type": "string"

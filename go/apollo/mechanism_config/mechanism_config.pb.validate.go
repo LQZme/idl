@@ -822,6 +822,10 @@ func (m *ConfigItems) validate(all bool) error {
 
 	// no validation rules for Id
 
+	// no validation rules for Operator
+
+	// no validation rules for OperationTime
+
 	if len(errors) > 0 {
 		return ConfigItemsMultiError(errors)
 	}
