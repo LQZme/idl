@@ -161,150 +161,15 @@ func (m *PainLabelListQueryResponse) validate(all bool) error {
 
 	var errors []error
 
-	if all {
-		switch v := interface{}(m.GetAsk()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, PainLabelListQueryResponseValidationError{
-					field:  "Ask",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, PainLabelListQueryResponseValidationError{
-					field:  "Ask",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetAsk()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return PainLabelListQueryResponseValidationError{
-				field:  "Ask",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
+	// no validation rules for Ask
 
-	if all {
-		switch v := interface{}(m.GetObserve()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, PainLabelListQueryResponseValidationError{
-					field:  "Observe",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, PainLabelListQueryResponseValidationError{
-					field:  "Observe",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetObserve()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return PainLabelListQueryResponseValidationError{
-				field:  "Observe",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
+	// no validation rules for Observe
 
-	if all {
-		switch v := interface{}(m.GetTouch()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, PainLabelListQueryResponseValidationError{
-					field:  "Touch",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, PainLabelListQueryResponseValidationError{
-					field:  "Touch",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetTouch()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return PainLabelListQueryResponseValidationError{
-				field:  "Touch",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
+	// no validation rules for Touch
 
-	if all {
-		switch v := interface{}(m.GetInspect()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, PainLabelListQueryResponseValidationError{
-					field:  "Inspect",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, PainLabelListQueryResponseValidationError{
-					field:  "Inspect",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetInspect()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return PainLabelListQueryResponseValidationError{
-				field:  "Inspect",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
+	// no validation rules for Inspect
 
-	if all {
-		switch v := interface{}(m.GetDiagnosis()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, PainLabelListQueryResponseValidationError{
-					field:  "Diagnosis",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, PainLabelListQueryResponseValidationError{
-					field:  "Diagnosis",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetDiagnosis()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return PainLabelListQueryResponseValidationError{
-				field:  "Diagnosis",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
+	// no validation rules for Diagnosis
 
 	if len(errors) > 0 {
 		return PainLabelListQueryResponseMultiError(errors)

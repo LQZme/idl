@@ -515,79 +515,34 @@ public final class ShoulderServiceClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.google.protobuf.BoolValue ask = 1;</code>
-     * @return Whether the ask field is set.
-     */
-    boolean hasAsk();
-    /**
-     * <code>.google.protobuf.BoolValue ask = 1;</code>
+     * <code>bool ask = 1;</code>
      * @return The ask.
      */
-    com.google.protobuf.BoolValue getAsk();
-    /**
-     * <code>.google.protobuf.BoolValue ask = 1;</code>
-     */
-    com.google.protobuf.BoolValueOrBuilder getAskOrBuilder();
+    boolean getAsk();
 
     /**
-     * <code>.google.protobuf.Int32Value observe = 2;</code>
-     * @return Whether the observe field is set.
-     */
-    boolean hasObserve();
-    /**
-     * <code>.google.protobuf.Int32Value observe = 2;</code>
+     * <code>int32 observe = 2;</code>
      * @return The observe.
      */
-    com.google.protobuf.Int32Value getObserve();
-    /**
-     * <code>.google.protobuf.Int32Value observe = 2;</code>
-     */
-    com.google.protobuf.Int32ValueOrBuilder getObserveOrBuilder();
+    int getObserve();
 
     /**
-     * <code>.google.protobuf.BoolValue touch = 3;</code>
-     * @return Whether the touch field is set.
-     */
-    boolean hasTouch();
-    /**
-     * <code>.google.protobuf.BoolValue touch = 3;</code>
+     * <code>bool touch = 3;</code>
      * @return The touch.
      */
-    com.google.protobuf.BoolValue getTouch();
-    /**
-     * <code>.google.protobuf.BoolValue touch = 3;</code>
-     */
-    com.google.protobuf.BoolValueOrBuilder getTouchOrBuilder();
+    boolean getTouch();
 
     /**
-     * <code>.google.protobuf.BoolValue inspect = 4;</code>
-     * @return Whether the inspect field is set.
-     */
-    boolean hasInspect();
-    /**
-     * <code>.google.protobuf.BoolValue inspect = 4;</code>
+     * <code>bool inspect = 4;</code>
      * @return The inspect.
      */
-    com.google.protobuf.BoolValue getInspect();
-    /**
-     * <code>.google.protobuf.BoolValue inspect = 4;</code>
-     */
-    com.google.protobuf.BoolValueOrBuilder getInspectOrBuilder();
+    boolean getInspect();
 
     /**
-     * <code>.google.protobuf.BoolValue diagnosis = 5;</code>
-     * @return Whether the diagnosis field is set.
-     */
-    boolean hasDiagnosis();
-    /**
-     * <code>.google.protobuf.BoolValue diagnosis = 5;</code>
+     * <code>bool diagnosis = 5;</code>
      * @return The diagnosis.
      */
-    com.google.protobuf.BoolValue getDiagnosis();
-    /**
-     * <code>.google.protobuf.BoolValue diagnosis = 5;</code>
-     */
-    com.google.protobuf.BoolValueOrBuilder getDiagnosisOrBuilder();
+    boolean getDiagnosis();
   }
   /**
    * Protobuf type {@code perseus.painLabelListQueryResponse}
@@ -625,133 +580,58 @@ public final class ShoulderServiceClass {
     }
 
     public static final int ASK_FIELD_NUMBER = 1;
-    private com.google.protobuf.BoolValue ask_;
+    private boolean ask_ = false;
     /**
-     * <code>.google.protobuf.BoolValue ask = 1;</code>
-     * @return Whether the ask field is set.
-     */
-    @java.lang.Override
-    public boolean hasAsk() {
-      return ask_ != null;
-    }
-    /**
-     * <code>.google.protobuf.BoolValue ask = 1;</code>
+     * <code>bool ask = 1;</code>
      * @return The ask.
      */
     @java.lang.Override
-    public com.google.protobuf.BoolValue getAsk() {
-      return ask_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : ask_;
-    }
-    /**
-     * <code>.google.protobuf.BoolValue ask = 1;</code>
-     */
-    @java.lang.Override
-    public com.google.protobuf.BoolValueOrBuilder getAskOrBuilder() {
-      return ask_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : ask_;
+    public boolean getAsk() {
+      return ask_;
     }
 
     public static final int OBSERVE_FIELD_NUMBER = 2;
-    private com.google.protobuf.Int32Value observe_;
+    private int observe_ = 0;
     /**
-     * <code>.google.protobuf.Int32Value observe = 2;</code>
-     * @return Whether the observe field is set.
-     */
-    @java.lang.Override
-    public boolean hasObserve() {
-      return observe_ != null;
-    }
-    /**
-     * <code>.google.protobuf.Int32Value observe = 2;</code>
+     * <code>int32 observe = 2;</code>
      * @return The observe.
      */
     @java.lang.Override
-    public com.google.protobuf.Int32Value getObserve() {
-      return observe_ == null ? com.google.protobuf.Int32Value.getDefaultInstance() : observe_;
-    }
-    /**
-     * <code>.google.protobuf.Int32Value observe = 2;</code>
-     */
-    @java.lang.Override
-    public com.google.protobuf.Int32ValueOrBuilder getObserveOrBuilder() {
-      return observe_ == null ? com.google.protobuf.Int32Value.getDefaultInstance() : observe_;
+    public int getObserve() {
+      return observe_;
     }
 
     public static final int TOUCH_FIELD_NUMBER = 3;
-    private com.google.protobuf.BoolValue touch_;
+    private boolean touch_ = false;
     /**
-     * <code>.google.protobuf.BoolValue touch = 3;</code>
-     * @return Whether the touch field is set.
-     */
-    @java.lang.Override
-    public boolean hasTouch() {
-      return touch_ != null;
-    }
-    /**
-     * <code>.google.protobuf.BoolValue touch = 3;</code>
+     * <code>bool touch = 3;</code>
      * @return The touch.
      */
     @java.lang.Override
-    public com.google.protobuf.BoolValue getTouch() {
-      return touch_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : touch_;
-    }
-    /**
-     * <code>.google.protobuf.BoolValue touch = 3;</code>
-     */
-    @java.lang.Override
-    public com.google.protobuf.BoolValueOrBuilder getTouchOrBuilder() {
-      return touch_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : touch_;
+    public boolean getTouch() {
+      return touch_;
     }
 
     public static final int INSPECT_FIELD_NUMBER = 4;
-    private com.google.protobuf.BoolValue inspect_;
+    private boolean inspect_ = false;
     /**
-     * <code>.google.protobuf.BoolValue inspect = 4;</code>
-     * @return Whether the inspect field is set.
-     */
-    @java.lang.Override
-    public boolean hasInspect() {
-      return inspect_ != null;
-    }
-    /**
-     * <code>.google.protobuf.BoolValue inspect = 4;</code>
+     * <code>bool inspect = 4;</code>
      * @return The inspect.
      */
     @java.lang.Override
-    public com.google.protobuf.BoolValue getInspect() {
-      return inspect_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : inspect_;
-    }
-    /**
-     * <code>.google.protobuf.BoolValue inspect = 4;</code>
-     */
-    @java.lang.Override
-    public com.google.protobuf.BoolValueOrBuilder getInspectOrBuilder() {
-      return inspect_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : inspect_;
+    public boolean getInspect() {
+      return inspect_;
     }
 
     public static final int DIAGNOSIS_FIELD_NUMBER = 5;
-    private com.google.protobuf.BoolValue diagnosis_;
+    private boolean diagnosis_ = false;
     /**
-     * <code>.google.protobuf.BoolValue diagnosis = 5;</code>
-     * @return Whether the diagnosis field is set.
-     */
-    @java.lang.Override
-    public boolean hasDiagnosis() {
-      return diagnosis_ != null;
-    }
-    /**
-     * <code>.google.protobuf.BoolValue diagnosis = 5;</code>
+     * <code>bool diagnosis = 5;</code>
      * @return The diagnosis.
      */
     @java.lang.Override
-    public com.google.protobuf.BoolValue getDiagnosis() {
-      return diagnosis_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : diagnosis_;
-    }
-    /**
-     * <code>.google.protobuf.BoolValue diagnosis = 5;</code>
-     */
-    @java.lang.Override
-    public com.google.protobuf.BoolValueOrBuilder getDiagnosisOrBuilder() {
-      return diagnosis_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : diagnosis_;
+    public boolean getDiagnosis() {
+      return diagnosis_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -768,20 +648,20 @@ public final class ShoulderServiceClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (ask_ != null) {
-        output.writeMessage(1, getAsk());
+      if (ask_ != false) {
+        output.writeBool(1, ask_);
       }
-      if (observe_ != null) {
-        output.writeMessage(2, getObserve());
+      if (observe_ != 0) {
+        output.writeInt32(2, observe_);
       }
-      if (touch_ != null) {
-        output.writeMessage(3, getTouch());
+      if (touch_ != false) {
+        output.writeBool(3, touch_);
       }
-      if (inspect_ != null) {
-        output.writeMessage(4, getInspect());
+      if (inspect_ != false) {
+        output.writeBool(4, inspect_);
       }
-      if (diagnosis_ != null) {
-        output.writeMessage(5, getDiagnosis());
+      if (diagnosis_ != false) {
+        output.writeBool(5, diagnosis_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -792,25 +672,25 @@ public final class ShoulderServiceClass {
       if (size != -1) return size;
 
       size = 0;
-      if (ask_ != null) {
+      if (ask_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getAsk());
+          .computeBoolSize(1, ask_);
       }
-      if (observe_ != null) {
+      if (observe_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getObserve());
+          .computeInt32Size(2, observe_);
       }
-      if (touch_ != null) {
+      if (touch_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getTouch());
+          .computeBoolSize(3, touch_);
       }
-      if (inspect_ != null) {
+      if (inspect_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getInspect());
+          .computeBoolSize(4, inspect_);
       }
-      if (diagnosis_ != null) {
+      if (diagnosis_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getDiagnosis());
+          .computeBoolSize(5, diagnosis_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -827,31 +707,16 @@ public final class ShoulderServiceClass {
       }
       perseus.ShoulderServiceClass.painLabelListQueryResponse other = (perseus.ShoulderServiceClass.painLabelListQueryResponse) obj;
 
-      if (hasAsk() != other.hasAsk()) return false;
-      if (hasAsk()) {
-        if (!getAsk()
-            .equals(other.getAsk())) return false;
-      }
-      if (hasObserve() != other.hasObserve()) return false;
-      if (hasObserve()) {
-        if (!getObserve()
-            .equals(other.getObserve())) return false;
-      }
-      if (hasTouch() != other.hasTouch()) return false;
-      if (hasTouch()) {
-        if (!getTouch()
-            .equals(other.getTouch())) return false;
-      }
-      if (hasInspect() != other.hasInspect()) return false;
-      if (hasInspect()) {
-        if (!getInspect()
-            .equals(other.getInspect())) return false;
-      }
-      if (hasDiagnosis() != other.hasDiagnosis()) return false;
-      if (hasDiagnosis()) {
-        if (!getDiagnosis()
-            .equals(other.getDiagnosis())) return false;
-      }
+      if (getAsk()
+          != other.getAsk()) return false;
+      if (getObserve()
+          != other.getObserve()) return false;
+      if (getTouch()
+          != other.getTouch()) return false;
+      if (getInspect()
+          != other.getInspect()) return false;
+      if (getDiagnosis()
+          != other.getDiagnosis()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -863,26 +728,20 @@ public final class ShoulderServiceClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasAsk()) {
-        hash = (37 * hash) + ASK_FIELD_NUMBER;
-        hash = (53 * hash) + getAsk().hashCode();
-      }
-      if (hasObserve()) {
-        hash = (37 * hash) + OBSERVE_FIELD_NUMBER;
-        hash = (53 * hash) + getObserve().hashCode();
-      }
-      if (hasTouch()) {
-        hash = (37 * hash) + TOUCH_FIELD_NUMBER;
-        hash = (53 * hash) + getTouch().hashCode();
-      }
-      if (hasInspect()) {
-        hash = (37 * hash) + INSPECT_FIELD_NUMBER;
-        hash = (53 * hash) + getInspect().hashCode();
-      }
-      if (hasDiagnosis()) {
-        hash = (37 * hash) + DIAGNOSIS_FIELD_NUMBER;
-        hash = (53 * hash) + getDiagnosis().hashCode();
-      }
+      hash = (37 * hash) + ASK_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getAsk());
+      hash = (37 * hash) + OBSERVE_FIELD_NUMBER;
+      hash = (53 * hash) + getObserve();
+      hash = (37 * hash) + TOUCH_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getTouch());
+      hash = (37 * hash) + INSPECT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getInspect());
+      hash = (37 * hash) + DIAGNOSIS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getDiagnosis());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1014,31 +873,11 @@ public final class ShoulderServiceClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        ask_ = null;
-        if (askBuilder_ != null) {
-          askBuilder_.dispose();
-          askBuilder_ = null;
-        }
-        observe_ = null;
-        if (observeBuilder_ != null) {
-          observeBuilder_.dispose();
-          observeBuilder_ = null;
-        }
-        touch_ = null;
-        if (touchBuilder_ != null) {
-          touchBuilder_.dispose();
-          touchBuilder_ = null;
-        }
-        inspect_ = null;
-        if (inspectBuilder_ != null) {
-          inspectBuilder_.dispose();
-          inspectBuilder_ = null;
-        }
-        diagnosis_ = null;
-        if (diagnosisBuilder_ != null) {
-          diagnosisBuilder_.dispose();
-          diagnosisBuilder_ = null;
-        }
+        ask_ = false;
+        observe_ = 0;
+        touch_ = false;
+        inspect_ = false;
+        diagnosis_ = false;
         return this;
       }
 
@@ -1073,29 +912,19 @@ public final class ShoulderServiceClass {
       private void buildPartial0(perseus.ShoulderServiceClass.painLabelListQueryResponse result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.ask_ = askBuilder_ == null
-              ? ask_
-              : askBuilder_.build();
+          result.ask_ = ask_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.observe_ = observeBuilder_ == null
-              ? observe_
-              : observeBuilder_.build();
+          result.observe_ = observe_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.touch_ = touchBuilder_ == null
-              ? touch_
-              : touchBuilder_.build();
+          result.touch_ = touch_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.inspect_ = inspectBuilder_ == null
-              ? inspect_
-              : inspectBuilder_.build();
+          result.inspect_ = inspect_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.diagnosis_ = diagnosisBuilder_ == null
-              ? diagnosis_
-              : diagnosisBuilder_.build();
+          result.diagnosis_ = diagnosis_;
         }
       }
 
@@ -1143,20 +972,20 @@ public final class ShoulderServiceClass {
 
       public Builder mergeFrom(perseus.ShoulderServiceClass.painLabelListQueryResponse other) {
         if (other == perseus.ShoulderServiceClass.painLabelListQueryResponse.getDefaultInstance()) return this;
-        if (other.hasAsk()) {
-          mergeAsk(other.getAsk());
+        if (other.getAsk() != false) {
+          setAsk(other.getAsk());
         }
-        if (other.hasObserve()) {
-          mergeObserve(other.getObserve());
+        if (other.getObserve() != 0) {
+          setObserve(other.getObserve());
         }
-        if (other.hasTouch()) {
-          mergeTouch(other.getTouch());
+        if (other.getTouch() != false) {
+          setTouch(other.getTouch());
         }
-        if (other.hasInspect()) {
-          mergeInspect(other.getInspect());
+        if (other.getInspect() != false) {
+          setInspect(other.getInspect());
         }
-        if (other.hasDiagnosis()) {
-          mergeDiagnosis(other.getDiagnosis());
+        if (other.getDiagnosis() != false) {
+          setDiagnosis(other.getDiagnosis());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1184,41 +1013,31 @@ public final class ShoulderServiceClass {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                input.readMessage(
-                    getAskFieldBuilder().getBuilder(),
-                    extensionRegistry);
+              case 8: {
+                ask_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
-              case 18: {
-                input.readMessage(
-                    getObserveFieldBuilder().getBuilder(),
-                    extensionRegistry);
+              } // case 8
+              case 16: {
+                observe_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
-              case 26: {
-                input.readMessage(
-                    getTouchFieldBuilder().getBuilder(),
-                    extensionRegistry);
+              } // case 16
+              case 24: {
+                touch_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
-              case 34: {
-                input.readMessage(
-                    getInspectFieldBuilder().getBuilder(),
-                    extensionRegistry);
+              } // case 24
+              case 32: {
+                inspect_ = input.readBool();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 34
-              case 42: {
-                input.readMessage(
-                    getDiagnosisFieldBuilder().getBuilder(),
-                    extensionRegistry);
+              } // case 32
+              case 40: {
+                diagnosis_ = input.readBool();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 42
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1236,599 +1055,164 @@ public final class ShoulderServiceClass {
       }
       private int bitField0_;
 
-      private com.google.protobuf.BoolValue ask_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder> askBuilder_;
+      private boolean ask_ ;
       /**
-       * <code>.google.protobuf.BoolValue ask = 1;</code>
-       * @return Whether the ask field is set.
-       */
-      public boolean hasAsk() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <code>.google.protobuf.BoolValue ask = 1;</code>
+       * <code>bool ask = 1;</code>
        * @return The ask.
        */
-      public com.google.protobuf.BoolValue getAsk() {
-        if (askBuilder_ == null) {
-          return ask_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : ask_;
-        } else {
-          return askBuilder_.getMessage();
-        }
+      @java.lang.Override
+      public boolean getAsk() {
+        return ask_;
       }
       /**
-       * <code>.google.protobuf.BoolValue ask = 1;</code>
+       * <code>bool ask = 1;</code>
+       * @param value The ask to set.
+       * @return This builder for chaining.
        */
-      public Builder setAsk(com.google.protobuf.BoolValue value) {
-        if (askBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          ask_ = value;
-        } else {
-          askBuilder_.setMessage(value);
-        }
+      public Builder setAsk(boolean value) {
+
+        ask_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.google.protobuf.BoolValue ask = 1;</code>
-       */
-      public Builder setAsk(
-          com.google.protobuf.BoolValue.Builder builderForValue) {
-        if (askBuilder_ == null) {
-          ask_ = builderForValue.build();
-        } else {
-          askBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.google.protobuf.BoolValue ask = 1;</code>
-       */
-      public Builder mergeAsk(com.google.protobuf.BoolValue value) {
-        if (askBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            ask_ != null &&
-            ask_ != com.google.protobuf.BoolValue.getDefaultInstance()) {
-            getAskBuilder().mergeFrom(value);
-          } else {
-            ask_ = value;
-          }
-        } else {
-          askBuilder_.mergeFrom(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.google.protobuf.BoolValue ask = 1;</code>
+       * <code>bool ask = 1;</code>
+       * @return This builder for chaining.
        */
       public Builder clearAsk() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        ask_ = null;
-        if (askBuilder_ != null) {
-          askBuilder_.dispose();
-          askBuilder_ = null;
-        }
+        ask_ = false;
         onChanged();
         return this;
-      }
-      /**
-       * <code>.google.protobuf.BoolValue ask = 1;</code>
-       */
-      public com.google.protobuf.BoolValue.Builder getAskBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return getAskFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.google.protobuf.BoolValue ask = 1;</code>
-       */
-      public com.google.protobuf.BoolValueOrBuilder getAskOrBuilder() {
-        if (askBuilder_ != null) {
-          return askBuilder_.getMessageOrBuilder();
-        } else {
-          return ask_ == null ?
-              com.google.protobuf.BoolValue.getDefaultInstance() : ask_;
-        }
-      }
-      /**
-       * <code>.google.protobuf.BoolValue ask = 1;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder> 
-          getAskFieldBuilder() {
-        if (askBuilder_ == null) {
-          askBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder>(
-                  getAsk(),
-                  getParentForChildren(),
-                  isClean());
-          ask_ = null;
-        }
-        return askBuilder_;
       }
 
-      private com.google.protobuf.Int32Value observe_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          com.google.protobuf.Int32Value, com.google.protobuf.Int32Value.Builder, com.google.protobuf.Int32ValueOrBuilder> observeBuilder_;
+      private int observe_ ;
       /**
-       * <code>.google.protobuf.Int32Value observe = 2;</code>
-       * @return Whether the observe field is set.
-       */
-      public boolean hasObserve() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <code>.google.protobuf.Int32Value observe = 2;</code>
+       * <code>int32 observe = 2;</code>
        * @return The observe.
        */
-      public com.google.protobuf.Int32Value getObserve() {
-        if (observeBuilder_ == null) {
-          return observe_ == null ? com.google.protobuf.Int32Value.getDefaultInstance() : observe_;
-        } else {
-          return observeBuilder_.getMessage();
-        }
+      @java.lang.Override
+      public int getObserve() {
+        return observe_;
       }
       /**
-       * <code>.google.protobuf.Int32Value observe = 2;</code>
+       * <code>int32 observe = 2;</code>
+       * @param value The observe to set.
+       * @return This builder for chaining.
        */
-      public Builder setObserve(com.google.protobuf.Int32Value value) {
-        if (observeBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          observe_ = value;
-        } else {
-          observeBuilder_.setMessage(value);
-        }
+      public Builder setObserve(int value) {
+
+        observe_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.google.protobuf.Int32Value observe = 2;</code>
-       */
-      public Builder setObserve(
-          com.google.protobuf.Int32Value.Builder builderForValue) {
-        if (observeBuilder_ == null) {
-          observe_ = builderForValue.build();
-        } else {
-          observeBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.google.protobuf.Int32Value observe = 2;</code>
-       */
-      public Builder mergeObserve(com.google.protobuf.Int32Value value) {
-        if (observeBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            observe_ != null &&
-            observe_ != com.google.protobuf.Int32Value.getDefaultInstance()) {
-            getObserveBuilder().mergeFrom(value);
-          } else {
-            observe_ = value;
-          }
-        } else {
-          observeBuilder_.mergeFrom(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.google.protobuf.Int32Value observe = 2;</code>
+       * <code>int32 observe = 2;</code>
+       * @return This builder for chaining.
        */
       public Builder clearObserve() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        observe_ = null;
-        if (observeBuilder_ != null) {
-          observeBuilder_.dispose();
-          observeBuilder_ = null;
-        }
+        observe_ = 0;
         onChanged();
         return this;
-      }
-      /**
-       * <code>.google.protobuf.Int32Value observe = 2;</code>
-       */
-      public com.google.protobuf.Int32Value.Builder getObserveBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return getObserveFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.google.protobuf.Int32Value observe = 2;</code>
-       */
-      public com.google.protobuf.Int32ValueOrBuilder getObserveOrBuilder() {
-        if (observeBuilder_ != null) {
-          return observeBuilder_.getMessageOrBuilder();
-        } else {
-          return observe_ == null ?
-              com.google.protobuf.Int32Value.getDefaultInstance() : observe_;
-        }
-      }
-      /**
-       * <code>.google.protobuf.Int32Value observe = 2;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          com.google.protobuf.Int32Value, com.google.protobuf.Int32Value.Builder, com.google.protobuf.Int32ValueOrBuilder> 
-          getObserveFieldBuilder() {
-        if (observeBuilder_ == null) {
-          observeBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              com.google.protobuf.Int32Value, com.google.protobuf.Int32Value.Builder, com.google.protobuf.Int32ValueOrBuilder>(
-                  getObserve(),
-                  getParentForChildren(),
-                  isClean());
-          observe_ = null;
-        }
-        return observeBuilder_;
       }
 
-      private com.google.protobuf.BoolValue touch_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder> touchBuilder_;
+      private boolean touch_ ;
       /**
-       * <code>.google.protobuf.BoolValue touch = 3;</code>
-       * @return Whether the touch field is set.
-       */
-      public boolean hasTouch() {
-        return ((bitField0_ & 0x00000004) != 0);
-      }
-      /**
-       * <code>.google.protobuf.BoolValue touch = 3;</code>
+       * <code>bool touch = 3;</code>
        * @return The touch.
        */
-      public com.google.protobuf.BoolValue getTouch() {
-        if (touchBuilder_ == null) {
-          return touch_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : touch_;
-        } else {
-          return touchBuilder_.getMessage();
-        }
+      @java.lang.Override
+      public boolean getTouch() {
+        return touch_;
       }
       /**
-       * <code>.google.protobuf.BoolValue touch = 3;</code>
+       * <code>bool touch = 3;</code>
+       * @param value The touch to set.
+       * @return This builder for chaining.
        */
-      public Builder setTouch(com.google.protobuf.BoolValue value) {
-        if (touchBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          touch_ = value;
-        } else {
-          touchBuilder_.setMessage(value);
-        }
+      public Builder setTouch(boolean value) {
+
+        touch_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.google.protobuf.BoolValue touch = 3;</code>
-       */
-      public Builder setTouch(
-          com.google.protobuf.BoolValue.Builder builderForValue) {
-        if (touchBuilder_ == null) {
-          touch_ = builderForValue.build();
-        } else {
-          touchBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.google.protobuf.BoolValue touch = 3;</code>
-       */
-      public Builder mergeTouch(com.google.protobuf.BoolValue value) {
-        if (touchBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
-            touch_ != null &&
-            touch_ != com.google.protobuf.BoolValue.getDefaultInstance()) {
-            getTouchBuilder().mergeFrom(value);
-          } else {
-            touch_ = value;
-          }
-        } else {
-          touchBuilder_.mergeFrom(value);
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.google.protobuf.BoolValue touch = 3;</code>
+       * <code>bool touch = 3;</code>
+       * @return This builder for chaining.
        */
       public Builder clearTouch() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        touch_ = null;
-        if (touchBuilder_ != null) {
-          touchBuilder_.dispose();
-          touchBuilder_ = null;
-        }
+        touch_ = false;
         onChanged();
         return this;
-      }
-      /**
-       * <code>.google.protobuf.BoolValue touch = 3;</code>
-       */
-      public com.google.protobuf.BoolValue.Builder getTouchBuilder() {
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return getTouchFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.google.protobuf.BoolValue touch = 3;</code>
-       */
-      public com.google.protobuf.BoolValueOrBuilder getTouchOrBuilder() {
-        if (touchBuilder_ != null) {
-          return touchBuilder_.getMessageOrBuilder();
-        } else {
-          return touch_ == null ?
-              com.google.protobuf.BoolValue.getDefaultInstance() : touch_;
-        }
-      }
-      /**
-       * <code>.google.protobuf.BoolValue touch = 3;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder> 
-          getTouchFieldBuilder() {
-        if (touchBuilder_ == null) {
-          touchBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder>(
-                  getTouch(),
-                  getParentForChildren(),
-                  isClean());
-          touch_ = null;
-        }
-        return touchBuilder_;
       }
 
-      private com.google.protobuf.BoolValue inspect_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder> inspectBuilder_;
+      private boolean inspect_ ;
       /**
-       * <code>.google.protobuf.BoolValue inspect = 4;</code>
-       * @return Whether the inspect field is set.
-       */
-      public boolean hasInspect() {
-        return ((bitField0_ & 0x00000008) != 0);
-      }
-      /**
-       * <code>.google.protobuf.BoolValue inspect = 4;</code>
+       * <code>bool inspect = 4;</code>
        * @return The inspect.
        */
-      public com.google.protobuf.BoolValue getInspect() {
-        if (inspectBuilder_ == null) {
-          return inspect_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : inspect_;
-        } else {
-          return inspectBuilder_.getMessage();
-        }
+      @java.lang.Override
+      public boolean getInspect() {
+        return inspect_;
       }
       /**
-       * <code>.google.protobuf.BoolValue inspect = 4;</code>
+       * <code>bool inspect = 4;</code>
+       * @param value The inspect to set.
+       * @return This builder for chaining.
        */
-      public Builder setInspect(com.google.protobuf.BoolValue value) {
-        if (inspectBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          inspect_ = value;
-        } else {
-          inspectBuilder_.setMessage(value);
-        }
+      public Builder setInspect(boolean value) {
+
+        inspect_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.google.protobuf.BoolValue inspect = 4;</code>
-       */
-      public Builder setInspect(
-          com.google.protobuf.BoolValue.Builder builderForValue) {
-        if (inspectBuilder_ == null) {
-          inspect_ = builderForValue.build();
-        } else {
-          inspectBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.google.protobuf.BoolValue inspect = 4;</code>
-       */
-      public Builder mergeInspect(com.google.protobuf.BoolValue value) {
-        if (inspectBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0) &&
-            inspect_ != null &&
-            inspect_ != com.google.protobuf.BoolValue.getDefaultInstance()) {
-            getInspectBuilder().mergeFrom(value);
-          } else {
-            inspect_ = value;
-          }
-        } else {
-          inspectBuilder_.mergeFrom(value);
-        }
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.google.protobuf.BoolValue inspect = 4;</code>
+       * <code>bool inspect = 4;</code>
+       * @return This builder for chaining.
        */
       public Builder clearInspect() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        inspect_ = null;
-        if (inspectBuilder_ != null) {
-          inspectBuilder_.dispose();
-          inspectBuilder_ = null;
-        }
+        inspect_ = false;
         onChanged();
         return this;
-      }
-      /**
-       * <code>.google.protobuf.BoolValue inspect = 4;</code>
-       */
-      public com.google.protobuf.BoolValue.Builder getInspectBuilder() {
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return getInspectFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.google.protobuf.BoolValue inspect = 4;</code>
-       */
-      public com.google.protobuf.BoolValueOrBuilder getInspectOrBuilder() {
-        if (inspectBuilder_ != null) {
-          return inspectBuilder_.getMessageOrBuilder();
-        } else {
-          return inspect_ == null ?
-              com.google.protobuf.BoolValue.getDefaultInstance() : inspect_;
-        }
-      }
-      /**
-       * <code>.google.protobuf.BoolValue inspect = 4;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder> 
-          getInspectFieldBuilder() {
-        if (inspectBuilder_ == null) {
-          inspectBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder>(
-                  getInspect(),
-                  getParentForChildren(),
-                  isClean());
-          inspect_ = null;
-        }
-        return inspectBuilder_;
       }
 
-      private com.google.protobuf.BoolValue diagnosis_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder> diagnosisBuilder_;
+      private boolean diagnosis_ ;
       /**
-       * <code>.google.protobuf.BoolValue diagnosis = 5;</code>
-       * @return Whether the diagnosis field is set.
-       */
-      public boolean hasDiagnosis() {
-        return ((bitField0_ & 0x00000010) != 0);
-      }
-      /**
-       * <code>.google.protobuf.BoolValue diagnosis = 5;</code>
+       * <code>bool diagnosis = 5;</code>
        * @return The diagnosis.
        */
-      public com.google.protobuf.BoolValue getDiagnosis() {
-        if (diagnosisBuilder_ == null) {
-          return diagnosis_ == null ? com.google.protobuf.BoolValue.getDefaultInstance() : diagnosis_;
-        } else {
-          return diagnosisBuilder_.getMessage();
-        }
+      @java.lang.Override
+      public boolean getDiagnosis() {
+        return diagnosis_;
       }
       /**
-       * <code>.google.protobuf.BoolValue diagnosis = 5;</code>
+       * <code>bool diagnosis = 5;</code>
+       * @param value The diagnosis to set.
+       * @return This builder for chaining.
        */
-      public Builder setDiagnosis(com.google.protobuf.BoolValue value) {
-        if (diagnosisBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          diagnosis_ = value;
-        } else {
-          diagnosisBuilder_.setMessage(value);
-        }
+      public Builder setDiagnosis(boolean value) {
+
+        diagnosis_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>.google.protobuf.BoolValue diagnosis = 5;</code>
-       */
-      public Builder setDiagnosis(
-          com.google.protobuf.BoolValue.Builder builderForValue) {
-        if (diagnosisBuilder_ == null) {
-          diagnosis_ = builderForValue.build();
-        } else {
-          diagnosisBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.google.protobuf.BoolValue diagnosis = 5;</code>
-       */
-      public Builder mergeDiagnosis(com.google.protobuf.BoolValue value) {
-        if (diagnosisBuilder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0) &&
-            diagnosis_ != null &&
-            diagnosis_ != com.google.protobuf.BoolValue.getDefaultInstance()) {
-            getDiagnosisBuilder().mergeFrom(value);
-          } else {
-            diagnosis_ = value;
-          }
-        } else {
-          diagnosisBuilder_.mergeFrom(value);
-        }
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.google.protobuf.BoolValue diagnosis = 5;</code>
+       * <code>bool diagnosis = 5;</code>
+       * @return This builder for chaining.
        */
       public Builder clearDiagnosis() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        diagnosis_ = null;
-        if (diagnosisBuilder_ != null) {
-          diagnosisBuilder_.dispose();
-          diagnosisBuilder_ = null;
-        }
+        diagnosis_ = false;
         onChanged();
         return this;
-      }
-      /**
-       * <code>.google.protobuf.BoolValue diagnosis = 5;</code>
-       */
-      public com.google.protobuf.BoolValue.Builder getDiagnosisBuilder() {
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return getDiagnosisFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.google.protobuf.BoolValue diagnosis = 5;</code>
-       */
-      public com.google.protobuf.BoolValueOrBuilder getDiagnosisOrBuilder() {
-        if (diagnosisBuilder_ != null) {
-          return diagnosisBuilder_.getMessageOrBuilder();
-        } else {
-          return diagnosis_ == null ?
-              com.google.protobuf.BoolValue.getDefaultInstance() : diagnosis_;
-        }
-      }
-      /**
-       * <code>.google.protobuf.BoolValue diagnosis = 5;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder> 
-          getDiagnosisFieldBuilder() {
-        if (diagnosisBuilder_ == null) {
-          diagnosisBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              com.google.protobuf.BoolValue, com.google.protobuf.BoolValue.Builder, com.google.protobuf.BoolValueOrBuilder>(
-                  getDiagnosis(),
-                  getParentForChildren(),
-                  isClean());
-          diagnosis_ = null;
-        }
-        return diagnosisBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -16253,76 +15637,73 @@ public final class ShoulderServiceClass {
       "e/api/annotations.proto\032\033google/protobuf" +
       "/empty.proto\032\036google/protobuf/wrappers.p" +
       "roto\"-\n\022painLabelListQuery\022\027\n\017medicalRec" +
-      "ordId\030\001 \001(\005\"\372\001\n\032painLabelListQueryRespon" +
-      "se\022\'\n\003ask\030\001 \001(\0132\032.google.protobuf.BoolVa" +
-      "lue\022,\n\007observe\030\002 \001(\0132\033.google.protobuf.I" +
-      "nt32Value\022)\n\005touch\030\003 \001(\0132\032.google.protob" +
-      "uf.BoolValue\022+\n\007inspect\030\004 \001(\0132\032.google.p" +
-      "rotobuf.BoolValue\022-\n\tdiagnosis\030\005 \001(\0132\032.g" +
-      "oogle.protobuf.BoolValue\"v\n\031ShoulderInsp" +
-      "ectVOResponse\022\027\n\017medicalRecordId\030\001 \001(\005\022\037" +
-      "\n\010signList\030\002 \003(\0132\r.perseus.Sign\022\037\n\010westL" +
-      "ist\030\003 \003(\0132\r.perseus.West\"|\n\037ShoulderInsp" +
-      "ectAddReqDTORequest\022\027\n\017medicalRecordId\030\001" +
-      " \001(\005\022\037\n\010signList\030\002 \003(\0132\r.perseus.Sign\022\037\n" +
-      "\010westList\030\003 \003(\0132\r.perseus.West\"\221\001\n\033Shoul" +
-      "derDiagnosisVOResponse\022\027\n\017medicalRecordI" +
-      "d\030\001 \001(\005\022\021\n\tcheckType\030\002 \001(\t\022!\n\007CHNList\030\003 " +
-      "\003(\0132\020.perseus.CHNItem\022#\n\010westList\030\004 \003(\0132" +
-      "\021.perseus.WestItem\"\220\001\n\032ShoulderDiagnosis" +
-      "AddReqDTO\022\027\n\017medicalRecordId\030\001 \001(\005\022\021\n\tch" +
-      "eckType\030\002 \001(\t\022!\n\007CHNList\030\003 \003(\0132\020.perseus" +
-      ".CHNItem\022#\n\010westList\030\004 \003(\0132\021.perseus.Wes" +
-      "tItem\"$\n\024ShoulderFlagResponse\022\014\n\004flag\030\001 " +
-      "\001(\010\"}\n\027ShoulderTreatVOResponse\022*\n\014diseas" +
-      "e_info\030\001 \003(\0132\024.perseus.DiseaseInfo\0226\n\022ex" +
-      "ternal_treatment\030\002 \003(\0132\032.perseus.Externa" +
-      "lTreatment\"i\n\013DiseaseInfo\022\024\n\014symptom_cod" +
-      "e\030\001 \001(\t\022\024\n\014symptom_name\030\002 \001(\t\022.\n\016treatme" +
-      "nt_plan\030\003 \003(\0132\026.perseus.TreatmentPlan\"Q\n" +
-      "\030GranularPrescriptionInfo\022\014\n\004name\030\001 \001(\t\022" +
-      "\'\n\004data\030\002 \003(\0132\031.perseus.PrescriptionData" +
-      "\"N\n\020PrescriptionData\022\014\n\004code\030\001 \001(\t\022\014\n\004na" +
-      "me\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\020\n\010quantity\030\004 \001(\005" +
-      "\"V\n\rTreatmentPlan\022E\n\032granular_prescripti" +
-      "on_info\030\001 \001(\0132!.perseus.GranularPrescrip" +
-      "tionInfo\"r\n\021ExternalTreatment\022\014\n\004code\030\001 " +
-      "\001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004desc\030\003 \001(\t\022\025\n\rmain_" +
-      "acupoint\030\004 \001(\t\022\014\n\004type\030\005 \001(\005\022\016\n\006remark\030\006" +
-      " \001(\t\"#\n\004Sign\022\014\n\004item\030\001 \001(\t\022\r\n\005yType\030\002 \001(" +
-      "\t\"$\n\004West\022\014\n\004item\030\001 \001(\t\022\016\n\006result\030\002 \001(\t\"" +
-      ")\n\007CHNItem\022\014\n\004item\030\001 \001(\t\022\020\n\010syndrome\030\002 \001" +
-      "(\005\"\'\n\010WestItem\022\014\n\004item\030\001 \001(\t\022\r\n\005cycle\030\002 " +
-      "\001(\0052\322\010\n\017ShoulderService\022n\n\rpainLabelList" +
-      "\022\033.perseus.painLabelListQuery\032#.perseus." +
-      "painLabelListQueryResponse\"\033\202\323\344\223\002\025\022\023/v1/" +
-      "pain/label/list\022s\n\016InspectRecords\022\033.pers" +
-      "eus.painLabelListQuery\032\".perseus.Shoulde" +
-      "rInspectVOResponse\" \202\323\344\223\002\032\022\030/inquiry/ins" +
-      "pect/records\022\200\001\n\017SaveInspectList\022(.perse" +
-      "us.ShoulderInspectAddReqDTORequest\032\035.per" +
-      "seus.ShoulderFlagResponse\"$\202\323\344\223\002\036\"\031/inqu" +
-      "iry/inspect/saveList:\001*\022x\n\016SuggestInspec" +
-      "t\022\033.perseus.painLabelListQuery\032\".perseus" +
-      ".ShoulderInspectVOResponse\"%\202\323\344\223\002\037\022\035/inq" +
-      "uiry/inspect/algo/suggest\022y\n\020DiagnosisRe" +
-      "cords\022\033.perseus.painLabelListQuery\032$.per" +
-      "seus.ShoulderDiagnosisVOResponse\"\"\202\323\344\223\002\034" +
-      "\022\032/inquiry/diagnosis/records\022\177\n\021SaveDiag" +
-      "nosisList\022#.perseus.ShoulderDiagnosisAdd" +
-      "ReqDTO\032\035.perseus.ShoulderFlagResponse\"&\202" +
-      "\323\344\223\002 \"\033/inquiry/diagnosis/saveList:\001*\022~\n" +
-      "\020SuggestDiagnosis\022\033.perseus.painLabelLis" +
-      "tQuery\032$.perseus.ShoulderDiagnosisVOResp" +
-      "onse\"\'\202\323\344\223\002!\022\037/inquiry/diagnosis/algo/su" +
-      "ggest\022m\n\014TreatRecords\022\033.perseus.painLabe" +
-      "lListQuery\032 .perseus.ShoulderTreatVOResp" +
-      "onse\"\036\202\323\344\223\002\030\022\026/inquiry/treat/records\022r\n\027" +
-      "DeleteByMedicalRecordId\022\033.perseus.painLa" +
-      "belListQuery\032\035.perseus.ShoulderFlagRespo" +
-      "nse\"\033\202\323\344\223\002\025\022\023/inquiry/delete/allBJ\n\007pers" +
-      "eusB\024ShoulderServiceClassZ)gitlab.yzygs." +
-      "com/physician/idl/go/perseusb\006proto3"
+      "ordId\030\001 \001(\005\"m\n\032painLabelListQueryRespons" +
+      "e\022\013\n\003ask\030\001 \001(\010\022\017\n\007observe\030\002 \001(\005\022\r\n\005touch" +
+      "\030\003 \001(\010\022\017\n\007inspect\030\004 \001(\010\022\021\n\tdiagnosis\030\005 \001" +
+      "(\010\"v\n\031ShoulderInspectVOResponse\022\027\n\017medic" +
+      "alRecordId\030\001 \001(\005\022\037\n\010signList\030\002 \003(\0132\r.per" +
+      "seus.Sign\022\037\n\010westList\030\003 \003(\0132\r.perseus.We" +
+      "st\"|\n\037ShoulderInspectAddReqDTORequest\022\027\n" +
+      "\017medicalRecordId\030\001 \001(\005\022\037\n\010signList\030\002 \003(\013" +
+      "2\r.perseus.Sign\022\037\n\010westList\030\003 \003(\0132\r.pers" +
+      "eus.West\"\221\001\n\033ShoulderDiagnosisVOResponse" +
+      "\022\027\n\017medicalRecordId\030\001 \001(\005\022\021\n\tcheckType\030\002" +
+      " \001(\t\022!\n\007CHNList\030\003 \003(\0132\020.perseus.CHNItem\022" +
+      "#\n\010westList\030\004 \003(\0132\021.perseus.WestItem\"\220\001\n" +
+      "\032ShoulderDiagnosisAddReqDTO\022\027\n\017medicalRe" +
+      "cordId\030\001 \001(\005\022\021\n\tcheckType\030\002 \001(\t\022!\n\007CHNLi" +
+      "st\030\003 \003(\0132\020.perseus.CHNItem\022#\n\010westList\030\004" +
+      " \003(\0132\021.perseus.WestItem\"$\n\024ShoulderFlagR" +
+      "esponse\022\014\n\004flag\030\001 \001(\010\"}\n\027ShoulderTreatVO" +
+      "Response\022*\n\014disease_info\030\001 \003(\0132\024.perseus" +
+      ".DiseaseInfo\0226\n\022external_treatment\030\002 \003(\013" +
+      "2\032.perseus.ExternalTreatment\"i\n\013DiseaseI" +
+      "nfo\022\024\n\014symptom_code\030\001 \001(\t\022\024\n\014symptom_nam" +
+      "e\030\002 \001(\t\022.\n\016treatment_plan\030\003 \003(\0132\026.perseu" +
+      "s.TreatmentPlan\"Q\n\030GranularPrescriptionI" +
+      "nfo\022\014\n\004name\030\001 \001(\t\022\'\n\004data\030\002 \003(\0132\031.perseu" +
+      "s.PrescriptionData\"N\n\020PrescriptionData\022\014" +
+      "\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t" +
+      "\022\020\n\010quantity\030\004 \001(\005\"V\n\rTreatmentPlan\022E\n\032g" +
+      "ranular_prescription_info\030\001 \001(\0132!.perseu" +
+      "s.GranularPrescriptionInfo\"r\n\021ExternalTr" +
+      "eatment\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004d" +
+      "esc\030\003 \001(\t\022\025\n\rmain_acupoint\030\004 \001(\t\022\014\n\004type" +
+      "\030\005 \001(\005\022\016\n\006remark\030\006 \001(\t\"#\n\004Sign\022\014\n\004item\030\001" +
+      " \001(\t\022\r\n\005yType\030\002 \001(\t\"$\n\004West\022\014\n\004item\030\001 \001(" +
+      "\t\022\016\n\006result\030\002 \001(\t\")\n\007CHNItem\022\014\n\004item\030\001 \001" +
+      "(\t\022\020\n\010syndrome\030\002 \001(\005\"\'\n\010WestItem\022\014\n\004item" +
+      "\030\001 \001(\t\022\r\n\005cycle\030\002 \001(\0052\322\010\n\017ShoulderServic" +
+      "e\022n\n\rpainLabelList\022\033.perseus.painLabelLi" +
+      "stQuery\032#.perseus.painLabelListQueryResp" +
+      "onse\"\033\202\323\344\223\002\025\022\023/v1/pain/label/list\022s\n\016Ins" +
+      "pectRecords\022\033.perseus.painLabelListQuery" +
+      "\032\".perseus.ShoulderInspectVOResponse\" \202\323" +
+      "\344\223\002\032\022\030/inquiry/inspect/records\022\200\001\n\017SaveI" +
+      "nspectList\022(.perseus.ShoulderInspectAddR" +
+      "eqDTORequest\032\035.perseus.ShoulderFlagRespo" +
+      "nse\"$\202\323\344\223\002\036\"\031/inquiry/inspect/saveList:\001" +
+      "*\022x\n\016SuggestInspect\022\033.perseus.painLabelL" +
+      "istQuery\032\".perseus.ShoulderInspectVOResp" +
+      "onse\"%\202\323\344\223\002\037\022\035/inquiry/inspect/algo/sugg" +
+      "est\022y\n\020DiagnosisRecords\022\033.perseus.painLa" +
+      "belListQuery\032$.perseus.ShoulderDiagnosis" +
+      "VOResponse\"\"\202\323\344\223\002\034\022\032/inquiry/diagnosis/r" +
+      "ecords\022\177\n\021SaveDiagnosisList\022#.perseus.Sh" +
+      "oulderDiagnosisAddReqDTO\032\035.perseus.Shoul" +
+      "derFlagResponse\"&\202\323\344\223\002 \"\033/inquiry/diagno" +
+      "sis/saveList:\001*\022~\n\020SuggestDiagnosis\022\033.pe" +
+      "rseus.painLabelListQuery\032$.perseus.Shoul" +
+      "derDiagnosisVOResponse\"\'\202\323\344\223\002!\022\037/inquiry" +
+      "/diagnosis/algo/suggest\022m\n\014TreatRecords\022" +
+      "\033.perseus.painLabelListQuery\032 .perseus.S" +
+      "houlderTreatVOResponse\"\036\202\323\344\223\002\030\022\026/inquiry" +
+      "/treat/records\022r\n\027DeleteByMedicalRecordI" +
+      "d\022\033.perseus.painLabelListQuery\032\035.perseus" +
+      ".ShoulderFlagResponse\"\033\202\323\344\223\002\025\022\023/inquiry/" +
+      "delete/allBJ\n\007perseusB\024ShoulderServiceCl" +
+      "assZ)gitlab.yzygs.com/physician/idl/go/p" +
+      "erseusb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

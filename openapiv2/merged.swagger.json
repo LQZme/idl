@@ -1107,12 +1107,11 @@
 				"operationId": "AskWatchTouchService_QueryInfraredReport",
 				"parameters": [
 					{
-						"description": "就诊单号",
-						"format": "int32",
+						"description": "检查单号",
 						"in": "query",
-						"name": "medicalRecordId",
+						"name": "checkRecordNo",
 						"required": false,
-						"type": "integer"
+						"type": "string"
 					}
 				],
 				"responses": {
