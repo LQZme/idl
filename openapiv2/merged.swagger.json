@@ -12975,6 +12975,22 @@
 			},
 			"type": "object"
 		},
+		"external_treatment_planCustomStep": {
+			"properties": {
+				"content": {
+					"title": "项目介绍内容",
+					"type": "string"
+				},
+				"picture_or_video": {
+					"items": {
+						"type": "string"
+					},
+					"title": "图片或视频",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"external_treatment_planExternalTreatExecPlan": {
 			"properties": {
 				"code": {
@@ -13049,6 +13065,14 @@
 				"creator": {
 					"title": "创建人",
 					"type": "string"
+				},
+				"custom_steps": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planCustomStep",
+						"type": "object"
+					},
+					"title": "自定义操作列表",
+					"type": "array"
 				},
 				"desc": {
 					"title": "项目介绍(方法、服务介绍)",
