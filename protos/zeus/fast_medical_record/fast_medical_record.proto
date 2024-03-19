@@ -57,31 +57,7 @@ message FastCreateExternalTreatmentMedicalRequest {
   string birthday = 3; // 生日
   string phone = 4; // 手机号
   string  patient_id = 5; // 患者id
-
-  message External_treatment_project {
-    string name = 1;  // 项目名称
-    string type = 2; // 项目类型
-    string project_id = 3; // 项目id
-    string plan_info = 4; // 计划信息
-    string frequency = 5; // 频率
-    int64 days = 6; // 天数
-    int64 total = 7; // 总数
-  }
-
-  message Materials {
-    string code = 1; // 物品编码
-    string type = 2; // 物品类型
-    string unit = 3; // 单位
-    string name = 4; // 物品名称
-    int64 dosage = 5; // 用量
-    int64 total = 6; // 总数
-  }
-
-  message Items {
-    External_treatment_project external_treatment_project = 1; // 外治项目
-    repeated Materials materials = 2; // 物品
-  }
-  repeated Items items = 6; // 外治项目
+  repeated ExternalTreatmentPlanRequest items = 6; // 外治项目
   int64 medical_record_id = 7; // 病历ids
   string medical_advice = 12; // 医嘱事项
   int64 price = 13; // 总价(分)
@@ -91,4 +67,32 @@ message FastCreateExternalTreatmentMedicalRequest {
   string mechanism_name = 11; //机构名称
   string western_medicine_main_diagnosis = 14; // 西医主要诊断
   string chinese_medicine_diagnosis = 15; // 中医诊断
+}
+
+message ExternalTreatmentPlanRequest {
+  ExternalTreatmentProject external_treatment_project = 1; // 外治项目
+  repeated ProjectMaterial materials = 2; // 材料列表
+}
+
+message ExternalTreatmentProject {
+  int64 external_treatment_medical_advice_id = 2; // 外治医嘱id
+  string project_id = 3; // 项目id
+  string name = 4; // 项目名称
+  string type = 5; // 项目类型
+  string frequency = 6; // 频率
+  int64 days = 7; // 天数
+  int64 total = 8; // 总数（次）
+  int64 external_treat_exec_plan_id = 9; // 外治执行记录id
+  string plan_info = 10; // 方案详情
+}
+
+message ProjectMaterial {
+  int64 id = 1;
+  int64 external_treatment_project_id = 2; // 外治项目id
+  string code = 8; // 材料编码
+  string name = 3; // 材料名称
+  string type = 4; // 类型
+  int64 dosage = 5; // 用量
+  int64 total = 6; // 总数
+  string unit = 7; // 单位
 }
