@@ -53,9 +53,11 @@ message MechanismOptInfoInit{
 
   string mechanismCode = 1; //机构编码
 
-  string userId = 2; //操作人
+  string mechanismName = 2; //机构名称
 
-  string userName = 3; //操作人名称
+  string userId = 3; //操作人
+
+  string userName = 4; //操作人名称
 
 }
 
