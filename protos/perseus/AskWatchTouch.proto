@@ -134,8 +134,8 @@ message SaveInquiryAnswerResponse {
 }
 
 message QueryInfraredReportRequest{
-  // 就诊单号
-  int32 medicalRecordId = 1;
+  // 检查单号
+  string checkRecordNo = 1;
 }
 
 message QueryInfraredReportResponse {
