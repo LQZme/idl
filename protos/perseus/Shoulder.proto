@@ -85,15 +85,15 @@ message painLabelListQuery{
 
 message painLabelListQueryResponse{
 
-  google.protobuf.BoolValue ask = 1;
+  bool ask = 1;
 
-  google.protobuf.Int32Value observe = 2;
+  int32 observe = 2;
 
-  google.protobuf.BoolValue touch = 3;
+  bool touch = 3;
 
-  google.protobuf.BoolValue inspect = 4;
+  bool inspect = 4;
 
-  google.protobuf.BoolValue diagnosis = 5;
+  bool diagnosis = 5;
 
 }
 
