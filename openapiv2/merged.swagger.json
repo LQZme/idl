@@ -10137,63 +10137,39 @@
 		}
 	},
 	"definitions": {
-		"FastCreateExternalTreatmentMedicalRequestExternal_treatment_project": {
+		"FastCreateCheckMedicalRequestItems": {
 			"properties": {
-				"days": {
-					"format": "int64",
-					"title": "天数",
+				"department": {
+					"title": "机构名称",
 					"type": "string"
 				},
-				"frequency": {
-					"title": "频率",
+				"department_code": {
+					"title": "机构code",
 					"type": "string"
 				},
-				"name": {
-					"title": "项目名称",
+				"disease_condition_summary": {
+					"title": "病情摘要",
 					"type": "string"
 				},
-				"plan_info": {
-					"title": "计划信息",
+				"examination_code": {
+					"title": "检查code",
 					"type": "string"
 				},
-				"project_id": {
-					"title": "项目id",
+				"examination_name": {
+					"title": "检查名称",
+					"type": "string"
+				},
+				"part": {
+					"title": "部位",
+					"type": "string"
+				},
+				"purpose": {
+					"title": "检查目的",
 					"type": "string"
 				},
 				"total": {
 					"format": "int64",
-					"title": "总数",
-					"type": "string"
-				},
-				"type": {
-					"title": "项目类型",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"FastCreateExternalTreatmentMedicalRequestMaterials": {
-			"properties": {
-				"code": {
-					"title": "物品编码",
-					"type": "string"
-				},
-				"dosage": {
-					"format": "int64",
-					"title": "用量",
-					"type": "string"
-				},
-				"name": {
-					"title": "物品名称",
-					"type": "string"
-				},
-				"total": {
-					"format": "int64",
-					"title": "总数",
-					"type": "string"
-				},
-				"type": {
-					"title": "物品类型",
+					"title": "数量",
 					"type": "string"
 				},
 				"unit": {
@@ -13565,6 +13541,68 @@
 			},
 			"type": "object"
 		},
+		"fast_medical_recordExternalTreatmentPlanRequest": {
+			"properties": {
+				"external_treatment_project": {
+					"$ref": "#/definitions/fast_medical_recordExternalTreatmentProject",
+					"title": "外治项目"
+				},
+				"materials": {
+					"items": {
+						"$ref": "#/definitions/fast_medical_recordProjectMaterial",
+						"type": "object"
+					},
+					"title": "材料列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"fast_medical_recordExternalTreatmentProject": {
+			"properties": {
+				"days": {
+					"format": "int64",
+					"title": "天数",
+					"type": "string"
+				},
+				"external_treat_exec_plan_id": {
+					"format": "int64",
+					"title": "外治执行记录id",
+					"type": "string"
+				},
+				"external_treatment_medical_advice_id": {
+					"format": "int64",
+					"title": "外治医嘱id",
+					"type": "string"
+				},
+				"frequency": {
+					"title": "频率",
+					"type": "string"
+				},
+				"name": {
+					"title": "项目名称",
+					"type": "string"
+				},
+				"plan_info": {
+					"title": "方案详情",
+					"type": "string"
+				},
+				"project_id": {
+					"title": "项目id",
+					"type": "string"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数（次）",
+					"type": "string"
+				},
+				"type": {
+					"title": "项目类型",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"fast_medical_recordFastCreateCheckMedicalRequest": {
 			"properties": {
 				"birthday": {
@@ -13582,7 +13620,7 @@
 				},
 				"items": {
 					"items": {
-						"$ref": "#/definitions/fast_medical_recordFastCreateCheckMedicalRequestItems",
+						"$ref": "#/definitions/FastCreateCheckMedicalRequestItems",
 						"type": "object"
 					},
 					"title": "检查项目",
@@ -13616,48 +13654,6 @@
 			},
 			"type": "object"
 		},
-		"fast_medical_recordFastCreateCheckMedicalRequestItems": {
-			"properties": {
-				"department": {
-					"title": "机构名称",
-					"type": "string"
-				},
-				"department_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"disease_condition_summary": {
-					"title": "病情摘要",
-					"type": "string"
-				},
-				"examination_code": {
-					"title": "检查code",
-					"type": "string"
-				},
-				"examination_name": {
-					"title": "检查名称",
-					"type": "string"
-				},
-				"part": {
-					"title": "部位",
-					"type": "string"
-				},
-				"purpose": {
-					"title": "检查目的",
-					"type": "string"
-				},
-				"total": {
-					"format": "int64",
-					"title": "数量",
-					"type": "string"
-				},
-				"unit": {
-					"title": "单位",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"fast_medical_recordFastCreateExternalTreatmentMedicalRequest": {
 			"properties": {
 				"birthday": {
@@ -13679,7 +13675,7 @@
 				},
 				"items": {
 					"items": {
-						"$ref": "#/definitions/fast_medical_recordFastCreateExternalTreatmentMedicalRequestItems",
+						"$ref": "#/definitions/fast_medical_recordExternalTreatmentPlanRequest",
 						"type": "object"
 					},
 					"title": "外治项目",
@@ -13730,19 +13726,42 @@
 			},
 			"type": "object"
 		},
-		"fast_medical_recordFastCreateExternalTreatmentMedicalRequestItems": {
+		"fast_medical_recordProjectMaterial": {
 			"properties": {
-				"external_treatment_project": {
-					"$ref": "#/definitions/FastCreateExternalTreatmentMedicalRequestExternal_treatment_project",
-					"title": "外治项目"
+				"code": {
+					"title": "材料编码",
+					"type": "string"
 				},
-				"materials": {
-					"items": {
-						"$ref": "#/definitions/FastCreateExternalTreatmentMedicalRequestMaterials",
-						"type": "object"
-					},
-					"title": "物品",
-					"type": "array"
+				"dosage": {
+					"format": "int64",
+					"title": "用量",
+					"type": "string"
+				},
+				"external_treatment_project_id": {
+					"format": "int64",
+					"title": "外治项目id",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "材料名称",
+					"type": "string"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				},
+				"type": {
+					"title": "类型",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
 				}
 			},
 			"type": "object"
