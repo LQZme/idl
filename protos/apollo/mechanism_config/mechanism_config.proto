@@ -110,6 +110,7 @@ message AuthorizeGlobalConfigRequest {
     repeated ConfigItems config_items = 4; //配置列表
   }
   repeated Nested items = 1;
+  string  operator = 2; //操作人
 }
 
 message ConfigItems {
@@ -180,6 +181,7 @@ message MechanismConfigListResponse {
 message RelevanceReportRequest {
   int64 id = 1; // 配置id
   repeated string report_ids = 2; //关联报告
+  string  operator = 3; //操作人
 }
 
 message GlobalConfigListRequest {
