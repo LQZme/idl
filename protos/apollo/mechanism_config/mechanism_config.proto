@@ -78,6 +78,8 @@ message SystemConfig {
   string config_value = 7; // 配置项序列化
   int64  scope = 8; //范围，1全局 2机构
   string  report_ids = 9; //关联报告
+  string  operator = 10; //操作人
+  string  operation_time = 11; //操作时间
 }
 
 // 机构授权表
