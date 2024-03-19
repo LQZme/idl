@@ -127,6 +127,10 @@
                   "type": "string",
                   "format": "int64",
                   "title": "状态 1启用 -1停用"
+                },
+                "operator": {
+                  "type": "string",
+                  "title": "操作人"
                 }
               }
             }
@@ -353,6 +357,10 @@
         "mechanism_name": {
           "type": "string",
           "title": "机构名称"
+        },
+        "operator": {
+          "type": "string",
+          "title": "操作人"
         }
       }
     },

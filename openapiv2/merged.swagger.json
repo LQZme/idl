@@ -4976,6 +4976,10 @@
 						"required": true,
 						"schema": {
 							"properties": {
+								"operator": {
+									"title": "操作人",
+									"type": "string"
+								},
 								"status": {
 									"format": "int64",
 									"title": "状态 1启用 -1停用",
@@ -13976,6 +13980,10 @@
 				},
 				"mechanism_name": {
 					"title": "机构名称",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
 					"type": "string"
 				}
 			},
