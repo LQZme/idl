@@ -823,10 +823,10 @@ public final class OpenapiV1Class {
      *token有效时长
      * </pre>
      *
-     * <code>int64 expiredTime = 2;</code>
+     * <code>float expiredTime = 2;</code>
      * @return The expiredTime.
      */
-    long getExpiredTime();
+    float getExpiredTime();
   }
   /**
    * <pre>
@@ -916,17 +916,17 @@ public final class OpenapiV1Class {
     }
 
     public static final int EXPIREDTIME_FIELD_NUMBER = 2;
-    private long expiredTime_ = 0L;
+    private float expiredTime_ = 0F;
     /**
      * <pre>
      *token有效时长
      * </pre>
      *
-     * <code>int64 expiredTime = 2;</code>
+     * <code>float expiredTime = 2;</code>
      * @return The expiredTime.
      */
     @java.lang.Override
-    public long getExpiredTime() {
+    public float getExpiredTime() {
       return expiredTime_;
     }
 
@@ -947,8 +947,8 @@ public final class OpenapiV1Class {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(token_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, token_);
       }
-      if (expiredTime_ != 0L) {
-        output.writeInt64(2, expiredTime_);
+      if (java.lang.Float.floatToRawIntBits(expiredTime_) != 0) {
+        output.writeFloat(2, expiredTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -962,9 +962,9 @@ public final class OpenapiV1Class {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(token_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, token_);
       }
-      if (expiredTime_ != 0L) {
+      if (java.lang.Float.floatToRawIntBits(expiredTime_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, expiredTime_);
+          .computeFloatSize(2, expiredTime_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -983,8 +983,9 @@ public final class OpenapiV1Class {
 
       if (!getToken()
           .equals(other.getToken())) return false;
-      if (getExpiredTime()
-          != other.getExpiredTime()) return false;
+      if (java.lang.Float.floatToIntBits(getExpiredTime())
+          != java.lang.Float.floatToIntBits(
+              other.getExpiredTime())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -999,7 +1000,7 @@ public final class OpenapiV1Class {
       hash = (37 * hash) + TOKEN_FIELD_NUMBER;
       hash = (53 * hash) + getToken().hashCode();
       hash = (37 * hash) + EXPIREDTIME_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getExpiredTime());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -1137,7 +1138,7 @@ public final class OpenapiV1Class {
         super.clear();
         bitField0_ = 0;
         token_ = "";
-        expiredTime_ = 0L;
+        expiredTime_ = 0F;
         return this;
       }
 
@@ -1228,7 +1229,7 @@ public final class OpenapiV1Class {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (other.getExpiredTime() != 0L) {
+        if (other.getExpiredTime() != 0F) {
           setExpiredTime(other.getExpiredTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -1262,11 +1263,11 @@ public final class OpenapiV1Class {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 16: {
-                expiredTime_ = input.readInt64();
+              case 21: {
+                expiredTime_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
+              } // case 21
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1376,17 +1377,17 @@ public final class OpenapiV1Class {
         return this;
       }
 
-      private long expiredTime_ ;
+      private float expiredTime_ ;
       /**
        * <pre>
        *token有效时长
        * </pre>
        *
-       * <code>int64 expiredTime = 2;</code>
+       * <code>float expiredTime = 2;</code>
        * @return The expiredTime.
        */
       @java.lang.Override
-      public long getExpiredTime() {
+      public float getExpiredTime() {
         return expiredTime_;
       }
       /**
@@ -1394,11 +1395,11 @@ public final class OpenapiV1Class {
        *token有效时长
        * </pre>
        *
-       * <code>int64 expiredTime = 2;</code>
+       * <code>float expiredTime = 2;</code>
        * @param value The expiredTime to set.
        * @return This builder for chaining.
        */
-      public Builder setExpiredTime(long value) {
+      public Builder setExpiredTime(float value) {
 
         expiredTime_ = value;
         bitField0_ |= 0x00000002;
@@ -1410,12 +1411,12 @@ public final class OpenapiV1Class {
        *token有效时长
        * </pre>
        *
-       * <code>int64 expiredTime = 2;</code>
+       * <code>float expiredTime = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearExpiredTime() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        expiredTime_ = 0L;
+        expiredTime_ = 0F;
         onChanged();
         return this;
       }
@@ -1519,7 +1520,7 @@ public final class OpenapiV1Class {
       "_advice.proto\032\022device/check.proto\"%\n\013Aut" +
       "hRequest\022\n\n\002ak\030\001 \001(\t\022\n\n\002sk\030\002 \001(\t\"2\n\014Auth" +
       "Response\022\r\n\005token\030\001 \001(\t\022\023\n\013expiredTime\030\002" +
-      " \001(\0032\255\036\n\007Openapi\022V\n\004Auth\022\027.openapi.v1.Au" +
+      " \001(\0022\255\036\n\007Openapi\022V\n\004Auth\022\027.openapi.v1.Au" +
       "thRequest\032\030.openapi.v1.AuthResponse\"\033\202\323\344" +
       "\223\002\025\"\020/openapi/v1/auth:\001*\022\226\001\n\rPatientCrea" +
       "te\0221.data.medical.CreateTMedicalRecordUs" +

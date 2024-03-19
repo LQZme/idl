@@ -28850,9 +28850,9 @@
 		"v1AuthResponse": {
 			"properties": {
 				"expiredTime": {
-					"format": "int64",
+					"format": "float",
 					"title": "token有效时长",
-					"type": "string"
+					"type": "number"
 				},
 				"token": {
 					"title": "认证token，加入http请求的Authorization中，Authorization: Bearer ${token}",
