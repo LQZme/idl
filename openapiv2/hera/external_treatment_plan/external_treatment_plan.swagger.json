@@ -450,6 +450,22 @@
         }
       }
     },
+    "external_treatment_planCustomStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "项目介绍内容"
+        },
+        "picture_or_video": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "图片或视频"
+        }
+      }
+    },
     "external_treatment_planExternalTreatmentPlan": {
       "type": "object",
       "properties": {
@@ -620,6 +636,14 @@
             "$ref": "#/definitions/external_treatment_planFiveSStep"
           },
           "title": "九象5S特色调理操作列表"
+        },
+        "custom_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/external_treatment_planCustomStep"
+          },
+          "title": "自定义操作列表"
         }
       }
     },
