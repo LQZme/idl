@@ -125,6 +125,8 @@ message ConfigItems {
   repeated string  report_ids = 5; //关联报告 = 4;
   repeated string  report_names = 6; //关联报告名称 = 4;
   int64 id  = 7; //id
+  string  operator = 12; //操作人
+  string  operation_time = 13; //操作时间
 }
 
 message AuthorizeMechanismRequest {
