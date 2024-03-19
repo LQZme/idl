@@ -16,6 +16,39 @@
     "application/json"
   ],
   "paths": {
+    "/inquiry/delete/all": {
+      "get": {
+        "summary": "根据问诊单号清空所有保存数据",
+        "operationId": "ShoulderService_DeleteByMedicalRecordId",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/perseusShoulderFlagResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "medicalRecordId",
+            "description": "问诊单id",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "ShoulderService"
+        ]
+      }
+    },
     "/inquiry/diagnosis/algo/suggest": {
       "get": {
         "summary": "根据单号查询诊的算法推荐",
