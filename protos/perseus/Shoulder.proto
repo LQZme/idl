@@ -69,6 +69,12 @@ service ShoulderService{
     };
   };
 
+  //根据问诊单号清空所有保存数据
+  rpc DeleteByMedicalRecordId(painLabelListQuery) returns (ShoulderFlagResponse){
+    option (google.api.http) = {
+      get: "/inquiry/delete/all"
+    };
+  };
 }
 
 message painLabelListQuery{
