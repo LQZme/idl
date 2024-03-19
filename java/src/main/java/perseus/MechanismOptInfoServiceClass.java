@@ -40,10 +40,30 @@ public final class MechanismOptInfoServiceClass {
 
     /**
      * <pre>
+     *机构名称
+     * </pre>
+     *
+     * <code>string mechanismName = 2;</code>
+     * @return The mechanismName.
+     */
+    java.lang.String getMechanismName();
+    /**
+     * <pre>
+     *机构名称
+     * </pre>
+     *
+     * <code>string mechanismName = 2;</code>
+     * @return The bytes for mechanismName.
+     */
+    com.google.protobuf.ByteString
+        getMechanismNameBytes();
+
+    /**
+     * <pre>
      *操作人
      * </pre>
      *
-     * <code>string userId = 2;</code>
+     * <code>string userId = 3;</code>
      * @return The userId.
      */
     java.lang.String getUserId();
@@ -52,7 +72,7 @@ public final class MechanismOptInfoServiceClass {
      *操作人
      * </pre>
      *
-     * <code>string userId = 2;</code>
+     * <code>string userId = 3;</code>
      * @return The bytes for userId.
      */
     com.google.protobuf.ByteString
@@ -63,7 +83,7 @@ public final class MechanismOptInfoServiceClass {
      *操作人名称
      * </pre>
      *
-     * <code>string userName = 3;</code>
+     * <code>string userName = 4;</code>
      * @return The userName.
      */
     java.lang.String getUserName();
@@ -72,7 +92,7 @@ public final class MechanismOptInfoServiceClass {
      *操作人名称
      * </pre>
      *
-     * <code>string userName = 3;</code>
+     * <code>string userName = 4;</code>
      * @return The bytes for userName.
      */
     com.google.protobuf.ByteString
@@ -92,6 +112,7 @@ public final class MechanismOptInfoServiceClass {
     }
     private MechanismOptInfoInit() {
       mechanismCode_ = "";
+      mechanismName_ = "";
       userId_ = "";
       userName_ = "";
     }
@@ -163,7 +184,54 @@ public final class MechanismOptInfoServiceClass {
       }
     }
 
-    public static final int USERID_FIELD_NUMBER = 2;
+    public static final int MECHANISMNAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismName_ = "";
+    /**
+     * <pre>
+     *机构名称
+     * </pre>
+     *
+     * <code>string mechanismName = 2;</code>
+     * @return The mechanismName.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismName() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构名称
+     * </pre>
+     *
+     * <code>string mechanismName = 2;</code>
+     * @return The bytes for mechanismName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismNameBytes() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int USERID_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object userId_ = "";
     /**
@@ -171,7 +239,7 @@ public final class MechanismOptInfoServiceClass {
      *操作人
      * </pre>
      *
-     * <code>string userId = 2;</code>
+     * <code>string userId = 3;</code>
      * @return The userId.
      */
     @java.lang.Override
@@ -192,7 +260,7 @@ public final class MechanismOptInfoServiceClass {
      *操作人
      * </pre>
      *
-     * <code>string userId = 2;</code>
+     * <code>string userId = 3;</code>
      * @return The bytes for userId.
      */
     @java.lang.Override
@@ -210,7 +278,7 @@ public final class MechanismOptInfoServiceClass {
       }
     }
 
-    public static final int USERNAME_FIELD_NUMBER = 3;
+    public static final int USERNAME_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private volatile java.lang.Object userName_ = "";
     /**
@@ -218,7 +286,7 @@ public final class MechanismOptInfoServiceClass {
      *操作人名称
      * </pre>
      *
-     * <code>string userName = 3;</code>
+     * <code>string userName = 4;</code>
      * @return The userName.
      */
     @java.lang.Override
@@ -239,7 +307,7 @@ public final class MechanismOptInfoServiceClass {
      *操作人名称
      * </pre>
      *
-     * <code>string userName = 3;</code>
+     * <code>string userName = 4;</code>
      * @return The bytes for userName.
      */
     @java.lang.Override
@@ -274,11 +342,14 @@ public final class MechanismOptInfoServiceClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismName_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, userId_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, userId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, userName_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, userName_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -292,11 +363,14 @@ public final class MechanismOptInfoServiceClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, mechanismCode_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mechanismName_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, userId_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, userId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, userName_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, userName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -315,6 +389,8 @@ public final class MechanismOptInfoServiceClass {
 
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
+      if (!getMechanismName()
+          .equals(other.getMechanismName())) return false;
       if (!getUserId()
           .equals(other.getUserId())) return false;
       if (!getUserName()
@@ -332,6 +408,8 @@ public final class MechanismOptInfoServiceClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + MECHANISMCODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + MECHANISMNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismName().hashCode();
       hash = (37 * hash) + USERID_FIELD_NUMBER;
       hash = (53 * hash) + getUserId().hashCode();
       hash = (37 * hash) + USERNAME_FIELD_NUMBER;
@@ -468,6 +546,7 @@ public final class MechanismOptInfoServiceClass {
         super.clear();
         bitField0_ = 0;
         mechanismCode_ = "";
+        mechanismName_ = "";
         userId_ = "";
         userName_ = "";
         return this;
@@ -507,9 +586,12 @@ public final class MechanismOptInfoServiceClass {
           result.mechanismCode_ = mechanismCode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.userId_ = userId_;
+          result.mechanismName_ = mechanismName_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.userId_ = userId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.userName_ = userName_;
         }
       }
@@ -563,14 +645,19 @@ public final class MechanismOptInfoServiceClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
+        if (!other.getMechanismName().isEmpty()) {
+          mechanismName_ = other.mechanismName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
         if (!other.getUserId().isEmpty()) {
           userId_ = other.userId_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         if (!other.getUserName().isEmpty()) {
           userName_ = other.userName_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -605,15 +692,20 @@ public final class MechanismOptInfoServiceClass {
                 break;
               } // case 10
               case 18: {
-                userId_ = input.readStringRequireUtf8();
+                mechanismName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
-                userName_ = input.readStringRequireUtf8();
+                userId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                userName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -723,13 +815,105 @@ public final class MechanismOptInfoServiceClass {
         return this;
       }
 
+      private java.lang.Object mechanismName_ = "";
+      /**
+       * <pre>
+       *机构名称
+       * </pre>
+       *
+       * <code>string mechanismName = 2;</code>
+       * @return The mechanismName.
+       */
+      public java.lang.String getMechanismName() {
+        java.lang.Object ref = mechanismName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构名称
+       * </pre>
+       *
+       * <code>string mechanismName = 2;</code>
+       * @return The bytes for mechanismName.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismNameBytes() {
+        java.lang.Object ref = mechanismName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构名称
+       * </pre>
+       *
+       * <code>string mechanismName = 2;</code>
+       * @param value The mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构名称
+       * </pre>
+       *
+       * <code>string mechanismName = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismName() {
+        mechanismName_ = getDefaultInstance().getMechanismName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构名称
+       * </pre>
+       *
+       * <code>string mechanismName = 2;</code>
+       * @param value The bytes for mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismName_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object userId_ = "";
       /**
        * <pre>
        *操作人
        * </pre>
        *
-       * <code>string userId = 2;</code>
+       * <code>string userId = 3;</code>
        * @return The userId.
        */
       public java.lang.String getUserId() {
@@ -749,7 +933,7 @@ public final class MechanismOptInfoServiceClass {
        *操作人
        * </pre>
        *
-       * <code>string userId = 2;</code>
+       * <code>string userId = 3;</code>
        * @return The bytes for userId.
        */
       public com.google.protobuf.ByteString
@@ -770,7 +954,7 @@ public final class MechanismOptInfoServiceClass {
        *操作人
        * </pre>
        *
-       * <code>string userId = 2;</code>
+       * <code>string userId = 3;</code>
        * @param value The userId to set.
        * @return This builder for chaining.
        */
@@ -778,7 +962,7 @@ public final class MechanismOptInfoServiceClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         userId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -787,12 +971,12 @@ public final class MechanismOptInfoServiceClass {
        *操作人
        * </pre>
        *
-       * <code>string userId = 2;</code>
+       * <code>string userId = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearUserId() {
         userId_ = getDefaultInstance().getUserId();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -801,7 +985,7 @@ public final class MechanismOptInfoServiceClass {
        *操作人
        * </pre>
        *
-       * <code>string userId = 2;</code>
+       * <code>string userId = 3;</code>
        * @param value The bytes for userId to set.
        * @return This builder for chaining.
        */
@@ -810,7 +994,7 @@ public final class MechanismOptInfoServiceClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         userId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -821,7 +1005,7 @@ public final class MechanismOptInfoServiceClass {
        *操作人名称
        * </pre>
        *
-       * <code>string userName = 3;</code>
+       * <code>string userName = 4;</code>
        * @return The userName.
        */
       public java.lang.String getUserName() {
@@ -841,7 +1025,7 @@ public final class MechanismOptInfoServiceClass {
        *操作人名称
        * </pre>
        *
-       * <code>string userName = 3;</code>
+       * <code>string userName = 4;</code>
        * @return The bytes for userName.
        */
       public com.google.protobuf.ByteString
@@ -862,7 +1046,7 @@ public final class MechanismOptInfoServiceClass {
        *操作人名称
        * </pre>
        *
-       * <code>string userName = 3;</code>
+       * <code>string userName = 4;</code>
        * @param value The userName to set.
        * @return This builder for chaining.
        */
@@ -870,7 +1054,7 @@ public final class MechanismOptInfoServiceClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         userName_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -879,12 +1063,12 @@ public final class MechanismOptInfoServiceClass {
        *操作人名称
        * </pre>
        *
-       * <code>string userName = 3;</code>
+       * <code>string userName = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearUserName() {
         userName_ = getDefaultInstance().getUserName();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -893,7 +1077,7 @@ public final class MechanismOptInfoServiceClass {
        *操作人名称
        * </pre>
        *
-       * <code>string userName = 3;</code>
+       * <code>string userName = 4;</code>
        * @param value The bytes for userName to set.
        * @return This builder for chaining.
        */
@@ -902,7 +1086,7 @@ public final class MechanismOptInfoServiceClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         userName_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -12414,58 +12598,59 @@ public final class MechanismOptInfoServiceClass {
       "\n\036perseus/MechanismOptInfo.proto\022\007perseu" +
       "s\032\034google/api/annotations.proto\032\033google/" +
       "protobuf/empty.proto\032\036google/protobuf/wr" +
-      "appers.proto\"O\n\024MechanismOptInfoInit\022\025\n\r" +
-      "mechanismCode\030\001 \001(\t\022\016\n\006userId\030\002 \001(\t\022\020\n\010u" +
-      "serName\030\003 \001(\t\"T\n\031MechanismOptInfoPageQue" +
-      "ry\022\025\n\rmechanismCode\030\001 \001(\t\022\016\n\006pageNo\030\002 \001(" +
-      "\005\022\020\n\010pageSize\030\003 \001(\005\"i\n\034MechanismOptInfoP" +
-      "ageResponse\022\r\n\005total\030\001 \001(\005\022:\n\005items\030\002 \003(" +
-      "\0132+.perseus.MechanismOptInfoPageResponse" +
-      "Result\"\256\001\n\"MechanismOptInfoPageResponseR" +
-      "esult\022\023\n\013mechanismId\030\001 \001(\005\022\025\n\rmechanismC" +
-      "ode\030\002 \001(\t\022\025\n\rmechanismName\030\003 \001(\t\022\034\n\024mech" +
-      "anismMenuOptName\030\004 \001(\t\022\023\n\013updaterName\030\005 " +
-      "\001(\t\022\022\n\nupdateTime\030\006 \001(\t\"(\n\021MechanismMenu" +
-      "List\022\023\n\013mechanismId\030\001 \001(\005\"W\n\031MechanismMe" +
-      "nuListResponse\022:\n\010menuList\030\001 \003(\0132(.perse" +
-      "us.MechanismMenuListResponseResult\";\n\037Me" +
-      "chanismMenuListResponseResult\022\n\n\002id\030\001 \001(" +
-      "\005\022\014\n\004name\030\002 \001(\t\"~\n\035MechanismMenuOptInfoP" +
-      "ageQuery\022\023\n\013mechanismId\030\001 \001(\005\022\027\n\017mechani" +
-      "smMenuId\030\002 \001(\005\022\r\n\005param\030\003 \001(\t\022\016\n\006pageNo\030" +
-      "\004 \001(\005\022\020\n\010pageSize\030\005 \001(\005\"q\n MechanismMenu" +
-      "OptInfoPageResponse\022\r\n\005total\030\001 \001(\005\022>\n\005it" +
-      "ems\030\002 \003(\0132/.perseus.MechanismMenuOptInfo" +
-      "PageResponseResult\"\373\001\n&MechanismMenuOptI" +
-      "nfoPageResponseResult\022\n\n\002id\030\001 \001(\005\022\031\n\021mec" +
-      "hanismMenuCode\030\002 \001(\t\022\031\n\021mechanismMenuNam" +
-      "e\030\003 \001(\t\022\014\n\004code\030\004 \001(\t\022\014\n\004name\030\005 \001(\t\022\020\n\010p" +
-      "arentId\030\006 \001(\005\022\022\n\nparentCode\030\007 \001(\t\022\022\n\npar" +
-      "entName\030\010 \001(\t\022\020\n\010authCode\030\t \001(\t\022\022\n\nconfi" +
-      "gType\030\n \001(\t\022\023\n\013configValue\030\013 \001(\t\"U\n\032mech" +
-      "anismMenuOptModifyBody\0227\n\nmodifyList\030\001 \003" +
-      "(\0132#.perseus.mechanismMenuOptModifyList\"" +
-      "_\n\032mechanismMenuOptModifyList\022\n\n\002id\030\001 \001(" +
-      "\005\022\023\n\013configValue\030\002 \001(\t\022\016\n\006userId\030\003 \001(\t\022\020" +
-      "\n\010userName\030\004 \001(\t2\377\004\n\027MechanismOptInfoSer" +
-      "vice\022]\n\004init\022\035.perseus.MechanismOptInfoI" +
-      "nit\032\026.google.protobuf.Empty\"\036\202\323\344\223\002\030\022\026/v1" +
-      "/mechanism/opt/init\022}\n\020mechanismOptPage\022" +
-      "\".perseus.MechanismOptInfoPageQuery\032%.pe" +
-      "rseus.MechanismOptInfoPageResponse\"\036\202\323\344\223" +
-      "\002\030\022\026/v1/mechanism/opt/page\022t\n\021mechanismM" +
-      "enuList\022\032.perseus.MechanismMenuList\032\".pe" +
-      "rseus.MechanismMenuListResponse\"\037\202\323\344\223\002\031\022" +
-      "\027/v1/mechanism/menu/list\022\216\001\n\024mechanismMe" +
-      "nuOptPage\022&.perseus.MechanismMenuOptInfo" +
-      "PageQuery\032).perseus.MechanismMenuOptInfo" +
-      "PageResponse\"#\202\323\344\223\002\035\022\033/v1/mechanism/menu" +
-      "/opt/page\022\177\n\026mechanismMenuOptModify\022#.pe" +
-      "rseus.mechanismMenuOptModifyBody\032\026.googl" +
-      "e.protobuf.Empty\"(\202\323\344\223\002\"\"\035/v1/mechanism/" +
-      "menu/opt/modify:\001*BR\n\007perseusB\034Mechanism" +
-      "OptInfoServiceClassZ)gitlab.yzygs.com/ph" +
-      "ysician/idl/go/perseusb\006proto3"
+      "appers.proto\"f\n\024MechanismOptInfoInit\022\025\n\r" +
+      "mechanismCode\030\001 \001(\t\022\025\n\rmechanismName\030\002 \001" +
+      "(\t\022\016\n\006userId\030\003 \001(\t\022\020\n\010userName\030\004 \001(\t\"T\n\031" +
+      "MechanismOptInfoPageQuery\022\025\n\rmechanismCo" +
+      "de\030\001 \001(\t\022\016\n\006pageNo\030\002 \001(\005\022\020\n\010pageSize\030\003 \001" +
+      "(\005\"i\n\034MechanismOptInfoPageResponse\022\r\n\005to" +
+      "tal\030\001 \001(\005\022:\n\005items\030\002 \003(\0132+.perseus.Mecha" +
+      "nismOptInfoPageResponseResult\"\256\001\n\"Mechan" +
+      "ismOptInfoPageResponseResult\022\023\n\013mechanis" +
+      "mId\030\001 \001(\005\022\025\n\rmechanismCode\030\002 \001(\t\022\025\n\rmech" +
+      "anismName\030\003 \001(\t\022\034\n\024mechanismMenuOptName\030" +
+      "\004 \001(\t\022\023\n\013updaterName\030\005 \001(\t\022\022\n\nupdateTime" +
+      "\030\006 \001(\t\"(\n\021MechanismMenuList\022\023\n\013mechanism" +
+      "Id\030\001 \001(\005\"W\n\031MechanismMenuListResponse\022:\n" +
+      "\010menuList\030\001 \003(\0132(.perseus.MechanismMenuL" +
+      "istResponseResult\";\n\037MechanismMenuListRe" +
+      "sponseResult\022\n\n\002id\030\001 \001(\005\022\014\n\004name\030\002 \001(\t\"~" +
+      "\n\035MechanismMenuOptInfoPageQuery\022\023\n\013mecha" +
+      "nismId\030\001 \001(\005\022\027\n\017mechanismMenuId\030\002 \001(\005\022\r\n" +
+      "\005param\030\003 \001(\t\022\016\n\006pageNo\030\004 \001(\005\022\020\n\010pageSize" +
+      "\030\005 \001(\005\"q\n MechanismMenuOptInfoPageRespon" +
+      "se\022\r\n\005total\030\001 \001(\005\022>\n\005items\030\002 \003(\0132/.perse" +
+      "us.MechanismMenuOptInfoPageResponseResul" +
+      "t\"\373\001\n&MechanismMenuOptInfoPageResponseRe" +
+      "sult\022\n\n\002id\030\001 \001(\005\022\031\n\021mechanismMenuCode\030\002 " +
+      "\001(\t\022\031\n\021mechanismMenuName\030\003 \001(\t\022\014\n\004code\030\004" +
+      " \001(\t\022\014\n\004name\030\005 \001(\t\022\020\n\010parentId\030\006 \001(\005\022\022\n\n" +
+      "parentCode\030\007 \001(\t\022\022\n\nparentName\030\010 \001(\t\022\020\n\010" +
+      "authCode\030\t \001(\t\022\022\n\nconfigType\030\n \001(\t\022\023\n\013co" +
+      "nfigValue\030\013 \001(\t\"U\n\032mechanismMenuOptModif" +
+      "yBody\0227\n\nmodifyList\030\001 \003(\0132#.perseus.mech" +
+      "anismMenuOptModifyList\"_\n\032mechanismMenuO" +
+      "ptModifyList\022\n\n\002id\030\001 \001(\005\022\023\n\013configValue\030" +
+      "\002 \001(\t\022\016\n\006userId\030\003 \001(\t\022\020\n\010userName\030\004 \001(\t2" +
+      "\377\004\n\027MechanismOptInfoService\022]\n\004init\022\035.pe" +
+      "rseus.MechanismOptInfoInit\032\026.google.prot" +
+      "obuf.Empty\"\036\202\323\344\223\002\030\022\026/v1/mechanism/opt/in" +
+      "it\022}\n\020mechanismOptPage\022\".perseus.Mechani" +
+      "smOptInfoPageQuery\032%.perseus.MechanismOp" +
+      "tInfoPageResponse\"\036\202\323\344\223\002\030\022\026/v1/mechanism" +
+      "/opt/page\022t\n\021mechanismMenuList\022\032.perseus" +
+      ".MechanismMenuList\032\".perseus.MechanismMe" +
+      "nuListResponse\"\037\202\323\344\223\002\031\022\027/v1/mechanism/me" +
+      "nu/list\022\216\001\n\024mechanismMenuOptPage\022&.perse" +
+      "us.MechanismMenuOptInfoPageQuery\032).perse" +
+      "us.MechanismMenuOptInfoPageResponse\"#\202\323\344" +
+      "\223\002\035\022\033/v1/mechanism/menu/opt/page\022\177\n\026mech" +
+      "anismMenuOptModify\022#.perseus.mechanismMe" +
+      "nuOptModifyBody\032\026.google.protobuf.Empty\"" +
+      "(\202\323\344\223\002\"\"\035/v1/mechanism/menu/opt/modify:\001" +
+      "*BR\n\007perseusB\034MechanismOptInfoServiceCla" +
+      "ssZ)gitlab.yzygs.com/physician/idl/go/pe" +
+      "rseusb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -12479,7 +12664,7 @@ public final class MechanismOptInfoServiceClass {
     internal_static_perseus_MechanismOptInfoInit_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_MechanismOptInfoInit_descriptor,
-        new java.lang.String[] { "MechanismCode", "UserId", "UserName", });
+        new java.lang.String[] { "MechanismCode", "MechanismName", "UserId", "UserName", });
     internal_static_perseus_MechanismOptInfoPageQuery_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_perseus_MechanismOptInfoPageQuery_fieldAccessorTable = new
