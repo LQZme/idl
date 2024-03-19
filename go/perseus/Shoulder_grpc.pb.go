@@ -38,6 +38,8 @@ type ShoulderServiceClient interface {
 	SuggestDiagnosis(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*ShoulderDiagnosisVOResponse, error)
 	// 根据问诊单号获取疗的相关信息
 	TreatRecords(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*ShoulderTreatVOResponse, error)
+	// 根据问诊单号清空所有保存数据
+	DeleteByMedicalRecordId(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*ShoulderFlagResponse, error)
 }
 
 type shoulderServiceClient struct {
@@ -120,6 +122,15 @@ func (c *shoulderServiceClient) TreatRecords(ctx context.Context, in *PainLabelL
 	return out, nil
 }
 
+func (c *shoulderServiceClient) DeleteByMedicalRecordId(ctx context.Context, in *PainLabelListQuery, opts ...grpc.CallOption) (*ShoulderFlagResponse, error) {
+	out := new(ShoulderFlagResponse)
+	err := c.cc.Invoke(ctx, "/perseus.ShoulderService/DeleteByMedicalRecordId", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ShoulderServiceServer is the server API for ShoulderService service.
 // All implementations must embed UnimplementedShoulderServiceServer
 // for forward compatibility
@@ -140,6 +151,8 @@ type ShoulderServiceServer interface {
 	SuggestDiagnosis(context.Context, *PainLabelListQuery) (*ShoulderDiagnosisVOResponse, error)
 	// 根据问诊单号获取疗的相关信息
 	TreatRecords(context.Context, *PainLabelListQuery) (*ShoulderTreatVOResponse, error)
+	// 根据问诊单号清空所有保存数据
+	DeleteByMedicalRecordId(context.Context, *PainLabelListQuery) (*ShoulderFlagResponse, error)
 	mustEmbedUnimplementedShoulderServiceServer()
 }
 
@@ -170,6 +183,9 @@ func (UnimplementedShoulderServiceServer) SuggestDiagnosis(context.Context, *Pai
 }
 func (UnimplementedShoulderServiceServer) TreatRecords(context.Context, *PainLabelListQuery) (*ShoulderTreatVOResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method TreatRecords not implemented")
+}
+func (UnimplementedShoulderServiceServer) DeleteByMedicalRecordId(context.Context, *PainLabelListQuery) (*ShoulderFlagResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method DeleteByMedicalRecordId not implemented")
 }
 func (UnimplementedShoulderServiceServer) mustEmbedUnimplementedShoulderServiceServer() {}
 
@@ -328,6 +344,24 @@ func _ShoulderService_TreatRecords_Handler(srv interface{}, ctx context.Context,
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ShoulderService_DeleteByMedicalRecordId_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(PainLabelListQuery)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ShoulderServiceServer).DeleteByMedicalRecordId(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/perseus.ShoulderService/DeleteByMedicalRecordId",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ShoulderServiceServer).DeleteByMedicalRecordId(ctx, req.(*PainLabelListQuery))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ShoulderService_ServiceDesc is the grpc.ServiceDesc for ShoulderService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -366,6 +400,10 @@ var ShoulderService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "TreatRecords",
 			Handler:    _ShoulderService_TreatRecords_Handler,
+		},
+		{
+			MethodName: "DeleteByMedicalRecordId",
+			Handler:    _ShoulderService_DeleteByMedicalRecordId_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

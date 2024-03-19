@@ -263,6 +263,37 @@ public final class ShoulderServiceGrpc {
     return getTreatRecordsMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.painLabelListQuery,
+      perseus.ShoulderServiceClass.ShoulderFlagResponse> getDeleteByMedicalRecordIdMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "DeleteByMedicalRecordId",
+      requestType = perseus.ShoulderServiceClass.painLabelListQuery.class,
+      responseType = perseus.ShoulderServiceClass.ShoulderFlagResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.painLabelListQuery,
+      perseus.ShoulderServiceClass.ShoulderFlagResponse> getDeleteByMedicalRecordIdMethod() {
+    io.grpc.MethodDescriptor<perseus.ShoulderServiceClass.painLabelListQuery, perseus.ShoulderServiceClass.ShoulderFlagResponse> getDeleteByMedicalRecordIdMethod;
+    if ((getDeleteByMedicalRecordIdMethod = ShoulderServiceGrpc.getDeleteByMedicalRecordIdMethod) == null) {
+      synchronized (ShoulderServiceGrpc.class) {
+        if ((getDeleteByMedicalRecordIdMethod = ShoulderServiceGrpc.getDeleteByMedicalRecordIdMethod) == null) {
+          ShoulderServiceGrpc.getDeleteByMedicalRecordIdMethod = getDeleteByMedicalRecordIdMethod =
+              io.grpc.MethodDescriptor.<perseus.ShoulderServiceClass.painLabelListQuery, perseus.ShoulderServiceClass.ShoulderFlagResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "DeleteByMedicalRecordId"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  perseus.ShoulderServiceClass.painLabelListQuery.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  perseus.ShoulderServiceClass.ShoulderFlagResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ShoulderServiceMethodDescriptorSupplier("DeleteByMedicalRecordId"))
+              .build();
+        }
+      }
+    }
+    return getDeleteByMedicalRecordIdMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -391,6 +422,16 @@ public final class ShoulderServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getTreatRecordsMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     *根据问诊单号清空所有保存数据
+     * </pre>
+     */
+    public void deleteByMedicalRecordId(perseus.ShoulderServiceClass.painLabelListQuery request,
+        io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.ShoulderFlagResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeleteByMedicalRecordIdMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -449,6 +490,13 @@ public final class ShoulderServiceGrpc {
                 perseus.ShoulderServiceClass.painLabelListQuery,
                 perseus.ShoulderServiceClass.ShoulderTreatVOResponse>(
                   this, METHODID_TREAT_RECORDS)))
+          .addMethod(
+            getDeleteByMedicalRecordIdMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                perseus.ShoulderServiceClass.painLabelListQuery,
+                perseus.ShoulderServiceClass.ShoulderFlagResponse>(
+                  this, METHODID_DELETE_BY_MEDICAL_RECORD_ID)))
           .build();
     }
   }
@@ -554,6 +602,17 @@ public final class ShoulderServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getTreatRecordsMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     *根据问诊单号清空所有保存数据
+     * </pre>
+     */
+    public void deleteByMedicalRecordId(perseus.ShoulderServiceClass.painLabelListQuery request,
+        io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.ShoulderFlagResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getDeleteByMedicalRecordIdMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -648,6 +707,16 @@ public final class ShoulderServiceGrpc {
     public perseus.ShoulderServiceClass.ShoulderTreatVOResponse treatRecords(perseus.ShoulderServiceClass.painLabelListQuery request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getTreatRecordsMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *根据问诊单号清空所有保存数据
+     * </pre>
+     */
+    public perseus.ShoulderServiceClass.ShoulderFlagResponse deleteByMedicalRecordId(perseus.ShoulderServiceClass.painLabelListQuery request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getDeleteByMedicalRecordIdMethod(), getCallOptions(), request);
     }
   }
 
@@ -752,6 +821,17 @@ public final class ShoulderServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getTreatRecordsMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     *根据问诊单号清空所有保存数据
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<perseus.ShoulderServiceClass.ShoulderFlagResponse> deleteByMedicalRecordId(
+        perseus.ShoulderServiceClass.painLabelListQuery request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getDeleteByMedicalRecordIdMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_PAIN_LABEL_LIST = 0;
@@ -762,6 +842,7 @@ public final class ShoulderServiceGrpc {
   private static final int METHODID_SAVE_DIAGNOSIS_LIST = 5;
   private static final int METHODID_SUGGEST_DIAGNOSIS = 6;
   private static final int METHODID_TREAT_RECORDS = 7;
+  private static final int METHODID_DELETE_BY_MEDICAL_RECORD_ID = 8;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -811,6 +892,10 @@ public final class ShoulderServiceGrpc {
         case METHODID_TREAT_RECORDS:
           serviceImpl.treatRecords((perseus.ShoulderServiceClass.painLabelListQuery) request,
               (io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.ShoulderTreatVOResponse>) responseObserver);
+          break;
+        case METHODID_DELETE_BY_MEDICAL_RECORD_ID:
+          serviceImpl.deleteByMedicalRecordId((perseus.ShoulderServiceClass.painLabelListQuery) request,
+              (io.grpc.stub.StreamObserver<perseus.ShoulderServiceClass.ShoulderFlagResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -881,6 +966,7 @@ public final class ShoulderServiceGrpc {
               .addMethod(getSaveDiagnosisListMethod())
               .addMethod(getSuggestDiagnosisMethod())
               .addMethod(getTreatRecordsMethod())
+              .addMethod(getDeleteByMedicalRecordIdMethod())
               .build();
         }
       }

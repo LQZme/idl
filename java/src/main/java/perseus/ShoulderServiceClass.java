@@ -16293,7 +16293,7 @@ public final class ShoulderServiceClass {
       "\t\"$\n\004West\022\014\n\004item\030\001 \001(\t\022\016\n\006result\030\002 \001(\t\"" +
       ")\n\007CHNItem\022\014\n\004item\030\001 \001(\t\022\020\n\010syndrome\030\002 \001" +
       "(\005\"\'\n\010WestItem\022\014\n\004item\030\001 \001(\t\022\r\n\005cycle\030\002 " +
-      "\001(\0052\336\007\n\017ShoulderService\022n\n\rpainLabelList" +
+      "\001(\0052\322\010\n\017ShoulderService\022n\n\rpainLabelList" +
       "\022\033.perseus.painLabelListQuery\032#.perseus." +
       "painLabelListQueryResponse\"\033\202\323\344\223\002\025\022\023/v1/" +
       "pain/label/list\022s\n\016InspectRecords\022\033.pers" +
@@ -16317,9 +16317,12 @@ public final class ShoulderServiceClass {
       "onse\"\'\202\323\344\223\002!\022\037/inquiry/diagnosis/algo/su" +
       "ggest\022m\n\014TreatRecords\022\033.perseus.painLabe" +
       "lListQuery\032 .perseus.ShoulderTreatVOResp" +
-      "onse\"\036\202\323\344\223\002\030\022\026/inquiry/treat/recordsBJ\n\007" +
-      "perseusB\024ShoulderServiceClassZ)gitlab.yz" +
-      "ygs.com/physician/idl/go/perseusb\006proto3"
+      "onse\"\036\202\323\344\223\002\030\022\026/inquiry/treat/records\022r\n\027" +
+      "DeleteByMedicalRecordId\022\033.perseus.painLa" +
+      "belListQuery\032\035.perseus.ShoulderFlagRespo" +
+      "nse\"\033\202\323\344\223\002\025\022\023/inquiry/delete/allBJ\n\007pers" +
+      "eusB\024ShoulderServiceClassZ)gitlab.yzygs." +
+      "com/physician/idl/go/perseusb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
