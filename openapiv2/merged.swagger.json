@@ -5365,6 +5365,13 @@
 						"type": "string"
 					},
 					{
+						"description": "机构名称",
+						"in": "query",
+						"name": "mechanismName",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"description": "操作人",
 						"in": "query",
 						"name": "userId",

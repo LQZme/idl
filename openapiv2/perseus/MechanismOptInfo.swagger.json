@@ -175,6 +175,13 @@
             "type": "string"
           },
           {
+            "name": "mechanismName",
+            "description": "机构名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
             "name": "userId",
             "description": "操作人",
             "in": "query",
