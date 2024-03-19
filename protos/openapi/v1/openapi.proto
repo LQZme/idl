@@ -205,5 +205,5 @@ message AuthRequest{
 //认证结果
 message AuthResponse{
   string token = 1;//认证token，加入http请求的Authorization中，Authorization: Bearer ${token}
-  int64 expiredTime = 2;//token有效时长
+  float expiredTime = 2;//token有效时长
 }
