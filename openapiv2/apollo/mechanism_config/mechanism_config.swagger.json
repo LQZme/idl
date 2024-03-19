@@ -316,6 +316,10 @@
             "type": "object",
             "$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigRequestNested"
           }
+        },
+        "operator": {
+          "type": "string",
+          "title": "操作人"
         }
       }
     },
@@ -546,6 +550,10 @@
             "type": "string"
           },
           "title": "关联报告"
+        },
+        "operator": {
+          "type": "string",
+          "title": "操作人"
         }
       }
     },

@@ -699,6 +699,8 @@ func (m *AuthorizeGlobalConfigRequest) validate(all bool) error {
 
 	}
 
+	// no validation rules for Operator
+
 	if len(errors) > 0 {
 		return AuthorizeGlobalConfigRequestMultiError(errors)
 	}
@@ -1880,6 +1882,8 @@ func (m *RelevanceReportRequest) validate(all bool) error {
 	var errors []error
 
 	// no validation rules for Id
+
+	// no validation rules for Operator
 
 	if len(errors) > 0 {
 		return RelevanceReportRequestMultiError(errors)

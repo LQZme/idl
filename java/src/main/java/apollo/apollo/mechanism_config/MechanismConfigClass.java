@@ -5373,6 +5373,26 @@ public final class MechanismConfigClass {
      */
     apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest.NestedOrBuilder getItemsOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     *操作人
+     * </pre>
+     *
+     * <code>string operator = 2;</code>
+     * @return The operator.
+     */
+    java.lang.String getOperator();
+    /**
+     * <pre>
+     *操作人
+     * </pre>
+     *
+     * <code>string operator = 2;</code>
+     * @return The bytes for operator.
+     */
+    com.google.protobuf.ByteString
+        getOperatorBytes();
   }
   /**
    * Protobuf type {@code apollo.mechanism_config.AuthorizeGlobalConfigRequest}
@@ -5388,6 +5408,7 @@ public final class MechanismConfigClass {
     }
     private AuthorizeGlobalConfigRequest() {
       items_ = java.util.Collections.emptyList();
+      operator_ = "";
     }
 
     @java.lang.Override
@@ -6713,6 +6734,53 @@ public final class MechanismConfigClass {
       return items_.get(index);
     }
 
+    public static final int OPERATOR_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object operator_ = "";
+    /**
+     * <pre>
+     *操作人
+     * </pre>
+     *
+     * <code>string operator = 2;</code>
+     * @return The operator.
+     */
+    @java.lang.Override
+    public java.lang.String getOperator() {
+      java.lang.Object ref = operator_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        operator_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *操作人
+     * </pre>
+     *
+     * <code>string operator = 2;</code>
+     * @return The bytes for operator.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOperatorBytes() {
+      java.lang.Object ref = operator_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        operator_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -6730,6 +6798,9 @@ public final class MechanismConfigClass {
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(1, items_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, operator_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -6742,6 +6813,9 @@ public final class MechanismConfigClass {
       for (int i = 0; i < items_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, items_.get(i));
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, operator_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -6760,6 +6834,8 @@ public final class MechanismConfigClass {
 
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
+      if (!getOperator()
+          .equals(other.getOperator())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -6775,6 +6851,8 @@ public final class MechanismConfigClass {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
       }
+      hash = (37 * hash) + OPERATOR_FIELD_NUMBER;
+      hash = (53 * hash) + getOperator().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -6913,6 +6991,7 @@ public final class MechanismConfigClass {
           itemsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
+        operator_ = "";
         return this;
       }
 
@@ -6959,6 +7038,9 @@ public final class MechanismConfigClass {
 
       private void buildPartial0(apollo.mechanism_config.MechanismConfigClass.AuthorizeGlobalConfigRequest result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.operator_ = operator_;
+        }
       }
 
       @java.lang.Override
@@ -7031,6 +7113,11 @@ public final class MechanismConfigClass {
             }
           }
         }
+        if (!other.getOperator().isEmpty()) {
+          operator_ = other.operator_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -7070,6 +7157,11 @@ public final class MechanismConfigClass {
                 }
                 break;
               } // case 10
+              case 18: {
+                operator_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -7325,6 +7417,98 @@ public final class MechanismConfigClass {
           items_ = null;
         }
         return itemsBuilder_;
+      }
+
+      private java.lang.Object operator_ = "";
+      /**
+       * <pre>
+       *操作人
+       * </pre>
+       *
+       * <code>string operator = 2;</code>
+       * @return The operator.
+       */
+      public java.lang.String getOperator() {
+        java.lang.Object ref = operator_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          operator_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *操作人
+       * </pre>
+       *
+       * <code>string operator = 2;</code>
+       * @return The bytes for operator.
+       */
+      public com.google.protobuf.ByteString
+          getOperatorBytes() {
+        java.lang.Object ref = operator_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          operator_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *操作人
+       * </pre>
+       *
+       * <code>string operator = 2;</code>
+       * @param value The operator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOperator(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        operator_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *操作人
+       * </pre>
+       *
+       * <code>string operator = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOperator() {
+        operator_ = getDefaultInstance().getOperator();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *操作人
+       * </pre>
+       *
+       * <code>string operator = 2;</code>
+       * @param value The bytes for operator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOperatorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        operator_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -19059,6 +19243,26 @@ public final class MechanismConfigClass {
      */
     com.google.protobuf.ByteString
         getReportIdsBytes(int index);
+
+    /**
+     * <pre>
+     *操作人
+     * </pre>
+     *
+     * <code>string operator = 3;</code>
+     * @return The operator.
+     */
+    java.lang.String getOperator();
+    /**
+     * <pre>
+     *操作人
+     * </pre>
+     *
+     * <code>string operator = 3;</code>
+     * @return The bytes for operator.
+     */
+    com.google.protobuf.ByteString
+        getOperatorBytes();
   }
   /**
    * Protobuf type {@code apollo.mechanism_config.RelevanceReportRequest}
@@ -19075,6 +19279,7 @@ public final class MechanismConfigClass {
     private RelevanceReportRequest() {
       reportIds_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
+      operator_ = "";
     }
 
     @java.lang.Override
@@ -19165,6 +19370,53 @@ public final class MechanismConfigClass {
       return reportIds_.getByteString(index);
     }
 
+    public static final int OPERATOR_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object operator_ = "";
+    /**
+     * <pre>
+     *操作人
+     * </pre>
+     *
+     * <code>string operator = 3;</code>
+     * @return The operator.
+     */
+    @java.lang.Override
+    public java.lang.String getOperator() {
+      java.lang.Object ref = operator_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        operator_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *操作人
+     * </pre>
+     *
+     * <code>string operator = 3;</code>
+     * @return The bytes for operator.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOperatorBytes() {
+      java.lang.Object ref = operator_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        operator_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -19184,6 +19436,9 @@ public final class MechanismConfigClass {
       }
       for (int i = 0; i < reportIds_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, reportIds_.getRaw(i));
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, operator_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -19206,6 +19461,9 @@ public final class MechanismConfigClass {
         size += dataSize;
         size += 1 * getReportIdsList().size();
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, operator_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -19225,6 +19483,8 @@ public final class MechanismConfigClass {
           != other.getId()) return false;
       if (!getReportIdsList()
           .equals(other.getReportIdsList())) return false;
+      if (!getOperator()
+          .equals(other.getOperator())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -19243,6 +19503,8 @@ public final class MechanismConfigClass {
         hash = (37 * hash) + REPORT_IDS_FIELD_NUMBER;
         hash = (53 * hash) + getReportIdsList().hashCode();
       }
+      hash = (37 * hash) + OPERATOR_FIELD_NUMBER;
+      hash = (53 * hash) + getOperator().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -19377,6 +19639,7 @@ public final class MechanismConfigClass {
         id_ = 0L;
         reportIds_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
+        operator_ = "";
         return this;
       }
 
@@ -19416,6 +19679,9 @@ public final class MechanismConfigClass {
         if (((from_bitField0_ & 0x00000002) != 0)) {
           reportIds_.makeImmutable();
           result.reportIds_ = reportIds_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.operator_ = operator_;
         }
       }
 
@@ -19476,6 +19742,11 @@ public final class MechanismConfigClass {
           }
           onChanged();
         }
+        if (!other.getOperator().isEmpty()) {
+          operator_ = other.operator_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -19513,6 +19784,11 @@ public final class MechanismConfigClass {
                 reportIds_.add(s);
                 break;
               } // case 18
+              case 26: {
+                operator_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -19717,6 +19993,98 @@ public final class MechanismConfigClass {
         ensureReportIdsIsMutable();
         reportIds_.add(value);
         bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object operator_ = "";
+      /**
+       * <pre>
+       *操作人
+       * </pre>
+       *
+       * <code>string operator = 3;</code>
+       * @return The operator.
+       */
+      public java.lang.String getOperator() {
+        java.lang.Object ref = operator_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          operator_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *操作人
+       * </pre>
+       *
+       * <code>string operator = 3;</code>
+       * @return The bytes for operator.
+       */
+      public com.google.protobuf.ByteString
+          getOperatorBytes() {
+        java.lang.Object ref = operator_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          operator_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *操作人
+       * </pre>
+       *
+       * <code>string operator = 3;</code>
+       * @param value The operator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOperator(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        operator_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *操作人
+       * </pre>
+       *
+       * <code>string operator = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOperator() {
+        operator_ = getDefaultInstance().getOperator();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *操作人
+       * </pre>
+       *
+       * <code>string operator = 3;</code>
+       * @param value The bytes for operator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOperatorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        operator_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -20682,82 +21050,83 @@ public final class MechanismConfigClass {
       "sm_config.ConfigItems\"3\n\031GetMechanismCon" +
       "figRequest\022\026\n\016mechanism_code\030\001 \001(\t\"Q\n\032Ge" +
       "tMechanismConfigResponse\0223\n\005items\030\001 \003(\0132" +
-      "$.apollo.mechanism_config.ConfigItems\"\327\001" +
+      "$.apollo.mechanism_config.ConfigItems\"\351\001" +
       "\n\034AuthorizeGlobalConfigRequest\022K\n\005items\030" +
       "\001 \003(\0132<.apollo.mechanism_config.Authoriz" +
-      "eGlobalConfigRequest.Nested\032j\n\006Nested\022\021\n" +
-      "\tdict_type\030\001 \001(\t\022\021\n\tdict_name\030\002 \001(\t\022:\n\014c" +
-      "onfig_items\030\004 \003(\0132$.apollo.mechanism_con" +
-      "fig.ConfigItems\"\276\001\n\013ConfigItems\022\023\n\013confi" +
-      "g_code\030\001 \001(\t\022\023\n\013config_type\030\002 \001(\t\022\023\n\013con" +
-      "fig_name\030\003 \001(\t\022\024\n\014config_value\030\004 \001(\t\022\021\n\t" +
-      "dict_type\030\t \001(\t\022\021\n\tdict_name\030\n \001(\t\022\022\n\nre" +
-      "port_ids\030\005 \003(\t\022\024\n\014report_names\030\006 \003(\t\022\n\n\002" +
-      "id\030\007 \001(\003\"\355\001\n\031AuthorizeMechanismRequest\022H" +
-      "\n\005items\030\001 \003(\01329.apollo.mechanism_config." +
-      "AuthorizeMechanismRequest.Nested\022\026\n\016mech" +
-      "anism_code\030\002 \001(\t\022\026\n\016mechanism_name\030\003 \001(\t" +
-      "\022\020\n\010operator\030\004 \001(\t\032D\n\006Nested\022:\n\014config_i" +
-      "tems\030\004 \003(\0132$.apollo.mechanism_config.Con" +
-      "figItems\"7\n\035MechanismAuthorizeListReques" +
-      "t\022\026\n\016mechanism_code\030\001 \001(\t\"a\n%MechanismAu" +
-      "thorizeChangeStatusRequest\022\026\n\016mechanism_" +
-      "code\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\022\020\n\010operator\030\003" +
-      " \001(\t\"\244\001\n\027MechanismAuthorizeItems\022\n\n\002id\030\001" +
-      " \001(\003\022\026\n\016mechanism_code\030\002 \001(\t\022\026\n\016mechanis" +
-      "m_name\030\003 \001(\t\022\016\n\006status\030\004 \001(\003\022\023\n\013config_i" +
-      "tem\030\005 \001(\t\022\020\n\010operator\030\006 \001(\t\022\026\n\016operation" +
-      "_time\030\007 \001(\t\"a\n\036MechanismAuthorizeListRes" +
-      "ponse\022?\n\005items\030\001 \003(\01320.apollo.mechanism_" +
-      "config.MechanismAuthorizeItems\"R\n(Mechan" +
-      "ismAuthorizeCheckDictStatusRequest\022\026\n\016me" +
-      "chanism_code\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\"4\n\032Me" +
-      "chanismConfigListRequest\022\026\n\016mechanism_co" +
-      "de\030\001 \001(\t\"\355\001\n\033MechanismConfigListResponse" +
-      "\022J\n\005items\030\001 \003(\0132;.apollo.mechanism_confi" +
-      "g.MechanismConfigListResponse.Nested\022\026\n\016" +
-      "mechanism_code\030\002 \001(\t\032j\n\006Nested\022\021\n\tdict_t" +
-      "ype\030\001 \001(\t\022\021\n\tdict_name\030\002 \001(\t\022:\n\014config_i" +
-      "tems\030\003 \003(\0132$.apollo.mechanism_config.Con" +
-      "figItems\"8\n\026RelevanceReportRequest\022\n\n\002id" +
-      "\030\001 \001(\003\022\022\n\nreport_ids\030\002 \003(\t\"?\n\027GlobalConf" +
-      "igListRequest\022\022\n\ncheck_name\030\003 \001(\t\022\020\n\010ope" +
-      "rator\030\004 \001(\t2\202\n\n\026MechanismConfigService\022\210" +
-      "\001\n\022AuthorizeMechanism\0222.apollo.mechanism" +
-      "_config.AuthorizeMechanismRequest\032\026.goog" +
-      "le.protobuf.Empty\"&\202\323\344\223\002 \032\033/v1/mechanism" +
-      "_config_change:\001*\022\202\001\n\014GlobalConfig\0225.apo" +
-      "llo.mechanism_config.AuthorizeGlobalConf" +
-      "igRequest\032\026.google.protobuf.Empty\"#\202\323\344\223\002" +
-      "\035\032\030/v1/global_config_change:\001*\022\234\001\n\020Globa" +
-      "lConfigList\0220.apollo.mechanism_config.Gl" +
-      "obalConfigListRequest\0326.apollo.mechanism" +
-      "_config.GlobalMechanismConfigResponse\"\036\202" +
-      "\323\344\223\002\030\022\026/v1/global_config_list\022\257\001\n\026Mechan" +
-      "ismAuthorizeList\0226.apollo.mechanism_conf" +
-      "ig.MechanismAuthorizeListRequest\0327.apoll" +
-      "o.mechanism_config.MechanismAuthorizeLis" +
-      "tResponse\"$\202\323\344\223\002\036\022\034/v1/mechanism_authori" +
-      "ze_list\022\264\001\n\036MechanismAuthorizeChangeStat" +
-      "us\022>.apollo.mechanism_config.MechanismAu" +
-      "thorizeChangeStatusRequest\032\026.google.prot" +
-      "obuf.Empty\":\202\323\344\223\0024\032//v1/mechanism_author" +
-      "ize_change/{mechanism_code}:\001*\022\240\001\n\022GetMe" +
-      "chanismConfig\0222.apollo.mechanism_config." +
-      "GetMechanismConfigRequest\0323.apollo.mecha" +
-      "nism_config.GetMechanismConfigResponse\"!" +
-      "\202\323\344\223\002\033\022\031/v1/mechanism_config_list\022{\n\017Rel" +
-      "evanceReport\022/.apollo.mechanism_config.R" +
-      "elevanceReportRequest\032\026.google.protobuf." +
-      "Empty\"\037\202\323\344\223\002\031\032\024/v1/relevance_report:\001*\022\257" +
-      "\001\n\023MechanismConfigList\0223.apollo.mechanis" +
-      "m_config.MechanismConfigListRequest\0324.ap" +
-      "ollo.mechanism_config.MechanismConfigLis" +
-      "tResponse\"-\202\323\344\223\002\'\022%/v1/mechanism_config/" +
-      "{mechanism_code}Bj\n\027apollo.mechanism_con" +
-      "figB\024MechanismConfigClassZ9gitlab.yzygs." +
-      "com/physician/idl/go/apollo/mechanism_co" +
-      "nfigb\006proto3"
+      "eGlobalConfigRequest.Nested\022\020\n\010operator\030" +
+      "\002 \001(\t\032j\n\006Nested\022\021\n\tdict_type\030\001 \001(\t\022\021\n\tdi" +
+      "ct_name\030\002 \001(\t\022:\n\014config_items\030\004 \003(\0132$.ap" +
+      "ollo.mechanism_config.ConfigItems\"\276\001\n\013Co" +
+      "nfigItems\022\023\n\013config_code\030\001 \001(\t\022\023\n\013config" +
+      "_type\030\002 \001(\t\022\023\n\013config_name\030\003 \001(\t\022\024\n\014conf" +
+      "ig_value\030\004 \001(\t\022\021\n\tdict_type\030\t \001(\t\022\021\n\tdic" +
+      "t_name\030\n \001(\t\022\022\n\nreport_ids\030\005 \003(\t\022\024\n\014repo" +
+      "rt_names\030\006 \003(\t\022\n\n\002id\030\007 \001(\003\"\355\001\n\031Authorize" +
+      "MechanismRequest\022H\n\005items\030\001 \003(\01329.apollo" +
+      ".mechanism_config.AuthorizeMechanismRequ" +
+      "est.Nested\022\026\n\016mechanism_code\030\002 \001(\t\022\026\n\016me" +
+      "chanism_name\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t\032D\n\006" +
+      "Nested\022:\n\014config_items\030\004 \003(\0132$.apollo.me" +
+      "chanism_config.ConfigItems\"7\n\035MechanismA" +
+      "uthorizeListRequest\022\026\n\016mechanism_code\030\001 " +
+      "\001(\t\"a\n%MechanismAuthorizeChangeStatusReq" +
+      "uest\022\026\n\016mechanism_code\030\001 \001(\t\022\016\n\006status\030\002" +
+      " \001(\003\022\020\n\010operator\030\003 \001(\t\"\244\001\n\027MechanismAuth" +
+      "orizeItems\022\n\n\002id\030\001 \001(\003\022\026\n\016mechanism_code" +
+      "\030\002 \001(\t\022\026\n\016mechanism_name\030\003 \001(\t\022\016\n\006status" +
+      "\030\004 \001(\003\022\023\n\013config_item\030\005 \001(\t\022\020\n\010operator\030" +
+      "\006 \001(\t\022\026\n\016operation_time\030\007 \001(\t\"a\n\036Mechani" +
+      "smAuthorizeListResponse\022?\n\005items\030\001 \003(\01320" +
+      ".apollo.mechanism_config.MechanismAuthor" +
+      "izeItems\"R\n(MechanismAuthorizeCheckDictS" +
+      "tatusRequest\022\026\n\016mechanism_code\030\001 \001(\t\022\016\n\006" +
+      "status\030\002 \001(\003\"4\n\032MechanismConfigListReque" +
+      "st\022\026\n\016mechanism_code\030\001 \001(\t\"\355\001\n\033Mechanism" +
+      "ConfigListResponse\022J\n\005items\030\001 \003(\0132;.apol" +
+      "lo.mechanism_config.MechanismConfigListR" +
+      "esponse.Nested\022\026\n\016mechanism_code\030\002 \001(\t\032j" +
+      "\n\006Nested\022\021\n\tdict_type\030\001 \001(\t\022\021\n\tdict_name" +
+      "\030\002 \001(\t\022:\n\014config_items\030\003 \003(\0132$.apollo.me" +
+      "chanism_config.ConfigItems\"J\n\026RelevanceR" +
+      "eportRequest\022\n\n\002id\030\001 \001(\003\022\022\n\nreport_ids\030\002" +
+      " \003(\t\022\020\n\010operator\030\003 \001(\t\"?\n\027GlobalConfigLi" +
+      "stRequest\022\022\n\ncheck_name\030\003 \001(\t\022\020\n\010operato" +
+      "r\030\004 \001(\t2\202\n\n\026MechanismConfigService\022\210\001\n\022A" +
+      "uthorizeMechanism\0222.apollo.mechanism_con" +
+      "fig.AuthorizeMechanismRequest\032\026.google.p" +
+      "rotobuf.Empty\"&\202\323\344\223\002 \032\033/v1/mechanism_con" +
+      "fig_change:\001*\022\202\001\n\014GlobalConfig\0225.apollo." +
+      "mechanism_config.AuthorizeGlobalConfigRe" +
+      "quest\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\032\030/" +
+      "v1/global_config_change:\001*\022\234\001\n\020GlobalCon" +
+      "figList\0220.apollo.mechanism_config.Global" +
+      "ConfigListRequest\0326.apollo.mechanism_con" +
+      "fig.GlobalMechanismConfigResponse\"\036\202\323\344\223\002" +
+      "\030\022\026/v1/global_config_list\022\257\001\n\026MechanismA" +
+      "uthorizeList\0226.apollo.mechanism_config.M" +
+      "echanismAuthorizeListRequest\0327.apollo.me" +
+      "chanism_config.MechanismAuthorizeListRes" +
+      "ponse\"$\202\323\344\223\002\036\022\034/v1/mechanism_authorize_l" +
+      "ist\022\264\001\n\036MechanismAuthorizeChangeStatus\022>" +
+      ".apollo.mechanism_config.MechanismAuthor" +
+      "izeChangeStatusRequest\032\026.google.protobuf" +
+      ".Empty\":\202\323\344\223\0024\032//v1/mechanism_authorize_" +
+      "change/{mechanism_code}:\001*\022\240\001\n\022GetMechan" +
+      "ismConfig\0222.apollo.mechanism_config.GetM" +
+      "echanismConfigRequest\0323.apollo.mechanism" +
+      "_config.GetMechanismConfigResponse\"!\202\323\344\223" +
+      "\002\033\022\031/v1/mechanism_config_list\022{\n\017Relevan" +
+      "ceReport\022/.apollo.mechanism_config.Relev" +
+      "anceReportRequest\032\026.google.protobuf.Empt" +
+      "y\"\037\202\323\344\223\002\031\032\024/v1/relevance_report:\001*\022\257\001\n\023M" +
+      "echanismConfigList\0223.apollo.mechanism_co" +
+      "nfig.MechanismConfigListRequest\0324.apollo" +
+      ".mechanism_config.MechanismConfigListRes" +
+      "ponse\"-\202\323\344\223\002\'\022%/v1/mechanism_config/{mec" +
+      "hanism_code}Bj\n\027apollo.mechanism_configB" +
+      "\024MechanismConfigClassZ9gitlab.yzygs.com/" +
+      "physician/idl/go/apollo/mechanism_config" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -20801,7 +21170,7 @@ public final class MechanismConfigClass {
     internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_descriptor,
-        new java.lang.String[] { "Items", });
+        new java.lang.String[] { "Items", "Operator", });
     internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_Nested_descriptor =
       internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_descriptor.getNestedTypes().get(0);
     internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_Nested_fieldAccessorTable = new
@@ -20879,7 +21248,7 @@ public final class MechanismConfigClass {
     internal_static_apollo_mechanism_config_RelevanceReportRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_RelevanceReportRequest_descriptor,
-        new java.lang.String[] { "Id", "ReportIds", });
+        new java.lang.String[] { "Id", "ReportIds", "Operator", });
     internal_static_apollo_mechanism_config_GlobalConfigListRequest_descriptor =
       getDescriptor().getMessageTypes().get(16);
     internal_static_apollo_mechanism_config_GlobalConfigListRequest_fieldAccessorTable = new
