@@ -67,6 +67,10 @@ func (m *FastCreateCheckMedicalRequest) validate(all bool) error {
 
 	// no validation rules for PatientId
 
+	// no validation rules for WesternMedicineMainDiagnosis
+
+	// no validation rules for ChineseMedicineDiagnosis
+
 	for idx, item := range m.GetItems() {
 		_, _ = idx, item
 
@@ -268,6 +272,10 @@ func (m *FastCreateExternalTreatmentMedicalRequest) validate(all bool) error {
 
 	// no validation rules for MechanismName
 
+	// no validation rules for WesternMedicineMainDiagnosis
+
+	// no validation rules for ChineseMedicineDiagnosis
+
 	if len(errors) > 0 {
 		return FastCreateExternalTreatmentMedicalRequestMultiError(errors)
 	}
@@ -391,10 +399,6 @@ func (m *FastCreateCheckMedicalRequest_Items) validate(all bool) error {
 
 	// no validation rules for Unit
 
-	// no validation rules for WesternMedicineMainDiagnosis
-
-	// no validation rules for ChineseMedicineDiagnosis
-
 	if len(errors) > 0 {
 		return FastCreateCheckMedicalRequest_ItemsMultiError(errors)
 	}
@@ -515,10 +519,6 @@ func (m *FastCreateExternalTreatmentMedicalRequest_ExternalTreatmentProject) val
 	// no validation rules for Days
 
 	// no validation rules for Total
-
-	// no validation rules for WesternMedicineMainDiagnosis
-
-	// no validation rules for ChineseMedicineDiagnosis
 
 	if len(errors) > 0 {
 		return FastCreateExternalTreatmentMedicalRequest_ExternalTreatmentProjectMultiError(errors)

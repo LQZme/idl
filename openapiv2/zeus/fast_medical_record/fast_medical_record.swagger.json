@@ -118,14 +118,6 @@
           "type": "string",
           "format": "int64",
           "title": "总数"
-        },
-        "western_medicine_main_diagnosis": {
-          "type": "string",
-          "title": "西医主要诊断"
-        },
-        "chinese_medicine_diagnosis": {
-          "type": "string",
-          "title": "中医诊断"
         }
       }
     },
@@ -183,6 +175,14 @@
         "patient_id": {
           "type": "string",
           "title": "患者id"
+        },
+        "western_medicine_main_diagnosis": {
+          "type": "string",
+          "title": "西医主要诊断"
+        },
+        "chinese_medicine_diagnosis": {
+          "type": "string",
+          "title": "中医诊断"
         },
         "items": {
           "type": "array",
@@ -242,14 +242,6 @@
         "unit": {
           "type": "string",
           "title": "单位"
-        },
-        "western_medicine_main_diagnosis": {
-          "type": "string",
-          "title": "西医主要诊断"
-        },
-        "chinese_medicine_diagnosis": {
-          "type": "string",
-          "title": "中医诊断"
         }
       }
     },
@@ -314,6 +306,14 @@
         "mechanism_name": {
           "type": "string",
           "title": "机构名称"
+        },
+        "western_medicine_main_diagnosis": {
+          "type": "string",
+          "title": "西医主要诊断"
+        },
+        "chinese_medicine_diagnosis": {
+          "type": "string",
+          "title": "中医诊断"
         }
       }
     },
