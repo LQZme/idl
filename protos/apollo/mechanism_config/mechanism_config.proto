@@ -131,6 +131,7 @@ message AuthorizeMechanismRequest {
   repeated Nested items = 1;
   string mechanism_code = 2; //机构code
   string mechanism_name = 3; //机构名称
+  string  operator = 4; //操作人
 }
 
 message MechanismAuthorizeListRequest {
@@ -140,6 +141,7 @@ message MechanismAuthorizeListRequest {
 message MechanismAuthorizeChangeStatusRequest {
   string  mechanism_code = 1; //机构code
   int64   status = 2; // 状态 1启用 -1停用
+  string  operator = 3; //操作人
 }
 
 message MechanismAuthorizeItems {
