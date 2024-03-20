@@ -303,7 +303,7 @@
           "type": "string",
           "title": "机构名称"
         },
-        "western_medicine_main_diagnosis": {
+        "western_medicine_diagnosis": {
           "type": "string",
           "title": "西医主要诊断"
         },
