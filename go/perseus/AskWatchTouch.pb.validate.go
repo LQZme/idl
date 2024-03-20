@@ -487,7 +487,7 @@ func (m *QueryInfraredReportRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for CheckRecordNo
+	// no validation rules for MedicalRecordId
 
 	if len(errors) > 0 {
 		return QueryInfraredReportRequestMultiError(errors)

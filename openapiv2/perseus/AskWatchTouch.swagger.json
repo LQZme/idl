@@ -36,11 +36,12 @@
         },
         "parameters": [
           {
-            "name": "checkRecordNo",
-            "description": "检查单号",
+            "name": "medicalRecordId",
+            "description": "病历ID",
             "in": "query",
             "required": false,
-            "type": "string"
+            "type": "integer",
+            "format": "int32"
           }
         ],
         "tags": [
