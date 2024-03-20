@@ -127,6 +127,10 @@
                   "type": "string",
                   "format": "int64",
                   "title": "状态 1启用 -1停用"
+                },
+                "operator": {
+                  "type": "string",
+                  "title": "操作人"
                 }
               }
             }
@@ -312,6 +316,10 @@
             "type": "object",
             "$ref": "#/definitions/mechanism_configAuthorizeGlobalConfigRequestNested"
           }
+        },
+        "operator": {
+          "type": "string",
+          "title": "操作人"
         }
       }
     },
@@ -353,6 +361,10 @@
         "mechanism_name": {
           "type": "string",
           "title": "机构名称"
+        },
+        "operator": {
+          "type": "string",
+          "title": "操作人"
         }
       }
     },
@@ -414,6 +426,14 @@
           "type": "string",
           "format": "int64",
           "title": "id"
+        },
+        "operator": {
+          "type": "string",
+          "title": "操作人"
+        },
+        "operation_time": {
+          "type": "string",
+          "title": "操作时间"
         }
       }
     },
@@ -538,6 +558,10 @@
             "type": "string"
           },
           "title": "关联报告"
+        },
+        "operator": {
+          "type": "string",
+          "title": "操作人"
         }
       }
     },

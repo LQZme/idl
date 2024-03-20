@@ -59,6 +59,7 @@ message CheckDict {
   string  operator = 5;         //创建人
   string  survey_codes = 7;     //问卷code
   string  operation_time = 6;   //创建时间
+  string  relation_body_position = 9;   //关联体位
 }
 
 message CheckDictInfoResponse{

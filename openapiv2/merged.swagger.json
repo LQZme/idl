@@ -5107,6 +5107,10 @@
 						"required": true,
 						"schema": {
 							"properties": {
+								"operator": {
+									"title": "操作人",
+									"type": "string"
+								},
 								"status": {
 									"format": "int64",
 									"title": "状态 1启用 -1停用",
@@ -10676,6 +10680,10 @@
 					"title": "创建人",
 					"type": "string"
 				},
+				"relation_body_position": {
+					"title": "关联体位",
+					"type": "string"
+				},
 				"remark": {
 					"title": "备注",
 					"type": "string"
@@ -14159,6 +14167,10 @@
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"operator": {
+					"title": "操作人",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -14199,6 +14211,10 @@
 				},
 				"mechanism_name": {
 					"title": "机构名称",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
 					"type": "string"
 				}
 			},
@@ -14246,6 +14262,14 @@
 				"id": {
 					"format": "int64",
 					"title": "id",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "操作时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
 					"type": "string"
 				},
 				"report_ids": {
@@ -14377,6 +14401,10 @@
 				"id": {
 					"format": "int64",
 					"title": "配置id",
+					"type": "string"
+				},
+				"operator": {
+					"title": "操作人",
 					"type": "string"
 				},
 				"report_ids": {

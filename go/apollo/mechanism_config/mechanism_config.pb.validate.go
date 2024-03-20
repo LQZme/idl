@@ -75,6 +75,10 @@ func (m *SystemConfig) validate(all bool) error {
 
 	// no validation rules for ReportIds
 
+	// no validation rules for Operator
+
+	// no validation rules for OperationTime
+
 	if len(errors) > 0 {
 		return SystemConfigMultiError(errors)
 	}
@@ -699,6 +703,8 @@ func (m *AuthorizeGlobalConfigRequest) validate(all bool) error {
 
 	}
 
+	// no validation rules for Operator
+
 	if len(errors) > 0 {
 		return AuthorizeGlobalConfigRequestMultiError(errors)
 	}
@@ -815,6 +821,10 @@ func (m *ConfigItems) validate(all bool) error {
 	// no validation rules for DictName
 
 	// no validation rules for Id
+
+	// no validation rules for Operator
+
+	// no validation rules for OperationTime
 
 	if len(errors) > 0 {
 		return ConfigItemsMultiError(errors)
@@ -952,6 +962,8 @@ func (m *AuthorizeMechanismRequest) validate(all bool) error {
 	// no validation rules for MechanismCode
 
 	// no validation rules for MechanismName
+
+	// no validation rules for Operator
 
 	if len(errors) > 0 {
 		return AuthorizeMechanismRequestMultiError(errors)
@@ -1164,6 +1176,8 @@ func (m *MechanismAuthorizeChangeStatusRequest) validate(all bool) error {
 	// no validation rules for MechanismCode
 
 	// no validation rules for Status
+
+	// no validation rules for Operator
 
 	if len(errors) > 0 {
 		return MechanismAuthorizeChangeStatusRequestMultiError(errors)
@@ -1876,6 +1890,8 @@ func (m *RelevanceReportRequest) validate(all bool) error {
 	var errors []error
 
 	// no validation rules for Id
+
+	// no validation rules for Operator
 
 	if len(errors) > 0 {
 		return RelevanceReportRequestMultiError(errors)
