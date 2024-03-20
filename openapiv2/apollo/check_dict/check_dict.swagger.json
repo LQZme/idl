@@ -394,6 +394,10 @@
         "operation_time": {
           "type": "string",
           "title": "创建时间"
+        },
+        "relation_body_position": {
+          "type": "string",
+          "title": "关联体位"
         }
       }
     },

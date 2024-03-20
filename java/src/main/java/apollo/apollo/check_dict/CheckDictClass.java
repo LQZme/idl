@@ -1827,6 +1827,26 @@ public final class CheckDictClass {
      */
     com.google.protobuf.ByteString
         getOperationTimeBytes();
+
+    /**
+     * <pre>
+     *关联体位
+     * </pre>
+     *
+     * <code>string relation_body_position = 9;</code>
+     * @return The relationBodyPosition.
+     */
+    java.lang.String getRelationBodyPosition();
+    /**
+     * <pre>
+     *关联体位
+     * </pre>
+     *
+     * <code>string relation_body_position = 9;</code>
+     * @return The bytes for relationBodyPosition.
+     */
+    com.google.protobuf.ByteString
+        getRelationBodyPositionBytes();
   }
   /**
    * Protobuf type {@code apollo.check_dict.CheckDictList}
@@ -1847,6 +1867,7 @@ public final class CheckDictClass {
       operator_ = "";
       surveyCodes_ = "";
       operationTime_ = "";
+      relationBodyPosition_ = "";
     }
 
     @java.lang.Override
@@ -2177,6 +2198,53 @@ public final class CheckDictClass {
       }
     }
 
+    public static final int RELATION_BODY_POSITION_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object relationBodyPosition_ = "";
+    /**
+     * <pre>
+     *关联体位
+     * </pre>
+     *
+     * <code>string relation_body_position = 9;</code>
+     * @return The relationBodyPosition.
+     */
+    @java.lang.Override
+    public java.lang.String getRelationBodyPosition() {
+      java.lang.Object ref = relationBodyPosition_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        relationBodyPosition_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *关联体位
+     * </pre>
+     *
+     * <code>string relation_body_position = 9;</code>
+     * @return The bytes for relationBodyPosition.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRelationBodyPositionBytes() {
+      java.lang.Object ref = relationBodyPosition_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        relationBodyPosition_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2215,6 +2283,9 @@ public final class CheckDictClass {
       if (id_ != 0L) {
         output.writeInt64(8, id_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationBodyPosition_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, relationBodyPosition_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2250,6 +2321,9 @@ public final class CheckDictClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(8, id_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationBodyPosition_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, relationBodyPosition_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -2281,6 +2355,8 @@ public final class CheckDictClass {
           .equals(other.getSurveyCodes())) return false;
       if (!getOperationTime()
           .equals(other.getOperationTime())) return false;
+      if (!getRelationBodyPosition()
+          .equals(other.getRelationBodyPosition())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2310,6 +2386,8 @@ public final class CheckDictClass {
       hash = (53 * hash) + getSurveyCodes().hashCode();
       hash = (37 * hash) + OPERATION_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getOperationTime().hashCode();
+      hash = (37 * hash) + RELATION_BODY_POSITION_FIELD_NUMBER;
+      hash = (53 * hash) + getRelationBodyPosition().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2449,6 +2527,7 @@ public final class CheckDictClass {
         operator_ = "";
         surveyCodes_ = "";
         operationTime_ = "";
+        relationBodyPosition_ = "";
         return this;
       }
 
@@ -2505,6 +2584,9 @@ public final class CheckDictClass {
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.operationTime_ = operationTime_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.relationBodyPosition_ = relationBodyPosition_;
         }
       }
 
@@ -2588,6 +2670,11 @@ public final class CheckDictClass {
           bitField0_ |= 0x00000080;
           onChanged();
         }
+        if (!other.getRelationBodyPosition().isEmpty()) {
+          relationBodyPosition_ = other.relationBodyPosition_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -2654,6 +2741,11 @@ public final class CheckDictClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 64
+              case 74: {
+                relationBodyPosition_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3295,6 +3387,98 @@ public final class CheckDictClass {
         checkByteStringIsUtf8(value);
         operationTime_ = value;
         bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object relationBodyPosition_ = "";
+      /**
+       * <pre>
+       *关联体位
+       * </pre>
+       *
+       * <code>string relation_body_position = 9;</code>
+       * @return The relationBodyPosition.
+       */
+      public java.lang.String getRelationBodyPosition() {
+        java.lang.Object ref = relationBodyPosition_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          relationBodyPosition_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *关联体位
+       * </pre>
+       *
+       * <code>string relation_body_position = 9;</code>
+       * @return The bytes for relationBodyPosition.
+       */
+      public com.google.protobuf.ByteString
+          getRelationBodyPositionBytes() {
+        java.lang.Object ref = relationBodyPosition_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          relationBodyPosition_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *关联体位
+       * </pre>
+       *
+       * <code>string relation_body_position = 9;</code>
+       * @param value The relationBodyPosition to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationBodyPosition(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        relationBodyPosition_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *关联体位
+       * </pre>
+       *
+       * <code>string relation_body_position = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRelationBodyPosition() {
+        relationBodyPosition_ = getDefaultInstance().getRelationBodyPosition();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *关联体位
+       * </pre>
+       *
+       * <code>string relation_body_position = 9;</code>
+       * @param value The bytes for relationBodyPosition to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationBodyPositionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        relationBodyPosition_ = value;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -11879,51 +12063,52 @@ public final class CheckDictClass {
       "heckDict\022\n\n\002id\030\010 \001(\003\022\022\n\ncheck_code\030\001 \001(\t" +
       "\022\016\n\006enable\030\002 \001(\003\022\022\n\ncheck_name\030\003 \001(\t\022\016\n\006" +
       "remark\030\004 \001(\t\022\020\n\010operator\030\005 \001(\t\022\024\n\014survey" +
-      "_codes\030\007 \001(\t\022\026\n\016operation_time\030\006 \001(\t\"\243\001\n" +
+      "_codes\030\007 \001(\t\022\026\n\016operation_time\030\006 \001(\t\"\303\001\n" +
       "\rCheckDictList\022\n\n\002id\030\010 \001(\003\022\022\n\ncheck_code" +
       "\030\001 \001(\t\022\016\n\006enable\030\002 \001(\003\022\022\n\ncheck_name\030\003 \001" +
       "(\t\022\016\n\006remark\030\004 \001(\t\022\020\n\010operator\030\005 \001(\t\022\024\n\014" +
       "survey_codes\030\007 \001(\t\022\026\n\016operation_time\030\006 \001" +
-      "(\t\"\253\001\n\025CheckDictInfoResponse\022\n\n\002id\030\010 \001(\003" +
-      "\022\022\n\ncheck_code\030\001 \001(\t\022\016\n\006enable\030\002 \001(\003\022\022\n\n" +
-      "check_name\030\003 \001(\t\022\016\n\006remark\030\004 \001(\t\022\020\n\010oper" +
-      "ator\030\005 \001(\t\022\024\n\014survey_codes\030\007 \003(\t\022\026\n\016oper" +
-      "ation_time\030\006 \001(\t\"x\n\026CheckDictCreateReque" +
-      "st\022\022\n\ncheck_name\030\001 \001(\t\022\022\n\ncheck_code\030\002 \001" +
-      "(\t\022\016\n\006remark\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t\022\024\n\014" +
-      "survey_codes\030\005 \003(\t\"\204\001\n\026CheckDictUpdateRe" +
-      "quest\022\022\n\ncheck_name\030\001 \001(\t\022\022\n\ncheck_code\030" +
-      "\002 \001(\t\022\016\n\006remark\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t\022" +
-      "\024\n\014survey_codes\030\005 \003(\t\022\n\n\002id\030\006 \001(\003\"N\n\026Che" +
-      "ckDictStatusRequest\022\022\n\ncheck_code\030\001 \001(\t\022" +
-      "\016\n\006status\030\002 \001(\003\022\020\n\010operator\030\003 \001(\t\"i\n\020Che" +
-      "ckDictRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size" +
-      "\030\002 \001(\003\022\022\n\ncheck_name\030\003 \001(\t\022\020\n\010operator\030\004" +
-      " \001(\t\022\016\n\006enable\030\005 \001(\003\"W\n\025CheckDictListRes" +
-      "ponse\022\r\n\005total\030\001 \001(\003\022/\n\005items\030\002 \003(\0132 .ap" +
-      "ollo.check_dict.CheckDictList\"#\n\rDeleteR" +
-      "equest\022\022\n\ncheck_code\030\001 \001(\t\"*\n\024CheckDictI" +
-      "nfoRequest\022\022\n\ncheck_code\030\001 \001(\t2\256\005\n\020Check" +
-      "DictService\022m\n\004List\022#.apollo.check_dict." +
-      "CheckDictRequest\032(.apollo.check_dict.Che" +
-      "ckDictListResponse\"\026\202\323\344\223\002\020\022\016/v1/check_di" +
-      "ct\022q\n\004Info\022\'.apollo.check_dict.CheckDict" +
-      "InfoRequest\032(.apollo.check_dict.CheckDic" +
-      "tInfoResponse\"\026\202\323\344\223\002\020\022\016/v1/check_info\022y\n" +
-      "\014ChangeStatus\022).apollo.check_dict.CheckD" +
-      "ictStatusRequest\032\026.google.protobuf.Empty" +
-      "\"&\202\323\344\223\002 \032\033/v1/check_dict/{check_code}:\001*" +
-      "\022l\n\006Create\022).apollo.check_dict.CheckDict" +
-      "CreateRequest\032\034.apollo.check_dict.CheckD" +
-      "ict\"\031\202\323\344\223\002\023\"\016/v1/check_dict:\001*\022f\n\006Update" +
-      "\022).apollo.check_dict.CheckDictUpdateRequ" +
-      "est\032\026.google.protobuf.Empty\"\031\202\323\344\223\002\023\032\016/v1" +
-      "/check_dict:\001*\022g\n\006Delete\022 .apollo.check_" +
-      "dict.DeleteRequest\032\026.google.protobuf.Emp" +
-      "ty\"#\202\323\344\223\002\035*\033/v1/check_dict/{check_code}B" +
-      "X\n\021apollo.check_dictB\016CheckDictClassZ3gi" +
-      "tlab.yzygs.com/physician/idl/go/apollo/c" +
-      "heck_dictb\006proto3"
+      "(\t\022\036\n\026relation_body_position\030\t \001(\t\"\253\001\n\025C" +
+      "heckDictInfoResponse\022\n\n\002id\030\010 \001(\003\022\022\n\nchec" +
+      "k_code\030\001 \001(\t\022\016\n\006enable\030\002 \001(\003\022\022\n\ncheck_na" +
+      "me\030\003 \001(\t\022\016\n\006remark\030\004 \001(\t\022\020\n\010operator\030\005 \001" +
+      "(\t\022\024\n\014survey_codes\030\007 \003(\t\022\026\n\016operation_ti" +
+      "me\030\006 \001(\t\"x\n\026CheckDictCreateRequest\022\022\n\nch" +
+      "eck_name\030\001 \001(\t\022\022\n\ncheck_code\030\002 \001(\t\022\016\n\006re" +
+      "mark\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t\022\024\n\014survey_c" +
+      "odes\030\005 \003(\t\"\204\001\n\026CheckDictUpdateRequest\022\022\n" +
+      "\ncheck_name\030\001 \001(\t\022\022\n\ncheck_code\030\002 \001(\t\022\016\n" +
+      "\006remark\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t\022\024\n\014surve" +
+      "y_codes\030\005 \003(\t\022\n\n\002id\030\006 \001(\003\"N\n\026CheckDictSt" +
+      "atusRequest\022\022\n\ncheck_code\030\001 \001(\t\022\016\n\006statu" +
+      "s\030\002 \001(\003\022\020\n\010operator\030\003 \001(\t\"i\n\020CheckDictRe" +
+      "quest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\022" +
+      "\n\ncheck_name\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t\022\016\n\006" +
+      "enable\030\005 \001(\003\"W\n\025CheckDictListResponse\022\r\n" +
+      "\005total\030\001 \001(\003\022/\n\005items\030\002 \003(\0132 .apollo.che" +
+      "ck_dict.CheckDictList\"#\n\rDeleteRequest\022\022" +
+      "\n\ncheck_code\030\001 \001(\t\"*\n\024CheckDictInfoReque" +
+      "st\022\022\n\ncheck_code\030\001 \001(\t2\256\005\n\020CheckDictServ" +
+      "ice\022m\n\004List\022#.apollo.check_dict.CheckDic" +
+      "tRequest\032(.apollo.check_dict.CheckDictLi" +
+      "stResponse\"\026\202\323\344\223\002\020\022\016/v1/check_dict\022q\n\004In" +
+      "fo\022\'.apollo.check_dict.CheckDictInfoRequ" +
+      "est\032(.apollo.check_dict.CheckDictInfoRes" +
+      "ponse\"\026\202\323\344\223\002\020\022\016/v1/check_info\022y\n\014ChangeS" +
+      "tatus\022).apollo.check_dict.CheckDictStatu" +
+      "sRequest\032\026.google.protobuf.Empty\"&\202\323\344\223\002 " +
+      "\032\033/v1/check_dict/{check_code}:\001*\022l\n\006Crea" +
+      "te\022).apollo.check_dict.CheckDictCreateRe" +
+      "quest\032\034.apollo.check_dict.CheckDict\"\031\202\323\344" +
+      "\223\002\023\"\016/v1/check_dict:\001*\022f\n\006Update\022).apoll" +
+      "o.check_dict.CheckDictUpdateRequest\032\026.go" +
+      "ogle.protobuf.Empty\"\031\202\323\344\223\002\023\032\016/v1/check_d" +
+      "ict:\001*\022g\n\006Delete\022 .apollo.check_dict.Del" +
+      "eteRequest\032\026.google.protobuf.Empty\"#\202\323\344\223" +
+      "\002\035*\033/v1/check_dict/{check_code}BX\n\021apoll" +
+      "o.check_dictB\016CheckDictClassZ3gitlab.yzy" +
+      "gs.com/physician/idl/go/apollo/check_dic" +
+      "tb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11942,7 +12127,7 @@ public final class CheckDictClass {
     internal_static_apollo_check_dict_CheckDictList_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_check_dict_CheckDictList_descriptor,
-        new java.lang.String[] { "Id", "CheckCode", "Enable", "CheckName", "Remark", "Operator", "SurveyCodes", "OperationTime", });
+        new java.lang.String[] { "Id", "CheckCode", "Enable", "CheckName", "Remark", "Operator", "SurveyCodes", "OperationTime", "RelationBodyPosition", });
     internal_static_apollo_check_dict_CheckDictInfoResponse_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_check_dict_CheckDictInfoResponse_fieldAccessorTable = new

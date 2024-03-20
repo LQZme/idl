@@ -10794,6 +10794,10 @@
 					"title": "创建人",
 					"type": "string"
 				},
+				"relation_body_position": {
+					"title": "关联体位",
+					"type": "string"
+				},
 				"remark": {
 					"title": "备注",
 					"type": "string"

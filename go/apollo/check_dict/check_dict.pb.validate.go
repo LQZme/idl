@@ -188,6 +188,8 @@ func (m *CheckDictList) validate(all bool) error {
 
 	// no validation rules for OperationTime
 
+	// no validation rules for RelationBodyPosition
+
 	if len(errors) > 0 {
 		return CheckDictListMultiError(errors)
 	}
