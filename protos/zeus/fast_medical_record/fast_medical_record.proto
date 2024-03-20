@@ -44,7 +44,7 @@ message FastCreateCheckMedicalRequest {
     int64 total = 8; // 数量
     string unit = 9; // 单位
   }
-  string western_medicine_main_diagnosis = 10; // 西医主要诊断
+  string western_medicine_diagnosis = 10; // 西医主要诊断
   string chinese_medicine_diagnosis = 11; // 中医诊断
   repeated Items items = 6;  // 检查项目
   int64 medical_record_id = 7; // 病历id
