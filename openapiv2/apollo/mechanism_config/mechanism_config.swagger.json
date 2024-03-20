@@ -514,33 +514,12 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/mechanism_configMechanismConfigListResponseNested"
+            "$ref": "#/definitions/mechanism_configConfigItems"
           }
         },
         "mechanism_code": {
           "type": "string",
           "title": "机构code"
-        }
-      }
-    },
-    "mechanism_configMechanismConfigListResponseNested": {
-      "type": "object",
-      "properties": {
-        "dict_type": {
-          "type": "string",
-          "title": "字典类型  'check' 检查"
-        },
-        "dict_name": {
-          "type": "string",
-          "title": "字典名称"
-        },
-        "config_items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/mechanism_configConfigItems"
-          },
-          "title": "配置列表"
         }
       }
     },

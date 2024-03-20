@@ -14370,34 +14370,13 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/mechanism_configMechanismConfigListResponseNested",
+						"$ref": "#/definitions/mechanism_configConfigItems",
 						"type": "object"
 					},
 					"type": "array"
 				},
 				"mechanism_code": {
 					"title": "机构code",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"mechanism_configMechanismConfigListResponseNested": {
-			"properties": {
-				"config_items": {
-					"items": {
-						"$ref": "#/definitions/mechanism_configConfigItems",
-						"type": "object"
-					},
-					"title": "配置列表",
-					"type": "array"
-				},
-				"dict_name": {
-					"title": "字典名称",
-					"type": "string"
-				},
-				"dict_type": {
-					"title": "字典类型  'check' 检查",
 					"type": "string"
 				}
 			},
