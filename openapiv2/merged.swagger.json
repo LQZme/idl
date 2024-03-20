@@ -579,6 +579,68 @@
 				]
 			}
 		},
+		"/infrared-check/clinicCheck/getLastCheckAllStatus": {
+			"get": {
+				"operationId": "CheckService_GetLastCheckAllStatus",
+				"parameters": [
+					{
+						"description": "患者id",
+						"in": "query",
+						"name": "patientId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "clinicCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "就诊单号",
+						"in": "query",
+						"name": "visitNo",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "检查类别 1.红外检查 2.舌面检查",
+						"format": "int32",
+						"in": "query",
+						"name": "checkType",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "检查项目 2舌面检查  5 全身检查 6 头面检查",
+						"format": "int32",
+						"in": "query",
+						"name": "project",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCheckRecordVo"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据条件查询所有状态下最近一次检查的接口",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
 		"/infrared-check/clinicCheck/list": {
 			"post": {
 				"operationId": "CheckService_QueryClinicCheckList",
@@ -8053,6 +8115,38 @@
 					}
 				},
 				"summary": "点赞/点踩",
+				"tags": [
+					"QiboConsultationService"
+				]
+			}
+		},
+		"/v1/qibo/last_checks": {
+			"get": {
+				"operationId": "QiboConsultationService_GetLastChecks",
+				"parameters": [
+					{
+						"description": "患者id",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/qibo_consultationGetLastChecksStatusResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取最近一次各检查结果",
 				"tags": [
 					"QiboConsultationService"
 				]
@@ -25091,6 +25185,25 @@
 			},
 			"type": "object"
 		},
+		"qibo_consultationCheckInfo": {
+			"properties": {
+				"check_id": {
+					"title": "检查号",
+					"type": "string"
+				},
+				"check_type": {
+					"format": "int64",
+					"title": "检查项目  2 舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态 -1未做检查，1报告生成中，2报告已发布",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"qibo_consultationConsultationRequest": {
 			"properties": {
 				"age": {
@@ -25196,6 +25309,18 @@
 					"format": "float",
 					"title": "药品数值",
 					"type": "number"
+				}
+			},
+			"type": "object"
+		},
+		"qibo_consultationGetLastChecksStatusResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/qibo_consultationCheckInfo",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -25325,6 +25450,14 @@
 						"type": "string"
 					},
 					"title": "外治方案",
+					"type": "array"
+				},
+				"external_treats": {
+					"items": {
+						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
+						"type": "object"
+					},
+					"title": "外治方案列表",
 					"type": "array"
 				},
 				"main_suit": {

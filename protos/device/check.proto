@@ -73,6 +73,13 @@ service CheckService {
         };
     };
 
+    // 根据条件查询所有状态下最近一次检查的接口
+    rpc GetLastCheckAllStatus(CheckLastRequest) returns (CheckRecordVo) {
+        option (google.api.http) = {
+            get: "/infrared-check/clinicCheck/getLastCheckAllStatus"
+        };
+    };
+
 }
 
 
