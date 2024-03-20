@@ -173,12 +173,7 @@ message MechanismConfigListRequest {
 }
 
 message MechanismConfigListResponse {
-  message Nested {
-    string dict_type    = 1; //字典类型  'check' 检查
-    string dict_name    = 2; //字典名称
-    repeated ConfigItems config_items = 3; //配置列表
-  }
-  repeated Nested items = 1;
+  repeated ConfigItems items = 1;
   string mechanism_code = 2; //机构code
 }
 
