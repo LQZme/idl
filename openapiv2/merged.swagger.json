@@ -9378,6 +9378,12 @@
 						"name": "page_size",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "dict_name",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {

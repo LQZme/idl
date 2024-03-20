@@ -29,6 +29,18 @@ public final class SystemDictClass {
      * @return The pageSize.
      */
     long getPageSize();
+
+    /**
+     * <code>string dict_name = 3;</code>
+     * @return The dictName.
+     */
+    java.lang.String getDictName();
+    /**
+     * <code>string dict_name = 3;</code>
+     * @return The bytes for dictName.
+     */
+    com.google.protobuf.ByteString
+        getDictNameBytes();
   }
   /**
    * Protobuf type {@code apollo.system_dict.SystemDictServiceRequest}
@@ -43,6 +55,7 @@ public final class SystemDictClass {
       super(builder);
     }
     private SystemDictServiceRequest() {
+      dictName_ = "";
     }
 
     @java.lang.Override
@@ -87,6 +100,45 @@ public final class SystemDictClass {
       return pageSize_;
     }
 
+    public static final int DICT_NAME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object dictName_ = "";
+    /**
+     * <code>string dict_name = 3;</code>
+     * @return The dictName.
+     */
+    @java.lang.Override
+    public java.lang.String getDictName() {
+      java.lang.Object ref = dictName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        dictName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string dict_name = 3;</code>
+     * @return The bytes for dictName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDictNameBytes() {
+      java.lang.Object ref = dictName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        dictName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -107,6 +159,9 @@ public final class SystemDictClass {
       if (pageSize_ != 0L) {
         output.writeInt64(2, pageSize_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dictName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, dictName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -123,6 +178,9 @@ public final class SystemDictClass {
       if (pageSize_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(2, pageSize_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dictName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, dictName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -143,6 +201,8 @@ public final class SystemDictClass {
           != other.getPage()) return false;
       if (getPageSize()
           != other.getPageSize()) return false;
+      if (!getDictName()
+          .equals(other.getDictName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -160,6 +220,8 @@ public final class SystemDictClass {
       hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getPageSize());
+      hash = (37 * hash) + DICT_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getDictName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -293,6 +355,7 @@ public final class SystemDictClass {
         bitField0_ = 0;
         page_ = 0L;
         pageSize_ = 0L;
+        dictName_ = "";
         return this;
       }
 
@@ -331,6 +394,9 @@ public final class SystemDictClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.pageSize_ = pageSize_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.dictName_ = dictName_;
         }
       }
 
@@ -384,6 +450,11 @@ public final class SystemDictClass {
         if (other.getPageSize() != 0L) {
           setPageSize(other.getPageSize());
         }
+        if (!other.getDictName().isEmpty()) {
+          dictName_ = other.dictName_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -420,6 +491,11 @@ public final class SystemDictClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
+              case 26: {
+                dictName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -497,6 +573,78 @@ public final class SystemDictClass {
       public Builder clearPageSize() {
         bitField0_ = (bitField0_ & ~0x00000002);
         pageSize_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object dictName_ = "";
+      /**
+       * <code>string dict_name = 3;</code>
+       * @return The dictName.
+       */
+      public java.lang.String getDictName() {
+        java.lang.Object ref = dictName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          dictName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string dict_name = 3;</code>
+       * @return The bytes for dictName.
+       */
+      public com.google.protobuf.ByteString
+          getDictNameBytes() {
+        java.lang.Object ref = dictName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          dictName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string dict_name = 3;</code>
+       * @param value The dictName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDictName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        dictName_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string dict_name = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDictName() {
+        dictName_ = getDefaultInstance().getDictName();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string dict_name = 3;</code>
+       * @param value The bytes for dictName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDictNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        dictName_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -2823,20 +2971,21 @@ public final class SystemDictClass {
     java.lang.String[] descriptorData = {
       "\n$apollo/system_dict/system_dict.proto\022\022" +
       "apollo.system_dict\032\034google/api/annotatio" +
-      "ns.proto\032\033google/protobuf/empty.proto\";\n" +
+      "ns.proto\032\033google/protobuf/empty.proto\"N\n" +
       "\030SystemDictServiceRequest\022\014\n\004page\030\001 \001(\003\022" +
-      "\021\n\tpage_size\030\002 \001(\003\"P\n\022SystemDictResponse" +
-      "\022+\n\005items\030\001 \003(\0132\034.apollo.system_dict.Dic" +
-      "tItem\022\r\n\005total\030\002 \001(\003\"v\n\010DictItem\022\021\n\tdict" +
-      "_code\030\001 \001(\t\022\021\n\tdict_name\030\002 \001(\t\022\016\n\006remark" +
-      "\030\003 \001(\t\022\016\n\006survey\030\004 \003(\t\022\021\n\tdict_type\030\005 \001(" +
-      "\t\022\021\n\ttype_name\030\006 \001(\t2\212\001\n\021SystemDictServi" +
-      "ce\022u\n\004List\022,.apollo.system_dict.SystemDi" +
-      "ctServiceRequest\032&.apollo.system_dict.Sy" +
-      "stemDictResponse\"\027\202\323\344\223\002\021\022\017/v1/system_dic" +
-      "tB[\n\022apollo.system_dictB\017SystemDictClass" +
-      "Z4gitlab.yzygs.com/physician/idl/go/apol" +
-      "lo/system_dictb\006proto3"
+      "\021\n\tpage_size\030\002 \001(\003\022\021\n\tdict_name\030\003 \001(\t\"P\n" +
+      "\022SystemDictResponse\022+\n\005items\030\001 \003(\0132\034.apo" +
+      "llo.system_dict.DictItem\022\r\n\005total\030\002 \001(\003\"" +
+      "v\n\010DictItem\022\021\n\tdict_code\030\001 \001(\t\022\021\n\tdict_n" +
+      "ame\030\002 \001(\t\022\016\n\006remark\030\003 \001(\t\022\016\n\006survey\030\004 \003(" +
+      "\t\022\021\n\tdict_type\030\005 \001(\t\022\021\n\ttype_name\030\006 \001(\t2" +
+      "\212\001\n\021SystemDictService\022u\n\004List\022,.apollo.s" +
+      "ystem_dict.SystemDictServiceRequest\032&.ap" +
+      "ollo.system_dict.SystemDictResponse\"\027\202\323\344" +
+      "\223\002\021\022\017/v1/system_dictB[\n\022apollo.system_di" +
+      "ctB\017SystemDictClassZ4gitlab.yzygs.com/ph" +
+      "ysician/idl/go/apollo/system_dictb\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2849,7 +2998,7 @@ public final class SystemDictClass {
     internal_static_apollo_system_dict_SystemDictServiceRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_system_dict_SystemDictServiceRequest_descriptor,
-        new java.lang.String[] { "Page", "PageSize", });
+        new java.lang.String[] { "Page", "PageSize", "DictName", });
     internal_static_apollo_system_dict_SystemDictResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_system_dict_SystemDictResponse_fieldAccessorTable = new
