@@ -224,6 +224,10 @@
           "type": "string",
           "format": "int64",
           "title": "年龄"
+        },
+        "outpatient_no": {
+          "type": "string",
+          "title": "门诊号"
         }
       }
     },
