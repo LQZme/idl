@@ -560,82 +560,40 @@ public final class AskWatchTouch {
      * 疼痛程度
      * </pre>
      *
-     * <code>repeated string painLevel = 2;</code>
-     * @return A list containing the painLevel.
+     * <code>string painLevel = 2;</code>
+     * @return The painLevel.
      */
-    java.util.List<java.lang.String>
-        getPainLevelList();
+    java.lang.String getPainLevel();
     /**
      * <pre>
      * 疼痛程度
      * </pre>
      *
-     * <code>repeated string painLevel = 2;</code>
-     * @return The count of painLevel.
-     */
-    int getPainLevelCount();
-    /**
-     * <pre>
-     * 疼痛程度
-     * </pre>
-     *
-     * <code>repeated string painLevel = 2;</code>
-     * @param index The index of the element to return.
-     * @return The painLevel at the given index.
-     */
-    java.lang.String getPainLevel(int index);
-    /**
-     * <pre>
-     * 疼痛程度
-     * </pre>
-     *
-     * <code>repeated string painLevel = 2;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the painLevel at the given index.
+     * <code>string painLevel = 2;</code>
+     * @return The bytes for painLevel.
      */
     com.google.protobuf.ByteString
-        getPainLevelBytes(int index);
+        getPainLevelBytes();
 
     /**
      * <pre>
      * 疼痛持续时长
      * </pre>
      *
-     * <code>repeated string painDuration = 3;</code>
-     * @return A list containing the painDuration.
+     * <code>string painDuration = 3;</code>
+     * @return The painDuration.
      */
-    java.util.List<java.lang.String>
-        getPainDurationList();
+    java.lang.String getPainDuration();
     /**
      * <pre>
      * 疼痛持续时长
      * </pre>
      *
-     * <code>repeated string painDuration = 3;</code>
-     * @return The count of painDuration.
-     */
-    int getPainDurationCount();
-    /**
-     * <pre>
-     * 疼痛持续时长
-     * </pre>
-     *
-     * <code>repeated string painDuration = 3;</code>
-     * @param index The index of the element to return.
-     * @return The painDuration at the given index.
-     */
-    java.lang.String getPainDuration(int index);
-    /**
-     * <pre>
-     * 疼痛持续时长
-     * </pre>
-     *
-     * <code>repeated string painDuration = 3;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the painDuration at the given index.
+     * <code>string painDuration = 3;</code>
+     * @return The bytes for painDuration.
      */
     com.google.protobuf.ByteString
-        getPainDurationBytes(int index);
+        getPainDurationBytes();
 
     /**
      * <pre>
@@ -946,10 +904,8 @@ public final class AskWatchTouch {
     private QueryInquiryAnswerResponse() {
       medicalHistory_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      painLevel_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      painDuration_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+      painLevel_ = "";
+      painDuration_ = "";
       limited_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
       painNature_ =
@@ -1041,108 +997,96 @@ public final class AskWatchTouch {
 
     public static final int PAINLEVEL_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList painLevel_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+    private volatile java.lang.Object painLevel_ = "";
     /**
      * <pre>
      * 疼痛程度
      * </pre>
      *
-     * <code>repeated string painLevel = 2;</code>
-     * @return A list containing the painLevel.
+     * <code>string painLevel = 2;</code>
+     * @return The painLevel.
      */
-    public com.google.protobuf.ProtocolStringList
-        getPainLevelList() {
-      return painLevel_;
+    @java.lang.Override
+    public java.lang.String getPainLevel() {
+      java.lang.Object ref = painLevel_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        painLevel_ = s;
+        return s;
+      }
     }
     /**
      * <pre>
      * 疼痛程度
      * </pre>
      *
-     * <code>repeated string painLevel = 2;</code>
-     * @return The count of painLevel.
+     * <code>string painLevel = 2;</code>
+     * @return The bytes for painLevel.
      */
-    public int getPainLevelCount() {
-      return painLevel_.size();
-    }
-    /**
-     * <pre>
-     * 疼痛程度
-     * </pre>
-     *
-     * <code>repeated string painLevel = 2;</code>
-     * @param index The index of the element to return.
-     * @return The painLevel at the given index.
-     */
-    public java.lang.String getPainLevel(int index) {
-      return painLevel_.get(index);
-    }
-    /**
-     * <pre>
-     * 疼痛程度
-     * </pre>
-     *
-     * <code>repeated string painLevel = 2;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the painLevel at the given index.
-     */
+    @java.lang.Override
     public com.google.protobuf.ByteString
-        getPainLevelBytes(int index) {
-      return painLevel_.getByteString(index);
+        getPainLevelBytes() {
+      java.lang.Object ref = painLevel_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        painLevel_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int PAINDURATION_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList painDuration_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+    private volatile java.lang.Object painDuration_ = "";
     /**
      * <pre>
      * 疼痛持续时长
      * </pre>
      *
-     * <code>repeated string painDuration = 3;</code>
-     * @return A list containing the painDuration.
+     * <code>string painDuration = 3;</code>
+     * @return The painDuration.
      */
-    public com.google.protobuf.ProtocolStringList
-        getPainDurationList() {
-      return painDuration_;
+    @java.lang.Override
+    public java.lang.String getPainDuration() {
+      java.lang.Object ref = painDuration_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        painDuration_ = s;
+        return s;
+      }
     }
     /**
      * <pre>
      * 疼痛持续时长
      * </pre>
      *
-     * <code>repeated string painDuration = 3;</code>
-     * @return The count of painDuration.
+     * <code>string painDuration = 3;</code>
+     * @return The bytes for painDuration.
      */
-    public int getPainDurationCount() {
-      return painDuration_.size();
-    }
-    /**
-     * <pre>
-     * 疼痛持续时长
-     * </pre>
-     *
-     * <code>repeated string painDuration = 3;</code>
-     * @param index The index of the element to return.
-     * @return The painDuration at the given index.
-     */
-    public java.lang.String getPainDuration(int index) {
-      return painDuration_.get(index);
-    }
-    /**
-     * <pre>
-     * 疼痛持续时长
-     * </pre>
-     *
-     * <code>repeated string painDuration = 3;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the painDuration at the given index.
-     */
+    @java.lang.Override
     public com.google.protobuf.ByteString
-        getPainDurationBytes(int index) {
-      return painDuration_.getByteString(index);
+        getPainDurationBytes() {
+      java.lang.Object ref = painDuration_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        painDuration_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int LIMITED_FIELD_NUMBER = 4;
@@ -1566,11 +1510,11 @@ public final class AskWatchTouch {
       for (int i = 0; i < medicalHistory_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, medicalHistory_.getRaw(i));
       }
-      for (int i = 0; i < painLevel_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, painLevel_.getRaw(i));
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(painLevel_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, painLevel_);
       }
-      for (int i = 0; i < painDuration_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, painDuration_.getRaw(i));
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(painDuration_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, painDuration_);
       }
       for (int i = 0; i < limited_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, limited_.getRaw(i));
@@ -1613,21 +1557,11 @@ public final class AskWatchTouch {
         size += dataSize;
         size += 1 * getMedicalHistoryList().size();
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < painLevel_.size(); i++) {
-          dataSize += computeStringSizeNoTag(painLevel_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getPainLevelList().size();
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(painLevel_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, painLevel_);
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < painDuration_.size(); i++) {
-          dataSize += computeStringSizeNoTag(painDuration_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getPainDurationList().size();
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(painDuration_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, painDuration_);
       }
       {
         int dataSize = 0;
@@ -1701,10 +1635,10 @@ public final class AskWatchTouch {
 
       if (!getMedicalHistoryList()
           .equals(other.getMedicalHistoryList())) return false;
-      if (!getPainLevelList()
-          .equals(other.getPainLevelList())) return false;
-      if (!getPainDurationList()
-          .equals(other.getPainDurationList())) return false;
+      if (!getPainLevel()
+          .equals(other.getPainLevel())) return false;
+      if (!getPainDuration()
+          .equals(other.getPainDuration())) return false;
       if (!getLimitedList()
           .equals(other.getLimitedList())) return false;
       if (!getPainNatureList()
@@ -1742,14 +1676,10 @@ public final class AskWatchTouch {
         hash = (37 * hash) + MEDICALHISTORY_FIELD_NUMBER;
         hash = (53 * hash) + getMedicalHistoryList().hashCode();
       }
-      if (getPainLevelCount() > 0) {
-        hash = (37 * hash) + PAINLEVEL_FIELD_NUMBER;
-        hash = (53 * hash) + getPainLevelList().hashCode();
-      }
-      if (getPainDurationCount() > 0) {
-        hash = (37 * hash) + PAINDURATION_FIELD_NUMBER;
-        hash = (53 * hash) + getPainDurationList().hashCode();
-      }
+      hash = (37 * hash) + PAINLEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getPainLevel().hashCode();
+      hash = (37 * hash) + PAINDURATION_FIELD_NUMBER;
+      hash = (53 * hash) + getPainDuration().hashCode();
       if (getLimitedCount() > 0) {
         hash = (37 * hash) + LIMITED_FIELD_NUMBER;
         hash = (53 * hash) + getLimitedList().hashCode();
@@ -1916,10 +1846,8 @@ public final class AskWatchTouch {
         bitField0_ = 0;
         medicalHistory_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        painLevel_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
-        painDuration_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+        painLevel_ = "";
+        painDuration_ = "";
         limited_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
         painNature_ =
@@ -1972,11 +1900,9 @@ public final class AskWatchTouch {
           result.medicalHistory_ = medicalHistory_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          painLevel_.makeImmutable();
           result.painLevel_ = painLevel_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          painDuration_.makeImmutable();
           result.painDuration_ = painDuration_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -2069,24 +1995,14 @@ public final class AskWatchTouch {
           }
           onChanged();
         }
-        if (!other.painLevel_.isEmpty()) {
-          if (painLevel_.isEmpty()) {
-            painLevel_ = other.painLevel_;
-            bitField0_ |= 0x00000002;
-          } else {
-            ensurePainLevelIsMutable();
-            painLevel_.addAll(other.painLevel_);
-          }
+        if (!other.getPainLevel().isEmpty()) {
+          painLevel_ = other.painLevel_;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.painDuration_.isEmpty()) {
-          if (painDuration_.isEmpty()) {
-            painDuration_ = other.painDuration_;
-            bitField0_ |= 0x00000004;
-          } else {
-            ensurePainDurationIsMutable();
-            painDuration_.addAll(other.painDuration_);
-          }
+        if (!other.getPainDuration().isEmpty()) {
+          painDuration_ = other.painDuration_;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         if (!other.limited_.isEmpty()) {
@@ -2190,15 +2106,13 @@ public final class AskWatchTouch {
                 break;
               } // case 10
               case 18: {
-                java.lang.String s = input.readStringRequireUtf8();
-                ensurePainLevelIsMutable();
-                painLevel_.add(s);
+                painLevel_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
-                java.lang.String s = input.readStringRequireUtf8();
-                ensurePainDurationIsMutable();
-                painDuration_.add(s);
+                painDuration_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 34: {
@@ -2411,96 +2325,61 @@ public final class AskWatchTouch {
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList painLevel_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensurePainLevelIsMutable() {
-        if (!painLevel_.isModifiable()) {
-          painLevel_ = new com.google.protobuf.LazyStringArrayList(painLevel_);
+      private java.lang.Object painLevel_ = "";
+      /**
+       * <pre>
+       * 疼痛程度
+       * </pre>
+       *
+       * <code>string painLevel = 2;</code>
+       * @return The painLevel.
+       */
+      public java.lang.String getPainLevel() {
+        java.lang.Object ref = painLevel_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          painLevel_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
         }
-        bitField0_ |= 0x00000002;
       }
       /**
        * <pre>
        * 疼痛程度
        * </pre>
        *
-       * <code>repeated string painLevel = 2;</code>
-       * @return A list containing the painLevel.
-       */
-      public com.google.protobuf.ProtocolStringList
-          getPainLevelList() {
-        painLevel_.makeImmutable();
-        return painLevel_;
-      }
-      /**
-       * <pre>
-       * 疼痛程度
-       * </pre>
-       *
-       * <code>repeated string painLevel = 2;</code>
-       * @return The count of painLevel.
-       */
-      public int getPainLevelCount() {
-        return painLevel_.size();
-      }
-      /**
-       * <pre>
-       * 疼痛程度
-       * </pre>
-       *
-       * <code>repeated string painLevel = 2;</code>
-       * @param index The index of the element to return.
-       * @return The painLevel at the given index.
-       */
-      public java.lang.String getPainLevel(int index) {
-        return painLevel_.get(index);
-      }
-      /**
-       * <pre>
-       * 疼痛程度
-       * </pre>
-       *
-       * <code>repeated string painLevel = 2;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the painLevel at the given index.
+       * <code>string painLevel = 2;</code>
+       * @return The bytes for painLevel.
        */
       public com.google.protobuf.ByteString
-          getPainLevelBytes(int index) {
-        return painLevel_.getByteString(index);
+          getPainLevelBytes() {
+        java.lang.Object ref = painLevel_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          painLevel_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
       }
       /**
        * <pre>
        * 疼痛程度
        * </pre>
        *
-       * <code>repeated string painLevel = 2;</code>
-       * @param index The index to set the value at.
+       * <code>string painLevel = 2;</code>
        * @param value The painLevel to set.
        * @return This builder for chaining.
        */
       public Builder setPainLevel(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensurePainLevelIsMutable();
-        painLevel_.set(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛程度
-       * </pre>
-       *
-       * <code>repeated string painLevel = 2;</code>
-       * @param value The painLevel to add.
-       * @return This builder for chaining.
-       */
-      public Builder addPainLevel(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensurePainLevelIsMutable();
-        painLevel_.add(value);
+        painLevel_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -2510,31 +2389,12 @@ public final class AskWatchTouch {
        * 疼痛程度
        * </pre>
        *
-       * <code>repeated string painLevel = 2;</code>
-       * @param values The painLevel to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllPainLevel(
-          java.lang.Iterable<java.lang.String> values) {
-        ensurePainLevelIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, painLevel_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛程度
-       * </pre>
-       *
-       * <code>repeated string painLevel = 2;</code>
+       * <code>string painLevel = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearPainLevel() {
-        painLevel_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000002);;
+        painLevel_ = getDefaultInstance().getPainLevel();
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -2543,111 +2403,75 @@ public final class AskWatchTouch {
        * 疼痛程度
        * </pre>
        *
-       * <code>repeated string painLevel = 2;</code>
-       * @param value The bytes of the painLevel to add.
+       * <code>string painLevel = 2;</code>
+       * @param value The bytes for painLevel to set.
        * @return This builder for chaining.
        */
-      public Builder addPainLevelBytes(
+      public Builder setPainLevelBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensurePainLevelIsMutable();
-        painLevel_.add(value);
+        painLevel_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList painDuration_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensurePainDurationIsMutable() {
-        if (!painDuration_.isModifiable()) {
-          painDuration_ = new com.google.protobuf.LazyStringArrayList(painDuration_);
+      private java.lang.Object painDuration_ = "";
+      /**
+       * <pre>
+       * 疼痛持续时长
+       * </pre>
+       *
+       * <code>string painDuration = 3;</code>
+       * @return The painDuration.
+       */
+      public java.lang.String getPainDuration() {
+        java.lang.Object ref = painDuration_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          painDuration_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
         }
-        bitField0_ |= 0x00000004;
       }
       /**
        * <pre>
        * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string painDuration = 3;</code>
-       * @return A list containing the painDuration.
-       */
-      public com.google.protobuf.ProtocolStringList
-          getPainDurationList() {
-        painDuration_.makeImmutable();
-        return painDuration_;
-      }
-      /**
-       * <pre>
-       * 疼痛持续时长
-       * </pre>
-       *
-       * <code>repeated string painDuration = 3;</code>
-       * @return The count of painDuration.
-       */
-      public int getPainDurationCount() {
-        return painDuration_.size();
-      }
-      /**
-       * <pre>
-       * 疼痛持续时长
-       * </pre>
-       *
-       * <code>repeated string painDuration = 3;</code>
-       * @param index The index of the element to return.
-       * @return The painDuration at the given index.
-       */
-      public java.lang.String getPainDuration(int index) {
-        return painDuration_.get(index);
-      }
-      /**
-       * <pre>
-       * 疼痛持续时长
-       * </pre>
-       *
-       * <code>repeated string painDuration = 3;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the painDuration at the given index.
+       * <code>string painDuration = 3;</code>
+       * @return The bytes for painDuration.
        */
       public com.google.protobuf.ByteString
-          getPainDurationBytes(int index) {
-        return painDuration_.getByteString(index);
+          getPainDurationBytes() {
+        java.lang.Object ref = painDuration_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          painDuration_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
       }
       /**
        * <pre>
        * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string painDuration = 3;</code>
-       * @param index The index to set the value at.
+       * <code>string painDuration = 3;</code>
        * @param value The painDuration to set.
        * @return This builder for chaining.
        */
       public Builder setPainDuration(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensurePainDurationIsMutable();
-        painDuration_.set(index, value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛持续时长
-       * </pre>
-       *
-       * <code>repeated string painDuration = 3;</code>
-       * @param value The painDuration to add.
-       * @return This builder for chaining.
-       */
-      public Builder addPainDuration(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensurePainDurationIsMutable();
-        painDuration_.add(value);
+        painDuration_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -2657,31 +2481,12 @@ public final class AskWatchTouch {
        * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string painDuration = 3;</code>
-       * @param values The painDuration to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllPainDuration(
-          java.lang.Iterable<java.lang.String> values) {
-        ensurePainDurationIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, painDuration_);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛持续时长
-       * </pre>
-       *
-       * <code>repeated string painDuration = 3;</code>
+       * <code>string painDuration = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearPainDuration() {
-        painDuration_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000004);;
+        painDuration_ = getDefaultInstance().getPainDuration();
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -2690,16 +2495,15 @@ public final class AskWatchTouch {
        * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string painDuration = 3;</code>
-       * @param value The bytes of the painDuration to add.
+       * <code>string painDuration = 3;</code>
+       * @param value The bytes for painDuration to set.
        * @return This builder for chaining.
        */
-      public Builder addPainDurationBytes(
+      public Builder setPainDurationBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensurePainDurationIsMutable();
-        painDuration_.add(value);
+        painDuration_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -3828,82 +3632,40 @@ public final class AskWatchTouch {
      * 疼痛程度
      * </pre>
      *
-     * <code>repeated string painLevel = 2;</code>
-     * @return A list containing the painLevel.
+     * <code>string painLevel = 2;</code>
+     * @return The painLevel.
      */
-    java.util.List<java.lang.String>
-        getPainLevelList();
+    java.lang.String getPainLevel();
     /**
      * <pre>
      * 疼痛程度
      * </pre>
      *
-     * <code>repeated string painLevel = 2;</code>
-     * @return The count of painLevel.
-     */
-    int getPainLevelCount();
-    /**
-     * <pre>
-     * 疼痛程度
-     * </pre>
-     *
-     * <code>repeated string painLevel = 2;</code>
-     * @param index The index of the element to return.
-     * @return The painLevel at the given index.
-     */
-    java.lang.String getPainLevel(int index);
-    /**
-     * <pre>
-     * 疼痛程度
-     * </pre>
-     *
-     * <code>repeated string painLevel = 2;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the painLevel at the given index.
+     * <code>string painLevel = 2;</code>
+     * @return The bytes for painLevel.
      */
     com.google.protobuf.ByteString
-        getPainLevelBytes(int index);
+        getPainLevelBytes();
 
     /**
      * <pre>
      * 疼痛持续时长
      * </pre>
      *
-     * <code>repeated string painDuration = 3;</code>
-     * @return A list containing the painDuration.
+     * <code>string painDuration = 3;</code>
+     * @return The painDuration.
      */
-    java.util.List<java.lang.String>
-        getPainDurationList();
+    java.lang.String getPainDuration();
     /**
      * <pre>
      * 疼痛持续时长
      * </pre>
      *
-     * <code>repeated string painDuration = 3;</code>
-     * @return The count of painDuration.
-     */
-    int getPainDurationCount();
-    /**
-     * <pre>
-     * 疼痛持续时长
-     * </pre>
-     *
-     * <code>repeated string painDuration = 3;</code>
-     * @param index The index of the element to return.
-     * @return The painDuration at the given index.
-     */
-    java.lang.String getPainDuration(int index);
-    /**
-     * <pre>
-     * 疼痛持续时长
-     * </pre>
-     *
-     * <code>repeated string painDuration = 3;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the painDuration at the given index.
+     * <code>string painDuration = 3;</code>
+     * @return The bytes for painDuration.
      */
     com.google.protobuf.ByteString
-        getPainDurationBytes(int index);
+        getPainDurationBytes();
 
     /**
      * <pre>
@@ -4253,10 +4015,8 @@ public final class AskWatchTouch {
       super(builder);
     }
     private SaveInquiryAnswerRequest() {
-      painLevel_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      painDuration_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+      painLevel_ = "";
+      painDuration_ = "";
       limited_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
       painNature_ =
@@ -4312,108 +4072,96 @@ public final class AskWatchTouch {
 
     public static final int PAINLEVEL_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList painLevel_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+    private volatile java.lang.Object painLevel_ = "";
     /**
      * <pre>
      * 疼痛程度
      * </pre>
      *
-     * <code>repeated string painLevel = 2;</code>
-     * @return A list containing the painLevel.
+     * <code>string painLevel = 2;</code>
+     * @return The painLevel.
      */
-    public com.google.protobuf.ProtocolStringList
-        getPainLevelList() {
-      return painLevel_;
+    @java.lang.Override
+    public java.lang.String getPainLevel() {
+      java.lang.Object ref = painLevel_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        painLevel_ = s;
+        return s;
+      }
     }
     /**
      * <pre>
      * 疼痛程度
      * </pre>
      *
-     * <code>repeated string painLevel = 2;</code>
-     * @return The count of painLevel.
+     * <code>string painLevel = 2;</code>
+     * @return The bytes for painLevel.
      */
-    public int getPainLevelCount() {
-      return painLevel_.size();
-    }
-    /**
-     * <pre>
-     * 疼痛程度
-     * </pre>
-     *
-     * <code>repeated string painLevel = 2;</code>
-     * @param index The index of the element to return.
-     * @return The painLevel at the given index.
-     */
-    public java.lang.String getPainLevel(int index) {
-      return painLevel_.get(index);
-    }
-    /**
-     * <pre>
-     * 疼痛程度
-     * </pre>
-     *
-     * <code>repeated string painLevel = 2;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the painLevel at the given index.
-     */
+    @java.lang.Override
     public com.google.protobuf.ByteString
-        getPainLevelBytes(int index) {
-      return painLevel_.getByteString(index);
+        getPainLevelBytes() {
+      java.lang.Object ref = painLevel_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        painLevel_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int PAINDURATION_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList painDuration_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+    private volatile java.lang.Object painDuration_ = "";
     /**
      * <pre>
      * 疼痛持续时长
      * </pre>
      *
-     * <code>repeated string painDuration = 3;</code>
-     * @return A list containing the painDuration.
+     * <code>string painDuration = 3;</code>
+     * @return The painDuration.
      */
-    public com.google.protobuf.ProtocolStringList
-        getPainDurationList() {
-      return painDuration_;
+    @java.lang.Override
+    public java.lang.String getPainDuration() {
+      java.lang.Object ref = painDuration_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        painDuration_ = s;
+        return s;
+      }
     }
     /**
      * <pre>
      * 疼痛持续时长
      * </pre>
      *
-     * <code>repeated string painDuration = 3;</code>
-     * @return The count of painDuration.
+     * <code>string painDuration = 3;</code>
+     * @return The bytes for painDuration.
      */
-    public int getPainDurationCount() {
-      return painDuration_.size();
-    }
-    /**
-     * <pre>
-     * 疼痛持续时长
-     * </pre>
-     *
-     * <code>repeated string painDuration = 3;</code>
-     * @param index The index of the element to return.
-     * @return The painDuration at the given index.
-     */
-    public java.lang.String getPainDuration(int index) {
-      return painDuration_.get(index);
-    }
-    /**
-     * <pre>
-     * 疼痛持续时长
-     * </pre>
-     *
-     * <code>repeated string painDuration = 3;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the painDuration at the given index.
-     */
+    @java.lang.Override
     public com.google.protobuf.ByteString
-        getPainDurationBytes(int index) {
-      return painDuration_.getByteString(index);
+        getPainDurationBytes() {
+      java.lang.Object ref = painDuration_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        painDuration_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int LIMITED_FIELD_NUMBER = 4;
@@ -4890,11 +4638,11 @@ public final class AskWatchTouch {
       if (medicalRecordId_ != 0) {
         output.writeInt32(1, medicalRecordId_);
       }
-      for (int i = 0; i < painLevel_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, painLevel_.getRaw(i));
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(painLevel_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, painLevel_);
       }
-      for (int i = 0; i < painDuration_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, painDuration_.getRaw(i));
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(painDuration_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, painDuration_);
       }
       for (int i = 0; i < limited_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, limited_.getRaw(i));
@@ -4936,21 +4684,11 @@ public final class AskWatchTouch {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(1, medicalRecordId_);
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < painLevel_.size(); i++) {
-          dataSize += computeStringSizeNoTag(painLevel_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getPainLevelList().size();
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(painLevel_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, painLevel_);
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < painDuration_.size(); i++) {
-          dataSize += computeStringSizeNoTag(painDuration_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getPainDurationList().size();
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(painDuration_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, painDuration_);
       }
       {
         int dataSize = 0;
@@ -5032,10 +4770,10 @@ public final class AskWatchTouch {
 
       if (getMedicalRecordId()
           != other.getMedicalRecordId()) return false;
-      if (!getPainLevelList()
-          .equals(other.getPainLevelList())) return false;
-      if (!getPainDurationList()
-          .equals(other.getPainDurationList())) return false;
+      if (!getPainLevel()
+          .equals(other.getPainLevel())) return false;
+      if (!getPainDuration()
+          .equals(other.getPainDuration())) return false;
       if (!getLimitedList()
           .equals(other.getLimitedList())) return false;
       if (!getPainNatureList()
@@ -5073,14 +4811,10 @@ public final class AskWatchTouch {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + MEDICALRECORDID_FIELD_NUMBER;
       hash = (53 * hash) + getMedicalRecordId();
-      if (getPainLevelCount() > 0) {
-        hash = (37 * hash) + PAINLEVEL_FIELD_NUMBER;
-        hash = (53 * hash) + getPainLevelList().hashCode();
-      }
-      if (getPainDurationCount() > 0) {
-        hash = (37 * hash) + PAINDURATION_FIELD_NUMBER;
-        hash = (53 * hash) + getPainDurationList().hashCode();
-      }
+      hash = (37 * hash) + PAINLEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getPainLevel().hashCode();
+      hash = (37 * hash) + PAINDURATION_FIELD_NUMBER;
+      hash = (53 * hash) + getPainDuration().hashCode();
       if (getLimitedCount() > 0) {
         hash = (37 * hash) + LIMITED_FIELD_NUMBER;
         hash = (53 * hash) + getLimitedList().hashCode();
@@ -5250,10 +4984,8 @@ public final class AskWatchTouch {
         super.clear();
         bitField0_ = 0;
         medicalRecordId_ = 0;
-        painLevel_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
-        painDuration_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+        painLevel_ = "";
+        painDuration_ = "";
         limited_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
         painNature_ =
@@ -5307,11 +5039,9 @@ public final class AskWatchTouch {
           result.medicalRecordId_ = medicalRecordId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          painLevel_.makeImmutable();
           result.painLevel_ = painLevel_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          painDuration_.makeImmutable();
           result.painDuration_ = painDuration_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -5401,24 +5131,14 @@ public final class AskWatchTouch {
         if (other.getMedicalRecordId() != 0) {
           setMedicalRecordId(other.getMedicalRecordId());
         }
-        if (!other.painLevel_.isEmpty()) {
-          if (painLevel_.isEmpty()) {
-            painLevel_ = other.painLevel_;
-            bitField0_ |= 0x00000002;
-          } else {
-            ensurePainLevelIsMutable();
-            painLevel_.addAll(other.painLevel_);
-          }
+        if (!other.getPainLevel().isEmpty()) {
+          painLevel_ = other.painLevel_;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.painDuration_.isEmpty()) {
-          if (painDuration_.isEmpty()) {
-            painDuration_ = other.painDuration_;
-            bitField0_ |= 0x00000004;
-          } else {
-            ensurePainDurationIsMutable();
-            painDuration_.addAll(other.painDuration_);
-          }
+        if (!other.getPainDuration().isEmpty()) {
+          painDuration_ = other.painDuration_;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         if (!other.limited_.isEmpty()) {
@@ -5531,15 +5251,13 @@ public final class AskWatchTouch {
                 break;
               } // case 8
               case 18: {
-                java.lang.String s = input.readStringRequireUtf8();
-                ensurePainLevelIsMutable();
-                painLevel_.add(s);
+                painLevel_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
-                java.lang.String s = input.readStringRequireUtf8();
-                ensurePainDurationIsMutable();
-                painDuration_.add(s);
+                painDuration_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 34: {
@@ -5655,96 +5373,61 @@ public final class AskWatchTouch {
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList painLevel_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensurePainLevelIsMutable() {
-        if (!painLevel_.isModifiable()) {
-          painLevel_ = new com.google.protobuf.LazyStringArrayList(painLevel_);
+      private java.lang.Object painLevel_ = "";
+      /**
+       * <pre>
+       * 疼痛程度
+       * </pre>
+       *
+       * <code>string painLevel = 2;</code>
+       * @return The painLevel.
+       */
+      public java.lang.String getPainLevel() {
+        java.lang.Object ref = painLevel_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          painLevel_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
         }
-        bitField0_ |= 0x00000002;
       }
       /**
        * <pre>
        * 疼痛程度
        * </pre>
        *
-       * <code>repeated string painLevel = 2;</code>
-       * @return A list containing the painLevel.
-       */
-      public com.google.protobuf.ProtocolStringList
-          getPainLevelList() {
-        painLevel_.makeImmutable();
-        return painLevel_;
-      }
-      /**
-       * <pre>
-       * 疼痛程度
-       * </pre>
-       *
-       * <code>repeated string painLevel = 2;</code>
-       * @return The count of painLevel.
-       */
-      public int getPainLevelCount() {
-        return painLevel_.size();
-      }
-      /**
-       * <pre>
-       * 疼痛程度
-       * </pre>
-       *
-       * <code>repeated string painLevel = 2;</code>
-       * @param index The index of the element to return.
-       * @return The painLevel at the given index.
-       */
-      public java.lang.String getPainLevel(int index) {
-        return painLevel_.get(index);
-      }
-      /**
-       * <pre>
-       * 疼痛程度
-       * </pre>
-       *
-       * <code>repeated string painLevel = 2;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the painLevel at the given index.
+       * <code>string painLevel = 2;</code>
+       * @return The bytes for painLevel.
        */
       public com.google.protobuf.ByteString
-          getPainLevelBytes(int index) {
-        return painLevel_.getByteString(index);
+          getPainLevelBytes() {
+        java.lang.Object ref = painLevel_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          painLevel_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
       }
       /**
        * <pre>
        * 疼痛程度
        * </pre>
        *
-       * <code>repeated string painLevel = 2;</code>
-       * @param index The index to set the value at.
+       * <code>string painLevel = 2;</code>
        * @param value The painLevel to set.
        * @return This builder for chaining.
        */
       public Builder setPainLevel(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensurePainLevelIsMutable();
-        painLevel_.set(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛程度
-       * </pre>
-       *
-       * <code>repeated string painLevel = 2;</code>
-       * @param value The painLevel to add.
-       * @return This builder for chaining.
-       */
-      public Builder addPainLevel(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensurePainLevelIsMutable();
-        painLevel_.add(value);
+        painLevel_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -5754,31 +5437,12 @@ public final class AskWatchTouch {
        * 疼痛程度
        * </pre>
        *
-       * <code>repeated string painLevel = 2;</code>
-       * @param values The painLevel to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllPainLevel(
-          java.lang.Iterable<java.lang.String> values) {
-        ensurePainLevelIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, painLevel_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛程度
-       * </pre>
-       *
-       * <code>repeated string painLevel = 2;</code>
+       * <code>string painLevel = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearPainLevel() {
-        painLevel_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000002);;
+        painLevel_ = getDefaultInstance().getPainLevel();
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -5787,111 +5451,75 @@ public final class AskWatchTouch {
        * 疼痛程度
        * </pre>
        *
-       * <code>repeated string painLevel = 2;</code>
-       * @param value The bytes of the painLevel to add.
+       * <code>string painLevel = 2;</code>
+       * @param value The bytes for painLevel to set.
        * @return This builder for chaining.
        */
-      public Builder addPainLevelBytes(
+      public Builder setPainLevelBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensurePainLevelIsMutable();
-        painLevel_.add(value);
+        painLevel_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList painDuration_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensurePainDurationIsMutable() {
-        if (!painDuration_.isModifiable()) {
-          painDuration_ = new com.google.protobuf.LazyStringArrayList(painDuration_);
+      private java.lang.Object painDuration_ = "";
+      /**
+       * <pre>
+       * 疼痛持续时长
+       * </pre>
+       *
+       * <code>string painDuration = 3;</code>
+       * @return The painDuration.
+       */
+      public java.lang.String getPainDuration() {
+        java.lang.Object ref = painDuration_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          painDuration_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
         }
-        bitField0_ |= 0x00000004;
       }
       /**
        * <pre>
        * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string painDuration = 3;</code>
-       * @return A list containing the painDuration.
-       */
-      public com.google.protobuf.ProtocolStringList
-          getPainDurationList() {
-        painDuration_.makeImmutable();
-        return painDuration_;
-      }
-      /**
-       * <pre>
-       * 疼痛持续时长
-       * </pre>
-       *
-       * <code>repeated string painDuration = 3;</code>
-       * @return The count of painDuration.
-       */
-      public int getPainDurationCount() {
-        return painDuration_.size();
-      }
-      /**
-       * <pre>
-       * 疼痛持续时长
-       * </pre>
-       *
-       * <code>repeated string painDuration = 3;</code>
-       * @param index The index of the element to return.
-       * @return The painDuration at the given index.
-       */
-      public java.lang.String getPainDuration(int index) {
-        return painDuration_.get(index);
-      }
-      /**
-       * <pre>
-       * 疼痛持续时长
-       * </pre>
-       *
-       * <code>repeated string painDuration = 3;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the painDuration at the given index.
+       * <code>string painDuration = 3;</code>
+       * @return The bytes for painDuration.
        */
       public com.google.protobuf.ByteString
-          getPainDurationBytes(int index) {
-        return painDuration_.getByteString(index);
+          getPainDurationBytes() {
+        java.lang.Object ref = painDuration_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          painDuration_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
       }
       /**
        * <pre>
        * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string painDuration = 3;</code>
-       * @param index The index to set the value at.
+       * <code>string painDuration = 3;</code>
        * @param value The painDuration to set.
        * @return This builder for chaining.
        */
       public Builder setPainDuration(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensurePainDurationIsMutable();
-        painDuration_.set(index, value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛持续时长
-       * </pre>
-       *
-       * <code>repeated string painDuration = 3;</code>
-       * @param value The painDuration to add.
-       * @return This builder for chaining.
-       */
-      public Builder addPainDuration(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensurePainDurationIsMutable();
-        painDuration_.add(value);
+        painDuration_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -5901,31 +5529,12 @@ public final class AskWatchTouch {
        * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string painDuration = 3;</code>
-       * @param values The painDuration to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllPainDuration(
-          java.lang.Iterable<java.lang.String> values) {
-        ensurePainDurationIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, painDuration_);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 疼痛持续时长
-       * </pre>
-       *
-       * <code>repeated string painDuration = 3;</code>
+       * <code>string painDuration = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearPainDuration() {
-        painDuration_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000004);;
+        painDuration_ = getDefaultInstance().getPainDuration();
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -5934,16 +5543,15 @@ public final class AskWatchTouch {
        * 疼痛持续时长
        * </pre>
        *
-       * <code>repeated string painDuration = 3;</code>
-       * @param value The bytes of the painDuration to add.
+       * <code>string painDuration = 3;</code>
+       * @param value The bytes for painDuration to set.
        * @return This builder for chaining.
        */
-      public Builder addPainDurationBytes(
+      public Builder setPainDurationBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensurePainDurationIsMutable();
-        painDuration_.add(value);
+        painDuration_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -19288,15 +18896,15 @@ public final class AskWatchTouch {
       "tobuf/wrappers.proto\"4\n\031QueryInquiryAnsw" +
       "erRequest\022\027\n\017medicalRecordId\030\001 \001(\005\"\256\002\n\032Q" +
       "ueryInquiryAnswerResponse\022\026\n\016medicalHist" +
-      "ory\030\001 \003(\t\022\021\n\tpainLevel\030\002 \003(\t\022\024\n\014painDura" +
-      "tion\030\003 \003(\t\022\017\n\007limited\030\004 \003(\t\022\022\n\npainNatur" +
+      "ory\030\001 \003(\t\022\021\n\tpainLevel\030\002 \001(\t\022\024\n\014painDura" +
+      "tion\030\003 \001(\t\022\017\n\007limited\030\004 \003(\t\022\022\n\npainNatur" +
       "e\030\005 \003(\t\022\023\n\013painfulArea\030\006 \003(\t\022\026\n\016pulseCon" +
       "dition\030\007 \003(\t\022\030\n\020shoulderSymptoms\030\010 \003(\t\022\023" +
       "\n\013tongueImage\030\t \003(\t\022\023\n\006trauma\030\n \001(\010H\000\210\001\001" +
       "\022\033\n\016traumaDescribe\030\013 \001(\tH\001\210\001\001B\t\n\007_trauma" +
       "B\021\n\017_traumaDescribe\"\305\002\n\030SaveInquiryAnswe" +
       "rRequest\022\027\n\017medicalRecordId\030\001 \001(\005\022\021\n\tpai" +
-      "nLevel\030\002 \003(\t\022\024\n\014painDuration\030\003 \003(\t\022\017\n\007li" +
+      "nLevel\030\002 \001(\t\022\024\n\014painDuration\030\003 \001(\t\022\017\n\007li" +
       "mited\030\004 \003(\t\022\022\n\npainNature\030\005 \003(\t\022\023\n\013painf" +
       "ulArea\030\006 \003(\t\022\026\n\016pulseCondition\030\007 \003(\t\022\030\n\020" +
       "shoulderSymptoms\030\010 \003(\t\022\023\n\013tongueImage\030\t " +

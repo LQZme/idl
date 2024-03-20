@@ -25812,18 +25812,12 @@
 					"type": "array"
 				},
 				"painDuration": {
-					"items": {
-						"type": "string"
-					},
 					"title": "疼痛持续时长",
-					"type": "array"
+					"type": "string"
 				},
 				"painLevel": {
-					"items": {
-						"type": "string"
-					},
 					"title": "疼痛程度",
-					"type": "array"
+					"type": "string"
 				},
 				"painNature": {
 					"items": {
@@ -25952,18 +25946,12 @@
 					"type": "integer"
 				},
 				"painDuration": {
-					"items": {
-						"type": "string"
-					},
 					"title": "疼痛持续时长",
-					"type": "array"
+					"type": "string"
 				},
 				"painLevel": {
-					"items": {
-						"type": "string"
-					},
 					"title": "疼痛程度",
-					"type": "array"
+					"type": "string"
 				},
 				"painNature": {
 					"items": {
