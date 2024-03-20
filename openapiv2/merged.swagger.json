@@ -13783,7 +13783,7 @@
 					"title": "总价(分)",
 					"type": "string"
 				},
-				"western_medicine_main_diagnosis": {
+				"western_medicine_diagnosis": {
 					"title": "西医主要诊断",
 					"type": "string"
 				}

@@ -272,7 +272,7 @@ func (m *FastCreateExternalTreatmentMedicalRequest) validate(all bool) error {
 
 	// no validation rules for MechanismName
 
-	// no validation rules for WesternMedicineMainDiagnosis
+	// no validation rules for WesternMedicineDiagnosis
 
 	// no validation rules for ChineseMedicineDiagnosis
 
