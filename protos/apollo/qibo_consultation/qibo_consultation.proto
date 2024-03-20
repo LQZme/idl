@@ -117,6 +117,7 @@ message Recommend {
   repeated string coated_tongue = 16; // 舌苔
   repeated string tongue_quality = 17; // 舌质
   repeated string pulse_pattern = 18; // 脉象
+  repeated int64 coding = 19;
 }
 
 message DiagnosisItem {
