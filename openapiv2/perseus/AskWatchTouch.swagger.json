@@ -315,17 +315,11 @@
           "title": "存在其余症状"
         },
         "painLevel": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
+          "type": "string",
           "title": "疼痛程度"
         },
         "painDuration": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
+          "type": "string",
           "title": "疼痛持续时长"
         },
         "limited": {
@@ -448,17 +442,11 @@
           "title": "就诊单号"
         },
         "painLevel": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
+          "type": "string",
           "title": "疼痛程度"
         },
         "painDuration": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
+          "type": "string",
           "title": "疼痛持续时长"
         },
         "limited": {

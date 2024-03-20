@@ -161,6 +161,10 @@ func (m *QueryInquiryAnswerResponse) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for PainLevel
+
+	// no validation rules for PainDuration
+
 	if m.Trauma != nil {
 		// no validation rules for Trauma
 	}
@@ -272,6 +276,10 @@ func (m *SaveInquiryAnswerRequest) validate(all bool) error {
 	var errors []error
 
 	// no validation rules for MedicalRecordId
+
+	// no validation rules for PainLevel
+
+	// no validation rules for PainDuration
 
 	if m.Trauma != nil {
 		// no validation rules for Trauma
