@@ -1169,14 +1169,13 @@
           },
           "title": "脉象"
         },
-<<<<<<< HEAD
         "coding": {
           "type": "array",
           "items": {
             "type": "string",
             "format": "int64"
           }
-=======
+        },
         "external_treats": {
           "type": "array",
           "items": {
@@ -1184,7 +1183,6 @@
             "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
           },
           "title": "外治方案列表"
->>>>>>> 9286aa1266d21c0d404c32ac2ea68f63011f2a1b
         }
       }
     },
