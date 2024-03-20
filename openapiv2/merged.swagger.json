@@ -10687,10 +10687,6 @@
 					"title": "创建人",
 					"type": "string"
 				},
-				"relation_body_position": {
-					"title": "关联体位",
-					"type": "string"
-				},
 				"remark": {
 					"title": "备注",
 					"type": "string"
@@ -10771,11 +10767,49 @@
 			},
 			"type": "object"
 		},
+		"check_dictCheckDictList": {
+			"properties": {
+				"check_code": {
+					"title": "唯一标识",
+					"type": "string"
+				},
+				"check_name": {
+					"title": "检查名称",
+					"type": "string"
+				},
+				"enable": {
+					"format": "int64",
+					"title": "状态 1开启 -1停用",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"survey_codes": {
+					"title": "问卷code",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"check_dictCheckDictListResponse": {
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/check_dictCheckDict",
+						"$ref": "#/definitions/check_dictCheckDictList",
 						"type": "object"
 					},
 					"type": "array"
