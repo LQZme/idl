@@ -67,7 +67,7 @@ func (m *FastCreateCheckMedicalRequest) validate(all bool) error {
 
 	// no validation rules for PatientId
 
-	// no validation rules for WesternMedicineMainDiagnosis
+	// no validation rules for WesternMedicineDiagnosis
 
 	// no validation rules for ChineseMedicineDiagnosis
 

@@ -113,20 +113,20 @@ public final class FastMedicalRecordOuterClass {
      * 西医主要诊断
      * </pre>
      *
-     * <code>string western_medicine_main_diagnosis = 10;</code>
-     * @return The westernMedicineMainDiagnosis.
+     * <code>string western_medicine_diagnosis = 10;</code>
+     * @return The westernMedicineDiagnosis.
      */
-    java.lang.String getWesternMedicineMainDiagnosis();
+    java.lang.String getWesternMedicineDiagnosis();
     /**
      * <pre>
      * 西医主要诊断
      * </pre>
      *
-     * <code>string western_medicine_main_diagnosis = 10;</code>
-     * @return The bytes for westernMedicineMainDiagnosis.
+     * <code>string western_medicine_diagnosis = 10;</code>
+     * @return The bytes for westernMedicineDiagnosis.
      */
     com.google.protobuf.ByteString
-        getWesternMedicineMainDiagnosisBytes();
+        getWesternMedicineDiagnosisBytes();
 
     /**
      * <pre>
@@ -239,7 +239,7 @@ public final class FastMedicalRecordOuterClass {
       birthday_ = "";
       phone_ = "";
       patientId_ = "";
-      westernMedicineMainDiagnosis_ = "";
+      westernMedicineDiagnosis_ = "";
       chineseMedicineDiagnosis_ = "";
       items_ = java.util.Collections.emptyList();
       outpatientId_ = "";
@@ -2437,27 +2437,27 @@ public final class FastMedicalRecordOuterClass {
       }
     }
 
-    public static final int WESTERN_MEDICINE_MAIN_DIAGNOSIS_FIELD_NUMBER = 10;
+    public static final int WESTERN_MEDICINE_DIAGNOSIS_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object westernMedicineMainDiagnosis_ = "";
+    private volatile java.lang.Object westernMedicineDiagnosis_ = "";
     /**
      * <pre>
      * 西医主要诊断
      * </pre>
      *
-     * <code>string western_medicine_main_diagnosis = 10;</code>
-     * @return The westernMedicineMainDiagnosis.
+     * <code>string western_medicine_diagnosis = 10;</code>
+     * @return The westernMedicineDiagnosis.
      */
     @java.lang.Override
-    public java.lang.String getWesternMedicineMainDiagnosis() {
-      java.lang.Object ref = westernMedicineMainDiagnosis_;
+    public java.lang.String getWesternMedicineDiagnosis() {
+      java.lang.Object ref = westernMedicineDiagnosis_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        westernMedicineMainDiagnosis_ = s;
+        westernMedicineDiagnosis_ = s;
         return s;
       }
     }
@@ -2466,18 +2466,18 @@ public final class FastMedicalRecordOuterClass {
      * 西医主要诊断
      * </pre>
      *
-     * <code>string western_medicine_main_diagnosis = 10;</code>
-     * @return The bytes for westernMedicineMainDiagnosis.
+     * <code>string western_medicine_diagnosis = 10;</code>
+     * @return The bytes for westernMedicineDiagnosis.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getWesternMedicineMainDiagnosisBytes() {
-      java.lang.Object ref = westernMedicineMainDiagnosis_;
+        getWesternMedicineDiagnosisBytes() {
+      java.lang.Object ref = westernMedicineDiagnosis_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        westernMedicineMainDiagnosis_ = b;
+        westernMedicineDiagnosis_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -2692,8 +2692,8 @@ public final class FastMedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, outpatientId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(westernMedicineMainDiagnosis_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, westernMedicineMainDiagnosis_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(westernMedicineDiagnosis_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, westernMedicineDiagnosis_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(chineseMedicineDiagnosis_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 11, chineseMedicineDiagnosis_);
@@ -2734,8 +2734,8 @@ public final class FastMedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, outpatientId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(westernMedicineMainDiagnosis_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, westernMedicineMainDiagnosis_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(westernMedicineDiagnosis_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, westernMedicineDiagnosis_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(chineseMedicineDiagnosis_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, chineseMedicineDiagnosis_);
@@ -2765,8 +2765,8 @@ public final class FastMedicalRecordOuterClass {
           .equals(other.getPhone())) return false;
       if (!getPatientId()
           .equals(other.getPatientId())) return false;
-      if (!getWesternMedicineMainDiagnosis()
-          .equals(other.getWesternMedicineMainDiagnosis())) return false;
+      if (!getWesternMedicineDiagnosis()
+          .equals(other.getWesternMedicineDiagnosis())) return false;
       if (!getChineseMedicineDiagnosis()
           .equals(other.getChineseMedicineDiagnosis())) return false;
       if (!getItemsList()
@@ -2797,8 +2797,8 @@ public final class FastMedicalRecordOuterClass {
       hash = (53 * hash) + getPhone().hashCode();
       hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getPatientId().hashCode();
-      hash = (37 * hash) + WESTERN_MEDICINE_MAIN_DIAGNOSIS_FIELD_NUMBER;
-      hash = (53 * hash) + getWesternMedicineMainDiagnosis().hashCode();
+      hash = (37 * hash) + WESTERN_MEDICINE_DIAGNOSIS_FIELD_NUMBER;
+      hash = (53 * hash) + getWesternMedicineDiagnosis().hashCode();
       hash = (37 * hash) + CHINESE_MEDICINE_DIAGNOSIS_FIELD_NUMBER;
       hash = (53 * hash) + getChineseMedicineDiagnosis().hashCode();
       if (getItemsCount() > 0) {
@@ -2946,7 +2946,7 @@ public final class FastMedicalRecordOuterClass {
         birthday_ = "";
         phone_ = "";
         patientId_ = "";
-        westernMedicineMainDiagnosis_ = "";
+        westernMedicineDiagnosis_ = "";
         chineseMedicineDiagnosis_ = "";
         if (itemsBuilder_ == null) {
           items_ = java.util.Collections.emptyList();
@@ -3019,7 +3019,7 @@ public final class FastMedicalRecordOuterClass {
           result.patientId_ = patientId_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.westernMedicineMainDiagnosis_ = westernMedicineMainDiagnosis_;
+          result.westernMedicineDiagnosis_ = westernMedicineDiagnosis_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.chineseMedicineDiagnosis_ = chineseMedicineDiagnosis_;
@@ -3099,8 +3099,8 @@ public final class FastMedicalRecordOuterClass {
           bitField0_ |= 0x00000010;
           onChanged();
         }
-        if (!other.getWesternMedicineMainDiagnosis().isEmpty()) {
-          westernMedicineMainDiagnosis_ = other.westernMedicineMainDiagnosis_;
+        if (!other.getWesternMedicineDiagnosis().isEmpty()) {
+          westernMedicineDiagnosis_ = other.westernMedicineDiagnosis_;
           bitField0_ |= 0x00000020;
           onChanged();
         }
@@ -3218,7 +3218,7 @@ public final class FastMedicalRecordOuterClass {
                 break;
               } // case 66
               case 82: {
-                westernMedicineMainDiagnosis_ = input.readStringRequireUtf8();
+                westernMedicineDiagnosis_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 82
@@ -3656,22 +3656,22 @@ public final class FastMedicalRecordOuterClass {
         return this;
       }
 
-      private java.lang.Object westernMedicineMainDiagnosis_ = "";
+      private java.lang.Object westernMedicineDiagnosis_ = "";
       /**
        * <pre>
        * 西医主要诊断
        * </pre>
        *
-       * <code>string western_medicine_main_diagnosis = 10;</code>
-       * @return The westernMedicineMainDiagnosis.
+       * <code>string western_medicine_diagnosis = 10;</code>
+       * @return The westernMedicineDiagnosis.
        */
-      public java.lang.String getWesternMedicineMainDiagnosis() {
-        java.lang.Object ref = westernMedicineMainDiagnosis_;
+      public java.lang.String getWesternMedicineDiagnosis() {
+        java.lang.Object ref = westernMedicineDiagnosis_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          westernMedicineMainDiagnosis_ = s;
+          westernMedicineDiagnosis_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -3682,17 +3682,17 @@ public final class FastMedicalRecordOuterClass {
        * 西医主要诊断
        * </pre>
        *
-       * <code>string western_medicine_main_diagnosis = 10;</code>
-       * @return The bytes for westernMedicineMainDiagnosis.
+       * <code>string western_medicine_diagnosis = 10;</code>
+       * @return The bytes for westernMedicineDiagnosis.
        */
       public com.google.protobuf.ByteString
-          getWesternMedicineMainDiagnosisBytes() {
-        java.lang.Object ref = westernMedicineMainDiagnosis_;
+          getWesternMedicineDiagnosisBytes() {
+        java.lang.Object ref = westernMedicineDiagnosis_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          westernMedicineMainDiagnosis_ = b;
+          westernMedicineDiagnosis_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -3703,14 +3703,14 @@ public final class FastMedicalRecordOuterClass {
        * 西医主要诊断
        * </pre>
        *
-       * <code>string western_medicine_main_diagnosis = 10;</code>
-       * @param value The westernMedicineMainDiagnosis to set.
+       * <code>string western_medicine_diagnosis = 10;</code>
+       * @param value The westernMedicineDiagnosis to set.
        * @return This builder for chaining.
        */
-      public Builder setWesternMedicineMainDiagnosis(
+      public Builder setWesternMedicineDiagnosis(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        westernMedicineMainDiagnosis_ = value;
+        westernMedicineDiagnosis_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
@@ -3720,11 +3720,11 @@ public final class FastMedicalRecordOuterClass {
        * 西医主要诊断
        * </pre>
        *
-       * <code>string western_medicine_main_diagnosis = 10;</code>
+       * <code>string western_medicine_diagnosis = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder clearWesternMedicineMainDiagnosis() {
-        westernMedicineMainDiagnosis_ = getDefaultInstance().getWesternMedicineMainDiagnosis();
+      public Builder clearWesternMedicineDiagnosis() {
+        westernMedicineDiagnosis_ = getDefaultInstance().getWesternMedicineDiagnosis();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
@@ -3734,15 +3734,15 @@ public final class FastMedicalRecordOuterClass {
        * 西医主要诊断
        * </pre>
        *
-       * <code>string western_medicine_main_diagnosis = 10;</code>
-       * @param value The bytes for westernMedicineMainDiagnosis to set.
+       * <code>string western_medicine_diagnosis = 10;</code>
+       * @param value The bytes for westernMedicineDiagnosis to set.
        * @return This builder for chaining.
        */
-      public Builder setWesternMedicineMainDiagnosisBytes(
+      public Builder setWesternMedicineDiagnosisBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        westernMedicineMainDiagnosis_ = value;
+        westernMedicineDiagnosis_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
@@ -11817,57 +11817,57 @@ public final class FastMedicalRecordOuterClass {
       "\n2zeus/fast_medical_record/fast_medical_" +
       "record.proto\022\032apollo.fast_medical_record" +
       "\032\033google/protobuf/empty.proto\032\034google/ap" +
-      "i/annotations.proto\"\213\004\n\035FastCreateCheckM" +
+      "i/annotations.proto\"\206\004\n\035FastCreateCheckM" +
       "edicalRequest\022\014\n\004name\030\001 \001(\t\022\016\n\006gender\030\002 " +
       "\001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\022\n\n" +
-      "patient_id\030\005 \001(\t\022\'\n\037western_medicine_mai" +
-      "n_diagnosis\030\n \001(\t\022\"\n\032chinese_medicine_di" +
-      "agnosis\030\013 \001(\t\022N\n\005items\030\006 \003(\0132?.apollo.fa" +
-      "st_medical_record.FastCreateCheckMedical" +
-      "Request.Items\022\031\n\021medical_record_id\030\007 \001(\003" +
-      "\022\025\n\routpatient_id\030\010 \001(\t\032\307\001\n\005Items\022\022\n\ndep" +
-      "artment\030\001 \001(\t\022\027\n\017department_code\030\002 \001(\t\022!" +
-      "\n\031disease_condition_summary\030\003 \001(\t\022\030\n\020exa" +
-      "mination_code\030\004 \001(\t\022\030\n\020examination_name\030" +
-      "\005 \001(\t\022\014\n\004part\030\006 \001(\t\022\017\n\007purpose\030\007 \001(\t\022\r\n\005" +
-      "total\030\010 \001(\003\022\014\n\004unit\030\t \001(\t\"\251\003\n)FastCreate" +
-      "ExternalTreatmentMedicalRequest\022\014\n\004name\030" +
-      "\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022" +
-      "\r\n\005phone\030\004 \001(\t\022\022\n\npatient_id\030\005 \001(\t\022G\n\005it" +
-      "ems\030\006 \003(\01328.apollo.fast_medical_record.E" +
-      "xternalTreatmentPlanRequest\022\031\n\021medical_r" +
-      "ecord_id\030\007 \001(\003\022\026\n\016medical_advice\030\014 \001(\t\022\r" +
-      "\n\005price\030\r \001(\003\022\n\n\002id\030\010 \001(\003\022\025\n\routpatient_" +
-      "id\030\t \001(\t\022\026\n\016mechanism_code\030\n \001(\t\022\026\n\016mech" +
-      "anism_name\030\013 \001(\t\022\'\n\037western_medicine_mai" +
-      "n_diagnosis\030\016 \001(\t\022\"\n\032chinese_medicine_di" +
-      "agnosis\030\017 \001(\t\"\270\001\n\034ExternalTreatmentPlanR" +
-      "equest\022X\n\032external_treatment_project\030\001 \001" +
-      "(\01324.apollo.fast_medical_record.External" +
-      "TreatmentProject\022>\n\tmaterials\030\002 \003(\0132+.ap" +
-      "ollo.fast_medical_record.ProjectMaterial" +
-      "\"\340\001\n\030ExternalTreatmentProject\022,\n$externa" +
-      "l_treatment_medical_advice_id\030\002 \001(\003\022\022\n\np" +
-      "roject_id\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 " +
-      "\001(\t\022\021\n\tfrequency\030\006 \001(\t\022\014\n\004days\030\007 \001(\003\022\r\n\005" +
-      "total\030\010 \001(\003\022#\n\033external_treat_exec_plan_" +
-      "id\030\t \001(\003\022\021\n\tplan_info\030\n \001(\t\"\233\001\n\017ProjectM" +
-      "aterial\022\n\n\002id\030\001 \001(\003\022%\n\035external_treatmen" +
-      "t_project_id\030\002 \001(\003\022\014\n\004code\030\010 \001(\t\022\014\n\004name" +
-      "\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\016\n\006dosage\030\005 \001(\003\022\r\n\005" +
-      "total\030\006 \001(\003\022\014\n\004unit\030\007 \001(\t2\341\002\n\030FastMedica" +
-      "lRecordService\022\216\001\n\026FastCreateCheckMedica" +
-      "l\0229.apollo.fast_medical_record.FastCreat" +
-      "eCheckMedicalRequest\032\026.google.protobuf.E" +
-      "mpty\"!\202\323\344\223\002\033\"\026/v1/fast_check_medical:\001*\022" +
-      "\263\001\n\"FastCreateExternalTreatmentMedical\022E" +
-      ".apollo.fast_medical_record.FastCreateEx" +
-      "ternalTreatmentMedicalRequest\032\026.google.p" +
-      "rotobuf.Empty\".\202\323\344\223\002(\"#/v1/fast_external" +
-      "_treatment_medical:\001*Bu\n\032apollo.fast_med" +
-      "ical_recordB\033FastMedicalRecordOuterClass" +
-      "Z:gitlab.yzygs.com/physician/idl/go/zeus" +
-      "/fast_medical_recordb\006proto3"
+      "patient_id\030\005 \001(\t\022\"\n\032western_medicine_dia" +
+      "gnosis\030\n \001(\t\022\"\n\032chinese_medicine_diagnos" +
+      "is\030\013 \001(\t\022N\n\005items\030\006 \003(\0132?.apollo.fast_me" +
+      "dical_record.FastCreateCheckMedicalReque" +
+      "st.Items\022\031\n\021medical_record_id\030\007 \001(\003\022\025\n\ro" +
+      "utpatient_id\030\010 \001(\t\032\307\001\n\005Items\022\022\n\ndepartme" +
+      "nt\030\001 \001(\t\022\027\n\017department_code\030\002 \001(\t\022!\n\031dis" +
+      "ease_condition_summary\030\003 \001(\t\022\030\n\020examinat" +
+      "ion_code\030\004 \001(\t\022\030\n\020examination_name\030\005 \001(\t" +
+      "\022\014\n\004part\030\006 \001(\t\022\017\n\007purpose\030\007 \001(\t\022\r\n\005total" +
+      "\030\010 \001(\003\022\014\n\004unit\030\t \001(\t\"\251\003\n)FastCreateExter" +
+      "nalTreatmentMedicalRequest\022\014\n\004name\030\001 \001(\t" +
+      "\022\016\n\006gender\030\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005ph" +
+      "one\030\004 \001(\t\022\022\n\npatient_id\030\005 \001(\t\022G\n\005items\030\006" +
+      " \003(\01328.apollo.fast_medical_record.Extern" +
+      "alTreatmentPlanRequest\022\031\n\021medical_record" +
+      "_id\030\007 \001(\003\022\026\n\016medical_advice\030\014 \001(\t\022\r\n\005pri" +
+      "ce\030\r \001(\003\022\n\n\002id\030\010 \001(\003\022\025\n\routpatient_id\030\t " +
+      "\001(\t\022\026\n\016mechanism_code\030\n \001(\t\022\026\n\016mechanism" +
+      "_name\030\013 \001(\t\022\'\n\037western_medicine_main_dia" +
+      "gnosis\030\016 \001(\t\022\"\n\032chinese_medicine_diagnos" +
+      "is\030\017 \001(\t\"\270\001\n\034ExternalTreatmentPlanReques" +
+      "t\022X\n\032external_treatment_project\030\001 \001(\01324." +
+      "apollo.fast_medical_record.ExternalTreat" +
+      "mentProject\022>\n\tmaterials\030\002 \003(\0132+.apollo." +
+      "fast_medical_record.ProjectMaterial\"\340\001\n\030" +
+      "ExternalTreatmentProject\022,\n$external_tre" +
+      "atment_medical_advice_id\030\002 \001(\003\022\022\n\nprojec" +
+      "t_id\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\021" +
+      "\n\tfrequency\030\006 \001(\t\022\014\n\004days\030\007 \001(\003\022\r\n\005total" +
+      "\030\010 \001(\003\022#\n\033external_treat_exec_plan_id\030\t " +
+      "\001(\003\022\021\n\tplan_info\030\n \001(\t\"\233\001\n\017ProjectMateri" +
+      "al\022\n\n\002id\030\001 \001(\003\022%\n\035external_treatment_pro" +
+      "ject_id\030\002 \001(\003\022\014\n\004code\030\010 \001(\t\022\014\n\004name\030\003 \001(" +
+      "\t\022\014\n\004type\030\004 \001(\t\022\016\n\006dosage\030\005 \001(\003\022\r\n\005total" +
+      "\030\006 \001(\003\022\014\n\004unit\030\007 \001(\t2\341\002\n\030FastMedicalReco" +
+      "rdService\022\216\001\n\026FastCreateCheckMedical\0229.a" +
+      "pollo.fast_medical_record.FastCreateChec" +
+      "kMedicalRequest\032\026.google.protobuf.Empty\"" +
+      "!\202\323\344\223\002\033\"\026/v1/fast_check_medical:\001*\022\263\001\n\"F" +
+      "astCreateExternalTreatmentMedical\022E.apol" +
+      "lo.fast_medical_record.FastCreateExterna" +
+      "lTreatmentMedicalRequest\032\026.google.protob" +
+      "uf.Empty\".\202\323\344\223\002(\"#/v1/fast_external_trea" +
+      "tment_medical:\001*Bu\n\032apollo.fast_medical_" +
+      "recordB\033FastMedicalRecordOuterClassZ:git" +
+      "lab.yzygs.com/physician/idl/go/zeus/fast" +
+      "_medical_recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11880,7 +11880,7 @@ public final class FastMedicalRecordOuterClass {
     internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_descriptor,
-        new java.lang.String[] { "Name", "Gender", "Birthday", "Phone", "PatientId", "WesternMedicineMainDiagnosis", "ChineseMedicineDiagnosis", "Items", "MedicalRecordId", "OutpatientId", });
+        new java.lang.String[] { "Name", "Gender", "Birthday", "Phone", "PatientId", "WesternMedicineDiagnosis", "ChineseMedicineDiagnosis", "Items", "MedicalRecordId", "OutpatientId", });
     internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_Items_descriptor =
       internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_descriptor.getNestedTypes().get(0);
     internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_Items_fieldAccessorTable = new
