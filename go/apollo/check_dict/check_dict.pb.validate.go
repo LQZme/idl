@@ -73,8 +73,6 @@ func (m *CheckDict) validate(all bool) error {
 
 	// no validation rules for OperationTime
 
-	// no validation rules for RelationBodyPosition
-
 	if len(errors) > 0 {
 		return CheckDictMultiError(errors)
 	}
@@ -151,6 +149,122 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = CheckDictValidationError{}
+
+// Validate checks the field values on CheckDictList with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *CheckDictList) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CheckDictList with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in CheckDictListMultiError, or
+// nil if none found.
+func (m *CheckDictList) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CheckDictList) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for CheckCode
+
+	// no validation rules for Enable
+
+	// no validation rules for CheckName
+
+	// no validation rules for Remark
+
+	// no validation rules for Operator
+
+	// no validation rules for SurveyCodes
+
+	// no validation rules for OperationTime
+
+	if len(errors) > 0 {
+		return CheckDictListMultiError(errors)
+	}
+
+	return nil
+}
+
+// CheckDictListMultiError is an error wrapping multiple validation errors
+// returned by CheckDictList.ValidateAll() if the designated constraints
+// aren't met.
+type CheckDictListMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CheckDictListMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CheckDictListMultiError) AllErrors() []error { return m }
+
+// CheckDictListValidationError is the validation error returned by
+// CheckDictList.Validate if the designated constraints aren't met.
+type CheckDictListValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CheckDictListValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CheckDictListValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CheckDictListValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CheckDictListValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CheckDictListValidationError) ErrorName() string { return "CheckDictListValidationError" }
+
+// Error satisfies the builtin error interface
+func (e CheckDictListValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckDictList.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckDictListValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckDictListValidationError{}
 
 // Validate checks the field values on CheckDictInfoResponse with the rules
 // defined in the proto definition for this message. If any rules are
