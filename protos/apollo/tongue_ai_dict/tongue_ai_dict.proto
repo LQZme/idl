@@ -25,4 +25,8 @@ message TongueAiDict {
   int64 id = 1;
   string code = 2; // 编码
   string name = 3; // 名称
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 6d654bca71c109af238c55dea4688320cd912a47
