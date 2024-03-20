@@ -4395,11 +4395,29 @@
 				]
 			}
 		},
-<<<<<<< HEAD
 		"/v1/heat_source": {
 			"get": {
 				"operationId": "MammaryDictService_HeatSource",
-=======
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mammary_dictHeatSourceResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "热源列表列表",
+				"tags": [
+					"MammaryDictService"
+				]
+			}
+		},
 		"/v1/image_check/retry": {
 			"post": {
 				"operationId": "ImageCheckService_Retry",
@@ -4413,16 +4431,11 @@
 						}
 					}
 				],
->>>>>>> 6d654bca71c109af238c55dea4688320cd912a47
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-<<<<<<< HEAD
-							"$ref": "#/definitions/mammary_dictHeatSourceResponse"
-=======
 							"$ref": "#/definitions/image_checkRetryResponse"
->>>>>>> 6d654bca71c109af238c55dea4688320cd912a47
 						}
 					},
 					"default": {
@@ -4432,14 +4445,8 @@
 						}
 					}
 				},
-<<<<<<< HEAD
-				"summary": "热源列表列表",
-				"tags": [
-					"MammaryDictService"
-=======
 				"tags": [
 					"ImageCheckService"
->>>>>>> 6d654bca71c109af238c55dea4688320cd912a47
 				]
 			}
 		},
