@@ -65,7 +65,7 @@ message FastCreateExternalTreatmentMedicalRequest {
   string outpatient_id = 9; //门诊号
   string mechanism_code = 10; // 机构code
   string mechanism_name = 11; //机构名称
-  string western_medicine_main_diagnosis = 14; // 西医主要诊断
+  string western_medicine_diagnosis = 14; // 西医主要诊断
   string chinese_medicine_diagnosis = 15; // 中医诊断
 }
 
