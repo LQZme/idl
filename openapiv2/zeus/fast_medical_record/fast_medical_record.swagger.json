@@ -214,7 +214,7 @@
           "type": "string",
           "title": "患者id"
         },
-        "western_medicine_main_diagnosis": {
+        "western_medicine_diagnosis": {
           "type": "string",
           "title": "西医主要诊断"
         },
