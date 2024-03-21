@@ -1545,6 +1545,29 @@
 				]
 			}
 		},
+		"/v1/compatibility": {
+			"get": {
+				"operationId": "PrescriptionService_GetCompatibility",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/prescriptionGetCompatibilityResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取所有药材配伍情况",
+				"tags": [
+					"PrescriptionService"
+				]
+			}
+		},
 		"/v1/data/infrared_check_temp_measure_mask/check/{check_id}/user/{user_id}": {
 			"delete": {
 				"operationId": "InfraredCheckTempMeasureMaskService_DeleteAll",
@@ -24950,6 +24973,20 @@
 			},
 			"type": "object"
 		},
+		"prescriptionCompatibilityInfo": {
+			"properties": {
+				"attribute": {
+					"type": "string"
+				},
+				"first_code": {
+					"type": "string"
+				},
+				"second_code": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"prescriptionCreateUpdateResponse": {
 			"properties": {
 				"create_time": {
@@ -25019,6 +25056,18 @@
 						"type": "object"
 					},
 					"title": "收藏处方列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"prescriptionGetCompatibilityResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/prescriptionCompatibilityInfo",
+						"type": "object"
+					},
 					"type": "array"
 				}
 			},
