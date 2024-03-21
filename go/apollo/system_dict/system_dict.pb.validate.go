@@ -61,6 +61,8 @@ func (m *SystemDictServiceRequest) validate(all bool) error {
 
 	// no validation rules for PageSize
 
+	// no validation rules for DictName
+
 	if len(errors) > 0 {
 		return SystemDictServiceRequestMultiError(errors)
 	}

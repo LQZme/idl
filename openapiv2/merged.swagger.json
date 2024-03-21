@@ -1524,6 +1524,10 @@
 						"required": true,
 						"schema": {
 							"properties": {
+								"operator": {
+									"title": "创建人",
+									"type": "string"
+								},
 								"status": {
 									"format": "int64",
 									"title": "状态 1启用 -1停用",
@@ -9414,6 +9418,12 @@
 						"name": "page_size",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "dict_name",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -10481,6 +10491,10 @@
 					"title": "图片地址",
 					"type": "string"
 				},
+				"operator": {
+					"title": "创建人",
+					"type": "string"
+				},
 				"position_code": {
 					"title": "体位标识",
 					"type": "string"
@@ -10723,10 +10737,6 @@
 					"title": "创建人",
 					"type": "string"
 				},
-				"relation_body_position": {
-					"title": "关联体位",
-					"type": "string"
-				},
 				"remark": {
 					"title": "备注",
 					"type": "string"
@@ -10807,11 +10817,53 @@
 			},
 			"type": "object"
 		},
+		"check_dictCheckDictList": {
+			"properties": {
+				"check_code": {
+					"title": "唯一标识",
+					"type": "string"
+				},
+				"check_name": {
+					"title": "检查名称",
+					"type": "string"
+				},
+				"enable": {
+					"format": "int64",
+					"title": "状态 1开启 -1停用",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"relation_body_position": {
+					"title": "关联体位",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"survey_codes": {
+					"title": "问卷code",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"check_dictCheckDictListResponse": {
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/check_dictCheckDict",
+						"$ref": "#/definitions/check_dictCheckDictList",
 						"type": "object"
 					},
 					"type": "array"
@@ -14315,18 +14367,12 @@
 					"title": "操作人",
 					"type": "string"
 				},
-				"report_ids": {
+				"report_versions": {
 					"items": {
-						"type": "string"
+						"$ref": "#/definitions/mechanism_configReportVersion",
+						"type": "object"
 					},
 					"title": "关联报告 = 4;",
-					"type": "array"
-				},
-				"report_names": {
-					"items": {
-						"type": "string"
-					},
-					"title": "关联报告名称 = 4;",
 					"type": "array"
 				}
 			},
@@ -14406,34 +14452,13 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/mechanism_configMechanismConfigListResponseNested",
+						"$ref": "#/definitions/mechanism_configConfigItems",
 						"type": "object"
 					},
 					"type": "array"
 				},
 				"mechanism_code": {
 					"title": "机构code",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"mechanism_configMechanismConfigListResponseNested": {
-			"properties": {
-				"config_items": {
-					"items": {
-						"$ref": "#/definitions/mechanism_configConfigItems",
-						"type": "object"
-					},
-					"title": "配置列表",
-					"type": "array"
-				},
-				"dict_name": {
-					"title": "字典名称",
-					"type": "string"
-				},
-				"dict_type": {
-					"title": "字典类型  'check' 检查",
 					"type": "string"
 				}
 			},
@@ -14456,6 +14481,23 @@
 					},
 					"title": "关联报告",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_configReportVersion": {
+			"properties": {
+				"report_name": {
+					"title": "报告名称",
+					"type": "string"
+				},
+				"report_version": {
+					"title": "报告版本",
+					"type": "string"
+				},
+				"report_version_id": {
+					"title": "报告id",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -26762,16 +26804,16 @@
 		},
 		"reportReportItem": {
 			"properties": {
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
 				"report_name": {
 					"title": "报告名称",
 					"type": "string"
 				},
 				"report_version": {
 					"title": "报告版本",
+					"type": "string"
+				},
+				"report_version_id": {
+					"format": "int64",
 					"type": "string"
 				}
 			},

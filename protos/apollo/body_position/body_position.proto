@@ -37,6 +37,7 @@ message BodyPositionRequest {
   string  position_name = 2;       // 体位名称
   string  remark = 3;           //备注
   string  img = 5;      //图片地址
+  string  operator = 6; //创建人
 }
 
 message BodyPositionResponse {
@@ -58,6 +59,7 @@ message BodyPosition {
 message BodyPositionStatusRequest {
   string  position_code = 1; // 体位code
   int64   status = 2; // 状态 1启用 -1停用
+  string  operator = 3; //创建人
 }
 
 message ListRequest {

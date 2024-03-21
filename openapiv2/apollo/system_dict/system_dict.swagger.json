@@ -48,6 +48,12 @@
             "required": false,
             "type": "string",
             "format": "int64"
+          },
+          {
+            "name": "dict_name",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [

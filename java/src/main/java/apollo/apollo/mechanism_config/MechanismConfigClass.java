@@ -159,20 +159,20 @@ public final class MechanismConfigClass {
      *关联报告
      * </pre>
      *
-     * <code>string report_ids = 9;</code>
-     * @return The reportIds.
+     * <code>string report_versions = 9;</code>
+     * @return The reportVersions.
      */
-    java.lang.String getReportIds();
+    java.lang.String getReportVersions();
     /**
      * <pre>
      *关联报告
      * </pre>
      *
-     * <code>string report_ids = 9;</code>
-     * @return The bytes for reportIds.
+     * <code>string report_versions = 9;</code>
+     * @return The bytes for reportVersions.
      */
     com.google.protobuf.ByteString
-        getReportIdsBytes();
+        getReportVersionsBytes();
 
     /**
      * <pre>
@@ -237,7 +237,7 @@ public final class MechanismConfigClass {
       configType_ = "";
       dictType_ = "";
       configValue_ = "";
-      reportIds_ = "";
+      reportVersions_ = "";
       operator_ = "";
       operationTime_ = "";
     }
@@ -570,27 +570,27 @@ public final class MechanismConfigClass {
       return scope_;
     }
 
-    public static final int REPORT_IDS_FIELD_NUMBER = 9;
+    public static final int REPORT_VERSIONS_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object reportIds_ = "";
+    private volatile java.lang.Object reportVersions_ = "";
     /**
      * <pre>
      *关联报告
      * </pre>
      *
-     * <code>string report_ids = 9;</code>
-     * @return The reportIds.
+     * <code>string report_versions = 9;</code>
+     * @return The reportVersions.
      */
     @java.lang.Override
-    public java.lang.String getReportIds() {
-      java.lang.Object ref = reportIds_;
+    public java.lang.String getReportVersions() {
+      java.lang.Object ref = reportVersions_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        reportIds_ = s;
+        reportVersions_ = s;
         return s;
       }
     }
@@ -599,18 +599,18 @@ public final class MechanismConfigClass {
      *关联报告
      * </pre>
      *
-     * <code>string report_ids = 9;</code>
-     * @return The bytes for reportIds.
+     * <code>string report_versions = 9;</code>
+     * @return The bytes for reportVersions.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getReportIdsBytes() {
-      java.lang.Object ref = reportIds_;
+        getReportVersionsBytes() {
+      java.lang.Object ref = reportVersions_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        reportIds_ = b;
+        reportVersions_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -749,8 +749,8 @@ public final class MechanismConfigClass {
       if (scope_ != 0L) {
         output.writeInt64(8, scope_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportIds_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, reportIds_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportVersions_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, reportVersions_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, operator_);
@@ -793,8 +793,8 @@ public final class MechanismConfigClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(8, scope_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportIds_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, reportIds_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportVersions_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, reportVersions_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, operator_);
@@ -833,8 +833,8 @@ public final class MechanismConfigClass {
           .equals(other.getConfigValue())) return false;
       if (getScope()
           != other.getScope()) return false;
-      if (!getReportIds()
-          .equals(other.getReportIds())) return false;
+      if (!getReportVersions()
+          .equals(other.getReportVersions())) return false;
       if (!getOperator()
           .equals(other.getOperator())) return false;
       if (!getOperationTime()
@@ -868,8 +868,8 @@ public final class MechanismConfigClass {
       hash = (37 * hash) + SCOPE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getScope());
-      hash = (37 * hash) + REPORT_IDS_FIELD_NUMBER;
-      hash = (53 * hash) + getReportIds().hashCode();
+      hash = (37 * hash) + REPORT_VERSIONS_FIELD_NUMBER;
+      hash = (53 * hash) + getReportVersions().hashCode();
       hash = (37 * hash) + OPERATOR_FIELD_NUMBER;
       hash = (53 * hash) + getOperator().hashCode();
       hash = (37 * hash) + OPERATION_TIME_FIELD_NUMBER;
@@ -1017,7 +1017,7 @@ public final class MechanismConfigClass {
         dictType_ = "";
         configValue_ = "";
         scope_ = 0L;
-        reportIds_ = "";
+        reportVersions_ = "";
         operator_ = "";
         operationTime_ = "";
         return this;
@@ -1078,7 +1078,7 @@ public final class MechanismConfigClass {
           result.scope_ = scope_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.reportIds_ = reportIds_;
+          result.reportVersions_ = reportVersions_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
           result.operator_ = operator_;
@@ -1168,8 +1168,8 @@ public final class MechanismConfigClass {
         if (other.getScope() != 0L) {
           setScope(other.getScope());
         }
-        if (!other.getReportIds().isEmpty()) {
-          reportIds_ = other.reportIds_;
+        if (!other.getReportVersions().isEmpty()) {
+          reportVersions_ = other.reportVersions_;
           bitField0_ |= 0x00000100;
           onChanged();
         }
@@ -1250,7 +1250,7 @@ public final class MechanismConfigClass {
                 break;
               } // case 64
               case 74: {
-                reportIds_ = input.readStringRequireUtf8();
+                reportVersions_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
@@ -1909,22 +1909,22 @@ public final class MechanismConfigClass {
         return this;
       }
 
-      private java.lang.Object reportIds_ = "";
+      private java.lang.Object reportVersions_ = "";
       /**
        * <pre>
        *关联报告
        * </pre>
        *
-       * <code>string report_ids = 9;</code>
-       * @return The reportIds.
+       * <code>string report_versions = 9;</code>
+       * @return The reportVersions.
        */
-      public java.lang.String getReportIds() {
-        java.lang.Object ref = reportIds_;
+      public java.lang.String getReportVersions() {
+        java.lang.Object ref = reportVersions_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          reportIds_ = s;
+          reportVersions_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -1935,17 +1935,17 @@ public final class MechanismConfigClass {
        *关联报告
        * </pre>
        *
-       * <code>string report_ids = 9;</code>
-       * @return The bytes for reportIds.
+       * <code>string report_versions = 9;</code>
+       * @return The bytes for reportVersions.
        */
       public com.google.protobuf.ByteString
-          getReportIdsBytes() {
-        java.lang.Object ref = reportIds_;
+          getReportVersionsBytes() {
+        java.lang.Object ref = reportVersions_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          reportIds_ = b;
+          reportVersions_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -1956,14 +1956,14 @@ public final class MechanismConfigClass {
        *关联报告
        * </pre>
        *
-       * <code>string report_ids = 9;</code>
-       * @param value The reportIds to set.
+       * <code>string report_versions = 9;</code>
+       * @param value The reportVersions to set.
        * @return This builder for chaining.
        */
-      public Builder setReportIds(
+      public Builder setReportVersions(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        reportIds_ = value;
+        reportVersions_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
@@ -1973,11 +1973,11 @@ public final class MechanismConfigClass {
        *关联报告
        * </pre>
        *
-       * <code>string report_ids = 9;</code>
+       * <code>string report_versions = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearReportIds() {
-        reportIds_ = getDefaultInstance().getReportIds();
+      public Builder clearReportVersions() {
+        reportVersions_ = getDefaultInstance().getReportVersions();
         bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
@@ -1987,15 +1987,15 @@ public final class MechanismConfigClass {
        *关联报告
        * </pre>
        *
-       * <code>string report_ids = 9;</code>
-       * @param value The bytes for reportIds to set.
+       * <code>string report_versions = 9;</code>
+       * @param value The bytes for reportVersions to set.
        * @return This builder for chaining.
        */
-      public Builder setReportIdsBytes(
+      public Builder setReportVersionsBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        reportIds_ = value;
+        reportVersions_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
@@ -2243,6 +2243,962 @@ public final class MechanismConfigClass {
 
     @java.lang.Override
     public apollo.mechanism_config.MechanismConfigClass.SystemConfig getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ReportVersionOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.mechanism_config.ReportVersion)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *报告id
+     * </pre>
+     *
+     * <code>string report_version_id = 1;</code>
+     * @return The reportVersionId.
+     */
+    java.lang.String getReportVersionId();
+    /**
+     * <pre>
+     *报告id
+     * </pre>
+     *
+     * <code>string report_version_id = 1;</code>
+     * @return The bytes for reportVersionId.
+     */
+    com.google.protobuf.ByteString
+        getReportVersionIdBytes();
+
+    /**
+     * <pre>
+     *报告版本
+     * </pre>
+     *
+     * <code>string report_version = 2;</code>
+     * @return The reportVersion.
+     */
+    java.lang.String getReportVersion();
+    /**
+     * <pre>
+     *报告版本
+     * </pre>
+     *
+     * <code>string report_version = 2;</code>
+     * @return The bytes for reportVersion.
+     */
+    com.google.protobuf.ByteString
+        getReportVersionBytes();
+
+    /**
+     * <pre>
+     *报告名称
+     * </pre>
+     *
+     * <code>string report_name = 3;</code>
+     * @return The reportName.
+     */
+    java.lang.String getReportName();
+    /**
+     * <pre>
+     *报告名称
+     * </pre>
+     *
+     * <code>string report_name = 3;</code>
+     * @return The bytes for reportName.
+     */
+    com.google.protobuf.ByteString
+        getReportNameBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.mechanism_config.ReportVersion}
+   */
+  public static final class ReportVersion extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.mechanism_config.ReportVersion)
+      ReportVersionOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ReportVersion.newBuilder() to construct.
+    private ReportVersion(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ReportVersion() {
+      reportVersionId_ = "";
+      reportVersion_ = "";
+      reportName_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ReportVersion();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_ReportVersion_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_ReportVersion_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.mechanism_config.MechanismConfigClass.ReportVersion.class, apollo.mechanism_config.MechanismConfigClass.ReportVersion.Builder.class);
+    }
+
+    public static final int REPORT_VERSION_ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object reportVersionId_ = "";
+    /**
+     * <pre>
+     *报告id
+     * </pre>
+     *
+     * <code>string report_version_id = 1;</code>
+     * @return The reportVersionId.
+     */
+    @java.lang.Override
+    public java.lang.String getReportVersionId() {
+      java.lang.Object ref = reportVersionId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        reportVersionId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *报告id
+     * </pre>
+     *
+     * <code>string report_version_id = 1;</code>
+     * @return The bytes for reportVersionId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getReportVersionIdBytes() {
+      java.lang.Object ref = reportVersionId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        reportVersionId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REPORT_VERSION_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object reportVersion_ = "";
+    /**
+     * <pre>
+     *报告版本
+     * </pre>
+     *
+     * <code>string report_version = 2;</code>
+     * @return The reportVersion.
+     */
+    @java.lang.Override
+    public java.lang.String getReportVersion() {
+      java.lang.Object ref = reportVersion_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        reportVersion_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *报告版本
+     * </pre>
+     *
+     * <code>string report_version = 2;</code>
+     * @return The bytes for reportVersion.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getReportVersionBytes() {
+      java.lang.Object ref = reportVersion_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        reportVersion_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REPORT_NAME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object reportName_ = "";
+    /**
+     * <pre>
+     *报告名称
+     * </pre>
+     *
+     * <code>string report_name = 3;</code>
+     * @return The reportName.
+     */
+    @java.lang.Override
+    public java.lang.String getReportName() {
+      java.lang.Object ref = reportName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        reportName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *报告名称
+     * </pre>
+     *
+     * <code>string report_name = 3;</code>
+     * @return The bytes for reportName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getReportNameBytes() {
+      java.lang.Object ref = reportName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        reportName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportVersionId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, reportVersionId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportVersion_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, reportVersion_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, reportName_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportVersionId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, reportVersionId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportVersion_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, reportVersion_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, reportName_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.mechanism_config.MechanismConfigClass.ReportVersion)) {
+        return super.equals(obj);
+      }
+      apollo.mechanism_config.MechanismConfigClass.ReportVersion other = (apollo.mechanism_config.MechanismConfigClass.ReportVersion) obj;
+
+      if (!getReportVersionId()
+          .equals(other.getReportVersionId())) return false;
+      if (!getReportVersion()
+          .equals(other.getReportVersion())) return false;
+      if (!getReportName()
+          .equals(other.getReportName())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + REPORT_VERSION_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getReportVersionId().hashCode();
+      hash = (37 * hash) + REPORT_VERSION_FIELD_NUMBER;
+      hash = (53 * hash) + getReportVersion().hashCode();
+      hash = (37 * hash) + REPORT_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getReportName().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.mechanism_config.MechanismConfigClass.ReportVersion parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_config.MechanismConfigClass.ReportVersion parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_config.MechanismConfigClass.ReportVersion parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_config.MechanismConfigClass.ReportVersion parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_config.MechanismConfigClass.ReportVersion parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_config.MechanismConfigClass.ReportVersion parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_config.MechanismConfigClass.ReportVersion parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mechanism_config.MechanismConfigClass.ReportVersion parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.mechanism_config.MechanismConfigClass.ReportVersion parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.mechanism_config.MechanismConfigClass.ReportVersion parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.mechanism_config.MechanismConfigClass.ReportVersion parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mechanism_config.MechanismConfigClass.ReportVersion parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.mechanism_config.MechanismConfigClass.ReportVersion prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.mechanism_config.ReportVersion}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.mechanism_config.ReportVersion)
+        apollo.mechanism_config.MechanismConfigClass.ReportVersionOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_ReportVersion_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_ReportVersion_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.mechanism_config.MechanismConfigClass.ReportVersion.class, apollo.mechanism_config.MechanismConfigClass.ReportVersion.Builder.class);
+      }
+
+      // Construct using apollo.mechanism_config.MechanismConfigClass.ReportVersion.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        reportVersionId_ = "";
+        reportVersion_ = "";
+        reportName_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_ReportVersion_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_config.MechanismConfigClass.ReportVersion getDefaultInstanceForType() {
+        return apollo.mechanism_config.MechanismConfigClass.ReportVersion.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_config.MechanismConfigClass.ReportVersion build() {
+        apollo.mechanism_config.MechanismConfigClass.ReportVersion result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_config.MechanismConfigClass.ReportVersion buildPartial() {
+        apollo.mechanism_config.MechanismConfigClass.ReportVersion result = new apollo.mechanism_config.MechanismConfigClass.ReportVersion(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.mechanism_config.MechanismConfigClass.ReportVersion result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.reportVersionId_ = reportVersionId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.reportVersion_ = reportVersion_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.reportName_ = reportName_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.mechanism_config.MechanismConfigClass.ReportVersion) {
+          return mergeFrom((apollo.mechanism_config.MechanismConfigClass.ReportVersion)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.mechanism_config.MechanismConfigClass.ReportVersion other) {
+        if (other == apollo.mechanism_config.MechanismConfigClass.ReportVersion.getDefaultInstance()) return this;
+        if (!other.getReportVersionId().isEmpty()) {
+          reportVersionId_ = other.reportVersionId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getReportVersion().isEmpty()) {
+          reportVersion_ = other.reportVersion_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getReportName().isEmpty()) {
+          reportName_ = other.reportName_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                reportVersionId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                reportVersion_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                reportName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object reportVersionId_ = "";
+      /**
+       * <pre>
+       *报告id
+       * </pre>
+       *
+       * <code>string report_version_id = 1;</code>
+       * @return The reportVersionId.
+       */
+      public java.lang.String getReportVersionId() {
+        java.lang.Object ref = reportVersionId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          reportVersionId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *报告id
+       * </pre>
+       *
+       * <code>string report_version_id = 1;</code>
+       * @return The bytes for reportVersionId.
+       */
+      public com.google.protobuf.ByteString
+          getReportVersionIdBytes() {
+        java.lang.Object ref = reportVersionId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          reportVersionId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *报告id
+       * </pre>
+       *
+       * <code>string report_version_id = 1;</code>
+       * @param value The reportVersionId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportVersionId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        reportVersionId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *报告id
+       * </pre>
+       *
+       * <code>string report_version_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReportVersionId() {
+        reportVersionId_ = getDefaultInstance().getReportVersionId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *报告id
+       * </pre>
+       *
+       * <code>string report_version_id = 1;</code>
+       * @param value The bytes for reportVersionId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportVersionIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        reportVersionId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object reportVersion_ = "";
+      /**
+       * <pre>
+       *报告版本
+       * </pre>
+       *
+       * <code>string report_version = 2;</code>
+       * @return The reportVersion.
+       */
+      public java.lang.String getReportVersion() {
+        java.lang.Object ref = reportVersion_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          reportVersion_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *报告版本
+       * </pre>
+       *
+       * <code>string report_version = 2;</code>
+       * @return The bytes for reportVersion.
+       */
+      public com.google.protobuf.ByteString
+          getReportVersionBytes() {
+        java.lang.Object ref = reportVersion_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          reportVersion_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *报告版本
+       * </pre>
+       *
+       * <code>string report_version = 2;</code>
+       * @param value The reportVersion to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportVersion(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        reportVersion_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *报告版本
+       * </pre>
+       *
+       * <code>string report_version = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReportVersion() {
+        reportVersion_ = getDefaultInstance().getReportVersion();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *报告版本
+       * </pre>
+       *
+       * <code>string report_version = 2;</code>
+       * @param value The bytes for reportVersion to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportVersionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        reportVersion_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object reportName_ = "";
+      /**
+       * <pre>
+       *报告名称
+       * </pre>
+       *
+       * <code>string report_name = 3;</code>
+       * @return The reportName.
+       */
+      public java.lang.String getReportName() {
+        java.lang.Object ref = reportName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          reportName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *报告名称
+       * </pre>
+       *
+       * <code>string report_name = 3;</code>
+       * @return The bytes for reportName.
+       */
+      public com.google.protobuf.ByteString
+          getReportNameBytes() {
+        java.lang.Object ref = reportName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          reportName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *报告名称
+       * </pre>
+       *
+       * <code>string report_name = 3;</code>
+       * @param value The reportName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        reportName_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *报告名称
+       * </pre>
+       *
+       * <code>string report_name = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReportName() {
+        reportName_ = getDefaultInstance().getReportName();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *报告名称
+       * </pre>
+       *
+       * <code>string report_name = 3;</code>
+       * @param value The bytes for reportName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReportNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        reportName_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.mechanism_config.ReportVersion)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.mechanism_config.ReportVersion)
+    private static final apollo.mechanism_config.MechanismConfigClass.ReportVersion DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.mechanism_config.MechanismConfigClass.ReportVersion();
+    }
+
+    public static apollo.mechanism_config.MechanismConfigClass.ReportVersion getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ReportVersion>
+        PARSER = new com.google.protobuf.AbstractParser<ReportVersion>() {
+      @java.lang.Override
+      public ReportVersion parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ReportVersion> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ReportVersion> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.mechanism_config.MechanismConfigClass.ReportVersion getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -8071,82 +9027,44 @@ public final class MechanismConfigClass {
      *关联报告 = 4;
      * </pre>
      *
-     * <code>repeated string report_ids = 5;</code>
-     * @return A list containing the reportIds.
+     * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
      */
-    java.util.List<java.lang.String>
-        getReportIdsList();
+    java.util.List<apollo.mechanism_config.MechanismConfigClass.ReportVersion> 
+        getReportVersionsList();
     /**
      * <pre>
      *关联报告 = 4;
      * </pre>
      *
-     * <code>repeated string report_ids = 5;</code>
-     * @return The count of reportIds.
+     * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
      */
-    int getReportIdsCount();
+    apollo.mechanism_config.MechanismConfigClass.ReportVersion getReportVersions(int index);
     /**
      * <pre>
      *关联报告 = 4;
      * </pre>
      *
-     * <code>repeated string report_ids = 5;</code>
-     * @param index The index of the element to return.
-     * @return The reportIds at the given index.
+     * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
      */
-    java.lang.String getReportIds(int index);
+    int getReportVersionsCount();
     /**
      * <pre>
      *关联报告 = 4;
      * </pre>
      *
-     * <code>repeated string report_ids = 5;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the reportIds at the given index.
+     * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
      */
-    com.google.protobuf.ByteString
-        getReportIdsBytes(int index);
-
+    java.util.List<? extends apollo.mechanism_config.MechanismConfigClass.ReportVersionOrBuilder> 
+        getReportVersionsOrBuilderList();
     /**
      * <pre>
-     *关联报告名称 = 4;
+     *关联报告 = 4;
      * </pre>
      *
-     * <code>repeated string report_names = 6;</code>
-     * @return A list containing the reportNames.
+     * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
      */
-    java.util.List<java.lang.String>
-        getReportNamesList();
-    /**
-     * <pre>
-     *关联报告名称 = 4;
-     * </pre>
-     *
-     * <code>repeated string report_names = 6;</code>
-     * @return The count of reportNames.
-     */
-    int getReportNamesCount();
-    /**
-     * <pre>
-     *关联报告名称 = 4;
-     * </pre>
-     *
-     * <code>repeated string report_names = 6;</code>
-     * @param index The index of the element to return.
-     * @return The reportNames at the given index.
-     */
-    java.lang.String getReportNames(int index);
-    /**
-     * <pre>
-     *关联报告名称 = 4;
-     * </pre>
-     *
-     * <code>repeated string report_names = 6;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the reportNames at the given index.
-     */
-    com.google.protobuf.ByteString
-        getReportNamesBytes(int index);
+    apollo.mechanism_config.MechanismConfigClass.ReportVersionOrBuilder getReportVersionsOrBuilder(
+        int index);
 
     /**
      * <pre>
@@ -8217,10 +9135,7 @@ public final class MechanismConfigClass {
       configValue_ = "";
       dictType_ = "";
       dictName_ = "";
-      reportIds_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      reportNames_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+      reportVersions_ = java.util.Collections.emptyList();
       operator_ = "";
       operationTime_ = "";
     }
@@ -8527,110 +9442,65 @@ public final class MechanismConfigClass {
       }
     }
 
-    public static final int REPORT_IDS_FIELD_NUMBER = 5;
+    public static final int REPORT_VERSIONS_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList reportIds_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+    private java.util.List<apollo.mechanism_config.MechanismConfigClass.ReportVersion> reportVersions_;
     /**
      * <pre>
      *关联报告 = 4;
      * </pre>
      *
-     * <code>repeated string report_ids = 5;</code>
-     * @return A list containing the reportIds.
+     * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
      */
-    public com.google.protobuf.ProtocolStringList
-        getReportIdsList() {
-      return reportIds_;
-    }
-    /**
-     * <pre>
-     *关联报告 = 4;
-     * </pre>
-     *
-     * <code>repeated string report_ids = 5;</code>
-     * @return The count of reportIds.
-     */
-    public int getReportIdsCount() {
-      return reportIds_.size();
+    @java.lang.Override
+    public java.util.List<apollo.mechanism_config.MechanismConfigClass.ReportVersion> getReportVersionsList() {
+      return reportVersions_;
     }
     /**
      * <pre>
      *关联报告 = 4;
      * </pre>
      *
-     * <code>repeated string report_ids = 5;</code>
-     * @param index The index of the element to return.
-     * @return The reportIds at the given index.
+     * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
      */
-    public java.lang.String getReportIds(int index) {
-      return reportIds_.get(index);
+    @java.lang.Override
+    public java.util.List<? extends apollo.mechanism_config.MechanismConfigClass.ReportVersionOrBuilder> 
+        getReportVersionsOrBuilderList() {
+      return reportVersions_;
     }
     /**
      * <pre>
      *关联报告 = 4;
      * </pre>
      *
-     * <code>repeated string report_ids = 5;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the reportIds at the given index.
+     * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
      */
-    public com.google.protobuf.ByteString
-        getReportIdsBytes(int index) {
-      return reportIds_.getByteString(index);
-    }
-
-    public static final int REPORT_NAMES_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList reportNames_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-    /**
-     * <pre>
-     *关联报告名称 = 4;
-     * </pre>
-     *
-     * <code>repeated string report_names = 6;</code>
-     * @return A list containing the reportNames.
-     */
-    public com.google.protobuf.ProtocolStringList
-        getReportNamesList() {
-      return reportNames_;
+    @java.lang.Override
+    public int getReportVersionsCount() {
+      return reportVersions_.size();
     }
     /**
      * <pre>
-     *关联报告名称 = 4;
+     *关联报告 = 4;
      * </pre>
      *
-     * <code>repeated string report_names = 6;</code>
-     * @return The count of reportNames.
+     * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
      */
-    public int getReportNamesCount() {
-      return reportNames_.size();
+    @java.lang.Override
+    public apollo.mechanism_config.MechanismConfigClass.ReportVersion getReportVersions(int index) {
+      return reportVersions_.get(index);
     }
     /**
      * <pre>
-     *关联报告名称 = 4;
+     *关联报告 = 4;
      * </pre>
      *
-     * <code>repeated string report_names = 6;</code>
-     * @param index The index of the element to return.
-     * @return The reportNames at the given index.
+     * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
      */
-    public java.lang.String getReportNames(int index) {
-      return reportNames_.get(index);
-    }
-    /**
-     * <pre>
-     *关联报告名称 = 4;
-     * </pre>
-     *
-     * <code>repeated string report_names = 6;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the reportNames at the given index.
-     */
-    public com.google.protobuf.ByteString
-        getReportNamesBytes(int index) {
-      return reportNames_.getByteString(index);
+    @java.lang.Override
+    public apollo.mechanism_config.MechanismConfigClass.ReportVersionOrBuilder getReportVersionsOrBuilder(
+        int index) {
+      return reportVersions_.get(index);
     }
 
     public static final int ID_FIELD_NUMBER = 7;
@@ -8768,11 +9638,8 @@ public final class MechanismConfigClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configValue_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, configValue_);
       }
-      for (int i = 0; i < reportIds_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, reportIds_.getRaw(i));
-      }
-      for (int i = 0; i < reportNames_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, reportNames_.getRaw(i));
+      for (int i = 0; i < reportVersions_.size(); i++) {
+        output.writeMessage(5, reportVersions_.get(i));
       }
       if (id_ != 0L) {
         output.writeInt64(7, id_);
@@ -8810,21 +9677,9 @@ public final class MechanismConfigClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(configValue_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, configValue_);
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < reportIds_.size(); i++) {
-          dataSize += computeStringSizeNoTag(reportIds_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getReportIdsList().size();
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < reportNames_.size(); i++) {
-          dataSize += computeStringSizeNoTag(reportNames_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getReportNamesList().size();
+      for (int i = 0; i < reportVersions_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(5, reportVersions_.get(i));
       }
       if (id_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -8869,10 +9724,8 @@ public final class MechanismConfigClass {
           .equals(other.getDictType())) return false;
       if (!getDictName()
           .equals(other.getDictName())) return false;
-      if (!getReportIdsList()
-          .equals(other.getReportIdsList())) return false;
-      if (!getReportNamesList()
-          .equals(other.getReportNamesList())) return false;
+      if (!getReportVersionsList()
+          .equals(other.getReportVersionsList())) return false;
       if (getId()
           != other.getId()) return false;
       if (!getOperator()
@@ -8902,13 +9755,9 @@ public final class MechanismConfigClass {
       hash = (53 * hash) + getDictType().hashCode();
       hash = (37 * hash) + DICT_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getDictName().hashCode();
-      if (getReportIdsCount() > 0) {
-        hash = (37 * hash) + REPORT_IDS_FIELD_NUMBER;
-        hash = (53 * hash) + getReportIdsList().hashCode();
-      }
-      if (getReportNamesCount() > 0) {
-        hash = (37 * hash) + REPORT_NAMES_FIELD_NUMBER;
-        hash = (53 * hash) + getReportNamesList().hashCode();
+      if (getReportVersionsCount() > 0) {
+        hash = (37 * hash) + REPORT_VERSIONS_FIELD_NUMBER;
+        hash = (53 * hash) + getReportVersionsList().hashCode();
       }
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
@@ -9054,10 +9903,13 @@ public final class MechanismConfigClass {
         configValue_ = "";
         dictType_ = "";
         dictName_ = "";
-        reportIds_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
-        reportNames_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+        if (reportVersionsBuilder_ == null) {
+          reportVersions_ = java.util.Collections.emptyList();
+        } else {
+          reportVersions_ = null;
+          reportVersionsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000040);
         id_ = 0L;
         operator_ = "";
         operationTime_ = "";
@@ -9087,9 +9939,22 @@ public final class MechanismConfigClass {
       @java.lang.Override
       public apollo.mechanism_config.MechanismConfigClass.ConfigItems buildPartial() {
         apollo.mechanism_config.MechanismConfigClass.ConfigItems result = new apollo.mechanism_config.MechanismConfigClass.ConfigItems(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
+      }
+
+      private void buildPartialRepeatedFields(apollo.mechanism_config.MechanismConfigClass.ConfigItems result) {
+        if (reportVersionsBuilder_ == null) {
+          if (((bitField0_ & 0x00000040) != 0)) {
+            reportVersions_ = java.util.Collections.unmodifiableList(reportVersions_);
+            bitField0_ = (bitField0_ & ~0x00000040);
+          }
+          result.reportVersions_ = reportVersions_;
+        } else {
+          result.reportVersions_ = reportVersionsBuilder_.build();
+        }
       }
 
       private void buildPartial0(apollo.mechanism_config.MechanismConfigClass.ConfigItems result) {
@@ -9112,21 +9977,13 @@ public final class MechanismConfigClass {
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.dictName_ = dictName_;
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          reportIds_.makeImmutable();
-          result.reportIds_ = reportIds_;
-        }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          reportNames_.makeImmutable();
-          result.reportNames_ = reportNames_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.id_ = id_;
         }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
+        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.operator_ = operator_;
         }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           result.operationTime_ = operationTime_;
         }
       }
@@ -9205,37 +10062,43 @@ public final class MechanismConfigClass {
           bitField0_ |= 0x00000020;
           onChanged();
         }
-        if (!other.reportIds_.isEmpty()) {
-          if (reportIds_.isEmpty()) {
-            reportIds_ = other.reportIds_;
-            bitField0_ |= 0x00000040;
-          } else {
-            ensureReportIdsIsMutable();
-            reportIds_.addAll(other.reportIds_);
+        if (reportVersionsBuilder_ == null) {
+          if (!other.reportVersions_.isEmpty()) {
+            if (reportVersions_.isEmpty()) {
+              reportVersions_ = other.reportVersions_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+            } else {
+              ensureReportVersionsIsMutable();
+              reportVersions_.addAll(other.reportVersions_);
+            }
+            onChanged();
           }
-          onChanged();
-        }
-        if (!other.reportNames_.isEmpty()) {
-          if (reportNames_.isEmpty()) {
-            reportNames_ = other.reportNames_;
-            bitField0_ |= 0x00000080;
-          } else {
-            ensureReportNamesIsMutable();
-            reportNames_.addAll(other.reportNames_);
+        } else {
+          if (!other.reportVersions_.isEmpty()) {
+            if (reportVersionsBuilder_.isEmpty()) {
+              reportVersionsBuilder_.dispose();
+              reportVersionsBuilder_ = null;
+              reportVersions_ = other.reportVersions_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+              reportVersionsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getReportVersionsFieldBuilder() : null;
+            } else {
+              reportVersionsBuilder_.addAllMessages(other.reportVersions_);
+            }
           }
-          onChanged();
         }
         if (other.getId() != 0L) {
           setId(other.getId());
         }
         if (!other.getOperator().isEmpty()) {
           operator_ = other.operator_;
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         if (!other.getOperationTime().isEmpty()) {
           operationTime_ = other.operationTime_;
-          bitField0_ |= 0x00000400;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -9285,20 +10148,21 @@ public final class MechanismConfigClass {
                 break;
               } // case 34
               case 42: {
-                java.lang.String s = input.readStringRequireUtf8();
-                ensureReportIdsIsMutable();
-                reportIds_.add(s);
+                apollo.mechanism_config.MechanismConfigClass.ReportVersion m =
+                    input.readMessage(
+                        apollo.mechanism_config.MechanismConfigClass.ReportVersion.parser(),
+                        extensionRegistry);
+                if (reportVersionsBuilder_ == null) {
+                  ensureReportVersionsIsMutable();
+                  reportVersions_.add(m);
+                } else {
+                  reportVersionsBuilder_.addMessage(m);
+                }
                 break;
               } // case 42
-              case 50: {
-                java.lang.String s = input.readStringRequireUtf8();
-                ensureReportNamesIsMutable();
-                reportNames_.add(s);
-                break;
-              } // case 50
               case 56: {
                 id_ = input.readInt64();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 56
               case 74: {
@@ -9313,12 +10177,12 @@ public final class MechanismConfigClass {
               } // case 82
               case 98: {
                 operator_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 98
               case 106: {
                 operationTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 106
               default: {
@@ -9890,298 +10754,316 @@ public final class MechanismConfigClass {
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList reportIds_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureReportIdsIsMutable() {
-        if (!reportIds_.isModifiable()) {
-          reportIds_ = new com.google.protobuf.LazyStringArrayList(reportIds_);
-        }
-        bitField0_ |= 0x00000040;
-      }
-      /**
-       * <pre>
-       *关联报告 = 4;
-       * </pre>
-       *
-       * <code>repeated string report_ids = 5;</code>
-       * @return A list containing the reportIds.
-       */
-      public com.google.protobuf.ProtocolStringList
-          getReportIdsList() {
-        reportIds_.makeImmutable();
-        return reportIds_;
-      }
-      /**
-       * <pre>
-       *关联报告 = 4;
-       * </pre>
-       *
-       * <code>repeated string report_ids = 5;</code>
-       * @return The count of reportIds.
-       */
-      public int getReportIdsCount() {
-        return reportIds_.size();
-      }
-      /**
-       * <pre>
-       *关联报告 = 4;
-       * </pre>
-       *
-       * <code>repeated string report_ids = 5;</code>
-       * @param index The index of the element to return.
-       * @return The reportIds at the given index.
-       */
-      public java.lang.String getReportIds(int index) {
-        return reportIds_.get(index);
-      }
-      /**
-       * <pre>
-       *关联报告 = 4;
-       * </pre>
-       *
-       * <code>repeated string report_ids = 5;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the reportIds at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getReportIdsBytes(int index) {
-        return reportIds_.getByteString(index);
-      }
-      /**
-       * <pre>
-       *关联报告 = 4;
-       * </pre>
-       *
-       * <code>repeated string report_ids = 5;</code>
-       * @param index The index to set the value at.
-       * @param value The reportIds to set.
-       * @return This builder for chaining.
-       */
-      public Builder setReportIds(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureReportIdsIsMutable();
-        reportIds_.set(index, value);
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *关联报告 = 4;
-       * </pre>
-       *
-       * <code>repeated string report_ids = 5;</code>
-       * @param value The reportIds to add.
-       * @return This builder for chaining.
-       */
-      public Builder addReportIds(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureReportIdsIsMutable();
-        reportIds_.add(value);
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *关联报告 = 4;
-       * </pre>
-       *
-       * <code>repeated string report_ids = 5;</code>
-       * @param values The reportIds to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllReportIds(
-          java.lang.Iterable<java.lang.String> values) {
-        ensureReportIdsIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, reportIds_);
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *关联报告 = 4;
-       * </pre>
-       *
-       * <code>repeated string report_ids = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearReportIds() {
-        reportIds_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000040);;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *关联报告 = 4;
-       * </pre>
-       *
-       * <code>repeated string report_ids = 5;</code>
-       * @param value The bytes of the reportIds to add.
-       * @return This builder for chaining.
-       */
-      public Builder addReportIdsBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        ensureReportIdsIsMutable();
-        reportIds_.add(value);
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
+      private java.util.List<apollo.mechanism_config.MechanismConfigClass.ReportVersion> reportVersions_ =
+        java.util.Collections.emptyList();
+      private void ensureReportVersionsIsMutable() {
+        if (!((bitField0_ & 0x00000040) != 0)) {
+          reportVersions_ = new java.util.ArrayList<apollo.mechanism_config.MechanismConfigClass.ReportVersion>(reportVersions_);
+          bitField0_ |= 0x00000040;
+         }
       }
 
-      private com.google.protobuf.LazyStringArrayList reportNames_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureReportNamesIsMutable() {
-        if (!reportNames_.isModifiable()) {
-          reportNames_ = new com.google.protobuf.LazyStringArrayList(reportNames_);
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.mechanism_config.MechanismConfigClass.ReportVersion, apollo.mechanism_config.MechanismConfigClass.ReportVersion.Builder, apollo.mechanism_config.MechanismConfigClass.ReportVersionOrBuilder> reportVersionsBuilder_;
+
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
+       */
+      public java.util.List<apollo.mechanism_config.MechanismConfigClass.ReportVersion> getReportVersionsList() {
+        if (reportVersionsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(reportVersions_);
+        } else {
+          return reportVersionsBuilder_.getMessageList();
         }
-        bitField0_ |= 0x00000080;
       }
       /**
        * <pre>
-       *关联报告名称 = 4;
+       *关联报告 = 4;
        * </pre>
        *
-       * <code>repeated string report_names = 6;</code>
-       * @return A list containing the reportNames.
+       * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
        */
-      public com.google.protobuf.ProtocolStringList
-          getReportNamesList() {
-        reportNames_.makeImmutable();
-        return reportNames_;
+      public int getReportVersionsCount() {
+        if (reportVersionsBuilder_ == null) {
+          return reportVersions_.size();
+        } else {
+          return reportVersionsBuilder_.getCount();
+        }
       }
       /**
        * <pre>
-       *关联报告名称 = 4;
+       *关联报告 = 4;
        * </pre>
        *
-       * <code>repeated string report_names = 6;</code>
-       * @return The count of reportNames.
+       * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
        */
-      public int getReportNamesCount() {
-        return reportNames_.size();
+      public apollo.mechanism_config.MechanismConfigClass.ReportVersion getReportVersions(int index) {
+        if (reportVersionsBuilder_ == null) {
+          return reportVersions_.get(index);
+        } else {
+          return reportVersionsBuilder_.getMessage(index);
+        }
       }
       /**
        * <pre>
-       *关联报告名称 = 4;
+       *关联报告 = 4;
        * </pre>
        *
-       * <code>repeated string report_names = 6;</code>
-       * @param index The index of the element to return.
-       * @return The reportNames at the given index.
+       * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
        */
-      public java.lang.String getReportNames(int index) {
-        return reportNames_.get(index);
-      }
-      /**
-       * <pre>
-       *关联报告名称 = 4;
-       * </pre>
-       *
-       * <code>repeated string report_names = 6;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the reportNames at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getReportNamesBytes(int index) {
-        return reportNames_.getByteString(index);
-      }
-      /**
-       * <pre>
-       *关联报告名称 = 4;
-       * </pre>
-       *
-       * <code>repeated string report_names = 6;</code>
-       * @param index The index to set the value at.
-       * @param value The reportNames to set.
-       * @return This builder for chaining.
-       */
-      public Builder setReportNames(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureReportNamesIsMutable();
-        reportNames_.set(index, value);
-        bitField0_ |= 0x00000080;
-        onChanged();
+      public Builder setReportVersions(
+          int index, apollo.mechanism_config.MechanismConfigClass.ReportVersion value) {
+        if (reportVersionsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureReportVersionsIsMutable();
+          reportVersions_.set(index, value);
+          onChanged();
+        } else {
+          reportVersionsBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
        * <pre>
-       *关联报告名称 = 4;
+       *关联报告 = 4;
        * </pre>
        *
-       * <code>repeated string report_names = 6;</code>
-       * @param value The reportNames to add.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
        */
-      public Builder addReportNames(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureReportNamesIsMutable();
-        reportNames_.add(value);
-        bitField0_ |= 0x00000080;
-        onChanged();
+      public Builder setReportVersions(
+          int index, apollo.mechanism_config.MechanismConfigClass.ReportVersion.Builder builderForValue) {
+        if (reportVersionsBuilder_ == null) {
+          ensureReportVersionsIsMutable();
+          reportVersions_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          reportVersionsBuilder_.setMessage(index, builderForValue.build());
+        }
         return this;
       }
       /**
        * <pre>
-       *关联报告名称 = 4;
+       *关联报告 = 4;
        * </pre>
        *
-       * <code>repeated string report_names = 6;</code>
-       * @param values The reportNames to add.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
        */
-      public Builder addAllReportNames(
-          java.lang.Iterable<java.lang.String> values) {
-        ensureReportNamesIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, reportNames_);
-        bitField0_ |= 0x00000080;
-        onChanged();
+      public Builder addReportVersions(apollo.mechanism_config.MechanismConfigClass.ReportVersion value) {
+        if (reportVersionsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureReportVersionsIsMutable();
+          reportVersions_.add(value);
+          onChanged();
+        } else {
+          reportVersionsBuilder_.addMessage(value);
+        }
         return this;
       }
       /**
        * <pre>
-       *关联报告名称 = 4;
+       *关联报告 = 4;
        * </pre>
        *
-       * <code>repeated string report_names = 6;</code>
-       * @return This builder for chaining.
+       * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
        */
-      public Builder clearReportNames() {
-        reportNames_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000080);;
-        onChanged();
+      public Builder addReportVersions(
+          int index, apollo.mechanism_config.MechanismConfigClass.ReportVersion value) {
+        if (reportVersionsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureReportVersionsIsMutable();
+          reportVersions_.add(index, value);
+          onChanged();
+        } else {
+          reportVersionsBuilder_.addMessage(index, value);
+        }
         return this;
       }
       /**
        * <pre>
-       *关联报告名称 = 4;
+       *关联报告 = 4;
        * </pre>
        *
-       * <code>repeated string report_names = 6;</code>
-       * @param value The bytes of the reportNames to add.
-       * @return This builder for chaining.
+       * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
        */
-      public Builder addReportNamesBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        ensureReportNamesIsMutable();
-        reportNames_.add(value);
-        bitField0_ |= 0x00000080;
-        onChanged();
+      public Builder addReportVersions(
+          apollo.mechanism_config.MechanismConfigClass.ReportVersion.Builder builderForValue) {
+        if (reportVersionsBuilder_ == null) {
+          ensureReportVersionsIsMutable();
+          reportVersions_.add(builderForValue.build());
+          onChanged();
+        } else {
+          reportVersionsBuilder_.addMessage(builderForValue.build());
+        }
         return this;
+      }
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
+       */
+      public Builder addReportVersions(
+          int index, apollo.mechanism_config.MechanismConfigClass.ReportVersion.Builder builderForValue) {
+        if (reportVersionsBuilder_ == null) {
+          ensureReportVersionsIsMutable();
+          reportVersions_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          reportVersionsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
+       */
+      public Builder addAllReportVersions(
+          java.lang.Iterable<? extends apollo.mechanism_config.MechanismConfigClass.ReportVersion> values) {
+        if (reportVersionsBuilder_ == null) {
+          ensureReportVersionsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, reportVersions_);
+          onChanged();
+        } else {
+          reportVersionsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
+       */
+      public Builder clearReportVersions() {
+        if (reportVersionsBuilder_ == null) {
+          reportVersions_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000040);
+          onChanged();
+        } else {
+          reportVersionsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
+       */
+      public Builder removeReportVersions(int index) {
+        if (reportVersionsBuilder_ == null) {
+          ensureReportVersionsIsMutable();
+          reportVersions_.remove(index);
+          onChanged();
+        } else {
+          reportVersionsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
+       */
+      public apollo.mechanism_config.MechanismConfigClass.ReportVersion.Builder getReportVersionsBuilder(
+          int index) {
+        return getReportVersionsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
+       */
+      public apollo.mechanism_config.MechanismConfigClass.ReportVersionOrBuilder getReportVersionsOrBuilder(
+          int index) {
+        if (reportVersionsBuilder_ == null) {
+          return reportVersions_.get(index);  } else {
+          return reportVersionsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
+       */
+      public java.util.List<? extends apollo.mechanism_config.MechanismConfigClass.ReportVersionOrBuilder> 
+           getReportVersionsOrBuilderList() {
+        if (reportVersionsBuilder_ != null) {
+          return reportVersionsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(reportVersions_);
+        }
+      }
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
+       */
+      public apollo.mechanism_config.MechanismConfigClass.ReportVersion.Builder addReportVersionsBuilder() {
+        return getReportVersionsFieldBuilder().addBuilder(
+            apollo.mechanism_config.MechanismConfigClass.ReportVersion.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
+       */
+      public apollo.mechanism_config.MechanismConfigClass.ReportVersion.Builder addReportVersionsBuilder(
+          int index) {
+        return getReportVersionsFieldBuilder().addBuilder(
+            index, apollo.mechanism_config.MechanismConfigClass.ReportVersion.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *关联报告 = 4;
+       * </pre>
+       *
+       * <code>repeated .apollo.mechanism_config.ReportVersion report_versions = 5;</code>
+       */
+      public java.util.List<apollo.mechanism_config.MechanismConfigClass.ReportVersion.Builder> 
+           getReportVersionsBuilderList() {
+        return getReportVersionsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.mechanism_config.MechanismConfigClass.ReportVersion, apollo.mechanism_config.MechanismConfigClass.ReportVersion.Builder, apollo.mechanism_config.MechanismConfigClass.ReportVersionOrBuilder> 
+          getReportVersionsFieldBuilder() {
+        if (reportVersionsBuilder_ == null) {
+          reportVersionsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.mechanism_config.MechanismConfigClass.ReportVersion, apollo.mechanism_config.MechanismConfigClass.ReportVersion.Builder, apollo.mechanism_config.MechanismConfigClass.ReportVersionOrBuilder>(
+                  reportVersions_,
+                  ((bitField0_ & 0x00000040) != 0),
+                  getParentForChildren(),
+                  isClean());
+          reportVersions_ = null;
+        }
+        return reportVersionsBuilder_;
       }
 
       private long id_ ;
@@ -10209,7 +11091,7 @@ public final class MechanismConfigClass {
       public Builder setId(long value) {
 
         id_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -10222,7 +11104,7 @@ public final class MechanismConfigClass {
        * @return This builder for chaining.
        */
       public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000080);
         id_ = 0L;
         onChanged();
         return this;
@@ -10283,7 +11165,7 @@ public final class MechanismConfigClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         operator_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -10297,7 +11179,7 @@ public final class MechanismConfigClass {
        */
       public Builder clearOperator() {
         operator_ = getDefaultInstance().getOperator();
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -10315,7 +11197,7 @@ public final class MechanismConfigClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         operator_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -10375,7 +11257,7 @@ public final class MechanismConfigClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         operationTime_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -10389,7 +11271,7 @@ public final class MechanismConfigClass {
        */
       public Builder clearOperationTime() {
         operationTime_ = getDefaultInstance().getOperationTime();
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -10407,7 +11289,7 @@ public final class MechanismConfigClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         operationTime_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -17702,27 +18584,27 @@ public final class MechanismConfigClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
      */
-    java.util.List<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested> 
+    java.util.List<apollo.mechanism_config.MechanismConfigClass.ConfigItems> 
         getItemsList();
     /**
-     * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
      */
-    apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested getItems(int index);
+    apollo.mechanism_config.MechanismConfigClass.ConfigItems getItems(int index);
     /**
-     * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
      */
     int getItemsCount();
     /**
-     * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
      */
-    java.util.List<? extends apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.NestedOrBuilder> 
+    java.util.List<? extends apollo.mechanism_config.MechanismConfigClass.ConfigItemsOrBuilder> 
         getItemsOrBuilderList();
     /**
-     * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
      */
-    apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.NestedOrBuilder getItemsOrBuilder(
+    apollo.mechanism_config.MechanismConfigClass.ConfigItemsOrBuilder getItemsOrBuilder(
         int index);
 
     /**
@@ -17782,1305 +18664,43 @@ public final class MechanismConfigClass {
               apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.class, apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Builder.class);
     }
 
-    public interface NestedOrBuilder extends
-        // @@protoc_insertion_point(interface_extends:apollo.mechanism_config.MechanismConfigListResponse.Nested)
-        com.google.protobuf.MessageOrBuilder {
-
-      /**
-       * <pre>
-       *字典类型  'check' 检查
-       * </pre>
-       *
-       * <code>string dict_type = 1;</code>
-       * @return The dictType.
-       */
-      java.lang.String getDictType();
-      /**
-       * <pre>
-       *字典类型  'check' 检查
-       * </pre>
-       *
-       * <code>string dict_type = 1;</code>
-       * @return The bytes for dictType.
-       */
-      com.google.protobuf.ByteString
-          getDictTypeBytes();
-
-      /**
-       * <pre>
-       *字典名称
-       * </pre>
-       *
-       * <code>string dict_name = 2;</code>
-       * @return The dictName.
-       */
-      java.lang.String getDictName();
-      /**
-       * <pre>
-       *字典名称
-       * </pre>
-       *
-       * <code>string dict_name = 2;</code>
-       * @return The bytes for dictName.
-       */
-      com.google.protobuf.ByteString
-          getDictNameBytes();
-
-      /**
-       * <pre>
-       *配置列表
-       * </pre>
-       *
-       * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-       */
-      java.util.List<apollo.mechanism_config.MechanismConfigClass.ConfigItems> 
-          getConfigItemsList();
-      /**
-       * <pre>
-       *配置列表
-       * </pre>
-       *
-       * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-       */
-      apollo.mechanism_config.MechanismConfigClass.ConfigItems getConfigItems(int index);
-      /**
-       * <pre>
-       *配置列表
-       * </pre>
-       *
-       * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-       */
-      int getConfigItemsCount();
-      /**
-       * <pre>
-       *配置列表
-       * </pre>
-       *
-       * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-       */
-      java.util.List<? extends apollo.mechanism_config.MechanismConfigClass.ConfigItemsOrBuilder> 
-          getConfigItemsOrBuilderList();
-      /**
-       * <pre>
-       *配置列表
-       * </pre>
-       *
-       * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-       */
-      apollo.mechanism_config.MechanismConfigClass.ConfigItemsOrBuilder getConfigItemsOrBuilder(
-          int index);
-    }
-    /**
-     * Protobuf type {@code apollo.mechanism_config.MechanismConfigListResponse.Nested}
-     */
-    public static final class Nested extends
-        com.google.protobuf.GeneratedMessageV3 implements
-        // @@protoc_insertion_point(message_implements:apollo.mechanism_config.MechanismConfigListResponse.Nested)
-        NestedOrBuilder {
-    private static final long serialVersionUID = 0L;
-      // Use Nested.newBuilder() to construct.
-      private Nested(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-        super(builder);
-      }
-      private Nested() {
-        dictType_ = "";
-        dictName_ = "";
-        configItems_ = java.util.Collections.emptyList();
-      }
-
-      @java.lang.Override
-      @SuppressWarnings({"unused"})
-      protected java.lang.Object newInstance(
-          UnusedPrivateParameter unused) {
-        return new Nested();
-      }
-
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismConfigListResponse_Nested_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismConfigListResponse_Nested_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.class, apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.Builder.class);
-      }
-
-      public static final int DICT_TYPE_FIELD_NUMBER = 1;
-      @SuppressWarnings("serial")
-      private volatile java.lang.Object dictType_ = "";
-      /**
-       * <pre>
-       *字典类型  'check' 检查
-       * </pre>
-       *
-       * <code>string dict_type = 1;</code>
-       * @return The dictType.
-       */
-      @java.lang.Override
-      public java.lang.String getDictType() {
-        java.lang.Object ref = dictType_;
-        if (ref instanceof java.lang.String) {
-          return (java.lang.String) ref;
-        } else {
-          com.google.protobuf.ByteString bs = 
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          dictType_ = s;
-          return s;
-        }
-      }
-      /**
-       * <pre>
-       *字典类型  'check' 检查
-       * </pre>
-       *
-       * <code>string dict_type = 1;</code>
-       * @return The bytes for dictType.
-       */
-      @java.lang.Override
-      public com.google.protobuf.ByteString
-          getDictTypeBytes() {
-        java.lang.Object ref = dictType_;
-        if (ref instanceof java.lang.String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          dictType_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-
-      public static final int DICT_NAME_FIELD_NUMBER = 2;
-      @SuppressWarnings("serial")
-      private volatile java.lang.Object dictName_ = "";
-      /**
-       * <pre>
-       *字典名称
-       * </pre>
-       *
-       * <code>string dict_name = 2;</code>
-       * @return The dictName.
-       */
-      @java.lang.Override
-      public java.lang.String getDictName() {
-        java.lang.Object ref = dictName_;
-        if (ref instanceof java.lang.String) {
-          return (java.lang.String) ref;
-        } else {
-          com.google.protobuf.ByteString bs = 
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          dictName_ = s;
-          return s;
-        }
-      }
-      /**
-       * <pre>
-       *字典名称
-       * </pre>
-       *
-       * <code>string dict_name = 2;</code>
-       * @return The bytes for dictName.
-       */
-      @java.lang.Override
-      public com.google.protobuf.ByteString
-          getDictNameBytes() {
-        java.lang.Object ref = dictName_;
-        if (ref instanceof java.lang.String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          dictName_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-
-      public static final int CONFIG_ITEMS_FIELD_NUMBER = 3;
-      @SuppressWarnings("serial")
-      private java.util.List<apollo.mechanism_config.MechanismConfigClass.ConfigItems> configItems_;
-      /**
-       * <pre>
-       *配置列表
-       * </pre>
-       *
-       * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-       */
-      @java.lang.Override
-      public java.util.List<apollo.mechanism_config.MechanismConfigClass.ConfigItems> getConfigItemsList() {
-        return configItems_;
-      }
-      /**
-       * <pre>
-       *配置列表
-       * </pre>
-       *
-       * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-       */
-      @java.lang.Override
-      public java.util.List<? extends apollo.mechanism_config.MechanismConfigClass.ConfigItemsOrBuilder> 
-          getConfigItemsOrBuilderList() {
-        return configItems_;
-      }
-      /**
-       * <pre>
-       *配置列表
-       * </pre>
-       *
-       * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-       */
-      @java.lang.Override
-      public int getConfigItemsCount() {
-        return configItems_.size();
-      }
-      /**
-       * <pre>
-       *配置列表
-       * </pre>
-       *
-       * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-       */
-      @java.lang.Override
-      public apollo.mechanism_config.MechanismConfigClass.ConfigItems getConfigItems(int index) {
-        return configItems_.get(index);
-      }
-      /**
-       * <pre>
-       *配置列表
-       * </pre>
-       *
-       * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-       */
-      @java.lang.Override
-      public apollo.mechanism_config.MechanismConfigClass.ConfigItemsOrBuilder getConfigItemsOrBuilder(
-          int index) {
-        return configItems_.get(index);
-      }
-
-      private byte memoizedIsInitialized = -1;
-      @java.lang.Override
-      public final boolean isInitialized() {
-        byte isInitialized = memoizedIsInitialized;
-        if (isInitialized == 1) return true;
-        if (isInitialized == 0) return false;
-
-        memoizedIsInitialized = 1;
-        return true;
-      }
-
-      @java.lang.Override
-      public void writeTo(com.google.protobuf.CodedOutputStream output)
-                          throws java.io.IOException {
-        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dictType_)) {
-          com.google.protobuf.GeneratedMessageV3.writeString(output, 1, dictType_);
-        }
-        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dictName_)) {
-          com.google.protobuf.GeneratedMessageV3.writeString(output, 2, dictName_);
-        }
-        for (int i = 0; i < configItems_.size(); i++) {
-          output.writeMessage(3, configItems_.get(i));
-        }
-        getUnknownFields().writeTo(output);
-      }
-
-      @java.lang.Override
-      public int getSerializedSize() {
-        int size = memoizedSize;
-        if (size != -1) return size;
-
-        size = 0;
-        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dictType_)) {
-          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, dictType_);
-        }
-        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dictName_)) {
-          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, dictName_);
-        }
-        for (int i = 0; i < configItems_.size(); i++) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(3, configItems_.get(i));
-        }
-        size += getUnknownFields().getSerializedSize();
-        memoizedSize = size;
-        return size;
-      }
-
-      @java.lang.Override
-      public boolean equals(final java.lang.Object obj) {
-        if (obj == this) {
-         return true;
-        }
-        if (!(obj instanceof apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested)) {
-          return super.equals(obj);
-        }
-        apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested other = (apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested) obj;
-
-        if (!getDictType()
-            .equals(other.getDictType())) return false;
-        if (!getDictName()
-            .equals(other.getDictName())) return false;
-        if (!getConfigItemsList()
-            .equals(other.getConfigItemsList())) return false;
-        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-        return true;
-      }
-
-      @java.lang.Override
-      public int hashCode() {
-        if (memoizedHashCode != 0) {
-          return memoizedHashCode;
-        }
-        int hash = 41;
-        hash = (19 * hash) + getDescriptor().hashCode();
-        hash = (37 * hash) + DICT_TYPE_FIELD_NUMBER;
-        hash = (53 * hash) + getDictType().hashCode();
-        hash = (37 * hash) + DICT_NAME_FIELD_NUMBER;
-        hash = (53 * hash) + getDictName().hashCode();
-        if (getConfigItemsCount() > 0) {
-          hash = (37 * hash) + CONFIG_ITEMS_FIELD_NUMBER;
-          hash = (53 * hash) + getConfigItemsList().hashCode();
-        }
-        hash = (29 * hash) + getUnknownFields().hashCode();
-        memoizedHashCode = hash;
-        return hash;
-      }
-
-      public static apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested parseFrom(
-          java.nio.ByteBuffer data)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        return PARSER.parseFrom(data);
-      }
-      public static apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested parseFrom(
-          java.nio.ByteBuffer data,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        return PARSER.parseFrom(data, extensionRegistry);
-      }
-      public static apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested parseFrom(
-          com.google.protobuf.ByteString data)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        return PARSER.parseFrom(data);
-      }
-      public static apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested parseFrom(
-          com.google.protobuf.ByteString data,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        return PARSER.parseFrom(data, extensionRegistry);
-      }
-      public static apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested parseFrom(byte[] data)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        return PARSER.parseFrom(data);
-      }
-      public static apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested parseFrom(
-          byte[] data,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        return PARSER.parseFrom(data, extensionRegistry);
-      }
-      public static apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested parseFrom(java.io.InputStream input)
-          throws java.io.IOException {
-        return com.google.protobuf.GeneratedMessageV3
-            .parseWithIOException(PARSER, input);
-      }
-      public static apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested parseFrom(
-          java.io.InputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        return com.google.protobuf.GeneratedMessageV3
-            .parseWithIOException(PARSER, input, extensionRegistry);
-      }
-
-      public static apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested parseDelimitedFrom(java.io.InputStream input)
-          throws java.io.IOException {
-        return com.google.protobuf.GeneratedMessageV3
-            .parseDelimitedWithIOException(PARSER, input);
-      }
-
-      public static apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested parseDelimitedFrom(
-          java.io.InputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        return com.google.protobuf.GeneratedMessageV3
-            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-      }
-      public static apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested parseFrom(
-          com.google.protobuf.CodedInputStream input)
-          throws java.io.IOException {
-        return com.google.protobuf.GeneratedMessageV3
-            .parseWithIOException(PARSER, input);
-      }
-      public static apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested parseFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        return com.google.protobuf.GeneratedMessageV3
-            .parseWithIOException(PARSER, input, extensionRegistry);
-      }
-
-      @java.lang.Override
-      public Builder newBuilderForType() { return newBuilder(); }
-      public static Builder newBuilder() {
-        return DEFAULT_INSTANCE.toBuilder();
-      }
-      public static Builder newBuilder(apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested prototype) {
-        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-      }
-      @java.lang.Override
-      public Builder toBuilder() {
-        return this == DEFAULT_INSTANCE
-            ? new Builder() : new Builder().mergeFrom(this);
-      }
-
-      @java.lang.Override
-      protected Builder newBuilderForType(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        Builder builder = new Builder(parent);
-        return builder;
-      }
-      /**
-       * Protobuf type {@code apollo.mechanism_config.MechanismConfigListResponse.Nested}
-       */
-      public static final class Builder extends
-          com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-          // @@protoc_insertion_point(builder_implements:apollo.mechanism_config.MechanismConfigListResponse.Nested)
-          apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.NestedOrBuilder {
-        public static final com.google.protobuf.Descriptors.Descriptor
-            getDescriptor() {
-          return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismConfigListResponse_Nested_descriptor;
-        }
-
-        @java.lang.Override
-        protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-            internalGetFieldAccessorTable() {
-          return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismConfigListResponse_Nested_fieldAccessorTable
-              .ensureFieldAccessorsInitialized(
-                  apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.class, apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.Builder.class);
-        }
-
-        // Construct using apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.newBuilder()
-        private Builder() {
-
-        }
-
-        private Builder(
-            com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-          super(parent);
-
-        }
-        @java.lang.Override
-        public Builder clear() {
-          super.clear();
-          bitField0_ = 0;
-          dictType_ = "";
-          dictName_ = "";
-          if (configItemsBuilder_ == null) {
-            configItems_ = java.util.Collections.emptyList();
-          } else {
-            configItems_ = null;
-            configItemsBuilder_.clear();
-          }
-          bitField0_ = (bitField0_ & ~0x00000004);
-          return this;
-        }
-
-        @java.lang.Override
-        public com.google.protobuf.Descriptors.Descriptor
-            getDescriptorForType() {
-          return apollo.mechanism_config.MechanismConfigClass.internal_static_apollo_mechanism_config_MechanismConfigListResponse_Nested_descriptor;
-        }
-
-        @java.lang.Override
-        public apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested getDefaultInstanceForType() {
-          return apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.getDefaultInstance();
-        }
-
-        @java.lang.Override
-        public apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested build() {
-          apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested result = buildPartial();
-          if (!result.isInitialized()) {
-            throw newUninitializedMessageException(result);
-          }
-          return result;
-        }
-
-        @java.lang.Override
-        public apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested buildPartial() {
-          apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested result = new apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested(this);
-          buildPartialRepeatedFields(result);
-          if (bitField0_ != 0) { buildPartial0(result); }
-          onBuilt();
-          return result;
-        }
-
-        private void buildPartialRepeatedFields(apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested result) {
-          if (configItemsBuilder_ == null) {
-            if (((bitField0_ & 0x00000004) != 0)) {
-              configItems_ = java.util.Collections.unmodifiableList(configItems_);
-              bitField0_ = (bitField0_ & ~0x00000004);
-            }
-            result.configItems_ = configItems_;
-          } else {
-            result.configItems_ = configItemsBuilder_.build();
-          }
-        }
-
-        private void buildPartial0(apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested result) {
-          int from_bitField0_ = bitField0_;
-          if (((from_bitField0_ & 0x00000001) != 0)) {
-            result.dictType_ = dictType_;
-          }
-          if (((from_bitField0_ & 0x00000002) != 0)) {
-            result.dictName_ = dictName_;
-          }
-        }
-
-        @java.lang.Override
-        public Builder clone() {
-          return super.clone();
-        }
-        @java.lang.Override
-        public Builder setField(
-            com.google.protobuf.Descriptors.FieldDescriptor field,
-            java.lang.Object value) {
-          return super.setField(field, value);
-        }
-        @java.lang.Override
-        public Builder clearField(
-            com.google.protobuf.Descriptors.FieldDescriptor field) {
-          return super.clearField(field);
-        }
-        @java.lang.Override
-        public Builder clearOneof(
-            com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-          return super.clearOneof(oneof);
-        }
-        @java.lang.Override
-        public Builder setRepeatedField(
-            com.google.protobuf.Descriptors.FieldDescriptor field,
-            int index, java.lang.Object value) {
-          return super.setRepeatedField(field, index, value);
-        }
-        @java.lang.Override
-        public Builder addRepeatedField(
-            com.google.protobuf.Descriptors.FieldDescriptor field,
-            java.lang.Object value) {
-          return super.addRepeatedField(field, value);
-        }
-        @java.lang.Override
-        public Builder mergeFrom(com.google.protobuf.Message other) {
-          if (other instanceof apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested) {
-            return mergeFrom((apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested)other);
-          } else {
-            super.mergeFrom(other);
-            return this;
-          }
-        }
-
-        public Builder mergeFrom(apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested other) {
-          if (other == apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.getDefaultInstance()) return this;
-          if (!other.getDictType().isEmpty()) {
-            dictType_ = other.dictType_;
-            bitField0_ |= 0x00000001;
-            onChanged();
-          }
-          if (!other.getDictName().isEmpty()) {
-            dictName_ = other.dictName_;
-            bitField0_ |= 0x00000002;
-            onChanged();
-          }
-          if (configItemsBuilder_ == null) {
-            if (!other.configItems_.isEmpty()) {
-              if (configItems_.isEmpty()) {
-                configItems_ = other.configItems_;
-                bitField0_ = (bitField0_ & ~0x00000004);
-              } else {
-                ensureConfigItemsIsMutable();
-                configItems_.addAll(other.configItems_);
-              }
-              onChanged();
-            }
-          } else {
-            if (!other.configItems_.isEmpty()) {
-              if (configItemsBuilder_.isEmpty()) {
-                configItemsBuilder_.dispose();
-                configItemsBuilder_ = null;
-                configItems_ = other.configItems_;
-                bitField0_ = (bitField0_ & ~0x00000004);
-                configItemsBuilder_ = 
-                  com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
-                     getConfigItemsFieldBuilder() : null;
-              } else {
-                configItemsBuilder_.addAllMessages(other.configItems_);
-              }
-            }
-          }
-          this.mergeUnknownFields(other.getUnknownFields());
-          onChanged();
-          return this;
-        }
-
-        @java.lang.Override
-        public final boolean isInitialized() {
-          return true;
-        }
-
-        @java.lang.Override
-        public Builder mergeFrom(
-            com.google.protobuf.CodedInputStream input,
-            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-            throws java.io.IOException {
-          if (extensionRegistry == null) {
-            throw new java.lang.NullPointerException();
-          }
-          try {
-            boolean done = false;
-            while (!done) {
-              int tag = input.readTag();
-              switch (tag) {
-                case 0:
-                  done = true;
-                  break;
-                case 10: {
-                  dictType_ = input.readStringRequireUtf8();
-                  bitField0_ |= 0x00000001;
-                  break;
-                } // case 10
-                case 18: {
-                  dictName_ = input.readStringRequireUtf8();
-                  bitField0_ |= 0x00000002;
-                  break;
-                } // case 18
-                case 26: {
-                  apollo.mechanism_config.MechanismConfigClass.ConfigItems m =
-                      input.readMessage(
-                          apollo.mechanism_config.MechanismConfigClass.ConfigItems.parser(),
-                          extensionRegistry);
-                  if (configItemsBuilder_ == null) {
-                    ensureConfigItemsIsMutable();
-                    configItems_.add(m);
-                  } else {
-                    configItemsBuilder_.addMessage(m);
-                  }
-                  break;
-                } // case 26
-                default: {
-                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                    done = true; // was an endgroup tag
-                  }
-                  break;
-                } // default:
-              } // switch (tag)
-            } // while (!done)
-          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-            throw e.unwrapIOException();
-          } finally {
-            onChanged();
-          } // finally
-          return this;
-        }
-        private int bitField0_;
-
-        private java.lang.Object dictType_ = "";
-        /**
-         * <pre>
-         *字典类型  'check' 检查
-         * </pre>
-         *
-         * <code>string dict_type = 1;</code>
-         * @return The dictType.
-         */
-        public java.lang.String getDictType() {
-          java.lang.Object ref = dictType_;
-          if (!(ref instanceof java.lang.String)) {
-            com.google.protobuf.ByteString bs =
-                (com.google.protobuf.ByteString) ref;
-            java.lang.String s = bs.toStringUtf8();
-            dictType_ = s;
-            return s;
-          } else {
-            return (java.lang.String) ref;
-          }
-        }
-        /**
-         * <pre>
-         *字典类型  'check' 检查
-         * </pre>
-         *
-         * <code>string dict_type = 1;</code>
-         * @return The bytes for dictType.
-         */
-        public com.google.protobuf.ByteString
-            getDictTypeBytes() {
-          java.lang.Object ref = dictType_;
-          if (ref instanceof String) {
-            com.google.protobuf.ByteString b = 
-                com.google.protobuf.ByteString.copyFromUtf8(
-                    (java.lang.String) ref);
-            dictType_ = b;
-            return b;
-          } else {
-            return (com.google.protobuf.ByteString) ref;
-          }
-        }
-        /**
-         * <pre>
-         *字典类型  'check' 检查
-         * </pre>
-         *
-         * <code>string dict_type = 1;</code>
-         * @param value The dictType to set.
-         * @return This builder for chaining.
-         */
-        public Builder setDictType(
-            java.lang.String value) {
-          if (value == null) { throw new NullPointerException(); }
-          dictType_ = value;
-          bitField0_ |= 0x00000001;
-          onChanged();
-          return this;
-        }
-        /**
-         * <pre>
-         *字典类型  'check' 检查
-         * </pre>
-         *
-         * <code>string dict_type = 1;</code>
-         * @return This builder for chaining.
-         */
-        public Builder clearDictType() {
-          dictType_ = getDefaultInstance().getDictType();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-          return this;
-        }
-        /**
-         * <pre>
-         *字典类型  'check' 检查
-         * </pre>
-         *
-         * <code>string dict_type = 1;</code>
-         * @param value The bytes for dictType to set.
-         * @return This builder for chaining.
-         */
-        public Builder setDictTypeBytes(
-            com.google.protobuf.ByteString value) {
-          if (value == null) { throw new NullPointerException(); }
-          checkByteStringIsUtf8(value);
-          dictType_ = value;
-          bitField0_ |= 0x00000001;
-          onChanged();
-          return this;
-        }
-
-        private java.lang.Object dictName_ = "";
-        /**
-         * <pre>
-         *字典名称
-         * </pre>
-         *
-         * <code>string dict_name = 2;</code>
-         * @return The dictName.
-         */
-        public java.lang.String getDictName() {
-          java.lang.Object ref = dictName_;
-          if (!(ref instanceof java.lang.String)) {
-            com.google.protobuf.ByteString bs =
-                (com.google.protobuf.ByteString) ref;
-            java.lang.String s = bs.toStringUtf8();
-            dictName_ = s;
-            return s;
-          } else {
-            return (java.lang.String) ref;
-          }
-        }
-        /**
-         * <pre>
-         *字典名称
-         * </pre>
-         *
-         * <code>string dict_name = 2;</code>
-         * @return The bytes for dictName.
-         */
-        public com.google.protobuf.ByteString
-            getDictNameBytes() {
-          java.lang.Object ref = dictName_;
-          if (ref instanceof String) {
-            com.google.protobuf.ByteString b = 
-                com.google.protobuf.ByteString.copyFromUtf8(
-                    (java.lang.String) ref);
-            dictName_ = b;
-            return b;
-          } else {
-            return (com.google.protobuf.ByteString) ref;
-          }
-        }
-        /**
-         * <pre>
-         *字典名称
-         * </pre>
-         *
-         * <code>string dict_name = 2;</code>
-         * @param value The dictName to set.
-         * @return This builder for chaining.
-         */
-        public Builder setDictName(
-            java.lang.String value) {
-          if (value == null) { throw new NullPointerException(); }
-          dictName_ = value;
-          bitField0_ |= 0x00000002;
-          onChanged();
-          return this;
-        }
-        /**
-         * <pre>
-         *字典名称
-         * </pre>
-         *
-         * <code>string dict_name = 2;</code>
-         * @return This builder for chaining.
-         */
-        public Builder clearDictName() {
-          dictName_ = getDefaultInstance().getDictName();
-          bitField0_ = (bitField0_ & ~0x00000002);
-          onChanged();
-          return this;
-        }
-        /**
-         * <pre>
-         *字典名称
-         * </pre>
-         *
-         * <code>string dict_name = 2;</code>
-         * @param value The bytes for dictName to set.
-         * @return This builder for chaining.
-         */
-        public Builder setDictNameBytes(
-            com.google.protobuf.ByteString value) {
-          if (value == null) { throw new NullPointerException(); }
-          checkByteStringIsUtf8(value);
-          dictName_ = value;
-          bitField0_ |= 0x00000002;
-          onChanged();
-          return this;
-        }
-
-        private java.util.List<apollo.mechanism_config.MechanismConfigClass.ConfigItems> configItems_ =
-          java.util.Collections.emptyList();
-        private void ensureConfigItemsIsMutable() {
-          if (!((bitField0_ & 0x00000004) != 0)) {
-            configItems_ = new java.util.ArrayList<apollo.mechanism_config.MechanismConfigClass.ConfigItems>(configItems_);
-            bitField0_ |= 0x00000004;
-           }
-        }
-
-        private com.google.protobuf.RepeatedFieldBuilderV3<
-            apollo.mechanism_config.MechanismConfigClass.ConfigItems, apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder, apollo.mechanism_config.MechanismConfigClass.ConfigItemsOrBuilder> configItemsBuilder_;
-
-        /**
-         * <pre>
-         *配置列表
-         * </pre>
-         *
-         * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-         */
-        public java.util.List<apollo.mechanism_config.MechanismConfigClass.ConfigItems> getConfigItemsList() {
-          if (configItemsBuilder_ == null) {
-            return java.util.Collections.unmodifiableList(configItems_);
-          } else {
-            return configItemsBuilder_.getMessageList();
-          }
-        }
-        /**
-         * <pre>
-         *配置列表
-         * </pre>
-         *
-         * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-         */
-        public int getConfigItemsCount() {
-          if (configItemsBuilder_ == null) {
-            return configItems_.size();
-          } else {
-            return configItemsBuilder_.getCount();
-          }
-        }
-        /**
-         * <pre>
-         *配置列表
-         * </pre>
-         *
-         * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-         */
-        public apollo.mechanism_config.MechanismConfigClass.ConfigItems getConfigItems(int index) {
-          if (configItemsBuilder_ == null) {
-            return configItems_.get(index);
-          } else {
-            return configItemsBuilder_.getMessage(index);
-          }
-        }
-        /**
-         * <pre>
-         *配置列表
-         * </pre>
-         *
-         * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-         */
-        public Builder setConfigItems(
-            int index, apollo.mechanism_config.MechanismConfigClass.ConfigItems value) {
-          if (configItemsBuilder_ == null) {
-            if (value == null) {
-              throw new NullPointerException();
-            }
-            ensureConfigItemsIsMutable();
-            configItems_.set(index, value);
-            onChanged();
-          } else {
-            configItemsBuilder_.setMessage(index, value);
-          }
-          return this;
-        }
-        /**
-         * <pre>
-         *配置列表
-         * </pre>
-         *
-         * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-         */
-        public Builder setConfigItems(
-            int index, apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder builderForValue) {
-          if (configItemsBuilder_ == null) {
-            ensureConfigItemsIsMutable();
-            configItems_.set(index, builderForValue.build());
-            onChanged();
-          } else {
-            configItemsBuilder_.setMessage(index, builderForValue.build());
-          }
-          return this;
-        }
-        /**
-         * <pre>
-         *配置列表
-         * </pre>
-         *
-         * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-         */
-        public Builder addConfigItems(apollo.mechanism_config.MechanismConfigClass.ConfigItems value) {
-          if (configItemsBuilder_ == null) {
-            if (value == null) {
-              throw new NullPointerException();
-            }
-            ensureConfigItemsIsMutable();
-            configItems_.add(value);
-            onChanged();
-          } else {
-            configItemsBuilder_.addMessage(value);
-          }
-          return this;
-        }
-        /**
-         * <pre>
-         *配置列表
-         * </pre>
-         *
-         * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-         */
-        public Builder addConfigItems(
-            int index, apollo.mechanism_config.MechanismConfigClass.ConfigItems value) {
-          if (configItemsBuilder_ == null) {
-            if (value == null) {
-              throw new NullPointerException();
-            }
-            ensureConfigItemsIsMutable();
-            configItems_.add(index, value);
-            onChanged();
-          } else {
-            configItemsBuilder_.addMessage(index, value);
-          }
-          return this;
-        }
-        /**
-         * <pre>
-         *配置列表
-         * </pre>
-         *
-         * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-         */
-        public Builder addConfigItems(
-            apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder builderForValue) {
-          if (configItemsBuilder_ == null) {
-            ensureConfigItemsIsMutable();
-            configItems_.add(builderForValue.build());
-            onChanged();
-          } else {
-            configItemsBuilder_.addMessage(builderForValue.build());
-          }
-          return this;
-        }
-        /**
-         * <pre>
-         *配置列表
-         * </pre>
-         *
-         * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-         */
-        public Builder addConfigItems(
-            int index, apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder builderForValue) {
-          if (configItemsBuilder_ == null) {
-            ensureConfigItemsIsMutable();
-            configItems_.add(index, builderForValue.build());
-            onChanged();
-          } else {
-            configItemsBuilder_.addMessage(index, builderForValue.build());
-          }
-          return this;
-        }
-        /**
-         * <pre>
-         *配置列表
-         * </pre>
-         *
-         * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-         */
-        public Builder addAllConfigItems(
-            java.lang.Iterable<? extends apollo.mechanism_config.MechanismConfigClass.ConfigItems> values) {
-          if (configItemsBuilder_ == null) {
-            ensureConfigItemsIsMutable();
-            com.google.protobuf.AbstractMessageLite.Builder.addAll(
-                values, configItems_);
-            onChanged();
-          } else {
-            configItemsBuilder_.addAllMessages(values);
-          }
-          return this;
-        }
-        /**
-         * <pre>
-         *配置列表
-         * </pre>
-         *
-         * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-         */
-        public Builder clearConfigItems() {
-          if (configItemsBuilder_ == null) {
-            configItems_ = java.util.Collections.emptyList();
-            bitField0_ = (bitField0_ & ~0x00000004);
-            onChanged();
-          } else {
-            configItemsBuilder_.clear();
-          }
-          return this;
-        }
-        /**
-         * <pre>
-         *配置列表
-         * </pre>
-         *
-         * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-         */
-        public Builder removeConfigItems(int index) {
-          if (configItemsBuilder_ == null) {
-            ensureConfigItemsIsMutable();
-            configItems_.remove(index);
-            onChanged();
-          } else {
-            configItemsBuilder_.remove(index);
-          }
-          return this;
-        }
-        /**
-         * <pre>
-         *配置列表
-         * </pre>
-         *
-         * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-         */
-        public apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder getConfigItemsBuilder(
-            int index) {
-          return getConfigItemsFieldBuilder().getBuilder(index);
-        }
-        /**
-         * <pre>
-         *配置列表
-         * </pre>
-         *
-         * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-         */
-        public apollo.mechanism_config.MechanismConfigClass.ConfigItemsOrBuilder getConfigItemsOrBuilder(
-            int index) {
-          if (configItemsBuilder_ == null) {
-            return configItems_.get(index);  } else {
-            return configItemsBuilder_.getMessageOrBuilder(index);
-          }
-        }
-        /**
-         * <pre>
-         *配置列表
-         * </pre>
-         *
-         * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-         */
-        public java.util.List<? extends apollo.mechanism_config.MechanismConfigClass.ConfigItemsOrBuilder> 
-             getConfigItemsOrBuilderList() {
-          if (configItemsBuilder_ != null) {
-            return configItemsBuilder_.getMessageOrBuilderList();
-          } else {
-            return java.util.Collections.unmodifiableList(configItems_);
-          }
-        }
-        /**
-         * <pre>
-         *配置列表
-         * </pre>
-         *
-         * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-         */
-        public apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder addConfigItemsBuilder() {
-          return getConfigItemsFieldBuilder().addBuilder(
-              apollo.mechanism_config.MechanismConfigClass.ConfigItems.getDefaultInstance());
-        }
-        /**
-         * <pre>
-         *配置列表
-         * </pre>
-         *
-         * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-         */
-        public apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder addConfigItemsBuilder(
-            int index) {
-          return getConfigItemsFieldBuilder().addBuilder(
-              index, apollo.mechanism_config.MechanismConfigClass.ConfigItems.getDefaultInstance());
-        }
-        /**
-         * <pre>
-         *配置列表
-         * </pre>
-         *
-         * <code>repeated .apollo.mechanism_config.ConfigItems config_items = 3;</code>
-         */
-        public java.util.List<apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder> 
-             getConfigItemsBuilderList() {
-          return getConfigItemsFieldBuilder().getBuilderList();
-        }
-        private com.google.protobuf.RepeatedFieldBuilderV3<
-            apollo.mechanism_config.MechanismConfigClass.ConfigItems, apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder, apollo.mechanism_config.MechanismConfigClass.ConfigItemsOrBuilder> 
-            getConfigItemsFieldBuilder() {
-          if (configItemsBuilder_ == null) {
-            configItemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-                apollo.mechanism_config.MechanismConfigClass.ConfigItems, apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder, apollo.mechanism_config.MechanismConfigClass.ConfigItemsOrBuilder>(
-                    configItems_,
-                    ((bitField0_ & 0x00000004) != 0),
-                    getParentForChildren(),
-                    isClean());
-            configItems_ = null;
-          }
-          return configItemsBuilder_;
-        }
-        @java.lang.Override
-        public final Builder setUnknownFields(
-            final com.google.protobuf.UnknownFieldSet unknownFields) {
-          return super.setUnknownFields(unknownFields);
-        }
-
-        @java.lang.Override
-        public final Builder mergeUnknownFields(
-            final com.google.protobuf.UnknownFieldSet unknownFields) {
-          return super.mergeUnknownFields(unknownFields);
-        }
-
-
-        // @@protoc_insertion_point(builder_scope:apollo.mechanism_config.MechanismConfigListResponse.Nested)
-      }
-
-      // @@protoc_insertion_point(class_scope:apollo.mechanism_config.MechanismConfigListResponse.Nested)
-      private static final apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested DEFAULT_INSTANCE;
-      static {
-        DEFAULT_INSTANCE = new apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested();
-      }
-
-      public static apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested getDefaultInstance() {
-        return DEFAULT_INSTANCE;
-      }
-
-      private static final com.google.protobuf.Parser<Nested>
-          PARSER = new com.google.protobuf.AbstractParser<Nested>() {
-        @java.lang.Override
-        public Nested parsePartialFrom(
-            com.google.protobuf.CodedInputStream input,
-            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-            throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-            throw e.setUnfinishedMessage(builder.buildPartial());
-          } catch (com.google.protobuf.UninitializedMessageException e) {
-            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-          } catch (java.io.IOException e) {
-            throw new com.google.protobuf.InvalidProtocolBufferException(e)
-                .setUnfinishedMessage(builder.buildPartial());
-          }
-          return builder.buildPartial();
-        }
-      };
-
-      public static com.google.protobuf.Parser<Nested> parser() {
-        return PARSER;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Parser<Nested> getParserForType() {
-        return PARSER;
-      }
-
-      @java.lang.Override
-      public apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested getDefaultInstanceForType() {
-        return DEFAULT_INSTANCE;
-      }
-
-    }
-
     public static final int ITEMS_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested> items_;
+    private java.util.List<apollo.mechanism_config.MechanismConfigClass.ConfigItems> items_;
     /**
-     * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested> getItemsList() {
+    public java.util.List<apollo.mechanism_config.MechanismConfigClass.ConfigItems> getItemsList() {
       return items_;
     }
     /**
-     * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.NestedOrBuilder> 
+    public java.util.List<? extends apollo.mechanism_config.MechanismConfigClass.ConfigItemsOrBuilder> 
         getItemsOrBuilderList() {
       return items_;
     }
     /**
-     * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
      */
     @java.lang.Override
     public int getItemsCount() {
       return items_.size();
     }
     /**
-     * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
      */
     @java.lang.Override
-    public apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested getItems(int index) {
+    public apollo.mechanism_config.MechanismConfigClass.ConfigItems getItems(int index) {
       return items_.get(index);
     }
     /**
-     * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+     * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
      */
     @java.lang.Override
-    public apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.NestedOrBuilder getItemsOrBuilder(
+    public apollo.mechanism_config.MechanismConfigClass.ConfigItemsOrBuilder getItemsOrBuilder(
         int index) {
       return items_.get(index);
     }
@@ -19496,9 +19116,9 @@ public final class MechanismConfigClass {
                 done = true;
                 break;
               case 10: {
-                apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested m =
+                apollo.mechanism_config.MechanismConfigClass.ConfigItems m =
                     input.readMessage(
-                        apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.parser(),
+                        apollo.mechanism_config.MechanismConfigClass.ConfigItems.parser(),
                         extensionRegistry);
                 if (itemsBuilder_ == null) {
                   ensureItemsIsMutable();
@@ -19530,22 +19150,22 @@ public final class MechanismConfigClass {
       }
       private int bitField0_;
 
-      private java.util.List<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested> items_ =
+      private java.util.List<apollo.mechanism_config.MechanismConfigClass.ConfigItems> items_ =
         java.util.Collections.emptyList();
       private void ensureItemsIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          items_ = new java.util.ArrayList<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested>(items_);
+          items_ = new java.util.ArrayList<apollo.mechanism_config.MechanismConfigClass.ConfigItems>(items_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested, apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.Builder, apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.NestedOrBuilder> itemsBuilder_;
+          apollo.mechanism_config.MechanismConfigClass.ConfigItems, apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder, apollo.mechanism_config.MechanismConfigClass.ConfigItemsOrBuilder> itemsBuilder_;
 
       /**
-       * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
        */
-      public java.util.List<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested> getItemsList() {
+      public java.util.List<apollo.mechanism_config.MechanismConfigClass.ConfigItems> getItemsList() {
         if (itemsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(items_);
         } else {
@@ -19553,7 +19173,7 @@ public final class MechanismConfigClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
        */
       public int getItemsCount() {
         if (itemsBuilder_ == null) {
@@ -19563,9 +19183,9 @@ public final class MechanismConfigClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
        */
-      public apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested getItems(int index) {
+      public apollo.mechanism_config.MechanismConfigClass.ConfigItems getItems(int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);
         } else {
@@ -19573,10 +19193,10 @@ public final class MechanismConfigClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
        */
       public Builder setItems(
-          int index, apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested value) {
+          int index, apollo.mechanism_config.MechanismConfigClass.ConfigItems value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -19590,10 +19210,10 @@ public final class MechanismConfigClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
        */
       public Builder setItems(
-          int index, apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.Builder builderForValue) {
+          int index, apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.set(index, builderForValue.build());
@@ -19604,9 +19224,9 @@ public final class MechanismConfigClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
        */
-      public Builder addItems(apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested value) {
+      public Builder addItems(apollo.mechanism_config.MechanismConfigClass.ConfigItems value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -19620,10 +19240,10 @@ public final class MechanismConfigClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
        */
       public Builder addItems(
-          int index, apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested value) {
+          int index, apollo.mechanism_config.MechanismConfigClass.ConfigItems value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -19637,10 +19257,10 @@ public final class MechanismConfigClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
        */
       public Builder addItems(
-          apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.Builder builderForValue) {
+          apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(builderForValue.build());
@@ -19651,10 +19271,10 @@ public final class MechanismConfigClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
        */
       public Builder addItems(
-          int index, apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.Builder builderForValue) {
+          int index, apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(index, builderForValue.build());
@@ -19665,10 +19285,10 @@ public final class MechanismConfigClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
        */
       public Builder addAllItems(
-          java.lang.Iterable<? extends apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested> values) {
+          java.lang.Iterable<? extends apollo.mechanism_config.MechanismConfigClass.ConfigItems> values) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -19680,7 +19300,7 @@ public final class MechanismConfigClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
        */
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
@@ -19693,7 +19313,7 @@ public final class MechanismConfigClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
        */
       public Builder removeItems(int index) {
         if (itemsBuilder_ == null) {
@@ -19706,16 +19326,16 @@ public final class MechanismConfigClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
        */
-      public apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.Builder getItemsBuilder(
+      public apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder getItemsBuilder(
           int index) {
         return getItemsFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
        */
-      public apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.NestedOrBuilder getItemsOrBuilder(
+      public apollo.mechanism_config.MechanismConfigClass.ConfigItemsOrBuilder getItemsOrBuilder(
           int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);  } else {
@@ -19723,9 +19343,9 @@ public final class MechanismConfigClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
        */
-      public java.util.List<? extends apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.NestedOrBuilder> 
+      public java.util.List<? extends apollo.mechanism_config.MechanismConfigClass.ConfigItemsOrBuilder> 
            getItemsOrBuilderList() {
         if (itemsBuilder_ != null) {
           return itemsBuilder_.getMessageOrBuilderList();
@@ -19734,33 +19354,33 @@ public final class MechanismConfigClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
        */
-      public apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.Builder addItemsBuilder() {
+      public apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder addItemsBuilder() {
         return getItemsFieldBuilder().addBuilder(
-            apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.getDefaultInstance());
+            apollo.mechanism_config.MechanismConfigClass.ConfigItems.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
        */
-      public apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.Builder addItemsBuilder(
+      public apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder addItemsBuilder(
           int index) {
         return getItemsFieldBuilder().addBuilder(
-            index, apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.getDefaultInstance());
+            index, apollo.mechanism_config.MechanismConfigClass.ConfigItems.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.mechanism_config.MechanismConfigListResponse.Nested items = 1;</code>
+       * <code>repeated .apollo.mechanism_config.ConfigItems items = 1;</code>
        */
-      public java.util.List<apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.Builder> 
+      public java.util.List<apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder> 
            getItemsBuilderList() {
         return getItemsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested, apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.Builder, apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.NestedOrBuilder> 
+          apollo.mechanism_config.MechanismConfigClass.ConfigItems, apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder, apollo.mechanism_config.MechanismConfigClass.ConfigItemsOrBuilder> 
           getItemsFieldBuilder() {
         if (itemsBuilder_ == null) {
           itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested, apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.Nested.Builder, apollo.mechanism_config.MechanismConfigClass.MechanismConfigListResponse.NestedOrBuilder>(
+              apollo.mechanism_config.MechanismConfigClass.ConfigItems, apollo.mechanism_config.MechanismConfigClass.ConfigItems.Builder, apollo.mechanism_config.MechanismConfigClass.ConfigItemsOrBuilder>(
                   items_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -21666,6 +21286,11 @@ public final class MechanismConfigClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_mechanism_config_SystemConfig_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_mechanism_config_ReportVersion_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_mechanism_config_ReportVersion_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_mechanism_config_MechanismAuthorize_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -21746,11 +21371,6 @@ public final class MechanismConfigClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_mechanism_config_MechanismConfigListResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_mechanism_config_MechanismConfigListResponse_Nested_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_mechanism_config_MechanismConfigListResponse_Nested_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_mechanism_config_RelevanceReportRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -21773,98 +21393,97 @@ public final class MechanismConfigClass {
       "ig.proto\022\027apollo.mechanism_config\032\033googl" +
       "e/protobuf/empty.proto\032\034google/protobuf/" +
       "struct.proto\032\034google/api/annotations.pro" +
-      "to\"\347\001\n\014SystemConfig\022\n\n\002id\030\001 \001(\003\022\026\n\016mecha" +
+      "to\"\354\001\n\014SystemConfig\022\n\n\002id\030\001 \001(\003\022\026\n\016mecha" +
       "nism_code\030\002 \001(\t\022\023\n\013config_code\030\003 \001(\t\022\023\n\013" +
       "config_name\030\004 \001(\t\022\023\n\013config_type\030\005 \001(\t\022\021" +
       "\n\tdict_type\030\006 \001(\t\022\024\n\014config_value\030\007 \001(\t\022" +
-      "\r\n\005scope\030\010 \001(\003\022\022\n\nreport_ids\030\t \001(\t\022\020\n\010op" +
-      "erator\030\n \001(\t\022\026\n\016operation_time\030\013 \001(\t\"\212\001\n" +
-      "\022MechanismAuthorize\022\n\n\002id\030\001 \001(\003\022\026\n\016mecha" +
-      "nism_code\030\002 \001(\t\022\026\n\016mechanism_name\030\003 \001(\t\022" +
-      "\016\n\006status\030\004 \001(\003\022\020\n\010operator\030\005 \001(\t\022\026\n\016ope" +
-      "ration_time\030\006 \001(\t\"T\n\035GlobalMechanismConf" +
-      "igResponse\0223\n\005items\030\001 \003(\0132$.apollo.mecha" +
-      "nism_config.ConfigItems\"3\n\031GetMechanismC" +
-      "onfigRequest\022\026\n\016mechanism_code\030\001 \001(\t\"Q\n\032" +
-      "GetMechanismConfigResponse\0223\n\005items\030\001 \003(" +
-      "\0132$.apollo.mechanism_config.ConfigItems\"" +
-      "\351\001\n\034AuthorizeGlobalConfigRequest\022K\n\005item" +
-      "s\030\001 \003(\0132<.apollo.mechanism_config.Author" +
-      "izeGlobalConfigRequest.Nested\022\020\n\010operato" +
-      "r\030\002 \001(\t\032j\n\006Nested\022\021\n\tdict_type\030\001 \001(\t\022\021\n\t" +
-      "dict_name\030\002 \001(\t\022:\n\014config_items\030\004 \003(\0132$." +
-      "apollo.mechanism_config.ConfigItems\"\350\001\n\013" +
-      "ConfigItems\022\023\n\013config_code\030\001 \001(\t\022\023\n\013conf" +
-      "ig_type\030\002 \001(\t\022\023\n\013config_name\030\003 \001(\t\022\024\n\014co" +
-      "nfig_value\030\004 \001(\t\022\021\n\tdict_type\030\t \001(\t\022\021\n\td" +
-      "ict_name\030\n \001(\t\022\022\n\nreport_ids\030\005 \003(\t\022\024\n\014re" +
-      "port_names\030\006 \003(\t\022\n\n\002id\030\007 \001(\003\022\020\n\010operator" +
-      "\030\014 \001(\t\022\026\n\016operation_time\030\r \001(\t\"\355\001\n\031Autho" +
-      "rizeMechanismRequest\022H\n\005items\030\001 \003(\01329.ap" +
-      "ollo.mechanism_config.AuthorizeMechanism" +
-      "Request.Nested\022\026\n\016mechanism_code\030\002 \001(\t\022\026" +
-      "\n\016mechanism_name\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t" +
-      "\032D\n\006Nested\022:\n\014config_items\030\004 \003(\0132$.apoll" +
-      "o.mechanism_config.ConfigItems\"7\n\035Mechan" +
-      "ismAuthorizeListRequest\022\026\n\016mechanism_cod" +
-      "e\030\001 \001(\t\"a\n%MechanismAuthorizeChangeStatu" +
-      "sRequest\022\026\n\016mechanism_code\030\001 \001(\t\022\016\n\006stat" +
-      "us\030\002 \001(\003\022\020\n\010operator\030\003 \001(\t\"\244\001\n\027Mechanism" +
-      "AuthorizeItems\022\n\n\002id\030\001 \001(\003\022\026\n\016mechanism_" +
-      "code\030\002 \001(\t\022\026\n\016mechanism_name\030\003 \001(\t\022\016\n\006st" +
-      "atus\030\004 \001(\003\022\023\n\013config_item\030\005 \001(\t\022\020\n\010opera" +
-      "tor\030\006 \001(\t\022\026\n\016operation_time\030\007 \001(\t\"a\n\036Mec" +
-      "hanismAuthorizeListResponse\022?\n\005items\030\001 \003" +
-      "(\01320.apollo.mechanism_config.MechanismAu" +
-      "thorizeItems\"R\n(MechanismAuthorizeCheckD" +
-      "ictStatusRequest\022\026\n\016mechanism_code\030\001 \001(\t" +
-      "\022\016\n\006status\030\002 \001(\003\"4\n\032MechanismConfigListR" +
-      "equest\022\026\n\016mechanism_code\030\001 \001(\t\"\355\001\n\033Mecha" +
-      "nismConfigListResponse\022J\n\005items\030\001 \003(\0132;." +
-      "apollo.mechanism_config.MechanismConfigL" +
-      "istResponse.Nested\022\026\n\016mechanism_code\030\002 \001" +
-      "(\t\032j\n\006Nested\022\021\n\tdict_type\030\001 \001(\t\022\021\n\tdict_" +
-      "name\030\002 \001(\t\022:\n\014config_items\030\003 \003(\0132$.apoll" +
-      "o.mechanism_config.ConfigItems\"J\n\026Releva" +
-      "nceReportRequest\022\n\n\002id\030\001 \001(\003\022\022\n\nreport_i" +
-      "ds\030\002 \003(\t\022\020\n\010operator\030\003 \001(\t\"?\n\027GlobalConf" +
-      "igListRequest\022\022\n\ncheck_name\030\003 \001(\t\022\020\n\010ope" +
-      "rator\030\004 \001(\t2\202\n\n\026MechanismConfigService\022\210" +
-      "\001\n\022AuthorizeMechanism\0222.apollo.mechanism" +
-      "_config.AuthorizeMechanismRequest\032\026.goog" +
-      "le.protobuf.Empty\"&\202\323\344\223\002 \032\033/v1/mechanism" +
-      "_config_change:\001*\022\202\001\n\014GlobalConfig\0225.apo" +
-      "llo.mechanism_config.AuthorizeGlobalConf" +
-      "igRequest\032\026.google.protobuf.Empty\"#\202\323\344\223\002" +
-      "\035\032\030/v1/global_config_change:\001*\022\234\001\n\020Globa" +
-      "lConfigList\0220.apollo.mechanism_config.Gl" +
-      "obalConfigListRequest\0326.apollo.mechanism" +
-      "_config.GlobalMechanismConfigResponse\"\036\202" +
-      "\323\344\223\002\030\022\026/v1/global_config_list\022\257\001\n\026Mechan" +
-      "ismAuthorizeList\0226.apollo.mechanism_conf" +
-      "ig.MechanismAuthorizeListRequest\0327.apoll" +
-      "o.mechanism_config.MechanismAuthorizeLis" +
-      "tResponse\"$\202\323\344\223\002\036\022\034/v1/mechanism_authori" +
-      "ze_list\022\264\001\n\036MechanismAuthorizeChangeStat" +
-      "us\022>.apollo.mechanism_config.MechanismAu" +
-      "thorizeChangeStatusRequest\032\026.google.prot" +
-      "obuf.Empty\":\202\323\344\223\0024\032//v1/mechanism_author" +
-      "ize_change/{mechanism_code}:\001*\022\240\001\n\022GetMe" +
-      "chanismConfig\0222.apollo.mechanism_config." +
-      "GetMechanismConfigRequest\0323.apollo.mecha" +
-      "nism_config.GetMechanismConfigResponse\"!" +
-      "\202\323\344\223\002\033\022\031/v1/mechanism_config_list\022{\n\017Rel" +
-      "evanceReport\022/.apollo.mechanism_config.R" +
-      "elevanceReportRequest\032\026.google.protobuf." +
-      "Empty\"\037\202\323\344\223\002\031\032\024/v1/relevance_report:\001*\022\257" +
-      "\001\n\023MechanismConfigList\0223.apollo.mechanis" +
-      "m_config.MechanismConfigListRequest\0324.ap" +
-      "ollo.mechanism_config.MechanismConfigLis" +
-      "tResponse\"-\202\323\344\223\002\'\022%/v1/mechanism_config/" +
-      "{mechanism_code}Bj\n\027apollo.mechanism_con" +
-      "figB\024MechanismConfigClassZ9gitlab.yzygs." +
-      "com/physician/idl/go/apollo/mechanism_co" +
-      "nfigb\006proto3"
+      "\r\n\005scope\030\010 \001(\003\022\027\n\017report_versions\030\t \001(\t\022" +
+      "\020\n\010operator\030\n \001(\t\022\026\n\016operation_time\030\013 \001(" +
+      "\t\"W\n\rReportVersion\022\031\n\021report_version_id\030" +
+      "\001 \001(\t\022\026\n\016report_version\030\002 \001(\t\022\023\n\013report_" +
+      "name\030\003 \001(\t\"\212\001\n\022MechanismAuthorize\022\n\n\002id\030" +
+      "\001 \001(\003\022\026\n\016mechanism_code\030\002 \001(\t\022\026\n\016mechani" +
+      "sm_name\030\003 \001(\t\022\016\n\006status\030\004 \001(\003\022\020\n\010operato" +
+      "r\030\005 \001(\t\022\026\n\016operation_time\030\006 \001(\t\"T\n\035Globa" +
+      "lMechanismConfigResponse\0223\n\005items\030\001 \003(\0132" +
+      "$.apollo.mechanism_config.ConfigItems\"3\n" +
+      "\031GetMechanismConfigRequest\022\026\n\016mechanism_" +
+      "code\030\001 \001(\t\"Q\n\032GetMechanismConfigResponse" +
+      "\0223\n\005items\030\001 \003(\0132$.apollo.mechanism_confi" +
+      "g.ConfigItems\"\351\001\n\034AuthorizeGlobalConfigR" +
+      "equest\022K\n\005items\030\001 \003(\0132<.apollo.mechanism" +
+      "_config.AuthorizeGlobalConfigRequest.Nes" +
+      "ted\022\020\n\010operator\030\002 \001(\t\032j\n\006Nested\022\021\n\tdict_" +
+      "type\030\001 \001(\t\022\021\n\tdict_name\030\002 \001(\t\022:\n\014config_" +
+      "items\030\004 \003(\0132$.apollo.mechanism_config.Co" +
+      "nfigItems\"\377\001\n\013ConfigItems\022\023\n\013config_code" +
+      "\030\001 \001(\t\022\023\n\013config_type\030\002 \001(\t\022\023\n\013config_na" +
+      "me\030\003 \001(\t\022\024\n\014config_value\030\004 \001(\t\022\021\n\tdict_t" +
+      "ype\030\t \001(\t\022\021\n\tdict_name\030\n \001(\t\022?\n\017report_v" +
+      "ersions\030\005 \003(\0132&.apollo.mechanism_config." +
+      "ReportVersion\022\n\n\002id\030\007 \001(\003\022\020\n\010operator\030\014 " +
+      "\001(\t\022\026\n\016operation_time\030\r \001(\t\"\355\001\n\031Authoriz" +
+      "eMechanismRequest\022H\n\005items\030\001 \003(\01329.apoll" +
+      "o.mechanism_config.AuthorizeMechanismReq" +
+      "uest.Nested\022\026\n\016mechanism_code\030\002 \001(\t\022\026\n\016m" +
+      "echanism_name\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t\032D\n" +
+      "\006Nested\022:\n\014config_items\030\004 \003(\0132$.apollo.m" +
+      "echanism_config.ConfigItems\"7\n\035Mechanism" +
+      "AuthorizeListRequest\022\026\n\016mechanism_code\030\001" +
+      " \001(\t\"a\n%MechanismAuthorizeChangeStatusRe" +
+      "quest\022\026\n\016mechanism_code\030\001 \001(\t\022\016\n\006status\030" +
+      "\002 \001(\003\022\020\n\010operator\030\003 \001(\t\"\244\001\n\027MechanismAut" +
+      "horizeItems\022\n\n\002id\030\001 \001(\003\022\026\n\016mechanism_cod" +
+      "e\030\002 \001(\t\022\026\n\016mechanism_name\030\003 \001(\t\022\016\n\006statu" +
+      "s\030\004 \001(\003\022\023\n\013config_item\030\005 \001(\t\022\020\n\010operator" +
+      "\030\006 \001(\t\022\026\n\016operation_time\030\007 \001(\t\"a\n\036Mechan" +
+      "ismAuthorizeListResponse\022?\n\005items\030\001 \003(\0132" +
+      "0.apollo.mechanism_config.MechanismAutho" +
+      "rizeItems\"R\n(MechanismAuthorizeCheckDict" +
+      "StatusRequest\022\026\n\016mechanism_code\030\001 \001(\t\022\016\n" +
+      "\006status\030\002 \001(\003\"4\n\032MechanismConfigListRequ" +
+      "est\022\026\n\016mechanism_code\030\001 \001(\t\"j\n\033Mechanism" +
+      "ConfigListResponse\0223\n\005items\030\001 \003(\0132$.apol" +
+      "lo.mechanism_config.ConfigItems\022\026\n\016mecha" +
+      "nism_code\030\002 \001(\t\"J\n\026RelevanceReportReques" +
+      "t\022\n\n\002id\030\001 \001(\003\022\022\n\nreport_ids\030\002 \003(\t\022\020\n\010ope" +
+      "rator\030\003 \001(\t\"?\n\027GlobalConfigListRequest\022\022" +
+      "\n\ncheck_name\030\003 \001(\t\022\020\n\010operator\030\004 \001(\t2\202\n\n" +
+      "\026MechanismConfigService\022\210\001\n\022AuthorizeMec" +
+      "hanism\0222.apollo.mechanism_config.Authori" +
+      "zeMechanismRequest\032\026.google.protobuf.Emp" +
+      "ty\"&\202\323\344\223\002 \032\033/v1/mechanism_config_change:" +
+      "\001*\022\202\001\n\014GlobalConfig\0225.apollo.mechanism_c" +
+      "onfig.AuthorizeGlobalConfigRequest\032\026.goo" +
+      "gle.protobuf.Empty\"#\202\323\344\223\002\035\032\030/v1/global_c" +
+      "onfig_change:\001*\022\234\001\n\020GlobalConfigList\0220.a" +
+      "pollo.mechanism_config.GlobalConfigListR" +
+      "equest\0326.apollo.mechanism_config.GlobalM" +
+      "echanismConfigResponse\"\036\202\323\344\223\002\030\022\026/v1/glob" +
+      "al_config_list\022\257\001\n\026MechanismAuthorizeLis" +
+      "t\0226.apollo.mechanism_config.MechanismAut" +
+      "horizeListRequest\0327.apollo.mechanism_con" +
+      "fig.MechanismAuthorizeListResponse\"$\202\323\344\223" +
+      "\002\036\022\034/v1/mechanism_authorize_list\022\264\001\n\036Mec" +
+      "hanismAuthorizeChangeStatus\022>.apollo.mec" +
+      "hanism_config.MechanismAuthorizeChangeSt" +
+      "atusRequest\032\026.google.protobuf.Empty\":\202\323\344" +
+      "\223\0024\032//v1/mechanism_authorize_change/{mec" +
+      "hanism_code}:\001*\022\240\001\n\022GetMechanismConfig\0222" +
+      ".apollo.mechanism_config.GetMechanismCon" +
+      "figRequest\0323.apollo.mechanism_config.Get" +
+      "MechanismConfigResponse\"!\202\323\344\223\002\033\022\031/v1/mec" +
+      "hanism_config_list\022{\n\017RelevanceReport\022/." +
+      "apollo.mechanism_config.RelevanceReportR" +
+      "equest\032\026.google.protobuf.Empty\"\037\202\323\344\223\002\031\032\024" +
+      "/v1/relevance_report:\001*\022\257\001\n\023MechanismCon" +
+      "figList\0223.apollo.mechanism_config.Mechan" +
+      "ismConfigListRequest\0324.apollo.mechanism_" +
+      "config.MechanismConfigListResponse\"-\202\323\344\223" +
+      "\002\'\022%/v1/mechanism_config/{mechanism_code" +
+      "}Bj\n\027apollo.mechanism_configB\024MechanismC" +
+      "onfigClassZ9gitlab.yzygs.com/physician/i" +
+      "dl/go/apollo/mechanism_configb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -21878,33 +21497,39 @@ public final class MechanismConfigClass {
     internal_static_apollo_mechanism_config_SystemConfig_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_SystemConfig_descriptor,
-        new java.lang.String[] { "Id", "MechanismCode", "ConfigCode", "ConfigName", "ConfigType", "DictType", "ConfigValue", "Scope", "ReportIds", "Operator", "OperationTime", });
-    internal_static_apollo_mechanism_config_MechanismAuthorize_descriptor =
+        new java.lang.String[] { "Id", "MechanismCode", "ConfigCode", "ConfigName", "ConfigType", "DictType", "ConfigValue", "Scope", "ReportVersions", "Operator", "OperationTime", });
+    internal_static_apollo_mechanism_config_ReportVersion_descriptor =
       getDescriptor().getMessageTypes().get(1);
+    internal_static_apollo_mechanism_config_ReportVersion_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_mechanism_config_ReportVersion_descriptor,
+        new java.lang.String[] { "ReportVersionId", "ReportVersion", "ReportName", });
+    internal_static_apollo_mechanism_config_MechanismAuthorize_descriptor =
+      getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_mechanism_config_MechanismAuthorize_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_MechanismAuthorize_descriptor,
         new java.lang.String[] { "Id", "MechanismCode", "MechanismName", "Status", "Operator", "OperationTime", });
     internal_static_apollo_mechanism_config_GlobalMechanismConfigResponse_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_mechanism_config_GlobalMechanismConfigResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_GlobalMechanismConfigResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_apollo_mechanism_config_GetMechanismConfigRequest_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_mechanism_config_GetMechanismConfigRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_GetMechanismConfigRequest_descriptor,
         new java.lang.String[] { "MechanismCode", });
     internal_static_apollo_mechanism_config_GetMechanismConfigResponse_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_mechanism_config_GetMechanismConfigResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_GetMechanismConfigResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_descriptor,
@@ -21916,13 +21541,13 @@ public final class MechanismConfigClass {
         internal_static_apollo_mechanism_config_AuthorizeGlobalConfigRequest_Nested_descriptor,
         new java.lang.String[] { "DictType", "DictName", "ConfigItems", });
     internal_static_apollo_mechanism_config_ConfigItems_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_mechanism_config_ConfigItems_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_ConfigItems_descriptor,
-        new java.lang.String[] { "ConfigCode", "ConfigType", "ConfigName", "ConfigValue", "DictType", "DictName", "ReportIds", "ReportNames", "Id", "Operator", "OperationTime", });
+        new java.lang.String[] { "ConfigCode", "ConfigType", "ConfigName", "ConfigValue", "DictType", "DictName", "ReportVersions", "Id", "Operator", "OperationTime", });
     internal_static_apollo_mechanism_config_AuthorizeMechanismRequest_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_apollo_mechanism_config_AuthorizeMechanismRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_AuthorizeMechanismRequest_descriptor,
@@ -21934,61 +21559,55 @@ public final class MechanismConfigClass {
         internal_static_apollo_mechanism_config_AuthorizeMechanismRequest_Nested_descriptor,
         new java.lang.String[] { "ConfigItems", });
     internal_static_apollo_mechanism_config_MechanismAuthorizeListRequest_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_mechanism_config_MechanismAuthorizeListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_MechanismAuthorizeListRequest_descriptor,
         new java.lang.String[] { "MechanismCode", });
     internal_static_apollo_mechanism_config_MechanismAuthorizeChangeStatusRequest_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_apollo_mechanism_config_MechanismAuthorizeChangeStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_MechanismAuthorizeChangeStatusRequest_descriptor,
         new java.lang.String[] { "MechanismCode", "Status", "Operator", });
     internal_static_apollo_mechanism_config_MechanismAuthorizeItems_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_apollo_mechanism_config_MechanismAuthorizeItems_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_MechanismAuthorizeItems_descriptor,
         new java.lang.String[] { "Id", "MechanismCode", "MechanismName", "Status", "ConfigItem", "Operator", "OperationTime", });
     internal_static_apollo_mechanism_config_MechanismAuthorizeListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_apollo_mechanism_config_MechanismAuthorizeListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_MechanismAuthorizeListResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_apollo_mechanism_config_MechanismAuthorizeCheckDictStatusRequest_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_apollo_mechanism_config_MechanismAuthorizeCheckDictStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_MechanismAuthorizeCheckDictStatusRequest_descriptor,
         new java.lang.String[] { "MechanismCode", "Status", });
     internal_static_apollo_mechanism_config_MechanismConfigListRequest_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_apollo_mechanism_config_MechanismConfigListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_MechanismConfigListRequest_descriptor,
         new java.lang.String[] { "MechanismCode", });
     internal_static_apollo_mechanism_config_MechanismConfigListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_apollo_mechanism_config_MechanismConfigListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_MechanismConfigListResponse_descriptor,
         new java.lang.String[] { "Items", "MechanismCode", });
-    internal_static_apollo_mechanism_config_MechanismConfigListResponse_Nested_descriptor =
-      internal_static_apollo_mechanism_config_MechanismConfigListResponse_descriptor.getNestedTypes().get(0);
-    internal_static_apollo_mechanism_config_MechanismConfigListResponse_Nested_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_mechanism_config_MechanismConfigListResponse_Nested_descriptor,
-        new java.lang.String[] { "DictType", "DictName", "ConfigItems", });
     internal_static_apollo_mechanism_config_RelevanceReportRequest_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_apollo_mechanism_config_RelevanceReportRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_RelevanceReportRequest_descriptor,
         new java.lang.String[] { "Id", "ReportIds", "Operator", });
     internal_static_apollo_mechanism_config_GlobalConfigListRequest_descriptor =
-      getDescriptor().getMessageTypes().get(16);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_apollo_mechanism_config_GlobalConfigListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_config_GlobalConfigListRequest_descriptor,
