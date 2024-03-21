@@ -408,19 +408,13 @@
           "type": "string",
           "title": "字典名称"
         },
-        "report_ids": {
+        "report_versions": {
           "type": "array",
           "items": {
-            "type": "string"
+            "type": "object",
+            "$ref": "#/definitions/mechanism_configReportVersion"
           },
           "title": "关联报告 = 4;"
-        },
-        "report_names": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "title": "关联报告名称 = 4;"
         },
         "id": {
           "type": "string",
@@ -541,6 +535,23 @@
         "operator": {
           "type": "string",
           "title": "操作人"
+        }
+      }
+    },
+    "mechanism_configReportVersion": {
+      "type": "object",
+      "properties": {
+        "report_version_id": {
+          "type": "string",
+          "title": "报告id"
+        },
+        "report_version": {
+          "type": "string",
+          "title": "报告版本"
+        },
+        "report_name": {
+          "type": "string",
+          "title": "报告名称"
         }
       }
     },

@@ -14323,18 +14323,12 @@
 					"title": "操作人",
 					"type": "string"
 				},
-				"report_ids": {
+				"report_versions": {
 					"items": {
-						"type": "string"
+						"$ref": "#/definitions/mechanism_configReportVersion",
+						"type": "object"
 					},
 					"title": "关联报告 = 4;",
-					"type": "array"
-				},
-				"report_names": {
-					"items": {
-						"type": "string"
-					},
-					"title": "关联报告名称 = 4;",
 					"type": "array"
 				}
 			},
@@ -14443,6 +14437,23 @@
 					},
 					"title": "关联报告",
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_configReportVersion": {
+			"properties": {
+				"report_name": {
+					"title": "报告名称",
+					"type": "string"
+				},
+				"report_version": {
+					"title": "报告版本",
+					"type": "string"
+				},
+				"report_version_id": {
+					"title": "报告id",
+					"type": "string"
 				}
 			},
 			"type": "object"
