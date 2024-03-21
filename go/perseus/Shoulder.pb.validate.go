@@ -2074,6 +2074,8 @@ func (m *CHNItem) validate(all bool) error {
 
 	// no validation rules for Syndrome
 
+	// no validation rules for Name
+
 	if len(errors) > 0 {
 		return CHNItemMultiError(errors)
 	}
@@ -2176,6 +2178,8 @@ func (m *WestItem) validate(all bool) error {
 	// no validation rules for Item
 
 	// no validation rules for Cycle
+
+	// no validation rules for Name
 
 	if len(errors) > 0 {
 		return WestItemMultiError(errors)
