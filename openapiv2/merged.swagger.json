@@ -25559,6 +25559,9 @@
 				"item": {
 					"type": "string"
 				},
+				"name": {
+					"type": "string"
+				},
 				"syndrome": {
 					"format": "int32",
 					"type": "integer"
@@ -26267,6 +26270,9 @@
 					"type": "integer"
 				},
 				"item": {
+					"type": "string"
+				},
+				"name": {
 					"type": "string"
 				}
 			},
