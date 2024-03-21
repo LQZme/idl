@@ -24018,6 +24018,11 @@
 					"title": "厂商",
 					"type": "string"
 				},
+				"max_limit_quantity": {
+					"format": "int64",
+					"title": "最高限制数量",
+					"type": "string"
+				},
 				"medicinal_material_id": {
 					"title": "药材ID",
 					"type": "string"
@@ -24040,6 +24045,11 @@
 				},
 				"specification": {
 					"title": "规格",
+					"type": "string"
+				},
+				"toxicity": {
+					"format": "int64",
+					"title": "毒性 0无 1无毒 2小毒 3大毒 4有毒",
 					"type": "string"
 				},
 				"type": {

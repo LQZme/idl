@@ -85,6 +85,10 @@ func (m *MedicinalMaterial) validate(all bool) error {
 
 	// no validation rules for Pinyin
 
+	// no validation rules for MaxLimitQuantity
+
+	// no validation rules for Toxicity
+
 	if len(errors) > 0 {
 		return MedicinalMaterialMultiError(errors)
 	}

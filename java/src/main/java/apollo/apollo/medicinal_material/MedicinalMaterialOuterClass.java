@@ -273,6 +273,26 @@ public final class MedicinalMaterialOuterClass {
      */
     com.google.protobuf.ByteString
         getPinyinBytes();
+
+    /**
+     * <pre>
+     * 最高限制数量
+     * </pre>
+     *
+     * <code>int64 max_limit_quantity = 15;</code>
+     * @return The maxLimitQuantity.
+     */
+    long getMaxLimitQuantity();
+
+    /**
+     * <pre>
+     * 毒性 0无 1无毒 2小毒 3大毒 4有毒
+     * </pre>
+     *
+     * <code>int64 toxicity = 16;</code>
+     * @return The toxicity.
+     */
+    long getToxicity();
   }
   /**
    * <pre>
@@ -915,6 +935,36 @@ public final class MedicinalMaterialOuterClass {
       }
     }
 
+    public static final int MAX_LIMIT_QUANTITY_FIELD_NUMBER = 15;
+    private long maxLimitQuantity_ = 0L;
+    /**
+     * <pre>
+     * 最高限制数量
+     * </pre>
+     *
+     * <code>int64 max_limit_quantity = 15;</code>
+     * @return The maxLimitQuantity.
+     */
+    @java.lang.Override
+    public long getMaxLimitQuantity() {
+      return maxLimitQuantity_;
+    }
+
+    public static final int TOXICITY_FIELD_NUMBER = 16;
+    private long toxicity_ = 0L;
+    /**
+     * <pre>
+     * 毒性 0无 1无毒 2小毒 3大毒 4有毒
+     * </pre>
+     *
+     * <code>int64 toxicity = 16;</code>
+     * @return The toxicity.
+     */
+    @java.lang.Override
+    public long getToxicity() {
+      return toxicity_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -971,6 +1021,12 @@ public final class MedicinalMaterialOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pinyin_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 14, pinyin_);
       }
+      if (maxLimitQuantity_ != 0L) {
+        output.writeInt64(15, maxLimitQuantity_);
+      }
+      if (toxicity_ != 0L) {
+        output.writeInt64(16, toxicity_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1024,6 +1080,14 @@ public final class MedicinalMaterialOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pinyin_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, pinyin_);
       }
+      if (maxLimitQuantity_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(15, maxLimitQuantity_);
+      }
+      if (toxicity_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(16, toxicity_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -1067,6 +1131,10 @@ public final class MedicinalMaterialOuterClass {
           .equals(other.getPinyinMf())) return false;
       if (!getPinyin()
           .equals(other.getPinyin())) return false;
+      if (getMaxLimitQuantity()
+          != other.getMaxLimitQuantity()) return false;
+      if (getToxicity()
+          != other.getToxicity()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1108,6 +1176,12 @@ public final class MedicinalMaterialOuterClass {
       hash = (53 * hash) + getPinyinMf().hashCode();
       hash = (37 * hash) + PINYIN_FIELD_NUMBER;
       hash = (53 * hash) + getPinyin().hashCode();
+      hash = (37 * hash) + MAX_LIMIT_QUANTITY_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getMaxLimitQuantity());
+      hash = (37 * hash) + TOXICITY_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getToxicity());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1257,6 +1331,8 @@ public final class MedicinalMaterialOuterClass {
         updateTime_ = "";
         pinyinMf_ = "";
         pinyin_ = "";
+        maxLimitQuantity_ = 0L;
+        toxicity_ = 0L;
         return this;
       }
 
@@ -1331,6 +1407,12 @@ public final class MedicinalMaterialOuterClass {
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
           result.pinyin_ = pinyin_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.maxLimitQuantity_ = maxLimitQuantity_;
+        }
+        if (((from_bitField0_ & 0x00008000) != 0)) {
+          result.toxicity_ = toxicity_;
         }
       }
 
@@ -1444,6 +1526,12 @@ public final class MedicinalMaterialOuterClass {
           bitField0_ |= 0x00002000;
           onChanged();
         }
+        if (other.getMaxLimitQuantity() != 0L) {
+          setMaxLimitQuantity(other.getMaxLimitQuantity());
+        }
+        if (other.getToxicity() != 0L) {
+          setToxicity(other.getToxicity());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1540,6 +1628,16 @@ public final class MedicinalMaterialOuterClass {
                 bitField0_ |= 0x00002000;
                 break;
               } // case 114
+              case 120: {
+                maxLimitQuantity_ = input.readInt64();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 120
+              case 128: {
+                toxicity_ = input.readInt64();
+                bitField0_ |= 0x00008000;
+                break;
+              } // case 128
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2733,6 +2831,94 @@ public final class MedicinalMaterialOuterClass {
         checkByteStringIsUtf8(value);
         pinyin_ = value;
         bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+
+      private long maxLimitQuantity_ ;
+      /**
+       * <pre>
+       * 最高限制数量
+       * </pre>
+       *
+       * <code>int64 max_limit_quantity = 15;</code>
+       * @return The maxLimitQuantity.
+       */
+      @java.lang.Override
+      public long getMaxLimitQuantity() {
+        return maxLimitQuantity_;
+      }
+      /**
+       * <pre>
+       * 最高限制数量
+       * </pre>
+       *
+       * <code>int64 max_limit_quantity = 15;</code>
+       * @param value The maxLimitQuantity to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMaxLimitQuantity(long value) {
+
+        maxLimitQuantity_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 最高限制数量
+       * </pre>
+       *
+       * <code>int64 max_limit_quantity = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMaxLimitQuantity() {
+        bitField0_ = (bitField0_ & ~0x00004000);
+        maxLimitQuantity_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long toxicity_ ;
+      /**
+       * <pre>
+       * 毒性 0无 1无毒 2小毒 3大毒 4有毒
+       * </pre>
+       *
+       * <code>int64 toxicity = 16;</code>
+       * @return The toxicity.
+       */
+      @java.lang.Override
+      public long getToxicity() {
+        return toxicity_;
+      }
+      /**
+       * <pre>
+       * 毒性 0无 1无毒 2小毒 3大毒 4有毒
+       * </pre>
+       *
+       * <code>int64 toxicity = 16;</code>
+       * @param value The toxicity to set.
+       * @return This builder for chaining.
+       */
+      public Builder setToxicity(long value) {
+
+        toxicity_ = value;
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 毒性 0无 1无毒 2小毒 3大毒 4有毒
+       * </pre>
+       *
+       * <code>int64 toxicity = 16;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearToxicity() {
+        bitField0_ = (bitField0_ & ~0x00008000);
+        toxicity_ = 0L;
         onChanged();
         return this;
       }
@@ -4643,37 +4829,38 @@ public final class MedicinalMaterialOuterClass {
       "\n2apollo/medicinal_material/medicinal_ma" +
       "terial.proto\022\031apollo.medicinal_material\032" +
       "\033google/protobuf/empty.proto\032\034google/api" +
-      "/annotations.proto\"\227\002\n\021MedicinalMaterial" +
+      "/annotations.proto\"\305\002\n\021MedicinalMaterial" +
       "\022\n\n\002id\030\001 \001(\003\022\035\n\025medicinal_material_id\030\t " +
       "\001(\t\022\014\n\004code\030\002 \001(\t\022\026\n\016shorthand_code\030\003 \001(" +
       "\t\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001(\003\022\r\n\005alias\030\006" +
       " \001(\t\022\025\n\rspecification\030\007 \001(\t\022\024\n\014manufactu" +
       "rer\030\010 \001(\t\022\014\n\004unit\030\n \001(\t\022\023\n\013create_time\030\013" +
       " \001(\t\022\023\n\013update_time\030\014 \001(\t\022\021\n\tpinyin_mf\030\r" +
-      " \001(\t\022\016\n\006pinyin\030\016 \001(\t\"K\n\014ListResponse\022;\n\005" +
-      "items\030\001 \003(\0132,.apollo.medicinal_material." +
-      "MedicinalMaterial\"\033\n\rDeleteRequest\022\n\n\002id" +
-      "\030\001 \001(\003\"$\n\rSearchRequest\022\023\n\013search_body\030\001" +
-      " \001(\t2\215\005\n\030MedicinalMaterialService\022g\n\004Lis" +
-      "t\022\026.google.protobuf.Empty\032\'.apollo.medic" +
-      "inal_material.ListResponse\"\036\202\323\344\223\002\030\022\026/v1/" +
-      "medicinal_material\022\207\001\n\006Create\022,.apollo.m" +
-      "edicinal_material.MedicinalMaterial\032,.ap" +
+      " \001(\t\022\016\n\006pinyin\030\016 \001(\t\022\032\n\022max_limit_quanti" +
+      "ty\030\017 \001(\003\022\020\n\010toxicity\030\020 \001(\003\"K\n\014ListRespon" +
+      "se\022;\n\005items\030\001 \003(\0132,.apollo.medicinal_mat" +
+      "erial.MedicinalMaterial\"\033\n\rDeleteRequest" +
+      "\022\n\n\002id\030\001 \001(\003\"$\n\rSearchRequest\022\023\n\013search_" +
+      "body\030\001 \001(\t2\215\005\n\030MedicinalMaterialService\022" +
+      "g\n\004List\022\026.google.protobuf.Empty\032\'.apollo" +
+      ".medicinal_material.ListResponse\"\036\202\323\344\223\002\030" +
+      "\022\026/v1/medicinal_material\022\207\001\n\006Create\022,.ap" +
       "ollo.medicinal_material.MedicinalMateria" +
-      "l\"!\202\323\344\223\002\033\"\026/v1/medicinal_material:\001*\022\207\001\n" +
-      "\006Update\022,.apollo.medicinal_material.Medi" +
-      "cinalMaterial\032,.apollo.medicinal_materia" +
-      "l.MedicinalMaterial\"!\202\323\344\223\002\033\032\026/v1/medicin" +
-      "al_material:\001*\022o\n\006Delete\022(.apollo.medici" +
-      "nal_material.DeleteRequest\032\026.google.prot" +
-      "obuf.Empty\"#\202\323\344\223\002\035*\033/v1/medicinal_materi" +
-      "al/{id}\022\202\001\n\006Search\022(.apollo.medicinal_ma" +
-      "terial.SearchRequest\032\'.apollo.medicinal_" +
-      "material.ListResponse\"%\202\323\344\223\002\037\022\035/v1/medic" +
-      "inal_material/searchBu\n\031apollo.medicinal" +
-      "_materialB\033MedicinalMaterialOuterClassZ;" +
-      "gitlab.yzygs.com/physician/idl/go/apollo" +
-      "/medicinal_materialb\006proto3"
+      "l\032,.apollo.medicinal_material.MedicinalM" +
+      "aterial\"!\202\323\344\223\002\033\"\026/v1/medicinal_material:" +
+      "\001*\022\207\001\n\006Update\022,.apollo.medicinal_materia" +
+      "l.MedicinalMaterial\032,.apollo.medicinal_m" +
+      "aterial.MedicinalMaterial\"!\202\323\344\223\002\033\032\026/v1/m" +
+      "edicinal_material:\001*\022o\n\006Delete\022(.apollo." +
+      "medicinal_material.DeleteRequest\032\026.googl" +
+      "e.protobuf.Empty\"#\202\323\344\223\002\035*\033/v1/medicinal_" +
+      "material/{id}\022\202\001\n\006Search\022(.apollo.medici" +
+      "nal_material.SearchRequest\032\'.apollo.medi" +
+      "cinal_material.ListResponse\"%\202\323\344\223\002\037\022\035/v1" +
+      "/medicinal_material/searchBu\n\031apollo.med" +
+      "icinal_materialB\033MedicinalMaterialOuterC" +
+      "lassZ;gitlab.yzygs.com/physician/idl/go/" +
+      "apollo/medicinal_materialb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -4686,7 +4873,7 @@ public final class MedicinalMaterialOuterClass {
     internal_static_apollo_medicinal_material_MedicinalMaterial_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_medicinal_material_MedicinalMaterial_descriptor,
-        new java.lang.String[] { "Id", "MedicinalMaterialId", "Code", "ShorthandCode", "Name", "Type", "Alias", "Specification", "Manufacturer", "Unit", "CreateTime", "UpdateTime", "PinyinMf", "Pinyin", });
+        new java.lang.String[] { "Id", "MedicinalMaterialId", "Code", "ShorthandCode", "Name", "Type", "Alias", "Specification", "Manufacturer", "Unit", "CreateTime", "UpdateTime", "PinyinMf", "Pinyin", "MaxLimitQuantity", "Toxicity", });
     internal_static_apollo_medicinal_material_ListResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_medicinal_material_ListResponse_fieldAccessorTable = new
