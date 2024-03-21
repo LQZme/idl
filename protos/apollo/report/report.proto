@@ -22,7 +22,7 @@ message ListResponse {
 }
 
 message ReportItem {
-  int64 id = 1;
+  int64 report_version_id = 1;
   string report_version = 2; // 报告版本
   string report_name = 3; // 报告名称
 }
