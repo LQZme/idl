@@ -190,7 +190,7 @@ func (m *ReportItem) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Id
+	// no validation rules for ReportVersionId
 
 	// no validation rules for ReportVersion
 

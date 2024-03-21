@@ -26721,16 +26721,16 @@
 		},
 		"reportReportItem": {
 			"properties": {
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
 				"report_name": {
 					"title": "报告名称",
 					"type": "string"
 				},
 				"report_version": {
 					"title": "报告版本",
+					"type": "string"
+				},
+				"report_version_id": {
+					"format": "int64",
 					"type": "string"
 				}
 			},

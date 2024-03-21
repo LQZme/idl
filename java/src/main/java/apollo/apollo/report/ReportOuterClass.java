@@ -801,10 +801,10 @@ public final class ReportOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
+     * <code>int64 report_version_id = 1;</code>
+     * @return The reportVersionId.
      */
-    long getId();
+    long getReportVersionId();
 
     /**
      * <pre>
@@ -883,15 +883,15 @@ public final class ReportOuterClass {
               apollo.report.ReportOuterClass.ReportItem.class, apollo.report.ReportOuterClass.ReportItem.Builder.class);
     }
 
-    public static final int ID_FIELD_NUMBER = 1;
-    private long id_ = 0L;
+    public static final int REPORT_VERSION_ID_FIELD_NUMBER = 1;
+    private long reportVersionId_ = 0L;
     /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
+     * <code>int64 report_version_id = 1;</code>
+     * @return The reportVersionId.
      */
     @java.lang.Override
-    public long getId() {
-      return id_;
+    public long getReportVersionId() {
+      return reportVersionId_;
     }
 
     public static final int REPORT_VERSION_FIELD_NUMBER = 2;
@@ -1002,8 +1002,8 @@ public final class ReportOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (id_ != 0L) {
-        output.writeInt64(1, id_);
+      if (reportVersionId_ != 0L) {
+        output.writeInt64(1, reportVersionId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportVersion_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, reportVersion_);
@@ -1020,9 +1020,9 @@ public final class ReportOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (id_ != 0L) {
+      if (reportVersionId_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, id_);
+          .computeInt64Size(1, reportVersionId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(reportVersion_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, reportVersion_);
@@ -1045,8 +1045,8 @@ public final class ReportOuterClass {
       }
       apollo.report.ReportOuterClass.ReportItem other = (apollo.report.ReportOuterClass.ReportItem) obj;
 
-      if (getId()
-          != other.getId()) return false;
+      if (getReportVersionId()
+          != other.getReportVersionId()) return false;
       if (!getReportVersion()
           .equals(other.getReportVersion())) return false;
       if (!getReportName()
@@ -1062,9 +1062,9 @@ public final class ReportOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (37 * hash) + REPORT_VERSION_ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getId());
+          getReportVersionId());
       hash = (37 * hash) + REPORT_VERSION_FIELD_NUMBER;
       hash = (53 * hash) + getReportVersion().hashCode();
       hash = (37 * hash) + REPORT_NAME_FIELD_NUMBER;
@@ -1200,7 +1200,7 @@ public final class ReportOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        id_ = 0L;
+        reportVersionId_ = 0L;
         reportVersion_ = "";
         reportName_ = "";
         return this;
@@ -1237,7 +1237,7 @@ public final class ReportOuterClass {
       private void buildPartial0(apollo.report.ReportOuterClass.ReportItem result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.id_ = id_;
+          result.reportVersionId_ = reportVersionId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.reportVersion_ = reportVersion_;
@@ -1291,8 +1291,8 @@ public final class ReportOuterClass {
 
       public Builder mergeFrom(apollo.report.ReportOuterClass.ReportItem other) {
         if (other == apollo.report.ReportOuterClass.ReportItem.getDefaultInstance()) return this;
-        if (other.getId() != 0L) {
-          setId(other.getId());
+        if (other.getReportVersionId() != 0L) {
+          setReportVersionId(other.getReportVersionId());
         }
         if (!other.getReportVersion().isEmpty()) {
           reportVersion_ = other.reportVersion_;
@@ -1331,7 +1331,7 @@ public final class ReportOuterClass {
                 done = true;
                 break;
               case 8: {
-                id_ = input.readInt64();
+                reportVersionId_ = input.readInt64();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
@@ -1362,34 +1362,34 @@ public final class ReportOuterClass {
       }
       private int bitField0_;
 
-      private long id_ ;
+      private long reportVersionId_ ;
       /**
-       * <code>int64 id = 1;</code>
-       * @return The id.
+       * <code>int64 report_version_id = 1;</code>
+       * @return The reportVersionId.
        */
       @java.lang.Override
-      public long getId() {
-        return id_;
+      public long getReportVersionId() {
+        return reportVersionId_;
       }
       /**
-       * <code>int64 id = 1;</code>
-       * @param value The id to set.
+       * <code>int64 report_version_id = 1;</code>
+       * @param value The reportVersionId to set.
        * @return This builder for chaining.
        */
-      public Builder setId(long value) {
+      public Builder setReportVersionId(long value) {
 
-        id_ = value;
+        reportVersionId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>int64 id = 1;</code>
+       * <code>int64 report_version_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearId() {
+      public Builder clearReportVersionId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0L;
+        reportVersionId_ = 0L;
         onChanged();
         return this;
       }
@@ -1664,13 +1664,13 @@ public final class ReportOuterClass {
       "ort\032\033google/protobuf/empty.proto\032\034google" +
       "/api/annotations.proto\"8\n\014ListResponse\022(" +
       "\n\005items\030\001 \003(\0132\031.apollo.report.ReportItem" +
-      "\"E\n\nReportItem\022\n\n\002id\030\001 \001(\003\022\026\n\016report_ver" +
-      "sion\030\002 \001(\t\022\023\n\013report_name\030\003 \001(\t2`\n\rRepor" +
-      "tService\022O\n\004List\022\026.google.protobuf.Empty" +
-      "\032\033.apollo.report.ListResponse\"\022\202\323\344\223\002\014\022\n/" +
-      "v1/reportBR\n\rapollo.reportB\020ReportOuterC" +
-      "lassZ/gitlab.yzygs.com/physician/idl/go/" +
-      "apollo/reportb\006proto3"
+      "\"T\n\nReportItem\022\031\n\021report_version_id\030\001 \001(" +
+      "\003\022\026\n\016report_version\030\002 \001(\t\022\023\n\013report_name" +
+      "\030\003 \001(\t2`\n\rReportService\022O\n\004List\022\026.google" +
+      ".protobuf.Empty\032\033.apollo.report.ListResp" +
+      "onse\"\022\202\323\344\223\002\014\022\n/v1/reportBR\n\rapollo.repor" +
+      "tB\020ReportOuterClassZ/gitlab.yzygs.com/ph" +
+      "ysician/idl/go/apollo/reportb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1689,7 +1689,7 @@ public final class ReportOuterClass {
     internal_static_apollo_report_ReportItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_report_ReportItem_descriptor,
-        new java.lang.String[] { "Id", "ReportVersion", "ReportName", });
+        new java.lang.String[] { "ReportVersionId", "ReportVersion", "ReportName", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

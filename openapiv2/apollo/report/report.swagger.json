@@ -65,7 +65,7 @@
     "reportReportItem": {
       "type": "object",
       "properties": {
-        "id": {
+        "report_version_id": {
           "type": "string",
           "format": "int64"
         },
