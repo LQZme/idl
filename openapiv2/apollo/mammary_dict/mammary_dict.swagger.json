@@ -1,0 +1,247 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/mammary_dict/mammary_dict.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MammaryDictService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/artery_source": {
+      "get": {
+        "summary": "血管列表",
+        "operationId": "MammaryDictService_ArterySource",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mammary_dictArterySourceResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "MammaryDictService"
+        ]
+      }
+    },
+    "/v1/heat_source": {
+      "get": {
+        "summary": "热源列表列表",
+        "operationId": "MammaryDictService_HeatSource",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mammary_dictHeatSourceResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "MammaryDictService"
+        ]
+      }
+    },
+    "/v1/mammary_risk": {
+      "get": {
+        "summary": "分险等级列表",
+        "operationId": "MammaryDictService_MammaryRisk",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mammary_dictMammaryRiskResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "MammaryDictService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "mammary_dictArterySource": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "risk_level": {
+          "type": "string",
+          "title": "分险等级"
+        },
+        "artery_description": {
+          "type": "string",
+          "title": "血管描述"
+        }
+      }
+    },
+    "mammary_dictArterySourceResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mammary_dictArterySource"
+          }
+        }
+      }
+    },
+    "mammary_dictHeatSource": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "heat_code": {
+          "type": "string",
+          "title": "区域编号"
+        },
+        "area": {
+          "type": "string",
+          "title": "区域"
+        },
+        "risk_level": {
+          "type": "string",
+          "title": "风险等级"
+        },
+        "heat_description": {
+          "type": "string",
+          "title": "热描述规则"
+        }
+      }
+    },
+    "mammary_dictHeatSourceResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mammary_dictHeatSource"
+          }
+        }
+      }
+    },
+    "mammary_dictMammaryDict": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "risk_level": {
+          "type": "string",
+          "title": "分险等级"
+        },
+        "risk_level_number": {
+          "type": "string",
+          "format": "int64",
+          "title": "分险等级num"
+        },
+        "level_name": {
+          "type": "string",
+          "title": "等级名称"
+        },
+        "symmetry_description": {
+          "type": "string",
+          "title": "对称性描述"
+        },
+        "uniform_description": {
+          "type": "string",
+          "title": "均匀性描述"
+        },
+        "gradient_description": {
+          "type": "string",
+          "title": "渐变性描述"
+        },
+        "check_item": {
+          "type": "string",
+          "title": "建议检查项"
+        },
+        "check_description": {
+          "type": "string",
+          "title": "建议检查描述"
+        },
+        "solution": {
+          "type": "string",
+          "title": "解决方案"
+        },
+        "popular_content": {
+          "type": "string",
+          "title": "科普内容"
+        }
+      }
+    },
+    "mammary_dictMammaryRiskResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mammary_dictMammaryDict"
+          }
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

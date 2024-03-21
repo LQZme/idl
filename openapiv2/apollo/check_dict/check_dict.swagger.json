@@ -218,6 +218,37 @@
           "CheckDictService"
         ]
       }
+    },
+    "/v1/check_info": {
+      "get": {
+        "summary": "获取检查详情",
+        "operationId": "CheckDictService_Info",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/check_dictCheckDictInfoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "CheckDictService"
+        ]
+      }
     }
   },
   "definitions": {
@@ -249,6 +280,10 @@
           "type": "string",
           "title": "创建人"
         },
+        "survey_codes": {
+          "type": "string",
+          "title": "问卷code"
+        },
         "operation_time": {
           "type": "string",
           "title": "创建时间"
@@ -262,6 +297,10 @@
           "type": "string",
           "title": "检查名称"
         },
+        "check_code": {
+          "type": "string",
+          "title": "唯一标识"
+        },
         "remark": {
           "type": "string",
           "title": "备注"
@@ -269,6 +308,96 @@
         "operator": {
           "type": "string",
           "title": "创建人"
+        },
+        "survey_codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "问卷code"
+        }
+      }
+    },
+    "check_dictCheckDictInfoResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "check_code": {
+          "type": "string",
+          "title": "唯一标识"
+        },
+        "enable": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态 1开启 -1停用"
+        },
+        "check_name": {
+          "type": "string",
+          "title": "检查名称"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "operator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "survey_codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "问卷code"
+        },
+        "operation_time": {
+          "type": "string",
+          "title": "创建时间"
+        }
+      }
+    },
+    "check_dictCheckDictList": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "check_code": {
+          "type": "string",
+          "title": "唯一标识"
+        },
+        "enable": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态 1开启 -1停用"
+        },
+        "check_name": {
+          "type": "string",
+          "title": "检查名称"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "operator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "survey_codes": {
+          "type": "string",
+          "title": "问卷code"
+        },
+        "operation_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "relation_body_position": {
+          "type": "string",
+          "title": "关联体位"
         }
       }
     },
@@ -284,7 +413,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/check_dictCheckDict"
+            "$ref": "#/definitions/check_dictCheckDictList"
           }
         }
       }
@@ -307,6 +436,17 @@
         "operator": {
           "type": "string",
           "title": "创建人"
+        },
+        "survey_codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "问卷code"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
         }
       }
     },

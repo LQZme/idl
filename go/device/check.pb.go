@@ -43,10 +43,10 @@ type ClinicCheckQueryDtoRequest struct {
 	StartTime *string `protobuf:"bytes,7,opt,name=startTime,proto3,oneof" json:"startTime,omitempty"`
 	// 结束时间  2023-09-11 19:33
 	EndTime *string `protobuf:"bytes,8,opt,name=endTime,proto3,oneof" json:"endTime,omitempty"`
-	 
+
 	// 当前页  必填
 	Current int32 `protobuf:"varint,9,opt,name=current,proto3" json:"current,omitempty" binding:"required"`
-	 
+
 	// 每页显示条数  必填
 	Size int32 `protobuf:"varint,10,opt,name=size,proto3" json:"size,omitempty" binding:"required"`
 }
@@ -159,7 +159,6 @@ type DeviceCheckQueryDtoRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	 
 	// 设备sn号  必填
 	Sn string `protobuf:"bytes,1,opt,name=sn,proto3" json:"sn,omitempty" binding:"required"`
 	// 用户名
@@ -174,7 +173,7 @@ type DeviceCheckQueryDtoRequest struct {
 	StartTime *string `protobuf:"bytes,6,opt,name=startTime,proto3,oneof" json:"startTime,omitempty"`
 	// 结束时间  2023-09-11 19:33
 	EndTime *string `protobuf:"bytes,7,opt,name=endTime,proto3,oneof" json:"endTime,omitempty"`
-	 
+
 	// 当前页  必填
 	Current int32 `protobuf:"varint,8,opt,name=current,proto3" json:"current,omitempty" binding:"required"`
 	// 每页显示条数  必填
@@ -362,23 +361,23 @@ type InfraredDataRequest struct {
 	MsgId *string `protobuf:"bytes,1,opt,name=msgId,proto3,oneof" json:"msgId,omitempty"`
 	// 图像温度数组不能为空,List<int64>
 	Temperatures []int32 `protobuf:"varint,2,rep,packed,name=temperatures,proto3" json:"temperatures,omitempty"`
-	 
+
 	// 温度系数,不能为空  示例：如温度为23.35℃，  温度系数为100  则图像温度数组中的温度点为2335 温度系数为100
 	TemperatureCoefficient int32 `protobuf:"varint,3,opt,name=temperatureCoefficient,proto3" json:"temperatureCoefficient,omitempty" binding:"required"`
-	 
+
 	// 图像宽度，不能为空，单位为像素
 	ImageWidth int32 `protobuf:"varint,4,opt,name=imageWidth,proto3" json:"imageWidth,omitempty" binding:"required"`
-	 
+
 	// 图像高度，不能为空，单位为像素
 	ImageHeight int32 `protobuf:"varint,5,opt,name=imageHeight,proto3" json:"imageHeight,omitempty" binding:"required"`
-	 
+
 	// 体位类型 mianbuQian 代表 面部前位 mianbuHou 代表 面部后位 cemianZuo 代表 侧面左位 cemianYou 代表 侧面右位 jushouQian 代表 举手前位 xiongbuQian 代表 胸部前位 xiongbuHou 代表 胸部后位 jushouHou 代表 举手后位 zhengtiHou 代表 整体后位 zhengtiQian 代表 整体前位 zhengtiZuo 代表 整体左位 zhengtiYou 代表 整体右位
 	PositionType string `protobuf:"bytes,6,opt,name=positionType,proto3" json:"positionType,omitempty" binding:"required"`
 	// 采集时间 格式: yyyy-MM-dd HH:mm:ss  非必传，如果不传值默认为请求时间
 	AcquisitionTime *string `protobuf:"bytes,7,opt,name=acquisitionTime,proto3,oneof" json:"acquisitionTime,omitempty"`
 	// 环境参数类
 	EnvironParams []*EnvironParamRequest `protobuf:"bytes,8,rep,name=environParams,proto3" json:"environParams,omitempty"`
-	 
+
 	// 设备sn号
 	Sn string `protobuf:"bytes,9,opt,name=sn,proto3" json:"sn,omitempty" binding:"required"`
 	// 检查id
@@ -854,9 +853,9 @@ type CheckRecordVo struct {
 	Age *int64 `protobuf:"varint,9,opt,name=age,proto3,oneof" json:"age,omitempty"`
 	// 检查类别 1.红外检查 2.舌面检查
 	CheckType *int64 `protobuf:"varint,10,opt,name=checkType,proto3,oneof" json:"checkType,omitempty"`
-	// 检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
+	// 检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)
 	Project *int64 `protobuf:"varint,11,opt,name=project,proto3,oneof" json:"project,omitempty"`
-	// 检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
+	// 检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)
 	ProjectName *string `protobuf:"bytes,12,opt,name=projectName,proto3,oneof" json:"projectName,omitempty"`
 	// 检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
 	CheckStatus *int64 `protobuf:"varint,13,opt,name=checkStatus,proto3,oneof" json:"checkStatus,omitempty"`
@@ -1045,7 +1044,6 @@ type CreateCheckRecordInsertDtoRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	 
 	// 设备sn号  必填
 	Sn string `protobuf:"bytes,1,opt,name=sn,proto3" json:"sn,omitempty" binding:"required"`
 	// 创建实体
@@ -1124,7 +1122,7 @@ type CheckRecord struct {
 	Age *int64 `protobuf:"varint,9,opt,name=age,proto3,oneof" json:"age,omitempty"`
 	// 检查类别 1.红外检查 2.舌面检查
 	CheckType *int64 `protobuf:"varint,10,opt,name=checkType,proto3,oneof" json:"checkType,omitempty"`
-	// 检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)
+	// 检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)
 	Project *int64 `protobuf:"varint,11,opt,name=project,proto3,oneof" json:"project,omitempty"`
 	// 检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
 	CheckStatus *int64 `protobuf:"varint,12,opt,name=checkStatus,proto3,oneof" json:"checkStatus,omitempty"`
@@ -1299,7 +1297,6 @@ type DeviceSnRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	 
 	// 设备sn号
 	Sn string `protobuf:"bytes,1,opt,name=sn,proto3" json:"sn,omitempty" binding:"required"`
 }
@@ -1400,7 +1397,7 @@ type CheckAliasVo struct {
 	Id int32 `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
 	// 机构code
 	ClinicCode string `protobuf:"bytes,2,opt,name=clinicCode,proto3" json:"clinicCode,omitempty"`
-	// 设备实际识别的服务code
+	// 设备实际识别的服务code  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)
 	Project int64 `protobuf:"varint,3,opt,name=project,proto3" json:"project,omitempty"`
 	// 设备实际识别的服务名称
 	ProjectName string `protobuf:"bytes,4,opt,name=projectName,proto3" json:"projectName,omitempty"`
@@ -1489,10 +1486,9 @@ type CheckIdStatusRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	 
 	// 检查id
 	CheckId string `protobuf:"bytes,1,opt,name=checkId,proto3" json:"checkId,omitempty" binding:"required"`
-	 
+
 	// 检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
 	CheckStatus int64 `protobuf:"varint,2,opt,name=checkStatus,proto3" json:"checkStatus,omitempty" binding:"required"`
 }
@@ -1557,7 +1553,7 @@ type CheckLastRequest struct {
 	VisitNo *string `protobuf:"bytes,3,opt,name=visitNo,proto3,oneof" json:"visitNo,omitempty"`
 	// 检查类别 1.红外检查 2.舌面检查
 	CheckType *int32 `protobuf:"varint,4,opt,name=checkType,proto3,oneof" json:"checkType,omitempty"`
-	// 检查项目 2舌面检查  5 全身检查 6 头面检查
+	// 检查项目 2舌面检查  5 全身检查 6 头面检查  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别)
 	Project *int32 `protobuf:"varint,5,opt,name=project,proto3,oneof" json:"project,omitempty"`
 }
 

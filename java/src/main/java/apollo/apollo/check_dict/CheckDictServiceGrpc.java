@@ -46,6 +46,37 @@ public final class CheckDictServiceGrpc {
     return getListMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.CheckDictInfoRequest,
+      apollo.check_dict.CheckDictClass.CheckDictInfoResponse> getInfoMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "Info",
+      requestType = apollo.check_dict.CheckDictClass.CheckDictInfoRequest.class,
+      responseType = apollo.check_dict.CheckDictClass.CheckDictInfoResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.CheckDictInfoRequest,
+      apollo.check_dict.CheckDictClass.CheckDictInfoResponse> getInfoMethod() {
+    io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.CheckDictInfoRequest, apollo.check_dict.CheckDictClass.CheckDictInfoResponse> getInfoMethod;
+    if ((getInfoMethod = CheckDictServiceGrpc.getInfoMethod) == null) {
+      synchronized (CheckDictServiceGrpc.class) {
+        if ((getInfoMethod = CheckDictServiceGrpc.getInfoMethod) == null) {
+          CheckDictServiceGrpc.getInfoMethod = getInfoMethod =
+              io.grpc.MethodDescriptor.<apollo.check_dict.CheckDictClass.CheckDictInfoRequest, apollo.check_dict.CheckDictClass.CheckDictInfoResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Info"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.check_dict.CheckDictClass.CheckDictInfoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.check_dict.CheckDictClass.CheckDictInfoResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new CheckDictServiceMethodDescriptorSupplier("Info"))
+              .build();
+        }
+      }
+    }
+    return getInfoMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<apollo.check_dict.CheckDictClass.CheckDictStatusRequest,
       com.google.protobuf.Empty> getChangeStatusMethod;
 
@@ -230,6 +261,16 @@ public final class CheckDictServiceGrpc {
 
     /**
      * <pre>
+     * 获取检查详情
+     * </pre>
+     */
+    public void info(apollo.check_dict.CheckDictClass.CheckDictInfoRequest request,
+        io.grpc.stub.StreamObserver<apollo.check_dict.CheckDictClass.CheckDictInfoResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getInfoMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 启用、停用
      * </pre>
      */
@@ -277,6 +318,13 @@ public final class CheckDictServiceGrpc {
                 apollo.check_dict.CheckDictClass.CheckDictRequest,
                 apollo.check_dict.CheckDictClass.CheckDictListResponse>(
                   this, METHODID_LIST)))
+          .addMethod(
+            getInfoMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.check_dict.CheckDictClass.CheckDictInfoRequest,
+                apollo.check_dict.CheckDictClass.CheckDictInfoResponse>(
+                  this, METHODID_INFO)))
           .addMethod(
             getChangeStatusMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -332,6 +380,17 @@ public final class CheckDictServiceGrpc {
         io.grpc.stub.StreamObserver<apollo.check_dict.CheckDictClass.CheckDictListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 获取检查详情
+     * </pre>
+     */
+    public void info(apollo.check_dict.CheckDictClass.CheckDictInfoRequest request,
+        io.grpc.stub.StreamObserver<apollo.check_dict.CheckDictClass.CheckDictInfoResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getInfoMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -405,6 +464,16 @@ public final class CheckDictServiceGrpc {
 
     /**
      * <pre>
+     * 获取检查详情
+     * </pre>
+     */
+    public apollo.check_dict.CheckDictClass.CheckDictInfoResponse info(apollo.check_dict.CheckDictClass.CheckDictInfoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getInfoMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * 启用、停用
      * </pre>
      */
@@ -471,6 +540,17 @@ public final class CheckDictServiceGrpc {
 
     /**
      * <pre>
+     * 获取检查详情
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.check_dict.CheckDictClass.CheckDictInfoResponse> info(
+        apollo.check_dict.CheckDictClass.CheckDictInfoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getInfoMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 启用、停用
      * </pre>
      */
@@ -515,10 +595,11 @@ public final class CheckDictServiceGrpc {
   }
 
   private static final int METHODID_LIST = 0;
-  private static final int METHODID_CHANGE_STATUS = 1;
-  private static final int METHODID_CREATE = 2;
-  private static final int METHODID_UPDATE = 3;
-  private static final int METHODID_DELETE = 4;
+  private static final int METHODID_INFO = 1;
+  private static final int METHODID_CHANGE_STATUS = 2;
+  private static final int METHODID_CREATE = 3;
+  private static final int METHODID_UPDATE = 4;
+  private static final int METHODID_DELETE = 5;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -540,6 +621,10 @@ public final class CheckDictServiceGrpc {
         case METHODID_LIST:
           serviceImpl.list((apollo.check_dict.CheckDictClass.CheckDictRequest) request,
               (io.grpc.stub.StreamObserver<apollo.check_dict.CheckDictClass.CheckDictListResponse>) responseObserver);
+          break;
+        case METHODID_INFO:
+          serviceImpl.info((apollo.check_dict.CheckDictClass.CheckDictInfoRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.check_dict.CheckDictClass.CheckDictInfoResponse>) responseObserver);
           break;
         case METHODID_CHANGE_STATUS:
           serviceImpl.changeStatus((apollo.check_dict.CheckDictClass.CheckDictStatusRequest) request,
@@ -619,6 +704,7 @@ public final class CheckDictServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new CheckDictServiceFileDescriptorSupplier())
               .addMethod(getListMethod())
+              .addMethod(getInfoMethod())
               .addMethod(getChangeStatusMethod())
               .addMethod(getCreateMethod())
               .addMethod(getUpdateMethod())
