@@ -107,6 +107,26 @@ public final class BodyPositionOuterClass {
      */
     com.google.protobuf.ByteString
         getImgBytes();
+
+    /**
+     * <pre>
+     *创建人
+     * </pre>
+     *
+     * <code>string operator = 6;</code>
+     * @return The operator.
+     */
+    java.lang.String getOperator();
+    /**
+     * <pre>
+     *创建人
+     * </pre>
+     *
+     * <code>string operator = 6;</code>
+     * @return The bytes for operator.
+     */
+    com.google.protobuf.ByteString
+        getOperatorBytes();
   }
   /**
    * Protobuf type {@code apollo.body_position.BodyPositionRequest}
@@ -125,6 +145,7 @@ public final class BodyPositionOuterClass {
       positionName_ = "";
       remark_ = "";
       img_ = "";
+      operator_ = "";
     }
 
     @java.lang.Override
@@ -350,6 +371,53 @@ public final class BodyPositionOuterClass {
       }
     }
 
+    public static final int OPERATOR_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object operator_ = "";
+    /**
+     * <pre>
+     *创建人
+     * </pre>
+     *
+     * <code>string operator = 6;</code>
+     * @return The operator.
+     */
+    @java.lang.Override
+    public java.lang.String getOperator() {
+      java.lang.Object ref = operator_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        operator_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *创建人
+     * </pre>
+     *
+     * <code>string operator = 6;</code>
+     * @return The bytes for operator.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOperatorBytes() {
+      java.lang.Object ref = operator_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        operator_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -379,6 +447,9 @@ public final class BodyPositionOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(img_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, img_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, operator_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -403,6 +474,9 @@ public final class BodyPositionOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(img_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, img_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, operator_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -429,6 +503,8 @@ public final class BodyPositionOuterClass {
           .equals(other.getRemark())) return false;
       if (!getImg()
           .equals(other.getImg())) return false;
+      if (!getOperator()
+          .equals(other.getOperator())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -451,6 +527,8 @@ public final class BodyPositionOuterClass {
       hash = (53 * hash) + getRemark().hashCode();
       hash = (37 * hash) + IMG_FIELD_NUMBER;
       hash = (53 * hash) + getImg().hashCode();
+      hash = (37 * hash) + OPERATOR_FIELD_NUMBER;
+      hash = (53 * hash) + getOperator().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -587,6 +665,7 @@ public final class BodyPositionOuterClass {
         positionName_ = "";
         remark_ = "";
         img_ = "";
+        operator_ = "";
         return this;
       }
 
@@ -634,6 +713,9 @@ public final class BodyPositionOuterClass {
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.img_ = img_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.operator_ = operator_;
         }
       }
 
@@ -704,6 +786,11 @@ public final class BodyPositionOuterClass {
           bitField0_ |= 0x00000010;
           onChanged();
         }
+        if (!other.getOperator().isEmpty()) {
+          operator_ = other.operator_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -755,6 +842,11 @@ public final class BodyPositionOuterClass {
                 bitField0_ |= 0x00000010;
                 break;
               } // case 42
+              case 50: {
+                operator_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1180,6 +1272,98 @@ public final class BodyPositionOuterClass {
         checkByteStringIsUtf8(value);
         img_ = value;
         bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object operator_ = "";
+      /**
+       * <pre>
+       *创建人
+       * </pre>
+       *
+       * <code>string operator = 6;</code>
+       * @return The operator.
+       */
+      public java.lang.String getOperator() {
+        java.lang.Object ref = operator_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          operator_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建人
+       * </pre>
+       *
+       * <code>string operator = 6;</code>
+       * @return The bytes for operator.
+       */
+      public com.google.protobuf.ByteString
+          getOperatorBytes() {
+        java.lang.Object ref = operator_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          operator_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建人
+       * </pre>
+       *
+       * <code>string operator = 6;</code>
+       * @param value The operator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOperator(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        operator_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建人
+       * </pre>
+       *
+       * <code>string operator = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOperator() {
+        operator_ = getDefaultInstance().getOperator();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建人
+       * </pre>
+       *
+       * <code>string operator = 6;</code>
+       * @param value The bytes for operator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOperatorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        operator_ = value;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -3451,6 +3635,26 @@ public final class BodyPositionOuterClass {
      * @return The status.
      */
     long getStatus();
+
+    /**
+     * <pre>
+     *创建人
+     * </pre>
+     *
+     * <code>string operator = 3;</code>
+     * @return The operator.
+     */
+    java.lang.String getOperator();
+    /**
+     * <pre>
+     *创建人
+     * </pre>
+     *
+     * <code>string operator = 3;</code>
+     * @return The bytes for operator.
+     */
+    com.google.protobuf.ByteString
+        getOperatorBytes();
   }
   /**
    * Protobuf type {@code apollo.body_position.BodyPositionStatusRequest}
@@ -3466,6 +3670,7 @@ public final class BodyPositionOuterClass {
     }
     private BodyPositionStatusRequest() {
       positionCode_ = "";
+      operator_ = "";
     }
 
     @java.lang.Override
@@ -3550,6 +3755,53 @@ public final class BodyPositionOuterClass {
       return status_;
     }
 
+    public static final int OPERATOR_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object operator_ = "";
+    /**
+     * <pre>
+     *创建人
+     * </pre>
+     *
+     * <code>string operator = 3;</code>
+     * @return The operator.
+     */
+    @java.lang.Override
+    public java.lang.String getOperator() {
+      java.lang.Object ref = operator_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        operator_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *创建人
+     * </pre>
+     *
+     * <code>string operator = 3;</code>
+     * @return The bytes for operator.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOperatorBytes() {
+      java.lang.Object ref = operator_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        operator_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3570,6 +3822,9 @@ public final class BodyPositionOuterClass {
       if (status_ != 0L) {
         output.writeInt64(2, status_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, operator_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3585,6 +3840,9 @@ public final class BodyPositionOuterClass {
       if (status_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(2, status_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operator_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, operator_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3605,6 +3863,8 @@ public final class BodyPositionOuterClass {
           .equals(other.getPositionCode())) return false;
       if (getStatus()
           != other.getStatus()) return false;
+      if (!getOperator()
+          .equals(other.getOperator())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3621,6 +3881,8 @@ public final class BodyPositionOuterClass {
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getStatus());
+      hash = (37 * hash) + OPERATOR_FIELD_NUMBER;
+      hash = (53 * hash) + getOperator().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3754,6 +4016,7 @@ public final class BodyPositionOuterClass {
         bitField0_ = 0;
         positionCode_ = "";
         status_ = 0L;
+        operator_ = "";
         return this;
       }
 
@@ -3792,6 +4055,9 @@ public final class BodyPositionOuterClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.status_ = status_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.operator_ = operator_;
         }
       }
 
@@ -3847,6 +4113,11 @@ public final class BodyPositionOuterClass {
         if (other.getStatus() != 0L) {
           setStatus(other.getStatus());
         }
+        if (!other.getOperator().isEmpty()) {
+          operator_ = other.operator_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3883,6 +4154,11 @@ public final class BodyPositionOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
+              case 26: {
+                operator_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4032,6 +4308,98 @@ public final class BodyPositionOuterClass {
       public Builder clearStatus() {
         bitField0_ = (bitField0_ & ~0x00000002);
         status_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object operator_ = "";
+      /**
+       * <pre>
+       *创建人
+       * </pre>
+       *
+       * <code>string operator = 3;</code>
+       * @return The operator.
+       */
+      public java.lang.String getOperator() {
+        java.lang.Object ref = operator_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          operator_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建人
+       * </pre>
+       *
+       * <code>string operator = 3;</code>
+       * @return The bytes for operator.
+       */
+      public com.google.protobuf.ByteString
+          getOperatorBytes() {
+        java.lang.Object ref = operator_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          operator_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建人
+       * </pre>
+       *
+       * <code>string operator = 3;</code>
+       * @param value The operator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOperator(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        operator_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建人
+       * </pre>
+       *
+       * <code>string operator = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOperator() {
+        operator_ = getDefaultInstance().getOperator();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建人
+       * </pre>
+       *
+       * <code>string operator = 3;</code>
+       * @param value The bytes for operator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOperatorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        operator_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -7253,36 +7621,37 @@ public final class BodyPositionOuterClass {
       "\n(apollo/body_position/body_position.pro" +
       "to\022\024apollo.body_position\032\034google/api/ann" +
       "otations.proto\032\033google/protobuf/empty.pr" +
-      "oto\"l\n\023BodyPositionRequest\022\n\n\002id\030\004 \001(\003\022\025" +
+      "oto\"~\n\023BodyPositionRequest\022\n\n\002id\030\004 \001(\003\022\025" +
       "\n\rposition_code\030\001 \001(\t\022\025\n\rposition_name\030\002" +
-      " \001(\t\022\016\n\006remark\030\003 \001(\t\022\013\n\003img\030\005 \001(\t\"\"\n\024Bod" +
-      "yPositionResponse\022\n\n\002id\030\001 \001(\003\"\237\001\n\014BodyPo" +
-      "sition\022\n\n\002id\030\001 \001(\003\022\025\n\rposition_code\030\002 \001(" +
-      "\t\022\025\n\rposition_name\030\003 \001(\t\022\013\n\003img\030\004 \001(\t\022\016\n" +
-      "\006remark\030\005 \001(\t\022\016\n\006status\030\006 \001(\003\022\020\n\010operato" +
-      "r\030\007 \001(\t\022\026\n\016operation_time\030\010 \001(\t\"B\n\031BodyP" +
-      "ositionStatusRequest\022\025\n\rposition_code\030\001 " +
-      "\001(\t\022\016\n\006status\030\002 \001(\003\"U\n\013ListRequest\022\025\n\rpo" +
-      "sition_name\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\022\014\n\004pag" +
-      "e\030\003 \001(\003\022\021\n\tpage_size\030\004 \001(\003\"P\n\014ListRespon" +
-      "se\022\r\n\005total\030\001 \001(\003\0221\n\005items\030\002 \003(\0132\".apoll" +
-      "o.body_position.BodyPosition\"\204\001\n\021BodyPos" +
-      "itionCheck\022\n\n\002id\030\001 \001(\003\022\025\n\rposition_code\030" +
-      "\002 \001(\t\022\022\n\ncheck_code\030\003 \001(\t\022\016\n\006remark\030\004 \001(" +
-      "\t\022\020\n\010operator\030\005 \001(\t\022\026\n\016operation_time\030\006 " +
-      "\001(\t2\204\003\n\023BodyPositionService\022h\n\004List\022!.ap" +
-      "ollo.body_position.ListRequest\032\".apollo." +
-      "body_position.ListResponse\"\031\202\323\344\223\002\023\022\021/v1/" +
-      "body_position\022{\n\004Save\022).apollo.body_posi" +
-      "tion.BodyPositionRequest\032*.apollo.body_p" +
-      "osition.BodyPositionResponse\"\034\202\323\344\223\002\026\"\021/v" +
-      "1/body_position:\001*\022\205\001\n\014ChangeStatus\022/.ap" +
-      "ollo.body_position.BodyPositionStatusReq" +
-      "uest\032\026.google.protobuf.Empty\",\202\323\344\223\002&\032!/v" +
-      "1/body_position/{position_code}:\001*Bf\n\024ap" +
-      "ollo.body_positionB\026BodyPositionOuterCla" +
-      "ssZ6gitlab.yzygs.com/physician/idl/go/ap" +
-      "ollo/body_positionb\006proto3"
+      " \001(\t\022\016\n\006remark\030\003 \001(\t\022\013\n\003img\030\005 \001(\t\022\020\n\010ope" +
+      "rator\030\006 \001(\t\"\"\n\024BodyPositionResponse\022\n\n\002i" +
+      "d\030\001 \001(\003\"\237\001\n\014BodyPosition\022\n\n\002id\030\001 \001(\003\022\025\n\r" +
+      "position_code\030\002 \001(\t\022\025\n\rposition_name\030\003 \001" +
+      "(\t\022\013\n\003img\030\004 \001(\t\022\016\n\006remark\030\005 \001(\t\022\016\n\006statu" +
+      "s\030\006 \001(\003\022\020\n\010operator\030\007 \001(\t\022\026\n\016operation_t" +
+      "ime\030\010 \001(\t\"T\n\031BodyPositionStatusRequest\022\025" +
+      "\n\rposition_code\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\022\020\n" +
+      "\010operator\030\003 \001(\t\"U\n\013ListRequest\022\025\n\rpositi" +
+      "on_name\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\022\014\n\004page\030\003 " +
+      "\001(\003\022\021\n\tpage_size\030\004 \001(\003\"P\n\014ListResponse\022\r" +
+      "\n\005total\030\001 \001(\003\0221\n\005items\030\002 \003(\0132\".apollo.bo" +
+      "dy_position.BodyPosition\"\204\001\n\021BodyPositio" +
+      "nCheck\022\n\n\002id\030\001 \001(\003\022\025\n\rposition_code\030\002 \001(" +
+      "\t\022\022\n\ncheck_code\030\003 \001(\t\022\016\n\006remark\030\004 \001(\t\022\020\n" +
+      "\010operator\030\005 \001(\t\022\026\n\016operation_time\030\006 \001(\t2" +
+      "\204\003\n\023BodyPositionService\022h\n\004List\022!.apollo" +
+      ".body_position.ListRequest\032\".apollo.body" +
+      "_position.ListResponse\"\031\202\323\344\223\002\023\022\021/v1/body" +
+      "_position\022{\n\004Save\022).apollo.body_position" +
+      ".BodyPositionRequest\032*.apollo.body_posit" +
+      "ion.BodyPositionResponse\"\034\202\323\344\223\002\026\"\021/v1/bo" +
+      "dy_position:\001*\022\205\001\n\014ChangeStatus\022/.apollo" +
+      ".body_position.BodyPositionStatusRequest" +
+      "\032\026.google.protobuf.Empty\",\202\323\344\223\002&\032!/v1/bo" +
+      "dy_position/{position_code}:\001*Bf\n\024apollo" +
+      ".body_positionB\026BodyPositionOuterClassZ6" +
+      "gitlab.yzygs.com/physician/idl/go/apollo" +
+      "/body_positionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -7295,7 +7664,7 @@ public final class BodyPositionOuterClass {
     internal_static_apollo_body_position_BodyPositionRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_body_position_BodyPositionRequest_descriptor,
-        new java.lang.String[] { "Id", "PositionCode", "PositionName", "Remark", "Img", });
+        new java.lang.String[] { "Id", "PositionCode", "PositionName", "Remark", "Img", "Operator", });
     internal_static_apollo_body_position_BodyPositionResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_body_position_BodyPositionResponse_fieldAccessorTable = new
@@ -7313,7 +7682,7 @@ public final class BodyPositionOuterClass {
     internal_static_apollo_body_position_BodyPositionStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_body_position_BodyPositionStatusRequest_descriptor,
-        new java.lang.String[] { "PositionCode", "Status", });
+        new java.lang.String[] { "PositionCode", "Status", "Operator", });
     internal_static_apollo_body_position_ListRequest_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_body_position_ListRequest_fieldAccessorTable = new

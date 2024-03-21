@@ -1520,6 +1520,10 @@
 						"required": true,
 						"schema": {
 							"properties": {
+								"operator": {
+									"title": "创建人",
+									"type": "string"
+								},
 								"status": {
 									"format": "int64",
 									"title": "状态 1启用 -1停用",
@@ -10449,6 +10453,10 @@
 				},
 				"img": {
 					"title": "图片地址",
+					"type": "string"
+				},
+				"operator": {
+					"title": "创建人",
 					"type": "string"
 				},
 				"position_code": {

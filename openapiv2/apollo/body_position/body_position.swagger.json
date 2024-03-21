@@ -139,6 +139,10 @@
                   "type": "string",
                   "format": "int64",
                   "title": "状态 1启用 -1停用"
+                },
+                "operator": {
+                  "type": "string",
+                  "title": "创建人"
                 }
               }
             }
@@ -213,6 +217,10 @@
         "img": {
           "type": "string",
           "title": "图片地址"
+        },
+        "operator": {
+          "type": "string",
+          "title": "创建人"
         }
       }
     },

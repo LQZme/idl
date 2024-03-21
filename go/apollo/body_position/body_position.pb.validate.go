@@ -67,6 +67,8 @@ func (m *BodyPositionRequest) validate(all bool) error {
 
 	// no validation rules for Img
 
+	// no validation rules for Operator
+
 	if len(errors) > 0 {
 		return BodyPositionRequestMultiError(errors)
 	}
@@ -391,6 +393,8 @@ func (m *BodyPositionStatusRequest) validate(all bool) error {
 	// no validation rules for PositionCode
 
 	// no validation rules for Status
+
+	// no validation rules for Operator
 
 	if len(errors) > 0 {
 		return BodyPositionStatusRequestMultiError(errors)
