@@ -182,10 +182,12 @@ message West {
 message CHNItem {
   string item = 1;
   int32 syndrome = 2;
+  string name = 3;
 }
 
 message WestItem {
   string item = 1;
   int32 cycle = 2;
+  string name = 3;
 }
 
