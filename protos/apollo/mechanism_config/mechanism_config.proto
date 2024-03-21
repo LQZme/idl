@@ -77,9 +77,15 @@ message SystemConfig {
   string dict_type = 6; // 字典类型  'check' 检查
   string config_value = 7; // 配置项序列化
   int64  scope = 8; //范围，1全局 2机构
-  string  report_ids = 9; //关联报告
+  string  report_versions = 9; //关联报告
   string  operator = 10; //操作人
   string  operation_time = 11; //操作时间
+}
+
+message ReportVersion {
+  string  report_version_id = 1; //报告id
+  string  report_version = 2; //报告版本
+  string  report_name = 3; //报告名称
 }
 
 // 机构授权表
@@ -122,8 +128,7 @@ message ConfigItems {
   string  config_value = 4; // 配置值
   string dict_type    = 9; //字典类型  'check' 检查
   string dict_name    = 10; //字典名称
-  repeated string  report_ids = 5; //关联报告 = 4;
-  repeated string  report_names = 6; //关联报告名称 = 4;
+  repeated ReportVersion  report_versions = 5; //关联报告 = 4;
   int64 id  = 7; //id
   string  operator = 12; //操作人
   string  operation_time = 13; //操作时间
