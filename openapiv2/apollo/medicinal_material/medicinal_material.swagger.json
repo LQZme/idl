@@ -238,6 +238,16 @@
         "pinyin": {
           "type": "string",
           "title": "拼音全拼"
+        },
+        "max_limit_quantity": {
+          "type": "string",
+          "format": "int64",
+          "title": "最高限制数量"
+        },
+        "toxicity": {
+          "type": "string",
+          "format": "int64",
+          "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
         }
       },
       "title": "药材字典表"
