@@ -888,7 +888,10 @@
           "format": "int64"
         },
         "content": {
-          "type": "string"
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
         },
         "tongue": {
           "type": "array",
@@ -904,6 +907,13 @@
         },
         "ai_recommend": {
           "type": "boolean"
+        },
+        "main_suit_free_input_content": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "用户自定义输入的主诉"
         }
       }
     },

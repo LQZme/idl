@@ -502,8 +502,6 @@ func (m *ConsultationRequest) validate(all bool) error {
 
 	// no validation rules for Age
 
-	// no validation rules for Content
-
 	// no validation rules for AiRecommend
 
 	if len(errors) > 0 {

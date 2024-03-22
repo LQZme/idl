@@ -2289,16 +2289,29 @@ public final class QiboConsultationClass {
     long getAge();
 
     /**
-     * <code>string content = 6;</code>
-     * @return The content.
+     * <code>repeated string content = 6;</code>
+     * @return A list containing the content.
      */
-    java.lang.String getContent();
+    java.util.List<java.lang.String>
+        getContentList();
     /**
-     * <code>string content = 6;</code>
-     * @return The bytes for content.
+     * <code>repeated string content = 6;</code>
+     * @return The count of content.
+     */
+    int getContentCount();
+    /**
+     * <code>repeated string content = 6;</code>
+     * @param index The index of the element to return.
+     * @return The content at the given index.
+     */
+    java.lang.String getContent(int index);
+    /**
+     * <code>repeated string content = 6;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the content at the given index.
      */
     com.google.protobuf.ByteString
-        getContentBytes();
+        getContentBytes(int index);
 
     /**
      * <code>repeated string tongue = 7;</code>
@@ -2355,6 +2368,47 @@ public final class QiboConsultationClass {
      * @return The aiRecommend.
      */
     boolean getAiRecommend();
+
+    /**
+     * <pre>
+     * 用户自定义输入的主诉
+     * </pre>
+     *
+     * <code>repeated string main_suit_free_input_content = 10;</code>
+     * @return A list containing the mainSuitFreeInputContent.
+     */
+    java.util.List<java.lang.String>
+        getMainSuitFreeInputContentList();
+    /**
+     * <pre>
+     * 用户自定义输入的主诉
+     * </pre>
+     *
+     * <code>repeated string main_suit_free_input_content = 10;</code>
+     * @return The count of mainSuitFreeInputContent.
+     */
+    int getMainSuitFreeInputContentCount();
+    /**
+     * <pre>
+     * 用户自定义输入的主诉
+     * </pre>
+     *
+     * <code>repeated string main_suit_free_input_content = 10;</code>
+     * @param index The index of the element to return.
+     * @return The mainSuitFreeInputContent at the given index.
+     */
+    java.lang.String getMainSuitFreeInputContent(int index);
+    /**
+     * <pre>
+     * 用户自定义输入的主诉
+     * </pre>
+     *
+     * <code>repeated string main_suit_free_input_content = 10;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the mainSuitFreeInputContent at the given index.
+     */
+    com.google.protobuf.ByteString
+        getMainSuitFreeInputContentBytes(int index);
   }
   /**
    * Protobuf type {@code apollo.qibo_consultation.ConsultationRequest}
@@ -2372,10 +2426,13 @@ public final class QiboConsultationClass {
       mainSuit_ = java.util.Collections.emptyList();
       status_ = java.util.Collections.emptyList();
       operationStatus_ = java.util.Collections.emptyList();
-      content_ = "";
+      content_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
       tongue_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
       pulse_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      mainSuitFreeInputContent_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
@@ -2590,41 +2647,39 @@ public final class QiboConsultationClass {
 
     public static final int CONTENT_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object content_ = "";
+    private com.google.protobuf.LazyStringArrayList content_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
-     * <code>string content = 6;</code>
-     * @return The content.
+     * <code>repeated string content = 6;</code>
+     * @return A list containing the content.
      */
-    @java.lang.Override
-    public java.lang.String getContent() {
-      java.lang.Object ref = content_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        content_ = s;
-        return s;
-      }
+    public com.google.protobuf.ProtocolStringList
+        getContentList() {
+      return content_;
     }
     /**
-     * <code>string content = 6;</code>
-     * @return The bytes for content.
+     * <code>repeated string content = 6;</code>
+     * @return The count of content.
      */
-    @java.lang.Override
+    public int getContentCount() {
+      return content_.size();
+    }
+    /**
+     * <code>repeated string content = 6;</code>
+     * @param index The index of the element to return.
+     * @return The content at the given index.
+     */
+    public java.lang.String getContent(int index) {
+      return content_.get(index);
+    }
+    /**
+     * <code>repeated string content = 6;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the content at the given index.
+     */
     public com.google.protobuf.ByteString
-        getContentBytes() {
-      java.lang.Object ref = content_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        content_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+        getContentBytes(int index) {
+      return content_.getByteString(index);
     }
 
     public static final int TONGUE_FIELD_NUMBER = 7;
@@ -2712,6 +2767,59 @@ public final class QiboConsultationClass {
       return aiRecommend_;
     }
 
+    public static final int MAIN_SUIT_FREE_INPUT_CONTENT_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList mainSuitFreeInputContent_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <pre>
+     * 用户自定义输入的主诉
+     * </pre>
+     *
+     * <code>repeated string main_suit_free_input_content = 10;</code>
+     * @return A list containing the mainSuitFreeInputContent.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getMainSuitFreeInputContentList() {
+      return mainSuitFreeInputContent_;
+    }
+    /**
+     * <pre>
+     * 用户自定义输入的主诉
+     * </pre>
+     *
+     * <code>repeated string main_suit_free_input_content = 10;</code>
+     * @return The count of mainSuitFreeInputContent.
+     */
+    public int getMainSuitFreeInputContentCount() {
+      return mainSuitFreeInputContent_.size();
+    }
+    /**
+     * <pre>
+     * 用户自定义输入的主诉
+     * </pre>
+     *
+     * <code>repeated string main_suit_free_input_content = 10;</code>
+     * @param index The index of the element to return.
+     * @return The mainSuitFreeInputContent at the given index.
+     */
+    public java.lang.String getMainSuitFreeInputContent(int index) {
+      return mainSuitFreeInputContent_.get(index);
+    }
+    /**
+     * <pre>
+     * 用户自定义输入的主诉
+     * </pre>
+     *
+     * <code>repeated string main_suit_free_input_content = 10;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the mainSuitFreeInputContent at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getMainSuitFreeInputContentBytes(int index) {
+      return mainSuitFreeInputContent_.getByteString(index);
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2741,8 +2849,8 @@ public final class QiboConsultationClass {
       if (age_ != 0L) {
         output.writeInt64(5, age_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(content_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, content_);
+      for (int i = 0; i < content_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, content_.getRaw(i));
       }
       for (int i = 0; i < tongue_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, tongue_.getRaw(i));
@@ -2752,6 +2860,9 @@ public final class QiboConsultationClass {
       }
       if (aiRecommend_ != false) {
         output.writeBool(9, aiRecommend_);
+      }
+      for (int i = 0; i < mainSuitFreeInputContent_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, mainSuitFreeInputContent_.getRaw(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -2782,8 +2893,13 @@ public final class QiboConsultationClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(5, age_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(content_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, content_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < content_.size(); i++) {
+          dataSize += computeStringSizeNoTag(content_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getContentList().size();
       }
       {
         int dataSize = 0;
@@ -2804,6 +2920,14 @@ public final class QiboConsultationClass {
       if (aiRecommend_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(9, aiRecommend_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < mainSuitFreeInputContent_.size(); i++) {
+          dataSize += computeStringSizeNoTag(mainSuitFreeInputContent_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getMainSuitFreeInputContentList().size();
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2830,14 +2954,16 @@ public final class QiboConsultationClass {
           != other.getSex()) return false;
       if (getAge()
           != other.getAge()) return false;
-      if (!getContent()
-          .equals(other.getContent())) return false;
+      if (!getContentList()
+          .equals(other.getContentList())) return false;
       if (!getTongueList()
           .equals(other.getTongueList())) return false;
       if (!getPulseList()
           .equals(other.getPulseList())) return false;
       if (getAiRecommend()
           != other.getAiRecommend()) return false;
+      if (!getMainSuitFreeInputContentList()
+          .equals(other.getMainSuitFreeInputContentList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2867,8 +2993,10 @@ public final class QiboConsultationClass {
       hash = (37 * hash) + AGE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAge());
-      hash = (37 * hash) + CONTENT_FIELD_NUMBER;
-      hash = (53 * hash) + getContent().hashCode();
+      if (getContentCount() > 0) {
+        hash = (37 * hash) + CONTENT_FIELD_NUMBER;
+        hash = (53 * hash) + getContentList().hashCode();
+      }
       if (getTongueCount() > 0) {
         hash = (37 * hash) + TONGUE_FIELD_NUMBER;
         hash = (53 * hash) + getTongueList().hashCode();
@@ -2880,6 +3008,10 @@ public final class QiboConsultationClass {
       hash = (37 * hash) + AI_RECOMMEND_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getAiRecommend());
+      if (getMainSuitFreeInputContentCount() > 0) {
+        hash = (37 * hash) + MAIN_SUIT_FREE_INPUT_CONTENT_FIELD_NUMBER;
+        hash = (53 * hash) + getMainSuitFreeInputContentList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3034,12 +3166,15 @@ public final class QiboConsultationClass {
         bitField0_ = (bitField0_ & ~0x00000004);
         sex_ = 0L;
         age_ = 0L;
-        content_ = "";
+        content_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         tongue_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
         pulse_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
         aiRecommend_ = false;
+        mainSuitFreeInputContent_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         return this;
       }
 
@@ -3111,6 +3246,7 @@ public final class QiboConsultationClass {
           result.age_ = age_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
+          content_.makeImmutable();
           result.content_ = content_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -3123,6 +3259,10 @@ public final class QiboConsultationClass {
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.aiRecommend_ = aiRecommend_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          mainSuitFreeInputContent_.makeImmutable();
+          result.mainSuitFreeInputContent_ = mainSuitFreeInputContent_;
         }
       }
 
@@ -3254,9 +3394,14 @@ public final class QiboConsultationClass {
         if (other.getAge() != 0L) {
           setAge(other.getAge());
         }
-        if (!other.getContent().isEmpty()) {
-          content_ = other.content_;
-          bitField0_ |= 0x00000020;
+        if (!other.content_.isEmpty()) {
+          if (content_.isEmpty()) {
+            content_ = other.content_;
+            bitField0_ |= 0x00000020;
+          } else {
+            ensureContentIsMutable();
+            content_.addAll(other.content_);
+          }
           onChanged();
         }
         if (!other.tongue_.isEmpty()) {
@@ -3281,6 +3426,16 @@ public final class QiboConsultationClass {
         }
         if (other.getAiRecommend() != false) {
           setAiRecommend(other.getAiRecommend());
+        }
+        if (!other.mainSuitFreeInputContent_.isEmpty()) {
+          if (mainSuitFreeInputContent_.isEmpty()) {
+            mainSuitFreeInputContent_ = other.mainSuitFreeInputContent_;
+            bitField0_ |= 0x00000200;
+          } else {
+            ensureMainSuitFreeInputContentIsMutable();
+            mainSuitFreeInputContent_.addAll(other.mainSuitFreeInputContent_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -3358,8 +3513,9 @@ public final class QiboConsultationClass {
                 break;
               } // case 40
               case 50: {
-                content_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureContentIsMutable();
+                content_.add(s);
                 break;
               } // case 50
               case 58: {
@@ -3379,6 +3535,12 @@ public final class QiboConsultationClass {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 72
+              case 82: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureMainSuitFreeInputContentIsMutable();
+                mainSuitFreeInputContent_.add(s);
+                break;
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4336,73 +4498,112 @@ public final class QiboConsultationClass {
         return this;
       }
 
-      private java.lang.Object content_ = "";
-      /**
-       * <code>string content = 6;</code>
-       * @return The content.
-       */
-      public java.lang.String getContent() {
-        java.lang.Object ref = content_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          content_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.LazyStringArrayList content_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureContentIsMutable() {
+        if (!content_.isModifiable()) {
+          content_ = new com.google.protobuf.LazyStringArrayList(content_);
         }
+        bitField0_ |= 0x00000020;
       }
       /**
-       * <code>string content = 6;</code>
-       * @return The bytes for content.
+       * <code>repeated string content = 6;</code>
+       * @return A list containing the content.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getContentList() {
+        content_.makeImmutable();
+        return content_;
+      }
+      /**
+       * <code>repeated string content = 6;</code>
+       * @return The count of content.
+       */
+      public int getContentCount() {
+        return content_.size();
+      }
+      /**
+       * <code>repeated string content = 6;</code>
+       * @param index The index of the element to return.
+       * @return The content at the given index.
+       */
+      public java.lang.String getContent(int index) {
+        return content_.get(index);
+      }
+      /**
+       * <code>repeated string content = 6;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the content at the given index.
        */
       public com.google.protobuf.ByteString
-          getContentBytes() {
-        java.lang.Object ref = content_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          content_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+          getContentBytes(int index) {
+        return content_.getByteString(index);
       }
       /**
-       * <code>string content = 6;</code>
+       * <code>repeated string content = 6;</code>
+       * @param index The index to set the value at.
        * @param value The content to set.
        * @return This builder for chaining.
        */
       public Builder setContent(
-          java.lang.String value) {
+          int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        content_ = value;
+        ensureContentIsMutable();
+        content_.set(index, value);
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>string content = 6;</code>
+       * <code>repeated string content = 6;</code>
+       * @param value The content to add.
        * @return This builder for chaining.
        */
-      public Builder clearContent() {
-        content_ = getDefaultInstance().getContent();
-        bitField0_ = (bitField0_ & ~0x00000020);
+      public Builder addContent(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureContentIsMutable();
+        content_.add(value);
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>string content = 6;</code>
-       * @param value The bytes for content to set.
+       * <code>repeated string content = 6;</code>
+       * @param values The content to add.
        * @return This builder for chaining.
        */
-      public Builder setContentBytes(
+      public Builder addAllContent(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureContentIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, content_);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string content = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearContent() {
+        content_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000020);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string content = 6;</code>
+       * @param value The bytes of the content to add.
+       * @return This builder for chaining.
+       */
+      public Builder addContentBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        content_ = value;
+        ensureContentIsMutable();
+        content_.add(value);
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
@@ -4658,6 +4859,153 @@ public final class QiboConsultationClass {
       public Builder clearAiRecommend() {
         bitField0_ = (bitField0_ & ~0x00000100);
         aiRecommend_ = false;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.LazyStringArrayList mainSuitFreeInputContent_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureMainSuitFreeInputContentIsMutable() {
+        if (!mainSuitFreeInputContent_.isModifiable()) {
+          mainSuitFreeInputContent_ = new com.google.protobuf.LazyStringArrayList(mainSuitFreeInputContent_);
+        }
+        bitField0_ |= 0x00000200;
+      }
+      /**
+       * <pre>
+       * 用户自定义输入的主诉
+       * </pre>
+       *
+       * <code>repeated string main_suit_free_input_content = 10;</code>
+       * @return A list containing the mainSuitFreeInputContent.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getMainSuitFreeInputContentList() {
+        mainSuitFreeInputContent_.makeImmutable();
+        return mainSuitFreeInputContent_;
+      }
+      /**
+       * <pre>
+       * 用户自定义输入的主诉
+       * </pre>
+       *
+       * <code>repeated string main_suit_free_input_content = 10;</code>
+       * @return The count of mainSuitFreeInputContent.
+       */
+      public int getMainSuitFreeInputContentCount() {
+        return mainSuitFreeInputContent_.size();
+      }
+      /**
+       * <pre>
+       * 用户自定义输入的主诉
+       * </pre>
+       *
+       * <code>repeated string main_suit_free_input_content = 10;</code>
+       * @param index The index of the element to return.
+       * @return The mainSuitFreeInputContent at the given index.
+       */
+      public java.lang.String getMainSuitFreeInputContent(int index) {
+        return mainSuitFreeInputContent_.get(index);
+      }
+      /**
+       * <pre>
+       * 用户自定义输入的主诉
+       * </pre>
+       *
+       * <code>repeated string main_suit_free_input_content = 10;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the mainSuitFreeInputContent at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getMainSuitFreeInputContentBytes(int index) {
+        return mainSuitFreeInputContent_.getByteString(index);
+      }
+      /**
+       * <pre>
+       * 用户自定义输入的主诉
+       * </pre>
+       *
+       * <code>repeated string main_suit_free_input_content = 10;</code>
+       * @param index The index to set the value at.
+       * @param value The mainSuitFreeInputContent to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMainSuitFreeInputContent(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureMainSuitFreeInputContentIsMutable();
+        mainSuitFreeInputContent_.set(index, value);
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户自定义输入的主诉
+       * </pre>
+       *
+       * <code>repeated string main_suit_free_input_content = 10;</code>
+       * @param value The mainSuitFreeInputContent to add.
+       * @return This builder for chaining.
+       */
+      public Builder addMainSuitFreeInputContent(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureMainSuitFreeInputContentIsMutable();
+        mainSuitFreeInputContent_.add(value);
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户自定义输入的主诉
+       * </pre>
+       *
+       * <code>repeated string main_suit_free_input_content = 10;</code>
+       * @param values The mainSuitFreeInputContent to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllMainSuitFreeInputContent(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureMainSuitFreeInputContentIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, mainSuitFreeInputContent_);
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户自定义输入的主诉
+       * </pre>
+       *
+       * <code>repeated string main_suit_free_input_content = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMainSuitFreeInputContent() {
+        mainSuitFreeInputContent_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000200);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户自定义输入的主诉
+       * </pre>
+       *
+       * <code>repeated string main_suit_free_input_content = 10;</code>
+       * @param value The bytes of the mainSuitFreeInputContent to add.
+       * @return This builder for chaining.
+       */
+      public Builder addMainSuitFreeInputContentBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureMainSuitFreeInputContentIsMutable();
+        mainSuitFreeInputContent_.add(value);
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -22202,87 +22550,88 @@ public final class QiboConsultationClass {
       "quest\022\017\n\007keyword\030\001 \001(\t\"I\n\020MainSuitRespon" +
       "se\0225\n\005items\030\001 \003(\0132&.apollo.qibo_consulta" +
       "tion.MainSuitItem\"*\n\014MainSuitItem\022\014\n\004nam" +
-      "e\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\"\222\002\n\023ConsultationRe" +
+      "e\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\"\270\002\n\023ConsultationRe" +
       "quest\0221\n\tmain_suit\030\001 \003(\0132\036.apollo.qibo_c" +
       "onsultation.item\022.\n\006status\030\002 \003(\0132\036.apoll" +
       "o.qibo_consultation.item\0228\n\020operation_st" +
       "atus\030\003 \003(\0132\036.apollo.qibo_consultation.it" +
       "em\022\013\n\003sex\030\004 \001(\003\022\013\n\003age\030\005 \001(\003\022\017\n\007content\030" +
-      "\006 \001(\t\022\016\n\006tongue\030\007 \003(\t\022\r\n\005pulse\030\010 \003(\t\022\024\n\014" +
-      "ai_recommend\030\t \001(\010\"E\n\024ConsultationRespon" +
-      "se\022-\n\005items\030\001 \003(\0132\036.apollo.qibo_consulta" +
-      "tion.item\"\344\001\n\004item\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002" +
-      " \001(\t\0228\n\020attribute_select\030\003 \003(\0132\036.apollo." +
-      "qibo_consultation.item\022\020\n\010position\030\004 \001(\003" +
-      "\022\021\n\toperation\030\005 \001(\003\0222\n\nsubject_to\030\006 \003(\0132" +
-      "\036.apollo.qibo_consultation.item\022/\n\007conte" +
-      "nt\030\007 \003(\0132\036.apollo.qibo_consultation.item" +
-      "\"\360\001\n\032TreatmentRecommendResponse\022F\n\031simil" +
-      "ar_medical_recommend\030\001 \003(\0132#.apollo.qibo" +
-      "_consultation.Recommend\0229\n\014ai_recommend\030" +
-      "\002 \003(\0132#.apollo.qibo_consultation.Recomme" +
-      "nd\022\017\n\007summary\030\003 \003(\t\022>\n\021teaching_material" +
-      "\030\004 \003(\0132#.apollo.qibo_consultation.Recomm" +
-      "end\"\262\005\n\tRecommend\022\027\n\017medical_records\030\001 \001" +
-      "(\t\0228\n\007symptom\030\002 \003(\0132\'.apollo.qibo_consul" +
-      "tation.DiagnosisItem\022E\n\024chinese_disease_" +
-      "name\030\003 \003(\0132\'.apollo.qibo_consultation.Di" +
-      "agnosisItem\022E\n\024western_disease_name\030\004 \003(" +
-      "\0132\'.apollo.qibo_consultation.DiagnosisIt" +
-      "em\022\021\n\ttreatment\030\005 \003(\t\022\016\n\006report\030\006 \003(\t\022\022\n" +
-      "\nprovenance\030\007 \003(\t\022\025\n\rdoctor_advice\030\010 \003(\t" +
-      "\022\037\n\027chinese_patent_medicine\030\t \003(\t\022\032\n\022ext" +
-      "ernal_treatment\030\n \003(\t\022\024\n\014diet_therapy\030\013 " +
-      "\003(\t\022B\n\021prescription_info\030\014 \003(\0132\'.apollo." +
-      "qibo_consultation.DiagnosisItem\022\r\n\005score" +
-      "\030\r \001(\002\022\021\n\tmain_suit\030\016 \003(\t\022\027\n\017disease_sym" +
-      "ptom\030\017 \003(\t\022\025\n\rcoated_tongue\030\020 \003(\t\022\026\n\016ton" +
-      "gue_quality\030\021 \003(\t\022\025\n\rpulse_pattern\030\022 \003(\t" +
-      "\022\016\n\006coding\030\024 \003(\003\022N\n\017external_treats\030\023 \003(" +
-      "\01325.apollo.external_treatment_plan.Exter" +
-      "nalTreatmentPlan\"\320\001\n\rDiagnosisItem\022\n\n\002id" +
-      "\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005value\030\003 \001(\002\022\r\n\005u" +
-      "nits\030\004 \001(\t\022\r\n\005usage\030\005 \003(\t\0225\n\004data\030\006 \003(\0132" +
+      "\006 \003(\t\022\016\n\006tongue\030\007 \003(\t\022\r\n\005pulse\030\010 \003(\t\022\024\n\014" +
+      "ai_recommend\030\t \001(\010\022$\n\034main_suit_free_inp" +
+      "ut_content\030\n \003(\t\"E\n\024ConsultationResponse" +
+      "\022-\n\005items\030\001 \003(\0132\036.apollo.qibo_consultati" +
+      "on.item\"\344\001\n\004item\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001" +
+      "(\t\0228\n\020attribute_select\030\003 \003(\0132\036.apollo.qi" +
+      "bo_consultation.item\022\020\n\010position\030\004 \001(\003\022\021" +
+      "\n\toperation\030\005 \001(\003\0222\n\nsubject_to\030\006 \003(\0132\036." +
+      "apollo.qibo_consultation.item\022/\n\007content" +
+      "\030\007 \003(\0132\036.apollo.qibo_consultation.item\"\360" +
+      "\001\n\032TreatmentRecommendResponse\022F\n\031similar" +
+      "_medical_recommend\030\001 \003(\0132#.apollo.qibo_c" +
+      "onsultation.Recommend\0229\n\014ai_recommend\030\002 " +
+      "\003(\0132#.apollo.qibo_consultation.Recommend" +
+      "\022\017\n\007summary\030\003 \003(\t\022>\n\021teaching_material\030\004" +
+      " \003(\0132#.apollo.qibo_consultation.Recommen" +
+      "d\"\262\005\n\tRecommend\022\027\n\017medical_records\030\001 \001(\t" +
+      "\0228\n\007symptom\030\002 \003(\0132\'.apollo.qibo_consulta" +
+      "tion.DiagnosisItem\022E\n\024chinese_disease_na" +
+      "me\030\003 \003(\0132\'.apollo.qibo_consultation.Diag" +
+      "nosisItem\022E\n\024western_disease_name\030\004 \003(\0132" +
       "\'.apollo.qibo_consultation.DiagnosisItem" +
-      "\022A\n\020decocting_method\030\007 \003(\0132\'.apollo.qibo" +
-      "_consultation.DiagnosisItem\"\312\001\n\022QiboFeed" +
-      "backRecord\022\n\n\002id\030\001 \001(\003\022\017\n\007content\030\002 \001(\t\022" +
-      "\033\n\023medical_record_info\030\003 \001(\t\022\016\n\006status\030\010" +
-      " \001(\003\022\020\n\010username\030\004 \001(\t\022\026\n\016mechanism_code" +
-      "\030\005 \001(\t\022\026\n\016mechanism_name\030\006 \001(\t\022\023\n\013create" +
-      "_time\030\007 \001(\t\022\023\n\013update_time\030\t \001(\t\"0\n\032GetL" +
-      "astChecksStatusRequest\022\022\n\npatient_id\030\001 \001" +
-      "(\t\"Q\n\033GetLastChecksStatusResponse\0222\n\005ite" +
-      "ms\030\001 \003(\0132#.apollo.qibo_consultation.Chec" +
-      "kInfo\"A\n\tCheckInfo\022\020\n\010check_id\030\001 \001(\t\022\016\n\006" +
-      "status\030\002 \001(\003\022\022\n\ncheck_type\030\003 \001(\0032\243\007\n\027Qib" +
-      "oConsultationService\022\217\001\n\014Consultation\022-." +
-      "apollo.qibo_consultation.ConsultationReq" +
-      "uest\032..apollo.qibo_consultation.Consulta" +
-      "tionResponse\" \202\323\344\223\002\032\"\025/v1/qibo/consultat" +
-      "ion:\001*\022\212\001\n\010MainSuit\022).apollo.qibo_consul" +
-      "tation.MainSuitRequest\032*.apollo.qibo_con" +
-      "sultation.MainSuitResponse\"\'\202\323\344\223\002!\022\037/v1/" +
-      "qibo/consultation/main_suit\022\237\001\n\tDiagnosi" +
-      "s\022-.apollo.qibo_consultation.Consultatio" +
-      "nRequest\032D.apollo.assisted_consultation." +
-      "GetDiseaseInfoAndTreatmentPlanResponse\"\035" +
-      "\202\323\344\223\002\027\"\022/v1/qibo/diagnosis:\001*\022\242\001\n\022Treatm" +
-      "entRecommend\022-.apollo.qibo_consultation." +
-      "ConsultationRequest\0324.apollo.qibo_consul" +
-      "tation.TreatmentRecommendResponse\"\'\202\323\344\223\002" +
-      "!\"\034/v1/qibo/treatment_recommend:\001*\022\204\001\n\010F" +
-      "eedback\022,.apollo.qibo_consultation.QiboF" +
-      "eedbackRecord\032,.apollo.qibo_consultation" +
-      ".QiboFeedbackRecord\"\034\202\323\344\223\002\026\"\021/v1/qibo/fe" +
-      "edback:\001*\022\232\001\n\rGetLastChecks\0224.apollo.qib" +
-      "o_consultation.GetLastChecksStatusReques" +
-      "t\0325.apollo.qibo_consultation.GetLastChec" +
-      "ksStatusResponse\"\034\202\323\344\223\002\026\022\024/v1/qibo/last_" +
-      "checksBm\n\030apollo.qibo_consultationB\025Qibo" +
-      "ConsultationClassZ:gitlab.yzygs.com/phys" +
-      "ician/idl/go/apollo/qibo_consultationb\006p" +
-      "roto3"
+      "\022\021\n\ttreatment\030\005 \003(\t\022\016\n\006report\030\006 \003(\t\022\022\n\np" +
+      "rovenance\030\007 \003(\t\022\025\n\rdoctor_advice\030\010 \003(\t\022\037" +
+      "\n\027chinese_patent_medicine\030\t \003(\t\022\032\n\022exter" +
+      "nal_treatment\030\n \003(\t\022\024\n\014diet_therapy\030\013 \003(" +
+      "\t\022B\n\021prescription_info\030\014 \003(\0132\'.apollo.qi" +
+      "bo_consultation.DiagnosisItem\022\r\n\005score\030\r" +
+      " \001(\002\022\021\n\tmain_suit\030\016 \003(\t\022\027\n\017disease_sympt" +
+      "om\030\017 \003(\t\022\025\n\rcoated_tongue\030\020 \003(\t\022\026\n\016tongu" +
+      "e_quality\030\021 \003(\t\022\025\n\rpulse_pattern\030\022 \003(\t\022\016" +
+      "\n\006coding\030\024 \003(\003\022N\n\017external_treats\030\023 \003(\0132" +
+      "5.apollo.external_treatment_plan.Externa" +
+      "lTreatmentPlan\"\320\001\n\rDiagnosisItem\022\n\n\002id\030\001" +
+      " \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005value\030\003 \001(\002\022\r\n\005uni" +
+      "ts\030\004 \001(\t\022\r\n\005usage\030\005 \003(\t\0225\n\004data\030\006 \003(\0132\'." +
+      "apollo.qibo_consultation.DiagnosisItem\022A" +
+      "\n\020decocting_method\030\007 \003(\0132\'.apollo.qibo_c" +
+      "onsultation.DiagnosisItem\"\312\001\n\022QiboFeedba" +
+      "ckRecord\022\n\n\002id\030\001 \001(\003\022\017\n\007content\030\002 \001(\t\022\033\n" +
+      "\023medical_record_info\030\003 \001(\t\022\016\n\006status\030\010 \001" +
+      "(\003\022\020\n\010username\030\004 \001(\t\022\026\n\016mechanism_code\030\005" +
+      " \001(\t\022\026\n\016mechanism_name\030\006 \001(\t\022\023\n\013create_t" +
+      "ime\030\007 \001(\t\022\023\n\013update_time\030\t \001(\t\"0\n\032GetLas" +
+      "tChecksStatusRequest\022\022\n\npatient_id\030\001 \001(\t" +
+      "\"Q\n\033GetLastChecksStatusResponse\0222\n\005items" +
+      "\030\001 \003(\0132#.apollo.qibo_consultation.CheckI" +
+      "nfo\"A\n\tCheckInfo\022\020\n\010check_id\030\001 \001(\t\022\016\n\006st" +
+      "atus\030\002 \001(\003\022\022\n\ncheck_type\030\003 \001(\0032\243\007\n\027QiboC" +
+      "onsultationService\022\217\001\n\014Consultation\022-.ap" +
+      "ollo.qibo_consultation.ConsultationReque" +
+      "st\032..apollo.qibo_consultation.Consultati" +
+      "onResponse\" \202\323\344\223\002\032\"\025/v1/qibo/consultatio" +
+      "n:\001*\022\212\001\n\010MainSuit\022).apollo.qibo_consulta" +
+      "tion.MainSuitRequest\032*.apollo.qibo_consu" +
+      "ltation.MainSuitResponse\"\'\202\323\344\223\002!\022\037/v1/qi" +
+      "bo/consultation/main_suit\022\237\001\n\tDiagnosis\022" +
+      "-.apollo.qibo_consultation.ConsultationR" +
+      "equest\032D.apollo.assisted_consultation.Ge" +
+      "tDiseaseInfoAndTreatmentPlanResponse\"\035\202\323" +
+      "\344\223\002\027\"\022/v1/qibo/diagnosis:\001*\022\242\001\n\022Treatmen" +
+      "tRecommend\022-.apollo.qibo_consultation.Co" +
+      "nsultationRequest\0324.apollo.qibo_consulta" +
+      "tion.TreatmentRecommendResponse\"\'\202\323\344\223\002!\"" +
+      "\034/v1/qibo/treatment_recommend:\001*\022\204\001\n\010Fee" +
+      "dback\022,.apollo.qibo_consultation.QiboFee" +
+      "dbackRecord\032,.apollo.qibo_consultation.Q" +
+      "iboFeedbackRecord\"\034\202\323\344\223\002\026\"\021/v1/qibo/feed" +
+      "back:\001*\022\232\001\n\rGetLastChecks\0224.apollo.qibo_" +
+      "consultation.GetLastChecksStatusRequest\032" +
+      "5.apollo.qibo_consultation.GetLastChecks" +
+      "StatusResponse\"\034\202\323\344\223\002\026\022\024/v1/qibo/last_ch" +
+      "ecksBm\n\030apollo.qibo_consultationB\025QiboCo" +
+      "nsultationClassZ:gitlab.yzygs.com/physic" +
+      "ian/idl/go/apollo/qibo_consultationb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -22314,7 +22663,7 @@ public final class QiboConsultationClass {
     internal_static_apollo_qibo_consultation_ConsultationRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_ConsultationRequest_descriptor,
-        new java.lang.String[] { "MainSuit", "Status", "OperationStatus", "Sex", "Age", "Content", "Tongue", "Pulse", "AiRecommend", });
+        new java.lang.String[] { "MainSuit", "Status", "OperationStatus", "Sex", "Age", "Content", "Tongue", "Pulse", "AiRecommend", "MainSuitFreeInputContent", });
     internal_static_apollo_qibo_consultation_ConsultationResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_qibo_consultation_ConsultationResponse_fieldAccessorTable = new
