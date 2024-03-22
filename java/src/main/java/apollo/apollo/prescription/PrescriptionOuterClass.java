@@ -20448,7 +20448,7 @@ public final class PrescriptionOuterClass {
       "items\030\001 \003(\0132&.apollo.prescription.Compat" +
       "ibilityInfo\"O\n\021CompatibilityInfo\022\022\n\nfirs" +
       "t_code\030\001 \001(\t\022\023\n\013second_code\030\002 \001(\t\022\021\n\tatt" +
-      "ribute\030\003 \001(\t2\335\006\n\023PrescriptionService\022\225\001\n" +
+      "ribute\030\003 \001(\t2\340\006\n\023PrescriptionService\022\225\001\n" +
       "\030CreateUpdatePrescription\0221.apollo.presc" +
       "ription.PrescriptionBasicAndDrugInfo\032).a" +
       "pollo.prescription.CreateUpdateResponse\"" +
@@ -20466,13 +20466,13 @@ public final class PrescriptionOuterClass {
       "prescription.GetCollectedPrescriptionReq" +
       "uest\0325.apollo.prescription.GetCollectedP" +
       "rescriptionResponse\"\"\202\323\344\223\002\034\022\032/v1/prescri" +
-      "ption/collected\022\212\001\n\020GetCompatibility\022,.a" +
+      "ption/collected\022\215\001\n\020GetCompatibility\022,.a" +
       "pollo.prescription.GetCompatibilityReque" +
       "st\032-.apollo.prescription.GetCompatibilit" +
-      "yResponse\"\031\202\323\344\223\002\023\022\021/v1/compatibilityBd\n\023" +
-      "apollo.prescriptionB\026PrescriptionOuterCl" +
-      "assZ5gitlab.yzygs.com/physician/idl/go/a" +
-      "pollo/prescriptionb\006proto3"
+      "yResponse\"\034\202\323\344\223\002\026\"\021/v1/compatibility:\001*B" +
+      "d\n\023apollo.prescriptionB\026PrescriptionOute" +
+      "rClassZ5gitlab.yzygs.com/physician/idl/g" +
+      "o/apollo/prescriptionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

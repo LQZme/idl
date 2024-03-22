@@ -1854,8 +1854,18 @@
 			}
 		},
 		"/v1/compatibility": {
-			"get": {
+			"post": {
 				"operationId": "PrescriptionService_GetCompatibility",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/prescriptionGetCompatibilityRequest"
+						}
+					}
+				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
@@ -26188,6 +26198,19 @@
 						"type": "object"
 					},
 					"title": "收藏处方列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"prescriptionGetCompatibilityRequest": {
+			"properties": {
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/prescriptionDrugInfo",
+						"type": "object"
+					},
+					"title": "药材列表",
 					"type": "array"
 				}
 			},

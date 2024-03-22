@@ -17,7 +17,7 @@
   ],
   "paths": {
     "/v1/compatibility": {
-      "get": {
+      "post": {
         "summary": "获取所有药材配伍情况",
         "operationId": "PrescriptionService_GetCompatibility",
         "responses": {
@@ -34,6 +34,16 @@
             }
           }
         },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/prescriptionGetCompatibilityRequest"
+            }
+          }
+        ],
         "tags": [
           "PrescriptionService"
         ]
@@ -349,6 +359,19 @@
             "$ref": "#/definitions/prescriptionCollectedPrescriptionInfo"
           },
           "title": "收藏处方列表"
+        }
+      }
+    },
+    "prescriptionGetCompatibilityRequest": {
+      "type": "object",
+      "properties": {
+        "drugs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/prescriptionDrugInfo"
+          },
+          "title": "药材列表"
         }
       }
     },
