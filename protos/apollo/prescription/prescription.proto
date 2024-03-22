@@ -41,6 +41,7 @@ service PrescriptionService {
   rpc GetCompatibility(GetCompatibilityRequest) returns(GetCompatibilityResponse) {
     option (google.api.http) = {
       get: "/v1/compatibility"
+      body: "*"
     };
   }
 }
