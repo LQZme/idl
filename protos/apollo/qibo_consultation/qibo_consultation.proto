@@ -150,6 +150,9 @@ message QiboFeedbackRecord {
   string mechanism_name = 6; //机构名称
   string create_time = 7; // 创建时间
   string update_time = 9; // 更新时间
+  string patient_id = 10; // 患者id
+  string patient_name = 11; // 患者姓名
+  int64 patient_age = 12; // 患者年龄
 }
 
 message GetLastChecksStatusRequest {

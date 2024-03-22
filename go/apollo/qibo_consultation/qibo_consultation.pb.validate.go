@@ -1621,6 +1621,12 @@ func (m *QiboFeedbackRecord) validate(all bool) error {
 
 	// no validation rules for UpdateTime
 
+	// no validation rules for PatientId
+
+	// no validation rules for PatientName
+
+	// no validation rules for PatientAge
+
 	if len(errors) > 0 {
 		return QiboFeedbackRecordMultiError(errors)
 	}
