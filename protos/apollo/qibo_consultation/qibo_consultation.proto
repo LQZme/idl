@@ -71,11 +71,11 @@ message ConsultationRequest{
    repeated item operation_status = 3;//首次发送时为空数组
    int64 sex = 4;//0男1女
    int64 age = 5;
-   string content = 6;
+   repeated string content = 6;
    repeated string tongue = 7;
    repeated string pulse = 8;
    bool ai_recommend = 9;
-   string main_suit_free_input_content = 10; // 用户自定义输入的主诉
+   repeated string main_suit_free_input_content = 10; // 用户自定义输入的主诉
 }
 
 message ConsultationResponse{
