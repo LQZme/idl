@@ -17775,6 +17775,2530 @@ public final class PrescriptionOuterClass {
 
   }
 
+  public interface GetCompatibilityRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.prescription.GetCompatibilityRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 药材列表
+     * </pre>
+     *
+     * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+     */
+    java.util.List<apollo.prescription.PrescriptionOuterClass.DrugInfo> 
+        getDrugsList();
+    /**
+     * <pre>
+     * 药材列表
+     * </pre>
+     *
+     * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+     */
+    apollo.prescription.PrescriptionOuterClass.DrugInfo getDrugs(int index);
+    /**
+     * <pre>
+     * 药材列表
+     * </pre>
+     *
+     * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+     */
+    int getDrugsCount();
+    /**
+     * <pre>
+     * 药材列表
+     * </pre>
+     *
+     * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+     */
+    java.util.List<? extends apollo.prescription.PrescriptionOuterClass.DrugInfoOrBuilder> 
+        getDrugsOrBuilderList();
+    /**
+     * <pre>
+     * 药材列表
+     * </pre>
+     *
+     * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+     */
+    apollo.prescription.PrescriptionOuterClass.DrugInfoOrBuilder getDrugsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code apollo.prescription.GetCompatibilityRequest}
+   */
+  public static final class GetCompatibilityRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.prescription.GetCompatibilityRequest)
+      GetCompatibilityRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetCompatibilityRequest.newBuilder() to construct.
+    private GetCompatibilityRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetCompatibilityRequest() {
+      drugs_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetCompatibilityRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_GetCompatibilityRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_GetCompatibilityRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest.class, apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest.Builder.class);
+    }
+
+    public static final int DRUGS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.prescription.PrescriptionOuterClass.DrugInfo> drugs_;
+    /**
+     * <pre>
+     * 药材列表
+     * </pre>
+     *
+     * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.prescription.PrescriptionOuterClass.DrugInfo> getDrugsList() {
+      return drugs_;
+    }
+    /**
+     * <pre>
+     * 药材列表
+     * </pre>
+     *
+     * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.prescription.PrescriptionOuterClass.DrugInfoOrBuilder> 
+        getDrugsOrBuilderList() {
+      return drugs_;
+    }
+    /**
+     * <pre>
+     * 药材列表
+     * </pre>
+     *
+     * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+     */
+    @java.lang.Override
+    public int getDrugsCount() {
+      return drugs_.size();
+    }
+    /**
+     * <pre>
+     * 药材列表
+     * </pre>
+     *
+     * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.prescription.PrescriptionOuterClass.DrugInfo getDrugs(int index) {
+      return drugs_.get(index);
+    }
+    /**
+     * <pre>
+     * 药材列表
+     * </pre>
+     *
+     * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.prescription.PrescriptionOuterClass.DrugInfoOrBuilder getDrugsOrBuilder(
+        int index) {
+      return drugs_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < drugs_.size(); i++) {
+        output.writeMessage(1, drugs_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < drugs_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, drugs_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest)) {
+        return super.equals(obj);
+      }
+      apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest other = (apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest) obj;
+
+      if (!getDrugsList()
+          .equals(other.getDrugsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getDrugsCount() > 0) {
+        hash = (37 * hash) + DRUGS_FIELD_NUMBER;
+        hash = (53 * hash) + getDrugsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.prescription.GetCompatibilityRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.prescription.GetCompatibilityRequest)
+        apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_GetCompatibilityRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_GetCompatibilityRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest.class, apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest.Builder.class);
+      }
+
+      // Construct using apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (drugsBuilder_ == null) {
+          drugs_ = java.util.Collections.emptyList();
+        } else {
+          drugs_ = null;
+          drugsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_GetCompatibilityRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest getDefaultInstanceForType() {
+        return apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest build() {
+        apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest buildPartial() {
+        apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest result = new apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest result) {
+        if (drugsBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            drugs_ = java.util.Collections.unmodifiableList(drugs_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.drugs_ = drugs_;
+        } else {
+          result.drugs_ = drugsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest) {
+          return mergeFrom((apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest other) {
+        if (other == apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest.getDefaultInstance()) return this;
+        if (drugsBuilder_ == null) {
+          if (!other.drugs_.isEmpty()) {
+            if (drugs_.isEmpty()) {
+              drugs_ = other.drugs_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureDrugsIsMutable();
+              drugs_.addAll(other.drugs_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.drugs_.isEmpty()) {
+            if (drugsBuilder_.isEmpty()) {
+              drugsBuilder_.dispose();
+              drugsBuilder_ = null;
+              drugs_ = other.drugs_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              drugsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getDrugsFieldBuilder() : null;
+            } else {
+              drugsBuilder_.addAllMessages(other.drugs_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                apollo.prescription.PrescriptionOuterClass.DrugInfo m =
+                    input.readMessage(
+                        apollo.prescription.PrescriptionOuterClass.DrugInfo.parser(),
+                        extensionRegistry);
+                if (drugsBuilder_ == null) {
+                  ensureDrugsIsMutable();
+                  drugs_.add(m);
+                } else {
+                  drugsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<apollo.prescription.PrescriptionOuterClass.DrugInfo> drugs_ =
+        java.util.Collections.emptyList();
+      private void ensureDrugsIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          drugs_ = new java.util.ArrayList<apollo.prescription.PrescriptionOuterClass.DrugInfo>(drugs_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.prescription.PrescriptionOuterClass.DrugInfo, apollo.prescription.PrescriptionOuterClass.DrugInfo.Builder, apollo.prescription.PrescriptionOuterClass.DrugInfoOrBuilder> drugsBuilder_;
+
+      /**
+       * <pre>
+       * 药材列表
+       * </pre>
+       *
+       * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+       */
+      public java.util.List<apollo.prescription.PrescriptionOuterClass.DrugInfo> getDrugsList() {
+        if (drugsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(drugs_);
+        } else {
+          return drugsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 药材列表
+       * </pre>
+       *
+       * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+       */
+      public int getDrugsCount() {
+        if (drugsBuilder_ == null) {
+          return drugs_.size();
+        } else {
+          return drugsBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 药材列表
+       * </pre>
+       *
+       * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+       */
+      public apollo.prescription.PrescriptionOuterClass.DrugInfo getDrugs(int index) {
+        if (drugsBuilder_ == null) {
+          return drugs_.get(index);
+        } else {
+          return drugsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 药材列表
+       * </pre>
+       *
+       * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+       */
+      public Builder setDrugs(
+          int index, apollo.prescription.PrescriptionOuterClass.DrugInfo value) {
+        if (drugsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDrugsIsMutable();
+          drugs_.set(index, value);
+          onChanged();
+        } else {
+          drugsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药材列表
+       * </pre>
+       *
+       * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+       */
+      public Builder setDrugs(
+          int index, apollo.prescription.PrescriptionOuterClass.DrugInfo.Builder builderForValue) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          drugs_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          drugsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药材列表
+       * </pre>
+       *
+       * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+       */
+      public Builder addDrugs(apollo.prescription.PrescriptionOuterClass.DrugInfo value) {
+        if (drugsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDrugsIsMutable();
+          drugs_.add(value);
+          onChanged();
+        } else {
+          drugsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药材列表
+       * </pre>
+       *
+       * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+       */
+      public Builder addDrugs(
+          int index, apollo.prescription.PrescriptionOuterClass.DrugInfo value) {
+        if (drugsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDrugsIsMutable();
+          drugs_.add(index, value);
+          onChanged();
+        } else {
+          drugsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药材列表
+       * </pre>
+       *
+       * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+       */
+      public Builder addDrugs(
+          apollo.prescription.PrescriptionOuterClass.DrugInfo.Builder builderForValue) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          drugs_.add(builderForValue.build());
+          onChanged();
+        } else {
+          drugsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药材列表
+       * </pre>
+       *
+       * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+       */
+      public Builder addDrugs(
+          int index, apollo.prescription.PrescriptionOuterClass.DrugInfo.Builder builderForValue) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          drugs_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          drugsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药材列表
+       * </pre>
+       *
+       * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+       */
+      public Builder addAllDrugs(
+          java.lang.Iterable<? extends apollo.prescription.PrescriptionOuterClass.DrugInfo> values) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, drugs_);
+          onChanged();
+        } else {
+          drugsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药材列表
+       * </pre>
+       *
+       * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+       */
+      public Builder clearDrugs() {
+        if (drugsBuilder_ == null) {
+          drugs_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          drugsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药材列表
+       * </pre>
+       *
+       * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+       */
+      public Builder removeDrugs(int index) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          drugs_.remove(index);
+          onChanged();
+        } else {
+          drugsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药材列表
+       * </pre>
+       *
+       * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+       */
+      public apollo.prescription.PrescriptionOuterClass.DrugInfo.Builder getDrugsBuilder(
+          int index) {
+        return getDrugsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 药材列表
+       * </pre>
+       *
+       * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+       */
+      public apollo.prescription.PrescriptionOuterClass.DrugInfoOrBuilder getDrugsOrBuilder(
+          int index) {
+        if (drugsBuilder_ == null) {
+          return drugs_.get(index);  } else {
+          return drugsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 药材列表
+       * </pre>
+       *
+       * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+       */
+      public java.util.List<? extends apollo.prescription.PrescriptionOuterClass.DrugInfoOrBuilder> 
+           getDrugsOrBuilderList() {
+        if (drugsBuilder_ != null) {
+          return drugsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(drugs_);
+        }
+      }
+      /**
+       * <pre>
+       * 药材列表
+       * </pre>
+       *
+       * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+       */
+      public apollo.prescription.PrescriptionOuterClass.DrugInfo.Builder addDrugsBuilder() {
+        return getDrugsFieldBuilder().addBuilder(
+            apollo.prescription.PrescriptionOuterClass.DrugInfo.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 药材列表
+       * </pre>
+       *
+       * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+       */
+      public apollo.prescription.PrescriptionOuterClass.DrugInfo.Builder addDrugsBuilder(
+          int index) {
+        return getDrugsFieldBuilder().addBuilder(
+            index, apollo.prescription.PrescriptionOuterClass.DrugInfo.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 药材列表
+       * </pre>
+       *
+       * <code>repeated .apollo.prescription.DrugInfo drugs = 1;</code>
+       */
+      public java.util.List<apollo.prescription.PrescriptionOuterClass.DrugInfo.Builder> 
+           getDrugsBuilderList() {
+        return getDrugsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.prescription.PrescriptionOuterClass.DrugInfo, apollo.prescription.PrescriptionOuterClass.DrugInfo.Builder, apollo.prescription.PrescriptionOuterClass.DrugInfoOrBuilder> 
+          getDrugsFieldBuilder() {
+        if (drugsBuilder_ == null) {
+          drugsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.prescription.PrescriptionOuterClass.DrugInfo, apollo.prescription.PrescriptionOuterClass.DrugInfo.Builder, apollo.prescription.PrescriptionOuterClass.DrugInfoOrBuilder>(
+                  drugs_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          drugs_ = null;
+        }
+        return drugsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.prescription.GetCompatibilityRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.prescription.GetCompatibilityRequest)
+    private static final apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest();
+    }
+
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetCompatibilityRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetCompatibilityRequest>() {
+      @java.lang.Override
+      public GetCompatibilityRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetCompatibilityRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetCompatibilityRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.prescription.PrescriptionOuterClass.GetCompatibilityRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetCompatibilityResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.prescription.GetCompatibilityResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+     */
+    java.util.List<apollo.prescription.PrescriptionOuterClass.CompatibilityInfo> 
+        getItemsList();
+    /**
+     * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+     */
+    apollo.prescription.PrescriptionOuterClass.CompatibilityInfo getItems(int index);
+    /**
+     * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+     */
+    int getItemsCount();
+    /**
+     * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+     */
+    java.util.List<? extends apollo.prescription.PrescriptionOuterClass.CompatibilityInfoOrBuilder> 
+        getItemsOrBuilderList();
+    /**
+     * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+     */
+    apollo.prescription.PrescriptionOuterClass.CompatibilityInfoOrBuilder getItemsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code apollo.prescription.GetCompatibilityResponse}
+   */
+  public static final class GetCompatibilityResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.prescription.GetCompatibilityResponse)
+      GetCompatibilityResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetCompatibilityResponse.newBuilder() to construct.
+    private GetCompatibilityResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetCompatibilityResponse() {
+      items_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetCompatibilityResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_GetCompatibilityResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_GetCompatibilityResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse.class, apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse.Builder.class);
+    }
+
+    public static final int ITEMS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.prescription.PrescriptionOuterClass.CompatibilityInfo> items_;
+    /**
+     * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.prescription.PrescriptionOuterClass.CompatibilityInfo> getItemsList() {
+      return items_;
+    }
+    /**
+     * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.prescription.PrescriptionOuterClass.CompatibilityInfoOrBuilder> 
+        getItemsOrBuilderList() {
+      return items_;
+    }
+    /**
+     * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+     */
+    @java.lang.Override
+    public int getItemsCount() {
+      return items_.size();
+    }
+    /**
+     * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.prescription.PrescriptionOuterClass.CompatibilityInfo getItems(int index) {
+      return items_.get(index);
+    }
+    /**
+     * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.prescription.PrescriptionOuterClass.CompatibilityInfoOrBuilder getItemsOrBuilder(
+        int index) {
+      return items_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < items_.size(); i++) {
+        output.writeMessage(1, items_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < items_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, items_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse)) {
+        return super.equals(obj);
+      }
+      apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse other = (apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse) obj;
+
+      if (!getItemsList()
+          .equals(other.getItemsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getItemsCount() > 0) {
+        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
+        hash = (53 * hash) + getItemsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.prescription.GetCompatibilityResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.prescription.GetCompatibilityResponse)
+        apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_GetCompatibilityResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_GetCompatibilityResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse.class, apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse.Builder.class);
+      }
+
+      // Construct using apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+        } else {
+          items_ = null;
+          itemsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_GetCompatibilityResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse getDefaultInstanceForType() {
+        return apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse build() {
+        apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse buildPartial() {
+        apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse result = new apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse result) {
+        if (itemsBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            items_ = java.util.Collections.unmodifiableList(items_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.items_ = items_;
+        } else {
+          result.items_ = itemsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse) {
+          return mergeFrom((apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse other) {
+        if (other == apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse.getDefaultInstance()) return this;
+        if (itemsBuilder_ == null) {
+          if (!other.items_.isEmpty()) {
+            if (items_.isEmpty()) {
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureItemsIsMutable();
+              items_.addAll(other.items_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.items_.isEmpty()) {
+            if (itemsBuilder_.isEmpty()) {
+              itemsBuilder_.dispose();
+              itemsBuilder_ = null;
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              itemsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getItemsFieldBuilder() : null;
+            } else {
+              itemsBuilder_.addAllMessages(other.items_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                apollo.prescription.PrescriptionOuterClass.CompatibilityInfo m =
+                    input.readMessage(
+                        apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.parser(),
+                        extensionRegistry);
+                if (itemsBuilder_ == null) {
+                  ensureItemsIsMutable();
+                  items_.add(m);
+                } else {
+                  itemsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<apollo.prescription.PrescriptionOuterClass.CompatibilityInfo> items_ =
+        java.util.Collections.emptyList();
+      private void ensureItemsIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          items_ = new java.util.ArrayList<apollo.prescription.PrescriptionOuterClass.CompatibilityInfo>(items_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.prescription.PrescriptionOuterClass.CompatibilityInfo, apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.Builder, apollo.prescription.PrescriptionOuterClass.CompatibilityInfoOrBuilder> itemsBuilder_;
+
+      /**
+       * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+       */
+      public java.util.List<apollo.prescription.PrescriptionOuterClass.CompatibilityInfo> getItemsList() {
+        if (itemsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(items_);
+        } else {
+          return itemsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+       */
+      public int getItemsCount() {
+        if (itemsBuilder_ == null) {
+          return items_.size();
+        } else {
+          return itemsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+       */
+      public apollo.prescription.PrescriptionOuterClass.CompatibilityInfo getItems(int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);
+        } else {
+          return itemsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+       */
+      public Builder setItems(
+          int index, apollo.prescription.PrescriptionOuterClass.CompatibilityInfo value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.set(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+       */
+      public Builder setItems(
+          int index, apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+       */
+      public Builder addItems(apollo.prescription.PrescriptionOuterClass.CompatibilityInfo value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+       */
+      public Builder addItems(
+          int index, apollo.prescription.PrescriptionOuterClass.CompatibilityInfo value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+       */
+      public Builder addItems(
+          apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+       */
+      public Builder addItems(
+          int index, apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+       */
+      public Builder addAllItems(
+          java.lang.Iterable<? extends apollo.prescription.PrescriptionOuterClass.CompatibilityInfo> values) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, items_);
+          onChanged();
+        } else {
+          itemsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+       */
+      public Builder clearItems() {
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          itemsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+       */
+      public Builder removeItems(int index) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.remove(index);
+          onChanged();
+        } else {
+          itemsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+       */
+      public apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.Builder getItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+       */
+      public apollo.prescription.PrescriptionOuterClass.CompatibilityInfoOrBuilder getItemsOrBuilder(
+          int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);  } else {
+          return itemsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+       */
+      public java.util.List<? extends apollo.prescription.PrescriptionOuterClass.CompatibilityInfoOrBuilder> 
+           getItemsOrBuilderList() {
+        if (itemsBuilder_ != null) {
+          return itemsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(items_);
+        }
+      }
+      /**
+       * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+       */
+      public apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.Builder addItemsBuilder() {
+        return getItemsFieldBuilder().addBuilder(
+            apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+       */
+      public apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.Builder addItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().addBuilder(
+            index, apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.prescription.CompatibilityInfo items = 1;</code>
+       */
+      public java.util.List<apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.Builder> 
+           getItemsBuilderList() {
+        return getItemsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.prescription.PrescriptionOuterClass.CompatibilityInfo, apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.Builder, apollo.prescription.PrescriptionOuterClass.CompatibilityInfoOrBuilder> 
+          getItemsFieldBuilder() {
+        if (itemsBuilder_ == null) {
+          itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.prescription.PrescriptionOuterClass.CompatibilityInfo, apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.Builder, apollo.prescription.PrescriptionOuterClass.CompatibilityInfoOrBuilder>(
+                  items_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          items_ = null;
+        }
+        return itemsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.prescription.GetCompatibilityResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.prescription.GetCompatibilityResponse)
+    private static final apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse();
+    }
+
+    public static apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetCompatibilityResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetCompatibilityResponse>() {
+      @java.lang.Override
+      public GetCompatibilityResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetCompatibilityResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetCompatibilityResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.prescription.PrescriptionOuterClass.GetCompatibilityResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface CompatibilityInfoOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.prescription.CompatibilityInfo)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string first_code = 1;</code>
+     * @return The firstCode.
+     */
+    java.lang.String getFirstCode();
+    /**
+     * <code>string first_code = 1;</code>
+     * @return The bytes for firstCode.
+     */
+    com.google.protobuf.ByteString
+        getFirstCodeBytes();
+
+    /**
+     * <code>string second_code = 2;</code>
+     * @return The secondCode.
+     */
+    java.lang.String getSecondCode();
+    /**
+     * <code>string second_code = 2;</code>
+     * @return The bytes for secondCode.
+     */
+    com.google.protobuf.ByteString
+        getSecondCodeBytes();
+
+    /**
+     * <code>string attribute = 3;</code>
+     * @return The attribute.
+     */
+    java.lang.String getAttribute();
+    /**
+     * <code>string attribute = 3;</code>
+     * @return The bytes for attribute.
+     */
+    com.google.protobuf.ByteString
+        getAttributeBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.prescription.CompatibilityInfo}
+   */
+  public static final class CompatibilityInfo extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.prescription.CompatibilityInfo)
+      CompatibilityInfoOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CompatibilityInfo.newBuilder() to construct.
+    private CompatibilityInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CompatibilityInfo() {
+      firstCode_ = "";
+      secondCode_ = "";
+      attribute_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CompatibilityInfo();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_CompatibilityInfo_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_CompatibilityInfo_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.class, apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.Builder.class);
+    }
+
+    public static final int FIRST_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object firstCode_ = "";
+    /**
+     * <code>string first_code = 1;</code>
+     * @return The firstCode.
+     */
+    @java.lang.Override
+    public java.lang.String getFirstCode() {
+      java.lang.Object ref = firstCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        firstCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string first_code = 1;</code>
+     * @return The bytes for firstCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getFirstCodeBytes() {
+      java.lang.Object ref = firstCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        firstCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SECOND_CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object secondCode_ = "";
+    /**
+     * <code>string second_code = 2;</code>
+     * @return The secondCode.
+     */
+    @java.lang.Override
+    public java.lang.String getSecondCode() {
+      java.lang.Object ref = secondCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        secondCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string second_code = 2;</code>
+     * @return The bytes for secondCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSecondCodeBytes() {
+      java.lang.Object ref = secondCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        secondCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ATTRIBUTE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object attribute_ = "";
+    /**
+     * <code>string attribute = 3;</code>
+     * @return The attribute.
+     */
+    @java.lang.Override
+    public java.lang.String getAttribute() {
+      java.lang.Object ref = attribute_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        attribute_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string attribute = 3;</code>
+     * @return The bytes for attribute.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAttributeBytes() {
+      java.lang.Object ref = attribute_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        attribute_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(firstCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, firstCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(secondCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, secondCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(attribute_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, attribute_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(firstCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, firstCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(secondCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, secondCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(attribute_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, attribute_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.prescription.PrescriptionOuterClass.CompatibilityInfo)) {
+        return super.equals(obj);
+      }
+      apollo.prescription.PrescriptionOuterClass.CompatibilityInfo other = (apollo.prescription.PrescriptionOuterClass.CompatibilityInfo) obj;
+
+      if (!getFirstCode()
+          .equals(other.getFirstCode())) return false;
+      if (!getSecondCode()
+          .equals(other.getSecondCode())) return false;
+      if (!getAttribute()
+          .equals(other.getAttribute())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + FIRST_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getFirstCode().hashCode();
+      hash = (37 * hash) + SECOND_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getSecondCode().hashCode();
+      hash = (37 * hash) + ATTRIBUTE_FIELD_NUMBER;
+      hash = (53 * hash) + getAttribute().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.prescription.PrescriptionOuterClass.CompatibilityInfo parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.CompatibilityInfo parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.CompatibilityInfo parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.CompatibilityInfo parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.CompatibilityInfo parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.CompatibilityInfo parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.CompatibilityInfo parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.CompatibilityInfo parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.prescription.PrescriptionOuterClass.CompatibilityInfo parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.prescription.PrescriptionOuterClass.CompatibilityInfo parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.CompatibilityInfo parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.prescription.PrescriptionOuterClass.CompatibilityInfo parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.prescription.PrescriptionOuterClass.CompatibilityInfo prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.prescription.CompatibilityInfo}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.prescription.CompatibilityInfo)
+        apollo.prescription.PrescriptionOuterClass.CompatibilityInfoOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_CompatibilityInfo_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_CompatibilityInfo_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.class, apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.Builder.class);
+      }
+
+      // Construct using apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        firstCode_ = "";
+        secondCode_ = "";
+        attribute_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.prescription.PrescriptionOuterClass.internal_static_apollo_prescription_CompatibilityInfo_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.prescription.PrescriptionOuterClass.CompatibilityInfo getDefaultInstanceForType() {
+        return apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.prescription.PrescriptionOuterClass.CompatibilityInfo build() {
+        apollo.prescription.PrescriptionOuterClass.CompatibilityInfo result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.prescription.PrescriptionOuterClass.CompatibilityInfo buildPartial() {
+        apollo.prescription.PrescriptionOuterClass.CompatibilityInfo result = new apollo.prescription.PrescriptionOuterClass.CompatibilityInfo(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.prescription.PrescriptionOuterClass.CompatibilityInfo result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.firstCode_ = firstCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.secondCode_ = secondCode_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.attribute_ = attribute_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.prescription.PrescriptionOuterClass.CompatibilityInfo) {
+          return mergeFrom((apollo.prescription.PrescriptionOuterClass.CompatibilityInfo)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.prescription.PrescriptionOuterClass.CompatibilityInfo other) {
+        if (other == apollo.prescription.PrescriptionOuterClass.CompatibilityInfo.getDefaultInstance()) return this;
+        if (!other.getFirstCode().isEmpty()) {
+          firstCode_ = other.firstCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getSecondCode().isEmpty()) {
+          secondCode_ = other.secondCode_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getAttribute().isEmpty()) {
+          attribute_ = other.attribute_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                firstCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                secondCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                attribute_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object firstCode_ = "";
+      /**
+       * <code>string first_code = 1;</code>
+       * @return The firstCode.
+       */
+      public java.lang.String getFirstCode() {
+        java.lang.Object ref = firstCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          firstCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string first_code = 1;</code>
+       * @return The bytes for firstCode.
+       */
+      public com.google.protobuf.ByteString
+          getFirstCodeBytes() {
+        java.lang.Object ref = firstCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          firstCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string first_code = 1;</code>
+       * @param value The firstCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFirstCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        firstCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string first_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFirstCode() {
+        firstCode_ = getDefaultInstance().getFirstCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string first_code = 1;</code>
+       * @param value The bytes for firstCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFirstCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        firstCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object secondCode_ = "";
+      /**
+       * <code>string second_code = 2;</code>
+       * @return The secondCode.
+       */
+      public java.lang.String getSecondCode() {
+        java.lang.Object ref = secondCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          secondCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string second_code = 2;</code>
+       * @return The bytes for secondCode.
+       */
+      public com.google.protobuf.ByteString
+          getSecondCodeBytes() {
+        java.lang.Object ref = secondCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          secondCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string second_code = 2;</code>
+       * @param value The secondCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSecondCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        secondCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string second_code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSecondCode() {
+        secondCode_ = getDefaultInstance().getSecondCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string second_code = 2;</code>
+       * @param value The bytes for secondCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSecondCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        secondCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object attribute_ = "";
+      /**
+       * <code>string attribute = 3;</code>
+       * @return The attribute.
+       */
+      public java.lang.String getAttribute() {
+        java.lang.Object ref = attribute_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          attribute_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string attribute = 3;</code>
+       * @return The bytes for attribute.
+       */
+      public com.google.protobuf.ByteString
+          getAttributeBytes() {
+        java.lang.Object ref = attribute_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          attribute_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string attribute = 3;</code>
+       * @param value The attribute to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAttribute(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        attribute_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string attribute = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAttribute() {
+        attribute_ = getDefaultInstance().getAttribute();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string attribute = 3;</code>
+       * @param value The bytes for attribute to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAttributeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        attribute_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.prescription.CompatibilityInfo)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.prescription.CompatibilityInfo)
+    private static final apollo.prescription.PrescriptionOuterClass.CompatibilityInfo DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.prescription.PrescriptionOuterClass.CompatibilityInfo();
+    }
+
+    public static apollo.prescription.PrescriptionOuterClass.CompatibilityInfo getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CompatibilityInfo>
+        PARSER = new com.google.protobuf.AbstractParser<CompatibilityInfo>() {
+      @java.lang.Override
+      public CompatibilityInfo parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CompatibilityInfo> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CompatibilityInfo> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.prescription.PrescriptionOuterClass.CompatibilityInfo getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_prescription_CreateUpdateResponse_descriptor;
   private static final 
@@ -17840,6 +20364,21 @@ public final class PrescriptionOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_prescription_CollectedPrescriptionInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_prescription_GetCompatibilityRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_prescription_GetCompatibilityRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_prescription_GetCompatibilityResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_prescription_GetCompatibilityResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_prescription_CompatibilityInfo_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_prescription_CompatibilityInfo_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -17903,28 +20442,37 @@ public final class PrescriptionOuterClass {
       "l\030\004 \001(\003\022\024\n\014daily_dosage\030\005 \001(\003\022\027\n\017daily_f" +
       "requency\030\006 \001(\003\022\014\n\004desc\030\007 \001(\t\022,\n\005drugs\030\010 " +
       "\003(\0132\035.apollo.prescription.DrugInfo\022\023\n\013cr" +
-      "eate_time\030\n \001(\t2\320\005\n\023PrescriptionService\022" +
-      "\225\001\n\030CreateUpdatePrescription\0221.apollo.pr" +
-      "escription.PrescriptionBasicAndDrugInfo\032" +
-      ").apollo.prescription.CreateUpdateRespon" +
-      "se\"\033\202\323\344\223\002\025\"\020/v1/prescription:\001*\022n\n\017GetPr" +
-      "escription\022+.apollo.prescription.GetPres" +
-      "criptionRequest\032,.apollo.prescription.Ge" +
-      "tPrescriptionResponse\"\000\022{\n\022DeletePrescri" +
-      "ption\022..apollo.prescription.DeletePrescr" +
-      "iptionRequest\032\026.google.protobuf.Empty\"\035\202" +
-      "\323\344\223\002\027*\025/v1/prescription/{id}\022\205\001\n\023Collect" +
-      "Prescription\022/.apollo.prescription.Colle" +
-      "ctPrescriptionRequest\032\026.google.protobuf." +
-      "Empty\"%\202\323\344\223\002\037\"\032/v1/prescription/collecte" +
-      "d:\001*\022\253\001\n\030GetCollectedPrescription\0224.apol" +
-      "lo.prescription.GetCollectedPrescription" +
-      "Request\0325.apollo.prescription.GetCollect" +
-      "edPrescriptionResponse\"\"\202\323\344\223\002\034\022\032/v1/pres" +
-      "cription/collectedBd\n\023apollo.prescriptio" +
-      "nB\026PrescriptionOuterClassZ5gitlab.yzygs." +
-      "com/physician/idl/go/apollo/prescription" +
-      "b\006proto3"
+      "eate_time\030\n \001(\t\"G\n\027GetCompatibilityReque" +
+      "st\022,\n\005drugs\030\001 \003(\0132\035.apollo.prescription." +
+      "DrugInfo\"Q\n\030GetCompatibilityResponse\0225\n\005" +
+      "items\030\001 \003(\0132&.apollo.prescription.Compat" +
+      "ibilityInfo\"O\n\021CompatibilityInfo\022\022\n\nfirs" +
+      "t_code\030\001 \001(\t\022\023\n\013second_code\030\002 \001(\t\022\021\n\tatt" +
+      "ribute\030\003 \001(\t2\340\006\n\023PrescriptionService\022\225\001\n" +
+      "\030CreateUpdatePrescription\0221.apollo.presc" +
+      "ription.PrescriptionBasicAndDrugInfo\032).a" +
+      "pollo.prescription.CreateUpdateResponse\"" +
+      "\033\202\323\344\223\002\025\"\020/v1/prescription:\001*\022n\n\017GetPresc" +
+      "ription\022+.apollo.prescription.GetPrescri" +
+      "ptionRequest\032,.apollo.prescription.GetPr" +
+      "escriptionResponse\"\000\022{\n\022DeletePrescripti" +
+      "on\022..apollo.prescription.DeletePrescript" +
+      "ionRequest\032\026.google.protobuf.Empty\"\035\202\323\344\223" +
+      "\002\027*\025/v1/prescription/{id}\022\205\001\n\023CollectPre" +
+      "scription\022/.apollo.prescription.CollectP" +
+      "rescriptionRequest\032\026.google.protobuf.Emp" +
+      "ty\"%\202\323\344\223\002\037\"\032/v1/prescription/collected:\001" +
+      "*\022\253\001\n\030GetCollectedPrescription\0224.apollo." +
+      "prescription.GetCollectedPrescriptionReq" +
+      "uest\0325.apollo.prescription.GetCollectedP" +
+      "rescriptionResponse\"\"\202\323\344\223\002\034\022\032/v1/prescri" +
+      "ption/collected\022\215\001\n\020GetCompatibility\022,.a" +
+      "pollo.prescription.GetCompatibilityReque" +
+      "st\032-.apollo.prescription.GetCompatibilit" +
+      "yResponse\"\034\202\323\344\223\002\026\"\021/v1/compatibility:\001*B" +
+      "d\n\023apollo.prescriptionB\026PrescriptionOute" +
+      "rClassZ5gitlab.yzygs.com/physician/idl/g" +
+      "o/apollo/prescriptionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -18010,6 +20558,24 @@ public final class PrescriptionOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_prescription_CollectedPrescriptionInfo_descriptor,
         new java.lang.String[] { "DoctorId", "Name", "MachiningType", "DosageTotal", "DailyDosage", "DailyFrequency", "Desc", "Drugs", "CreateTime", });
+    internal_static_apollo_prescription_GetCompatibilityRequest_descriptor =
+      getDescriptor().getMessageTypes().get(13);
+    internal_static_apollo_prescription_GetCompatibilityRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_prescription_GetCompatibilityRequest_descriptor,
+        new java.lang.String[] { "Drugs", });
+    internal_static_apollo_prescription_GetCompatibilityResponse_descriptor =
+      getDescriptor().getMessageTypes().get(14);
+    internal_static_apollo_prescription_GetCompatibilityResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_prescription_GetCompatibilityResponse_descriptor,
+        new java.lang.String[] { "Items", });
+    internal_static_apollo_prescription_CompatibilityInfo_descriptor =
+      getDescriptor().getMessageTypes().get(15);
+    internal_static_apollo_prescription_CompatibilityInfo_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_prescription_CompatibilityInfo_descriptor,
+        new java.lang.String[] { "FirstCode", "SecondCode", "Attribute", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

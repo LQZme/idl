@@ -1688,3 +1688,383 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = CollectedPrescriptionInfoValidationError{}
+
+// Validate checks the field values on GetCompatibilityRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetCompatibilityRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetCompatibilityRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetCompatibilityRequestMultiError, or nil if none found.
+func (m *GetCompatibilityRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetCompatibilityRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetDrugs() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetCompatibilityRequestValidationError{
+						field:  fmt.Sprintf("Drugs[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetCompatibilityRequestValidationError{
+						field:  fmt.Sprintf("Drugs[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetCompatibilityRequestValidationError{
+					field:  fmt.Sprintf("Drugs[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetCompatibilityRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetCompatibilityRequestMultiError is an error wrapping multiple validation
+// errors returned by GetCompatibilityRequest.ValidateAll() if the designated
+// constraints aren't met.
+type GetCompatibilityRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetCompatibilityRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetCompatibilityRequestMultiError) AllErrors() []error { return m }
+
+// GetCompatibilityRequestValidationError is the validation error returned by
+// GetCompatibilityRequest.Validate if the designated constraints aren't met.
+type GetCompatibilityRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetCompatibilityRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetCompatibilityRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetCompatibilityRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetCompatibilityRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetCompatibilityRequestValidationError) ErrorName() string {
+	return "GetCompatibilityRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetCompatibilityRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetCompatibilityRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetCompatibilityRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetCompatibilityRequestValidationError{}
+
+// Validate checks the field values on GetCompatibilityResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetCompatibilityResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetCompatibilityResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetCompatibilityResponseMultiError, or nil if none found.
+func (m *GetCompatibilityResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetCompatibilityResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetCompatibilityResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetCompatibilityResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetCompatibilityResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetCompatibilityResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetCompatibilityResponseMultiError is an error wrapping multiple validation
+// errors returned by GetCompatibilityResponse.ValidateAll() if the designated
+// constraints aren't met.
+type GetCompatibilityResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetCompatibilityResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetCompatibilityResponseMultiError) AllErrors() []error { return m }
+
+// GetCompatibilityResponseValidationError is the validation error returned by
+// GetCompatibilityResponse.Validate if the designated constraints aren't met.
+type GetCompatibilityResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetCompatibilityResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetCompatibilityResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetCompatibilityResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetCompatibilityResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetCompatibilityResponseValidationError) ErrorName() string {
+	return "GetCompatibilityResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetCompatibilityResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetCompatibilityResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetCompatibilityResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetCompatibilityResponseValidationError{}
+
+// Validate checks the field values on CompatibilityInfo with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *CompatibilityInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CompatibilityInfo with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CompatibilityInfoMultiError, or nil if none found.
+func (m *CompatibilityInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CompatibilityInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for FirstCode
+
+	// no validation rules for SecondCode
+
+	// no validation rules for Attribute
+
+	if len(errors) > 0 {
+		return CompatibilityInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// CompatibilityInfoMultiError is an error wrapping multiple validation errors
+// returned by CompatibilityInfo.ValidateAll() if the designated constraints
+// aren't met.
+type CompatibilityInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CompatibilityInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CompatibilityInfoMultiError) AllErrors() []error { return m }
+
+// CompatibilityInfoValidationError is the validation error returned by
+// CompatibilityInfo.Validate if the designated constraints aren't met.
+type CompatibilityInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CompatibilityInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CompatibilityInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CompatibilityInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CompatibilityInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CompatibilityInfoValidationError) ErrorName() string {
+	return "CompatibilityInfoValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CompatibilityInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCompatibilityInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CompatibilityInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CompatibilityInfoValidationError{}

@@ -16,6 +16,39 @@
     "application/json"
   ],
   "paths": {
+    "/v1/compatibility": {
+      "post": {
+        "summary": "获取所有药材配伍情况",
+        "operationId": "PrescriptionService_GetCompatibility",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/prescriptionGetCompatibilityResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/prescriptionGetCompatibilityRequest"
+            }
+          }
+        ],
+        "tags": [
+          "PrescriptionService"
+        ]
+      }
+    },
     "/v1/prescription": {
       "post": {
         "summary": "新建或更新处方",
@@ -241,6 +274,20 @@
         }
       }
     },
+    "prescriptionCompatibilityInfo": {
+      "type": "object",
+      "properties": {
+        "first_code": {
+          "type": "string"
+        },
+        "second_code": {
+          "type": "string"
+        },
+        "attribute": {
+          "type": "string"
+        }
+      }
+    },
     "prescriptionCreateUpdateResponse": {
       "type": "object",
       "properties": {
@@ -312,6 +359,31 @@
             "$ref": "#/definitions/prescriptionCollectedPrescriptionInfo"
           },
           "title": "收藏处方列表"
+        }
+      }
+    },
+    "prescriptionGetCompatibilityRequest": {
+      "type": "object",
+      "properties": {
+        "drugs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/prescriptionDrugInfo"
+          },
+          "title": "药材列表"
+        }
+      }
+    },
+    "prescriptionGetCompatibilityResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/prescriptionCompatibilityInfo"
+          }
         }
       }
     },
