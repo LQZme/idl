@@ -28241,6 +28241,13 @@
 					"title": "舌苔",
 					"type": "array"
 				},
+				"coding": {
+					"items": {
+						"format": "int64",
+						"type": "string"
+					},
+					"type": "array"
+				},
 				"diet_therapy": {
 					"items": {
 						"type": "string"

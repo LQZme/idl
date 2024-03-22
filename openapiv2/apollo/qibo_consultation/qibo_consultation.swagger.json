@@ -1169,6 +1169,13 @@
           },
           "title": "脉象"
         },
+        "coding": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "int64"
+          }
+        },
         "external_treats": {
           "type": "array",
           "items": {
