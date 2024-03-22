@@ -34,6 +34,8 @@ type CheckServiceClient interface {
 	CreateDeviceCheckRecord(ctx context.Context, in *CreateCheckRecordInsertDtoRequest, opts ...grpc.CallOption) (*CheckRecordVo, error)
 	// 设备端拉取所属机构服务别名列表接口
 	GetDeviceCheckAlias(ctx context.Context, in *DeviceSnRequest, opts ...grpc.CallOption) (*CheckAliasVoResponse, error)
+	// 根据检查id获取检查详情
+	GetRecordById(ctx context.Context, in *CheckIdRequest, opts ...grpc.CallOption) (*CheckRecordVo, error)
 	// 根据检查id修改检查状态
 	UpdateStatusByCheckId(ctx context.Context, in *CheckIdStatusRequest, opts ...grpc.CallOption) (*CheckIdStatusResponse, error)
 	// 根据条件查询最近一次检查的接口
@@ -104,6 +106,15 @@ func (c *checkServiceClient) GetDeviceCheckAlias(ctx context.Context, in *Device
 	return out, nil
 }
 
+func (c *checkServiceClient) GetRecordById(ctx context.Context, in *CheckIdRequest, opts ...grpc.CallOption) (*CheckRecordVo, error) {
+	out := new(CheckRecordVo)
+	err := c.cc.Invoke(ctx, "/device.CheckService/GetRecordById", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *checkServiceClient) UpdateStatusByCheckId(ctx context.Context, in *CheckIdStatusRequest, opts ...grpc.CallOption) (*CheckIdStatusResponse, error) {
 	out := new(CheckIdStatusResponse)
 	err := c.cc.Invoke(ctx, "/device.CheckService/UpdateStatusByCheckId", in, out, opts...)
@@ -147,6 +158,8 @@ type CheckServiceServer interface {
 	CreateDeviceCheckRecord(context.Context, *CreateCheckRecordInsertDtoRequest) (*CheckRecordVo, error)
 	// 设备端拉取所属机构服务别名列表接口
 	GetDeviceCheckAlias(context.Context, *DeviceSnRequest) (*CheckAliasVoResponse, error)
+	// 根据检查id获取检查详情
+	GetRecordById(context.Context, *CheckIdRequest) (*CheckRecordVo, error)
 	// 根据检查id修改检查状态
 	UpdateStatusByCheckId(context.Context, *CheckIdStatusRequest) (*CheckIdStatusResponse, error)
 	// 根据条件查询最近一次检查的接口
@@ -177,6 +190,9 @@ func (UnimplementedCheckServiceServer) CreateDeviceCheckRecord(context.Context, 
 }
 func (UnimplementedCheckServiceServer) GetDeviceCheckAlias(context.Context, *DeviceSnRequest) (*CheckAliasVoResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetDeviceCheckAlias not implemented")
+}
+func (UnimplementedCheckServiceServer) GetRecordById(context.Context, *CheckIdRequest) (*CheckRecordVo, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetRecordById not implemented")
 }
 func (UnimplementedCheckServiceServer) UpdateStatusByCheckId(context.Context, *CheckIdStatusRequest) (*CheckIdStatusResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateStatusByCheckId not implemented")
@@ -308,6 +324,24 @@ func _CheckService_GetDeviceCheckAlias_Handler(srv interface{}, ctx context.Cont
 	return interceptor(ctx, in, info, handler)
 }
 
+func _CheckService_GetRecordById_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CheckIdRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(CheckServiceServer).GetRecordById(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.CheckService/GetRecordById",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(CheckServiceServer).GetRecordById(ctx, req.(*CheckIdRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _CheckService_UpdateStatusByCheckId_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(CheckIdStatusRequest)
 	if err := dec(in); err != nil {
@@ -392,6 +426,10 @@ var CheckService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetDeviceCheckAlias",
 			Handler:    _CheckService_GetDeviceCheckAlias_Handler,
+		},
+		{
+			MethodName: "GetRecordById",
+			Handler:    _CheckService_GetRecordById_Handler,
 		},
 		{
 			MethodName: "UpdateStatusByCheckId",

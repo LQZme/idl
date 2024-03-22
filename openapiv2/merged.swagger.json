@@ -641,6 +641,38 @@
 				]
 			}
 		},
+		"/infrared-check/clinicCheck/getRecordById": {
+			"get": {
+				"operationId": "CheckService_GetRecordById",
+				"parameters": [
+					{
+						"description": "检查id",
+						"in": "query",
+						"name": "checkId",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCheckRecordVo"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据检查id获取检查详情",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
 		"/infrared-check/clinicCheck/list": {
 			"post": {
 				"operationId": "CheckService_QueryClinicCheckList",
