@@ -904,6 +904,10 @@
         },
         "ai_recommend": {
           "type": "boolean"
+        },
+        "main_suit_free_input_content": {
+          "type": "string",
+          "title": "用户自定义输入的主诉"
         }
       }
     },
