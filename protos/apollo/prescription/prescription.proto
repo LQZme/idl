@@ -40,7 +40,7 @@ service PrescriptionService {
   // 获取所有药材配伍情况
   rpc GetCompatibility(GetCompatibilityRequest) returns(GetCompatibilityResponse) {
     option (google.api.http) = {
-      get: "/v1/compatibility"
+      post: "/v1/compatibility"
       body: "*"
     };
   }
