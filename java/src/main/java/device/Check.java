@@ -27942,6 +27942,7 @@ public final class Check {
       "ckType\030\004 \001(\005H\003\210\001\001\022\024\n\007project\030\005 \001(\005H\004\210\001\001B" +
       "\014\n\n_patientIdB\r\n\013_clinicCodeB\n\n\010_visitNo" +
       "B\014\n\n_checkTypeB\n\n\010_project\"%\n\025CheckIdSta" +
+<<<<<<< HEAD
       "tusResponse\022\014\n\004flag\030\001 \001(\010\"!\n\016CheckIdRequ" +
       "est\022\017\n\007checkId\030\001 \001(\t2\274\t\n\014CheckService\022u\n" +
       "\016UploadInfrared\022\033.device.InfraredDataReq" +
@@ -27976,6 +27977,41 @@ public final class Check {
       "k/clinicCheck/getLastCheckAllStatusB9\n\006d" +
       "eviceB\005CheckZ(gitlab.yzygs.com/physician" +
       "/idl/go/deviceb\006proto3"
+=======
+      "tusResponse\022\014\n\004flag\030\001 \001(\0102\274\t\n\014CheckServi" +
+      "ce\022u\n\016UploadInfrared\022\033.device.InfraredDa" +
+      "taRequest\032\032.device.InfraredVoResponse\"*\202" +
+      "\323\344\223\002$\"\037/infrared-check/infrared/upload:\001" +
+      "*\022\214\001\n\024QueryClinicCheckList\022\".device.Clin" +
+      "icCheckQueryDtoRequest\032#.device.CheckInf" +
+      "oListVoPageResponse\"+\202\323\344\223\002%\" /infrared-c" +
+      "heck/clinicCheck/list:\001*\022\214\001\n\024QueryDevice" +
+      "CheckList\022\".device.DeviceCheckQueryDtoRe" +
+      "quest\032#.device.CheckInfoListVoPageRespon" +
+      "se\"+\202\323\344\223\002%\" /infrared-check/deviceCheck/" +
+      "list:\001*\022\200\001\n\027CreateClinicCheckRecord\022\023.de" +
+      "vice.CheckRecord\032\033.device.CreateCheckRes" +
+      "ponse\"3\202\323\344\223\002-\"(/infrared-check/clinicChe" +
+      "ck/createRecord:\001*\022\220\001\n\027CreateDeviceCheck" +
+      "Record\022).device.CreateCheckRecordInsertD" +
+      "toRequest\032\025.device.CheckRecordVo\"3\202\323\344\223\002-" +
+      "\"(/infrared-check/deviceCheck/createReco" +
+      "rd:\001*\022\177\n\023GetDeviceCheckAlias\022\027.device.De" +
+      "viceSnRequest\032\034.device.CheckAliasVoRespo" +
+      "nse\"1\202\323\344\223\002+\022)/infrared-check/deviceCheck" +
+      "/getCheckAlias\022\206\001\n\025UpdateStatusByCheckId" +
+      "\022\034.device.CheckIdStatusRequest\032\035.device." +
+      "CheckIdStatusResponse\"0\202\323\344\223\002*\"%/infrared" +
+      "-check/updateStatusByCheckId:\001*\022q\n\014GetLa" +
+      "stCheck\022\030.device.CheckLastRequest\032\025.devi" +
+      "ce.CheckRecordVo\"0\202\323\344\223\002*\022(/infrared-chec" +
+      "k/clinicCheck/getLastCheck\022\203\001\n\025GetLastCh" +
+      "eckAllStatus\022\030.device.CheckLastRequest\032\025" +
+      ".device.CheckRecordVo\"9\202\323\344\223\0023\0221/infrared" +
+      "-check/clinicCheck/getLastCheckAllStatus" +
+      "B9\n\006deviceB\005CheckZ(gitlab.yzygs.com/phys" +
+      "ician/idl/go/deviceb\006proto3"
+>>>>>>> d7cca02b060e5bcb8aa81ceae2ee2cb5dc68ea32
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

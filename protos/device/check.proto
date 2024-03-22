@@ -79,8 +79,6 @@ service CheckService {
             get: "/infrared-check/clinicCheck/getLastCheckAllStatus"
         };
     };
-
-
 }
 
 
